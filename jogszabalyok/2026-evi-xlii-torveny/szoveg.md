@@ -6,7 +6,7 @@ a veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a 
 
 [2] A fenti célok elérése érdekében az Országgyűlés a következő törvényt alkotja:
 
-1. § Hatályát veszti a veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a járványügyi készültségről szóló 2020. évi LVIII. törvény 85/A. alcíme.
+#### 1. §
 
 2. § Ez a törvény a kihirdetését követő napon lép hatályba.
 

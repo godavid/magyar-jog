@@ -10,6 +10,13 @@
     {
       "datum": "2026-08-14",
       "verzio": 1
+    },
+    {
+      "datum": "2026-08-15",
+      "verzio": 2,
+      "modositok": [
+        "2010. évi CXXX. törvény"
+      ]
     }
   ]
 }
