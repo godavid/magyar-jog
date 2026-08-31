@@ -54,16 +54,18 @@ a közösségi közlekedés versenyképességének és hatékonyságának javít
 
 #### 18. §
 
-#### 19. §
+19. § Az Sztv. 51. §-a a következő (27) bekezdéssel egészül ki:
+
+„(27) A miniszter, valamint az országos közlekedésszervező a (17) bekezdésben meghatározott versenyeztetési eljárás megkezdése érdekében a 23. § (2a) bekezdése alapján kötött vasúti személyszállítási közszolgáltatási szerződésekben meghatározott kizárólagos jogokat a versenyeztetési eljárás keretében történő odaítélés érdekében a szerződés egyoldalú módosításával korlátozhatja.”
 
 20. § Az Sztv.
 
 - a)
 - b)
-- c)
+- c) 5. § (5) bekezdésében az „a Közlekedéstudományi és Építésügyi Minőségellenőrző Intézet (a továbbiakban: KTI)” szövegrész helyébe az „az országos közlekedésszervező” szöveg,
 - d)
 - e)
-- f)
+- f) 25. § (1) bekezdésében az „a miniszter az államháztartásért felelős miniszterrel egyetértésben” szövegrész helyébe az „a miniszter nevében az országos közlekedésszervező” szöveg,
 - g)
 - h)
 - i)
@@ -74,7 +76,7 @@ a közösségi közlekedés versenyképességének és hatékonyságának javít
 
 lép.
 
-#### 21. §
+21. § Hatályát veszti az Sztv. 5. § (6) bekezdése.
 
 #### 6. Záró rendelkezések
 
