@@ -253,16 +253,8 @@ közérdekből nyilvános adat.
 
 teszi közzé azzal, hogy a 2026. július 31. napja után a Levéltárba kerülő, a 14. § hatálya alá tartozó adatok közzétételét a Levéltár az a) és b) pont szerinti adatok közzétételét követően folyamatosan végzi.
 
-20. § A köziratokról, a közlevéltárakról és a magánlevéltári anyag védelméről szóló 1995. évi LXVI. törvény
-
-- a) 22. § (2) bekezdésében a „levéltári anyagban kutatást végző személy részére” szövegrész helyébe a „levéltári anyagban kutatást végző személy (a továbbiakban: kutató) részére” szöveg,
-- b) 24. § (1) bekezdés nyitó szövegrészében a „harminc év” szövegrész helyébe az „öt év” szöveg
-
-lép.
+#### 20. §
 
 #### 21. §
 
-22. § Hatályát veszti
-
-- a) elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára létrehozásáról szóló 2003. évi III. törvény, valamint
-- b) az elmúlt rendszer titkosszolgálati tevékenységének feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltára létrehozásáról szóló 2003. évi III. törvény végrehajtásáról szóló 43/2003. (III. 31.) Korm. rendelet.
+#### 22. §
