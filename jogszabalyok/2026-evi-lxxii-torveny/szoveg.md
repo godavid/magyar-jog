@@ -12,64 +12,39 @@ egyes törvényeknek december 24-e munkaszüneti nappá nyilvánításával öss
 
 #### 1. A kereskedelemről szóló 2005. évi CLXIV. törvény módosítása
 
-1. § Hatályát veszti a kereskedelemről szóló 2005. évi CLXIV. törvény 6. § (3) bekezdése.
+#### 1. §
 
 #### 2. A közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény módosítása
 
-2. § A közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény 93. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 2. §
 
 #### 3. A munka törvénykönyvéről szóló 2012. évi I. törvény módosítása
 
-3. § A munka törvénykönyvéről szóló 2012. évi I. törvény 102. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 3. §
 
 #### 4. A munka törvénykönyvéről szóló 2012. évi I. törvény hatálybalépésével összefüggő átmeneti rendelkezésekről és törvénymódosításokról szóló 2012. évi LXXXVI. törvény módosítása
 
-4. § A munka törvénykönyvéről szóló 2012. évi I. törvény hatálybalépésével összefüggő átmeneti rendelkezésekről és törvénymódosításokról szóló 2012. évi LXXXVI. törvény ELSŐ RÉSZE a következő 19/G. §-sal egészül ki:
-
-„19/G. § (1) Az Mt.-nek az egyes törvényeknek december 24-e munkaszüneti nappá nyilvánításával összefüggő módosításáról szóló 2026. évi LXXII. törvénnyel (a továbbiakban: Módtv6.) megállapított 102. § (1) bekezdését a Módtv6. hatálybalépésekor a munkáltatónál folyamatban lévő munkaidőkeret vagy elszámolási időszak tekintetében is alkalmazni kell.
-
-(2) Az (1) bekezdés szerinti munkaidőkeretben vagy elszámolási időszakban a munkáltató írásban módosítja a teljesítendő munkaidő tartamát úgy, hogy
-
-- a) figyelmen kívül hagyja 2026. december 24-e munkaszüneti napot az általánostól eltérő munkarendben egyenlőtlen munkaidő-beosztásban történő foglalkoztatás esetén, valamint
-- b) figyelmen kívül hagyja 2026. december 24-e munkaszüneti napot és 2026. december 12-ét pihenőnapként veszi figyelembe az általános munkarendben egyenlőtlen munkaidő-beosztásban történő foglalkoztatás esetén,
-
-és azt közzéteszi.”
+#### 4. §
 
 #### 5. A büntetések, az intézkedések, egyes kényszerintézkedések és a szabálysértési elzárás végrehajtásáról szóló 2013. évi CCXL. törvény módosítása
 
-5. § A büntetések, az intézkedések, egyes kényszerintézkedések és a szabálysértési elzárás végrehajtásáról szóló 2013. évi CCXL. törvény 242. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 5. §
 
 #### 6. A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása
 
-6. § A kormányzati igazgatásról szóló 2018. évi CXXV. törvény 120. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 6. §
 
 #### 7. A különleges jogállású szervekről és az általuk foglalkoztatottak jogállásáról szóló 2019. évi CVII. törvény módosítása
 
-7. § A különleges jogállású szervekről és az általuk foglalkoztatottak jogállásáról szóló 2019. évi CVII. törvény 55. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 7. §
 
 #### 8. A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020. évi CXXX. törvény módosítása
 
-8. § A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020. évi CXXX. törvény 102. § (1) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.”
+#### 8. §
 
 #### 9. A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása
 
-9. § A pedagógusok új életpályájáról szóló 2023. évi LII. törvény 3. § 22. pontja helyébe a következő rendelkezés lép:
-
-(E törvény alkalmazásában)
-
-„22. munkaszüneti nap: január 1., március 15., nagypéntek, húsvéthétfő, május 1., pünkösdhétfő, augusztus 20., október 23., november 1. és december 24–26.,”
+#### 9. §
 
 #### 10. Záró rendelkezés
 
