@@ -78,43 +78,20 @@ a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes i
 
 (2) Az állami adó- és vámhatóság a 7. § szerinti statisztikát első alkalommal az e törvény hatálybalépését követő harmadik hónap 10. napján teszi közzé.
 
-10. § A befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az általuk végezhető tevékenységek szabályairól szóló 2007. évi CXXXVIII. törvény 118. § (3) bekezdés i) pontjában az „az adó-” szövegrész helyébe az „az adókötelezettségek teljesítésével összefüggő kockázatok azonosítása, valamint az azonosított kockázatok fennállásának kizárása vagy megállapítása érdekében kockázatelemzést végző, illetve az adó-” szöveg lép.
+#### 10. §
 
-11. § Az egyes fizetési szolgáltatókról szóló 2013. évi CCXXXV. törvény 60. § (2) bekezdés h) pontjában az „az adó-” szövegrész helyébe az „az adókötelezettségek teljesítésével összefüggő kockázatok azonosítása, valamint az azonosított kockázatok fennállásának kizárása vagy megállapítása érdekében kockázatelemzést végző, illetve az adó-” szöveg lép.
+#### 11. §
 
-12. § A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII. törvény 161. § (2) bekezdés h) pontjában az „az adó-” szövegrész helyébe az „az adókötelezettségek teljesítésével összefüggő kockázatok azonosítása, valamint az azonosított kockázatok fennállásának kizárása vagy megállapítása érdekében kockázatelemzést végző, illetve az adó-” szöveg lép.
+#### 12. §
 
-13. § A kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi tárgyú törvények módosításáról szóló 2014. évi XVI. törvény 199. § (1) bekezdés i) pontjában az „az adó-” szövegrész helyébe az „az adókötelezettségek teljesítésével összefüggő kockázatok azonosítása, valamint az azonosított kockázatok fennállásának kizárása vagy megállapítása érdekében kockázatelemzést végző, illetve az adó-” szöveg lép.
+#### 13. §
 
-14. § A biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvény 138. §-a a következő (10) bekezdéssel egészül ki:
+#### 14. §
 
-„(10) Nem jelenti a biztosítási titok sérelmét a vagyonbiztosítási szerződés – így különösen a vagyontárgyakhoz, követelésekhez, vagyoni jogokhoz kapcsolódó biztosítási szerződések –, valamint a megtakarítási jellegű életbiztosítás – ideértve a befektetési egységhez kötött életbiztosítást és tradicionális életbiztosítást is – tekintetében az adókötelezettségek teljesítésével összefüggő kockázatok azonosítása, valamint az azonosított kockázatok fennállásának kizárása vagy megállapítása érdekében kockázatelemzést végző adóhatóság, vámhatóság részére – e szervnek a szolgáltatóhoz intézett adatkérése vagy írásbeli megkeresése alapján – történő adattovábbítás.”
+#### 15. §
 
-15. § Az adózás rendjéről szóló 2017. évi CL. törvény (a továbbiakban: Art.) 83. §-a a következő (3) bekezdéssel egészül ki:
+#### 16. §
 
-„(3) A földmérési és térinformatikai államigazgatási szerv negyedévente – kockázatelemzési, adóigazgatási, adóvégrehajtási eljárás lefolytatása céljából – díj-, költség- és térítésmentesen, elektronikusan feldolgozható formában, a tárgynegyedévet követő hónap tizenötödik napjáig adatot szolgáltat az állami adó- és vámhatóságnak az ingatlan-nyilvántartás tárgynegyedév utolsó napján érvényes és törölt adatairól. Az adatszolgáltatás tartalmazza az ingatlan-nyilvántartásban önálló ingatlanként nyilvántartott ingatlan esetén
+#### 17. §
 
-- a) az ingatlan-nyilvántartásról szóló 2021. évi C. törvény végrehajtásáról szóló 179/2023. (V. 15.) Korm. rendelet 23. § 1–16. pontja szerinti, 24. § (1) bekezdés 1–14. pontja és (2) bekezdése szerinti, 25. § (1) bekezdés 1–22. pontja, (2) bekezdés 1., 2. és 4–7. pontja, 22. pont a) és c) alpontja, 28–33. pontja, 40–44. pontja és (3) bekezdés 1–9. pontja szerinti adatait,
-- b) az ingatlan tulajdonosainak és a vagyoni értékű jog jogosultjainak az ingatlan-nyilvántartási adatokhoz hozzárendelt adószámát, természetes személy esetén – az összerendelési nyilvántartás igénybevételével – adóazonosító jelét.”
-
-16. § Az Art. a következő 263/A. §-sal egészül ki:
-
-#### „263/A. § [Adóhiánnyal rendelkező adózókra vonatkozó különös közzétételi szabály]
-
-(1) Az állami adó- és vámhatóság negyedévenként – a negyedévet követő harminc napon belül – legfeljebb kettő évre közzéteszi a személyi jövedelemadó adónemben adóhiánnyal rendelkező adózók közzétételi listáján azon országgyűlési képviselő, európai parlamenti képviselő, miniszterelnök, miniszter, államtitkár, közigazgatási államtitkár, valamint a kormányzati igazgatásról szóló 2018. évi CXXV. törvény 3. § (5) bekezdése szerinti biztosi jogviszonyban álló személy nevét, az ellenőrzéssel lezárt időszakban betöltött, e § szerinti közzététel alapjául szolgáló tisztség, illetve tisztségek megnevezését és annak időtartamát, a személyi jövedelemadóban és az ahhoz kapcsolódó adónemekben megállapított adóhiány és jogkövetkezmény összegét, akinek a terhére az előző negyedév során véglegessé vált határozatban – a 263. §-tól eltérően – legalább ötmillió forint összegű adóhiányt állapított meg.
-
-(2) Az állami adó- és vámhatóság a közzétételtől számított kilencven nap elteltét követően akkor törli az adózót az e § szerinti közzétételi listáról, ha az adózó az (1) bekezdés szerinti határozatban előírt fizetési kötelezettségét maradéktalanul teljesíti.”
-
-17. § Az Art. a következő 274/X. §-sal egészül ki:
-
-#### „274/X. § [Átmeneti rendelkezés a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről szóló 2026. évi LXXIV. törvényhez]
-
-E törvénynek a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről szóló 2026. évi LXXIV. törvénnyel (a továbbiakban: Módtv.15.) megállapított 83. § (3) bekezdése alapján a földmérési és térinformatikai államigazgatási szerv a számítógépes ingatlan-nyilvántartási rendszer Módtv.15. hatálybalépése napján érvényes és törölt adatairól elektronikus úton első alkalommal a Módtv.15. hatálybalépését követő tizenöt napon belül szolgáltat adatot.”
-
-18. § Az Art.
-
-- a) 104. § (1) bekezdésében az „ellenőrzési eljárás” szövegrész helyébe a „kockázatelemzési eljárás, ellenőrzési eljárás” szöveg,
-- b) 104. § (2) bekezdésében az „az ellenőrzési eljáráshoz” szövegrész helyébe az „a kockázatelemzési eljáráshoz, illetve az ellenőrzési eljáráshoz” szöveg,
-- c) 137. §-ában a „más hatóságoktól” szövegrész helyébe a „más hatóságoktól, pénzügyi intézménytől, pénzforgalmi intézménytől, befektetési vállalkozástól, elektronikuspénz-kibocsátó intézménytől” szöveg
-
-lép.
+#### 18. §
