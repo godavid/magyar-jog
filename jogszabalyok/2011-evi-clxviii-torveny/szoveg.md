@@ -117,15 +117,18 @@ megjelölésével nyújtanak be egységes kérelmet, az elemi káresemények mia
 - a) a kockázatközösségben tag mezőgazdasági termelő által megfizetett összes kárenyhítési hozzájárulás tárgyév december 31-ei pénzállománya,
 - b) az állam által a központi költségvetésből nyújtott támogatás,
 - c) az a), b) és e) pont szerinti összegek mindenkori költségvetési maradványa,
-- d) a Kormány egyedi döntése alapján a központi költségvetésből nyújtott, a b) pont hatálya alá nem tartozó többlettámogatás,
+- d) a központi költségvetésből nyújtott, a b) pont hatálya alá nem tartozó kiegészítő támogatás,
 - e) a társasági adó alanya által a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény 7. § (1) bekezdés z) pontjában foglaltak alapján adott támogatás, juttatás, valamint
 - f) a Magyarország 2023–2027 évekre vonatkozó KAP Stratégiai Tervéből nyújtott támogatás.
+- g) a Magyarország 2023–2027 évekre vonatkozó KAP Stratégiai Tervéből a 2026. és 2027. évi kárenyhítő juttatások kiegészítésére nyújtott válságtámogatás (a továbbiakban: kiegészítő válságtámogatás).
 
-(2) A mezőgazdasági kockázatkezelési pénzeszközből – törvény eltérő rendelkezése hiányában – kizárólag kárenyhítő juttatás, kárenyhítő juttatás előrehozott kifizetése (a továbbiakban: kárenyhítési előleg) céljára és a (6) bekezdés szerinti célokra teljesíthető kifizetés.
+(2) A mezőgazdasági kockázatkezelési pénzeszközből – törvény eltérő rendelkezése hiányában – kizárólag kárenyhítő juttatás, kárenyhítő juttatás előrehozott kifizetése (a továbbiakban: kárenyhítési előleg), kiegészítő támogatás, kiegészítő támogatás előrehozott kifizetése (a továbbiakban: kiegészítő támogatás előlege), kiegészítő válságtámogatás céljára, valamint a (6) bekezdés szerinti célokra teljesíthető kifizetés.
 
 (3) Az (1) bekezdés a) pontja szerinti pénzforrás a miniszter által vezetett minisztérium költségvetési fejezet fejezeti kezelésű előirányzatának bevételét képezi.
 
 (4) Az (1) bekezdés b) pontja szerinti támogatás összege 2013-tól kezdődően nem lehet kevesebb, mint a tárgyévet megelőző évben az összes kockázatközösségben tag mezőgazdasági termelő összes egységes kérelmében a használatában levő termőföldterület és hasznosítási mód figyelembevételével megállapított összes kárenyhítési hozzájárulás összege.
+
+(4a) Az (1) bekezdés d) és g) pontja szerinti forrásokat elkülönítetten kell nyilvántartani.
 
 (5) A (4) bekezdés szerinti költségvetési támogatás összegét az agrárkár-enyhítési szerv által a tárgyév július 31-éig a miniszter részére átadott és a (4) bekezdésben foglaltakat tartalmazó adatok alapján kell megállapítani.
 
@@ -145,6 +148,8 @@ fedezetére használható fel.
 (10) A kárenyhítési feladatok ellátására szolgáló alszámláról a kárenyhítő juttatás kifizetéséhez szükséges pénzösszeg a saját számlára átvezethető, amelynek kárenyhítés céljára fel nem használt részét – ideértve a visszakövetelt, jogosulatlan kifizetéseket is – tárgyév december 31-ig a kárenyhítési feladatok ellátására szolgáló alszámlára vissza kell vezetni. Az (1) bekezdés f) pontja szerinti forrás fel nem használt része – ideértve a visszakövetelt, jogosulatlan kifizetéseket is – a saját számlán kerül kimutatásra.
 
 (11) Az (1) bekezdés f) pontja szerinti támogatást az agrárkár-enyhítési szerv a vonatkozó pályázati felhívás szabályai szerint igényli.
+
+(11a) A kiegészítő válságtámogatás nem része a kárenyhítő juttatásnak, azt a mezőgazdasági termelő a vonatkozó pályázati felhívás szabályai szerint önállóan vagy a kárenyhítő juttatással együtt igényli.
 
 (12) Az agrárkár-enyhítési szerv a miniszter kérésére a kárenyhítő juttatás kifizetése céljából felhasználható mezőgazdasági kockázatkezelési pénzeszközből származó bevételekkel és azok felhasználásával összefüggésben adatot szolgáltat, és évente az e törvény végrehajtására kiadott rendeletben meghatározott határidőn belül összefoglaló jelentést készít.
 
@@ -169,6 +174,8 @@ fedezetére használható fel.
 
 (3a) Ha a kárenyhítési hozzájárulás-fizetési kötelezettség összegéről szóló döntés adott tárgyév augusztus 16. után kerül közlésre a 6. § (5) bekezdése szerinti örökös részére, úgy ebben az esetben az örökös általi kárenyhítési hozzájárulás megfizetése kizárólag akkor tekinthető határidőben történő befizetésnek, ha az agrárkár-enyhítési szerv e törvény végrehajtására kiadott rendeletben meghatározott számláján a teljes összeg jóváírásra került a kárenyhítési hozzájárulás-fizetési kötelezettség összegéről szóló határozat véglegessé válástól számított 15 napon belül.
 
+(3b) A 2026. kárenyhítési év vonatkozásában a (3) bekezdéstől eltérően határidőben történt befizetésnek kell tekinteni a 2026. december 5-ig jóváírt összeget.
+
 (4) A kárenyhítési hozzájárulás összegét átutalási megbízással vagy on-line bankkártyás fizetéssel, a befizető azonosítására alkalmas módon, a Közös Agrárpolitikából és a nemzeti költségvetésből biztosított agrártámogatások eljárási rendjéről szóló 2022. évi LXV. törvény 10. § (2) bekezdés b) pontja szerinti támogatási azonosító (a továbbiakban: támogatási azonosító) megadásával kell befizetni az agrárkár-enyhítési szerv e törvény végrehajtásáról szóló rendeletben meghatározott számlájára.
 
 (5) A meg nem fizetett kárenyhítési hozzájárulás adók módjára behajtandó köztartozásnak minősül. A kárenyhítési hozzájárulás megfizetésének elmulasztása esetén a mezőgazdasági, agrár-vidékfejlesztési, valamint halászati támogatásokhoz és egyéb intézkedésekhez kapcsolódó eljárás egyes kérdéseiről szóló 2007. évi XVII. törvény (a továbbiakban: eljárási tv.) 59–62. §-ában foglaltakat kell alkalmazni.
@@ -186,6 +193,31 @@ fedezetére használható fel.
 (3) Amennyiben a kárenyhítési előleg összege meghaladja a kárenyhítési előleg igénybevételével érintett kárenyhítési év vonatkozásában megállapított kárenyhítő juttatás összegét, a különbözet kárenyhítési hozzájárulásnak minősül, amelyet a termelőnek a kárenyhítési hozzájárulás-fizetési kötelezettségről szóló döntés véglegessé válásától számított 15 napon belül kell megfizetni, azzal, hogy a határidő megtartásának vonatkozásában a 11. § (1) bekezdés g) pontja szerinti előírást nem kell alkalmazni.
 
 (4) A (3) bekezdés szerint megfizetett kárenyhítési hozzájárulás összege nem vehető figyelembe a 7. § (1) bekezdés f) pontja szerinti támogatás igénybevételekor.
+
+#### 1/B. A kiegészítő támogatás és a kiegészítő támogatás előlege
+
+10/B. § (1) A mezőgazdasági termelő a mezőgazdasági kockázatkezelési pénzeszközből az e törvény végrehajtására kiadott rendeletben meghatározottak szerint minden mezőgazdasági káresemény vonatkozásában kiegészítő támogatást és abból előleget igényelhet.
+
+(2) A kiegészítő támogatás a kárenyhítő juttatás része.
+
+(3) Az agrárkár-enyhítési szerv a kiegészítő támogatás előlegéről a tárgyév december 31-éig dönt, és intézkedik annak kifizetéséről.
+
+(4) Amennyiben a kiegészítő támogatás előlegének összege meghaladja a kiegészítő támogatás előlegének igénybevételével érintett kárenyhítési év vonatkozásában megállapított kárenyhítő juttatás összegét, a különbözet kárenyhítési hozzájárulásnak minősül, amelyet a termelőnek a kárenyhítési hozzájárulás-fizetési kötelezettségről szóló döntés véglegessé válásától számított 15 napon belül kell megfizetni, azzal, hogy a határidő megtartása vonatkozásában a 11. § (1) bekezdés g) pontja szerinti előírást nem kell alkalmazni.
+
+(5) A (4) bekezdés szerint megfizetett kárenyhítési hozzájárulás összege nem vehető figyelembe a 7. § (1) bekezdés f) pontja szerinti támogatás igénybevételekor.
+
+#### 1/C. Kármegelőző támogatás
+
+10/C. § (1) A mezőgazdasági termelő a mezőgazdasági káresemények megelőzésének előmozdítása érdekében kármegelőző támogatást jogosult igénybe venni.
+
+(2) A kármegelőző támogatás forrása:
+
+- a) az állam által a központi költségvetésből nyújtott támogatás, és
+- b) az Európai Unió által biztosított forrás.
+
+(3) A (2) bekezdés szerinti forrás, valamint annak a maradványa nem vonható el, nem csoportosítható át, nem csökkenthető és nem zárolható, arra a mindenkori költségvetési törvény által előírt tartalék- és maradványképzési kötelezettség nem vonatkozik. Ezen összeg fel nem használt részével a miniszter által vezetett minisztérium költségvetési fejezet fejezeti kezelésű előirányzatán nyilvántartott összeget a következő évben meg kell növelni.
+
+(4) A (2) bekezdés szerinti forrást a 7. § (1) bekezdése szerinti forrástól elkülönülten kell nyilvántartani.
 
 #### 2. A kárenyhítő juttatás igénybevételének jogosultsági feltételei
 
@@ -206,13 +238,15 @@ fedezetére használható fel.
 
 (2a) A mezőgazdasági termelő részére kifizetésre kerülő kárenyhítő juttatás évi legmagasabb összegét a miniszter az e törvény végrehajtására kiadott rendeletben állapítja meg.
 
+(2b) A mezőgazdasági termelő részére kifizetésre kerülő kárenyhítő juttatás összegébe bele kell számítani a kifizetett kiegészítő támogatás előlegét.
+
 (3) Belvízkár után kárenyhítő juttatás a törvény hatálybalépésétől kezdődően öt egymást követő éven belül legfeljebb három alkalommal vehető igénybe.
 
 (4) A kárenyhítési hozzájárulás-fizetési kötelezettség és a kárenyhítő juttatásra való jogosultság megállapításakor a termőre fordult és az elemi káresemény bekövetkezésekor még termő ültetvényterület vehető figyelembe.
 
 (5) Az e törvény szerinti kockázatközösségben tag mezőgazdasági termelő – jogszabály eltérő rendelkezése hiányában – a neki járó kárenyhítő juttatás felére jogosult, amennyiben az egységes kérelem, valamint a kárenyhítő juttatás iránti kérelem adatai alapján számított üzemi szintű referencia hozamértékének legalább felére kiterjedően nem rendelkezik – az adott kárenyhítési évre vonatkozóan – a hozamcsökkenést kiváltó káresemény bekövetkezése előtt megkötött és biztosítási szerződés szerint díjrendezett, az adott növénykultúrára jellemző, e törvény szerinti aszály, belvíz, felhőszakadás, jégeső, mezőgazdasági árvíz, tavaszi fagy, őszi fagy, téli fagy vagy vihar miatt bekövetkező káreseményre kiterjedő hatályú mezőgazdasági biztosítással, ilyen mezőgazdasági biztosítás hiányában pedig nem rendelkezik a mezőgazdasági krízisbiztosítási rendszerben a krízisbiztosítási hozzájárulási kötelezettség határidőben történő teljesítéséhez kapcsolódó tárgyévi tagsággal.
 
-12. § (1) Az e törvény szerinti kockázatközösségben tag mezőgazdasági termelő legfeljebb a hozamérték-csökkenésnek 80%-os mértéke szerinti kárenyhítő juttatásra jogosult, amely mértékbe bele kell számítani az ugyanazon elszámolható költségek tekintetében megállapított, bármely egyéb – állami vagy uniós társfinanszírozású – támogatást, kárenyhítési előleget és az e törvény szerinti aszály, belvíz, felhőszakadás, jégeső, mezőgazdasági árvíz, tavaszi fagy, őszi fagy, téli fagy vagy vihar miatt bekövetkező káresemény után a biztosító által megállapított kártérítési összeget is.
+12. § (1) Az e törvény szerinti kockázatközösségben tag mezőgazdasági termelő legfeljebb a hozamérték-csökkenésnek 80%-os mértéke szerinti kárenyhítő juttatásra jogosult, amely mértékbe bele kell számítani az ugyanazon elszámolható költségek tekintetében megállapított, bármely egyéb – állami vagy uniós társfinanszírozású – támogatást, kárenyhítési előleget, kiegészítő támogatás előlegét és az e törvény szerinti aszály, belvíz, felhőszakadás, jégeső, mezőgazdasági árvíz, tavaszi fagy, őszi fagy, téli fagy vagy vihar miatt bekövetkező káresemény után a biztosító által megállapított kártérítési összeget is.
 
 (2) A kárenyhítő juttatás (1) bekezdés szerinti összegének megállapítása során a termelő hozamérték-csökkenését az elemi káresemény bekövetkeztéből adódóan fel nem merült költség értékével mérsékelni kell.
 
@@ -571,7 +605,7 @@ KÜLSŐ OK (VIS MAIOR) MIATTI KÁRESEMÉNYEK KEZELÉSE
 
 (4)
 
-22. § Ha a haszonbérlő e törvény szerinti elháríthatatlan külső ok (vis maior) miatt 30%-ot meghaladó mértékű hozamcsökkenést szenved, és ennek tényét az agrárkár-megállapító szerv a 14. § (2a) bekezdése szerinti döntésével igazolja, akkor a mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvénnyel összefüggő egyes rendelkezésekről és átmeneti szabályokról szóló 2013. évi CCXII. törvényben foglaltak alapján haszonbér-mérséklés illeti meg.
+22. § Ha a haszonbérlő e törvény szerinti elháríthatatlan külső ok (vis maior) miatt 30%-ot meghaladó mértékű hozamcsökkenést szenved, és ennek tényét az agrárkár-megállapító szerv a 14. § (1) vagy (2a) bekezdése szerinti döntésével igazolja, akkor a mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvénnyel összefüggő egyes rendelkezésekről és átmeneti szabályokról szóló 2013. évi CCXII. törvényben foglaltak alapján haszonbér-mérséklés illeti meg.
 
 23. § (1) A mező- és erdőgazdaságot sújtó időjárási és más természeti jellegű elháríthatatlan külső oknak (vis maior) minősül:
 
@@ -622,7 +656,7 @@ rendeletben jelölje ki.
 - c) a kárenyhítő juttatás iránti kérelem benyújtásának részletes feltételeit,
 - d) a kárenyhítő juttatásra való jogosultság és a kárenyhítő juttatás megállapításának részletes feltételeit, valamint a kárenyhítési juttatás évi legmagasabb összegét,
 - e) a központi költségvetésből kárenyhítés céljára nyújtott többletforrás igénybevételéhez szükséges feltételeket és a feltételek teljesítése igazolásának módját,
-- f)
+- f) a kiegészítő támogatás és a kiegészítő támogatás előlege igénylésének, megállapításának és kifizetésének részletes szabályait,
 - g) az e törvény szerinti kockázatközösségben nem tag mezőgazdasági termelő részére nyújtandó kárenyhítési támogatás igénybevételének részletes szabályait,
 - h) a mezőgazdasági termelőket ért természeti katasztrófa által okozott károk enyhítésére nyújtott támogatás igénybevételének részletes szabályait,
 - i) természeti esemény miatt egyes mezőgazdasági terményekben keletkezett károk enyhítése érdekében igénybe vehető támogatás igénybevételének részletes szabályait,
@@ -639,6 +673,7 @@ rendeletben jelölje ki.
 - t) a krízisbiztosítási rendszer működésével kapcsolatos eljárási szabályokat,
 - u) a 2020 utáni Közös Agrárpolitika hazai végrehajtásához szükséges tervezés és a mezőgazdasági kockázatkezelési rendszer továbbfejlesztésének a 7. § (6) bekezdés szerinti pénzösszeg terhére finanszírozható költségeinek a meghatározását
 - v) a kárenyhítési előleg igénybevételét megalapozó mezőgazdasági káreseményeket, a kárenyhítési előleg iránti kérelem benyújtásának, elbírálásának részletes feltételeit, szabályait és a kárenyhítési előleg mértékét
+- w) a kármegelőző támogatás igénylésének, megállapításának és kifizetésének részletes szabályait
 
 rendeletben állapítsa meg.
 
@@ -671,4 +706,4 @@ végrehajtásához szükséges rendelkezéseket állapítja meg.
 
 30. § A 2019–2021. évben a 6. § (2) bekezdése szerint önkéntesen csatlakozó mezőgazdasági termelő az agrárkár-enyhítési szerv számára 2021. augusztus 2-től 16-ig, az agrárkár-enyhítési szerv által a honlapján közzétett közleményben foglaltaknak megfelelően elektronikus úton benyújtott nyilatkozatával jogosult a tagsági jogviszonyát megszüntetni, azzal, hogy a mezőgazdasági termelőt kárenyhítési hozzájárulás-fizetési kötelezettség 2021. évben nem terheli.
 
-#### 31. §
+31. § A mezőgazdasági termelést érintő időjárási és más természeti kockázatok kezeléséről szóló 2011. évi CLXVIII. törvény módosításáról szóló 2026. évi LXXXI. törvénnyel (a továbbiakban: Módtv.) megállapított 7. § (1) bekezdés d) és g) pontját, (2), (4a) és (11a) bekezdését, 10. § (3b) bekezdését, 1/B. alcímét, 11. § (2b) bekezdését, valamint 12. § (1) bekezdését a Módtv. hatálybalépésekor folyamatban lévő eljárásokban is alkalmazni kell.

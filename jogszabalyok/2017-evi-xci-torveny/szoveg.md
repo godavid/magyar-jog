@@ -332,6 +332,7 @@ Készült angol és francia nyelven; mindkét nyelvű szöveg egyaránt hiteles.
 - 10. Bahrein
 - 11. Barbados
 - 12. Belize
+- 12a. Benin
 - 13. Bermuda
 - 14. Botswana
 - 15. Brazília
@@ -345,6 +346,7 @@ Készült angol és francia nyelven; mindkét nyelvű szöveg egyaránt hiteles.
 - 23. Egyesült Arab Emírségek
 - 24. Egyesült Királyság
 - 25. Feröer szigetek
+- 25a. Fidzsi-szigetek
 - 26. Gabon
 - 27. Georgia
 - 28. Gibraltár
@@ -367,6 +369,7 @@ Készült angol és francia nyelven; mindkét nyelvű szöveg egyaránt hiteles.
 - 45. Kínai Népköztársaság
 - 46. Kolumbia
 - 47. Korea
+- 47a. Kuvait
 - 48. Libéria
 - 49. Liechtenstein
 - 50. Makaó
@@ -405,3 +408,5 @@ Készült angol és francia nyelven; mindkét nyelvű szöveg egyaránt hiteles.
 - 83. Ukrajna
 - 84. Uruguay
 - 85. Új-Zéland
+- 86. Vietnám
+- 87. Zöld-foki Köztársaság

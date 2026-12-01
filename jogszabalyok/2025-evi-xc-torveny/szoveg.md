@@ -28,55 +28,32 @@ a globális minimumadóval kapcsolatos információk cseréjéről szóló, ille
 
 ### 1. melléklet a 2025. évi XC. törvényhez
 
-– Ausztrália
-
-– Bahreini Királyság
-
-– Barbados
-
-– Brazil Szövetségi Köztársaság
-
-– Dél-afrikai Köztársaság
-
-– Egyesült Arab Emírségek
-
-– Észak-Macedóniai Köztársaság
-
-– Gibraltár
-
-– Guernsey
-
-– Indonéz Köztársaság
-
-– Japán
-
-– Jersey
-
-– Kanada
-
-– Koreai Köztársaság
-
-– Liechtenstein
-
-– Malajzia
-
-– Man-sziget
-
-– Nagy-Britannia és Észak-Írország Egyesült Királysága
-
-– Norvégia
-
-– Svájc
-
-– Szingapúri Köztársaság
-
-– Thaiföld
-
-– Törökország
-
-– Új-Zéland
-
-– Vietnám
+- 1. Ausztrália
+- 2. Bahrein
+- 3. Barbados
+- 4. Brazília
+- 5. Dél-Afrika
+- 6. Egyesült Arab Emírségek
+- 7. Egyesült Királyság
+- 8. Észak-Macedónia
+- 9. Gibraltár
+- 10. Guernsey
+- 11. Hong-Kong
+- 12. Indonézia
+- 13. Japán
+- 14. Jersey
+- 15. Kanada
+- 16. Korea
+- 17. Liechtenstein
+- 18. Malajzia
+- 19. Man-sziget
+- 20. Norvégia
+- 21. Svájc
+- 22. Szingapúr
+- 23. Thaiföld
+- 24. Törökország
+- 25. Új-Zéland
+- 26. Vietnám
 
 ### 2. melléklet a 2025. évi XC. törvényhez
 

@@ -474,6 +474,7 @@ Az adóhatóság – az Art. 123/A. §-ban foglalt kötelezettsége mellett – 
 - f) a védett adatot tartalmazó iratba, ha azt az érintett adat védelmét szabályozó törvény kizárja,
 - g) az iratnak azon részébe, amelynek megismerése a más személyre vonatkozó, adótitkot érintő rendelkezésbe ütközik.
 - h) a büntetőeljárásról szóló törvény szerinti szignalizáció keretében az adóhatóság részére megküldött megkeresés irataiba.
+- i) az adóhatóság Art. szerinti kockázatelemzési eljárásában keletkezett dokumentumaiba.
 
 (2) Korlátozható az iratbetekintés az adatszolgáltatásra vonatkozó iratok tekintetében az ellenőrzés megkezdéséig, ha valószínűsíthető, hogy azok tartalmának megismerése a későbbi ellenőrzést meghiúsítaná. Az iratbetekintés korlátozásáról az adóhatóság végzéssel dönt.
 
@@ -1246,7 +1247,10 @@ Adóellenőrzéssel lezárt bevallási időszak tekintetében az adó, költség
 
 (2) Az állami adó- és vámhatóság hatáskörébe tartozó ügyben a felettes szerv által meghosszabbított ellenőrzési határidőt rendkívüli körülmények által indokolt esetben az ellenőrzést végző adóhatóság felettes szerv által jóváhagyott, indokolt kérelmére az állami adó- és vámhatóság vezetője egyszer, legfeljebb kilencven napig terjedő időtartammal meghosszabbíthatja.
 
-(2a) Az (1) és (2) bekezdésben foglaltaktól eltérően az állami adó- és vámhatóság hatáskörébe tartozó ügyekben az állami adó- és vámhatóság vezetője egy alkalommal, a (2b) bekezdésben meghatározott időtartamig meghosszabbíthatja az adóellenőrzés határidejét, ha az általánosforgalmiadó-kötelezettség megállapításához az ügyletek láncolatával érintett több adózó ellenőrzése szükséges.
+(2a) Az (1) és (2) bekezdésben foglaltaktól eltérően az állami adó- és vámhatóság hatáskörébe tartozó ügyekben az állami adó- és vámhatóság vezetője egy alkalommal, a (2b) bekezdésben meghatározott időtartamig meghosszabbíthatja az adóellenőrzés határidejét, ha
+
+- a) az általánosforgalmiadó-kötelezettség megállapításához az ügyletek láncolatával érintett több adózó ellenőrzése szükséges, vagy
+- b) személyi jövedelemadó ellenőrzése során az adóalap megállapításához az állami adó- és vámhatóság becslést alkalmaz.
 
 (2b) A (2a) bekezdés szerinti esetben a 94. § (3) bekezdése szerinti adózó adóellenőrzésének időtartama – feltéve, hogy az adózó az ellenőrzést nem akadályozza – legfeljebb háromszázhatvanöt napra, más adózó esetén legfeljebb ötszáznegyven napra hosszabbítható meg. Ha a meghosszabbított ellenőrzési határidő alatt a megbízható adózó minősítésében változás következik be, vagy a megbízható adózó az ellenőrzést akadályozó módon nem tesz eleget együttműködési kötelezettségének, az adóellenőrzési határidő további egy alkalommal, legfeljebb ötszáznegyven napra meghosszabbítható.
 
@@ -1308,6 +1312,13 @@ Adóellenőrzéssel lezárt bevallási időszak tekintetében az adó, költség
 (1) Az ellenőrzés során a tényállást az adóhatóság köteles tisztázni és bizonyítani, kivéve, ha törvény a bizonyítást az adózó kötelezettségévé teszi.
 
 (2) Az adóhatóság a tényállás tisztázása során az adózó javára szolgáló tényeket is köteles feltárni. A nem bizonyított tény, körülmény – a becslési eljárás kivételével – az adózó terhére nem értékelhető.
+
+#### 99/A. § [A rendeltetésszerű joggyakorlás bizonyítása az ellenőrzés során]
+
+Ha az adóellenőrzés során az adóhatóság bizonyítékot tár fel arra vonatkozóan, hogy a szerződés, ügylet vagy más hasonló cselekmény, illetve ezek ismétlődése vagy láncolata a rendeltetésszerű joggyakorlás követelményébe ütközik, az adózót terheli annak bizonyítása, hogy
+
+- a) a szerződés, az ügylet megkötését, a cselekményt, a cselekménysorozatot olyan valós gazdasági, üzleti vagy egyéb okok indokolták, amelyek az elért adóelőny figyelmen kívül hagyásával is észszerűvé és gazdaságilag indokolttá tették volna annak létrejöttét, megvalósítását, és
+- b) a választott struktúra megfelel a független felek közötti rendeltetésszerű joggyakorlatnak.
 
 #### 100. § [A jogviszony eltérő minősítésének tilalma]
 
@@ -1826,6 +1837,12 @@ E törvénynek az egyes adókötelezettségekről és egyes adótörvények mód
 #### 139/K. § [Átmeneti rendelkezés az egyes adótörvények adminisztrációt csökkentő és jogharmonizációs célú módosításáról szóló 2025. évi LXXXIII. törvényhez]
 
 E törvénynek az egyes adótörvények adminisztrációt csökkentő és jogharmonizációs célú módosításáról szóló 2025. évi LXXXIII. törvénnyel megállapított 44. § (3) bekezdését a hatálybalépését követően indult eljárásokban és a megismételt eljárásokban kell alkalmazni.
+
+#### 139/L. § [Átmeneti rendelkezés az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvényhez]
+
+(1) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel (a továbbiakban: Módtv.7.) módosított 95. § (2a) bekezdését a Módtv.7. hatálybalépését követően indult ellenőrzések során kell alkalmazni.
+
+(2) E törvénynek a Módtv.7. által megállapított 99/A. §-a a folyamatban lévő eljárásokban nem alkalmazható.
 
 #### 57. Az Európai Unió jogának való megfelelés
 

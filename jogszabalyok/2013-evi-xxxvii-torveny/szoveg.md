@@ -18,7 +18,7 @@ az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együt
 
 (3) Az állami adó- és vámhatóság megküldi az Európai Bizottság részére az e törvény szerinti közigazgatási együttműködésnek, különösen a közigazgatási együttműködés adókikerülés és adókijátszás elleni fellépésben való hatékonyságára vonatkozó éves értékelést.
 
-3/A. § Az állami adó- és vámhatóság az e törvényben szabályozott közigazgatási együttműködés teljesítése, valamint a Jelentő Magyar Pénzügyi Intézménynek a 43/B. §-ban, a 43/H. §-ban és az 1. melléklet II–VII. Fejezetében meghatározott átvilágítási és adatszolgáltatási kötelezettsége teljesítésének ellenőrzése céljából jogosult a tényleges tulajdonosi információk központi nyilvántartásából adatot igényelni, valamint a tényleges tulajdonosra vonatkozó adatokhoz és dokumentumokhoz hozzáférni.
+3/A. § Az állami adó- és vámhatóság az e törvényben szabályozott közigazgatási együttműködés teljesítése és a Jelentő Magyar Pénzügyi Intézménynek a 43/B. §-ban, a 43/H. §-ban és az 1. melléklet II–VII. Fejezetében meghatározott átvilágítási és adatszolgáltatási kötelezettsége teljesítésének ellenőrzése céljából jogosult a tényleges tulajdonosi információk központi nyilvántartásából adatot igényelni, valamint a tényleges tulajdonosra vonatkozó adatokhoz és dokumentumokhoz hozzáférni.
 
 3/B. § (1) Az e törvény szerinti adatszolgáltatás és bármely formában történő információcsere során az állami adó- és vámhatóság vagy az adópolitikáért felelős miniszter által közölt, szerzett vagy továbbított információ adótitoknak minősül.
 
@@ -860,7 +860,7 @@ A b) pont szerinti esetben az információ felhasználása nem járhat a bírós
 
 21/T. § (1) Az adatszolgáltatást teljesítő csoporttag a Minimumadó tv. 44. §-a szerinti adatszolgáltatási kötelezettséget az e Fejezet, valamint az e törvény felhatalmazása alapján kiadott miniszteri rendelet rendelkezései szerint teljesíti.
 
-(2) Az adatszolgáltatást teljesítő csoporttag az (1) bekezdés szerinti kötelezettségét elektronikus úton, az állami adó- és vámhatóság által erre a célra rendszeresített elektronikus nyomtatványon teljesíti az állami adó- és vámhatóság részére.
+(2) Az adatszolgáltatást teljesítő csoporttag az (1) bekezdés szerinti kötelezettségét elektronikus úton, az állami adó- és vámhatóság által meghatározott módon teljesíti az állami adó- és vámhatóság részére.
 
 (3) Az állami adó- és vámhatóság a Minimumadó tv. 44. § (2) bekezdése szerint a végső anyavállalat, illetve az adatszolgáltatásra kijelölt csoporttag által teljesített, Kiegészítő adóval kapcsolatos adatszolgáltatás szerinti információkat, automatikus információcsere útján az alábbiak szerint közli:
 
@@ -1760,7 +1760,7 @@ a hiánypótlás kérésének, a panasz elbírálásának és a kölcsönös egy
 
 43. § (1) A nemzetközi adóegyezmények szerinti együttműködés során a magyar illetékes hatóság, valamint az illetékes hatóság feladatait jogszabályi vagy egyéb kijelölés alapján ellátó hatóság (a továbbiakban együtt: illetékes hatóság) által közölt, továbbított vagy szerzett információ adótitoknak minősül.
 
-(2) Az illetékes hatóság az együttműködési kötelezettség teljesítéséhez szükséges információ megszerzése érdekében saját hatáskörben vagy belföldi jogsegély (megkeresés) keretében megtesz minden olyan intézkedést, amelyet hasonló belföldi jogsegély (megkeresés) teljesítése érdekében végrehajtana.
+(2) Az illetékes hatóság az együttműködési kötelezettség teljesítéséhez szükséges eljárások lefolytatása érdekében saját hatáskörben vagy belföldi jogsegély (megkeresés) keretében megtesz minden olyan intézkedést, amelyet hasonló belföldi jogsegély (megkeresés) teljesítése érdekében végrehajtana.
 
 ### V/A. Fejezet — A FATCA MEGÁLLAPODÁSHOZ KAPCSOLÓDÓ EGYES RENDELKEZÉSEK
 
@@ -1804,7 +1804,7 @@ teljesíti a FATCA Megállapodás 3. cikk 4. pontjában foglaltak figyelembe vé
 
 (3) A (2) bekezdés alapján nincs helye mulasztási bírság kiszabásának, ha a bejelentésre, változásbejelentésre, adatszolgáltatásra kötelezett mulasztását, késedelmét, hibás, valótlan tartalmú vagy hiányos teljesítését annak igazolásával menti ki, hogy úgy járt el, ahogy az az adott helyzetben általában elvárható.
 
-43/F. § (1) Az állami adóhatóság a 43/D. § szerinti automatikus adatcsere teljesítéséről az adóévet követő év október 20-ig jelentést készít az adópolitikáért felelős miniszter részére.
+43/F. § (1) Az állami adóhatóság a 43/D. § szerinti automatikus adatcsere teljesítéséről az adóévet követő év december 31-ig jelentést készít az adópolitikáért felelős miniszter részére.
 
 (2) A jelentésben az állami adóhatóság az adóévre vonatkozó automatikus adatcsere statisztikai adatait, a 43/D. (4) bekezdése szerinti információ felhasználásának statisztikai adatait, valamint a FATCA Megállapodás szerinti együttműködésre vonatkozó jogszabályok és egyéb eszközök alkalmazásának értékelését és hatékonyságának növelésére tett javaslatait szerepelteti.
 
@@ -2745,7 +2745,7 @@ ab) portfóliókezelési szolgáltatásokat nyújt az ügyfél részére és elj
 
 b) a C/1. a) pontban említetteken kívüli Pénzügyi Intézmény esetében az abban fennálló Tőkerészesedés vagy azzal szembeni hitelviszonyt megtestesítő eszköz, ha az adott eszköztípus alkalmazásának célja az e törvény 43/H. §-ában meghatározott adatszolgáltatási kötelezettség kikerülése;
 
-c) a Pénzügyi Intézmény által magánszeméllyel kötött Visszavásárlási értékkel rendelkező Biztosítási Szerződés vagy Járadékbiztosítási Szerződés – a nem befektetéshez kötött, nem átruházható azonnali életjáradék-szerződések kivételével –, amely Kizárt Pénzügyi Számlára folyósított öregségi nyugdíj- vagy rokkantsági jogosultság készpénzre váltására szolgál.
+c) A Pénzügyi Intézmény által magánszeméllyel kötött Visszavásárlási értékkel rendelkező Biztosítási Szerződés vagy Járadékbiztosítási Szerződés, kivéve azt a magánszemély részére kibocsátott, nem befektetéshez kötött, nem átruházható azonnali életjáradék-szerződést, amely Kizárt Pénzügyi Számlára folyósított öregségi nyugdíj- vagy rokkantsági jogosultság pénzbeli értékre váltására szolgál.
 
 A Pénzügyi Számla fogalma nem terjed ki a Kizárt Pénzügyi Számlára.
 

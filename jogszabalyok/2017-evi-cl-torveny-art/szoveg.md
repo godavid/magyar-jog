@@ -8,7 +8,16 @@ az adózás rendjéről
 
 #### 1. § [A rendeltetésszerű (célhoz kötött) joggyakorlás követelménye (joggal való visszaélés tilalma)]
 
-Az adójogviszonyokban a jogokat rendeltetésszerűen kell gyakorolni. Az adótörvények, önkormányzati rendeletek alkalmazásában nem minősül rendeltetésszerű joggyakorlásnak az olyan szerződés vagy más jogügylet, amelynek célja az adótörvényben, önkormányzati rendeletben foglalt rendelkezések megkerülése.
+(1) Az adójogviszonyokban a jogokat rendeltetésszerűen kell gyakorolni. Az adótörvények, önkormányzati rendeletek alkalmazásában nem minősül rendeltetésszerű joggyakorlásnak az olyan szerződés, ügylet vagy más hasonló cselekmény (e § alkalmazásában a továbbiakban együtt: ügylet), amelynek célja az adózási tárgyú jogszabályokban foglalt rendelkezések megkerülése.
+
+(2) Az adózási tárgyú jogszabályokban foglalt rendelkezések megkerülésének minősül különösen, ha
+
+- a) az ügylet kizárólagosan vagy elsődlegesen a szabályozás céljával ellentétesen irányul adóelőny elérésére és az ügyletet az elért adóelőnyön kívül valós gazdasági, üzleti vagy egyéb okok nem indokolják,
+- b) az ügylet eredményeképpen az adókötelezettség összege anélkül csökken, hogy annak más, az adókötelezettség csökkenéséhez képest jelentős gazdasági vagy jogi eredménye lenne,
+- c) egymást követő ügyletek sorozatát úgy hozzák létre, hogy az egyes ügyleteknek önálló gazdasági vagy jogi indoka nincs, de azok együttesen adóelőnyt eredményeznek,
+- d) ügylet vagy az ügyletek ismétlődése vagy láncolata az adókötelezettség csökkentése érdekében belföldi vagy külföldi harmadik személy, szervezet vagy egyéb jogalany közbeiktatásával jön létre, feltéve, hogy a közbeiktatott fél részvétele gazdaságilag nem indokolható és az ügyletnek nincs egyéb valós gazdasági tartalma.
+
+(3) E § alkalmazásában adóelőnynek minősül különösen az adókötelezettség keletkezésének megakadályozása, az adókötelezettség elkerülése, az adó alapjának, az adó mértékének vagy az adó összegének a csökkentése, az adómentesség, az adókedvezmény, az adó-visszaigénylés vagy az adó-visszatérítés igénybevétele és a fizetési kötelezettség elhalasztása.
 
 #### 2. § [A szerződés tartalom szerinti minősítésének követelménye (valódisági klauzula)]
 
@@ -1944,7 +1953,7 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 - j) a helyi önkormányzatok törvényességi felügyeletéért felelős szervet, valamint a helyi és nemzetiségi önkormányzatot a Magyarország helyi önkormányzatairól szóló törvényben, valamint a nemzetiségek jogairól szóló törvényben meghatározott fennálló köztartozás, illetve annak az előírt határidőben történő meg nem fizetése mint méltatlansági eset, illetve a köztartozásmentes adózói adatbázisban való szereplés vizsgálatához szükséges körben, ideértve a köztartozásmentes adózói adatbázisból való törlés okát, amennyiben a törlésre köztartozás fennállása miatt került sor;
 - k)
 - l) a Gazdasági Versenyhivatalt, ha a tájékoztatás törvényben meghatározott feladata ellátásához szükséges;
-- m) a pénztárgép forgalmazót, valamint a mobilszolgáltatót, ha a tájékoztatás a pénztárgép és az állami adó- és vámhatóság szervere közötti kommunikáció fenntartásával, a pénztárgép által történő adatszolgáltatás küldésének biztosításával összefüggő, jogszabályban előírt kötelezettség teljesítéséhez szükséges;
+- m) a pénztárgép és az e-pénztárgép forgalmazót, valamint a mobilszolgáltatót, ha a tájékoztatás a pénztárgép és az e-pénztárgép és az állami adó- és vámhatóság szervere közötti kommunikáció fenntartásával, a pénztárgép és az e-pénztárgép által történő adatszolgáltatás küldésének biztosításával összefüggő, jogszabályban előírt kötelezettség teljesítéséhez szükséges;
 - n) a közbeszerzési hatóságot, ha a tájékoztatás a törvényben meghatározott feladata ellátásához szükséges.
 - o) a hulladékgazdálkodási hatóságot, ha a tájékoztatás törvényben meghatározott feladata ellátásához szükséges.
 - p) az NVVH-t, ha a tájékoztatás a törvényben meghatározott feladata ellátásához szükséges.
@@ -1993,7 +2002,7 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 
 #### 132. § [Az állami adó- és vámhatóság adatszolgáltatása az állami támogatásokról]
 
-(1) Az állami adó- és vámhatóság adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i 651/2014/EU bizottsági rendelet (a továbbiakban: 651/2014/EU bizottsági rendelet) hatálya alá tartozó, az Európai Unió működéséről szóló szerződés 107. cikk (1) bekezdése szerinti állami támogatás igénybevételéről a 651/2014/EU bizottsági rendelet 9. cikke szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként az ötszázezer eurónak megfelelő forintösszeget meghaladja.
+(1) Az állami adó- és vámhatóság adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i 651/2014/EU bizottsági rendelet (a továbbiakban: 651/2014/EU bizottsági rendelet) hatálya alá tartozó, az Európai Unió működéséről szóló szerződés 107. cikk (1) bekezdése szerinti állami támogatás igénybevételéről a 651/2014/EU bizottsági rendelet 9. cikke szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként az elsődleges mezőgazdasági termeléssel foglalkozó vagy a halászati és akvakultúra-ágazatban tevékenykedő kedvezményezettek esetében a tízezer eurónak, egyéb tevékenységet folytató kedvezményezettek esetében a százezer eurónak megfelelő forintösszeget meghaladja.
 
 (2) Az (1) bekezdés szerinti adatszolgáltatást havi gyakoriságú adóbevallás benyújtására kötelezett adózók esetén az adóévet követő év március tizenötödikéig, éves adóbevallás benyújtására kötelezett adózók esetén a bevallás benyújtásának határidejét követő szeptember tizenötödikéig kell teljesíteni az alábbi adatokról:
 
@@ -2004,12 +2013,14 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 
 (3) Az (1) bekezdés szerinti adatszolgáltatási kötelezettségének teljesítése során az állami adó- és vámhatóság a következő sávok szerint szolgáltat adatot az igénybevett kedvezmény támogatástartalmának összege alapján:
 
-- a) a félmillió eurónak megfelelő forintösszeget meghaladó, de az egymillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
-- b) az egymillió eurónak megfelelő forintösszeget meghaladó, de a kettőmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
-- c) a kettőmillió eurónak megfelelő forintösszeget meghaladó, de az ötmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
-- d) az ötmillió eurónak megfelelő forintösszeget meghaladó, de a tízmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
-- e) a tízmillió eurónak megfelelő forintösszeget meghaladó, de a harmincmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
-- f) a harmincmillió eurónak megfelelő forintösszeget meghaladó mértékű támogatástartalom.
+- a) a tízezer eurónak megfelelő forintösszeget meghaladó, de a százezer eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- b) a százezer eurónak megfelelő forintösszeget meghaladó, de a félmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- c) a félmillió eurónak megfelelő forintösszeget meghaladó, de az egymillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- d) az egymillió eurónak megfelelő forintösszeget meghaladó, de a kettőmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- e) a kettőmillió eurónak megfelelő forintösszeget meghaladó, de az ötmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- f) az ötmillió eurónak megfelelő forintösszeget meghaladó, de a tízmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- g) a tízmillió eurónak megfelelő forintösszeget meghaladó, de a harmincmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- h) a harmincmillió eurónak megfelelő forintösszeget meghaladó mértékű támogatástartalom.
 
 (4) Az állami adó- és vámhatóság adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére az Európai Unió Működéséről szóló szerződés 107. és 108. cikkének alkalmazásában a mezőgazdasági és az erdőalapú ágazatban, valamint a vidéki térségekben nyújtott támogatások bizonyos kategóriáinak a belső piaccal összeegyeztethetőnek nyilvánításáról szóló 2022. december 14-i (EU) 2022/2472 bizottsági rendelet [a továbbiakban: (EU) 2022/2472 bizottsági rendelet] hatálya alá tartozó, az Európai Unió működéséről szóló szerződés 107. cikk (1) bekezdése szerinti állami támogatás igénybevételéről az (EU) 2022/2472 bizottsági rendelet 9. cikke szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített elsődleges mezőgazdasági termeléssel foglalkozó kedvezményezettek esetében a kedvezmény összege jogcímenként a tízezer eurónak megfelelő forintösszeget, a mezőgazdasági termékek feldolgozásával vagy mezőgazdasági termékek forgalmazásával foglalkozó, az erdészeti ágazatban működő vagy az Európai Unió működéséről szóló Szerződés 42. cikkének hatályán kívül eső tevékenységet folytató kedvezményezettek esetében a százezer eurónak megfelelő forintösszeget meghaladja.
 
@@ -2047,7 +2058,27 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 - d) a hatszázezer eurónak megfelelő forintösszeget meghaladó, de a nyolcszázezer eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
 - e) a nyolcszázezer eurónak megfelelő forintösszeget meghaladó támogatástartalom.
 
-(10) Az állami adó- és vámhatóság – a (3) bekezdés szerinti sávok szerint – adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére az SA.46672. számú bizottsági határozat, valamint a Jöt. 112. § (1) bekezdés b) pontja és 113. § (1) bekezdése szerinti állami támogatás igénybevételéről az SA.46672. számú bizottsági határozat szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként az ötszázezer eurónak megfelelő forintösszeget meghaladja.
+(9a) Az állami adó- és vámhatóság adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére az Európai Unió működéséről szóló szerződés 93., 107. és 108. cikke alkalmazásában a vasúti, belvízi és multimodális szállítási ágazatban nyújtott támogatások bizonyos kategóriáinak a belső piaccal összeegyeztethetőnek nyilvánításáról szóló, 2026. március 16-i (EU) 2026/562 bizottsági rendelet [a továbbiakban: (EU) 2026/562 bizottsági rendelet)] hatálya alá tartozó, az Európai Unió működéséről szóló szerződés 107. cikk (1) bekezdése szerinti állami támogatás igénybevételéről az (EU) 2026/562 bizottsági rendelet 9. cikke szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként a százezer eurónak megfelelő forintösszeget meghaladja.
+
+(9b) A (9a) bekezdés szerinti adatszolgáltatást havi gyakoriságú adóbevallás benyújtására kötelezett adózók esetén az adóévet követő év március tizenötödikéig, éves adóbevallás benyújtására kötelezett adózók esetén a bevallás benyújtásának határidejét követő szeptember tizenötödikéig kell teljesíteni az alábbi adatokról:
+
+- a) az adózó neve, székhelye, adószáma,
+- b) az adózónak az (EU) 2026/562 bizottsági rendelet I. melléklete szerinti típusa, ha ez az adat rendelkezésre áll,
+- c) az adózó főtevékenysége a mindenkor hatályos TEÁOR-nómenklatúra szerint, egyéni vállalkozó esetén az ÖVTJ-kódok szerint,
+- d) az adóbevallás benyújtásának az esedékessége.
+
+(9c) A (9a) bekezdés szerinti adatszolgáltatási kötelezettségének teljesítése során az állami adó- és vámhatóság a következő sávok szerint szolgáltat adatot az igénybevett kedvezmény támogatástartalmának összege alapján:
+
+- a) a százezer eurónak megfelelő forintösszeget meghaladó, de az félmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- b) az félmillió eurónak megfelelő forintösszeget meghaladó, de az egymillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- c) az egymillió eurónak megfelelő forintösszeget meghaladó, de a kettőmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- d) a kettőmillió eurónak megfelelő forintösszeget meghaladó, de az ötmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- e) az ötmillió eurónak megfelelő forintösszeget meghaladó, de a tízmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- f) a tízmillió eurónak megfelelő forintösszeget meghaladó, de a húszmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- g) a húszmillió eurónak megfelelő forintösszeget meghaladó, de az ötvenmillió eurónak megfelelő forintösszeget meg nem haladó támogatástartalom;
+- h) az ötvenmillió eurónak megfelelő forintösszeget meghaladó mértékű támogatástartalom.
+
+(10) Az állami adó- és vámhatóság – a (3) bekezdés szerinti sávok szerint – adatot szolgáltat az állami támogatások európai uniós versenyszempontú vizsgálatáért felelős szervezet részére az SA.117068 számú bizottsági határozat, valamint a Jöt. 112. § (1) bekezdés b) pontja és 113. § (1) bekezdése szerinti állami támogatás igénybevételéről az SA.117068 számú bizottsági határozat szerinti közzététel céljából, feltéve, hogy az adózó által érvényesített kedvezmény összege jogcímenként az elsődleges mezőgazdasági termeléssel foglalkozó vagy a halászati és akvakultúra-ágazatban tevékenykedő kedvezményezettek esetében a tízezer eurónak, egyéb tevékenységet folytató kedvezményezettek esetében a százezer eurónak megfelelő forintösszeget meghaladja.
 
 (11) A (10) bekezdés szerinti adatszolgáltatást az adóévet követő év március tizenötödikéig kell teljesíteni az alábbi adatokról:
 
@@ -3157,12 +3188,12 @@ A természetes és nem természetes személy adózót egymillió forintig terjed
 
 (1) Az állami adó- és vámhatóság a globális minimum-adószintet biztosító kiegészítő adókról és ezzel összefüggésben egyes adótörvények módosításáról szóló törvény szerinti
 
-- a) bejelentési kötelezettség elmulasztása, késedelmes teljesítése esetén ötmillió forint,
-- b) bevallási kötelezettség elmulasztása, késedelmes, hiányos, hibás vagy valótlan adattartalmú teljesítése esetén tízmillió forint
+- a) bejelentési kötelezettség elmulasztása, késedelmes teljesítése esetén ötmillió forintig,
+- b) bevallási kötelezettség elmulasztása, késedelmes, hiányos, hibás vagy valótlan adattartalmú teljesítése esetén tízmillió forintig
 
-mulasztási bírságot szabhat ki.
+terjedő mulasztási bírságot szabhat ki.
 
-(2) Az állami adó- és vámhatóság a globális minimum-adószintet biztosító kiegészítő adókról és ezzel összefüggésben egyes adótörvények módosításáról szóló törvény, valamint az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együttműködés egyes szabályairól szóló 2013. évi XXXVII. törvény szerinti adatszolgáltatási kötelezettség elmulasztása, késedelmes, hiányos, hibás vagy valótlan adattartalmú teljesítése esetén tízmillió forint mulasztási bírságot szabhat ki.
+(2) Az állami adó- és vámhatóság a globális minimum-adószintet biztosító kiegészítő adókról és ezzel összefüggésben egyes adótörvények módosításáról szóló törvény, valamint az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együttműködés egyes szabályairól szóló 2013. évi XXXVII. törvény szerinti adatszolgáltatási kötelezettség elmulasztása, késedelmes, hiányos, hibás vagy valótlan adattartalmú teljesítése esetén tízmillió forintig terjedő mulasztási bírságot szabhat ki.
 
 #### 228. § [Számla-, nyugtakibocsátási kötelezettség, valamint iratmegőrzési kötelezettség szabályainak megsértése]
 
@@ -3197,11 +3228,7 @@ Az állami adó- és vámhatóság az adózót háromszázezer forint összegű 
 
 (3) Az (1) bekezdés ismételt jogsértésre vonatkozó rendelkezése, valamint a (2) bekezdés nem alkalmazható, ha a két egymást követő mulasztás között kettő évnél több telt el.
 
-#### 231. § [Az adóelőleg-kiegészítési szabályok megsértése]
-
-(1) Ha az adózó esedékességig az adóévi várható adó összegét – figyelemmel az adóév során megfizetett előleg összegére is – nem fizette meg legalább kilencven százalékos mértékben, a befizetett előleg és az adóévi adó kilencven százalékának különbözete után tíz százalékig terjedő mulasztási bírságot fizet.
-
-(2) A mulasztási bírság alapjának számítása során figyelmen kívül kell hagyni az adóelőleg-kiegészítés esedékességének napján és a mérlegfordulónapon alkalmazott árfolyam különbsége alapján számított nyereségjellegű árfolyam különbözetet, valamint az adóelőleg kiegészítés napja és a mérlegkészítés időpontja közötti időszakban ismertté vált, adott üzleti évre elszámolandó támogatásokat, ha azok adóalapot képeznek.
+#### 231. §
 
 #### 232. § [Az adólevonási, adóbeszedési kötelezettség megsértése]
 
@@ -3413,13 +3440,13 @@ Ha az állami adó- és vámhatóság az EKAER bejelentési kötelezettség elmu
 
 (1) Az adótanácsadói, adószakértői, vagy okleveles adószakértői tevékenység végzésére jogosult bejelentést tevőkről nyilvántartást kell vezetni. A nyilvántartás vezetésének célja annak hiteles dokumentálása, hogy az adótanácsadói, adószakértői vagy okleveles adószakértői tevékenység végzésére jogosult természetes személy a 248. § (1) bekezdése szerint bejelentést tett és rendelkezik a tevékenység végzéséhez jogszabályban előírt ismeretekkel és szakmai gyakorlattal. A nyilvántartásban szereplő természetes személyek nyilvános adatainak, az azokban bekövetkezett változásoknak a közzététele az ellenőrzés lehetőségének megteremtését és az időszerű tájékoztatást szolgálja.
 
-(2) Az adótanácsadók, adószakértők és okleveles adószakértők nyilvántartása a 255. § (1) bekezdés a), d), g) és h) pontjában foglalt adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
+(2) Az adótanácsadók, adószakértők és okleveles adószakértők nyilvántartása a 255. § (1) bekezdés a), g) és h) pontjában foglalt adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
 
-(3) A nyilvántartásba vételt végző szervezet a nyilvántartásba vétellel egyidejűleg hivatalból – az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott – hatósági igazolványt állít ki. A hatósági igazolvány kiállításához szükséges fényképet a nyilvántartásba vételt végző szervezet a nyilvántartásba vételi eljárásban a hatósági igazolvány elkészítésének időtartamáig kezeli.
+(3)
 
 (4) A nyilvántartásban szereplő adótanácsadók, adószakértők és okleveles adószakértők kötelesek a már megszerzett ismereteket naprakészen tartani, fejleszteni, a változásokból eredő követelményekkel összhangba hozni. Ennek érdekében kötelesek szakmai továbbképzésen részt venni.
 
-(5) A határon átnyúló szolgáltatásnyújtás esetén a (3) és (4) bekezdést, valamint a 251. § (1) bekezdés d) pontját nem kell alkalmazni.
+(5) A határon átnyúló szolgáltatásnyújtás esetén a (4) bekezdést, valamint a 251. § (1) bekezdés d) pontját nem kell alkalmazni.
 
 #### 250. § [Tevékenység végzése határon átnyúló szolgáltatás keretében]
 
@@ -3524,7 +3551,7 @@ Ha az állami adó- és vámhatóság az EKAER bejelentési kötelezettség elmu
 
 #### 253. § [Igazgatási szolgáltatási díj]
 
-A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel, a hatósági igazolvány pótlásával, cseréjével, és a nyilvántartásban szereplő adatok módosításával, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési kérelmének elbírálásáért jogszabályban meghatározott mértékű igazgatási szolgáltatási díjat kell fizetni.
+A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel és a nyilvántartásban szereplő adatok módosításával, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési kérelmének elbírálásáért jogszabályban meghatározott mértékű igazgatási szolgáltatási díjat kell fizetni.
 
 #### 254. § [Tevékenység folytatása során lefolytatandó ellenőrzés]
 
@@ -3539,7 +3566,7 @@ A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel,
 - a) nyilvántartási szám,
 - b) természetes személyazonosító adatok,
 - c) lakcím, levelezési cím,
-- d) hatósági igazolvány száma, a kiadás időpontja,
+- d) nyilvántartásba vételének időpontja,
 - e) a szakképesítés, hatósági képesítés megnevezése, a szakképesítést, hatósági képesítést igazoló bizonyítvány vagy tanúsítvány száma, a kiállító intézmény neve, a kiállítás kelte,
 - f) adószakértők esetében az egyetemi vagy főiskolai végzettség megnevezése, az egyetemi vagy főiskolai végzettséget igazoló oklevél száma, a kiállító intézmény neve, a kiállítás kelte,
 - g) adószakértők esetében a tevékenység végzéséhez szükséges – az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott – a szakképesítés, hatósági képesítés megszerzését követően, a 248. § szerinti bejelentést megelőzően adótanácsadás vagy pénzügyi tanácsadás területén megszerzett szakmai gyakorlat megszerzésének helye, időtartama, valamint annak a munkakörnek vagy tevékenységnek a megnevezése, amelyben a szakmai gyakorlatot jellemzően megszerezték,
@@ -3554,9 +3581,11 @@ A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel,
 
 (3) A határon átnyúló adótanácsadói, adószakértői és okleveles adószakértői tevékenységet folytató személyek esetében a nyilvántartás – a Szolg. törvényben meghatározott adatokon túl – az (1) bekezdés a) és c) pontjában, valamint a (2) bekezdés a) és b) pontjában foglaltakat tartalmazza.
 
-(4) A nyilvántartásba vett adótanácsadó, adószakértő vagy okleveles adószakértő neve, születési neve, anyja születési neve, nyilvántartási száma, adótanácsadói, adószakértői vagy okleveles adószakértői hatósági igazolványának száma, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános, azokról bárki tájékoztatást kaphat.
+(4) A nyilvántartásba vett adótanácsadó, adószakértő vagy okleveles adószakértő természetes személyazonosító adatai, nyilvántartási száma, nyilvántartásba vételének időpontja, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános, azokról bárki tájékoztatást kaphat.
 
 (5) A nyilvántartásba vételt végző szervezet a nyilvántartásba vett személyek nyilvános adatait az egységes Kormányzati Portálon a nyilvántartásba vételt követően nyilvánosságra hozza.
+
+(5a) Az adótanácsadói, adószakértői és okleveles adószakértői tevékenység végzésére való jogosultságot az (5) bekezdés alapján közzétett közhiteles nyilvántartás igazolja.
 
 (6) A nyilvántartásból törölt természetes személyek adatait a nyilvántartásba vételt végző szervezet a törlést követő tíz évig őrzi meg.
 
@@ -3765,7 +3794,7 @@ részére az állami adóhatóság által teljesített adatátadással érintett
 
 (3)
 
-(4) Felhatalmazást kap az adópolitikáért felelős miniszter, hogy a 268. § (1) bekezdés 17. pontja szerinti bejelentési és nyilvántartásba vételi eljárásért, a nyilvántartásban szereplő adatok módosításával, a hatósági igazolvány pótlásával, cseréjével összefüggő eljárásért, a nyilvántartásból való törlésért, valamint a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési eljárásáért, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért fizetendő igazgatási szolgáltatási díj mértékét és a díj megfizetésének részletes szabályait rendeletben állapítsa meg.
+(4) Felhatalmazást kap az adópolitikáért felelős miniszter, hogy a 268. § (1) bekezdés 17. pontja szerinti bejelentési és nyilvántartásba vételi eljárásért, a nyilvántartásban szereplő adatok módosításával összefüggő eljárásért, a nyilvántartásból való törlésért, valamint a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési eljárásáért, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért fizetendő igazgatási szolgáltatási díj mértékét és a díj megfizetésének részletes szabályait rendeletben állapítsa meg.
 
 (5) Felhatalmazást kap az adópolitikáért felelős miniszter arra, hogy a pénztárgép éves felülvizsgálatának részletes szabályait rendeletben állapítsa meg.
 
@@ -4077,6 +4106,12 @@ E törvénynek az egyes adókötelezettségekről és egyes adótörvények mód
 #### 274/X. § [Átmeneti rendelkezés a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről szóló 2026. évi LXXIV. törvényhez]
 
 E törvénynek a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről szóló 2026. évi LXXIV. törvénnyel (a továbbiakban: Módtv.15.) megállapított 83. § (3) bekezdése alapján a földmérési és térinformatikai államigazgatási szerv a számítógépes ingatlan-nyilvántartási rendszer Módtv.15. hatálybalépése napján érvényes és törölt adatairól elektronikus úton első alkalommal a Módtv.15. hatálybalépését követő tizenöt napon belül szolgáltat adatot.
+
+#### 274/Y. § [Átmeneti rendelkezés az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvényhez]
+
+(1) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel (a továbbiakban: Módtv.15.) hatályon kívül helyezett 249. § (3) bekezdése hatályon kívül helyezését megelőzően kiadott adótanácsadói, adószakértői és okleveles adószakértői hatósági igazolványok a törvény erejénél fogva érvénytelenné válnak.
+
+(2) E törvénynek a Módtv.15.-tel hatályon kívül helyezett 249. § (3) bekezdését a hatályon kívül helyezésekor folyamatban lévő eljárásokban sem kell alkalmazni.
 
 #### 275. § [Az Európai Unió jogának való megfelelés]
 

@@ -16,13 +16,15 @@ Az Országgyűlés a motorizációval járó közterhek arányosabb elosztása, 
 
 ### A belföldi gépjárművek adója
 
-1/A. § (1)–(2)
+1/A. § (1)
+
+(2)
 
 (3)
 
 ### Az adó alanya, az adófizetésre kötelezett
 
-2. § (1) Az adó alanya – a (2)–(4), illetve az (6) bekezdésben foglalt kivétellel – az a személy, aki/amely a közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény alapján vezetett járműnyilvántartásban (a továbbiakban: hatósági nyilvántartás) az év első napján üzemben tartóként, ennek hiányában tulajdonosként (a továbbiakban együtt e § alkalmazásában: tulajdonos) szerepel. Amennyiben a hatósági nyilvántartás szerint egy gépjárműnek több tulajdonosa vagy több üzemben tartója van, akkor közülük az adó alanya az, akinek/amelynek a nevére a forgalmi engedélyt kiállították.
+2. § (1) Az adó alanya – a (2)–(4), illetve a (6) bekezdésben foglalt kivétellel – az a személy, aki/amely a közúti közlekedési nyilvántartásról szóló 1999. évi LXXXIV. törvény alapján vezetett járműnyilvántartásban (a továbbiakban: hatósági nyilvántartás) az év első napján üzemben tartóként, ennek hiányában tulajdonosként (a továbbiakban együtt e § alkalmazásában: tulajdonos) szerepel. Amennyiben a hatósági nyilvántartás szerint egy gépjárműnek több tulajdonosa vagy több üzemben tartója van, akkor közülük az adó alanya az, akinek/amelynek a nevére a forgalmi engedélyt kiállították.
 
 (2) Év közben újonnan vagy újra forgalomba helyezett gépjármű utáni adó alanya az, aki/amely a forgalomba helyezés hónapjának utolsó napján a hatósági nyilvántartásban tulajdonosként szerepel.
 
@@ -64,12 +66,9 @@ Az Országgyűlés a motorizációval járó közterhek arányosabb elosztása, 
 - f) a súlyos mozgáskorlátozott vagy egyéb fogyatékossággal élő adóalany, valamint a súlyos mozgáskorlátozott vagy egyéb fogyatékossággal élő személyt rendszeresen szállító, vele közös háztartásban élő közeli hozzátartozó adóalany (a továbbiakban együtt: mentességre jogosult adóalany) egy darab – 100 kW teljesítményt meg nem haladó, nem a külön jogszabály szerinti személytaxi-szolgáltatásra és személygépkocsis személyszállító szolgáltatásra használt – személygépkocsija után legfeljebb 13 000 forint/adóév erejéig. Ha a mentességre jogosult adóalany adóalanyisága és adókötelezettsége az adóévben több személygépkocsi után is fenn áll, akkor a mentesség kizárólag egy, a legkisebb teljesítményű személygépkocsi után jár,
 - g) a környezetkímélő gépkocsi,
 - h) az egyesület, az alapítvány, a köztestület az a) vagy b) pont szerinti szervezet tulajdonában álló gépjármű után, feltéve, ha a tárgyévet megelőző évben társasági adófizetési kötelezettsége nem keletkezett,
-
-i)
-
-j) az a gépjármű, amelynek adómentességét nemzetközi egyezmény vagy viszonosság biztosítja. A viszonosság tekintetében az adópolitikáért felelős miniszter állásfoglalása az irányadó.
-
-k) az Észak-atlanti Szerződés Szervezete, az Észak-atlanti Szerződés alapján felállított nemzetközi katonai parancsnokságok, továbbá az Észak-atlanti Szerződés tagállamainak és a Békepartnerség más részt vevő államainak Magyarországon tartózkodó fegyveres erői, és e fegyveres erők és parancsnokságok személyi állományába tartozó vagy alkalmazásában álló nem magyar állampolgárságú, katonai szolgálatban lévő és polgári állományú személyek tulajdonában lévő gépjármű.
+- i)
+- j) az a gépjármű, amelynek adómentességét nemzetközi egyezmény vagy viszonosság biztosítja. A viszonosság tekintetében az adópolitikáért felelős miniszter állásfoglalása az irányadó.
+- k) az Észak-atlanti Szerződés Szervezete, az Észak-atlanti Szerződés alapján felállított nemzetközi katonai parancsnokságok, továbbá az Észak-atlanti Szerződés tagállamainak és a Békepartnerség más részt vevő államainak Magyarországon tartózkodó fegyveres erői, és e fegyveres erők és parancsnokságok személyi állományába tartozó vagy alkalmazásában álló nem magyar állampolgárságú, katonai szolgálatban lévő és polgári állományú személyek tulajdonában lévő gépjármű.
 
 ### Az adó alapja
 
@@ -144,13 +143,17 @@ k) az Észak-atlanti Szerződés Szervezete, az Észak-atlanti Szerződés alapj
 
 12. § (1) A gépjármű adókötelezettsége megszűnik azon a napon, amikor Magyarország területét elhagyja.
 
-(2)–(3)
+(2)
+
+(3)
 
 (4) Szünetel az adókötelezettsége a forgalom számára használhatatlanná vált gépjárműnek a használhatatlansága időtartama alatt. A használhatatlanságot hatósági bizonyítvánnyal, vagy a javító üzem által kiállított okirattal kell bizonyítani.
 
 ### Adómentesség
 
-13. § (1)–(2)
+13. § (1)
+
+(2)
 
 (3) Mentes az adó alól a kombinált árufuvarozásra nemzetközi viszonylatban alkalmazott, külföldön nyilvántartott tehergépjármű, amely az árut Magyarország területén
 
@@ -318,7 +321,11 @@ az eljáró hatóság
 
 ### Átmeneti és vegyes rendelkezések
 
-19. § (1)–(3)
+19. § (1)
+
+(2)
+
+(3)
 
 (4)
 
@@ -352,6 +359,8 @@ az eljáró hatóság
 19/E. § (1) E törvénynek az egyes adókötelezettségekről és egyes adótörvények módosításáról szóló 2025. évi LIV. törvénnyel megállapított 17/D. § i) és j) pontja első alkalommal 2025. július hónapra alkalmazható.
 
 (2) E törvénynek az egyes adókötelezettségekről és egyes adótörvények módosításáról szóló 2025. évi LIV. törvénnyel módosított 5. § c) pontját a 2025. évet követő év adókötelezettségére lehet alkalmazni.
+
+19/F. § A cégautóadó havi mértékének megállapításánál a 17/E. § (2) bekezdését 2027. évre nem kell alkalmazni.
 
 ### Hatálybaléptető rendelkezések
 

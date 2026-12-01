@@ -96,7 +96,7 @@ Az adóbevételek biztosítása érdekében, az állampolgárok közterhekhez va
 
 azzal, hogy a létérdekek központja az az állam, amelyhez a magánszemélyt a legszorosabb személyes, családi és gazdasági kapcsolatok fűzik, továbbá az állandó lakóhely az olyan lakóhely, ahol a magánszemély tartós ottlakásra rendezkedett be és ténylegesen ott lakik. Nem változik az állandó lakóhely, ha a magánszemély ideiglenes jelleggel huzamosabb ideig külföldön tartózkodik.
 
-- 3. Külföldi illetőségű magánszemély: a belföldi illetőségű magánszemélynek nem minősülő természetes személy, valamint – a 2. pont c) alpontjában foglaltaktól eltérően – a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló 2023. évi XC. törvény 83. § (1) bekezdés e) pontja hatálya alá tartozó huzamos tartózkodási jogosultsággal rendelkező személy, feltéve, hogy bármely 12 hónapos időszakban – a ki- és beutazás napját is egész napnak tekintve – kevesebb mint 183 napot tartózkodik Magyarország területén.
+- 3. Külföldi illetőségű magánszemély: a belföldi illetőségű magánszemélynek nem minősülő természetes személy, valamint – a 2. pont c) alpontjában foglaltaktól eltérően – a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló 2023. évi XC. törvény 85. §-a hatálya alá tartozó huzamos tartózkodási jogosultsággal rendelkező személy, feltéve, hogy bármely 12 hónapos időszakban – a ki- és beutazás napját is egész napnak tekintve – kevesebb mint 183 napot tartózkodik Magyarország területén.
 - 4. Jövedelemszerzés helye:
   - a) önálló tevékenységből származó jövedelem esetében a magánszemély illetősége szerinti állam, ha azonban a magánszemély az önálló tevékenységet telephelye (állandó bázisa) útján folytatja, akkor a telephely (az állandó bázis) fekvése szerinti állam;
   - b) hajó, légi jármű vagy közúti szállító jármű nemzetközi forgalomban történő üzemeltetéséből származó jövedelem esetén – az a) alpontban foglaltaktól függetlenül – az üzemben tartó székhelye szerinti vagy a hajó, a jármű nyilvántartását (a lajstromot) vezető állam;
@@ -2163,7 +2163,7 @@ veszi figyelembe.
 
 (4) Nem alkalmazható az (1) bekezdés a) pont ae) és ag) alpontja, ha a kedvezményezett magánszemély e jogállását valamely tevékenység, dolog átruházása vagy szolgáltatás nyújtása ellenértékeként, vagy azzal összefüggésben szerezte.
 
-(5) Nem kell jövedelemként figyelembe venni az (1) bekezdés a) pont ae) és ag) alpontja szerinti osztalékból azt a részt, amelynek forrása a 67/B. § (14) bekezdése szerinti tartós befektetési szerződésből származó hozam. A jövedelemként figyelembe nem veendő osztalék forrásáról a vagyonkezelő és az alapítvány nyilvántartást vezet.
+(5) Nem kell jövedelemként figyelembe venni az (1) bekezdés a) pont ae) és af) alpontja szerinti osztalékból azt a részt, amelynek forrása a 67/B. § (14) bekezdése szerinti tartós befektetési szerződésből származó hozam. A jövedelemként figyelembe nem veendő osztalék forrásáról a vagyonkezelő és az alapítvány nyilvántartást vezet.
 
 ### Árfolyamnyereségből származó jövedelem
 

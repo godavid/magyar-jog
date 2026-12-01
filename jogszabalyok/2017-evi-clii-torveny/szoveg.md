@@ -3034,22 +3034,22 @@ fogadja el.
 - a) természetes személyazonosító adatok,
 - b) lakcím, levelezési cím,
 - c) telefonszám, elektronikus elérhetőség,
-- d) hatósági igazolvány száma, a kiadás időpontja,
+- d) nyilvántartási szám, a nyilvántartásba vétel időpontja,
 - e) a szakképesítést igazoló oklevél száma, a kiállító intézmény neve, a kiállítás kelte,
 - f) egyéb szakképesítések megnevezése, az ezen képesítéseket igazoló oklevél, bizonyítvány száma, a kiállító intézmény neve, a kiállítás kelte,
 - g) az államilag elismert idegennyelv-tudást igazoló nyelvvizsga típusa, valamint fokozata.
 
-(6) A nyilvántartásba vett vámtanácsadó neve, levelezési címe, igazolványának száma, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános. A tárgyévben nyilvántartásba vettek nyilvános adatait, illetve a nyilvántartásban szereplő nyilvános adatokban bekövetkezett változásokat a Kormányzati Portálon a nyilvántartást végző szervezet évente – a tárgyévet követő év március 31-ig – közzéteszi, továbbá a Kormányzati Portálon valamennyi nyilvántartásba vett személy nyilvános adatait nyilvánosságra hozza.
+(6) A nyilvántartásba vett vámtanácsadó természetes személyazonosító adatai, nyilvántartási száma, nyilvántartásba vételének időpontja, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános. A tárgyévben nyilvántartásba vettek nyilvános adatait, illetve a nyilvántartásban szereplő nyilvános adatokban bekövetkezett változásokat a Kormányzati Portálon a nyilvántartást végző szervezet évente – a tárgyévet követő év március 31-ig – közzéteszi, továbbá a Kormányzati Portálon valamennyi nyilvántartásba vett személy nyilvános adatait nyilvánosságra hozza.
 
-(7) A vámtanácsadói nyilvántartásba vételt végző szervezet a nyilvántartásba vételt követő 30 napon belül hivatalból igazolványt állít ki. A nyilvántartásba vétel feltételeiben való változást a vámtanácsadó köteles haladéktalanul írásban bejelenteni a nyilvántartásba vételt végző szervezet részére.
+(7) A nyilvántartásba vétel feltételeiben való változást a vámtanácsadó köteles haladéktalanul írásban bejelenteni a nyilvántartásba vételt végző szervezet részére.
 
 (8) A vámtanácsadói nyilvántartásba vett természetes személy szakmai továbbképzésen köteles részt venni, az ennek teljesítéséről szóló igazolást a továbbképzési időszak végét követő 30 napon belül be kell nyújtani a nyilvántartásba vételt végző szervezetnél.
 
-(9) A bejelentőnek az (5) bekezdés a)–c) pontja szerinti adataiban bekövetkezett változást az adatváltozást követő 30 napon belül köteles bejelenteni a nyilvántartásba vételt végző szervezetnek, mellékelve az adatváltozást igazoló dokumentumot, továbbá ha az adatváltozás érinti az igazolványon feltüntetett adatokat, magát az igazolványt is. A beküldött igazolványt a nyilvántartásba vételt végző szervezet az adatváltozás átvezetését követően haladéktalanul megsemmisíti. Ha a nyilvántartásba vételt végző szervezet az adatváltozás-bejelentés 30 napon túli elmulasztásának tényéről tudomást szerez, a nyilvántartásba vett személyt felszólítja az adatváltozás bejelentésének pótlására, amelyre a nyilvántartásba vett személynek a felszólítás kézhezvételétől számított 8 nap áll rendelkezésére.
+(9) A bejelentőnek az (5) bekezdés a)–c) pontja szerinti adataiban bekövetkezett változást az adatváltozást követő 30 napon belül köteles bejelenteni a nyilvántartásba vételt végző szervezetnek, mellékelve az adatváltozást igazoló dokumentumot. Ha a nyilvántartásba vételt végző szervezet az adatváltozás-bejelentés 30 napon túli elmulasztásának tényéről tudomást szerez, a nyilvántartásba vett személyt felszólítja az adatváltozás bejelentésének pótlására, amelyre a nyilvántartásba vett személynek a felszólítás kézhezvételétől számított 8 nap áll rendelkezésére.
 
-(10) Ha az igazolvány elveszett, megsemmisült, a nyilvántartásba vett személy birtokából bűncselekmény vagy szabálysértés során kikerült, a nyilvántartásba vett személy köteles ennek tényét 8 napon belül bejelenteni. Ebben az esetben a korábban kibocsátott igazolvány a bejelentéssel érvénytelenné válik, és a nyilvántartásba vételt végző szervezet ennek tényét a Kormányzati Portálon közzéteszi.
+(10)
 
-(11) A (9) és (10) bekezdés szerinti bejelentő személy a bejelentéssel egyidejűleg benyújthatja az igazolvány pótlása iránti kérelmét.
+(11)
 
 #### 209. § [A vámtanácsadói tevékenység megtiltása és a nyilvántartásból való törlés]
 
@@ -3059,9 +3059,9 @@ fogadja el.
 - b) akinél a nyilvántartásba vétel feltételei már nem állnak fenn, és a bejelentő a feltételeknek való megfelelésben beálló változásról a 208. § (7) bekezdése szerint haladéktalanul megtett bejelentésére a nyilvántartást vezető szervezet által megállapított határidőre a feltétel teljesítését nem pótolja,
 - c) aki a vámjogszabályban és adószabályokban előírt kötelezettségeit a 82. § (2) vagy (3) bekezdése szerint ismételten vagy súlyosan megszegi,
 - d) aki a 208. § (8) bekezdése szerinti továbbképzési és bejelentési kötelezettségének a megadott határidőig nem tesz eleget,
-- e) aki az adatváltozást a 208. § (9) bekezdése szerinti hiánypótlási felhívásban előírt határidőn belül nem jelentette be, illetve a 208. § (10) bekezdése szerinti bejelentést nem teszi meg,
+- e) aki az adatváltozást a 208. § (9) bekezdése szerinti hiánypótlási felhívásban előírt határidőn belül nem jelentette be,
 - f) akit bíróság bűncselekmény elkövetése miatt jogerősen elítélt és a büntetett előélethez fűződő hátrányok alól nem mentesült,
-- g) aki az igazolvány szerinti tevékenység folytatását kizáró foglalkozástól eltiltás hatálya alatt áll,
+- g) aki a nyilvántartás szerinti tevékenység folytatását kizáró foglalkozástól eltiltás hatálya alatt áll,
 - h) akit jogerős bírói ítélet cselekvőképességet érintő gondnokság alá helyezett.
 
 (2) A vámtanácsadói nyilvántartásból törölni kell azt a természetes személyt,
@@ -3070,7 +3070,7 @@ fogadja el.
 - b) aki kérelmezi a nyilvántartásból való törlését, vagy
 - c) aki elhunyt.
 
-(3) A nyilvántartásból való törlés esetén a nyilvántartásba vett személy vagy a képviseletében eljárni jogosult személy, illetve az örökös a 208. § (7) bekezdése szerint kiadott vámtanácsadói igazolványt a visszavonási kérelem benyújtásakor, illetve a 208. § (9) és (10) bekezdése szerinti bejelentéskor, továbbá az (1) bekezdés f)–h) pontja szerinti törlésre okot adó körülmény felmerülésének bejelentésekor köteles a nyilvántartásba vételt végző szervezetnek megküldeni.
+(3)
 
 (4) A nyilvántartásból való törlés esetén a vámtanácsadó vámjogi képviseletre vonatkozó új megbízást nem fogadhat el, a folyamatban levő vámkezeléseit és ezekkel összefüggő ügyeit pedig a szükséges időn, de legfeljebb 30 napon belül köteles véglegesen rendezni.
 
@@ -3078,18 +3078,14 @@ fogadja el.
 
 - a) (1) bekezdés a)–e) pontja alapján került sor, a visszavonást követően,
 - b) (1) bekezdés f) pontja alapján került sor, a büntetett előélethez fűződő hátrányok alóli mentesülését követően,
-- c) (1) bekezdés g) pontja alapján került sor, az adott igazolvány szerinti tevékenység folytatását kizáró eltiltás hatályát követően,
+- c) (1) bekezdés g) pontja alapján került sor, a nyilvántartás szerinti tevékenység folytatását kizáró eltiltás hatályát követően,
 - d) (1) bekezdés h) pontja alapján került sor, a gondnokság alá helyezés megszüntetését követően
 
 a tevékenység végzésére irányuló szándékát ismételten bejelentheti, egyidejűleg kérelmezheti a nyilvántartásba történő ismételt felvételét, feltéve, hogy teljesítette a visszavonást megelőző továbbképzési időszakra vonatkozó 208. § (8) bekezdése szerinti továbbképzési kötelezettségét.
 
-(6) A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel, a hatósági igazolvány pótlásával, cseréjével, és a nyilvántartásban szereplő adatok módosításával, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési kérelmének elbírálásáért, a vámszakmai kiadványok kreditpont-minősítési kérelmének elbírálásáért, jogszabályban meghatározott mértékű igazgatási szolgáltatási díjat kell fizetni.
+(6) A bejelentéssel és a nyilvántartásba vétellel, az abból való törléssel és a nyilvántartásban szereplő adatok módosításával, továbbá a tevékenységek határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképzési programok szervezésére és lebonyolítására jelentkező szervezetek kreditpont-minősítési kérelmének elbírálásáért, a vámszakmai kiadványok kreditpont-minősítési kérelmének elbírálásáért, jogszabályban meghatározott mértékű igazgatási szolgáltatási díjat kell fizetni.
 
-#### 210. § [A vámtanácsadói igazolvány joghatásai]
-
-(1) A vámtanácsadói igazolványt a bejegyzett adatok és jogok igazolására a vámigazgatási eljárásban a vámhatóság köteles elfogadni. Ha a vámhatóság az eljárás során az igazolvány érvénytelenségével kapcsolatban vagy nyilvántartásból való törlésre okot adó bizonyítékot tár fel, úgy a nyilvántartásba vételt végző szervezetet megkeresi.
-
-(2) A vámtanácsadói nyilvántartás közhitelessége alapján az ellenkező bizonyításáig vélelmezni kell annak jóhiszeműségét, aki e nyilvántartásban szereplő adatokban bízva szerez jogot. Az ellenkező bizonyításáig az e nyilvántartásba bejegyzett adatról vélelmezni kell, hogy az fennáll, az e nyilvántartásból törölt adatról vélelmezni kell, hogy nem áll fenn. Senki sem hivatkozhat arra, hogy az e nyilvántartásba bejegyzett adatot nem ismeri, kivéve, ha az e nyilvántartásba bejegyzett adat személyes adatnak vagy törvény által védett titoknak minősül, és megismerhetőségének törvényi feltételei nem állnak fenn.
+#### 210. §
 
 ### XXXIV. Fejezet
 
@@ -3108,9 +3104,9 @@ a tevékenység végzésére irányuló szándékát ismételten bejelentheti, e
 
 (4) Jogi személy vagy jogi személyiséggel nem rendelkező egyéb szervezet vámügynöki tevékenységet akkor végezhet, ha legalább egy tagja, alkalmazottja vagy állandó képviselője a vámügynökök nyilvántartásában szerepel, továbbá ha a határátkelőhelyen végzett vámügynöki tevékenységével a határforgalom lebonyolítását nem zavarja.
 
-(5) A nyilvántartásba vételt végző szervezet a nyilvántartásba vételt követő 30 napon belül hivatalból igazolványt állít ki.
+(5)
 
-(6) A vámügynök nyilvántartására, a nyilvántartásba vételére, továbbképzési és bejelentési kötelezettségére, a vámügynöki nyilvántartás tartalmára és a vámügynöki nyilvántartásból való törlésre a 207. § (5)–(8) bekezdését és a 208–210. §-t alkalmazni kell.
+(6) A vámügynök nyilvántartására, a nyilvántartásba vételére, továbbképzési és bejelentési kötelezettségére, a vámügynöki nyilvántartás tartalmára és a vámügynöki nyilvántartásból való törlésre a 207. § (5)–(8) bekezdését és a 208–209. §-t alkalmazni kell.
 
 ## ÖTÖDIK RÉSZ — ZÁRÓ RENDELKEZÉSEK
 
@@ -3153,7 +3149,7 @@ rendeletben állapítsa meg.
 - 17. az export-visszatérítésre vonatkozó részletes szabályokat,
 - 18. az átmeneti megőrzési létesítmény üzemeltetője által küldendő garanciajelentésben szereplő adatok körét,
 - 19. a vámmentes vámeljárás végrehajtásának részletes szabályait,
-- 20. a vámtanácsadói, illetve vámügynöki nyilvántartásba való felvételért, a vámtanácsadói, illetve vámügynöki igazolvány pótlásáért, a nyilvántartásban szereplő adatok módosításáért és a kérelemre történő nyilvántartásból való törlésért, valamint a kreditpont-minősítési eljárásért fizetendő igazgatási szolgáltatási díj mértékét,
+- 20. a vámtanácsadói, illetve vámügynöki nyilvántartásba való felvételért, a nyilvántartásban szereplő adatok módosításáért és a kérelemre történő nyilvántartásból való törlésért, valamint a kreditpont-minősítési eljárásért fizetendő igazgatási szolgáltatási díj mértékét,
 - 21. az árunyilatkozatokra, az értesítésekre és az áruk uniós vámjogi státusának igazolására vonatkozó közös adatszolgáltatási követelmények szerint, a tagállami döntés alapján kötelező adatelemeket
 
 rendeletben állapítsa meg.
@@ -3229,6 +3225,10 @@ rendeletben állapítsa meg.
 (17) E törvények a légitársaságok hozzájárulásáról és egyes adótörvények módosításáról szóló 2023. évi LIX. törvénnyel megállapított 85. § (3) bekezdését a légitársaságok hozzájárulásáról és egyes adótörvények módosításáról szóló 2023. évi LIX. törvény hatálybalépésekor folyamatban lévő ügyekben is alkalmazni kell.
 
 (18) A Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében szükséges adóintézkedésekről, valamint egyéb törvények módosításáról szóló 2026. évi XXXV. törvény 35. § b) pontjának hatálybalépésének napját megelőzően elfogadott vám-árunyilatkozatokkal kapcsolatban indult vámigazgatási eljárásokban a Vtv. 2026. július 31-én hatályos 162. § (5) és (5a) bekezdését kell alkalmazni.
+
+(19) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 208. § (7) bekezdése hatálybalépését megelőzően kiadott vámtanácsadói és vámügynöki hatósági igazolványok a törvény erejénél fogva érvénytelenné válnak. A vámtanácsadói és vámügynöki tevékenység végzésére való jogosultságot a 208. § (6) bekezdése alapján az egységes Kormányzati Portálon közzétett közhiteles nyilvántartás igazolja.
+
+(20) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 208. § (7) bekezdését a módosítás hatálybalépésekor folyamatban lévő eljárásokban is alkalmazni kell.
 
 ### XXXVIII. Fejezet
 

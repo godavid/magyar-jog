@@ -1131,7 +1131,7 @@ korlátozza.
 (6) Az elismert belföldi kiegészítő adóval kapcsolatos adóbevallásnak a multinacionális vállalatcsoport vagy a nagyméretű belföldi vállalatcsoport tekintetében a következő adatokat kell tartalmaznia:
 
 - a) a csoporttagok azonosító adatai, ideértve a csoporttagok adószámát, közösségi adószámát, amennyiben rendelkeznek ilyennel, az államot, amelyben illetőséggel bírnak és az e törvény szerinti minősítésüket,
-- b) a multinacionális vállalatcsoport vagy a nagyméretű belföldi vállalatcsoport általános vállalati struktúrájára vonatkozó információk,
+- b)
 - c) az e törvénnyel összhangban tett választások listája, és
 - d) a bevalláshoz szükséges egyéb adatok.
 

@@ -581,7 +581,7 @@ A kormány adópolitikája 2010 óta következetes és változatlan: középpont
 
 (11) A 4. § (2) bekezdés, 200. § (1) bekezdés 2026. január 1-jén lép hatályba.
 
-(12) A 53. §, 57. § 1. és 8. pontja 2027. január 1-jén lép hatályba.
+(12)
 
 (13) A 64. § (1) bekezdése és a 72. § c) pontja az Európai Bizottság jóváhagyó határozata meghozatalának napját követő 15. napon lép hatályba.
 

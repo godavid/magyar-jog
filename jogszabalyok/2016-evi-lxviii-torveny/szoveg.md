@@ -1763,6 +1763,8 @@ kezeli.
 
 (3) A 113. § (5) bekezdés szerinti adó-visszaigénylés a csoportmentességi rendelet 44. cikke alapján a 2003/96/EK tanácsi irányelv szerinti környezetvédelmi adókedvezmény formájában nyújtható támogatás.
 
+(3a) A 114. § szerinti adó-visszaigénylés a csoportmentességi rendelet 44. cikke alapján a 2003/96/EK tanácsi irányelv szerinti környezetvédelmi adókedvezmény formájában nyújtható támogatás.
+
 (4) A 115. § szerinti adó-visszaigénylés a csoportmentességi rendelet 25. cikke alapján kutatás-fejlesztési projekthez nyújtható támogatás.
 
 (5) A 117. § (1) bekezdés a) és b) pontja szerinti adó-visszaigénylés a csoportmentességi rendelet 44. cikke alapján a 2003/96/EK irányelv szerinti környezetvédelmi adókedvezmény formájában nyújtott támogatás.
@@ -2721,6 +2723,12 @@ kell kiskereskedelmi eladási árnak tekinteni.
 (45) A 2027. évben a 145. § (1a) bekezdése tekintetében a tárgyévet megelőző évi adó mértéke alatt a 2026. november 1-jétől alkalmazandó adó mértékét kell érteni.
 
 (46) A 113. § (5) bekezdésétől eltérően a kereskedelmi gázolaj beszerzéséről az e rendelkezés hatálybalépésének napjától 2026. december 31-ig kiállított bizonylatok után a 113. § (5) bekezdésében meghatározott összegnél literenként 25 forinttal magasabb összegű adó igényelhető vissza. Az előbbiek szerint megállapított adó-visszaigénylés mértékét az állami adó- és vámhatóság az üzemanyag-áremelkedésre tekintettel a kereskedelmi gázolaj adó-visszatérítésének növelése érdekében a jövedéki adóról szóló 2016. évi LXVIII. törvény módosításáról szóló 2026. évi LXIII. törvény kihirdetését követő 5 munkanapon belül közzéteszi a Magyar Közlönyben és az internetes honlapján.
+
+(47) A 2027. tárgyévre vonatkozóan a 132/A. §-t nem kell alkalmazni a 131. § (2) bekezdése és 132. § (2) bekezdése tekintetében.
+
+(48) A 2027. tárgyévre vonatkozóan a 145. § (1a) bekezdését nem kell alkalmazni a 145. § (1) bekezdés b) pontja tekintetében.
+
+(49) A 2027. évben a 110. § (1) bekezdés a)–c) pontja szerinti adómértékek 110. § (4) bekezdése szerinti valorizációja július 1-jétől alkalmazandó. A 2028. évben a 110. § (4) bekezdése tekintetében a tárgyévet megelőző évi adó mértéke alatt a 2027. július 1-jétől alkalmazandó adó mértékét kell érteni.
 
 151. § A 2021. január 1-jét megelőzően előállított magánfőzött párlatra az előállításkor hatályos szabályokat kell alkalmazni.
 

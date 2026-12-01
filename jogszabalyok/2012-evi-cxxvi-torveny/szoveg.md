@@ -113,7 +113,7 @@ az alapszabályban meghatározottak szerint önkéntesen vállal kamarai tagság
 
 (15) A 2. § b) pont bb) alpontja szerinti gazdálkodó szervezet esetén, az élelmiszerlánc-felügyeleti információs rendszerben a gazdálkodó szervezet számára kiadott FELIR azonosító felfüggesztésének időtartama alatt az agrárkamarai tagsági jogviszony szünetel, kivéve, ha az érintett gazdálkodó szervezet mezőgazdasági termelőszervezetként nyilvántartott.
 
-(16) A 3. melléklet szerinti agrárgazdasági tevékenységek esetében, tekintettel arra, hogy azok keretében nem kizárólagosan agrárgazdasági tevékenység folytatható, az agrárkamara vélelmezi az agrárgazdasági tevékenység folytatását. A 2. § b) pont bb) alpontja szerinti gazdálkodó szervezet nyilatkozatával megdöntheti a vélelmet, ha a 3. mellélet szerinti agrárgazdasági tevékenységi körön kívül más agrárgazdasági tevékenységet nem folytatott, nem folytat, illetve a jövőben sem kíván folytatni. Ha a 2. § b) pont bb) alpontja szerinti gazdálkodó szervezet úgy nyilatkozik, hogy a jövőben sem kíván folytatni agrárgazdasági tevékenységet, a gazdálkodó szervezet köteles a nyilatkozata tekintetében beállt változást a változástól számított 30 napon belül bejelenteni az agrárkamara részére.
+(16) A 3. melléklet szerinti agrárgazdasági tevékenységek esetében, tekintettel arra, hogy azok keretében nem kizárólagosan agrárgazdasági tevékenység folytatható, az agrárkamara vélelmezi az agrárgazdasági tevékenység folytatását. A 2. § b) pont bb) alpontja szerinti gazdálkodó szervezet nyilatkozatával megdöntheti a vélelmet, ha a 3. melléklet szerinti agrárgazdasági tevékenységi körön kívül más agrárgazdasági tevékenységet nem folytatott, nem folytat, illetve a jövőben sem kíván folytatni. Ha a 2. § b) pont bb) alpontja szerinti gazdálkodó szervezet úgy nyilatkozik, hogy a jövőben sem kíván folytatni agrárgazdasági tevékenységet, a gazdálkodó szervezet köteles a nyilatkozata tekintetében beállt változást a változástól számított 30 napon belül bejelenteni az agrárkamara részére.
 
 ### Az agrárkamarai tagság megszűnése
 
@@ -167,14 +167,15 @@ nyilvántartást vezet.
   - ai) az őstermelői igazolványa számát, az őstermelői nyilvántartásban azonosítására szolgáló számát, azok hatályossági és érvényességi időtartamát, a nyilvántartásba vétel kezdetét és végét, valamint a biztosítási jogviszonyára vonatkozó adatát;
   - aj) az őstermelők családi gazdaságának alapításáról szóló szerződés számát,
   - ak) az őstermelők családi gazdaságában szereplő tagok aa), ab), ac), ae), af), ag), al), ar) alpontok szerinti adatait,
-  - al) a Nemzeti Kifizető Ügynökségnél nyilvántartott ügyfél azonosító számát, technikai azonosítóját,
+  - al) a Nemzeti Kifizető Ügynökségnél nyilvántartott kedvezményezettnek a Közös Agrárpolitikából és a nemzeti költségvetésből biztosított agrártámogatások eljárási rendjéről szóló 2022. évi LXV. törvény 10. § (2) bekezdés b) pontja szerinti támogatási azonosítóját (a továbbiakban: támogatási azonosító),
   - am) az agrárkamarai nyilvántartási számát,
   - an) az általa folytatott agrárgazdasági tevékenységek körét,
   - ao) a bankszámlaszámát,
   - ap) a tagsági viszony kezdetét,
   - aq) az élelmiszerlánc-felügyeleti szerv által az élelmiszerlánc-felügyeleti információs rendszerben nyilvántartott FELIR-azonosítót,
   - ar) a személyi azonosítóját,
-  - as) a kamarai igazolvány számát, érvényességének kezdetét és végét;
+  - as)
+  - at) elhalálozásának dátumát;
 - b) gazdálkodó szervezet esetében:
   - ba) a cégnevét,
   - bb) a székhelyét, telephelyét, fióktelephelyét, elektronikus levelezési címét, telefonszámát, cégkapu azonosítóját,
@@ -182,19 +183,19 @@ nyilvántartást vezet.
   - bd) az adószámát,
   - be) a bejelentett törvényes képviselője nevét, anyja nevét és lakcímét, elérhetőségeit, egyéb, a nyilvános cégnyilvántartásban szereplő adatait, és – önkéntes adatszolgáltatás alapján, a gazdálkodó szervezet erre irányuló kérelme esetén – a kamarai kapcsolattartásra jogosult személy nevét és elérhetőségeit,
   - bf) a statisztikai azonosítóját,
-  - bg) a Nemzeti Kifizető Ügynökségnél nyilvántartott ügyfél azonosító számát, technikai azonosítóját,
+  - bg) a támogatási azonosítóját,
   - bh) az agrárkamarai nyilvántartási számát,
   - bi) az általa folytatott tevékenységek körét,
   - bj) a bankszámlaszámát,
   - bk) a tagsági viszony kezdetét,
   - bl) az élelmiszerlánc-felügyeleti szerv által az élelmiszerlánc-felügyeleti információs rendszerben nyilvántartott FELIR-azonosítót és annak állapotát,
   - bm) az értesítési címét,
-  - bn) a kamarai igazolvány számát, érvényességének kezdetét és végét;
+  - bn)
   - bo) a családi mezőgazdasági társasági minősítést.
 - c) természetes személy pártoló, önkéntes, tiszteletbeli tag a) pontban rögzített adatait;
 - d) nem természetes személy pártoló, önkéntes, tiszteletbeli tag b) pontban rögzített adatait;
 - e) a kamarai tag önkéntes adatszolgáltatása alapján nyújtott adatait;
-- f) a kamarai tagra vonatkozóan a 10. § (3) bekezdés szerinti kizárásra vonatkozó adatot.
+- f) a földművesekről és a mezőgazdasági termelőszervezetekről vezetett nyilvántartásba való bejegyzés, törlés dátumát, az ezzel kapcsolatos határozatok számát, valamint a módosító határozatok számát.
 
 (3) A gazdaságszerkezeti nyilvántartás tartalmazza a tag által
 
@@ -210,7 +211,7 @@ nyilvántartást vezet.
 
 (6) Az agrárkamara a (2) bekezdés aa)–ah) pontjaiban meghatározott adatokat az élelmiszerlánc felügyeleti szerv részére annak kérelmére egyedi azonosításra alkalmas módon, statisztikai célra, térítésmentesen, évente legkésőbb április 15-ig átadja. Az agrárkamara a Központi Statisztikai Hivatal számára statisztikai célból a (2) bekezdésében foglalt tagjegy-zékéhez hozzáférést biztosít, vagy kérelmére egyedi azonosításra alkalmas módon adatot ad át.
 
-(7) A tag által a (3) bekezdésben foglaltak szerint szolgáltatandó adatok körét – a tevékenység jellegétől függően – az országos küldöttgyűlés által elfogadott adatszolgáltatási szabályzat határozza meg.
+(7) A tag által a (3) bekezdésben foglaltak szerint szolgáltatandó adatok körét – a tevékenység jellegétől függően – a küldöttgyűlés által elfogadott adatszolgáltatási szabályzat határozza meg.
 
 7/A. § (1) A tagjegyzék, valamint a gazdaságszerkezeti nyilvántartás adatállománya a kamara kizárólagos tulajdona, azon más személy részére kizárólagos rendelkezési jog nem engedhető, továbbá a kamarának az informatikai rendszerben tárolt adatokhoz való hozzáférési joga, valamint ezen adatoknak a kamara részére elektronikus úton való átadása korlátozására, feltételhez kötésére megállapodás nem köthető.
 
@@ -250,38 +251,7 @@ használhatja fel.
 
 tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
-7/B. § (1) Az agrárkamara az üzleti forgalom biztonságának, a gazdaság fejlesztésének előmozdítása, valamint az etikus üzleti magatartás vizsgálata érdekében a gazdálkodó szervezetek gazdasági tevékenységére jellemző, nyilvánosan elérhető nyilvántartásból származó információkat tartalmazó adatbázist működtethet.
-
-(2) Az (1) bekezdés szerinti adatbázis tartalmazza, hogy:
-
-- a) a gazdálkodó szervezet
-  - aa) köztartozásmentes adózónak minősül-e,
-  - ab) kiemelt adózónak minősül-e,
-  - ac) minősített ajánlattevőnek minősül-e,
-  - ad) a békéltető testületi eljárásra és egyezség hiányában az ilyen eljárásban hozott határozatra vonatkozóan általános alávetési nyilatkozatot tett-e,
-  - ae) a fogyasztóvédelmi hatóság pozitív listának minősülő nyilvántartásában szerepel-e;
-- b) a gazdálkodó szervezet
-  - ba) csődeljárás, felszámolás eljárás, végelszámolás alatt áll-e, továbbá annak kezdő időpontját és befejezését,
-  - bb) ellen végrehajtási eljárás folyamatban van-e, továbbá a végrehajtás elrendelését és megszüntetését;
-- c) a gazdálkodó szervezet
-  - ca) az adószám alkalmazásának felfüggesztése hatálya alatt áll-e,
-  - cb) adószámát az állami adóhatóság törölte,
-  - cc) terhére az állami adhatóság az előző negyedév során jogerőre emelkedett határozatban 100 millió forintot meghaladó összegű adóhiányt állapított meg,
-  - cd) 180 napon keresztül folyamatosan fennálló, az állami adóhatóságnál nyilvántartott túlfizetéssel csökkentett adótartozása összességében számítva a 100 millió forintot meghaladja;
-- d) a gazdálkodó szervezetet a közbeszerzési eljárásban való részvételtől a Közbeszerzési Döntőbizottság jogerősen eltiltotta;
-- e) a gazdálkodó szervezettel szemben jogerősen megállapították a rendezett munkaügyi kapcsolatok megsértését;
-- f) a gazdálkodó szervezetet véglegessé vált határozattal jelentős összegre elmarasztalták
-  - fa) versenyfelügyeleti eljárásban,
-  - fb) a fogyasztóvédelmi hatóság eljárásában;
-- g) a gazdálkodó szervezet a békéltető testület eljárásában a tanács ajánlásának nem tett eleget.
-
-(3) Az adatbázis tartalmazza a gazdálkodó szervezet nettó árbevételére vonatkozó, valamint a gazdasági teljesítményét jellemző egyéb, nyilvánosan elérhető adatokat.
-
-(4) A (2) bekezdés f) pontja alkalmazásában jelentős összegűnek tekintendő bírság mértékét az agrárkamara és az érintett hatóságok közötti, az agrárkamara honlapján is közzétett megállapodás tartalmazza.
-
-(5) Az adatbázisban szereplő adatok valóságtartalmával összefüggő, az agrárkamara előtt benyújtott kifogás elbírálására az a hatóság köteles amely e § szerinti adatokat szolgáltatta. Ebben az esetben az adatbázisban fel kell tüntetni, hogy az adat, tény valóságtartalmával összefüggésben az érintett gazdálkodó szervezet kifogást emelt. Az érintett hatóság a kifogással kapcsolatos döntését a kifogást tevővel, és az agrárkamarával egyidejűleg közli. Az agrárkamara az érintett szerv döntésének megfelelően módosítja az adatbázist, továbbá törli a kifogás tényére vonatkozó bejegyzést.
-
-(6) Az adatátadás végrehajtásával kapcsolatos részletes feltételeket az agrárkamara és az adatszolgáltató közötti megállapodás tartalmazza.
+7/B. § Az agrárkamara a tevékenységei és a szervezete vonatkozásában vezetett nyilvántartásaiban szereplő adatokat a tanácsadási, tájékoztatási feladatai ellátásával kapcsolatos jogszabályi kötelezettségek teljesítésével összefüggésben felhasználhatja.
 
 8. § (1) Az ingatlanügyi hatóság a tárgyév július 31. napjáig köteles szolgáltatni a kamara részére a kamara tagjának használatában a tárgyév június 9. napján álló összes földterület művelési ágára és nagyságára vonatkozó adatokat.
 
@@ -289,7 +259,7 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 - a) a tárgyévben adóbevallást készítő őstermelő nevéről, adóazonosító jeléről, őstermelői tevékenységéből származó bevételéről, valamint arról, hogy őstermelőként rendelkezik-e biztosítási jogviszonnyal,
 - b) a bevallásában az 1. melléklet szerinti agrárgazdasági tevékenységet feltüntető egyéni vállalkozó, egyéni cég nevéről, adóazonosító jeléről, valamint a vállalkozói tevékenységből származó tárgyévi, a kapott támogatást nem tartalmazó bevételéről,
-- c) a bevallásában a 2. melléklet szerinti agrárgazdasági tevékenységet folytató gazdálkodó szervezet agrárkamarai tag esetében a tárgyévi nettó árbevételéről, ennek hiányában a tárgyévi bevétel rendelkezésre álló adatairól,
+- c) a bevallásában a 2., illetve 3. melléklet szerinti agrárgazdasági tevékenységet folytató gazdálkodó szervezet agrárkamarai tag esetében a tárgyévi nettó árbevételéről, ennek hiányában a tárgyévi bevétel rendelkezésre álló adatairól,
 - d) a mezőgazdasági termelőszervezetként nyilvántartásba vett jogalany tárgyévi nettó árbevételéről, ennek hiányában a tárgyévi bevétel rendelkezésre álló adatairól.
 - e) amennyiben rendelkezésre áll az a)–d) pontban foglalt személyek vonatkozásában – a 11. §-ban foglaltak céljából – az alábbi adatokról
   - ea) a tárgyévben megfizetendő és vissza nem térített, illetve meg nem térülő, a sör, a csendes és habzóbor, az egyéb csendes és habzó erjesztett ital, a köztes alkoholtermék, az alkoholtermék és a dohánygyártmány után fizetendő jövedéki adó – lehetőség szerint összesített – összegéről,
@@ -302,7 +272,7 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 (2c) Az élelmiszerlánc-felügyeleti szerv az agrárkamara számára az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény (a továbbiakban: Éltv) szerinti élelmiszerlánc-felügyeleti információs rendszerhez folyamatos hozzáférést biztosít.
 
-(2d) A földművesekről, a mezőgazdasági termelőszervezetekről vezetett nyilvántartásból adatszolgáltatásra jogosult szerv az adat keletkezésével, illetve a változás átvezetésével egyidejűleg köteles adatot szolgáltatni az agrárkamara részére
+(2d) A földművesekről, a mezőgazdasági termelőszervezetekről vezetett nyilvántartásból adatszolgáltatásra jogosult szerv negyedévente köteles adatot szolgáltatni az agrárkamara részére
 
 - a) a földműves
   - aa) természetes személyazonosító adatairól,
@@ -319,7 +289,7 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 (3) A Nemzeti Kifizető Ügynökség az általa kezelt adatok közül a tárgyévet követő év június 1. napjáig köteles adatot szolgáltatni a kamara részére a tárgyévben a központi költségvetésből, illetve az Európai Mezőgazdasági Vidékfejlesztési Alapból (a továbbiakban: EMVA), az Európai Mezőgazdasági Garancia Alapból (a továbbiakban: EMGA), továbbá az Európai Halászati Alapból (a továbbiakban: EHA) – ideértve ezen pénzügyi alapok helyébe lépő közösségi pénzügyi forrásokat is – finanszírozott támogatásban részesülő kamarai tagra vonatkozóan a következő adattartalommal:
 
-- a) a Közös Agrárpolitikából és a nemzeti költségvetésből biztosított agrártámogatások eljárási rendjéről szóló 2022. évi LXV. törvény 10. § (2) bekezdés b) pontja szerinti támogatási azonosító (a továbbiakban: támogatási azonosító) száma;
+- a) támogatási azonosítója;
 - b) családi és utóneve (elnevezése), lakóhelye, székhelye, telephelye;
 - c) támogatási jogcíme;
 - d) a jóváhagyott támogatási összege;
@@ -330,17 +300,17 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 - f) az EMVA-ból és az EHA-ból finanszírozott, beruházási jellegű intézkedések esetében továbbá a beruházás megvalósulási helyének települése;
 - g) adóazonosító jele, adószáma.
 
-(3a) A Nemzeti Kifizető Ügynökség az általa kezelt adatok közül havonta, a tárgyhót követő hónap 15. napjáig köteles adatot szolgáltatni a kamara részére a kamara közreműködésével – ideértve a jogszabályban meghatározott kamarai meghatalmazott útján – benyújtott agrártámogatásokra vonatkozó következő adatokról:
+(3a) A Nemzeti Kifizető Ügynökség az általa kezelt adatok közül negyedévente, a negyedévet követő hónap 15. napjáig köteles adatot szolgáltatni a kamara részére a kamara közreműködésével – ideértve a jogszabályban meghatározott kamarai meghatalmazott útján – benyújtott agrártámogatásokra vonatkozó következő adatokról:
 
-- a) a kérelmező támogatási azonosító száma,
+- a) a kérelmező támogatási azonosítója,
 - b) a kérelmező adóazonosító jele, adószáma,
 - c) a kérelmező neve,
 - d) a kérelmező lakóhelye, székhelye, telephelye,
 - e) a kérelem jogcíme,
-- f) a kérelmet benyújtó kamarai alkalmazott támogatási azonosító száma,
+- f) a kérelmet benyújtó kamarai alkalmazott támogatási azonosítója,
 - g) a kérelem benyújtásának időpontja.
 
-(4) Az 5. § (9) bekezdése szerinti szervezetek az egyéni vállalkozók nyilvántartását vezető szerv, az állami és önkormányzati adóhatóság, a Nemzeti Kifizető Ügynökség az agrárkár-enyhítési szerv, az élelmiszerlánc-felügyeleti szerv, a fogyasztóvédelmi hatóság, az ingatlanügyi hatóság, a foglalkoztatás-felügyeleti hatóság, a kereskedelmi hatóság, a Gazdasági Versenyhivatal, a polgárok személyi, lakcím- és értesítési cím adatait tartalmazó nyilvántartást kezelő szerv és a mezőgazdasági igazgatási szerv az e törvényben meghatározott agrárkamarai nyilvántartások vezetéséhez szükséges, az e törvényben meghatározott adatokat, továbbá az agrárkamarai közfeladatok ellátásához szükséges nyilvános adatokat átadja az agrárkamara számára.
+(4) A földművesekről, a mezőgazdasági termelőszervezetekről vezetett nyilvántartásból adatszolgáltatásra jogosult szerv, az egyéni vállalkozók nyilvántartását vezető szerv, az állami és önkormányzati adóhatóság, a Nemzeti Kifizető Ügynökség az agrárkár-enyhítési szerv, az élelmiszerlánc-felügyeleti szerv, a fogyasztóvédelmi hatóság, az ingatlanügyi hatóság, a foglalkoztatás-felügyeleti hatóság, a kereskedelmi hatóság, a Gazdasági Versenyhivatal, a polgárok személyi, lakcím- és értesítési cím adatait tartalmazó nyilvántartást kezelő szerv és a mezőgazdasági igazgatási szerv az e törvényben meghatározott agrárkamarai nyilvántartások vezetéséhez szükséges, az e törvényben meghatározott adatokat, továbbá az agrárkamarai közfeladatok ellátásához szükséges nyilvános adatokat átadja az agrárkamara számára.
 
 (4a) A céginformációs és az elektronikus cégeljárásban közreműködő szolgálat az e törvényben meghatározott agrárkamarai nyilvántartás vezetéséhez és az agrárkamarai közfeladatok ellátásához szükséges nyilvános adatokat tovább feldolgozásra alkalmas módon, elektronikus úton, díj- és térítésmentesen – a cégnyilvántartás elektronikus hálózata használatával az átadónál felmerülő költség megtérítésével – és a szükséges időben átadja az agrárkamara számára. Az adatszolgáltatás lebonyolításának részletes szabályait a kamara és a céginformációs és az elektronikus cégeljárásban közreműködő szolgálat közti megállapodásban kell meghatározni.
 
@@ -356,8 +326,8 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 9. § (1) Az agrárkamara tagjának joga, hogy
 
-- a) részt vegyen a megyei küldöttek megválasztásában, e törvényben foglaltak és e törvény felhatalmazása alapján megalkotott szabályok szerint,
-- b) küldöttnek vagy a testületi szervek tagjának válasszák,
+- a) részt vegyen a küldöttek megválasztásában, e törvényben foglaltak és e törvény felhatalmazása alapján megalkotott szabályok szerint,
+- b) küldöttnek vagy a testületi szervek tagjának, tisztségviselőnek válasszák,
 - c) a küldöttgyűlésben vagy a testületi szervekben tisztséget viseljen,
 - d) az agrárkamara tisztségviselőitől a feladatkörükbe tartozó kérdésben tájékoztatást kérjen,
 - e) bármely agrárkamarai ügyben véleményt nyilvánítson és javaslatot tegyen,
@@ -389,9 +359,9 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 - b) megtartani az alapszabály és más kamarai szabályzatok rá vonatkozó előírásait,
 - c) a pártoló vagy tiszteletbeli tagsági jogviszonyának megszűnését követő tizenöt napon belül az agrárkamara területi szervének leadni a pártolói vagy tiszteletbeli kamarai tagsági igazolványát.
 
-(3) Amennyiben a tag a kötelezettségeit megszegi, az alapszabályban meghatározottak szerinti testület határozatával, meghatározott időre, de legfeljebb három évig a tag által igénybe vehető kamarai szolgáltatások, vagy azok meghatározott körének igénybevételéből kizárható.
+(3)
 
-(4) A döntés meghozatalánál és a jogkövetkezmény alkalmazásánál figyelemmel kell lenni a kötelességszegés súlyára, a tag gazdasági helyzetére és az ügy összes körülményére. Az agrárkamara elnöke a tag kérelme alapján, a tag gazdasági helyzetére figyelemmel a határozat végrehajtása alól egy alkalommal felmentést adhat.
+(4)
 
 11. § (1) Az éves tagdíj mértékét, fizetésének módját és feltételeit az alapszabály határozza meg. Az alapszabály a tagdíjfizetés alapját vagy mértékét csökkentő kedvezményeket állapíthat meg.
 
@@ -411,21 +381,21 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 (3) Az agrárkamarát az általa ellátott közfeladat ellátásáért támogatás vagy díjazás illeti meg.
 
-(3a) Az agrárkamara által ellátott közfeladat finanszírozása az ellátott feladattal arányos pénzügyi fedezet részben vagy egészben történő, az e törvényben foglaltaknak megfelelő biztosításával valósul meg. A pénzügyi fedezetet elsődlegesen az államháztartás működési rendjére vonatkozó szabályok szerint a központi költségvetésből nyújtott támogatásból, ennek hiánya esetén – ha a közfeladat jellege alapján egyébként igazgatási szolgáltatási díj állapítható meg – az agrárkamara részére fizetendő igazgatási szolgáltatási díjból kell biztosítani. Az agrárkamara által ellátandó közfeladat költségvetési támogatással, vagy igazgatási szolgáltatási díjjal, továbbá közfeladat vonatkozásában költségvetési szerv és az agrárkamara között létrejött szerződés alapján az agrárkamara számára járó díjjal nem fedezett részének finanszírozásáról való döntés az országos küldöttgyűlés kizárólagos hatáskörébe tartozik.
+(3a) Az agrárkamara által ellátott közfeladat finanszírozása az ellátott feladattal arányos pénzügyi fedezet részben vagy egészben történő, az e törvényben foglaltaknak megfelelő biztosításával valósul meg. A pénzügyi fedezetet elsődlegesen az államháztartás működési rendjére vonatkozó szabályok szerint a központi költségvetésből nyújtott támogatásból, ennek hiánya esetén – ha a közfeladat jellege alapján egyébként igazgatási szolgáltatási díj állapítható meg – az agrárkamara részére fizetendő igazgatási szolgáltatási díjból kell biztosítani. Az agrárkamara által ellátandó közfeladat költségvetési támogatással, vagy igazgatási szolgáltatási díjjal, továbbá közfeladat vonatkozásában költségvetési szerv és az agrárkamara között létrejött szerződés alapján az agrárkamara számára járó díjjal nem fedezett részének finanszírozásáról való döntés a küldöttgyűlés kizárólagos hatáskörébe tartozik.
 
 (4) Az agrárkamara a jogszabályban meghatározottak, valamint a Nemzeti Kifizető Ügynökséggel kötött megállapodásban foglaltak szerint átruházott illetve, együttműködői feladatokat lát el.
 
-(5) Az agrárkamara a földről szóló törvényben meghatározottak szerint eljár a közös tulajdonban álló föld használati rendjének hatósági úton történő megállapítására irányuló eljárásban.
+(5)
 
 (6) Az agrárkamara a mezőgazdasági igazgatási szervvel kötött megállapodásban foglaltak szerint közreműködik a mező- és erdőgazdasági földek forgalmához kapcsolódó hatósági ellenőrzések lefolytatásában.
 
-13. § Az agrárkamara közfeladatai ellátása érdekében a személyes adatok védelmére vonatkozó előírásoknak és az agrárkamara alapszabályában rögzített adatgyűjtésre vonatkozó rendelkezéseknek megfelelően tagjairól adatokat gyűjt, valamint azokat kezeli, összesíti és nyilvántartja. Az adatszolgáltatás körét az országos küldöttgyűlés tagjai kétharmadának szavazatával állapítja meg.
+13. § Az agrárkamara közfeladatai ellátása érdekében a személyes adatok védelmére vonatkozó előírásoknak és az agrárkamara alapszabályában rögzített adatgyűjtésre vonatkozó rendelkezéseknek megfelelően tagjairól adatokat gyűjt, valamint azokat kezeli, összesíti és nyilvántartja. Az adatszolgáltatás körét a küldöttgyűlés tagjai kétharmadának szavazatával állapítja meg.
 
 13/A. § (1) Az agrárkamarát az ügyfél jogállása illeti meg azon közigazgatási hatósági ügyekben és az azokhoz kapcsolódó jogorvoslati eljárásokban, amelyekben nem közigazgatási hatóságként jogszabály által meghatározott feladatot lát el.
 
-(2) A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény alapján a helyi földbizottság feladatkörében eljáró agrárkamarát a helyi földbizottság állásfoglalása ellen előterjesztett kifogás elbírálására irányuló eljárásban – ideértve a jogorvoslati eljárásokat is – az ügyfél jogállása, továbbá a kifogás elbírálásáról szóló döntés elleni közigazgatási per vonatkozásában keresetindítási jog illeti meg.
+(2) A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény alapján a helyi földbizottság feladatkörében eljáró agrárkamarát a helyi földbizottság állásfoglalása ellen előterjesztett kifogás elbírálására irányuló eljárásban – ideértve a jogorvoslati eljárásokat is – az ügyfél jogállása illeti meg.
 
-(3) A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény szerinti helyi földbizottság feladatkörében az agrárkamarának a szerződéssel érintett föld fekvése szerinti területi szerve alatt az agrárkamara föld fekvése szerinti megyei elnökségét kell érteni.
+(3) A mező- és erdőgazdasági földek forgalmáról szóló 2013. évi CXXII. törvény szerinti helyi földbizottság feladatkörében az agrárkamarának a szerződéssel érintett föld fekvése szerinti területi szerve alatt az agrárkamarának a szerződéssel érintett föld fekvése szerinti megye járásaiból az alapszabályban meghatározottak szerint delegált agrárkamarai tagokból álló testületét kell érteni.
 
 #### 1. Az agrárkamara igazgatási jellegű közfeladatai
 
@@ -444,15 +414,15 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 - b) figyelemmel kíséri az etikai szabályok, valamint a tisztességtelen piaci magatartás tilalmáról szóló törvényben, illetve a tisztességtelen kereskedelmi gyakorlat tilalmáról szóló törvényekben meghatározott, a tisztességtelen verseny és a tisztességtelen kereskedelmi gyakorlat tilalmára vonatkozó rendelkezések érvényesülését;
 - c) az agrárkamara etikai és fegyelmi szabályzatában meghatározott eljárást folytat le a tagjával szemben;
 - d) külön jogszabályban meghatározott esetekben nyilvántartást vezet, továbbá az agrárgazdaság területén szükséges igazolásokat, bizonyítványokat és okmányokat állít ki, illetve hitelesít;
-- e) összeállítja és közreadja a kereskedelmi szokványokat;
+- e)
 - f) minősítő és ellenőrzési rendszereket működtet;
 - g) a tisztességtelen verseny vagy a tisztességtelen kereskedelmi gyakorlat tilalmára vonatkozó jogszabályokba ütköző magatartás esetén indítványozhatja a hatáskörrel rendelkező szervnél a szükséges intézkedés megtételét;
-- h) határozatban figyelmezteti a tagok és a fogyasztók érdekeivel ellentétes gazdasági tevékenységet folytató, és ezzel a tagok és a velük gazdasági kapcsolatban levő más vállalkozások széles körének jó hírnevét sértő vagy veszélyeztető tagot;
-- i) amennyiben az agrárkamara a kamarai tagot az etikai szabályzatban meghatározottak szerint megbízható üzleti partnerként minősíti, erről a kamarai tag kérelmére nyilatkozik;
-- j) agrárgazdasági tevékenység gyakorlásával összefüggő általános szerződési feltétel alkalmazásáról előzetes egyeztetést tart,
-- k) megfelelő határidő biztosításával javaslatot tesz az agrárgazdasági tevékenység gyakorlásával összefüggésben alkalmazott, és a b) pontban foglaltakkal ellentétes rendelkezést tartalmazó általános szerződési feltétel módosítására,
-- l) a j) és k) pont szerinti eljárások eredménytelensége esetén agrárgazdasági tevékenység gyakorlásával összefüggésben alkalmazott általános szerződési feltételként a szerződés részévé váló tisztességtelen kikötés érvénytelenségének megállapítását kérheti a bíróságtól,
-- m) agrárgazdasági tevékenység gyakorlásával összefüggésben alkalmazott általános szerződési feltétellel kapcsolatos álláspontjáról az agrárkamara internetes honlapján tájékoztatót tesz közzé.
+- h)
+- i)
+- j)
+- k)
+- l) agrárgazdasági tevékenység gyakorlásával összefüggésben alkalmazott általános szerződési feltételként a szerződés részévé váló tisztességtelen kikötés érvénytelenségének megállapítását kérheti a bíróságtól,
+- m)
 
 (3) A kamara az agrárgazdasági tevékenységet folytatók általános, együttes érdekeinek érvényesítése céljából
 
@@ -481,8 +451,9 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 14/A. § (1) Az agrárkamara a kamarai meghatalmazás alapján technikai közreműködőként jogosult képviselni a meghatalmazót
 
-- a) az agrártámogatások igénybevételével összefüggő elektronikus ügyintézésben, valamint
-- b) az Éltv. 38/A. § (18) bekezdése szerinti Elektronikus Gazdálkodási Napló (a továbbiakban: Elektronikus Gazdálkodási Napló) vezetésében.
+- a) az agrártámogatások igénybevételével összefüggő elektronikus ügyintézésben,
+- b) az Éltv. 38/A. § (18) bekezdése szerinti Elektronikus Gazdálkodási Napló (a továbbiakban: Elektronikus Gazdálkodási Napló) vezetésében, valamint
+- c) az Éltv. 38/A. § (2) bekezdés b) pontja szerinti, az állatok nyilvántartási és állategészségügyi felügyeleti elektronikus rendszerét érintő, az állattartót az Éltv. 18. § (1) bekezdés e) pontja, valamint az Éltv. 18. § (5)–(5b) bekezdése alapján terhelő bejelentési, adatszolgáltatási és ügyintézési kötelezettségek elektronikus teljesítésében.
 
 (2) Az (1) bekezdés a) pontja szerinti esetben a kamarai meghatalmazás rögzítéséhez az agrárkamara elektronikus úton átadja a Nemzeti Kifizető Ügynökségnek
 
@@ -490,11 +461,11 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 - b) nem természetes személy meghatalmazó esetén annak támogatási azonosítóját és adóazonosítóját,
 - c) a kamarai meghatalmazás egyedi azonosítóját és tárgyi hatályát.
 
-(2a) Az (1) bekezdés b) pontja szerinti esetben a kamarai meghatalmazás tényének rögzítéséhez az agrárkamara elektronikus úton átadja az élelmiszerlánc-felügyeleti szervnek
+(2a) Az (1) bekezdés b) és c) pontja szerinti esetben a kamarai meghatalmazás tényének rögzítéséhez az agrárkamara elektronikus úton átadja az élelmiszerlánc-felügyeleti szervnek
 
 - a) a kamarai meghatalmazás alapján eljáró munkavállalójának támogatási azonosítóját, annak hiányában természetes személyazonosító adatait,
-- b) természetes személy meghatalmazó FELIR azonosítóját, annak hiányában támogatási azonosítóját, annak hiányában természetes személyazonosító adatait, valamint lakcímét,
-- c) nem természetes személy meghatalmazó FELIR azonosítóját, annak hiányában támogatási azonosítóját, annak hiányában adóazonosítóját,
+- b) természetes személy meghatalmazó támogatási azonosítóját, annak hiányában természetes személyazonosító adatait, valamint lakcímét,
+- c) nem természetes személy meghatalmazó támogatási azonosítóját, annak hiányában adóazonosítóját,
 - d) a kamarai meghatalmazás egyedi azonosítóját és tárgyi hatályát.
 
 (3) Az agrárkamara a kamarai meghatalmazás alapján az (1) bekezdés szerinti feladatai ellátása érdekében, a kamarai meghatalmazás megszűnésétől számított tíz évig
@@ -506,31 +477,22 @@ tekinthet be a tagjegyzékbe, valamint a gazdaságszerkezeti nyilvántartásba.
 
 - a) az agrárkamara által meghatározott és honlapján közzétett azon agrártámogatások igénybevételével összefüggő elektronikus ügyintézésre, amelyek vonatkozásában jogszabály vagy pályázati felhívás a kamarai meghatalmazással való eljárást nem zárja ki,
 - b) az Elektronikus Gazdálkodási Napló vezetésére.
+- c) az (1) bekezdés c) pontja szerinti feladat ellátására.
 
 (4a) A (4) bekezdés a) pontja szerinti, honlapon közzétett agrártámogatási listát az agrárkamara – a Nemzeti Kifizető Ügynökség előzetes tájékoztatását követően – legalább háromhavonta felülvizsgálja azzal, hogy annak módosítása nem érinti a hatályos kamarai meghatalmazás alapján folyamatban lévő ügyeket.
 
 (5) A kamarai meghatalmazás alapján az agrárkamara kizárólag
 
-- a) a meghatalmazó erre irányuló kifejezett kezdeményezésére és a meghatalmazó által szolgáltatott adatok rögzítésével, a (4) bekezdés szerinti agrártámogatásokra vonatkozó kérelem, dokumentum elektronikus benyújtásáért, és
+- a) a meghatalmazó erre irányuló kifejezett kezdeményezésére és a meghatalmazó által szolgáltatott adatok rögzítésével, a (4) bekezdés szerinti agrártámogatásokra vonatkozó kérelem, dokumentum elektronikus benyújtásáért, illetve az (1) bekezdés c) pontja szerinti bejelentési, adatszolgáltatási és ügyintézési kötelezettségek elektronikus teljesítéséért, és
 - b) a Nemzeti Kifizető Ügynökség által az agrárkamara részére a kamarai meghatalmazásra tekintettel küldött, a meghatalmazót érintő iratok továbbításáért
 
 felelős.
 
-15. § A tagok széles körét érintő jogszabályok, szabályozási koncepciók tárgyában az agrárpolitikáért, valamint a vidékfejlesztésért felelős miniszter és az agrárkamara elnöke szükség szerint, de legalább évente kétszer szakmai konzultációt tart.
+15. § A tagok széles körét érintő jogszabályok, szabályozási koncepciók tárgyában az agrárpolitikáért, a környezetvédelemért, a vízgazdálkodásért, valamint a vidékfejlesztésért felelős miniszter és az agrárkamara elnöke szükség szerint, de legalább évente kétszer szakmai konzultációt tart.
 
 15/A. § Az agrárkamara a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvényben (a továbbiakban: Dáptv.) meghatározott elektronikus úton is kapcsolatot tarthat az agrárkamara által nyújtott tanácsadással érintett alanyok esetében. Az agrárkamara a tanácsadással kapcsolatos elektronikus dokumentumokat a Dáptv.-ben meghatározott elektronikus úton kézbesíti. Az elektronikus kézbesítésre a Dáptv. 15. alcímében foglaltakat kell alkalmazni.
 
-15/B. § Az agrárkamara ellátja:
-
-- a) az agrárgazdasági és vidékfejlesztési szaktanácsadói tevékenység végzésére irányuló szándék bejelentésével,
-- b) az agrárgazdasági és vidékfejlesztési szaktanácsadói névjegyzék vezetésével,
-- c) az agrárgazdasági szaktanácsadók képzésének, továbbképzésének és vizsgáztatásának ellenőrzésével,
-- d) a támogatott szaktanácsadói tevékenység szervezésével, koordinálásával,
-- e) az agrárgazdasági és vidékfejlesztési szaktanácsadói tevékenységet segítő informatikai rendszer működtetésével,
-- f) az Európai Unió tagállamainak mezőgazdasági szaktanácsadó szervezeteivel való kapcsolat létesítésével, fenntartásával, valamint a nemzetközi fórumokon a magyar agrárgazdasági és vidékfejlesztési szaktanácsadás képviseletével,
-- g) a Nemzeti Agrár-tanácsadási Bizottság titkárságának működtetésével
-
-összefüggő feladatokat.
+15/B. § Az agrárkamara ellátja az agrárgazdasági és vidékfejlesztési szaktanácsadással összefüggő koordinációs, nyilvántartási és jogszabályban meghatározott egyéb feladatokat.
 
 15/C. § (1) Az agrárkamara mezőgazdasági igazgatási szervként ellátja
 
@@ -547,19 +509,19 @@ felelős.
 
 - a) országos tanácsadói hálózatot működtet;
 - b) tájékoztatást nyújt a gazdasággal összefüggő magyar és külföldi jogszabályokról, valamint a gazdálkodó szervezetek tevékenységét érintő gazdaságpolitikai döntésekről és intézkedésekről, előmozdítja a gazdasági együttműködés fejlődését;
-- c) az országos szakmai gazdasági érdek-képviseleti szervezetekkel együttműködve ellátja a szakképzésről szóló törvényben meghatározott feladatait, szervezi a mesterképzést és a mestervizsgáztatást;
+- c) ellátja az agrár szakképzéssel összefüggő, jogszabályban meghatározott feladatokat;
 - d) országos jégkármegelőző rendszert működtet;
 - e)
-- f) ellátja a Digitális Agrárakadémia működtetésével összefüggő feladatokat,
+- f)
 - g) ellátja a helyi földbizottsági feladatokat.
 
 (2) A kamara tagjai részére térítésmentes alapszolgáltatásként
 
 - a) biztosítja a kamarai ügyfélszolgálat igénybevételét;
 - b) az alapszabályban rögzített feltételek szerint biztosítja az agrárkamara által szervezett szakmai konferenciákon való részvételt;
-- c) általános növényvédelmi előrejelzést ad;
-- d) általános piaci információkat ad;
-- e) nyilvános adatbázisok alapján általános információt szolgáltat a piaci szereplők minősítéséről;
+- c)
+- d)
+- e)
 - f) jogsegélyszolgálatot működtet;
 - g) általános gazdasági és szakmai tájékoztatókat tart.
 
@@ -571,15 +533,15 @@ felelős.
 
 (6) A kamara a Kormánnyal kötött megállapodásban foglaltak szerinti intézmények és az azok által ellátott egyes feladatok átvételére is alapozva tanácsadói hálózatot működtet. Az átvett intézményekhez és feladatokhoz tartozó költségvetési támogatás arányos része a kamarát illeti meg.
 
-(7) A kamara együttműködik a határon túli magyar gazdaszervezetekkel.
+(7) A kamara együttműködik nemzetközi gazdaszervezetekkel.
 
 (8) A kamara jogszabályban meghatározott esetekben nyilvántartást vezet, továbbá az agrárgazdaság területén szükséges igazolásokat, bizonyítványokat és okmányokat állít ki, illetve hitelesít.
 
 (9) Az agrárkamara részt vesz a közösségi forrásból is támogatott tanácsadási, tájékoztatási feladatok ellátásában.
 
-(10) Az agrárkamara jogosult a tagjai részére kamarai igazolványt kiadni.
+(10)
 
-(11) Az agrárkamara jogosult naprakészen bárki számára ingyenesen az interneten, valamint mobiltelefonokon használható alkalmazás keretében folyamatosan megismerhetővé tenni azt, hogy melyik kamarai igazolvány szám vonatkozásában áll vagy nem áll fenn kamarai tagság, valamint a 10. § (3) bekezdés szerinti kizárás.
+(11)
 
 16/A. § A borászati termékek kivételével az agrárkamara állítja ki, illetve hitelesíti a mezőgazdasági termékek és élelmiszerek vonatkozásában az Uniós Vámkódex létrehozásáról szóló, 2013. október 9-i 952/2013/EU európai parlamenti és tanácsi rendelet szerinti származási igazolásokat, bizonyítványokat és kereskedelmi forgalomban szükséges más okmányokat.
 
@@ -593,131 +555,154 @@ felelős.
 
 18. § Az agrárkamara alapszabályában – e törvény rendelkezései szerint – meg kell határozni
 
-- a) az agrárkamara nevét és székhelyét;
+- a) az agrárkamara székhelyét;
 - b) az agrárkamara szervezetére, szerveinek működésére és tisztségviselőire vonatkozó főbb szabályokat;
 - c) az agrárkamara, illetve helyi és egyéb szervek, szervezeti egységek létesítése esetén azok feladatkörét, az agrárkamara más szervezeteihez való kapcsolódásának és működésének rendjét;
-- d)
+- d) a küldöttgyűlés működésének részletes szabályait;
 - e) az e törvényben meghatározottakon túl a tagok jogait és kötelezettségeit;
 - f)
 - g) a kamarai tagdíj mértékét, valamint a tagdíj fizetésének módját, feltételeit,
 - h)
 - i)
-- j) a kamarai osztályok számát, termékkörét, összehívásának módját és határozathozataluk rendjét;
+- j) a szakmai tagozatok számát, feladatkörét, összehívásának módját és határozathozataluk rendjét;
 - k) a küldöttgyűlés küldötteinek, az elnökség, az ellenőrző és etikai bizottság tagjainak számát;
-- l) a kamara elnökének, alelnökeinek, az elnökség, valamint az ellenőrző és az etikai bizottság tagja és más választott tisztségviselő megválasztásának és visszahívásának módját;
+- l) az elnökség és tagjai, valamint az ellenőrző bizottság tagja és más választott tisztségviselő megválasztásának, pótlásának, helyettesítésének és visszahívásának módját;
 - m) a küldöttgyűlés kötelező összehívásának eseteit, rendszerességét, módját;
 - n) az e törvényben meghatározottakon túl a küldöttgyűlés kizárólagos hatáskörébe utalt ügyek körét;
 - o) az elnökség összehívására, működésére, határozatának meghozatalára vonatkozó szabályokat;
 - p) az e törvényben meghatározottakon túl a kétharmados vagy ennél nagyobb arányú többséget igénylő ügyek körét;
-- q) az elnök, jogkörét, illetve az ügyek meghatározott csoportjaira nézve a képviseleti jogkör átruházásának szabályait;
-- r) a kamara éves költségvetése, a beszámoló és a mérleg elfogadásának rendjét;
+- q)
+- r) a kamara éves költségvetése, a beszámoló elfogadásának rendjét;
 - s) az e törvényben meghatározottakon túl a kamarai tisztségviselők összeférhetetlenségének eseteit;
 - t) mindazt, amiben e törvény az alapszabály rendelkezését írja elő.
 
 18/A. § Az agrárkamara az alapszabályban vagy kamarai szabályzatában meghatározhatja azon ügyeket, amelyek intézése során akkor is az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól szóló törvény elektronikus ügyintézéssel kapcsolatos rendelkezéseinek alkalmazásával jár el, ha az ügyfél a kamara tagja vagy alkalmazottja, és az eljárás nem minősül közigazgatási hatósági ügynek.
 
-### Az országos küldöttgyűlés
+18/B. § Személyi juttatás kizárólag az ellenőrző bizottság tagjai, az etikai bizottság tagjai, továbbá a választottbíróság tagjai részére állapítható meg, amelyet az alapszabályban kell rögzíteni. Minden más tisztségviselő e tevékenységével kapcsolatban kizárólag a tevékenysége ellátásával összefüggő, indokolt és számlával igazolt költségeinek megtérítésére jogosult, részére a költségtérítésen felül egyéb jogcímen személyi juttatást megállapítani nem lehet. E rendelkezés nem érinti az agrárkamara munkavállalóit.
 
-19. § (1) Az agrárkamara legfőbb szerve az öt évre választott országos küldöttgyűlés. Az országos küldöttgyűlés tagjai az országos küldöttek, valamint az agrárkamara megyei szervezeteinek elnökei.
+### A küldöttgyűlés
 
-(2) Az országos küldöttgyűlés kizárólagos hatáskörébe tartozik
+19. § (1) Az agrárkamara legfőbb szerve az öt évre választott, legalább száz, legfeljebb kétszáz tagból álló küldöttgyűlés. A küldöttgyűlés tagjai a küldöttek.
 
-- a) az agrárkamara alapszabályának, etikai szabályzatának és a fegyelmi eljárás szabályainak, továbbá más önkormányzati szabályzatának megalkotása és módosítása;
-- b) az agrárkamarán belüli szervezeti egységek létrehozására, azok feladatkörére vonatkozó szabályok elfogadása;
-- c) az agrárkamara más szervezetekhez való kapcsolódása és működési rendjének meghatározása;
-- d)
-- e)
-- f) az Agrárkamarai Választottbíróság választottbíráinak megválasztása;
-- g) az éves saját bevételt meghaladó kölcsön felvételéről való döntéshozatal;
-- h) az agrárkamara éves költségvetésének meghatározásáról, az elfogadott éves költségvetés módosításának szabályairól, az éves beszámoló és mérleg elfogadásáról való döntéshozatal;
-- i) a kamarai tagdíj mértékéről és megfizetésének módjáról való döntéshozatal;
-- j) az agrárkamara elnökének, alelnökeinek, valamint az ellenőrző és az etikai bizottság tagjainak megválasztása és visszahívása.
-- k)
+(2) A küldöttgyűlés kizárólagos hatáskörébe tartozik
 
-(3) Az alapszabály – a (2) bekezdésben meghatározottakon túl – más ügyet is az országos küldöttgyűlés hatáskörébe utalhat.
+- a) az agrárkamara alapszabályának, etikai szabályzatának, a fegyelmi eljárásra vonatkozó szabályzatának, továbbá más önkormányzati szabályzatának megalkotása és módosítása;
+- b) az éves saját bevételt meghaladó kölcsön felvételéről való döntéshozatal;
+- c) az agrárkamara éves költségvetésének meghatározásáról, az elfogadott éves költségvetés módosításának szabályairól, az éves beszámoló elfogadásáról való döntéshozatal;
+- d) a kamarai tagdíj mértékéről és megfizetésének e törvényben nem szabályozott módjáról való döntéshozatal;
+- e) az agrárkamara elnöksége, valamint az ellenőrző bizottság tagjainak megválasztása és visszahívása.
 
-(4) Az országos küldöttgyűlés hatáskörébe tartozik az országos, valamint a megyei küldöttgyűlési küldöttek választása rendjének a megállapítása azzal, hogy az országos küldöttgyűlés egyes döntéseket más agrárkamarai testületi szerv hatáskörébe utalhat.
+(3) Az alapszabály – a (2) bekezdésben meghatározottakon túl – más ügyet is a küldöttgyűlés hatáskörébe utalhat.
 
-20. § (1) Az országos küldöttgyűlést az alapszabályban meghatározott időközönként, de legalább évente egyszer össze kell hívni. Az országos küldöttgyűlést akkor is össze kell hívni, ha azt legalább a küldöttek egyötöde – az ok és a cél megjelölésével – írásban kéri.
+(4) A küldöttgyűlés hatáskörébe tartozik a küldöttgyűlési küldöttek választási rendjének a megállapítása azzal, hogy a küldöttgyűlés egyes döntéseket más agrárkamarai testületi szerv hatáskörébe utalhat.
 
-(2) Az országos küldöttgyűlést – ha az alapszabály eltérően nem rendelkezik – az agrárkamara elnöke hívja össze.
+20. § (1) A küldöttgyűlést az alapszabályban meghatározott időközönként, de legalább évente kétszer össze kell hívni. A küldöttgyűlést akkor is össze kell hívni, ha azt legalább a küldöttek egyötöde – az ok és a cél megjelölésével – írásban kéri.
 
-(3) Az országos küldöttgyűlés akkor határozatképes, ha a küldöttek több mint a fele jelen van. Ha az országos küldöttgyűlés nem volt határozatképes, az emiatt megismételt és eltérő napon tartott országos küldöttgyűlés az eredeti napirenden szereplő ügyekben a jelenlevő küldöttek számától függetlenül határozatképes.
+(2) A küldöttgyűlést – ha az alapszabály eltérően nem rendelkezik – az agrárkamara elnöke hívja össze.
 
-(4) Az országos küldöttgyűlés határozatait szótöbbséggel hozza. A 19. § (2) bekezdésének a)–c) pontjában meghatározott ügyekben való döntéshez a jelenlevő küldöttek legalább kétharmados többséggel hozott határozata szükséges. Az alapszabály valamely döntés meghozatala vonatkozásában nagyobb arányú többségi döntés feltételét is előírhatja.
+(3) A küldöttgyűlés akkor határozatképes, ha a küldöttek több mint a fele jelen van. Ha a küldöttgyűlés nem volt határozatképes, az emiatt megismételt és eltérő napon tartott küldöttgyűlés az eredeti napirenden szereplő ügyekben a jelenlevő küldöttek számától függetlenül határozatképes.
 
-(5) Az országos küldöttgyűlés összehívására, lefolytatására, határozatainak meghozatalára vonatkozó részletes szabályokat az agrárkamara alapszabálya és más önkormányzati szabályzata állapítja meg.
+(4) A küldöttgyűlés határozatait egyszerű szótöbbséggel hozza. A 19. § (2) bekezdés a) pontjában meghatározott ügyekben való döntéshez a küldöttek legalább kétharmados többséggel hozott határozata szükséges. Az alapszabály valamely döntés meghozatala vonatkozásában nagyobb arányú többségi döntés feltételét is előírhatja.
 
-(6) Országos küldöttet az országos küldöttgyűlés ülésén másik küldött teljes jogkörrel helyettesíthet az alapszabályban meghatározottak szerint azzal, hogy egy országos küldöttgyűlésen országos küldött csak egy országos küldöttet helyettesíthet.
+(5) A küldöttgyűlés működésére, összehívására, határozatképességére, határozathozatalára, az ülés tartása nélküli döntéshozatalra, valamint az elektronikus hírközlő eszköz útján történő részvételre vonatkozó részletes szabályokat az alapszabály állapítja meg.
 
-20/A. § (1) Az alapszabály az országos küldöttgyűlés határozathozatalát ülés tartása nélkül is lehetővé teheti. Az ilyen határozathozatalt az elnök a határozat tervezetének az országos küldöttgyűlés tagjai részére az alapszabályban meghatározottak szerint történő megküldésével kezdeményezi.
+(6) Küldöttet a küldöttgyűlés ülésén másik küldött teljes jogkörrel helyettesíthet az alapszabályban meghatározottak szerint azzal, hogy egy küldött csak egy küldöttet helyettesíthet.
 
-(2) Az országos küldöttgyűlés tagjai számára a tervezet kézhezvételétől számított legalább öt napot kell biztosítani a határozat tervezet áttanulmányozására, és ezen határidő elteltét követően legalább nyolcnapos határidőt kell biztosítani arra, hogy szavazatukat megküldjék az alapszabályban meghatározottak szerint az elnök részére.
+20/A. § (1) Az alapszabály a küldöttgyűlés határozathozatalát ülés tartása nélkül is lehetővé teheti. Az ilyen határozathozatalt az elnöki tisztséget betöltő elnökségi tag (a továbbiakban: elnök) a határozat tervezetének a küldöttgyűlés tagjai részére az alapszabályban meghatározottak szerint történő megküldésével kezdeményezi.
 
-(3) Az ülés tartása nélküli döntéshozatal során e törvénynek a határozatképességre és szavazásra vonatkozó rendelkezéseit azzal az eltéréssel kell alkalmazni, hogy a határozathozatali eljárás akkor eredményes, ha legalább annyi szavazatot megküldenek az alapszabályban meghatározottak szerint az elnök részére, amennyi országos küldöttgyűlési tag jelenléte a határozatképességéhez szükséges lenne ülés tartása esetén.
+(2) A küldöttgyűlés tagjai számára a tervezet kézhezvételétől számított legalább öt napot kell biztosítani a határozat tervezet áttanulmányozására, és ezen határidő elteltét követően legalább nyolcnapos határidőt kell biztosítani arra, hogy szavazatukat megküldjék az alapszabályban meghatározottak szerint az elnök részére.
 
-(4) Ha az országos küldöttgyűlési tagok egyötöde kívánja az országos küldöttgyűlés összehívását, és ezen igényüket a határozat tervezet áttanulmányozására biztosított időszak alatt az alapszabályban meghatározottak szerint az elnök részére bejelentik, az országos küldöttgyűlés ülését az elnöknek össze kell hívnia.
+(3) Az ülés tartása nélküli döntéshozatal során e törvénynek a határozatképességre és szavazásra vonatkozó rendelkezéseit azzal az eltéréssel kell alkalmazni, hogy a határozathozatali eljárás akkor eredményes, ha legalább annyi szavazatot megküldenek az alapszabályban meghatározottak szerint az elnök részére, amennyi küldöttgyűlési tag jelenléte a határozatképességéhez szükséges lenne ülés tartása esetén.
 
-(5) A szavazásra megállapított határidő utolsó napját követő három napon belül – ha valamennyi országos küldöttgyűlési tag szavazata ezt megelőzően érkezik meg, akkor az utolsó szavazat beérkezésének napjától számított három napon belül – az elnök megállapítja a szavazás eredményét, és azt legkésőbb három napon belül közli az országos küldöttgyűlési tagokkal. A határozathozatal napja a szavazási határidő utolsó napja, ha valamennyi szavazat korábban beérkezik, akkor az utolsó szavazat beérkezésének napja.
+(4) Ha a küldöttgyűlési tagok egyötöde kívánja a küldöttgyűlés összehívását, és ezen igényüket a határozat tervezet áttanulmányozására biztosított időszak alatt az alapszabályban meghatározottak szerint az elnök részére bejelentik, a küldöttgyűlés ülését az elnöknek össze kell hívnia.
 
-20/B. § (1) Az alapszabály lehetővé teheti, hogy az országos küldöttgyűlés az országos küldöttgyűlés tagjainak személyes megjelenés helyett elektronikus hírközlő eszköz igénybevételével kerüljön megtartásra. Az alapszabály az igénybe vehető elektronikus hírközlő eszközöket, valamint azok alkalmazásának feltételeit és módját úgy határozza meg, hogy az országos küldöttgyűlés tagjai azonosítása és az országos küldöttgyűlési tagok közötti kölcsönös és korlátozásmentes kommunikáció biztosított legyen.
+(5) A szavazásra megállapított határidő utolsó napját követő három napon belül – ha valamennyi küldöttgyűlési tag szavazata ezt megelőzően érkezik meg, akkor az utolsó szavazat beérkezésének napjától számított három napon belül – az elnök megállapítja a szavazás eredményét, és azt legkésőbb három napon belül közli a küldöttgyűlési tagokkal. A határozathozatal napja a szavazási határidő utolsó napja, ha valamennyi szavazat korábban beérkezik, akkor az utolsó szavazat beérkezésének napja.
 
-(2) Az országos küldöttgyűlési tag az országos küldöttgyűlési ülésén jogait személyes részvétel helyett elektronikus hírközlő eszközök igénybevételével akkor gyakorolhatja, ha ezt az alapszabály lehetővé teszi. Az alapszabály az igénybe vehető elektronikus hírközlő eszközöket, valamint azok alkalmazásának feltételeit és módját úgy határozza meg, hogy az országos küldöttgyűlési tag azonosítása és az országos küldöttgyűlési tagok közötti kölcsönös és korlátozásmentes kommunikáció biztosított legyen.
+20/B. § (1) Az alapszabály lehetővé teheti, hogy a küldöttgyűlés a küldöttgyűlés tagjainak személyes megjelenés helyett elektronikus hírközlő eszköz igénybevételével kerüljön megtartásra. Az alapszabály az igénybe vehető elektronikus hírközlő eszközöket, valamint azok alkalmazásának feltételeit és módját úgy határozza meg, hogy a küldöttgyűlés tagjai azonosítása és a küldöttgyűlési tagok közötti kölcsönös és korlátozásmentes kommunikáció biztosított legyen.
 
-(3) Az elektronikus hírközlő eszköz alkalmazásával tartott országos küldöttgyűlésen elhangzottakat és meghozott határozatokat úgy kell rögzíteni, hogy azok utóbb is ellenőrizhetőek legyenek.
+(2) A küldöttgyűlési tag a küldöttgyűlési ülésén jogait személyes részvétel helyett elektronikus hírközlő eszközök igénybevételével akkor gyakorolhatja, ha ezt az alapszabály lehetővé teszi. Az alapszabály az igénybe vehető elektronikus hírközlő eszközöket, valamint azok alkalmazásának feltételeit és módját úgy határozza meg, hogy a küldöttgyűlési tag azonosítása és a küldöttgyűlési tagok közötti kölcsönös és korlátozásmentes kommunikáció biztosított legyen.
 
-20/C. § A megyei (fővárosi) küldöttgyűlésre a 20/A. és 20/B. §-ban foglaltakat kell alkalmazni.
+(3) Az elektronikus hírközlő eszköz alkalmazásával tartott küldöttgyűlésen elhangzottakat és meghozott határozatokat úgy kell rögzíteni, hogy azok utóbb is ellenőrizhetőek legyenek.
 
-### Az agrárkamara megyei szervezete
+#### 20/C. §
 
-21. § (1) A megyékben, valamint a fővárosban az alapszabályban meghatározottak szerint működik az agrárkamara területi szervezete.
-
-(2) A megyei (fővárosi) küldöttgyűlés az agrárkamara területi önkormányzatiságának szervezete.
-
-(3) A megyei (fővárosi) küldöttgyűlés feladata:
-
-- a) az agrárkamara területi szervezete elnökének, valamint alapszabályban meghatározott tisztségviselőinek megválasztása,
-- b) az országos küldöttek megválasztása,
-- c) az alapszabályban meghatározott döntések meghozatala.
-
-(4) A megyei (fővárosi) elnök:
-
-- a) tagja az országos küldöttgyűlésnek,
-- b) tagja az országos elnökségnek, továbbá
-- c) ellátja az e törvényben, valamint az alapszabályban meghatározott feladatokat.
-
-(5) Az agrárkamara megyei (fővárosi) szervezetében az alapszabályban meghatározottak szerinti testületi szervek működnek.
+#### 21. §
 
 ### Az elnökség
 
-22. § (1) Az elnökség feladata az országos küldöttgyűlések közötti időszakban, az országos küldöttgyűlés határozatainak megfelelően az agrárkamara működésének irányítása. Az elnökség testületi szerv.
+22. § (1) Az elnökség az agrárkamara stratégiai irányító és ellenőrző testülete, amely a küldöttgyűlés határozatai és az agrárkamara alapszabálya alapján meghatározza az agrárkamara működésének fő stratégiai irányait, valamint ellenőrzi azok végrehajtását.
 
-(2) Az elnökség tagjai:
+(2) Az elnökség tíz tagból áll.
 
-- a) az agrárkamara elnöke,
-- b) az agrárkamara alelnökei,
-- c) az agrárkamara megyei szervezetének elnökei,
-- d) országos etikai bizottság elnöke.
+(3) Az elnökség tagjait a küldöttgyűlés saját tagjai közül maga választja.
 
-(3) Az elnökség ülésein az agrárkamara főigazgatója, valamint az országos kamarai osztályok elnökei állandó meghívottként tanácskozási és javaslattételi joggal vesznek részt.
+(4) Az elnökség tagjának megbízatása az új elnökség megválasztásáig, de legfeljebb öt évre szól.
 
-### Az elnök, az alelnökök
+(5) Az elnöki tisztség betöltésének a 23. § (4) bekezdése szerinti megszűnése nem érinti az érintett személy elnökségi tagságát.
 
-23. § (1) Az agrárkamarát az elnök önállóan képviseli. Az elnök a képviseleti jogát a 23. § (2) bekezdés szerinti alelnökre, az agrárkamara megyei szervezetének elnökére, az agrárkamara alkalmazásában álló személyre írásban átruházhatja. Az elnök a főigazgató akadályoztatása esetén, valamint ha a főigazgató tisztség nincs betöltve, a főigazgatói jogkörök gyakorlását magához vonhatja, illetve e jogkör gyakorlását az elnök általános helyettesítésével kapcsolatos feladatok ellátásáért felelős alelnökre, a főigazgató helyettesítésére az agrárkamara szervezeti és működési szabályzata alapján feljogosított személyre ruházhatja át.
+(6) A küldöttgyűlés az elnökség megválasztásával egyidejűleg meghatározza az elnöki tisztség betöltésének rotációs sorrendjét.
 
-(2) Az agrárkamara országos küldöttgyűlése alelnököket választ.
+(7) Az elnökség
 
-(2a) Az alelnökök feladatkörükben felelnek a mikro-, kis- és középvállalkozásokkal kapcsolatos ügyek intézéséért is.
+- a) a küldöttgyűlés határozatai és az agrárkamara alapszabálya alapján meghatározza az agrárkamara hosszú távú stratégiai céljait és működésének fő irányait;
+- b) elfogadja az agrárkamara főbb célkitűzéseit;
+- c) meghatározza a főigazgató számára az agrárkamara stratégiai céljaiból következő főbb feladatokat és teljesítménykövetelményeket;
+- d) kinevezi a főigazgatót, valamint gyakorolja felette a munkaviszony létesítésével és megszüntetésével kapcsolatos jogokat;
+- e) megtárgyalja és elfogadja a főigazgató és az ellenőrző bizottság által előterjesztett, az agrárkamara működéséről, gazdálkodásáról és stratégiai céljainak megvalósulásáról szóló beszámolókat;
+- f) figyelemmel kíséri az agrárkamara gazdálkodásának, vagyongazdálkodásának és pénzügyi helyzetének alakulását;
+- g) elfogadja az agrárkamara éves működési tervének és költségvetésének stratégiai kereteit, valamint a küldöttgyűlés elé terjeszti az éves költségvetésre vonatkozó javaslatot;
+- h) ellenőrzi a küldöttgyűlés és az elnökség ügyintéző szervezetre vonatkozó határozatainak végrehajtását;
+- i) meghatározza az agrárkamara szakmai tevékenységének stratégiai prioritásait;
+- j) a küldöttgyűlés elé terjeszti az agrárkamara stratégiai jelentőségű ügyeit;
+- k) megválasztja az Agrárkamarai Választottbíróság elnökét és kijelöli a választottbírókat;
+- l) megválasztja az etikai bizottság tagjait;
+- m) ellátja mindazokat a további, stratégiai irányítással és ellenőrzéssel kapcsolatos feladatokat, amelyeket e törvény vagy az alapszabály a hatáskörébe utal.
 
-(3) A kamarai osztályok szakmai tevékenységét – az alapszabályban meghatározottak szerint – az alelnök felügyeli.
+(8) Az elnökség és a tagjai a főigazgató számára egyedi utasítást az agrárkamara operatív működésére vonatkozóan nem adhatnak.
 
-(4) Az alapszabály az alelnököket felhatalmazhatja az agrárkamara általános vagy meghatározott ügyekben történő képviseletére.
+(9) Az elnökség és a tagjai az operatív működés körébe tartozó feladatokat és döntési hatásköröket a főigazgatótól nem vonhatják el, és azokat a főigazgató helyett nem gyakorolhatják.
 
-(5) A kamara elnöke és alelnöke a feladataikat csak személyesen láthatják el. Az elnök és az alelnökök a feladatuk elvégzése során a törvényeknek, valamint a kamara alapszabályának és más önkormányzati szabályzatának alávetve a kamara érdekében járnak el. Az elnök és az alelnökök alkalmazásával összefüggésben a jogviszony létesítése és megszüntetése tekintetében az országos küldöttgyűlés, egyebekben az elnökség határoz.
+(10) Az elnökség és a tagjai a (7) bekezdésben meghatározott feladatok ellátása során a főigazgatótól, illetve az agrárkamara ügyintéző szervezetének szervezeti egységeitől a feladatkörükbe tartozó kérdésekben tájékoztatást, adatot és beszámolót kérhetnek a főigazgató tájékoztatása mellett.
+
+(11) Az elnökség ülésein az agrárkamara főigazgatója állandó meghívottként tanácskozási és javaslattételi joggal vesz részt.
+
+(12) Az agrárkamara ügyintéző szervezetének szervezeti és működési szabályzatát a főigazgató javaslata alapján az elnökség állapítja meg.
+
+### Az elnök, a társelnökök
+
+23. § (1) Az agrárkamara képviseletére az elnök, továbbá a főigazgató – az alapszabályban meghatározottak szerint – önállóan jogosult.
+
+(2) Az elnök vezeti az elnökség üléseit, gondoskodik az elnökség határozatainak végrehajtásáról, valamint ellátja az e törvényben és az alapszabályban meghatározott feladatokat.
+
+(3) Az elnöki tisztséget az elnökség tagjai rotációs sorrend alapján, külön választás nélkül, egymást követően, hat hónapos időtartamban töltik be, azzal, hogy a rotációs sorrendben utolsó elnök – ha e törvény eltérően nem rendelkezik – megbízatása az új elnökség megválasztásáig tart.
+
+(4) Az elnöki tisztség betöltésére vonatkozó megbízatás az adott hat hónapos elnöki időszak első napján kezdődik és annak utolsó napján szűnik meg, a (3) bekezdésben foglalt eltéréssel.
+
+(5) Az elnök a képviseleti jogát az alapszabályban meghatározottak szerint átruházhatja.
+
+(6) Az elnöki tisztséget betöltő elnökségi tagnak az elnökségi tagsági jogviszonya megszűnése vagy akadályoztatása esetén az elnöki feladatokat a rotációs sorrendben következő, elnöki tisztség betöltésére jogosult elnökségi tag látja el.
+
+23/A. § (1) Az elnök munkájának folytonossága, támogatása és az elnöki tisztség átadásának, illetve átvételének biztosítása érdekében az elnök mellett egyazon elnökségben a rotációs sorrendben közvetlenül megelőző és közvetlenül következő elnöki időszak elnöke társelnökként működik közre.
+
+(2) Az (1) bekezdés szerinti társelnökök:
+
+- a) a közvetlenül megelőző elnöki időszak elnöke mint leköszönő társelnök, valamint
+- b) a közvetlenül következő elnöki időszak elnöke mint soron következő társelnök.
+
+(3) A társelnökök feladata
+
+- a) az elnöki feladatok folyamatosságának biztosítása;
+- b) az elnök munkájának támogatása;
+- c) a folyamatban lévő ügyek átadásának és átvételének elősegítése;
+- d) az elnöki időszakok közötti szakmai és szervezeti folyamatosság biztosítása.
+
+(4) A társelnöki tisztség önálló képviseleti jogot nem keletkeztet.
+
+(5) A társelnökök feladatainak és az elnökkel való együttműködésük részletes szabályait az alapszabály állapítja meg.
 
 ### Az ellenőrző bizottság
 
-24. § (1) Az országos küldöttgyűlés legalább háromtagú ellenőrző bizottságot választ. Az ellenőrző bizottság testületi szerv, amely elnökét tagjai közül maga választja.
+24. § (1) A küldöttgyűlés legalább háromtagú ellenőrző bizottságot választ. Az ellenőrző bizottság testületi szerv, amely elnökét tagjai közül maga választja.
 
 (2) Az ellenőrző bizottság vizsgálja, hogy az agrárkamara tevékenysége, gazdálkodása megfelel-e a jogszabályoknak, az agrárkamara alapszabályának és más önkormányzati szabályzatainak. Az ellenőrző bizottság vizsgálja a gazdálkodás célszerűségét is.
 
@@ -725,90 +710,80 @@ felelős.
 
 (4) Az ellenőrző bizottság köteles az agrárkamara gazdálkodását legalább évenként független könyvvizsgálóval megvizsgáltatni.
 
-(5) Az országos küldöttgyűlés az agrárkamara éves költségvetéséről és az éves beszámolóról valamint a mérlegről csak az ellenőrző bizottság véleményének ismeretében dönthet.
+(5) A küldöttgyűlés az agrárkamara éves költségvetéséről és az éves beszámolóról csak az ellenőrző bizottság véleményének ismeretében dönthet.
 
-(6) Az ellenőrző bizottság tevékenységéről az országos küldöttgyűlésnek számol be, tagjai részére feladataik ellátása körében utasítás nem adható.
+(6) Az ellenőrző bizottság tevékenységéről a küldöttgyűlésnek számol be, tagjai részére feladataik ellátása körében utasítás nem adható.
 
 25. § (1) Az ellenőrző bizottság felhívja az elnökséget a szükséges intézkedések megtételére annak érdekében, hogy az agrárkamara tevékenysége, gazdálkodása megfeleljen a jogszabályoknak, a kamara alapszabályának és más önkormányzati szabályzatainak, továbbá a gazdálkodási célszerűségnek is.
 
-(2) Ha az elnökség nem tesz eleget a felhívásnak, az ellenőrző bizottság kezdeményezi az országos küldöttgyűlés összehívását.
+(2) Ha az elnökség nem tesz eleget a felhívásnak, az ellenőrző bizottság kezdeményezi a küldöttgyűlés összehívását.
 
-(3) Az ellenőrző bizottság elnöke összehívja az országos küldöttgyűlést, ha az elnökség nem tesz eleget erre vonatkozó kötelességének.
+(3) Az ellenőrző bizottság elnöke összehívja a küldöttgyűlést, ha az elnökség nem tesz eleget erre vonatkozó kötelességének.
 
 ### Az etikai bizottság
 
-26. § (1) Az etikai bizottság látja el – az etikai szabályok megállapítása kivételével – a 14. § (2) bekezdés a)–c) és g)–h) pontjában meghatározott agrárkamarai feladatokat. Az agrárkamara tisztségviselői az etikai bizottság tevékenységében – szükség szerint – közreműködnek. Az etikai bizottság testületi szerv, amelynek tagjait az országos küldöttgyűlés, elnökét tagjai közül maga választja.
+26. § (1) Az etikai bizottság látja el – az etikai szabályok megállapítása kivételével – a 14. § (2) bekezdés a)–c) és g) pontjában meghatározott agrárkamarai feladatokat. Az agrárkamara tisztségviselői az etikai bizottság tevékenységében – szükség szerint – közreműködnek. Az etikai bizottság testületi szerv, amelynek tagjait az elnökség, elnökét tagjai közül maga választja.
 
 (2) Az etikai bizottság elnöke a bizottság feladatkörében képviseli az agrárkamarát. E jogkörét esetenként vagy az ügyek meghatározott csoportjaira nézve a bizottság tagjaira írásban átruházhatja.
 
 ### A főigazgató és a kamara ügyintéző szervezete
 
-27. § (1) A főigazgató az agrárkamara országos ügyintéző szervezetének a vezetője, aki az agrárkamarával munkaviszonyban áll.
+27. § (1) A főigazgató az agrárkamara ügyintéző szervezetének a vezetője, aki felel az agrárkamara operatív működésének irányításáért és a küldöttgyűlés, valamint az elnökség döntéseinek végrehajtásáért. A főigazgató helyettesítésére – ideértve a képviseleti jogának átruházását is – vonatkozó szabályokat az agrárkamara szervezeti és működési szabályzatában kell megállapítani.
 
-(2) Főigazgató csak az lehet, aki a kormányzati igazgatásról szóló törvény szerint kormányzati szolgálati viszonyba kinevezhető. A főigazgató kinevezését megelőzően annak személyéről a miniszter véleményét ki kell kérni.
+(2) A főigazgató az agrárkamarával munkaviszonyban áll, jogviszonyára a munka törvénykönyvét kell alkalmazni azzal, hogy főigazgató csak az lehet, aki megfelel a kormányzati igazgatásról szóló törvény szerinti, kormányzati szolgálati jogviszony létrehozására vonatkozó feltételeknek. A főigazgató kinevezését megelőzően annak személyéről a miniszter véleményét ki kell kérni.
 
-(3) A főigazgató felett a munkáltatói jogokat az elnök gyakorolja, azzal, hogy a munkaviszony létesítéséről, megszüntetéséről csak az elnökség egyetértésével dönthet.
+(3) A főigazgató felett a 22. § (7) bekezdés d) pontjában nem szabályozott munkáltatói jogokat az elnök gyakorolja.
 
-(4) A főigazgatót az elnök irányítja.
+(4) A főigazgató tevékenységét az elnökség a 22. § (7) bekezdésében meghatározott stratégiai és ellenőrzési feladatkörében ellenőrzi.
 
-(5) A főigazgató az agrárkamara ügyintéző szervezetében dolgozó munkavállalók felett a munkáltatói jogokat – a (6), a (7) bekezdésben foglalt eset kivételével – önállóan gyakorolja.
+(5) A főigazgató az agrárkamara ügyintéző szervezetében dolgozó munkavállalók felett a munkáltatói jogokat önállóan gyakorolja.
 
-(6) A főigazgató megyei (fővárosi) ügyintéző szervezet vezetője felett a munkáltatói jogokat a főigazgató gyakorolja, azzal, hogy a munkaviszony létesítéséről, megszüntetéséről csak az agrárkamara adott megyei szervezete elnökével történt előzetes egyeztetés alapján dönthet.
+(6) A főigazgatóra a 30. § (2) és (2a) bekezdése szerinti összeférhetetlenségi szabályokat kell alkalmazni.
 
-(7) Az elnök közvetlen irányítása alá tartozó szervezeti egység vezetője felett a munkáltatói jogokat az elnök, az érintett szervezeti egység munkavállalói felett pedig az elnök által irányított szervezeti egység vezetője gyakorolja.
+(7) Az agrárkamara hatáskörébe utalt közigazgatási ügyekben az agrárkamara szervezeti és működési szabályzatában meghatározottak szerint a főigazgató a közigazgatási szerv vezetőjeként jár el. Ezekben az ügyekben ügyintézőként csak az járhat el, aki a kormányzati igazgatásról szóló törvény szerint kormánytisztviselőnek kinevezhető.
 
-(8) Az igazgató az agrárkamara országos ügyintéző szervezet önálló szervezeti egységének, a megyei (fővárosi) ügyintéző szervezetének vezetője, aki az agrárkamarával munkaviszonyban áll. Igazgató csak az lehet, aki a kormányzati igazgatásról szóló törvény szerint kormányzati szolgálati viszonyba kinevezhető.
-
-(9) Az igazgatót az agrárkamara szervezeti és működési szabályzatában meghatározottak szerint az elnök, valamint a főigazgató irányítja.
-
-(10) Az agrárkamara hatáskörébe utalt közigazgatási ügyekben az agrárkamara szervezeti és működési szabályzatában meghatározottak szerint a főigazgató a közigazgatási szerv vezetőjeként jár el. Ezekben az ügyekben ügyintézőként csak az járhat el, aki a kormányzati igazgatásról szóló törvény szerint kormánytisztviselőnek kinevezhető.
-
-(11) Az agrárkamara ügyintéző szervezete országos és megyei ügyintéző szervezetekből áll. Az agrárkamara ügyintéző szervezetének szervezeti és működési szabályzatát a főigazgató javaslata alapján az alapszabályban rögzítettek szerint az elnök állapítja meg.
-
-27/A. § Ha törvény vagy kormányrendelet rendelkezése alapján valamely közigazgatási hatósági eljárás lefolytatására az agrárkamara jogosult, – jogszabály eltérő rendelkezése hiányában – első fokon a 15/B. §-ban meghatározott ügyek kivételével az agrárkamara megyei ügyintéző szervezete jár el. A 15/B. §-ban meghatározott feladatokat a központi ügyintéző szervezet látja el. A megyei ügyintéző szervezet döntése ellen fellebbezésnek van helye, amelynek elbírálására az agrárkamara országos ügyintéző szervezete jogosult.
+27/A. § Ha törvény vagy kormányrendelet rendelkezése alapján valamely közigazgatási hatósági eljárás lefolytatására az agrárkamara jogosult, – jogszabály eltérő rendelkezése hiányában – az eljárást az agrárkamara ügyintéző szervezete folytatja le.
 
 #### 28. §
 
 ### Az agrárkamara tisztségviselőire vonatkozó közös rendelkezések
 
-29. § Az agrárkamara tisztségviselői:
+29. § A küldöttgyűlés által választott tisztségviselők:
 
-- a) az elnök, az alelnökök, az elnökség tagja;
-- b) az ellenőrző bizottság elnöke;
-- c) az etikai bizottság elnöke;
-- d) a főigazgató;
-- e) a területi szervezet elnöke.
+- a) az elnökség tagjai,
+- b) az ellenőrző bizottság tagjai.
 
-30. § (1) Agrárkamarai tisztségre választható a pártoló és a tiszteletbeli tag kivételével minden agrárkamarai tag, – valamint a gazdálkodó szervezet esetében a gazdálkodó szervezet nevében eljáró törvényes képviselő, – ha büntetlen előéletű és vele szemben összeférhetetlenségi ok nem áll fenn.
+30. § (1) A 29. § szerinti tisztségre választható a pártoló és a tiszteletbeli tag kivételével minden agrárkamarai tag, ha büntetlen előéletű és vele szemben összeférhetetlenségi ok nem áll fenn.
 
-(2) Összeférhetetlen az agrárkamarai tisztség viselésével, ha a tag megválasztása napján vagy az agrárkamarai tisztség viselésének időtartama alatt
+(2) Összeférhetetlen a 29. § szerinti tisztség viselésével, ha a tag megválasztása napján vagy a 29. § szerinti tisztség viselésének időtartama alatt
 
 - a) országgyűlési képviselők választásán országos listát állító jelölő szervezet listáján vagy az Európai Parlament tagjainak választásán listát állító párt listáján szerepel, egyéni országgyűlési képviselőjelölt, vármegyei közgyűlés elnöke vagy tagja, polgármester vagy politikai pártban tisztséget tölt be,
 - b) a kormányzati igazgatásról szóló törvény szerinti politikai felsővezető, vagy
 - c) az agrártámogatási rendszerben az államháztartásról szóló törvény szerinti támogatóként eljáró kormánytisztviselő.
 
-(2a) Összeférhetetlen az agrárkamarai tisztség viselésével továbbá, ha a (2) bekezdésben foglalt összeférhetetlenségi ok a tag agrárkamarai tisztségre történő megválasztását megelőző tíz éven belül állt fenn.
+(2a) Összeférhetetlen a 29. § szerinti tisztség viselésével továbbá, ha a (2) bekezdésben foglalt összeférhetetlenségi ok a tag agrárkamarai tisztségre történő megválasztását megelőző tíz éven belül állt fenn.
 
-(3) Nem viselhet tisztséget az agrárkamarában, aki
+(3) Nem viselhet a 29. § szerinti tisztséget az agrárkamarában, aki
 
-- a) nem választható küldöttnek;
-- b) Magyarországon nem rendelkezik állandó lakóhellyel.
+- a) nem lehet küldött;
+- b) Magyarországon nem rendelkezik lakóhellyel vagy székhellyel;
+- c) nem rendelkezik felsőfokú végzettséggel.
 
 (4) A (2) bekezdés c) pontja szerinti összeférhetetlenségi ok fennállása kérdésében – amennyiben az kétséges – az agrárpolitikáért felelős miniszter nyilatkozata az irányadó.
 
-(5) A tisztségviselő azonos agrárkamarai szervezeten belül egyidejűleg egy agrárkamarai tisztséget tölthet be és egy szavazati jog illeti meg. A területi szervezet elnöke nem lehet egyidejűleg az országos szervezet főigazgatója.
+(5) A 29. § szerinti tisztségviselő egyidejűleg egy 29. § szerinti tisztséget tölthet be.
 
-(6) Az elnökségnek, az etikai és a felügyelő bizottságnak a tagjai nem lehetnek egymásnak közeli hozzátartozói és munkakörükben egymás alá- és fölérendeltjei.
+(6) Az elnökségnek, az etikai és az ellenőrző bizottságnak a tagjai nem lehetnek egymásnak közeli hozzátartozói és munkakörükben egymás alá- és fölérendeltjei.
 
 (7) A (2), (2a), (3), (5) és (6) bekezdésben megjelölt összeférhetetlenségi ok fennállásáról, valamint annak 15 napon belül történő megszüntethetőségének lehetőségéről – ha a megszüntetés az összeférhetetlenséget megalapozó ok természete alapján lehetséges – az érintett a megválasztása előtt köteles nyilatkozni. Amennyiben az összeférhetetlenség a választást követően merül fel, az érintett az attól számított tizenöt napon belül köteles az összeférhetetlenséget megszüntetni. Az összeférhetetlenség 15 napon belüli megszüntetéséről az érintett a választására jogosult testületet haladéktalanul tájékoztatja.
 
-(8) Ha az érintett az összeférhetetlenségi okot a (7) bekezdésben foglalt határidőn belül nem szünteti meg, vagy az összeférhetetlenséget megalapozó ok annak természete miatt nem szüntethető meg, az összeférhetetlenség kimondásáról az elnökség, területi szervezet tisztségviselője esetében – ide nem értve a területi szervezet elnökét – a területi szervezet elnöke határoz bárki kezdeményezésére vagy hivatalból.
+(8) Ha az érintett az összeférhetetlenségi okot a (7) bekezdésben foglalt határidőn belül nem szünteti meg, vagy az összeférhetetlenséget megalapozó ok annak természete miatt nem szüntethető meg, az összeférhetetlenség kimondásáról az elnökség határoz bárki kezdeményezésére vagy hivatalból. Az összeférhetetlenség kimondásának napján a 29. § szerinti tisztségviselő ezen jogviszonya megszűnik.
 
-(9) Az agrárkamara elnöke, alelnöke, az elnökség tagja, az országos kamarai osztályok elnökei, a területi szervezet elnöke, alelnöke e tevékenységével kapcsolatban kizárólag a tevékenysége ellátásával összefüggő, indokolt és számlával igazolt költségeinek megtérítésére jogosult, részére a költségtérítésen felül egyéb jogcímen személyi juttatást megállapítani nem lehet.
+(9) Az etikai bizottság tagjaira a (2) és (2a) bekezdés, valamint a 37. § (2) bekezdése szerinti szabályokat kell alkalmazni.
 
 ### Egyéb szervek, szervezeti egységek
 
-31. § (1) Az agrárkamarán belül testületi szervként szakmai osztályokat kell létrehozni.
+31. § (1) Az agrárkamarán belül testületi szervként az alapszabályban meghatározott szakmai tagozatokat kell létrehozni. Az egyes szakmai tagozatokat az elnökség adott szakterületért felelős tagja vezeti.
 
 (2) Az agrárkamara feladatainak ellátásához további szervezeti egységeket hozhat létre. Ebben az esetben meg kell állapítani a szervezeti egységek feladatkörét, továbbá az agrárkamara más szerveivel való kapcsolódásuk rendjét.
 
@@ -816,31 +791,47 @@ felelős.
 
 32. § (1) Az agrárkamara a választottbíráskodásról szóló törvény rendelkezéseivel összhangban állandó választottbíróságot működtet.
 
-(2) Az állandó választottbíróság tagjait az országos küldöttgyűlés öt évre választja meg.
+(2)
 
 (3) Az agrárkamara tagjai közötti agrárgazdasági tevékenységgel összefüggő szerződésben választottbíróságként csak az agrárkamara mellett működő választottbíróság köthető ki. Az ezzel ellentétes választottbírósági kikötés semmis.
 
 ### VI. Fejezet — VÁLASZTÁSI SZABÁLYOK
 
-33. § Az agrárkamarai választási eljárási szabályoknak biztosítani kell az agrár- és élelmiszer-gazdaság, valamint a vidékfejlesztés szereplőinek ágazatok szerinti, arányos képviseletét, egyéni jelöltek állításán keresztül.
+33. § (1) Az agrárkamarai választási eljárási szabályoknak biztosítaniuk kell az agrár- és élelmiszer-gazdaság, valamint a vidékfejlesztés szereplőinek ágazatok szerinti, arányos képviseletét.
 
-#### 34. §
+(2) A küldöttgyűlés legfeljebb hatvan tagját a megyékben és a fővárosban a tagok közvetlenül választják. Minden megyében és a fővárosban legfeljebb három-három küldöttet kell választani.
 
-#### 35. §
+(3) A küldöttgyűlés további legfeljebb száznegyven tagját az ország egész területére kiterjedően működő olyan köztestületek vagy egyesületek delegálják, amelyek alaptevékenysége körébe tartozik az agrárgazdaság valamely ágazatához kapcsolódó szakmai képviselet ellátása (a továbbiakban: agrárgazdaságban működő szakmai szervezetek). Az agrárgazdaságban működő szakmai szervezetek közül az elismert szakmaközi szervezet legfeljebb három, minden más szervezet legfeljebb kettő küldöttet delegálhat a küldöttgyűlésbe.
+
+(4) A (2) bekezdés szerinti küldöttek megválasztására, valamint a (3) bekezdés szerinti szervezetek meghatározására, a küldöttek delegálására, a küldöttgyűlés tagja megbízatásának keletkezésére és megszűnésére, valamint a megüresedett küldötti hely betöltésére vonatkozó részletes szabályokat az alapszabály állapítja meg.
+
+34. § (1) Az alakuló küldöttgyűlés megtartására, illetve az agrárkamarai választásra vonatkozó részletes szabályokat – a törvényben, valamint az agrárkamara alapszabályában foglaltakkal összhangban – a küldöttgyűlés által elfogadott eljárási szabályzat határozza meg, a 19. § (4) bekezdésében foglaltaknak megfelelően.
+
+(2) Az alakuló küldöttgyűlést az alapszabályban foglaltak szerint megalakított Országos Kamarai Választási Bizottság (a továbbiakban: OKVB) hívja össze, és azt az elnökség megválasztásáig az OKVB elnöke vezeti.
+
+(3) Az egyenlő szavazati jog biztosítása mellett az agrárkamarai választás eljárási szabályainak figyelemmel kell lenniük a tagok és a küldöttek ágazati érdekeinek arányos és kiegyensúlyozott megjelenítésére.
+
+(4) A küldöttválasztáson szavazásra jogosult kamarai tagok jegyzékét (a továbbiakban: választási tagjegyzék) a küldöttgyűlési küldöttek választására vonatkozó szabályok szerint kell összeállítani. A választási tagjegyzék az agrárkamara tagjegyzékén alapul. A választási tagjegyzék a választás napját legfeljebb hat hónappal megelőző időpont szerinti tagjegyzék állapot alapján is meghatározható. A választási tagjegyzékre a 7/A. § rendelkezéseit kell alkalmazni.
+
+35. § (1) A küldöttek, valamint az agrárkamara választott tisztségviselői legfeljebb ötéves időtartamra választhatók meg, és – ha az alapszabály eltérően nem rendelkezik – újraválaszthatók.
+
+(2) A küldöttek, valamint az agrárkamara választott tisztségviselőinek megbízatása az (1) bekezdés szerinti időtartamon belül az adott tisztségre történő új választás időpontjával szűnik meg.
+
+(3) Az agrárkamara választott tisztségviselőjét az őt megválasztó szerv visszahívhatja. A visszahívás feltételeit és eljárási szabályait az alapszabály határozza meg.
 
 #### 36. §
 
-37. § (1) Ha e törvény eltérően nem rendelkezik, országos, illetve megyei küldöttnek
+37. § (1) Ha e törvény eltérően nem rendelkezik, küldött
 
-- a) az a gazda választható, aki nagykorú, és az agrárkamara tagja,
-- b) az a gazdálkodó szervezet választható, amely az agrárkamara tagja.
+- a) az a gazda lehet, aki nagykorú és az agrárkamara tagja,
+- b) az a gazdálkodó szervezet lehet, amely az agrárkamara tagja.
 
-(2) Nem választható országos, illetve megyei küldöttnek, aki
+(2) Nem lehet küldött, aki
 
-- a) cselekvőképességet korlátozó vagy kizáró gondnokság alatt áll;
+- a) cselekvőképességet részlegesen vagy teljesen korlátozó gondnokság alatt áll;
 - b) büntetett előéletű.
 
-(3) Gazdálkodó szervezet törvényes képviselője a gazdálkodó szervezet országos, illetve megyei küldötti jogait abban az esetben gyakorolhatja, ha vele szemben a (2) bekezdésben foglalt kizárási ok nem áll fenn.
+(3) Gazdálkodó szervezet képviselője a gazdálkodó szervezet küldötti jogait abban az esetben gyakorolhatja, ha vele szemben a (2) bekezdésben foglalt kizárási ok nem áll fenn.
 
 ### VII. Fejezet — AZ AGRÁRKAMARA MŰKÖDÉSE
 
@@ -856,7 +847,7 @@ felelős.
 
 (3) Az agrárkamara feladatai ellátása során kifejtett tevékenysége nem sértheti a tisztességtelen piaci magatartás és a versenykorlátozás tilalmáról szóló törvényben, valamint az Európai Unió működéséről szóló szerződésben (különösen a szerződés 101. és 102. cikkében) és az európai uniós jogi aktusokban foglaltakat.
 
-40. § Az agrárkamara az agrárgazdaság szereplőinek általános és együttes érdekét tömörítő, megfogalmazó és az összérdeket képviselő szervezet, ezért az egyes osztályok ágazati érdekeinek képviseletét más osztályok érdekével szemben nem képviselheti. Az osztályok egymás közötti belső egyeztetésének folyamatát az alapszabályban vagy a szervezeti és működési szabályzatban kell meghatározni.
+40. § Az agrárkamara az agrárgazdaság szereplőinek általános és együttes érdekét tömörítő, megfogalmazó és az összérdeket képviselő szervezet, ezért az egyes szakmai tagozatok ágazati érdekeinek képviseletét más szakmai tagozatok érdekével szemben nem képviselheti. A szakmai tagozatok egymás közötti belső egyeztetésének folyamatát az alapszabályban vagy a szervezeti és működési szabályzatban kell meghatározni.
 
 ### VIII. Fejezet — AZ AGRÁRKAMARA MŰKÖDÉSÉNEK PÉNZÜGYI FORRÁSAI
 
@@ -950,11 +941,11 @@ felelős.
 
 47/A. § (1) Az agrárkamara soron következő országos tisztségviselő-választását 2026. szeptember 1. napját követően lehet megtartani.
 
-(2) A kamarai biztos a feladatait az agrárkamara e törvénynek a Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló 2012. évi CXXVI. törvény módosításáról szóló 2026. évi XLI. törvénnyel (a továbbiakban: Módtv2.) megállapított 33. §-sal összhangban álló választási szabályok értelmében lebonyolított eredményes országos tisztségviselő-választás lezárultát követő nyolcadik napig, de legfeljebb 2026. december 31. napjáig látja el.
+(2) A kamarai biztos a feladatait az agrárkamara e törvénynek a Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló 2012. évi CXXVI. törvény módosításáról szóló 2026. évi LXXXIV. törvénnyel megállapított 33. §-sal összhangban álló választási szabályok értelmében lebonyolított eredményes országos tisztségviselő-választás lezárultát követő nyolcadik napig, de legfeljebb 2027. március 31. napjáig látja el.
 
 (3) A (2) bekezdés szerinti feltétel bekövetkezésének naptári napját az agrárpolitikáért felelős miniszter annak ismertté válását követően a Magyar Közlönyben haladéktalanul közzétett egyedi határozatával állapítja meg.
 
-(4) E törvénynek a Módtv2.-vel módosított 30. § (2) bekezdése alapján felmerülő összeférhetetlenségi okra vonatkozó nyilatkozatokat a Módtv2. hatálybalépését követő 15 napon belül kell megtenni.
+(4) E törvénynek a a Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló 2012. évi CXXVI. törvény módosításáról szóló 2026. évi XLI. törvénnyel (a továbbiakban: Módtv2.) módosított 30. § (2) bekezdése alapján felmerülő összeférhetetlenségi okra vonatkozó nyilatkozatokat a Módtv2. hatálybalépését követő 15 napon belül kell megtenni.
 
 (5) E törvénynek a Módtv2.-vel módosított 30. § (2a) bekezdését a törvény hatályba lépését követően megválasztott agrárkamarai tisztségviselőkre kell alkalmazni.
 
@@ -1034,40 +1025,41 @@ végrehajtásához szükséges rendelkezéseket állapít meg.
 
 ### 1. melléklet a 2012. évi CXXVI. törvényhez
 
-#### Az agrárkamara tagjai az önálló vállalkozók tevékenységi jegyzéke (ÖVTJ) alapján:
+#### Az agrárkamara tagjai az önálló vállalkozók tevékenységi jegyzéke (ÖVTJ) alapján
 
 |  | A | B |
 | --- | --- | --- |
-| 1. | 01 | Növénytermesztés, állattenyésztés, vadgazdálkodás és kapcsolódó szolgáltatások [kivéve 016302 koszorú-, és virágkötés nem saját termelésű növényből (nem művirágból)] |
-| 2. | 02 | Erdőgazdálkodás |
-| 3. | 03 | Halászat, halgazdálkodás |
-| 4. | 10 | Élelmiszergyártás |
-| 5. | 11 | Italgyártás |
-| 6. | 12 | Dohánytermék gyártása |
-| 7. | 2015 | Műtrágya, nitrogénvegyület gyártása |
-| 8. | 2020 | Mezőgazdasági vegyi termék gyártása |
-| 9. | 382104 | Komposztálás |
-| 10. | 4611 | Mezőgazdasági termék ügynöki nagykereskedelme |
-| 11. | 462 | Mezőgazdasági nyersanyag, élőállat nagykereskedelme |
-| 12. | 463 | Élelmiszer, ital, dohányáru nagykereskedelme |
-| 13. | 4661 | Mezőgazdasági gép, berendezés nagykereskedelme |
-| 14. | 467503 | Növényvédőszer nagykereskedelem |
-| 15. | 467504 | Műtrágya nagykereskedelem |
-| 16. | 749005 | Mezőgazdasági, vadgazdálkodási szakmai tervezés, szakértés |
-| 17. | 749031 | Haszonállatok törzskönyvezése |
-| 18. | 749040 | Gombaszakértés |
-| 19. | 749049 | Igazságügyi szakértés mező- és erdőgazdálkodási, élelmiszeripari területen |
-| 20. | 749061 | Szántóföldi növénytermesztéshez kapcsolódó szaktanácsadás |
-| 21. | 749062 | Kertészethez kapcsolódó szaktanácsadás |
-| 22. | 749063 | Precíziós gazdálkodáshoz kapcsolódó szaktanácsadás |
-| 23. | 749064 | Ökológiai gazdálkodáshoz kapcsolódó szaktanácsadás |
-| 24. | 749065 | Öntözésfejlesztéshez kapcsolódó szaktanácsadás |
-| 25. | 749066 | Állattenyésztéshez kapcsolódó szaktanácsadás |
-| 26. | 749068 | Élelmiszer-előállításhoz, -feldolgozáshoz kapcsolódó szaktanácsadás |
-| 27. | 749069 | Takarmányozáshoz, takarmány-előállításhoz kapcsolódó szaktanácsadás |
-| 28. | 749070 | Földügyekhez kapcsolódó szaktanácsadás |
-| 29. | 7731 | Mezőgazdasági gép kölcsönzése |
-| 30. | 773903 | Gazdasági haszonállatok kölcsönzése |
+| 1 | ÖVTJ kód, illetve annak kezdete | Megnevezése |
+| 2 | 01 | Növénytermesztés, állattenyésztés, vadgazdálkodás és kapcsolódó szolgáltatások [kivéve 016302 Koszorú- és virágkötés nem saját termelésű növényből (nem művirágból)] |
+| 3 | 02 | Erdőgazdálkodás |
+| 4 | 03 | Halászat, akvakultúra |
+| 5 | 10 | Élelmiszergyártás |
+| 6 | 11 | Italgyártás |
+| 7 | 12 | Dohánytermék gyártása |
+| 8 | 2015 | Műtrágya, nitrogénvegyület gyártása |
+| 9 | 2020 | Mezőgazdasági vegyi termék gyártása |
+| 10 | 382109 | Komposztálás |
+| 11 | 4611 | Mezőgazdasági termék ügynöki nagykereskedelme |
+| 12 | 462 | Mezőgazdasági nyersanyag, élő állat nagykereskedelme |
+| 13 | 463 | Élelmiszer, ital, dohányáru nagykereskedelme |
+| 14 | 4661 | Mezőgazdasági gép, berendezés, tartozék nagykereskedelme |
+| 15 | 468503 | Növényvédőszer-nagykereskedelem |
+| 16 | 468504 | Műtrágya nagykereskedelem |
+| 17 | 749905 | Mezőgazdasági, vadgazdálkodási szakmai tervezés, szakértés |
+| 18 | 749917 | Haszonállatok törzskönyvezése |
+| 19 | 749925 | Gombaszakértés |
+| 20 | 749933 | Igazságügyi szakértés mező- és erdőgazdálkodási, élelmiszer-ipari területen |
+| 21 | 749941 | Szántóföldi növénytermesztéshez kapcsolódó szaktanácsadás |
+| 22 | 749942 | Kertészethez kapcsolódó szaktanácsadás |
+| 23 | 749943 | Precíziós gazdálkodáshoz kapcsolódó szaktanácsadás |
+| 24 | 749944 | Ökológiai gazdálkodáshoz kapcsolódó szaktanácsadás |
+| 25 | 749945 | Öntözésfejlesztéshez kapcsolódó szaktanácsadás |
+| 26 | 749946 | Állattenyésztéshez kapcsolódó szaktanácsadás |
+| 27 | 749948 | Élelmiszer-előállításhoz, -feldolgozáshoz kapcsolódó szaktanácsadás |
+| 28 | 749949 | Takarmányozáshoz, takarmány-előállításhoz kapcsolódó szaktanácsadás |
+| 29 | 749950 | Földügyekhez kapcsolódó szaktanácsadás |
+| 30 | 7731 | Mezőgazdasági gép kölcsönzése |
+| 31 | 773903 | Gazdasági haszonállatok kölcsönzése |
 
 ### 2. melléklet a 2012. évi CXXVI. törvényhez
 

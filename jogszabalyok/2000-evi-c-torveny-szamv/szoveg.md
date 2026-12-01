@@ -49,7 +49,7 @@ Ennek érdekében az Országgyűlés a számvitelről a következő törvényt a
   - o) az önkéntes kölcsönös egészség- és önsegélyező pénztár,
   - p) a sportról szóló törvény szerinti sportfióktelep,
   - q) a közraktár, valamint
-  - r) jogszabályban meghatározott, jogi személynek minősülő egyéb szervezet.
+  - r) külön jogszabályban meghatározott, jogi személynek minősülő egyéb szervezet.
 
 (2) E törvény alkalmazásában
 
@@ -3181,7 +3181,7 @@ kivéve, ha valamely konszolidálásba bevont vállalkozása közérdeklődésre
   - aa) az említett legfelső szintű anyavállalat vagy az önálló vállalkozás honlapján,
   - ab) az Unió legalább egy hivatalos nyelvén,
   - ac) legkésőbb az adott üzleti év mérlegfordulónapját követő 12 hónapon belül, amelyre vonatkozóan a jelentést elkészítették; és
-- b) szerepeltetik azon valamely uniós tagállam jogának hatálya alá tartozó olyan leányvállalat nevét és székhelyét vagy olyan fióktelep nevét és címét, amely a 134/G. § (1) és (2) bekezdése alapján jelentést tett közzé.
+- b) szerepeltetik azon valamely uniós tagállam jogának hatálya alá tartozó olyan leányvállalat nevét és székhelyét vagy olyan fióktelep nevét és címét, amely a 2013/34/EU európai parlamenti és tanácsi irányelvvel összhangban jelentést tesz közzé.
 
 (18) A (7) bekezdés hatálya alá nem tartozó leányvállalatnak, valamint a (10) bekezdés hatálya alá nem tartozó fióktelepnek társaságiadó-információkat tartalmazó jelentést kell közzé- és hozzáférhetővé tenni, amennyiben az ilyen leányvállalat vagy fióktelep nem más célt szolgál, mint az e fejezetben meghatározott követelmények elkerülése.
 
@@ -3564,7 +3564,7 @@ a különbözettel.
 
 (2) Az (1) bekezdésben előírt kötelezettség alól mentesül az a vállalkozó, amelynél az éves (éves szintre átszámított) nettó árbevétel az üzleti évet megelőző két üzleti év átlagában – ennek hiányában a tárgyévben várhatóan – a 20 millió forintot nem haladja meg.
 
-(3) A könyvviteli szolgáltatás végzésére jogosító engedéllyel rendelkezőkről nyilvántartást kell vezetni. A könyvviteli szolgáltatás végzésére jogosult, mérlegképes könyvelői szakképesítéssel rendelkezők, továbbá az okleveles könyvvizsgálói szakképesítéssel rendelkező nem kamarai tagok nyilvántartását a könyvviteli szolgáltatást végzők nyilvántartásba vételét végző szervezet (a továbbiakban: nyilvántartásba vételt végző szervezet), az aktív és a tagságát szüneteltető kamarai tag könyvvizsgálók nyilvántartását a Magyar Könyvvizsgálói Kamara vezeti. A könyvviteli szolgáltatás végzésére jogosító engedély megadásával egyidejűleg a nyilvántartásba vételt végző szervezet hivatalból hatósági igazolványt állít ki. A nyilvántartás vezetésének célja annak hiteles dokumentálása, hogy a könyvviteli szolgáltatás végzésére jogosult természetes személy rendelkezik a tevékenység végzéséhez jogszabályban előírt ismeretekkel és szakmai gyakorlattal. A nyilvántartásban szereplő természetes személyek nyilvános adatainak, az azokban bekövetkező változásoknak a közzététele az ellenőrzés lehetőségének megteremtését, illetve az időszerű tájékoztatást szolgálja.
+(3) A könyvviteli szolgáltatás végzésére jogosító engedéllyel rendelkezőkről nyilvántartást kell vezetni. A könyvviteli szolgáltatás végzésére jogosult, mérlegképes könyvelői szakképesítéssel rendelkezők, továbbá az okleveles könyvvizsgálói szakképesítéssel rendelkező nem kamarai tagok nyilvántartását a könyvviteli szolgáltatást végzők nyilvántartásba vételét végző szervezet (a továbbiakban: nyilvántartásba vételt végző szervezet), az aktív és a tagságát szüneteltető kamarai tag könyvvizsgálók nyilvántartását a Magyar Könyvvizsgálói Kamara vezeti. A nyilvántartás vezetésének célja annak hiteles dokumentálása, hogy a könyvviteli szolgáltatás végzésére jogosult természetes személy rendelkezik a tevékenység végzéséhez jogszabályban előírt ismeretekkel és szakmai gyakorlattal. A nyilvántartásban szereplő természetes személyek nyilvános adatainak, az azokban bekövetkező változásoknak a közzététele az ellenőrzés lehetőségének megteremtését, illetve az időszerű tájékoztatást szolgálja.
 
 (4) A mérlegképes könyvelői szakképesítéssel rendelkezők, valamint az okleveles könyvvizsgálói szakképesítéssel rendelkező nem kamarai tagok könyvviteli szolgáltatási tevékenysége engedélyezésének és az engedély visszavonásának, a könyvviteli szolgáltatás végzésére jogosultak nyilvántartásba vételének és a nyilvántartásból való törlésének, a 152/B. § szerinti bejelentésnek és a határon átnyúló könyvviteli szolgáltatást végzők nyilvántartásba vételének és a nyilvántartásból való törlésének, a nyilvántartásba vételt végző szervezet kijelölésének, a nyilvántartás vezetésének, valamint a nyilvántartásba vett személyek kötelező szakmai továbbképzésének, a továbbképzés ellenőrzésének, a továbbképzés szervezésére és lebonyolítására jelentkező szervezetek akkreditációs eljárásának, továbbá a továbbképzési programok kreditpont-minősítési eljárásának a részletes szabályait a Kormány rendeletben állapítja meg, azzal, hogy az eljárások során méltányossági eljárásnak nincs helye.
 
@@ -3615,14 +3615,14 @@ a különbözettel.
 - a) regisztrálási számát,
 - b) természetes személyazonosító adatait,
 - c) lakcímét és levelezési címét,
-- d) hatósági igazolványának számát, a hatósági igazolvány kiadásának időpontját,
+- d) nyilvántartásba vételének időpontját,
 - e) szakképesítését – mérlegképes könyvelői szakképesítés esetében a szakot is –, valamint az engedélyezés szempontjából mérlegképes könyvelői szakképesítésnek elismert szakirányú egyetemi, főiskolai végzettségét,
 - f) e) pont szerinti szakképesítését, végzettségét igazoló oklevél, bizonyítvány számát, a kiállító intézmény nevét, a kiállítás keltét,
 - g) az engedélyezéshez előírt számviteli, pénzügyi vagy ellenőrzési gyakorlata megszerzésének helyét, időtartamát, valamint annak a munkakörnek vagy tevékenységnek a megnevezését, amelyben a szakmai gyakorlatot jellemzően megszerezték,
 - h) regisztrálási szakterületét, valamint
 - i) szakmai továbbképzési kötelezettségének teljesítését.
 
-(8a) A könyvviteli szolgáltatást végzők nyilvántartása a (8) bekezdés a) és d)–i) pontjában foglalat adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
+(8a) A könyvviteli szolgáltatást végzők nyilvántartása a (8) bekezdés a) és d)–i) pontjában foglalt adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
 
 (9) A könyvviteli szolgáltatást végzők nyilvántartása tartalmazhatja, a könyvviteli szolgáltatást végző önkéntes adatszolgáltatása alapján a nyilvántartásba felvettek
 
@@ -3631,7 +3631,7 @@ a különbözettel.
 - c) könyvviteli szolgáltatás végzésénél hasznosítható egyéb szakképesítéseit, ezen szakképesítéseket igazoló oklevél, bizonyítvány számát, a kiállító nevét, a kiállítás keltét,
 - d) államilag elismert idegennyelv-tudását igazoló, eredményes nyelvvizsga (nyelvvizsgák) típusát, valamint fokozatát.
 
-(10) A nyilvántartásba vett könyvviteli szolgáltatás végzésére jogosult természetes személy neve, születési neve, anyja születési neve, regisztrálási száma, hatósági igazolványának száma, regisztrálási szakterülete, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános, azokról bárki tájékoztatást kaphat.
+(10) A nyilvántartásba vett könyvviteli szolgáltatás végzésére jogosult személy természetes személyazonosító adatai, regisztrálási száma, nyilvántartásba vételének időpontja, regisztrálási szakterülete, valamint hozzájárulása esetén egyéb, a nyilvántartásban szereplő adata nyilvános, azokról bárki tájékoztatást kaphat.
 
 (11) A nyilvántartásba vételt végző szervezet a tárgyévben nyilvántartásba vett és nyilvántartásból törölt természetes személyek (10) bekezdés szerinti nyilvános adatait, valamint a nyilvántartásba vettek ezen adataiban bekövetkezett változásokat az egységes Kormányzati Portálon évente közzéteszi, továbbá internetes honlapján valamennyi nyilvántartásba vett természetes személy előbbi adatait nyilvánosságra hozza, és biztosítja, hogy a nyilvános adatokról a nyilvántartásba vételt végző szervezettől bárki tájékoztatást kapjon.
 
@@ -3712,7 +3712,7 @@ kezeli.
 
 (8) A nyilvántartásba vételt végző szervezet a (7) bekezdés szerinti szakmai szervezetnek minősített szervezetek nyilvántartásában szereplő adatokat a továbbképzésen résztvevők ellenőrzése, valamint egyéb hatósági és bírósági eljárásban történő felhasználás céljából a szakmai szervezetnek minősített szervezetek nyilvántartásból való törlését követően 6 évig megőrzi.
 
-152/A. § Az engedélyezési és nyilvántartásba vételi eljárásért, a nyilvántartásból való törlésért, a hatósági igazolvány pótlásával, cseréjével, és a nyilvántartásban szereplő adatok módosításával összefüggő eljárásért, valamint a tevékenység határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképző szervezetek akkreditációs eljárásáért, a kreditpont-minősítési eljárásért, valamint szakmai szervezetként történő elismerésért igazgatási szolgáltatási díjat kell fizetni.
+152/A. § Az engedélyezési és nyilvántartásba vételi eljárásért, a nyilvántartásból való törlésért, a nyilvántartásban szereplő adatok módosításával összefüggő eljárásért, valamint a tevékenység határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a továbbképző szervezetek akkreditációs eljárásáért, a kreditpont-minősítési eljárásért, valamint szakmai szervezetként történő elismerésért igazgatási szolgáltatási díjat kell fizetni.
 
 152/B. § (1) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény szerinti szabad szolgáltatásnyújtás jogával rendelkező természetes személy szolgáltató Magyarország területén a 151. § (1) bekezdése szerinti könyvviteli szolgáltatás határon átnyúló szolgáltatásnyújtás keretében történő folytatására irányuló szándékát köteles – a külföldi bizonyítványok és oklevelek elismeréséről szóló törvény rendelkezéseire is figyelemmel – a nyilvántartásba vételt végző szervezetnek bejelenteni. A nyilvántartásba vételt végző szervezet a könyvviteli szolgáltatás végzésére jogosult bejelentést tevőt nyilvántartásba veszi, amely nyilvántartás – a természetes személyazonosító adatok, a lakcím és a levelezési cím kivételével – közhiteles hatósági nyilvántartásnak minősül.
 
@@ -3889,7 +3889,7 @@ kezeli.
 
 155/A. § (1) A 155. § (6) bekezdése szerinti könyvvizsgáló vagy könyvvizsgáló cég megbízása csak megfelelő indok alapján mondható fel. A számviteli vagy a könyvvizsgálati eljárások tekintetében fennálló véleményeltérés nem minősül megfelelő indoknak.
 
-(2) A vállalkozó az ok megjelölésével közli a könyvvizsgálói közfelügyeleti feladatokat ellátó hatósággal, ha a kamarai tag könyvvizsgáló, a könyvvizsgáló cég a megbízásának időtartama alatt lemondott, vagy ha a megbízást a vállalkozó felmondta.
+(2) A vállalkozó az ok megjelölésével közli a könyvvizsgálói közfelügyeleti feladatokat ellátó hatósággal, ha a kamarai tag könyvvizsgáló, a könyvvizsgáló cég a megbízásának időtartama alatt lemondott, vagy ha visszahívták.
 
 155/B. § (1) Ha a megbízó legfőbb szerve könyvvizsgáló céget választ a könyvvizsgálói tevékenység ellátására, a személyében felelős kamarai tag könyvvizsgáló helyettesítésére – annak tartós távolléte esetére – helyettes könyvvizsgáló is kijelölhető.
 
@@ -3925,7 +3925,7 @@ kezeli.
 - h) a könyvvizsgáló véleményét arról, hogy az üzleti jelentés összhangban van-e a beszámolóval, illetve az e törvény, illetve egyéb más jogszabály vonatkozó előírásaival (ide nem értve a III/A. Fejezet és a VI/C. Fejezet fenntarthatósági jelentésre vonatkozó előírásait);
 - i) a könyvvizsgáló nyilatkozatát arra vonatkozóan, hogy tudomására jutott-e bármilyen lényeges hibás állítás az üzleti jelentésben és az összevont (konszolidált) üzleti jelentésben (ide nem értve a III/A. Fejezet és a VI/C. Fejezet szerinti fenntarthatósági jelentést), és ha igen, akkor a szóban forgó hibás állítás milyen jellegű;
 - j) a könyvvizsgáló véleményét a 95/B. § (2) bekezdés e) és f) pontja alapján összeállított információkról, valamint a könyvvizsgáló nyilatkozatát arról, hogy rendelkezésre bocsátották-e a 95/B. § (2) bekezdés a)–d), g) és h) pontjában említett információkat;
-- k) a könyvvizsgálói jelentés keltezését;
+- k) a könyvvizsgálói jelentés dátumát;
 - l) a könyvvizsgálatért személyében felelős könyvvizsgáló nevét, aláírását, kamarai bejegyzési (nyilvántartási) számát;
 - m) könyvvizsgáló cég esetén – az l) pontban foglaltak mellett – a társaság képviseletére jogosult személy nevét, aláírását, a társaság megnevezését, székhelyét, kamarai nyilvántartási számát is;
 - n) a könyvvizsgáló nyilatkozatát arról, hogy az üzleti jelentés tartalmazza-e a III/A. Fejezet, illetve a VI/C. Fejezet szerinti fenntarthatósági jelentést;
@@ -3972,7 +3972,7 @@ kezeli.
 - b) a fenntarthatósági jelentés azonosítóit (különösen azt, hogy melyik vállalkozó, melyik üzleti évére vonatkozik, milyen mérlegfordulónappal készült), a jelentés összeállításánál alkalmazott fenntarthatósági beszámolási szabályrendszer megjelölésével együtt;
 - c) a fenntarthatósági jelentésre vonatkozó bizonyosság hatókörének leírását, a bizonyosság nyújtása során alkalmazott bizonyossági standardrendszer megjelölését;
 - d) az (1) bekezdés szerinti véleményt;
-- e) a fenntarthatósági jelentésre vonatkozó bizonyossági jelentés keltezését;
+- e) a fenntarthatósági jelentésre vonatkozó bizonyossági jelentés dátumát;
 - f) a bizonyosság nyújtásáért személyében felelős könyvvizsgáló nevét, aláírását, kamarai bejegyzési (nyilvántartási) számát;
 - g) könyvvizsgáló cég esetén – az f) pontban foglaltak mellett – a cég képviseletére jogosult személy nevét, aláírását, a cég megnevezését, székhelyét, kamarai nyilvántartási számát is.
 
@@ -3982,7 +3982,7 @@ kezeli.
 
 158/B. § (1) A 158/A. § (1) bekezdése szerinti kamarai tag könyvvizsgáló, könyvvizsgáló cég korlátozott bizonyosságot nyújtó megbízása csak megfelelő indok alapján mondható fel. A fenntarthatósági jelentési vagy bizonyossági eljárások tekintetében fennálló véleményeltérés nem minősül megfelelő indoknak.
 
-(2) A vállalkozó az ok megjelölésével közli a könyvvizsgálói közfelügyeleti feladatokat ellátó hatósággal, ha a kamarai tag könyvvizsgáló, a könyvvizsgáló cég a bizonyosság nyújtására irányuló megbízásának időtartama alatt lemondott, vagy ha a megbízást a vállalkozó felmondta.
+(2) A vállalkozó az ok megjelölésével közli a könyvvizsgálói közfelügyeleti feladatokat ellátó hatósággal, ha a kamarai tag könyvvizsgáló, a könyvvizsgáló cég a bizonyosság nyújtására irányuló megbízásának időtartama alatt lemondott, vagy ha visszahívták.
 
 158/C. § A fenntarthatósági jelentés, valamint az összevont (konszolidált) fenntarthatósági jelentés készítésére kötelezett, a 95/E. § (1) bekezdés a) pontja vagy a 134/I. § (1) bekezdésének hatálya alá tartozó vállalkozó – kivéve az a vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták – azon tagja (részvényese) vagy tagjai (részvényesei), akik egyénileg vagy együttesen eljárva a vállalkozó szavazati jogainak vagy jegyzett tőkéjének több mint öt százalékát képviselik, jogosultak arra, hogy a legfőbb szerv által elfogadandó olyan határozattervezetet terjesszenek elő, amely előírja, hogy a fenntarthatósági jelentésre, összevont (konszolidált) fenntarthatósági jelentésre vonatkozó bizonyosságot nyújtó kamarai tag könyvvizsgálótól vagy könyvvizsgáló cégtől eltérő kamarai tag könyvvizsgáló vagy könyvvizsgáló cég készítsen jelentést a fenntarthatósági jelentés vagy az összevont (konszolidált) fenntarthatósági jelentés egyes elemeiről, és e jelentést a legfőbb szerv elé terjessze.
 
@@ -4518,6 +4518,10 @@ e törvénynek a Mód2. törvény által megállapított fenntarthatósági jele
 
 (116) A pénzügyi közvetítőrendszert érintő törvények módosításáról szóló 2025. évi C. törvénnyel megállapított 154/C. § (1) bekezdése szerinti információknak az egységes európai hozzáférési ponton való hozzáférhetőségét 2028. január 10-étől kell biztosítani.
 
+(119) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 151. § (3) bekezdése hatálybalépését megelőzően kiadott könyvviteli szolgáltatás végzésére jogosító hatósági igazolványok a törvény erejénél fogva érvénytelenné válnak.
+
+(120) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 151. § (3) bekezdését a módosítás hatálybalépésekor folyamatban lévő eljárásokban is alkalmazni kell.
+
 ### Felhatalmazás
 
 178. § (1) Felhatalmazást kap a Kormány arra, hogy rendeletben szabályozza:
@@ -4538,7 +4542,7 @@ e törvénynek a Mód2. törvény által megállapított fenntarthatósági jele
 
 (4) Felhatalmazást kap a miniszter arra, hogy – az (1) bekezdés e) pontja szerinti kormányrendelet előírásainak figyelembevételével – a nemzeti számviteli standardokat rendelettel kihirdesse.
 
-(5) Felhatalmazást kap a miniszter arra, hogy – az adópolitikáért felelős miniszter egyetértésével – rendeletben állapítsa meg a könyvviteli szolgáltatást végzők engedélyezési és nyilvántartásba vételi eljárásáért, a nyilvántartásból való törlésért, a hatósági igazolvány pótlásával, cseréjével, és a nyilvántartásban szereplő adatok módosításával összefüggő eljárásért, valamint a tevékenység határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a szakmai továbbképzés szervezésére és lebonyolítására jelentkező szervezetek akkreditációs eljárásáért, a továbbképzési programok kreditpont-minősítési eljárásáért és a szakmai szervezetként történő elismerés eljárásáért fizetendő igazgatási szolgáltatási díj mértékét és a díj megfizetésének részletes szabályait.
+(5) Felhatalmazást kap a miniszter arra, hogy – az adópolitikáért felelős miniszter egyetértésével – rendeletben állapítsa meg a könyvviteli szolgáltatást végzők engedélyezési és nyilvántartásba vételi eljárásáért, a nyilvántartásból való törlésért, a nyilvántartásban szereplő adatok módosításával összefüggő eljárásért, valamint a tevékenység határon átnyúló jelleggel történő megkezdésének és folytatásának bejelentésével összefüggő eljárásért, továbbá a szakmai továbbképzés szervezésére és lebonyolítására jelentkező szervezetek akkreditációs eljárásáért, a továbbképzési programok kreditpont-minősítési eljárásáért és a szakmai szervezetként történő elismerés eljárásáért fizetendő igazgatási szolgáltatási díj mértékét és a díj megfizetésének részletes szabályait.
 
 (6) Felhatalmazást kap a miniszter, hogy rendeletben állapítsa meg az online kapcsolatra képes, adóügyi ellenőrzési egységgel rendelkező pénztárgépre való 2013. évi cseréhez nyújtott támogatás elszámolásának részletes szabályait.
 

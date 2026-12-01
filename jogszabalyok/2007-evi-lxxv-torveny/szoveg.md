@@ -234,7 +234,7 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 (2) Nem kell igazgatási szolgáltatási díjat fizetni
 
 - a) a 9/G. § (1) bekezdés szerinti igazolás kiadásáért, visszavonásáért,
-- b) a 35. § szerinti engedélyezési eljárásért, engedély visszavonásáért,
+- b) a 35. § és a 35/A. § (1) bekezdése szerinti engedélyezési eljárásért, engedély visszavonásáért,
 - c) a 49. § szerinti minősítés visszavonására irányuló kérelem elbírálásáért, és
 - d) a 68. § (1) bekezdés szerinti engedély kiadásáért, visszavonásáért,
 - e)
@@ -289,9 +289,11 @@ feltéve, hogy a jogszabályi kötelezettségen alapuló könyvvizsgálói tevé
 
 (2) A felfüggesztés a büntetőeljárásnak a bíróság jogerős ügydöntő határozatával vagy véglegessé vált nem ügydöntő végzésével történő befejezéséig, vagy az ügyészségnek, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalnak vagy a nyomozó hatóságnak a feltételes ügyészi felfüggesztés vagy közvetítői eljárás céljából történő felfüggesztésről szóló, illetve további jogorvoslattal nem támadható eljárást megszüntető határozata meghozataláig tart.
 
-9/L. § (1) A közfelügyeleti hatóság a 9/G. § (1) bekezdés szerinti igazolást visszavonja, amennyiben a természetes személy nem felel meg a 9/G. § (1) bekezdésében vagy a 9/J. § (1) bekezdésében meghatározott feltételeknek, vagy a kamarai tagsága megszűnik.
+9/L. § (1) A közfelügyeleti hatóság a 9/G. § (1) bekezdése szerinti igazolást visszavonja, amennyiben a természetes személy nem felel meg a 9/G. § (1) bekezdésében, (2) bekezdésében vagy a 9/J. § (1) bekezdésében meghatározott feltételeknek.
 
-(2) A közfelügyeleti hatóság a 9/G. § (1) és (2) bekezdés szerinti igazolás visszavonásáról szóló döntésről, – a döntés véglegessé válását követő 30 napon belül – annak nyilvántartásba vétele céljából tájékoztatja a kamarát.
+(2) A közfelügyeleti hatóság a 9/G. § (1) bekezdés szerinti igazolás visszavonásáról szóló döntésről, – a döntés véglegessé válását követő 30 napon belül – annak nyilvántartásba vétele céljából tájékoztatja a kamarát.
+
+(3) A természetes személy kamarai tagsága megszűnésének 31. § (1), (4) vagy (5) bekezdése szerinti napjával a 9/G. § (1) bekezdése szerinti igazolás érvényét veszti.
 
 ### Kamarai tagság keletkezése
 
@@ -460,7 +462,7 @@ Isten engem úgy segéljen!”
 
 (3) A szüneteltetés alatt a kamarai tag könyvvizsgáló
 
-- a) tanácskozási joggal részt vehet a lakóhelye szerinti kamarai területi szervezet és meghívás alapján a kamara egyéb szerveinek tevékenységében,
+- a) tanácskozási joggal részt vehet a kamarai területi szervezet és meghívás alapján a kamara egyéb szerveinek tevékenységében,
 - b) jogosult a kamara küldöttgyűlésében a szüneteltető kamarai tag könyvvizsgálókat képviselő küldött választásában részt venni és ilyen küldötté választható,
 - c) jogosult a kamara szolgáltatásait igénybe venni,
 - d) szakmai továbbképzési kötelezettségeit a 106. §-ban foglaltak, valamint a kamara alapszabálya és szakmai továbbképzési szabályzata szerint köteles teljesíteni,
@@ -492,7 +494,7 @@ Isten engem úgy segéljen!”
 
 (2) A jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátását szüneteltető kamarai tag kamarai tagsága nem szűnik meg, ha a szüneteltetés ideje alatt nem felel meg a 11. § (1) bekezdésének c)–d) pontjában foglalt követelményeknek.
 
-(3) A tagsági viszony megszűnésének megállapítása tekintetében a kamara felvételi bizottsága jár el.
+(3) A tagsági viszony megszűnésének megállapítása tekintetében az (1) bekezdés b) és d) pontja kivételével a kamara felvételi bizottsága jár el.
 
 (4) A 9/G. § (1) bekezdése szerinti igazolás visszavonása esetén a tagsági jogviszony az igazolás visszavonásáról szóló döntés véglegessé válásának napján szűnik meg.
 
@@ -503,6 +505,10 @@ Isten engem úgy segéljen!”
 (2) A kamarai tagság megszűnésének (1) bekezdés szerinti határozatban foglalt időpontjától kezdődően az érintett természetes személy nem végezhet jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet, és a kamarai tagság megszűnését megelőzően megszerzett 49. § szerinti minősítése érvényét veszti.
 
 (3) A nyilvántartásból történő törlést követően az érintett természetes személy adatait a kamara 10 évig köteles megőrizni külön nyilvántartás keretében, a kamarai tagság megszűnése okának és időpontjának megjelölésével.
+
+(4) Ha a kamarai tagság a 30. § (1) bekezdés b) pontja alapján szűnik meg, akkor a kamarai tagot a fegyelmi bizottság kizárást tartalmazó döntése jogerőre emelkedésének napjával kell törölni a kamarai tagok nyilvántartásából.
+
+(5) Ha a kamarai tagság a 30. § (1) bekezdés d) pontja alapján szűnik meg, akkor a kamarai tagot a közfelügyeleti hatóság vagy a kamara minőségellenőrzési bizottságának eltiltásról szóló határozata véglegessé válásának napjával kell törölni a kamarai tagok nyilvántartásából.
 
 ### A kamarai tag könyvvizsgálók nyilvántartása, az adatok nyilvánossága
 
@@ -549,7 +555,7 @@ Isten engem úgy segéljen!”
 
 ### Jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység végzésének engedélyezése gazdálkodó szervezetnek (szervezetnek)
 
-34. § (1) Gazdálkodó szervezet (szervezet) – az egyéni vállalkozó kivételével – Magyarország területén jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet akkor végezhet, ha azt a közfelügyeleti hatóság a 35. § alapján engedélyezte, a kamara nyilvántartásba vette és arról igazolást adott [az engedéllyel és igazolással rendelkező gazdálkodó szervezet (szervezet) a továbbiakban: könyvvizsgáló cég].
+34. § (1) Gazdálkodó szervezet (szervezet) – az egyéni vállalkozó kivételével – Magyarország területén jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet akkor végezhet, ha azt a közfelügyeleti hatóság a 35. § vagy a 35/A. § (1) bekezdése alapján engedélyezte, a kamara nyilvántartásba vette és arról igazolást adott [az engedéllyel és igazolással rendelkező gazdálkodó szervezet (szervezet) a továbbiakban: könyvvizsgáló cég].
 
 (2) Az (1) bekezdés szerinti igazolás tanúsítja a jogosultságot a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység végzésére.
 
@@ -586,7 +592,7 @@ Isten engem úgy segéljen!”
 36/A. § Kérelem alapján a kamara nyilvántartásba veszi azt a gazdálkodó szervezetet (szervezetet) – az egyéni vállalkozó kivételével –, amely megfelel az alábbi követelményeknek:
 
 - a) Magyarország területén jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet kíván folytatni,
-- b) rendelkezik a közfelügyeleti hatóság által kiadott, 35. § szerinti engedéllyel,
+- b) rendelkezik a közfelügyeleti hatóság által kiadott, 35. § vagy 35/A. § (1) bekezdése szerinti engedéllyel,
 - c) – a 40/A. §-ban foglaltak kivételével – a kamara alapszabályában meghatározott mértékű, Magyarország területén végzett, jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységre vonatkozó könyvvizsgálói felelősségbiztosítással rendelkezik,
 - d) a kamara alapszabályában és a kamara önkormányzati szabályzataiban foglaltakat magára nézve kötelezőnek ismeri el,
 - e) vállalja a kamara alapszabályában meghatározott hozzájárulási díj fizetését,
@@ -606,7 +612,7 @@ Isten engem úgy segéljen!”
 
 - a) tevékenységét a jogszabályok és a 4. § (5) bekezdésének b) pontja szerinti standardok alapján, körültekintően ellátni,
 - b) megtartani a kamara alapszabályában és egyéb önkormányzati szabályzataiban foglaltakat,
-- c) haladéktalanul, de legkésőbb 15 napon belül jelenteni, ha a 35. §-ban, 36/A. §-ban felsorolt feltételeknek való megfelelésben vagy a 44. § (1) bekezdésében felsorolt adatokban változás következett be,
+- c) haladéktalanul, de legkésőbb 15 napon belül jelenteni, ha a 35. §-ban, 35/A. § (1) bekezdésében, 36/A. §-ban felsorolt feltételeknek való megfelelésben vagy a 44. § (1) bekezdésében felsorolt adatokban változás következett be,
 - d) a kamara alapszabályában meghatározott éves hozzájárulási díjat fizetni,
 - e) a minőségellenőrzés, illetve a kamarai minőségellenőrzés során a közfelügyeleti hatósággal, illetve a kamarával együttműködni.
 
@@ -620,21 +626,21 @@ Isten engem úgy segéljen!”
 
 ### A könyvvizsgáló cég engedélyének megszűnése
 
-41. § (1) A közfelügyeleti hatóság a könyvvizsgáló cég 35. § szerinti engedélyét visszavonja
+41. § (1) A közfelügyeleti hatóság a könyvvizsgáló cég 35. § vagy 35/A. § (1) bekezdése szerinti engedélyét visszavonja
 
 - a) a könyvvizsgáló cég kérésére,
 - b)
-- c) ha a könyvvizsgáló cég a 35. §-ban foglalt feltételeknek a továbbiakban már nem felel meg,
+- c) ha a könyvvizsgáló cég a 35. §-ban vagy a 35/A. § (1) bekezdésében foglalt feltételeknek a továbbiakban már nem felel meg,
 - d) a könyvvizsgáló cég megszűnésével,
 - e) a közfelügyeleti hatóság vagy a kamara minőségellenőrzési bizottsága által hozott jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység gyakorlásától történő eltiltásról szóló jogerős határozat alapján,
-- f) a kamara könyvvizsgáló cégek nyilvántartásából törlő határozata alapján.
+- f)
 
 (2) A közfelügyeleti hatóság a 35. § és a 35/A. § (1) bekezdése szerinti engedély visszavonásáról szóló döntésről, – a döntés véglegessé válását követő 30 napon belül – annak nyilvántartásba vétele céljából tájékoztatja a kamarát.
 
 (3) A kamara a könyvvizsgáló céget törli a nyilvántartásból
 
 - a) a könyvvizsgáló cég kérésére,
-- b) ha a közfelügyeleti hatóság a könyvvizsgáló cég 35. § szerinti engedélyét véglegesen visszavonta,
+- b) ha a közfelügyeleti hatóság a könyvvizsgáló cég 35. § vagy 35/A. § (1) bekezdése szerinti engedélyét visszavonta,
 - c) ha a könyvvizsgáló cég a 36/A. §-ban foglalt feltételeknek a továbbiakban már nem felel meg,
 - d) a könyvvizsgáló cég nyilvántartásból való törlése fegyelmi eljárás során kiszabott fegyelmi büntetés alkalmazása esetén.
 
@@ -645,6 +651,8 @@ Isten engem úgy segéljen!”
 (6) A nyilvántartásból való törlésről és annak okáról a kamara tájékoztatja azon államok illetékes hatóságait, amelyekben a gazdálkodó szervezet (szervezet) jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység végzésére jogosult.
 
 (7) A könyvvizsgáló cég nyilvántartásból való törlésére irányuló eljárást mindaddig fel kell függeszteni, ameddig a könyvvizsgáló céggel szemben az e törvény szerinti kamarai minőségellenőrzési eljárás, minőségellenőrzési eljárás, fegyelmi eljárás, illetve a 172/A. § és 178. § szerinti eljárás van folyamatban.
+
+(8) A könyvvizsgáló cég kamarai nyilvántartásból való törlését megállapító határozat véglegessé válásának napjával – a (3) bekezdés b) pontja szerinti kivétellel – a 35. § és a 35/A. § (1) bekezdése szerinti engedély érvényét veszti.
 
 42. § (1) Az engedély megszűnésének 41. § (1) bekezdés, illetve a nyilvántartásból való törlés 41. § (3) bekezdés szerinti határozatban foglalt időpontjától kezdődően a gazdálkodó szervezet (szervezet) nem végezhet jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet, és az engedély megszűnésének 41. § (1) bekezdése, illetve a nyilvántartásból való törlés 41. § (3) bekezdése szerinti határozatban foglalt időpontját megelőzően megszerzett 49. § szerinti minősítés érvényét veszti.
 
@@ -726,6 +734,8 @@ Isten engem úgy segéljen!”
 
 előírásai szerint jár el.
 
+(3) Ha a kamarai tag könyvvizsgáló, illetve könyvvizsgáló cég az archiválás időpontjában a megőrzési kötelezettség lejáratáig olyan fejlesztői szoftverdokumentációval rendelkezik, amely tartalmazza az archiválás módját, valamint a dokumentumok biztonságos megőrzésének leírását, és amely igazolja, hogy az alkalmazott szoftver vagy informatikai megoldás megfelel a (2) bekezdés a) pontjában meghatározott követelményeknek, akkor ezen dokumentáció e tekintetben a digitális archiválás szabályairól szóló jogszabályban meghatározott, zárt rendszerű archiválást lehetővé tevő szoftver vagy informatikai megoldás fejlesztőjének írásbeli nyilatkozatával egyenértékűnek tekinthető.
+
 48/B. § (1) A kamarai tag könyvvizsgáló, illetve könyvvizsgáló cég a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtása során keletkezett fenntarthatósági bizonyossági dokumentációt köteles elektronikusan archiválni és a dokumentumokat az archiválást követően legalább 8 évig megőrizni.
 
 (2) Az (1) bekezdés szerinti kötelezettség teljesítése során a 48/A. § (2) bekezdésében foglaltakat kell megfelelően alkalmazni.
@@ -767,9 +777,9 @@ előírásai szerint jár el.
 
 (2) Kérelem alapján minősítést (ide nem értve a 49/A. § h) pontja szerinti minősítést) a kamarai tag könyvvizsgáló akkor kaphat, ha igazolja, hogy a minősítés megadása iránti kérelem benyújtását megelőző 5 éven belül
 
-- a) legalább három éven vagy három üzleti éven át a minősítésnek megfelelő tevékenységet végző (IFRS-minősítés esetén a beszámolóját a nemzetközi számviteli standardok szerint összeállító) gazdálkodóra vonatkozóan számviteli, ellenőrzési tevékenységet végzett (ideértve az ehhez kapcsolódó szabályozási és felügyeleti feladatokat is) és legalább kétéves vagy két üzleti évre kiterjedő gyakorlata van a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában (ideértve az ehhez kapcsolódó szabályozási és felügyeleti feladatokat is), vagy
-- b) legalább három éven vagy három üzleti éven át jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet végzett és a kérelmezett minősítéssel egyező minősítéssel rendelkező kamarai tag könyvvizsgáló mellett legalább két évig vagy két üzleti éven át közreműködött olyan gazdálkodó tekintetében a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában, amelyre vonatkozóan jogszabály a kérelmezett minősítés meglétét előírja, vagy
-- c) legalább három éven vagy három üzleti éven át jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet végzett – vagy IFRS minősítés esetén legalább három éven vagy három üzleti éven át közreműködött kamarai tag könyvvizsgáló mellett jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában – és rendelkezik a kérelmezett minősítésre előírt szakmai minősítő vizsgával, vagy azzal egyenértékű vizsgával.
+- a) legalább három éven vagy három üzleti éven át a minősítésnek megfelelő tevékenységet végző (IFRS-minősítés esetén a beszámolóját a nemzetközi számviteli standardok szerint összeállító) gazdálkodóra vonatkozóan számviteli, ellenőrzési tevékenységet végzett kamarai tag könyvvizsgálóként (ideértve az ehhez kapcsolódó szabályozási és felügyeleti feladatokat is) és legalább kétéves vagy két üzleti évre kiterjedő gyakorlata van a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában (ideértve az ehhez kapcsolódó szabályozási és felügyeleti feladatokat is), vagy
+- b) legalább három éven vagy három üzleti éven át jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet végzett és a kérelmezett minősítéssel egyező minősítéssel rendelkező kamarai tag könyvvizsgáló mellett legalább két évig vagy két üzleti éven át közreműködött kamarai tag könyvvizsgálóként olyan gazdálkodó tekintetében a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában, amelyre vonatkozóan jogszabály a kérelmezett minősítés meglétét előírja, vagy
+- c) legalább három éven vagy három üzleti éven át jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet végzett – vagy IFRS minősítés esetén legalább három éven vagy három üzleti éven át közreműködött kamarai tag könyvvizsgálóként kamarai tag könyvvizsgáló mellett jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátásában – és rendelkezik a kérelmezett minősítésre előírt szakmai minősítő vizsgával, vagy azzal egyenértékű vizsgával.
 
 (2a)
 
@@ -782,7 +792,7 @@ előírásai szerint jár el.
 (2e) Fenntarthatósági minősítést az a kamarai tag könyvvizsgáló kaphat, aki
 
 - a) sikeresen teljesítette a fenntarthatósági minősítéshez kapcsolódó szakmai minősítő vizsgát, vagy az okleveles könyvvizsgálói képzésben sikeresen teljesítette a fenntarthatósági jelentés könyvvizsgálata című modult, valamint
-- b) a kérelmezett minősítéssel egyező minősítéssel rendelkező kamarai tag könyvvizsgáló mellett legalább egy évig vagy egy üzleti éven át közreműködött fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység ellátásában olyan gazdálkodó vonatkozásában, amelyre jogszabály fenntarthatósági jelentés összeállítását írja elő.
+- b) a kérelmezett minősítéssel egyező minősítéssel rendelkező kamarai tag könyvvizsgáló mellett legalább egy évig vagy egy üzleti éven át közreműködött kamarai tag könyvvizsgálóként fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység ellátásában olyan gazdálkodó vonatkozásában, amelyre jogszabály fenntarthatósági jelentés összeállítását írja elő.
 
 (3) Kérelem alapján minősítést a könyvvizsgáló cég akkor kaphat, ha megfelel az alábbi feltételeknek:
 
@@ -812,7 +822,7 @@ előírásai szerint jár el.
 
 - a) a minősített kamarai tag könyvvizsgáló, könyvvizsgáló cég azt kéri,
 - b) a minősítés előírt feltételei a továbbiakban már nem állnak fenn,
-- c) minőségellenőrzés során hozott véglegessé vált határozatban a minősítést megvonták,
+- c)
 - d) kamarai minőségellenőrzés során hozott véglegessé vált határozatban a minősítés megvonását kezdeményezték,
 - e) fegyelmi eljárás során a minősítés megvonását kezdeményezték,
 - f) a Magyar Nemzeti Bank a tőkepiacról szóló törvény, a biztosítási tevékenységről szóló törvény a hitelintézetekről és a pénzügyi vállalkozásokról szóló törvény, a befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az általuk végezhető tevékenységek szabályairól szóló törvény, illetve a kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi tárgyú törvények módosításáról szóló törvény alapján a minősítés visszavonását kezdeményezte.
@@ -1260,9 +1270,9 @@ a megfelelő indokok fennállása esetén az illetékes bíróságnál keresetet
 - c) közgazdaságtan és pénzügyek,
 - d) szervezeti és vezetési ismeretek,
 - e) számvitel és elemzés,
-- f) könyvvizsgálat és ellenőrzés,
+- f) könyvvizsgálat és ellenőrzés, ideértve a fenntarthatósági jelentés könyvvizsgálatát,
 - g) pénzügyi és számviteli információs rendszerek.
-- h) fenntarthatósági jelentés könyvvizsgálata.
+- h)
 
 ### Felvétel az okleveles könyvvizsgálói képzési programba
 
@@ -1360,7 +1370,7 @@ szerezte.
 - d) magára nézve kötelezőnek ismeri el a kamara vonatkozó szabályzatának rendelkezéseit,
 - e) az előírt igazgatási szolgáltatási díjat megfizette.
 
-(2) A könyvvizsgáló jelölt egyidejűleg legfeljebb egy kamarai tag könyvvizsgálóval vagy egy könyvvizsgáló céggel állhat munkaviszonyban.
+(2)
 
 (3) A könyvvizsgáló jelöltek névjegyzékébe történő felvétel tekintetében a kamara felvételi bizottsága jár el.
 
@@ -1495,8 +1505,8 @@ szerezte.
 (2) A küldöttgyűlés szavazati joggal rendelkező tagjai:
 
 - a) a kamara területi szervezeteinek elnökei,
-- b) a kamara területi szervezetéhez tartozó, a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók közül területi szervezetenként választott 1-1 küldött, ha a területi szervezethez tartozó könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók létszáma nem több 25 főnél,
-- c) a kamara területi szervezetéhez tartozó, a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók közül területi szervezetenként választott 1-1 küldött, valamint 25 tagonként választott további 1-1 küldött, ha a területi szervezethez tartozó könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók létszáma meghaladja a 25 főt,
+- b) amennyiben a területi szervezethez tartozó, a könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók létszáma meghaladja a 20 főt, a kamara területi szervezetéhez tartozó, a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenységet nem szüneteltető kamarai tag könyvvizsgálók közül területi szervezetenként a 20 tag felett megkezdett 20 tagonként választott további 1-1 küldött,
+- c)
 - d) a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátását szüneteltető kamarai tag könyvvizsgálók közül választott 10 küldött.
 
 (3) A küldötteket a kamara területi szervezetei legalább 3, legfeljebb 5 évre választják.
@@ -1861,7 +1871,7 @@ szerezte.
 
 ### A kamara területi szervezetei
 
-145. § (1) A kamara területi szervezetei önálló jogi személyiséggel nem rendelkező szervezetek, amelyek tevékenységében az illetékességi területén székhellyel, lakóhellyel rendelkező kamarai tag könyvvizsgálók vesznek részt.
+145. § (1) A kamara területi szervezetei önálló jogi személyiséggel nem rendelkező szervezetek, amelyek tevékenységében kamarai tag könyvvizsgálók vesznek részt.
 
 (2) A területi szervezet elnevezésének ki kell fejeznie a kamarához való tartozást és azt, hogy a szervezet milyen illetékességi területen működik.
 
@@ -2090,7 +2100,7 @@ finanszírozzák.
 
 (5) A bizottság a záró jelentés és a (4) bekezdés szerinti észrevétel alapján határozatot hoz a kamarai minőségellenőrzés eredményének minősítéséről, az ellenőrzés alá vont részére a minősítés alapján előírt kötelezettségekről, valamint az indokolt intézkedés alkalmazásáról.
 
-(6) Minőségellenőrzés során a határozat meghozatalára nyitva álló határidő az ellenőrzés megindításától számított 90 nap.
+(6) Minőségellenőrzés során a határozat meghozatalára nyitva álló határidő az ellenőrzés megindításától számított 120 nap.
 
 171. § A kamarai minőségellenőrzés során hozott végleges határozatban foglalt kötelezettségeket az ellenőrzés alá vont kamarai tag könyvvizsgálónak, könyvvizsgáló cégnek a jogszabályi kötelezettségen alapuló könyvvizsgálói tevékenység ellátása során teljesítenie kell.
 
@@ -2262,13 +2272,13 @@ foglalt kötelezettségeinek teljesítését (e §-ban a továbbiakban: ellenőr
 
 (8) A (7) bekezdés h) pontja szerinti közzététel időtartama a közzététel napjától számított 5 év.
 
-(9) A közfelügyeleti hatóság a közérdeklődésre számot tartó gazdálkodók jogszabályi kötelezettségen alapuló könyvvizsgálatát ellátó könyvvizsgálók, könyvvizsgáló cégek nem felelt meg eredménnyel zárult minőségellenőrzése esetén annak tényéről és az alkalmazott intézkedésekről értesíti a kamarát, a Budapesti Értéktőzsde Zrt.-t, illetve az érintett állami szervet.
+(9) A közfelügyeleti hatóság a közérdeklődésre számot tartó gazdálkodók jogszabályi kötelezettségen alapuló könyvvizsgálatát ellátó könyvvizsgálók, könyvvizsgáló cégek nem felelt meg eredménnyel zárult minőségellenőrzése esetén annak tényéről és az alkalmazott intézkedésekről értesíti a kamarát, a Budapesti Értéktőzsde Nyrt.-t, illetve az érintett állami szervet.
 
 (10) Amennyiben a közfelügyeleti hatóság a (7) bekezdés d) pontjában foglalt intézkedést alkalmazza, az ellenőrzés alá vont kamarai tag könyvvizsgáló, könyvvizsgáló cég az (5) bekezdés szerinti véglegessé vált határozat kézhezvételétől számított kilencven napon belül értesíti a közfelügyeleti hatóságot az ismételten elvégzett könyvvizsgálat eredményéről. Amennyiben a könyvvizsgálat ismételt elvégzése alapján megállapítható, hogy az ellenőrzés alá vont kamarai tag könyvvizsgáló, könyvvizsgáló cég által korábban kibocsátott könyvvizsgálói jelentés nem megfelelő, a kamarai tag könyvvizsgáló, könyvvizsgáló cég köteles azt visszavonni, és új könyvvizsgálói jelentést kibocsátani.
 
 (11) Amennyiben a könyvvizsgálat (10) bekezdés szerinti ismételt elvégzésére 90 napon belül nem kerül sor, az ellenőrzés alá vont kamarai tag könyvvizsgáló, könyvvizsgáló cég köteles a kibocsátott könyvvizsgálói jelentést visszavonni.
 
-(12) A közfelügyeleti hatóság a jogszabályi kötelezettségen alapuló könyvvizsgálói szolgáltatást igénybe vevők vagy a tőkepiacról szóló 2001. évi CXX. törvény szerinti befektetők érdekét veszélyeztető helyzet észlelése esetén a közfelügyeleti hatóság intézkedéseiről tájékoztathatja a Budapesti Értéktőzsde Zrt.-t, illetve az érintett állami szervet.
+(12) A közfelügyeleti hatóság a jogszabályi kötelezettségen alapuló könyvvizsgálói szolgáltatást igénybe vevők vagy a tőkepiacról szóló 2001. évi CXX. törvény szerinti befektetők érdekét veszélyeztető helyzet észlelése esetén a közfelügyeleti hatóság intézkedéseiről tájékoztathatja a Budapesti Értéktőzsde Nyrt.-t, illetve az érintett állami szervet.
 
 (13) A kamarai tag könyvvizsgáló, könyvvizsgáló cég belső minőségbiztosítási rendszerének minőségellenőrzése során a közfelügyeleti hatóság által hozott végleges határozatban foglaltakat a határozat közlésétől számított 12 hónapon belül végrehajtja. A végrehajtást a közfelügyeleti hatóság ellenőrizheti.
 
@@ -2754,6 +2764,8 @@ foglalt kötelezettségeinek teljesítését (e §-ban a továbbiakban: ellenőr
 
 208/X. § A pénzügyi közvetítőrendszert érintő törvények módosításáról szóló 2025. évi C. törvénnyel megállapított 4. § (9) bekezdése és 9/E. § (4) bekezdése szerinti információknak az egységes európai hozzáférési ponton való hozzáférhetőségét 2030. január 10-étől kell biztosítani.
 
+208/Y. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvény (a továbbiakban: Mód4. törvény) által módosított 90. § f) pontjában foglalt rendelkezése a Mód4. törvény hatálybalépésekor folyamatban lévő okleves könyvvizsgálói képzések tekintetében is alkalmazható.
+
 ### Az Európai Unió jogának való megfelelés
 
 209. § (1) E törvény
@@ -3012,6 +3024,16 @@ Az 50. § (2) bekezdés c) pontjára alapozott IFRS minősítés esetén, amenny
 3. az igazolásból kétséget kizáróan megállapítható, hogy a kérelmező eleget tett a minősítés feltételéül az e törvényben meghatározott követelményeknek,
 
 4. az igazolást kibocsátó kamarai tag könyvvizsgáló írta alá.
+
+I/A. Az 50. § (2e) bekezdésére alapozott fenntarthatósági minősítés iránti kérelem esetén a kamara oktatási bizottsága által kiállított, a szakmai minősítő vizsga követelményeinek való megfelelésre vonatkozó igazolás, vagy a kamara oktatási bizottsága által kiállított, az okleveles könyvvizsgálói képzésben sikeresen teljesített fenntarthatósági jelentés könyvvizsgálata című modulra vonatkozó igazolás, valamint az alábbiakban meghatározott igazolás benyújtása szükséges az igazolást alátámasztó dokumentumokkal együtt:
+
+1. az igazolás tartalmazza a kérelmezőnek, valamint annak a fenntarthatósági minősítésű kamarai tag könyvvizsgálónak a kamarai nyilvántartással megegyező azonosító adatait, akinél a kérelmező megfelelően közreműködött,
+
+2. az igazolás tartalmazza azoknak a gazdálkodóknak a cégnyilvántartás szerinti azonosító adatait, amelyekre vonatkozóan jogszabály a fenntarthatósági minősítés meglétét előírja, s amelyek tekintetében a kérelmező a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység ellátásában közreműködött,
+
+3. az igazolásból kétséget kizáróan megállapítható, hogy a kérelmező eleget tett a minősítés feltételéül az e törvényben meghatározott követelményeknek,
+
+4. az igazolást kibocsátó, fenntarthatósági minősítésű kamarai tag könyvvizsgáló írta alá.
 
 II. A pénz-, tőke- és biztosításpiaci szervezeteket, pénztárakat érintően a pénzügyi közvetítő rendszer felügyeletével kapcsolatos feladatkörében eljáró Magyar Nemzeti Bank felügyelete alá tartozó gazdálkodóknál külön jogszabályban meghatározott könyvvizsgálói minősítések esetén a kamara oktatási bizottsága által kiállított, a szakmai minősítő vizsga követelményeinek való megfelelésre vonatkozó igazolás szükséges.
 

@@ -2044,8 +2044,10 @@ legyenek.
 
 153/A. § (1) A belföldön nyilvántartásba vett adóalany az adómegállapítási időszakban megállapított fizetendő adó együttes összegét csökkentheti
 
-- a) a 120. § b) pontja, c) pont cb) alpontja szerinti, az ugyanezen adómegállapítási időszakban keletkezett levonható előzetesen felszámított adó,
-- b) az a) pont alá nem tartozó, az ugyanezen adómegállapítási időszakban vagy ezt megelőzően, de legfeljebb ezen adómegállapítási időszakot magában foglaló naptári évet megelőző egy naptári éven belül keletkezett levonható előzetesen felszámított adó összegével.
+- a) termék Közösségen belüli beszerzése kivételével a 120. § b) pontja, c) pont cb) alpontja szerinti, az ugyanezen adómegállapítási időszakban keletkezett levonható előzetesen felszámított adó,
+- b) az a) pont alá nem tartozó, az ugyanezen adómegállapítási időszakban vagy ezt megelőzően, de legfeljebb ezen adómegállapítási időszakot magában foglaló naptári évet megelőző egy naptári éven belül keletkezett levonható előzetesen felszámított adó
+
+összegével.
 
 (2) Ha az (1) bekezdés szerint megállapított különbözet előjele negatív, a különbözetet a belföldön nyilvántartásba vett adóalany
 
@@ -4820,6 +4822,22 @@ nem haladja meg a 22 000 000 forintnak megfelelő pénzösszeget.
 (2) Az (1) bekezdésben foglalt feltételek fennállása esetén az adóalany az alanyi adómentességet 2027. naptári évre abban az esetben is választhatja, ha a 191. § (3) bekezdésében vagy a 195/K. § (6) bekezdésében rögzített időtartam még nem telt el.
 
 380. § E törvénynek a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében szükséges adóintézkedésekről, valamint egyéb törvények módosításáról szóló 2026. évi XXXV. törvénnyel módosított 10. számú melléklet Számla befogadása című alcíme a 2026. július 1-jét magában foglaló adómegállapítási időszakról teljesítendő bevallások tekintetében is alkalmazható.
+
+382. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 153/A. § (1) bekezdése a hatálybalépését megelőzően, de elévülési időn belül keletkezett levonható előzetesen felszámított adóra is alkalmazható.
+
+383. § (1) E törvénynek a 2027. július 1-jétől hatályos 184. § (2), (2a), (5)–(8) bekezdését a 2027. július 1-jét magában foglaló és azt követő adómegállapítási időszakról teljesítendő bevallási kötelezettségre kell alkalmazni.
+
+(2) Az állami adó- és vámhatóság azokat az adóalanyokat, akikre (amelyekre) az alábbi feltételek együttesen teljesülnek:
+
+- a) 2026. adóévben legnagyobb adóteljesítménnyel rendelkező adózónak minősül,
+- b) 2026. szeptember 1-jét magában foglaló adómegállapítási időszakban bevallási kötelezettségét havi gyakorisággal köteles teljesíteni,
+- c) belföldön gazdasági céllal letelepedett,
+
+2026. december 15-ig elektronikus úton értesíti az (1) bekezdés szerinti kötelezettségükről.
+
+(3) A (2) bekezdés hatálya alá nem tartozó adóalanyok bevallási kötelezettségüket – az (1) bekezdéstől eltérően – e törvénynek a 2027. június 30-án hatályos 184. § (2), (5)–(8) bekezdése szerint teljesíthetik, és e törvénynek a 2027. július 1-jétől hatályos 184. § (2), (2a), (5)–(8) bekezdését a 2028. január 1-jét magában foglaló és azt követő adómegállapítási időszakról teljesítendő bevallási kötelezettségre kötelesek alkalmazni.
+
+(4) Amennyiben az adóalany a 184. § (2) bekezdés b) vagy c) pontja szerint benyújtott bevallásban szereplő adóalapot, adót az erre a célra rendszeresített nyomtatványon helyesbítette önellenőrzéssel, a bevallásban szereplő adóalapot, adót a továbbiakban kizárólag az erre a célra rendszeresített nyomtatványon helyesbítheti önellenőrzéssel.
 
 ### 1. számú melléklet a 2007. évi CXXVII. törvényhez
 
