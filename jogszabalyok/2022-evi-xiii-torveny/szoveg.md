@@ -241,6 +241,12 @@ szorzatát meghaladja.
 
 szorzatát meghaladó része után fizeti meg.
 
+15/A. § (1) A 2026. november 30-át követően az e törvény szerinti kisadózói adóalanyiság választására tett bejelentés (ide nem értve a tevékenységét év közben kezdő egyéni vállalkozó 4. § (2) bekezdése szerinti bejelentését) hatálytalan. E tényről az állami adó- és vámhatóság tájékoztatja az adózót.
+
+(2) 2026. december 31-ét követően e törvény rendelkezéseit csak az a kisadózó alkalmazhatja, aki 2026. december 31-én az e törvény szerinti adó alanya volt, és akinek az adóalanyisága azóta nem szűnt meg.
+
+(3) Ha 2026. december 31-ét követően a kisadózó adóalanyisága az 5. § (1) bekezdés g) pontja alapján megszűnik és a kisadózó a kisadózó egyéni vállalkozók tételes adójáról szóló 2026. évi LXXVI. törvény (a továbbiakban: Kevta tv.) szerinti adóalanyiság választását a bevétel megszerzését követő 15 napon belül bejelenti az állami adó- és vámhatóságnak, akkor a bevétel megszerzésének napját magában foglaló hónapra kizárólag a Kevta tv. szerinti tételes adót köteles megfizetni, és az e hónap egészében megszerzett bevételét a Kevta tv. szerinti adóalanyiság időszakában megszerzett bevételnek kell tekinteni.
+
 #### 12. Módosító rendelkezések
 
 #### 16. §
