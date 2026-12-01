@@ -43,7 +43,7 @@ a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes i
 
 (2) Az állami adó- és vámhatóság egyedi kockázatelemzési eljárást több alkalommal is lefolytathat.
 
-#### 4. §
+4. § Az állami adó- és vámhatóság egyedi kockázatelemzési eljárás megindítása céljából, illetve lefolytatása, továbbá a vizsgálat alanyánál lefolytatott adóellenőrzés során a vagyonnyilatkozat őrzésére kijelölt szerv részére küldött ez irányú megkeresés útján jogosult a vizsgálat alanyának és hozzátartozójának nem nyilvános vagyonnyilatkozata megismerésére és arról másolat készítésére. Az állami adó- és vámhatóság azon hozzátartozó nem nyilvános vagyonnyilatkozatát is jogosult megismerni és arról másolatot készíteni, aki nem tartozik az 1. § (2) bekezdés b) pontja szerinti fogalomba.
 
 5. § (1) Az állami adó- és vámhatóság az egyedi kockázatelemzési eljárás eredményét – a vizsgálat alanya, illetve hozzátartozói tekintetében személyenként külön – záró dokumentumban összegzi.
 
