@@ -2165,6 +2165,11 @@
       "datum": "2026-11-26",
       "verzio": 81,
       "sha": "a341c83b562a030ee70312a6cc11b3fae69b0461"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 82,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2017-evi-cli-torveny-air": [
@@ -2332,6 +2337,11 @@
       "datum": "2026-07-29",
       "verzio": 33,
       "sha": "31687175a238328e59b94e92798665b375ac5a33"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 34,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2007-evi-cxxvii-torveny-afa": [
@@ -2779,6 +2789,11 @@
       "datum": "2026-09-15",
       "verzio": 105,
       "sha": "6cb77fe803c08514136c418523885c7a36fab6f5"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 106,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "1995-evi-cxvii-torveny-szja": [
@@ -3546,6 +3561,11 @@
       "datum": "2026-10-01",
       "verzio": 229,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 231,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "1996-evi-lxxxi-torveny-tao": [
@@ -4113,6 +4133,11 @@
       "datum": "2026-10-01",
       "verzio": 167,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 168,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2012-evi-cxlvii-torveny-katv": [
@@ -5259,6 +5284,11 @@
       "datum": "2026-02-28",
       "verzio": 87,
       "sha": "a62c8762da8fb7f0c23f034c68d653596e2c5406"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 88,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2006-evi-v-torveny-ctv": [
@@ -18226,6 +18256,11 @@
       "datum": "2026-01-01",
       "verzio": 48,
       "sha": "0dbc837346ba393025b8873580baa6c877b7d4db"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 49,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "1991-evi-xci-torveny": [
@@ -30958,6 +30993,11 @@
       "datum": "2026-11-20",
       "verzio": 149,
       "sha": "4bdf6acd6072060b10182312ba8f87c3fbdea8c8"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 148,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "1997-evi-xxxiii-torveny": [
@@ -57220,6 +57260,11 @@
       "datum": "2026-09-27",
       "verzio": 56,
       "sha": "6f08c7aad737f6a1eca774ca5e2fc445566feafc"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 57,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2007-evi-lxxvi-torveny": [
@@ -78405,6 +78450,11 @@
       "datum": "2026-10-01",
       "verzio": 26,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 27,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2011-evi-clxix-torveny": [
@@ -86287,6 +86337,11 @@
       "datum": "2026-10-13",
       "verzio": 40,
       "sha": "2e9afd4acfa090e8c1970e975f0c54c8d48487b0"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 42,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2012-evi-cxxvii-torveny": [
@@ -91261,6 +91316,11 @@
       "datum": "2026-10-01",
       "verzio": 39,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 40,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2013-evi-xxxviii-torveny": [
@@ -108825,6 +108885,11 @@
       "datum": "2026-11-01",
       "verzio": 63,
       "sha": "bd4662fe22d59dc00bb8d5fff5aaed128ee7a731"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 65,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2016-evi-lxix-torveny": [
@@ -113925,6 +113990,11 @@
       "datum": "2025-11-29",
       "verzio": 10,
       "sha": "4febfea6e8512c2c7bdf69b420cffa67fdb986f3"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 11,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2017-evi-xcii-torveny": [
@@ -115023,6 +115093,11 @@
       "datum": "2026-10-01",
       "verzio": 33,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 34,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2017-evi-cliii-torveny": [
@@ -137408,6 +137483,11 @@
       "datum": "2025-11-20",
       "verzio": 6,
       "sha": "dc5d140eedf01502aeb3a9a975a178c1f8dacd6b"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 7,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2023-evi-lxxxv-torveny": [
@@ -140632,6 +140712,11 @@
       "datum": "2026-01-02",
       "verzio": 21,
       "sha": "27619160049466d0f350720a3446b6f55d130e43"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 28,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2024-evi-lvi-torveny": [
@@ -144295,6 +144380,11 @@
       "datum": "2025-12-17",
       "verzio": 2,
       "sha": "b06dc9a42acc779be45640eba6fb7ba2da39ba48"
+    },
+    {
+      "datum": "2026-12-01",
+      "verzio": 3,
+      "sha": "0851758390386fd825060eba9406931cc8c75790"
     }
   ],
   "2025-evi-xci-torveny": [
