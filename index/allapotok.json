@@ -346,6 +346,11 @@
       "datum": "2026-10-01",
       "verzio": 50,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-05",
+      "verzio": 51,
+      "sha": "139da02308989d31e3b2a147f19ff1645790f3f1"
     }
   ],
   "2012-evi-c-torveny-btk": [
@@ -60312,6 +60317,11 @@
       "datum": "2026-11-26",
       "verzio": 95,
       "sha": "a341c83b562a030ee70312a6cc11b3fae69b0461"
+    },
+    {
+      "datum": "2026-12-05",
+      "verzio": 92,
+      "sha": "139da02308989d31e3b2a147f19ff1645790f3f1"
     }
   ],
   "2007-evi-cxxxix-torveny": [
@@ -145874,6 +145884,11 @@
       "datum": "2026-11-21",
       "verzio": 6,
       "sha": "4e2dab55d7748f78994c8743bd7b5cdde088de29"
+    },
+    {
+      "datum": "2026-12-05",
+      "verzio": 7,
+      "sha": "139da02308989d31e3b2a147f19ff1645790f3f1"
     }
   ],
   "2026-evi-xxviii-torveny": [
