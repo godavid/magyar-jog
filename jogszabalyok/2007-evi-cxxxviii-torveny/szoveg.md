@@ -272,6 +272,7 @@ használnak,
 - 58b. strukturált pénzügyi termék: a 600/2014/EU rendelet 2. cikke (1) bekezdésének 28. pontjában meghatározott fogalom,
 - 59. szabályozott piac: a Tpt.-ben meghatározott fogalom,
 - 60. szakmai ügyfél: az az ügyfél, aki megfelel a 49. §-ban foglalt feltételeknek, illetve a 48. § szerint ilyennek minősül,
+- 60a. szavazatelsőbbségi részvénystruktúra: a kibocsátó olyan részvényszerkezete, amely legalább egy, a Ptk. szerinti szavazatelsőbbségi részvényből álló részvényosztályt tartalmaz,
 - 61. származtatott ügylet: olyan ügylet, amelynek értéke az alapjául szolgáló pénzügyi eszköz, mint alaptermék értékétől függ és önálló kereskedés tárgyát képezi,
 - 61a. származtatott termék: a 6. § d)–k) pontjában meghatározott pénzügyi eszköz,
 - 61b. szervezett kereskedési rendszer (OTF): olyan multilaterális rendszer, amely nem szabályozott piac vagy MTF, és amelyben több, harmadik féltől származó, kötvények, strukturált pénzügyi eszközök, kibocsátási egységek és származtatott termékek vételi és eladási szándéka hozható össze a rendszeren belül, oly módon, hogy az szerződést eredményez,
@@ -3262,7 +3263,11 @@ feltárására.
 - a) a tudomásszerzést követően haladéktalanul bejelenti a Felügyeletnek, ha az (1) bekezdésben meghatározott vizsgálata során a (2) bekezdésben meghatározott szabálytalanságot tapasztal, és
 - b) a multilaterális kereskedési rendszerben tapasztalt vagy annak segítségével megvalósított (2) bekezdés b) pontjában foglalt bennfentes kereskedelem esetén késedelem nélkül adatot szolgáltat a piaci visszaélések vizsgálatában és az ezzel kapcsolatos felelősségre vonásban hatáskörrel rendelkező hatóság részére, és együttműködik vele.
 
-#### 154. §
+154. § (1) A szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó a szavazatelsőbbségi részvénystruktúra fennállásáról és esetleges módosításáról tájékoztatja az MTF-et működtető befektetési vállalkozást vagy piacműködtetőt.
+
+(2) A szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó a részvényének a kereskedésbe első alkalommal történő bevezetése során a bevezetési – a regisztráláshoz használt információs – dokumentumban, vagy a Tpt.-ben meghatározott tájékoztatóban, valamint az éves beszámolóban a 154/A. § (15) és (16) bekezdése szerinti információkat köteles feltüntetni.
+
+(3) Az MTF-et működtető befektetési vállalkozás vagy piacműködtető a szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó részvényeit erre utaló jelzéssel látja el.
 
 ### XXV/A. Fejezet — A KKV-TŐKEFINANSZÍROZÁSI PIAC
 
@@ -3296,6 +3301,22 @@ feltárására.
 (6) Ha a Felügyelet egy MTF-et kkv-tőkefinanszírozási piacként bejegyez vagy kivezet, erről a bejegyzésről vagy kivezetésről haladéktalanul értesíti az Európai Értékpapír-piaci Hatóságot.
 
 (7) Ha egy kibocsátó pénzügyi eszközét egy kkv-tőkefinanszírozási piac kereskedésébe bevezetik, a pénzügyi eszköz egyidejűleg csak akkor vehet részt a kereskedésben egy másik kkv-tőkefinanszírozási piacon, ha a kibocsátót erről tájékoztatták, és nem volt ellene kifogása. Ilyen esetben azonban a kibocsátónak nincs semmilyen kötelezettsége a vállalatirányítással vagy az induló, folyamatos és alkalmankénti közzétételekkel kapcsolatban az utóbbi kkv-tőkefinanszírozási piac tekintetében. Ha a másik kereskedési helyszín nem kkv-tőkefinanszírozási piac, akkor a kibocsátót tájékoztatni szükséges a másik kereskedési helyszín tekintetében a vállalatirányítással, illetve az induló, folyamatos vagy alkalmankénti közzététellel kapcsolatos, minden rá vonatkozó kötelezettségről.
+
+(14) A szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó a szavazatelsőbbségi részvénystruktúra fennállásáról tájékoztatja az MTF-et kkv-tőkefinanszírozási piaci minőségében működtető befektetési vállalkozást vagy piacműködtetőt.
+
+(15) A szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó részvényének a kereskedésbe első alkalommal történő bevezetése során a (3) bekezdés c) pontjában meghatározott dokumentumban, valamint az éves beszámolóban a következő információkat köteles feltüntetni:
+
+- a) a kibocsátó részvénystruktúráját, megjelölve a különböző részvényosztályokat – a kereskedésbe be nem vezetett részvények vonatkozásában is – és azokra vonatkozóan:
+  - aa) az adott részvényosztályba tartozó részvényhez kapcsolódó jogokat és kötelezettségeket,
+  - ab) az adott részvényosztályba tartozó részvények teljes alaptőkéhez vagy a részvények teljes számához viszonyított arányát,
+  - ac) az adott részvényosztályba tartozó részvények által képviselt szavazatok számát,
+- b) a részvények átruházására vonatkozó korlátozásokat, ideértve a társaság által ismert olyan, a részvényesek közötti megállapodásokat, amelyek ilyen korlátozásokat eredményezhetnek,
+- c) a részvények által biztosított szavazati jogokra vonatkozó korlátozásokat, ideértve a társaság által ismert olyan, a részvényesek közötti megállapodásokat, amelyek ilyen korlátozásokat eredményezhetnek és
+- d) a kibocsátóban a szavazati jogok több mint 5%-át képviselő szavazatelsőbbségi részvényekkel rendelkező részvényes – vagy a részvényesi meghatalmazott – személyazonossága, ha az a kibocsátó előtt ismert.
+
+(16) Ha a (15) bekezdés d) pontjában meghatározott részvényes, részvényesi meghatalmazott természetes személy, akkor a személyazonosság meghatározása kizárólag a név közlését jelenti.
+
+(17) Az MTF-et kkv-tőkefinanszírozási piaci minőségében működtető befektetési vállalkozás vagy piacműködtető a szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó részvényeit erre utaló jelzéssel látja el.
 
 ### XXV/B. Fejezet — AZ OTF MŰKÖDÉSÉNEK SPECIÁLIS SZABÁLYAI
 
@@ -4375,7 +4396,7 @@ azzal, hogy 2019. január 1-jétől a Módtv.-vel megállapított 110/B. §-ban 
 
 (13) A globálisan rendszerszinten jelentős befektetési vállalkozások 2014. július 1-jétől tájékoztatják az Európai Bizottságot a Módtv.-vel megállapított 123/A. § (1) bekezdés d)–f) pontjában meghatározott információkról.
 
-(14)
+(14) Ha az egyes pénzügyi szektort érintő törvények jogharmonizációs célú módosításáról szóló 2026. évi XXVII. törvény 16. §-ának hatálybalépését megelőzően a szavazatelsőbbségi részvénystruktúrával rendelkező kibocsátó részvénye multilaterális kereskedési rendszerbe bevezetésre került, az MTF-et működtető befektetési vállalkozás vagy piacműködtető 2026. december 5-ig e részvényeket a szavazatelsőbbségi részvénystruktúrára utaló jelzéssel látja el.
 
 (15) A 4. melléklet 7–23. pontjában foglaltakat a 2014. január 1-jét követően kifizetett javadalmazásra abban az esetben is alkalmazni kell, ha a kifizetésre vonatkozó szerződés az e törvény hatálybalépése előtt került megkötésre. Az e törvény hatálybalépésekor már működő befektetési vállalkozás – a 4. melléklet 5. pontjától eltérően – 2014. június 30-ig az igazgatóság által elfogadott és a felügyelőbizottság által ellenőrzött javadalmazási politikát is alkalmazhat.
 
@@ -4462,6 +4483,7 @@ foglalt követelményeknek.
 - r) a 2013/36/EU irányelvnek a felügyeleti hatáskörök, a szankciók, a harmadik országbeli vállalathoz tartozó fióktelepek, valamint a környezeti, társadalmi és irányítási kockázatok tekintetében történő módosításáról szóló, 2024. május 31-i (EU) 2024/1619 európai parlamenti és tanácsi irányelv.
 - t) a 2014/65/EU irányelvnek az uniós nyilvános tőkepiacok vállalkozások számára vonzóbbá tétele, továbbá a kis- és középvállalkozások tőkéhez jutásának megkönnyítése érdekében történő módosításáról és a 2001/34/EK irányelv hatályon kívül helyezéséről szóló, 2024. október 23-i (EU) 2024/2811 európai parlamenti és tanácsi irányelv.
 - u) a 2009/65/EK, a 2013/36/EU és az (EU) 2019/2034 irányelvnek a központi szerződő felekkel szembeni kitettségekből eredő koncentrációs kockázat és a központilag elszámolt származtatott ügyletekkel kapcsolatos partnerkockázat kezelése tekintetében történő módosításáról szóló, 2024. november 27-i (EU) 2024/2994 európai parlamenti és tanácsi irányelv.
+- v) a részvényeiket multilaterális kereskedési rendszerben történő kereskedésre bevezetni kívánó társaságok szavazatelsőbbségi részvénystruktúráiról szóló, 2024. október 23-i (EU) 2024/2810 európai parlamenti és tanácsi irányelv.
 
 (2) Ez a törvény
 

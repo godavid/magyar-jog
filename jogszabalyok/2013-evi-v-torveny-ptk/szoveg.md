@@ -13123,6 +13123,7 @@ Az átmeneti rendelkezéseket törvény állapítja meg.
 - p) a digitális tartalom szolgáltatására és digitális szolgáltatások nyújtására irányuló szerződések egyes vonatkozásairól szóló, 2019. május 20-i (EU) 2019/770 európai parlamenti és tanácsi irányelvnek
 - q) a 93/13/EGK tanácsi irányelvnek, valamint a 98/6/EK, a 2005/29/EK és a 2011/83/EU európai parlamenti és tanácsi irányelvnek az uniós fogyasztóvédelmi szabályok hatékonyabb végrehajtása és korszerűsítése tekintetében történő módosításáról szóló, 2019. november 27-i (EU) 2019/2161 európai parlamenti és tanácsi irányelvnek
 - r) a büntetőeljárás során gyanúsított vagy vádlott gyermekek részére nyújtandó eljárási biztosítékokról szóló, 2016. május 11-i (EU) 2016/800 parlamenti és tanácsi irányelvnek
+- s) a részvényeiket multilaterális kereskedési rendszerben történő kereskedésre bevezetni kívánó társaságok szavazatelsőbbségi részvénystruktúráiról szóló, 2024. október 23-i (EU) 2024/2810 európai parlamenti és a tanácsi irányelvnek;
 
 való megfelelést szolgálja.
 
