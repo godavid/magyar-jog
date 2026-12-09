@@ -704,7 +704,7 @@ véglegessé vált határozatát a (10) bekezdésben meghatározott tartalommal 
 
 kérdésében a Polgári Törvénykönyv sérelemdíjra és termékfelelősségre vonatkozó rendelkezéseit a (4) bekezdésben meghatározott eltérésekkel kell alkalmazni.
 
-(3) Gyógyszer előírás szerinti alkalmazásával okozott halál, megrokkanás, illetve egészségkárosodás, valamint a Polgári Törvénykönyv szerinti termékkár esetében a gyártó kimentésére a Polgári Törvénykönyvről szóló 2013. évi V. törvény 2:52. § (2) bekezdését és 6:555. §-át kell megfelelően alkalmazni.
+(3) Gyógyszer előírás szerinti alkalmazásával okozott halál, megrokkanás, illetve egészségkárosodás, valamint a Polgári Törvénykönyv szerinti termékkár esetében a gyártó kimentésére a Polgári Törvénykönyvről szóló 2013. évi V. törvény 2:52. § (2) bekezdését és 6:557. §-át kell megfelelően alkalmazni.
 
 (4) Ha a gyógyszer alkalmazására kórokozók, toxinok, kémiai anyagok vagy nukleáris sugárzás feltételezett vagy igazolt terjedésének megakadályozása érdekében a gyógyszerészeti államigazgatási szerv a 6. §, illetve a 7. § (2) bekezdése szerinti engedélye alapján került sor, az állam a sérelmet, illetve vagyoni kárt szenvedett személyt, illetve halála esetén eltartott hozzátartozóját kártalanítja. A kártalanítás módjára és mértékére a Polgári Törvénykönyv 6:564. §-át kell megfelelően alkalmazni.
 

@@ -456,6 +456,12 @@ kell alkalmaznia [az a) és a b) pontban megjelölt időpont ezen alcím alkalma
 
 (3) A felelősségbiztosítási szerződések esetében a biztosító a soron következő biztosítási időszakot megelőzően küldött írásos értesítőjében köteles felhívni a szerződő fél figyelmét arra, hogy lehetősége van a biztosítási szerződés olyan tartalmú – a biztosítóval egyetértésben történő – módosítására, amely magában foglalja a sérelemdíj iránti igényekért való – a (2) bekezdés szerinti korlátozásoktól mentes – helytállást.
 
+#### 24/A. A termékfelelősség
+
+### (A Ptk. 6:550–6:559/B. §-ához)
+
+55/A. § A Ptk.-nak a magánjogi tárgyú törvények módosításáról szóló 2025. évi XCII. törvénnyel módosított rendelkezéseit a 2026. december 8. napját követően forgalomba hozott vagy használatba vett termékekre kell alkalmazni.
+
 #### 25. Az értékpapír
 
 ### (A Ptk. 6:565–6:567. §-ához)
@@ -566,3 +572,7 @@ kell alkalmaznia [az a) és a b) pontban megjelölt időpont ezen alcím alkalma
 72. § A 11. §-nak a civil szervezetek és a cégek nyilvántartásával összefüggő eljárások módosításáról és gyorsításáról szóló 2016. évi CLXXIX. törvény 35. §-ával megállapított rendelkezéseit arra az egyesületre és alapítványra kell alkalmazni, amely 2017. január 1-jéig jogerősen még nem tett eleget a civil szervezetek és a cégek nyilvántartásával összefüggő eljárások módosításáról és gyorsításáról szóló 2016. évi CLXXIX. törvény hatálybalépését megelőző napon hatályos 11. §-ban foglalt létesítő okirat módosítási kötelezettségének, ideértve azt az esetet is, ha 2017. január 1. napján a 11. § (4) bekezdés szerinti változásbejegyzési kérelme még nem került benyújtásra.
 
 73. § E törvénynek az igazságügyi tárgyú törvények módosításáról szóló 2023. évi XXXI. törvénnyel módosított 53/B. §-át az e rendelkezés módosításának hatálybalépése napján folyamatban lévő ügyekben is alkalmazni kell.
+
+### XII. Fejezet — AZ EURÓPAI UNIÓ JOGÁNAK VALÓ MEGFELELÉS
+
+74. § Az 55/A. § a hibás termékekért való felelősségről és a 85/374/EGK tanácsi irányelv hatályon kívül helyezéséről szóló, 2024. október 23-i (EU) 2024/2853 európai parlamenti és tanácsi irányelv 21. cikkének való megfelelést szolgálja.

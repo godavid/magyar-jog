@@ -6983,6 +6983,7 @@ Ez a törvény 2018. január 1. napján lép hatályba.
 - 13. a tagállamok audiovizuális médiaszolgáltatások nyújtására vonatkozó egyes törvényi, rendeleti vagy közigazgatási rendelkezéseinek összehangolásáról szóló, 2010. március 10-i 2010/13/EU parlamenti és tanácsi irányelvnek,
 - 14. a kereskedelmi ügyletekhez kapcsolódó késedelmes fizetések elleni fellépésről szóló, 2011. február 16-i 2011/7/EU európai parlamenti és tanácsi irányelvnek,
 - 15. a szerzői és szomszédos jogokra vonatkozó közös jogkezelésről és a zeneművek belső piacon történő online felhasználásának több területre kiterjedő hatályú engedélyezéséről szóló, 2014. február 26-i 2014/26/EU parlamenti és tanácsi irányelvnek
+- 16. a hibás termékekért való felelősségről és a 85/374/EGK tanácsi irányelv hatályon kívül helyezéséről szóló, 2024. október 23-i (EU) 2024/2853 európai parlamenti és tanácsi irányelvnek
 
 való megfelelést szolgálja.
 
