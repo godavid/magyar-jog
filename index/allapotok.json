@@ -351,6 +351,11 @@
       "datum": "2026-12-05",
       "verzio": 51,
       "sha": "139da02308989d31e3b2a147f19ff1645790f3f1"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 46,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2012-evi-c-torveny-btk": [
@@ -1284,6 +1289,11 @@
       "datum": "2026-11-18",
       "verzio": 37,
       "sha": "3813212fc6218ff7db5983addac4baa6338d0a41"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 34,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2017-evi-xc-torveny-be": [
@@ -5808,6 +5818,11 @@
       "datum": "2026-03-01",
       "verzio": 27,
       "sha": "7639b6f5cf47c33690ffe18f52313217e36ec1ce"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 26,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2013-evi-ccxxxvii-torveny-hpt": [
@@ -50737,6 +50752,11 @@
       "datum": "2026-01-01",
       "verzio": 59,
       "sha": "0dbc837346ba393025b8873580baa6c877b7d4db"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 60,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2005-evi-xcviii-torveny": [
@@ -77311,6 +77331,11 @@
       "datum": "2026-11-18",
       "verzio": 39,
       "sha": "3813212fc6218ff7db5983addac4baa6338d0a41"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 36,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2011-evi-clxii-torveny": [
@@ -117348,6 +117373,11 @@
       "datum": "2018-08-09",
       "verzio": 2,
       "sha": "e1e520553d95dd50d04b6a4fb53c5d9df1e13e94"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 3,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2018-evi-lv-torveny": [
@@ -144484,6 +144514,11 @@
       "datum": "2026-03-02",
       "verzio": 10,
       "sha": "8c2d5e7fdd8038d2b884c869a39c94cbc2ca16cd"
+    },
+    {
+      "datum": "2026-12-09",
+      "verzio": 11,
+      "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
     }
   ],
   "2025-evi-xciii-torveny": [

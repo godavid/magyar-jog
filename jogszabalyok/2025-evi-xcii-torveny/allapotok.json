@@ -48,5 +48,10 @@
     "datum": "2026-03-02",
     "verzio": 10,
     "sha": "8c2d5e7fdd8038d2b884c869a39c94cbc2ca16cd"
+  },
+  {
+    "datum": "2026-12-09",
+    "verzio": 11,
+    "sha": "0fbbde586460cea20b27eb097866ea607afe3654"
   }
 ]
