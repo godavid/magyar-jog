@@ -7,6 +7,7 @@ name: Védett útvonalak
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, edited]
     branches: [main]
 
 permissions:
@@ -33,11 +34,11 @@ jobs:
           fi
           # Egy jq-szűrő adja a jelöléseket, így a fájlnevek sortörése nem hamisíthat találatot.
           gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | [.filename, (.previous_filename // "")] | .[] | select(. != "") | (if test("^(jogszabalyok/|index/|AGENTS\\.md$|CLAUDE\\.md$)") then "VEDETT" else "KOZOS" end) + " " + (if . == ".github/workflows/napi-delta.yml" then "DELTA" else "-" end) + " " + (. | @json)' | sort -u > files.txt
-          if grep -q ' DELTA ' files.txt; then
+          if grep -q '^KOZOS DELTA ' files.txt; then
             echo "::warning title=napi-delta.yml::Ez a fájl a godavid/gitjog packages/pipeline/adatrepo/napi-delta.yml másolata; a két példányt egy körben kell frissíteni."
           fi
           if grep -q '^VEDETT ' files.txt; then
             echo "::error title=Pipeline-tulajdonú útvonal::Ezeket a fájlokat a godavid/gitjog pipeline írja, kézzel nem szerkesztjük (a napi futás felülírja):"
-            grep '^VEDETT ' files.txt | head -50 | cut -d' ' -f3- | while IFS= read -r f; do echo "::error::$f"; done
+            grep -m 50 '^VEDETT ' files.txt | cut -d' ' -f3- | sed 's/%/%25/g' | while IFS= read -r f; do echo "::error::$f"; done
             exit 1
           fi
