@@ -1979,7 +1979,7 @@ tudósítói hálózatot működtet.
 
 ### A közszolgálati médiatartalom-szolgáltatás finanszírozása és gazdálkodása
 
-108. § (1) A közszolgálati médiaszolgáltató és a közszolgálati médiatartalom-szolgáltató költségvetését az Országgyűlés három évre vonatkozóan, a Testület egységes költségvetéséről szóló önálló törvényben fogadja el. Első alkalommal a Testületre vonatkozó egységes hároméves törvényt a 2028-as évtől állapítja meg az Országgyűlés.
+108. § (1) A közszolgálati médiaszolgáltató és a közszolgálati médiatartalom-szolgáltató költségvetését az Országgyűlés három évre vonatkozóan, a Testület egységes költségvetéséről szóló önálló törvényben fogadja el legkésőbb a hároméves költségvetési időszak kezdetét megelőző év október 15-ig. A Testület egységes költségvetését tartalmazó törvényjavaslatot az Országgyűlés költségvetési ügyekben illetékes bizottsága a Testület javaslata alapján nyújtja be az Országgyűlésnek. Első alkalommal az egységes hároméves költségvetési törvényt a 2028–2030. évekre vonatkozóan fogadja el az Országgyűlés, legkésőbb 2027. október 15-ig.
 
 (2) Az egységes törvény külön bontásban tartalmazza a médiatartalom-szolgáltatás nevesített szolgáltatásait és az annak finanszírozására meghatározott összeget.
 
@@ -2001,6 +2001,12 @@ tudósítói hálózatot működtet.
 (8) A Közszolgálati Költségvetési Tanácsot a Testület elnöke – aki elnököl a Tanács ülésein, de nem szavaz – hívja össze legkésőbb június 30-ig. A Tanács működésének szabályait, ügyrendjét e törvény keretei között maga határozza meg.
 
 (9) A közszolgálati médiaszolgáltató és a médiatartalom-szolgáltató – közszolgálati céljainak elősegítése érdekében – vállalkozási tevékenységet végezhet. Nyereségét kizárólag a közszolgálati médiaszolgáltatás végzésére vagy fejlesztésére használhatja fel.
+
+(10) Az (1) bekezdés szerinti törvényben egyértelműen meg kell jelölni az egyes évekre megállapított közszolgálati hozzájárulás összegének meghatározásakor alkalmazott inflációs várakozásokat. A közszolgálati hozzájárulásnak a hároméves költségvetési időszak második, illetve harmadik évére megállapított, a Testületet, a Magyar Rádió és Televízió Nonprofit Zrt.-t és az MTI Nonprofit Zrt.-t együttesen megillető összegét évenként, a hároméves költségvetés tervezése során a tárgyévet megelőző évre figyelembe vett inflációs várakozás és a tárgyévi központi költségvetés tervezése során a tárgyévet megelőző évre vonatkozóan alkalmazott fogyasztóiár-index közötti eltérésnek megfelelően korrigálni kell. A hároméves költségvetési időszak harmadik évére megállapított összeg esetében a második évre megállapított összeg korrekciójánál figyelembe vett inflációs eltérést is érvényesíteni kell.
+
+(11) A hároméves költségvetési időszak második és harmadik évében a közszolgálati hozzájárulás (10) bekezdés szerinti – az adott évi központi költségvetésről szóló törvényben meghatározott – indexált összegét kell alapul venni annak a 212. § (7) bekezdése szerinti folyósításakor.
+
+(12) A Testület elnöke a Testület egységes költségvetésének végrehajtásáról – ideértve a közszolgálati médiaszolgáltató és a közszolgálati médiatartalom-szolgáltató költségvetésének végrehajtását is – évente, a tárgyévet követő év május 31-éig beszámolót terjeszt az Országgyűlés elé. A Testület egységes költségvetésének végrehajtásáról szóló zárszámadási törvényjavaslatot az Országgyűlés költségvetési ügyekben illetékes bizottsága a beszámoló előterjesztését követően haladéktalanul nyújtja be az Országgyűlésnek. Az Országgyűlés a Testület egységes költségvetésének végrehajtásáról szóló zárszámadási törvényjavaslat elfogadásával dönt a Testület egységes költségvetésének végrehajtásáról.
 
 ### A közszolgálati médiatartalom-szolgáltatás rendszerében dolgozókra vonatkozó speciális munkajogi szabályok
 
@@ -3819,11 +3825,15 @@ rendeletben megállapítsa.
 
 (6) E § hatálybalépésétől a Testület számláját az Államkincstár vezeti, a megszűnő Közszolgálati Közalapítvány pénzforgalmi számláin lévő pénzeszközöket a megszűnés napját követő 15 napon belül a Testület számlájára kell átutalni.
 
-(7) A Magyar Állam évente közszolgálati hozzájárulást fizet a lineáris audiovizuális médiaszolgáltatások vételére alkalmas készüléket használó háztartások számát alapul véve. A közszolgálati hozzájárulás mértékét a 4. számú melléklet határozza meg. Az Állam a közszolgálati hozzájárulást tizenkét egyenlő részletben előre, minden hónap harmadik napjáig az Országgyűlés által elfogadott költségvetésük alapján 2027. január 1-jétől közvetlenül a Testület, a Magyar Rádió és Televízió Nonprofit Zrt. és az MTI Nonprofit Zrt. Államkincstárnál vezetett számlájára fizeti meg.
+(7) A magyar állam a közszolgálati hozzájárulás útján támogatja a közszolgálati médiaszolgáltatás és médiatartalom-szolgáltatás működését. A közszolgálati hozzájárulást tizenkét egyenlő részletben előre, minden hónap harmadik napjáig az Országgyűlés által elfogadott költségvetésük alapján 2027. január 1-jétől közvetlenül a Testület, a Magyar Rádió és Televízió Nonprofit Zrt. és az MTI Nonprofit Zrt. Államkincstárnál vezetett számlájára fizeti meg.
 
 (8) A 2026. évben a Testület működésének a forrása az NMHH 2026. évi egységes költségvetését megállapító, a Nemzeti Média- és Hírközlési Hatóság 2026. évi egységes költségvetéséről szóló 2025. évi CXV. törvénynek az MTVA költségvetését tartalmazó 4. mellékletében a Közszolgálati Közalapítvány előirányzat címen meghatározott összeg, amelynek még fel nem használt részét a Testületet létrehozó országgyűlési határozat elfogadását követő 15 napon belül a Testület számlájára át kell utalni.
 
 (9) A Nemzeti Média- és Hírközlési Hatóság 2026. évi egységes költségvetéséről szóló 2025. évi CXV. törvényt az e § hatálybalépését követő 60 napon belül módosítani szükséges.
+
+(10) A Magyar Rádió és Televízió Nonprofit Zrt. és az MTI Nonprofit Zrt. a 2027. évre vonatkozó költségvetési tervét külön-külön készíti el, és azt jóváhagyásra a Testület elé terjeszti. A Testület 2027. évi egységes költségvetését tartalmazó törvényjavaslatot az Országgyűlés költségvetési ügyekben illetékes bizottsága – a Testület e rendelkezés hatálybalépésétől számított tizenöt napon belül megküldött, a jóváhagyott költségvetési terveket tartalmazó javaslata alapján – nyújtja be az Országgyűlésnek.
+
+(11) Ha a Testület 2027. évi egységes költségvetéséről szóló törvény 2027. január 1-jén nincs hatályban, a Magyar Államkincstár 2027. január 1-jétől a Testület 2027. évi egységes költségvetéséről szóló törvény hatálybalépéséig a Testület, a Magyar Rádió és Televízió Nonprofit Zrt. és az MTI Nonprofit Zrt. részére átmeneti finanszírozási előleget folyósít. Az átmeneti finanszírozási előleg számítási alapja 2027. évre 80 000 000 000 forint. Az átmeneti finanszírozási előleg együttes havi összege 6 666 666 665 forint, amelyet a Magyar Államkincstár havonta előre, minden hónap harmadik napjáig folyósít a (7) bekezdés szerinti számlákra. Az együttes havi összegből a Testületet 39 166 667 forint, a Magyar Rádió és Televízió Nonprofit Zrt.-t 6 345 033 332 forint, az MTI Nonprofit Zrt.-t 282 466 666 forint illeti meg. Az átmeneti finanszírozási előlegként folyósított összeget a 2027. évi közszolgálati hozzájárulásba be kell számítani. A 2027. évi közszolgálati hozzájárulás és az átmeneti finanszírozási előlegként folyósított összeg közötti különbözetet a Testület 2027. évi egységes költségvetéséről szóló törvény hatálybalépését követően esedékes havi részletekben, egyenlő összegben kell folyósítani.
 
 213. § (1) E § hatálybalépésével az MTVA beolvad a Duna Médiaszolgáltató Nonprofit Zrt.-be, az MTVA-nak a közszolgálati médiaszolgáltatási és médiatartalom-szolgáltatási feladatok ellátásához szükséges vagyona teljes egészében, ideértve a Nemzeti Média- és Hírközlési Hatóság 2026. évi egységes költségvetéséről szóló 2025. évi CXV. törvényben az MTVA számára jóváhagyott költségvetést is, térítésmentesen átkerül a Duna Médiaszolgáltató Nonprofit Zrt.-hez. A beolvadást követően a Duna Médiaszolgáltató Nonprofit Zrt. elnevezése Magyar Rádió és Televízió Nonprofit Zrt.-vé változik.
 
@@ -3901,7 +3911,7 @@ rendeletben megállapítsa.
 
 217. § E törvénynek a médiaszolgáltatásokkal és a sajtótermékekkel összefüggő egyes törvények módosításáról szóló 2012. évi LXVI. törvénnyel megállapított rendelkezéseit a folyamatban lévő eljárásokban is alkalmazni kell, azzal, hogy e rendelkezések hatálybalépése előtt elkövetett jogsértésekre a jogsértés elkövetésekor hatályos anyagi jogi rendelkezések alkalmazandók.
 
-217/A. § A Magyarország 2021. évi központi költségvetésének megalapozásáról szóló 2020. évi LXXVI. törvénnyel megállapított 4. számú mellékletet a 2020. költségvetési évre akként kell alkalmazni, hogy a közszolgálati hozzájárulásnak a 2020. július 1. napját követő időszakra vonatkozó különbözetét 2020. október 31-ig kell megfizetni az Alap pénzforgalmi számlájára.
+#### 217/A. §
 
 218. § A Nemzeti Audiovizuális Archívum (a továbbiakban: NAVA) kezelésének, fenntartásának és működtetésének feladatát 2011. március 31. után a Hatóság látja el. Ezen időpontig gondoskodni kell a NAVA átadásáról a Hatóság részére, ideértve a működéshez kapott költségvetési támogatás időarányos részének átadását is.
 
@@ -3959,7 +3969,7 @@ rendeletben megállapítsa.
 
 ### VI/A. Fejezet — Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
 
-229. § E törvény 1–203. §-a, 206–209. § és 211–218/F. §-a, 1. számú melléklete és 4. számú melléklete az Alaptörvény IX. cikk (6) bekezdése és 23. cikke alapján sarkalatosnak minősül.
+229. § E törvény 1–203. §-a, 206–209. § és 211–218/F. §-a, 1. számú melléklete az Alaptörvény IX. cikk (6) bekezdése és 23. cikke alapján sarkalatosnak minősül.
 
 ### VII. Fejezet — AZ EURÓPAI UNIÓ JOGÁNAK VALÓ MEGFELELÉS
 
@@ -4017,8 +4027,6 @@ rendeletben megállapítsa.
 ### 3. számú melléklet a 2010. évi CLXXXV. törvényhez
 
 ### 4. számú melléklet a 2010. évi CLXXXV. törvényhez
-
-A közszolgálati hozzájárulás mértéke a 2012. évben négymillió magyarországi háztartással, és háztartásonként havonta ezerháromszázötven forinttal számolva összesen 64 800 000 000, azaz hatvannégymilliárd-nyolcszázmillió forint. Ezt az összeget a 2013. évtől kezdődően minden évben indexálni kell legalább a tárgyévet megelőző évi magyarországi fogyasztói árindex mértékével. Az indexálás során figyelembe kell venni a technológiai fejlődésből adódó műszaki szinten tartás költségeit. Erre tekintettel a közszolgálati hozzájárulás 2020. évben 94 540 800 000 forint, mely összeget 2021. évtől kezdődően minden évben indexálni kell legalább a tárgyévet megelőző évi magyarországi fogyasztói árindex mértékével.
 
 ### 5. számú melléklet a 2010. évi CLXXXV. törvényhez
 
