@@ -30,5 +30,5 @@ A crawler és a weboldal külön repóban él:
 
 A licenc a felhasználás jogát rendezi, a tartalom helyességét nem szavatolja.
 Ez a repó **nem hiteles jogforrás**: automatikus feldolgozással készül, hibázhat.
-A hiteles szöveg a [Nemzeti Jogszabálytár](https://njt.jog.gov.hu) és a Magyar
-Közlöny. Részletek: [DISCLAIMER.md](DISCLAIMER.md).
+Hiteles forrás kizárólag a Magyar Közlöny; a
+[Nemzeti Jogszabálytár](https://njt.jog.gov.hu) nem hiteles gyűjtemény. Részletek: [DISCLAIMER.md](DISCLAIMER.md).

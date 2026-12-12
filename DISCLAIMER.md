@@ -3,7 +3,8 @@
 1. **Nem hiteles jogforrás.** E repó tartalma automatikus feldolgozással készül a
    Nemzeti Jogszabálytár (njt.jog.gov.hu) publikus felületéből. A feldolgozás
    hibázhat; a szöveg eltérhet a hivatalos szövegtől. Hiteles forrás kizárólag a
-   Nemzeti Jogszabálytár és a Magyar Közlöny.
+   Magyar Közlöny (a Jat. 25. § (1) bekezdése szerint); a Nemzeti Jogszabálytár a
+   Jat. 29. §-a szerinti, nem hiteles gyűjtemény.
 2. **Nem jogi tanácsadás.** A repó és a hozzá tartozó weboldal tájékozódási,
    kutatási és oktatási célt szolgál. Jogi kérdésben mindig az elsődleges
    forrást és szakembert kell megkérdezni.
