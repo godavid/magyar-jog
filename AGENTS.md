@@ -113,10 +113,13 @@ do not build the anchor yourself.
 
 - The daily run is scheduled at 03:30 UTC, but GitHub usually starts it between 08:00 and 11:00 UTC,
   and it runs for about 25 minutes.
-- **Lag:** a version often appears days after its entry into force (228 of 397 versions ingested in
-  the first weeks of the log arrived 2–7 days late): njt publishes consolidated texts with a delay,
-  and repealed or text-less acts are polled only weekly. Use `felveve` in the ingestion log, not
-  the commit date, to know when something entered the repo.
+- Check `index/frissesseg.json` before treating an empty ingestion log as evidence of a quiet day.
+  Look for the expected Budapest run date (`nap`), `sitemapRendben: true` and empty `sikertelen` (failed),
+  `potlando` (backlog), `anomaliak` (quarantined) and `eltunt` (missing expected versions) lists.
+  The `elorejelzes` object groups provisional future dates by documentId. A failed lookup retains
+  the previous forecast. Verify the version again when it falls due.
+- **Lag** can have several causes. Use `felveve` for ingestion time and `datum` for the effective date.
+  Neither establishes when the source first made the version available.
 - Which amending act caused a change is not recorded in the text; the njt URL in the commit
   message (`Forrás (njt):`) is the trail.
 - Acts without a consolidated text on njt.jog.gov.hu are missing (about 1,250; the `nincs-szoveg`

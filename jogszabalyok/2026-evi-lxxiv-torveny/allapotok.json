@@ -1,0 +1,17 @@
+[
+  {
+    "datum": "2026-11-26",
+    "verzio": 1,
+    "sha": "18e9b06d26ebbe3e15f410bb0eb95f1ae9bb5932"
+  },
+  {
+    "datum": "2026-11-27",
+    "verzio": 2,
+    "sha": "7324fa6e00ae625ea865304d6b86eceade645a2a"
+  },
+  {
+    "datum": "2026-12-01",
+    "verzio": 3,
+    "sha": "62ce4e2c73ccfd968b689803bf3d52d8bfa08feb"
+  }
+]
