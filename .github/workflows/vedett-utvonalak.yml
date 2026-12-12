@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   vedett:
@@ -22,14 +23,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
+          CHANGED: ${{ github.event.pull_request.changed_files }}
         run: |
           set -euo pipefail
-          gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)' | sort -u > files.txt
-          if grep -E '^(jogszabalyok/|index/|AGENTS\.md$|CLAUDE\.md$)' files.txt > vedett.txt; then
-            echo "::error title=Pipeline-tulajdonú útvonal::Ezeket a fájlokat a godavid/gitjog pipeline írja, kézzel nem szerkesztjük (a napi futás felülírja):"
-            head -50 vedett.txt | while read -r f; do echo "::error::$f"; done
+          # A PR files API legfeljebb 3000 fájlt ad: több fájlnál nem tudunk dönteni.
+          if [ "$CHANGED" -gt 3000 ]; then
+            echo "::error title=Túl nagy PR::$CHANGED fájl: az őr legfeljebb 3000 fájlt tud ellenőrizni, ez a PR kézi szerkesztésre gyanús."
             exit 1
           fi
-          if grep -qx '\.github/workflows/napi-delta\.yml' files.txt; then
+          # Egy jq-szűrő adja a jelöléseket, így a fájlnevek sortörése nem hamisíthat találatot.
+          gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | [.filename, (.previous_filename // "")] | .[] | select(. != "") | (if test("^(jogszabalyok/|index/|AGENTS\\.md$|CLAUDE\\.md$)") then "VEDETT" else "KOZOS" end) + " " + (if . == ".github/workflows/napi-delta.yml" then "DELTA" else "-" end) + " " + (. | @json)' | sort -u > files.txt
+          if grep -q ' DELTA ' files.txt; then
             echo "::warning title=napi-delta.yml::Ez a fájl a godavid/gitjog packages/pipeline/adatrepo/napi-delta.yml másolata; a két példányt egy körben kell frissíteni."
+          fi
+          if grep -q '^VEDETT ' files.txt; then
+            echo "::error title=Pipeline-tulajdonú útvonal::Ezeket a fájlokat a godavid/gitjog pipeline írja, kézzel nem szerkesztjük (a napi futás felülírja):"
+            grep '^VEDETT ' files.txt | head -50 | cut -d' ' -f3- | while IFS= read -r f; do echo "::error::$f"; done
+            exit 1
           fi
