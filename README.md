@@ -19,8 +19,8 @@ formátumban, úgy, hogy **a git history maga a jogtörténet**:
   logjában ismételt (visszajátszott) commitok is lehetnek. Egy jogszabály időállapotainak
   kanonikus commitjai: `jogszabalyok/<slug>/allapotok.json`,
 - **a `git diff` két ilyen SHA között = a törvénymódosítás** — szó szerint látszik, mit vettek ki és mit tettek be,
-- `git log --follow jogszabalyok/2013-evi-v-torveny-ptk/szoveg.md` — a Ptk. felvett időállapotai (a history nem dátumrendezett: a teljes, hatálybalépés szerint rendezett lista a `jogszabalyok/<slug>/allapotok.json`),
-- `git blame` — megmutatja, melyik commit hozta be az adott sort; mivel az időállapotok visszadátumozva, későn is bekerülhetnek, a változás tényleges hatálybalépési napját az `allapotok.json` adja,
+- `git log --follow jogszabalyok/2013-evi-v-torveny-ptk/szoveg.md` — a Ptk. felvett időállapotai (a git log nem dátum szerint rendezett: a hatálybalépés szerint rendezett lista a `jogszabalyok/<slug>/allapotok.json`),
+- `git blame` — megmutatja, melyik commit hozta be az adott sort; mivel egy időállapot utólag, visszadátumozott commitként is bekerülhet, a változás tényleges hatálybalépési napját az `allapotok.json` adja,
 - egy múltbeli időállapot: `git show <sha>:jogszabalyok/<slug>/szoveg.md`, ahol a `<sha>` a
   `jogszabalyok/<slug>/allapotok.json`-ból jön. Egy régi commit `git checkout`-ja **nem** az
   akkor hatályos joganyagot adja: a jogszabályok később, visszadátumozott commitokkal kerültek be.
