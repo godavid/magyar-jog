@@ -1,0 +1,35 @@
+# Tanácsadó PR-őr a pipeline-tulajdonú útvonalakra.
+# A `jogszabalyok/`, az `index/` és az `AGENTS.md` a godavid/gitjog pipeline
+# kimenete: kézzel nem szerkesztjük. A napi delta közvetlenül a `main`-re pushol,
+# PR-t nem nyit, ezért ez az őr csak kézi PR-eket lát. Tanácsadó: nem kötelező
+# check (a kötelezővé tételhez bot-bypass kell: tulajdonosi döntés).
+name: Védett útvonalak
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  vedett:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Érintett fájlok
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[] | .filename, (.previous_filename // empty)' | sort -u > files.txt
+          if grep -E '^(jogszabalyok/|index/|AGENTS\.md$|CLAUDE\.md$)' files.txt > vedett.txt; then
+            echo "::error title=Pipeline-tulajdonú útvonal::Ezeket a fájlokat a godavid/gitjog pipeline írja, kézzel nem szerkesztjük (a napi futás felülírja):"
+            head -50 vedett.txt | while read -r f; do echo "::error::$f"; done
+            exit 1
+          fi
+          if grep -qx '\.github/workflows/napi-delta\.yml' files.txt; then
+            echo "::warning title=napi-delta.yml::Ez a fájl a godavid/gitjog packages/pipeline/adatrepo/napi-delta.yml másolata; a két példányt egy körben kell frissíteni."
+          fi
