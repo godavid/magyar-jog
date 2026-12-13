@@ -30121,6 +30121,41 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-l-torveny",
+    "documentId": "2026-50-00-00",
+    "megjeloles": "2026. évi L. törvény",
+    "cim": "az üzemanyag-áremelkedésre tekintettel nyújtott támogatásokkal összefüggő intézkedésekről és kapcsolódó törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-li-torveny",
+    "documentId": "2026-51-00-00",
+    "megjeloles": "2026. évi LI. törvény",
+    "cim": "az elmúlt rendszer titkosszolgálati tevékenységének teljes körű feltárásáról és az Állambiztonsági Szolgálatok Történeti Levéltáráról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lii-torveny",
+    "documentId": "2026-52-00-00",
+    "megjeloles": "2026. évi LII. törvény",
+    "cim": "a Magyarország Alaptörvényének tizenhetedik módosításával összefüggésben az Alkotmánybíróság működését érintő egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-liii-torveny",
+    "documentId": "2026-53-00-00",
+    "megjeloles": "2026. évi LIII. törvény",
+    "cim": "egyes igazságügyi tárgyú törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-liv-torveny",
+    "documentId": "2026-54-00-00",
+    "megjeloles": "2026. évi LIV. törvény",
+    "cim": "az egyes adótörvények adminisztrációt csökkentő és jogharmonizációs célú módosításáról szóló 2025. évi LXXXIII. törvény, valamint a fogyasztóvédelmi tárgyú törvényeknek a mikro-, kis- és középvállalkozások támogatását és jogharmonizációt célzó módosításáról szóló 2025. évi XCIV. törvény módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-lix-torveny",
     "documentId": "2026-59-00-00",
     "megjeloles": "2026. évi LIX. törvény",
@@ -30352,6 +30387,76 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-xl-torveny",
+    "documentId": "2026-40-00-00",
+    "megjeloles": "2026. évi XL. törvény",
+    "cim": "az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xli-torveny",
+    "documentId": "2026-41-00-00",
+    "megjeloles": "2026. évi XLI. törvény",
+    "cim": "a Magyar Agrár-, Élelmiszergazdasági és Vidékfejlesztési Kamaráról szóló 2012. évi CXXVI. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlii-torveny",
+    "documentId": "2026-42-00-00",
+    "megjeloles": "2026. évi XLII. törvény",
+    "cim": "a veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és a járványügyi készültségről szóló 2020. évi LVIII. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xliii-torveny",
+    "documentId": "2026-43-00-00",
+    "megjeloles": "2026. évi XLIII. törvény",
+    "cim": "a Magyarország 2026. évi központi költségvetéséről szóló 2025. évi LXIX. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xliv-torveny",
+    "documentId": "2026-44-00-00",
+    "megjeloles": "2026. évi XLIV. törvény",
+    "cim": "egyes egészségügyi adatkezelést érintő törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlix-torveny",
+    "documentId": "2026-49-00-00",
+    "megjeloles": "2026. évi XLIX. törvény",
+    "cim": "a megye és a kormánymegbízott elnevezés alkalmazásával összefüggő egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlv-torveny",
+    "documentId": "2026-45-00-00",
+    "megjeloles": "2026. évi XLV. törvény",
+    "cim": "a közpénzügyi reformokkal összefüggésben egyes államháztartási szabályok módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlvi-torveny",
+    "documentId": "2026-46-00-00",
+    "megjeloles": "2026. évi XLVI. törvény",
+    "cim": "egyes törvényeknek a rendészeti feladatellátás racionalizálásával összefüggő módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlvii-torveny",
+    "documentId": "2026-47-00-00",
+    "megjeloles": "2026. évi XLVII. törvény",
+    "cim": "a közneveléssel kapcsolatos egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xlviii-torveny",
+    "documentId": "2026-48-00-00",
+    "megjeloles": "2026. évi XLVIII. törvény",
+    "cim": "az általános forgalmi adóról szóló 2007. évi CXXVII. törvény módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-xv-torveny",
     "documentId": "2026-15-00-00",
     "megjeloles": "2026. évi XV. törvény",
@@ -30482,6 +30587,13 @@
     "documentId": "2026-34-00-00",
     "megjeloles": "2026. évi XXXIV. törvény",
     "cim": "a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xxxix-torveny",
+    "documentId": "2026-39-00-00",
+    "megjeloles": "2026. évi XXXIX. törvény",
+    "cim": "a mezőgazdasági termelést érintő időjárási és más természeti kockázatok kezeléséről szóló 2011. évi CLXVIII. törvény módosításáról",
     "rovidites": null
   },
   {

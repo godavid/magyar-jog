@@ -7,7 +7,9 @@ Parliament** (4,300+ acts, 1827–today), maintained as a git repository:
 - `jogszabalyok/<slug>/szoveg.md` — consolidated text of one act. HEAD is the **latest ingested
   version**, not necessarily the law in force (see "What HEAD means" below)
 - `jogszabalyok/<slug>/meta.json` — identifiers, title, source URL (`forras`), list of point-in-time versions
-- `jogszabalyok/<slug>/allapotok.json` — versions of this act: `[{datum, verzio, sha}]` — **take commit SHAs from here**
+- `jogszabalyok/<slug>/allapotok.json` — versions of this act: `[{datum, verzio, sha, modositok?}]` — **take commit SHAs from here**.
+  The optional `modositok` lists the designations of the acts that amended the act in that version
+  (e.g. `["2025. évi LXVI. törvény"]`); the key is absent when unknown (see "How commits work")
 - `index/jogszabalyok.json` — list of all acts: `[{slug, documentId, megjeloles, cim, rovidites}]` (official designation, title, abbreviation)
 - `index/allapotok.json` — all versions of all acts, keyed by slug (3+ MB; prefer the per-act file)
 - `index/felvetel/YYYY-MM.jsonl` — **ingestion log**: one line per version added, with the time it entered the repo
@@ -17,10 +19,11 @@ Parliament** (4,300+ acts, 1827–today), maintained as a git repository:
   with reasons (`[{documentId, slug, ok}]`); the daily run cleans it but does not maintain it. The
   authoritative list of missing acts is the `nincs-szoveg` layer of `enumeralas.json`, not this file
 
-Key names are ASCII (no accents): `datum`, `felveve`, `verzio`, `megjeloles`, `cim`, `rovidites`, `kovetkezo_felveve_utan`.
+Key names are ASCII (no accents): `datum`, `felveve`, `verzio`, `modositok`, `megjeloles`, `cim`, `rovidites`, `kovetkezo_felveve_utan`.
 
-**Not an authentic source of law.** Derived automatically from https://njt.jog.gov.hu; the
-authentic text is there and in Magyar Közlöny. Say so when you quote it. Public domain (CC0).
+**Not an authentic source of law.** Derived automatically from https://njt.jog.gov.hu, which is
+itself not authentic: under Jat. (Act CXXX of 2010) § 25(1) only the Magyar Közlöny (the Official
+Gazette) is. Say so when you quote it. Public domain (CC0).
 
 ## What HEAD means
 
@@ -51,9 +54,18 @@ To get the text in force on a given day, pick from `allapotok.json` the entry wi
   (`-- jogszabalyok/<slug>/`), otherwise index commits and other acts flood the output.
 - `git diff <sha_old> <sha_new> -- jogszabalyok/<slug>/szoveg.md` between two SHAs from
   `allapotok.json` is literally the amendment.
-- The amending act that caused a change is **not** recorded in the text (the consolidated source
-  does not carry it). The commit message lists the njt source URLs of the ingested versions
-  (`Forrás (njt):` lines); that URL is the version's own njt page, which names the amending acts.
+- **Which act amended it:** the optional `modositok` array of a version's entry (in `allapotok.json`,
+  `index/allapotok.json` and the `allapotok` list of `meta.json`) holds the designations of the
+  amending acts, sorted by year and number. The state commit repeats it in a `Módosította:` block
+  after the `Forrás (njt):` lines, one `- <act>: <designation>, …` line per act. It is derived from the
+  njt footnotes that are new against the previous version by date, and only acts of Parliament are
+  listed. The list covers the whole act, not single sections. It is computed once, at ingestion: if an
+  earlier version is ingested later, the list of the following version is not recomputed and may also
+  name the acts behind that earlier version. The key is **absent when unknown**: versions ingested before this was recorded, versions
+  loaded by a bulk backfill, the first version of an act, versions whose new footnotes link no act,
+  and versions whose footnotes could not be read at ingestion. Absent does not mean "not
+  amended"; then the njt URL in the `Forrás (njt):` lines (the version's own njt page) is the trail.
+  The text itself (`szoveg.md`) never carries the amending act.
 
 ## Cheapest way in: the API and the MCP server
 
@@ -72,6 +84,8 @@ Tools / endpoints (all read-only):
 | `szakasz` | one § at a given date; without a § it returns the act's metadata, versions and table of contents |
 | `valtozasok` | "what changed since I last looked?" — cursor-based: start with an ISO-8601 timestamp in `felveve_utan`, then pass the response's `kovetkezo_felveve_utan` back **unchanged** (an opaque string, e.g. `2026-10-06T17:43:08Z_2013-evi-v-torveny-ptk_2026-10-01`); pages are oldest-first, gap-free and duplicate-free; returns the affected §§ with old/new text |
 | `diff` | full §-level comparison of two versions |
+| `szakasz_tortenet` (REST `szakasz-tortenet`) | changes to a section, newest first. Pass `kovetkezo_elott` as `elott` with the returned `paragrafus` if present, otherwise the returned `horgony` |
+| `hatalybalepes` | provisional future effective dates from the daily forecast, separate from the ingestion log |
 
 ## Working from a clone (git-native recipes)
 
@@ -120,8 +134,9 @@ do not build the anchor yourself.
   the previous forecast. Verify the version again when it falls due.
 - **Lag** can have several causes. Use `felveve` for ingestion time and `datum` for the effective date.
   Neither establishes when the source first made the version available.
-- Which amending act caused a change is not recorded in the text; the njt URL in the commit
-  message (`Forrás (njt):`) is the trail.
+- The amending act is recorded only as the optional `modositok` key and the `Módosította:` commit
+  block, and only for versions the daily run ingested since that was added; where the key is absent, the njt URL
+  in the commit message (`Forrás (njt):`) is the trail.
 - Acts without a consolidated text on njt.jog.gov.hu are missing (about 1,250; the `nincs-szoveg`
   layer of `index/enumeralas.json`).
 - Dates before 1970 are clamped in git metadata; the real date is in the commit message and `meta.json`.
@@ -149,6 +164,7 @@ do not build the anchor yourself.
 | `datum` | date of entry into force of a version (`YYYY-MM-DD`); the commit date of its commit |
 | `felveve` | ISO-8601 time the version entered this repository (ingestion log); never equals the commit date |
 | `verzio` | njt's own version number of a version; not monotonic with `datum`, do not sort by it |
+| `modositok` | optional: designations of the acts that amended the act in that version; absent when unknown |
 | `documentId` | njt identifier of an act (`YYYY-NUMBER-00-00`) |
 | `slug` | URL and directory name of an act in this repository (`jogszabalyok/<slug>/`) |
 | `megjeloles` | official designation of an act ("2013. évi V. törvény") |

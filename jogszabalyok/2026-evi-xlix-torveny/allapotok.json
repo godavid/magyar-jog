@@ -1,0 +1,28 @@
+[
+  {
+    "datum": "2026-09-12",
+    "verzio": 1,
+    "sha": "c746c9783bbb7fb87c3eed3c4ba7b667413874dc"
+  },
+  {
+    "datum": "2026-09-13",
+    "verzio": 2,
+    "sha": "d0b674ee20a7414c0e72a66da2881db694b58b35",
+    "modositok": [
+      "2010. évi CXXX. törvény"
+    ]
+  },
+  {
+    "datum": "2026-10-01",
+    "verzio": 3,
+    "sha": "612d028bc09df3473594ca56fe122110f5bfc01d"
+  },
+  {
+    "datum": "2026-10-02",
+    "verzio": 4,
+    "sha": "f3313c9592c7b94b6d28cf269f062a432aa2190c",
+    "modositok": [
+      "2010. évi CXXX. törvény"
+    ]
+  }
+]
