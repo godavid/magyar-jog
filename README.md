@@ -55,9 +55,13 @@ jogszabalyok/<slug>/szoveg.md        # konszolidált szöveg (HEAD = jellemzően
                                      #   időállapot; biztosan: az allapotok.json utolsó SHA-ja).
                                      #   Nem feltétlenül hatályos jog: lásd enumeralas.json, lezart
 jogszabalyok/<slug>/meta.json        # azonosítók, cím, forrás-URL (forras), időállapot-lista
-jogszabalyok/<slug>/allapotok.json   # időállapotok: [{datum, verzio, sha}] — innen vedd a SHA-kat
+jogszabalyok/<slug>/allapotok.json   # időállapotok: [{datum, verzio, sha, modositok?}] — innen vedd a SHA-kat.
+                                     #   A modositok az állapotot módosító törvények megjelölései (pl.
+                                     #   ["2025. évi LXVI. törvény"]); hiányzik, ha nem ismert (a régebben
+                                     #   felvett állapotoknál is). Az állapot-commit üzenetében ugyanez
+                                     #   a `Módosította:` blokk
 index/jogszabalyok.json              # minden jogszabály: [{slug, documentId, megjeloles, cim, rovidites}]
-index/allapotok.json                 # slugonként [{datum, verzio, sha}] (nagy fájl; a weboldal
+index/allapotok.json                 # slugonként [{datum, verzio, sha, modositok?}] (nagy fájl; a weboldal
                                      #   és a napi futás állapota)
 index/felvetel/ÉÉÉÉ-HH.jsonl         # felvételi napló, soronként {felveve, slug, datum, sha}
 index/enumeralas.json                # documentId → aktiv (hatályos vagy jövőbeli időállapota van) |
