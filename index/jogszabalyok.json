@@ -30317,6 +30317,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-lxxxv-torveny",
+    "documentId": "2026-85-00-00",
+    "megjeloles": "2026. évi LXXXV. törvény",
+    "cim": "a médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgálati média finanszírozásával összefüggő módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-v-torveny",
     "documentId": "2026-5-00-00",
     "megjeloles": "2026. évi V. törvény",
@@ -30594,6 +30601,34 @@
     "documentId": "2026-39-00-00",
     "megjeloles": "2026. évi XXXIX. törvény",
     "cim": "a mezőgazdasági termelést érintő időjárási és más természeti kockázatok kezeléséről szóló 2011. évi CLXVIII. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xxxv-torveny",
+    "documentId": "2026-35-00-00",
+    "megjeloles": "2026. évi XXXV. törvény",
+    "cim": "a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében szükséges adóintézkedésekről, valamint egyéb törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xxxvi-torveny",
+    "documentId": "2026-36-00-00",
+    "megjeloles": "2026. évi XXXVI. törvény",
+    "cim": "Magyarország Helyreállítási és Ellenállóképességi Tervében szereplő energetikai tárgyú vállalások teljesítéséhez szükséges törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xxxvii-torveny",
+    "documentId": "2026-37-00-00",
+    "megjeloles": "2026. évi XXXVII. törvény",
+    "cim": "a közösségi közlekedés versenyképességének és hatékonyságának javításával összefüggő intézkedések, valamint az országos közlekedésszervező és az országos gördülőállomány-kezelő társaság létrehozása érdekében szükséges törvénymódosításokról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xxxviii-torveny",
+    "documentId": "2026-38-00-00",
+    "megjeloles": "2026. évi XXXVIII. törvény",
+    "cim": "a kriptoeszköz-átváltási szolgáltatást érintő egyes törvényi rendelkezések hatályon kívül helyezéséről",
     "rovidites": null
   },
   {
