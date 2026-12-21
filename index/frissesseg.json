@@ -1,7 +1,7 @@
 {
-  "nap": "2026-12-20",
+  "nap": "2026-12-21",
   "sitemapRendben": true,
-  "esedekes": 2589,
+  "esedekes": 2568,
   "sikertelen": [],
   "potlando": [],
   "anomaliak": [],
@@ -11,13 +11,6 @@
       {
         "datum": "2027-01-01",
         "verzio": 22,
-        "elsoEszleles": "2026-12-12"
-      }
-    ],
-    "2017-90-00-00": [
-      {
-        "datum": "2026-12-21",
-        "verzio": 50,
         "elsoEszleles": "2026-12-12"
       }
     ],
@@ -2309,11 +2302,6 @@
     ],
     "2026-66-00-00": [
       {
-        "datum": "2026-12-21",
-        "verzio": 3,
-        "elsoEszleles": "2026-12-12"
-      },
-      {
         "datum": "2026-12-22",
         "verzio": 4,
         "elsoEszleles": "2026-12-12"
@@ -2478,6 +2466,18 @@
         "datum": "2027-04-01",
         "verzio": 5,
         "elsoEszleles": "2026-12-12"
+      }
+    ],
+    "2026-86-00-00": [
+      {
+        "datum": "3000-01-01",
+        "verzio": 2,
+        "elsoEszleles": "2026-12-21"
+      },
+      {
+        "datum": "3000-01-02",
+        "verzio": 3,
+        "elsoEszleles": "2026-12-21"
       }
     ]
   }

@@ -1536,6 +1536,15 @@
       "datum": "2026-11-20",
       "verzio": 49,
       "sha": "4bdf6acd6072060b10182312ba8f87c3fbdea8c8"
+    },
+    {
+      "datum": "2026-12-21",
+      "verzio": 50,
+      "sha": "9e2409014f676a7af95e23f8dfae102f1509d30f",
+      "modositok": [
+        "2025. évi L. törvény",
+        "2026. évi LXVI. törvény"
+      ]
     }
   ],
   "2011-evi-cxii-torveny-infotv": [
@@ -146280,6 +146289,11 @@
       "datum": "2026-11-21",
       "verzio": 2,
       "sha": "0d0bbbf7132e9c8ee205baef0513c1d4e75c3b64"
+    },
+    {
+      "datum": "2026-12-21",
+      "verzio": 3,
+      "sha": "9e2409014f676a7af95e23f8dfae102f1509d30f"
     }
   ],
   "2026-evi-lxxiii-torveny": [
@@ -146880,6 +146894,13 @@
       "modositok": [
         "2010. évi CXXX. törvény"
       ]
+    }
+  ],
+  "2026-evi-lxxxvi-torveny": [
+    {
+      "datum": "2026-12-19",
+      "verzio": 1,
+      "sha": "88b6ee18e735d9c665c760cd84305caf0b71b985"
     }
   ]
 }
