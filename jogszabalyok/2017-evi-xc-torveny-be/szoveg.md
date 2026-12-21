@@ -11973,13 +11973,13 @@ rendelhető el.
 
 826. § A bíróság az elítéltet a bűnügyi költség viselésére kötelezi, ha megállapítja, hogy az indítványban megjelölt vagyon a jogerős ügydöntő határozattal elrendelt vagyonelkobzás hatálya alá tartozik. Egyébként a vagyonelvonásra irányuló eljárásban felmerült bűnügyi költséget az állam viseli.
 
-### CVII. Fejezet — ELJÁRÁS HATÁRZÁRRAL KAPCSOLATOS BŰNCSELEKMÉNY, VALAMINT KÜLFÖLDI EMBERCSEMPÉSZ ESETÉN
+### CVII. Fejezet — ELJÁRÁS HATÁRZÁRRAL KAPCSOLATOS BŰNCSELEKMÉNY ESETÉN
 
 827. § (1) A határzár tiltott átlépése, határzár megrongálása, valamint a határzárral kapcsolatos építési munka akadályozása (a továbbiakban együtt: határzárral kapcsolatos bűncselekmény) miatt indult büntetőeljárásban e törvény rendelkezéseit az e Fejezetben foglalt eltéréssel kell alkalmazni.
 
 (2) E Fejezet hatálya kiterjed a terhelt által elkövetett más bűncselekményre is, ha azt a határzárral kapcsolatos bűncselekménnyel egy eljárásban bírálják el.
 
-(3) A kizárólag a Btk. 353. § (1)–(3) és (6) bekezdése szerint minősülő embercsempészés bűncselekménye miatt indult büntetőeljárásban e törvény rendelkezéseit a 836/A–836/B. §-ban foglalt eltéréssel kell alkalmazni.
+(3)
 
 ### A bíróság
 
@@ -12063,40 +12063,9 @@ rendelhető el.
 
 (2) A bíróság a büntetővégzést az ügyiratoknak a bírósághoz érkezését követő öt napon belül hozza meg.
 
-### A külföldi embercsempész elleni büntetőeljárás
+#### 836/A. §
 
-836/A. § (1) Az ügyészség hivatalból vagy a gyanúsított, illetve a védő indítványára a 827. § (3) bekezdése szerinti embercsempészés miatt indult eljárást a 836/B. § (1) bekezdésben meghatározott büntethetőséget megszüntető ok alkalmazhatósága érdekében felfüggeszti, ha
-
-- a) a gyanúsított külföldi állampolgárságú és vele szemben a kiutasítás elrendelése a Btk. 59. § (2) vagy (3) bekezdése alapján nem kizárt, valamint a kiutasítás végrehajthatósága sem lenne kizárt,
-- b) a gyanúsított a bűnösségét beismeri és az elkövetés körülményeit feltárja, valamint
-- c) a gyanúsított vállalja, hogy Magyarország területét a határozat közlésétől számított hetvenkét órán belül, vagy ha a harmadik országbeli állampolgár idegenrendészeti kiutasítása rendelhető el, az idegenrendészeti hatóság által megállapított határidőben, célországba és módon elhagyja, továbbá a határozatban meghatározott időtartamig nem tér vissza, és a vállalt kötelezettség teljesítésével kapcsolatban észszerű kétség nem merül fel.
-
-(2) Az (1) bekezdés alapján az eljárás nem függeszthető fel, ha a gyanúsított
-
-- a) többszörös visszaeső vagy a bűncselekményt az embercsempészés miatt végrehajtandó szabadságvesztésre ítélését követően, a büntetés kitöltésétől vagy végrehajthatósága megszűnésétől számított három éven belül követte el,
-- b) a bűncselekményt a szabadságvesztés felfüggesztésének próbaideje alatt vagy a szándékos bűncselekmény elkövetése miatt végrehajtandó szabadságvesztésre ítélése után, a szabadságvesztés végrehajtásának befejezése előtt, illetve próbára bocsátás vagy feltételes ügyészi felfüggesztés tartama alatt követte el, vagy
-- c) az embercsempészést fegyveresen követte el.
-
-(3) Az ügyészség a határozat meghozatala előtt az idegenrendészeti hatóság előzetes véleményének beszerzésével gondoskodik annak tisztázásról, hogy a harmadik országbeli állampolgárságú gyanúsított idegenrendészeti kiutasításának a feltételei a rendelkezésre álló adatok alapján fennállnak-e.
-
-(4) Az ügyészség az (1) bekezdés alapján az eljárást egy alkalommal, a Btk. Különös Része által meghatározott büntetési tétel felső határának megfelelő időre függeszti fel.
-
-(5) A határozatban figyelmeztetni kell a gyanúsítottat a 836/B. §-ban meghatározott következményekre.
-
-(6) Az (1) bekezdés a)–c) pontjában meghatározott feltételek fennállása esetén feltételes ügyészi felfüggesztésnek a 416. § (2) bekezdése alapján nincs helye és a gyanúsítottal szemben pártfogó felügyelet sem alkalmazható.
-
-(7) Ha (3) bekezdés szerinti előzetes vélemény alapján a harmadik országbeli állampolgárságú gyanúsított idegenrendészeti kiutasítása rendelhető el, az ügyészség a rendőrség útján intézkedik a gyanúsított területileg illetékes idegenrendészeti hatóság elé állítása iránt.
-
-836/B. § (1) A 836/A. §-ban meghatározott esetben a gyanúsított nem büntethető az ott meghatározott embercsempészés miatt, ha a határozat közlésétől számított hetvenkét órán belül, vagy ha a harmadik országbeli állampolgár idegenrendészeti kiutasítása rendelhető el, az idegenrendészeti hatóság által megállapított határidőben, célországba és módon elhagyta Magyarországot, valamint a határozatban meghatározott időtartamig nem tért vissza, kivéve, ha
-
-- a) a feltételes ügyészi felfüggesztés elrendelése törvénysértő volt, vagy
-- b) a (2) bekezdés alapján az eljárás folytatását kell elrendelni.
-
-(2) Ha az eljárás megszüntetésének vagy más okból történő felfüggesztésének nincs helye, az ügyészség az eljárás folytatását rendeli el, ha
-
-- a) a gyanúsított vagy − a gyanúsított hozzájárulásával − a védő a feltételes ügyészi felfüggesztés ellen panasszal él,
-- b) a gyanúsítottat a feltételes ügyészi felfüggesztés tartama alatt elkövetett szándékos bűncselekmény miatt a feltételes ügyészi felfüggesztés tartama alatt gyanúsítottként hallgatják ki, ideértve azt is, ha a megalapozott gyanú közlése a gyanúsított ismeretlen helyen vagy külföldön tartózkodása miatt nem lehetséges, vagy
-- c) a gyanúsított Magyarország területét a határozat közlésétől számított hetvenkét órán belül, vagy ha a harmadik országbeli állampolgár idegenrendészeti kiutasítása rendelhető el, az idegenrendészeti hatóság által megállapított határidőben, célországba és módon nem hagyja el, vagy a feltételes ügyészi felfüggesztés tartama alatt Magyarország területére visszatér.
+#### 836/B. §
 
 ## HUSZONEGYEDIK RÉSZ — A KÜLÖNLEGES ELJÁRÁSOK
 
@@ -12716,6 +12685,34 @@ az igazságügyért felelős miniszterrel egyetértésben rendeletben megállap�
 876/E. § E törvénynek a gyermekek védelme érdekében egyes törvények módosításáról szóló 2024. évi XXX. törvénnyel (a továbbiakban: 2024. évi XXX. törvény) megállapított 861. §-át és 862. §-át a 2024. évi XXX. törvény hatálybalépésekor folyamatban lévő kegyelmi eljárásokban is alkalmazni kell azzal, hogy a köztársasági elnök kegyelmi döntésről szóló, miniszteri ellenjegyzési jog gyakorlása érdekében megküldött határozata – amennyiben a miniszteri ellenjegyzési jog gyakorlására 2024. június 30-ig nem került sor – 2024. július 1-jén válik érvényessé.
 
 876/F. § A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi XXXIV. törvény e törvény módosítására vonatkozó rendelkezései hatálybalépésének időpontjában a 817/A. § (1) bekezdésében meghatározott közhatalom gyakorlásával vagy közvagyon kezelésével kapcsolatos kiemelt bűncselekmény miatt folyamatban levő nyomozás esetén az ügyészség vagy a nyomozó hatóság a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi XXXIV. törvény e törvény módosítására vonatkozó rendelkezései hatálybalépésének időpontjától számított hat hónapon belül tájékoztatja az NVVH-t a nyomozás állásáról.
+
+876/G. § (1) A büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról szóló 2026. évi LXVI. törvény hatálybalépése előtt a 836/A. § alapján elrendelt feltételes ügyészi felfüggesztés hatályában fennmarad.
+
+(2) Az (1) bekezdésben meghatározott esetben a terhelt nem büntethető a feltételes ügyészi felfüggesztés alapját képező bűncselekmény miatt, ha a feltételes ügyészi felfüggesztés tartama eredményesen eltelt, kivéve, ha
+
+- a) a feltételes ügyészi felfüggesztés elrendelése törvénysértő volt, vagy
+- b) a (3) bekezdés alapján az eljárás folytatását kell elrendelni.
+
+(3) Ha az eljárás megszüntetésének vagy más okból történő felfüggesztésének nincs helye, az ügyészség az eljárás folytatását rendeli el, ha
+
+- a) a gyanúsítottat a feltételes ügyészi felfüggesztés tartama alatt elkövetett szándékos bűncselekmény miatt a feltételes ügyészi felfüggesztés tartama alatt gyanúsítottként hallgatják ki, ideértve azt is, ha a megalapozott gyanú közlése a gyanúsított ismeretlen helyen vagy külföldön tartózkodása miatt nem lehetséges, vagy
+- b) a gyanúsított a feltételes ügyészi felfüggesztés tartama alatt Magyarország területének elhagyására előírt határidőt követően Magyarország területén tartózkodik, vagy Magyarország területére visszatér.
+
+(4) Ha a rendőrség általános rendőrségi feladatok ellátására létrehozott szerve a (3) bekezdés b) pontjában meghatározott körülményeket észleli, a gyanúsítottat elfogja, és a feltételes ügyészi felfüggesztést elrendelő ügyészséghez előállítja. A rendőrség általános rendőrségi feladatok ellátására létrehozott szerve az előállítás foganatosítása érdekében a gyanúsítottat legfeljebb hetvenkét órára őrizetbe veheti, ha az előállítás a rendőrségről szóló törvényben meghatározott időtartam alatt nem volt végrehajtható. A hatósági fogvatartás tartamát az őrizet tartamába be kell számítani.
+
+(5) Az (1) bekezdés szerinti feltételes ügyészi felfüggesztéssel kapcsolatosan a rendőrség általános rendőrségi feladatok ellátására létrehozott szervének központi szerve
+
+- a) a gyanúsított nevét,
+- b) a gyanúsított természetes személyazonosító adatait,
+- c) a gyanúsított arcképmását, úti okmányának számát,
+- d) a gyanúsított állampolgárságát,
+- e) a feltételes ügyészi felfüggesztés elrendelésének, a határozat gyanúsítottal való közlésének és a felfüggesztés tartama leteltének napját,
+- f) azt az időpontot, amíg a gyanúsítottnak Magyarország területét el kellett hagynia és
+- g) a gyanúsítottnak azt a kötelezettségét, hogy a feltételes ügyészi felfüggesztés tartamának letelte előtt Magyarország területére nem térhet vissza
+
+a végrehajtás ellenőrzése céljából a feltételes ügyészi felfüggesztés tartamának leteltéig kezeli.
+
+(6) Az (1) bekezdés szerinti feltételes ügyészi felfüggesztéssel kapcsolatosan a rendőrség idegenrendészeti szervének központi szerve a gyanúsítottnak az (5) bekezdésben meghatározott adatait, valamint a gyanúsított ujjnyomat adatát az idegenrendészeti kiutasítás vagy a beutazási és tartózkodási tilalom tartamának leteltéig kezeli.
 
 ### Sarkalatossági záradék
 
