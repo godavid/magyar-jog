@@ -16,7 +16,7 @@ Az Országgyűlés a Magyar Export-Import Bank Részvénytársaságról és a Ma
 
 1. § (1) A Magyar Export-Import Bank Zártkörűen Működő Részvénytársaság (a továbbiakban: Eximbank) szakosított hitelintézet, a Magyar Exporthitel Biztosító Zártkörűen Működő Részvénytársaság (a továbbiakban: Mehib) biztosító részvénytársaság.
 
-(2) Az Eximbankban és a Mehibben az állam tulajdonában álló társasági részesedések feletti tulajdonosi (részvényesi) jogok gyakorlására az állami vagyon felügyeletéért felelős miniszter (a továbbiakban: miniszter) jogosult.
+(2) Az Eximbankban és a Mehibben az állam tulajdonában álló társasági részesedések feletti tulajdonosi (részvényesi) jogok gyakorlására a nemzeti pénzügyi szolgáltatásokért felelős miniszter (a továbbiakban: miniszter) jogosult.
 
 (3) Az Eximbankra és az általa végzett tevékenységre a hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII. törvényt (a továbbiakban: Hpt.) és a befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az általuk végezhető tevékenységek szabályairól szóló 2007. évi CXXXVIII. törvényt (a továbbiakban: Bszt.) az e törvényben foglalt eltérésekkel kell alkalmazni. A Mehib Rt. által végzett piacképes kockázatú biztosítási tevékenységére a biztosítási tevékenységről szóló 2014. évi LXXXVIII. törvényt (a továbbiakban: Bit.) az e törvényben foglalt eltérésekkel kell alkalmazni. Amennyiben a Mehib Rt. a 3. § (1) bekezdésében meghatározott piacképes kockázatú biztosítási, illetve viszontbiztosítási tevékenységet is végez, úgy tevékenységét az e törvényben meghatározott valamennyi tevékenységet érintő összevont szervezet keretében is végezheti, azzal, hogy a Bit.-ben nevesített egyes feladatkörök ellátása az összevont szervezet keretében is megvalósul.
 
@@ -64,9 +64,9 @@ Az Országgyűlés a Magyar Export-Import Bank Részvénytársaságról és a Ma
 - b) nemzetközi pénzügyi-fejlesztési intézmény által működtetett nemzetközi fejlesztési együttműködési célú alap alapítása, vagy ahhoz történő csatlakozás, és
 - c) bel- és külföldi kockázati- és magántőkealap alapítása vagy ahhoz történő csatlakozás tőkebefektetésen keresztül.
 
-(1b) Az Eximbank a nemzetközi fejlesztési együttműködési célú alap alapításához, illetve ahhoz történő csatlakozáshoz kapcsolódó megállapodások vonatkozásában a nemzetközi pénzügyi kapcsolatokért és a nemzetközi fejlesztési együttműködésért felelős miniszterek egyetértése esetén az állam képviseletében jár el, és e felhatalmazásra történő hivatkozás mellett jogosult a vonatkozó szerződések megkötésére, módosítására vagy megszüntetésére. Az állam nevében történő alapításhoz vagy csatlakozáshoz szükséges fedezetet a központi költségvetés terhére kell biztosítani, e kifizetéseket – a nemzetközi pénzügyi intézmények kezelésében működő alapok kivételével – a nemzetközi fejlesztési együttműködésért felelős miniszter irányítása alá tartozó központi költségvetési fejezetben kell megtervezni és elszámolni. A nemzetközi pénzügyi intézmények kezelésében működő alapokhoz kapcsolódó kifizetéseket a nemzetközi pénzügyi kapcsolatokért felelős miniszter irányítása alá tartozó központi költségvetési fejezetben kell megtervezni és elszámolni.
+(1b) Az Eximbank a nemzetközi fejlesztési együttműködési célú alap alapításához, illetve ahhoz történő csatlakozáshoz kapcsolódó megállapodások vonatkozásában a nemzetközi pénzügyi kapcsolatokért és a külpolitikáért felelős miniszterek egyetértése esetén az állam képviseletében jár el, és e felhatalmazásra történő hivatkozás mellett jogosult a vonatkozó szerződések megkötésére, módosítására vagy megszüntetésére. Az állam nevében történő alapításhoz vagy csatlakozáshoz szükséges fedezetet a központi költségvetés terhére kell biztosítani, e kifizetéseket – a nemzetközi pénzügyi intézmények kezelésében működő alapok kivételével – a külpolitikáért felelős miniszter irányítása alá tartozó központi költségvetési fejezetben kell megtervezni és elszámolni. A nemzetközi pénzügyi intézmények kezelésében működő alapokhoz kapcsolódó kifizetéseket a nemzetközi pénzügyi kapcsolatokért felelős miniszter irányítása alá tartozó központi költségvetési fejezetben kell megtervezni és elszámolni.
 
-(1c) Az Eximbank felelős az (1b) bekezdés szerint megkötött szerződések magyar kormányzati fejlesztési együttműködési politika szerinti végrehajtásáért és a szerződésből eredő kötelezettségek teljesítéséért. Az Eximbank a megkötött szerződések végrehajtásáról és azok nemzetközi fejlesztési együttműködési szempontú eredményességéről a nemzetközi pénzügyi kapcsolatokért és a nemzetközi fejlesztési együttműködésért felelős miniszterek részére évente jelentést készít.
+(1c) Az Eximbank felelős az (1b) bekezdés szerint megkötött szerződések magyar kormányzati fejlesztési együttműködési politika szerinti végrehajtásáért és a szerződésből eredő kötelezettségek teljesítéséért. Az Eximbank a megkötött szerződések végrehajtásáról és azok nemzetközi fejlesztési együttműködési szempontú eredményességéről a nemzetközi pénzügyi kapcsolatokért és a külpolitikáért felelős miniszterek részére évente jelentést készít.
 
 (1d) Az Eximbank az (1a) bekezdés szerinti tevékenységén túl jogosult bel- és külföldi alternatív befektetési alap vagy más, az adott külföldi jog szerinti kollektív befektetési formának minősülő entitás alapításához vagy ahhoz történő csatlakozáshoz kapcsolódóan befektetési jegyet, társasági részesedést vagy az adott kollektív befektetési formának megfelelő jogi formában és jogcímen fennálló egyéb érdekeltséget megszerezni.
 
@@ -171,9 +171,9 @@ eredő fizetési kötelezettségek teljesítéséért.
 
 (4a)
 
-(5) Az (1) és (2) bekezdés alapján fennálló állami kezesség esetén a jogosult az állami készfizető kezességvállaláson túlmenően további biztosíték előírására nem köteles.
+(5)
 
-(6) Az (5) bekezdésben foglaltakat a Mehib által állami kezességvállalás mellett biztosított vagy viszontbiztosított hitel- és kölcsönszerződésekre is alkalmazni kell.
+(6)
 
 (7) E § alkalmazásában pótlási költség
 
@@ -218,9 +218,9 @@ eredő fizetési kötelezettségek teljesítéséért.
 - a) behajtása során a követelés részleges elengedésére kerül sor és ezáltal a követelés összegének teljes megtérülése nem várható, vagy
 - b) értékesítése során az értékesítés eredményeként a vételár nem éri el a követelés összegét,
 
-és valószínűsíthető, hogy a további behajtási tevékenységgel szemben a követelés részleges elengedése, illetve a követelés értékesítése kedvezőbb a központi költségvetés számára, úgy az (1a) bekezdés szerinti megállapodás megkötéséhez, valamint a követelés értékesítéséhez az államháztartásért felelős miniszter előzetes jóváhagyása szükséges. Az Eximbank és a Mehib a döntés meghozatalához köteles az államháztartásért felelős miniszter részére bemutatni a követelés részleges elengedésének, a követelés értékesítésének indokait a behajtás körülményeinek és a költségeinek ismertetése mellett.
+és valószínűsíthető, hogy a további behajtási tevékenységgel szemben a követelés részleges elengedése, illetve a követelés értékesítése kedvezőbb a központi költségvetés számára, úgy az (1a) bekezdés szerinti megállapodás megkötéséhez, valamint a követelés értékesítéséhez az államháztartásért felelős miniszter előzetes jóváhagyása szükséges. Az Eximbank és a Mehib – a miniszter egyidejű tájékoztatása mellett – a döntés meghozatalához köteles az államháztartásért felelős miniszter részére bemutatni a követelés részleges elengedésének, a követelés értékesítésének indokait a behajtás körülményeinek és a költségeinek ismertetése mellett.
 
-(1c) A számvitelről szóló 2000. évi C. törvény 3. § (4) bekezdés 10. pont c)–g) alpont alapján behajthatatlan követelésről a behajthatatlanná minősítést követő év végén az állam e törvény erejénél fogva lemond. E követelésekről az Eximbank és a Mehib a lemondást követő 30 napon belül írásban tájékoztatja az államháztartásért felelős minisztert.
+(1c) A számvitelről szóló 2000. évi C. törvény 3. § (4) bekezdés 10. pont c)–g) alpont alapján behajthatatlan követelésről a behajthatatlanná minősítést követő év végén az állam e törvény erejénél fogva lemond. E követelésekről az Eximbank és a Mehib a lemondást követő 30 napon belül írásban tájékoztatja a minisztert és az államháztartásért felelős minisztert.
 
 (2) A befolyt követelések után az Eximbankot és a Mehibet jogszabályban meghatározott mértékű jutalék illeti meg. A jutalék alapja a behajtott tőke, a kamat és a késedelmi kamat. Amennyiben a követelés behajtása részben vagy egészben eredmény nélkül zárul, továbbá, ha a költségvetés terhére vállalt 6. § (1) és (2) bekezdése szerinti ügyletek beváltására a behajtás eredményessége miatt részben vagy egészben nem kerül sor, az Eximbankot és a Mehibet – jogszabályban meghatározott mértékű – az igazolt ráfordításaival arányos költségátalány illeti meg.
 
@@ -359,7 +359,7 @@ szerzett.
 
 ### Titoktartás
 
-24. § (1) Az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdésében meghatározott üzleti titok és a Hpt.-ben meghatározott banktitok megtartására vonatkozó kötelezettség nem terjed ki – a Hpt.-ben meghatározott szerveken túlmenően – a miniszter által vezetett minisztérium, közigazgatás-fejlesztésért felelős miniszter, a külgazdaságért felelős miniszter, az államháztartásért felelős miniszter, valamint az általuk vezetett minisztérium részére adott adatszolgáltatásra, valamint a Mehib részére továbbított, valamint a Központi Statisztikai Hivatal részére statisztikai célból egyedi azonosításra alkalmas módon továbbított adatokra sem.
+24. § (1) Az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdésében meghatározott üzleti titok és a Hpt.-ben meghatározott banktitok megtartására vonatkozó kötelezettség nem terjed ki – a Hpt.-ben meghatározott szerveken túlmenően – a miniszter által vezetett minisztérium, közigazgatás-fejlesztésért felelős miniszter, a külgazdasági ügyekért felelős miniszter, az államháztartásért felelős miniszter, valamint az általuk vezetett minisztérium részére adott adatszolgáltatásra, valamint a Mehib részére továbbított, valamint a Központi Statisztikai Hivatal részére statisztikai célból egyedi azonosításra alkalmas módon továbbított adatokra sem.
 
 (2) Az Eximbank esetében – az ügyfél személyének, az ügylet összegének kivételével – banktitok minden olyan, az egyes ügyfelekről az Eximbank rendelkezésére álló tény, információ, megoldás vagy adat, amely ügyfél adataira, vagyoni helyzetére, üzleti tevékenységére, gazdálkodására, tulajdonosi, üzleti kapcsolataira, valamint a pénzügyi intézménnyel kötött szerződéseire vonatkozik.
 
@@ -377,7 +377,7 @@ szerzett.
 
 25. § (1) A Mehib állam készfizető kezessége mellett végzett tevékenységére a Bit. biztosítási titokra vonatkozó rendelkezéseit a (2) bekezdésben foglalt eltéréssel kell alkalmazni.
 
-(2) Az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdésében meghatározott üzleti titok és a Bit.-ben meghatározott biztosítási titok megtartására vonatkozó kötelezettség nem terjed ki – a Bit. 138. § (1) bekezdésében meghatározott szerveken túlmenően – a miniszter által vezetett minisztérium, a közigazgatás-fejlesztésért felelős miniszter, a külgazdaságért felelős miniszter, az államháztartásért felelős miniszter, valamint az általuk vezetett minisztérium részére adott adatszolgáltatásra, valamint az Eximbank részére továbbított adatokra sem.
+(2) Az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdésében meghatározott üzleti titok és a Bit.-ben meghatározott biztosítási titok megtartására vonatkozó kötelezettség nem terjed ki – a Bit. 138. § (1) bekezdésében meghatározott szerveken túlmenően – a miniszter által vezetett minisztérium, a közigazgatás-fejlesztésért felelős miniszter, a külgazdasági ügyekért felelős miniszter, az államháztartásért felelős miniszter, valamint az általuk vezetett minisztérium részére adott adatszolgáltatásra, valamint az Eximbank részére továbbított adatokra sem.
 
 (3) A Mehib kölcsönt csak biztosítási tevékenységéhez kapcsolódóan és az államháztartásért felelős miniszter előzetes hozzájárulásával vehet fel.
 

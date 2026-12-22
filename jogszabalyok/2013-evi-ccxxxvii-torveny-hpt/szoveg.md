@@ -439,7 +439,7 @@ végezhet.
 
 (6) Szövetkezeti hitelintézet a 3. § (1) bekezdés a)–j) és l) pontjában és a 3. § (2) bekezdés a)–d) és f) pontjában meghatározott tevékenységet végezhet.
 
-(7) A szövetkezeti hitelintézetek integrációjáról és egyes gazdasági tárgyú jogszabályok módosításáról szóló 2013. évi CXXXV. törvényben (a továbbiakban: Szhitv.) meghatározott Integrációs Szervezethez csatlakozott pénzügyi intézményekre vonatkozó további, e törvénytől eltérő, illetve az e törvényt kiegészítő szabályokat a Szhitv. állapítja meg.
+(7)
 
 (8) A hitelszövetkezet a (6) bekezdésben meghatározott tevékenységeket – a pénzváltás kivételével – csak saját tagjai körében végezheti.
 
@@ -787,7 +787,7 @@ amennyiben az összevont alapú felügyeletet a Felügyelet látja el, vagy a p�
 - k) a központi hitelinformációs rendszerről szóló törvényben meghatározott központi hitelinformációs rendszerhez történő csatlakozásról szóló nyilatkozatot,
 - l) a hitelintézet likviditását, fizetőképességét (szolvenciáját) súlyosan veszélyeztető állapot esetén alkalmazandó, a hitelintézet igazgatósága által elfogadott eljárás rendjét és – ha a hitelintézetre nem terjed ki az összevont alapú felügyelet – a 114. §-ban meghatározott egyedi helyreállítási tervét,
 - m) a szervezeti felépítését, amelyben szerepeltetni kell a csoporton belüli anyavállalatot, pénzügyi holding társaságot és vegyes pénzügyi holding társaságot is, az irányítási, döntési és ellenőrzési rendjét, a vállalatirányítási rendszer és a kockázatkezelési eljárások és mechanizmusok leírását és a szervezeti és működési szabályzatát, ha ezeket az alapító okirat részletesen nem tartalmazza,
-- n) szövetkezeti hitelintézet esetében a Szhitv.-ben meghatározott Integrációs Szervezethez benyújtott, csatlakozásról szóló nyilatkozatot,
+- n)
 - o) harmadik országbeli hitelintézet fióktelepe esetén, ha az a Felügyelet e törvény szerinti engedélye alapján nem csatlakozik az OBA-hoz,
   - oa) az ügyfelek – biztosított betéti formákról történő – magyar nyelvű tájékoztatására vonatkozó kötelezettségvállalását,
   - ob) a harmadik országbeli hitelintézetnek a betétesek Magyarországon történő kártalanítására vonatkozó kötelezettségvállalását, és
@@ -3304,7 +3304,7 @@ szerzett.
 (3) A (2) bekezdésben előírt titoktartási kötelezettség nem áll fenn a feladatkörében eljáró
 
 - a) MNB-vel
-- b) OBA-val, betét- és intézményvédelmi alappal, a Szhitv. alapján a hitelintézetek integrációja feladatkörében eljáró integrációs üzleti irányító szervezetével és az ugyanezen törvényben leírt kötelező intézményvédelmi szervezettel,
+- b) OBA-val, betét- és intézményvédelmi alappal,
 - c) nemzetbiztonsági szolgálattal,
 - d) Állami Számvevőszékkel,
 - e) Gazdasági Versenyhivatallal,
@@ -3376,7 +3376,7 @@ e szervek írásbeli megkeresése alapján, ha teljesülnek a (7b) bekezdésben 
 
 (2) Az (1) bekezdés b) pontjában foglaltak alapján a banktitok megtartásának kötelezettsége nem áll fenn
 
-- a) a feladatkörében eljáró MNB-vel, OBA-val, betét- és intézményvédelmi alappal, a Szhitv. alapján a hitelintézetek integrációja feladatkörében eljáró integrációs üzleti irányító szervezetével, kötelező intézményvédelmi szervezettel, valamint az Állami Számvevőszékkel, Gazdasági Versenyhivatallal, a Pénzügyi Békéltető Testülettel, az önkéntes intézményvédelmi és betétbiztosítási alapokkal, az európai támogatások felhasználásának szabályszerűségét ellenőrző Európai Csalásellenes Hivatallal (OLAF), az NVVH-val,
+- a) a feladatkörében eljáró MNB-vel, OBA-val, betét- és intézményvédelmi alappal, valamint az Állami Számvevőszékkel, Gazdasági Versenyhivatallal, a Pénzügyi Békéltető Testülettel, az önkéntes intézményvédelmi és betétbiztosítási alapokkal, az európai támogatások felhasználásának szabályszerűségét ellenőrző Európai Csalásellenes Hivatallal (OLAF), az NVVH-val,
 - b) a hagyatéki ügyben eljáró közjegyzővel és jegyzővel, az Európai Unió tagállamának eljáró hatóságával (ideértve a külföldi eljárásban közreműködő végrendeleti végrehajtót vagy kirendelt hagyatéki gondnokot is), valamint a feladatkörében eljáró gyámhatósággal,
 - c) a csődeljárás, felszámolási eljárás, önkormányzati adósságrendezési eljárás, illetve végelszámolás ügyében eljáró vagyonfelügyelővel, felszámolóval, önkormányzati csődbiztossal, illetve végelszámolóval,
 - d) a büntetőeljárás során az ügyészséggel, az NVVH-val, a nyomozó hatósággal és az előkészítő eljárást folytató szervvel,
@@ -4007,7 +4007,7 @@ megvizsgálja azzal, hogy az eljárásban részt vehet a b) pont szerinti illet�
 - k) könyvvizsgálója elmulasztja a Felügyelet, a pénzügyi intézmény igazgatóságának, illetve felügyelő bizottságának tájékoztatását a pénzügyi intézménynél tapasztalt súlyos jogszabálysértésekről, hiányosságokról és egyéb – a prudens működést veszélyeztető – problémákról,
 - l) az (1) bekezdésben említett előírásokat – a Felügyelet által a (2) bekezdés alapján alkalmazott intézkedést, vagy bírságot megállapító határozat jogerőre emelkedését vagy véglegessé válását követő öt éven belül – ismételten megsérti,
 - m) az előírások jelentős megsértése miatt alkalmazott felügyeleti intézkedésben foglaltakat nem teljesíti,
-- n) tevékenységi (működési) engedélye a Szhitv. alapján visszavonásra kerül.
+- n)
 
 (3a) A Felügyelet megteszi a szükséges intézkedéseket, kivételes intézkedéseket, ha az intézmény vagy a természetes személy ismételten nem tesz eleget a Felügyelet e törvény vagy az 575/2013/EU rendelettel összhangban hozott határozatának.
 
@@ -4290,7 +4290,7 @@ rendelkező tulajdonosát, alapítványi formában működő pénzügyi vállalk
 
 (2) Amennyiben a Felügyelet 174–178. §, illetve a 180–193. § szerinti valamely intézkedése szövetkezeti hitelintézettel szemben került alkalmazásra, a Felügyelet erről haladéktalanul értesíti a kötelező intézményvédelmi szervezetet is.
 
-(3) Amennyiben a Felügyelet 174–193. § szerinti intézkedése olyan szövetkezeti hitelintézetet érint, amellyel szemben a kötelező intézményvédelmi szervezet a Szhitv. alapján már rendelt el intézkedést, és az ebben foglaltak még hatályban vannak, a Felügyelet határozatában rendelkezik a kötelező intézményvédelmi szervezet által elrendelt intézkedés hatályának fenntartás, módosítása vagy megszüntetése iránt.
+(3)
 
 #### 81. Fióktelep és határon átnyúló szolgáltatás felügyelete
 
@@ -4720,7 +4720,7 @@ időpontját követő napon [az a)–c) pont a továbbiakban együtt: a kártala
 
 (1a) Ha az OBA hozzájárul egy hitelintézet szanálásának finanszírozásához, a hozzájárulás összegének erejéig az OBA-nak követelése keletkezik az érintett hitelintézettel szemben, amely követelést az 57. § (1) bekezdés a) pontja szerinti kielégítési csoportba szükséges sorolni.
 
-(1b) Az OBA a 217. § (1) bekezdésében meghatározott esetekben a hitelintézetek integrációjában részvevő hitelintézettel szembeni követelését az Szhitv.-ben meghatározott egyetemlegesség alapján jogosult érvényesíteni az Integrációs Szervezettel, illetve annak tagjaival szemben.
+(1b)
 
 (2) Az OBA-ból a kártalanításra jogosult személy részére történt bármilyen kifizetés esetén az érintett hitelintézet az OBA által kifizetett összeget és a kifizetéshez kapcsolódóan az OBA-nál felmerült költségeket köteles az OBA-nak visszafizetni, megfizetni. E kötelezettség akkor is fennáll, ha a hitelintézet OBA-ban való tagsága megszűnt.
 
@@ -4763,7 +4763,7 @@ időpontját követő napon [az a)–c) pont a továbbiakban együtt: a kártala
 - a) a pénz-, tőke- és biztosítási piac szabályozásáért felelős miniszter által kijelölt személy;
 - b) az MNB elnöke által kijelölt két személy, akik közül az egyik az MNB tv. 4. § (8) bekezdésében, a másik az MNB tv. 4. § (9) bekezdésében meghatározott feladatot felügyelő alelnök vagy e feladatot ellátó vezető,
 - c) a hitelintézetek érdek-képviseleti szervezetei által kijelölt két személy,
-- d) az Integrációs Szervezet igazgatósági elnöke által kijelölt személy, továbbá
+- d)
 - e) az OBA ügyvezetője.
 
 (3) Az igazgatótanácsi tag – az igazgatótanács jóváhagyásával – írásban állandó helyettest nevezhet ki, aki a tag távollétében teljes döntési joggal vesz részt az igazgatótanács ülésein.

@@ -163,7 +163,7 @@ a következő törvényt alkotja:
 
 (5) Az (1) bekezdésben szereplő kezességek vállalására, beváltására, nyilvántartására és a hozzájuk kapcsolódó adatszolgáltatási kötelezettségre az államháztartásról szóló 2011. évi CXCV. törvényt, illetve annak felhatalmazása alapján kiadott jogszabályokat – a (6) és (7) bekezdésben foglalt kivételekkel – kell alkalmazni.
 
-(6) Az (1) bekezdés a) és b) pontja szerinti fizetési kötelezettségek biztosítékaként az e törvény alapján vállalt jogszabályi állami kezességen túlmenően a hitelező további fedezet előírására nem köteles.
+(6)
 
 (7) Az (1) bekezdés a), c) és d) pontja alapján vállalt jogszabályi állami kezességgel kapcsolatosan az állam kezességvállalási díjat nem számol fel.
 

@@ -1132,18 +1132,26 @@ a székhely szerinti ország jogszabályai az irányadóak.
 
 (2) Ha az (1) bekezdésben meghatározott mértéket meghaladó befolyás megszerzésére
 
-- a) nem a befolyást szerző közvetlenül erre irányuló magatartása következtében,
-- b) vételi jog, visszavásárlási jog érvényesítése, illetőleg határidős vételi megállapodás teljesítése alapján,
-- c) állami vagyonkezelő szervezet által lefolytatott, törvényben szabályozott eljárás keretében, vagy
-- d) összehangoltan eljáró személyek együttműködése eredményeképpen került sor,
+- a) hitelviszonyt biztosító óvadéki jog végrehajtása vagy nem a befolyást szerző közvetlenül erre irányuló magatartása következtében,
+- b) vételi jog, visszavásárlási jog érvényesítése, illetve határidős vételi megállapodás teljesítése alapján,
+- c) állami vagyonkezelő szervezet által lefolytatott, törvényben szabályozott eljárás keretében,
+- d) összehangoltan eljáró személyek együttműködése eredményeképpen
 
-akkor a vételi ajánlatot legkésőbb az 55. § (2) bekezdésében meghatározott közzétételtől számított tizenöt napon belül kell megtenni.
+került sor, akkor a vételi ajánlatot legkésőbb az 55. § (2) bekezdésében meghatározott közzétételtől számított tizenöt napon belül kell megtenni.
 
 (3) Összehangoltan eljáró személyek befolyásszerzése esetén a vételi ajánlat megtételére valamennyi szerződő fél együttesen köteles, kivéve, ha a felek megállapodnak a vételi ajánlatot tevő fél személyéről. A vételi ajánlat megtételére kötelezett személyében való megállapodás nem mentesíti a feleket a vételi ajánlat megtételével kapcsolatos felelősség alól.
 
 (4) A vételi ajánlat útján történő befolyásszerzés lebonyolítására a Bszt. 5. §-a (2) bekezdésének d) pontjában meghatározott szolgáltatás végzésére vonatkozó engedéllyel rendelkező befektetési vállalkozást, hitelintézetet (e fejezet alkalmazásában a továbbiakban együtt: befektetési szolgáltató) kell megbízni.
 
 (5) Nem kell az (1)–(4) bekezdés rendelkezéseit alkalmazni abban az esetben, ha az (1) bekezdésben meghatározott mértékű befolyásszerzésre a Szantv. keretében alkalmazható szanálási intézkedések vagy hatáskörök, vagy a központi szerződő felek helyreállítására és szanálására irányuló keretrendszerről, továbbá az 1095/2010/EU, a 648/2012/EU, a 600/2014/EU, a 806/2014/EU és az (EU) 2015/2365 rendelet, valamint a 2002/47/EK, a 2004/25/EK, a 2007/36/EK, a 2014/59/EU és az (EU) 2017/1132 irányelv módosításáról szóló, 2020. december 16-i (EU) 2021/23 európai parlamenti és tanácsi rendelet V. címében előírt szanálási eszközök, hatáskörök és mechanizmusok alkalmazásával kerül sor.
+
+(6) Nem kell az (1)–(4) bekezdés rendelkezéseit alkalmazni abban az esetben, ha az (1) bekezdésben meghatározott mértékű befolyásszerzésre a (2) bekezdés a) pontja alapján kerül sor azzal, hogy
+
+- a) az ajánlattevő, az összehangoltan eljáró személyek és a közeli hozzátartozók együttes befolyásukat a befolyásszerzést követő hat hónapon belül az (1) bekezdésben meghatározott mérték alá csökkentik,
+- b) a befolyásszerzéstől számított 15 napon belül értesítik a Felügyeletet az a) pontban meghatározott szándékukról, valamint
+- c) az ajánlattevő, az összehangoltan eljáró személyek és a közeli hozzátartozók együttesen legfeljebb az (1) bekezdés szerinti mértéket meg nem haladó szavazati jog gyakorlására jogosultak a céltársaságban a befolyásszerzéstől a befolyáscsökkentés a) pont szerinti végrehajtásáig, így az (1) bekezdésben meghatározott mértéket meghaladó befolyásrészhez kapcsolódó szavazati jog a közgyűlés határozatképessége és döntéshozatala során nem kerül figyelembe vételre.
+
+(7) Ha az ajánlattevő, az összehangoltan eljáró személyek és a közeli hozzátartozók együttes befolyásukat nem csökkentik a (6) bekezdés a) pontjában meghatározott határidőben az (1) bekezdésben meghatározott mérték alá, akkor a (6) bekezdés a) pontjában meghatározott határidő eredménytelen elteltét követő tizenöt napon belül a (2) bekezdés szerint járnak el.
 
 69. § (1) Az ajánlattevő és a 68. § (4) bekezdés alapján megbízott befektetési szolgáltató a vételi ajánlatot jóváhagyásra benyújtja a Felügyeletnek, ezzel egyidejűleg a vételi ajánlatot és annak a Felügyelet részére benyújtott mellékleteit megküldi a céltársaság igazgatósága vagy igazgatótanácsa részére, és kezdeményezi a jóváhagyásra benyújtott vételi ajánlat haladéktalan közzétételét. A közzétételnek a figyelem felhívására alkalmas módon tartalmaznia kell, hogy a közzétett vételi ajánlatot a Felügyelet még nem hagyta jóvá, illetve azt, ha az ajánlattevő versenyfelügyeleti eljárást kezdeményez.
 

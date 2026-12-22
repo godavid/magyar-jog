@@ -30,6 +30,9 @@ a szövetkezeti hitelintézetek integrációjáról és egyes gazdasági tárgy�
 - x) veszélyeztető magatartás: az Integrációs Szervezet tagjának olyan – e törvény alapján kiadott irányelvben meghatározott – tevékenysége vagy mulasztása, amely a hitelintézetek integrációja céljainak határidőben történő megvalósítását nagymértékben veszélyezteti;
 - y)
 - z) vezető állású személy: a Hpt. 6. § (1) bekezdés 122. pontjában ekként meghatározott fogalom.
+- zs) elszámolási biztos: az a személy, akit az állami vagyon felügyeletéért felelős miniszter e törvény szerinti elszámolási feladatokkal bíz meg.
+
+(1a) Az elszámolási biztost az állami vagyon felügyeletéért felelős miniszter legkésőbb a 11/H. § hatálybalépésének napján bízza meg. Az elszámolási biztos feladatait a Magyar Nemzeti Vagyonkezelő Zrt.-vel együttműködve, a 20/J. §-ban foglaltak szerint látja el.
 
 (2) A hitelintézetek integrációja az 1/A. §-ban meghatározott célok elérése érdekében jön létre és működik. A hitelintézetek integrációjának központi szerve az Integrációs Szervezet.
 
@@ -129,6 +132,10 @@ a szövetkezeti hitelintézetek integrációjáról és egyes gazdasági tárgy�
 (8) Az Integrációs Szervezet saját tőkéje csak az Integrációs Szervezet megszűnése esetén osztható fel, és abból csak a (2) bekezdésben meghatározott esetben teljesíthető visszafizetés.
 
 (9) Az Integrációs Szervezet saját finanszírozására kötvény kibocsátására jogosult.
+
+4/A. § (1) Az Integrációs Szervezet vagyonának kezelését a magyar állam veszi át.
+
+(2) A magyar állam nevében az őt megillető tulajdonosi jogok és kötelezettségek összességének tulajdonosi joggyakorlójaként a Magyar Nemzeti Vagyonkezelő Zrt. jár el.
 
 #### 4.
 
@@ -988,7 +995,17 @@ A fentiek nem érintik az Integrációs Szervezet törvényből fakadó egyéb j
 
 (2) Az Integrációs Szervezet megszűnése esetén az Integrációs Szervezet – esetleges harmadik feleket megillető igények kielégítése után fennmaradó – vagyona a magyar államra száll.
 
-(3) Az Integrációs Szervezet megszűnésére a Ptk.-nak az egyesület megszűnésére vonatkozó szabályai alkalmazandóak.
+(3)
+
+20/J. § (1) Az elszámolási biztos a 11/H. § hatálybalépését követő 8 napon belül az Integrációs Szervezet honlapján hitelezői felhívást tesz közzé, és a civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvény 18/A. §-ában foglaltak szerint intézkedik a hitelezői felhívásnak a bíróságok központi internetes oldalán történő közzététele iránt. A hitelezők követeléseiket a felhívás közzétételétől számított 40 napon belül jelenthetik be az elszámolási biztosnál. Az elszámolási biztos gondoskodik az Integrációs Szervezet, mint munkáltató megszűnéséből eredő jogkövetkezmények érvényesítéséről és ehhez kapcsolódóan megteszi a munkáltató jogutód nélküli megszűnéséhez kapcsolódó munkajogi intézkedéseket.
+
+(2) Az Integrációs Szervezettel szemben bejelentett és elismert követeléseket az elszámolási biztos az állami vagyon terhére elégíti ki. E követelések kielégítéséért a magyar állam az Integrációs Szervezettől rá átszállt vagyon értékének erejéig felel. Az Integrációs Szervezet megszüntetésének költségeit a magyar állam viseli. A 11/H. § hatálybalépésétől az Integrációs Szervezettel szemben fennálló bármely követelés kizárólag az elszámolási biztos előzetes írásbeli engedélyével számítható be vagy engedményezhető; az engedély nélkül tett beszámítási nyilatkozat, illetve megkötött engedményezés a magyar állammal szemben hatálytalan.
+
+(3) Az Integrációs Szervezet által a 20/H. § (1) bekezdése alapján lejegyzett kötvények magyar államra történő átszálláshoz a kibocsátó és jogutódja hozzájárulása nem szükséges, és arra a kötvényekkel kapcsolatban kötött megállapodások átruházást vagy engedményezést korlátozó rendelkezései nem alkalmazandók. A központi értéktár és a fizető bank az átszállást az elszámolási biztos értesítése alapján haladéktalanul átvezeti.
+
+(4) Az Integrációs Szervezet e törvény szerinti megszűnése és a (3) bekezdés szerinti átszállás nem minősül a kötvények feltételei szerinti rendkívüli lejárati eseménynek, és nem érinti a kibocsátók kötvényekből eredő kötelezettségeit, ideértve a jogutód kibocsátók egyetemleges helytállási kötelezettségét.
+
+(5) A 11/H. § hatálybalépését követően az elszámolási biztos haladéktalanul bejelenti a nyilvántartó bíróságnál az Integrációs Szervezet 20/I. § (1) bekezdése szerinti megszűnését, valamint kérelmezi az Integrációs Szervezetnek a nyilvántartásból való törlését. Az elszámolási biztos bejelentésére és kérelmére nem vonatkoznak a civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvényben meghatározott követelmények. Az elszámolási biztos a követelések kielégítését követően zárómérleget készít.
 
 #### 10. Hatály, felhatalmazások
 
