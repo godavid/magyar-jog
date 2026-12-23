@@ -6334,6 +6334,15 @@
       "datum": "2026-11-26",
       "verzio": 102,
       "sha": "a341c83b562a030ee70312a6cc11b3fae69b0461"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 103,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2016. évi LV. törvény",
+        "2026. évi LXXXVII. törvény"
+      ]
     }
   ],
   "2015-evi-cxliii-torveny-kbt": [
@@ -22950,6 +22959,26 @@
       "datum": "2026-05-14",
       "verzio": 63,
       "sha": "c84bb08a061a860c37f1a5b046e430a1cc041b9d"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 64,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2012. évi XLV. törvény",
+        "2012. évi CXLVIII. törvény",
+        "2012. évi CLXXII. törvény",
+        "2013. évi CCLII. törvény",
+        "2014. évi XVI. törvény",
+        "2014. évi XXI. törvény",
+        "2014. évi LXXXVIII. törvény",
+        "2017. évi LXXII. törvény",
+        "2018. évi LIV. törvény",
+        "2022. évi IV. törvény",
+        "2023. évi LXXVI. törvény",
+        "2025. évi LXVII. törvény",
+        "2026. évi LXXXVII. törvény"
+      ]
     }
   ],
   "1994-evi-xliii-torveny": [
@@ -40599,6 +40628,15 @@
       "datum": "2026-07-19",
       "verzio": 75,
       "sha": "8f3f594964c78a2b81015ed256358ce4b8264d93"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 76,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2012. évi CXIV. törvény",
+        "2026. évi LXXXVII. törvény"
+      ]
     }
   ],
   "2001-evi-xxi-torveny": [
@@ -42813,6 +42851,14 @@
       "datum": "2026-10-01",
       "verzio": 107,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 112,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2026. évi LXXXVII. törvény"
+      ]
     }
   ],
   "2001-evi-cxxi-torveny": [
@@ -94544,6 +94590,22 @@
       "datum": "2026-10-01",
       "verzio": 37,
       "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 38,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2026. évi LXXXVII. törvény"
+      ]
+    },
+    {
+      "datum": "2026-12-23",
+      "verzio": 39,
+      "sha": "467f527655e67b5efd9ec27384c5569dd40c8f32",
+      "modositok": [
+        "2026. évi LXXXVII. törvény"
+      ]
     }
   ],
   "2013-evi-cxxxvi-torveny": [
@@ -146294,6 +146356,14 @@
       "datum": "2026-12-21",
       "verzio": 3,
       "sha": "9e2409014f676a7af95e23f8dfae102f1509d30f"
+    },
+    {
+      "datum": "2026-12-22",
+      "verzio": 4,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+      "modositok": [
+        "2010. évi CXXX. törvény"
+      ]
     }
   ],
   "2026-evi-lxxiii-torveny": [
@@ -146901,6 +146971,21 @@
       "datum": "2026-12-19",
       "verzio": 1,
       "sha": "88b6ee18e735d9c665c760cd84305caf0b71b985"
+    }
+  ],
+  "2026-evi-lxxxvii-torveny": [
+    {
+      "datum": "2026-12-22",
+      "verzio": 1,
+      "sha": "a465a6d5e2b0125e3240619dde9473229b386e22"
+    },
+    {
+      "datum": "2026-12-23",
+      "verzio": 2,
+      "sha": "467f527655e67b5efd9ec27384c5569dd40c8f32",
+      "modositok": [
+        "2010. évi CXXX. törvény"
+      ]
     }
   ]
 }

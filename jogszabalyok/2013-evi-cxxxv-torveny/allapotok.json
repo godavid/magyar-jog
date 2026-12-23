@@ -183,5 +183,21 @@
     "datum": "2026-10-01",
     "verzio": 37,
     "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+  },
+  {
+    "datum": "2026-12-22",
+    "verzio": 38,
+    "sha": "a465a6d5e2b0125e3240619dde9473229b386e22",
+    "modositok": [
+      "2026. évi LXXXVII. törvény"
+    ]
+  },
+  {
+    "datum": "2026-12-23",
+    "verzio": 39,
+    "sha": "467f527655e67b5efd9ec27384c5569dd40c8f32",
+    "modositok": [
+      "2026. évi LXXXVII. törvény"
+    ]
   }
 ]
