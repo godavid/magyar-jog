@@ -462,6 +462,8 @@ a szövetkezeti hitelintézetek integrációjáról és egyes gazdasági tárgy�
 
 (5) A hitelintézetek integrációjának – az integrációs üzleti irányító szervezet Integrációs Szervezetből történő kilépésének, valamint az e törvényben meghatározott integrációs üzleti irányító szervezet feladatait ellátó pénzügyi intézmény kiválasztásának részletszabályairól szóló rendeletben meghatározottak szerint – kiválasztott új integrációs üzleti irányító szervezete az Integrációs Szervezeti tagságának időpontjától egyetemlegesen felel az Integrációs Szervezet és annak tagjai által vállalt valamennyi kötelezettségért, függetlenül azok keletkezésének időpontjától, továbbá ezen időponttól az Integrációs Szervezet és annak tagjai is egyetemlegesen felelnek az integrációs üzleti irányító szervezet által vállalt valamennyi kötelezettségért, függetlenül azok keletkezésének időpontjától.
 
+11/H. § A 11/F–11/G. §-tól és 15/E. § (7) bekezdésétől eltérően az Integrációs Szervezet tagjainak tagsága megszűnik az Integrációs Szervezetben.
+
 ### II. Fejezet
 
 #### 7. Az integrációs üzleti irányító szervezet
@@ -991,9 +993,9 @@ A fentiek nem érintik az Integrációs Szervezet törvényből fakadó egyéb j
 
 (4) Az (1) bekezdésben meghatározott tagállami pénzügyi holding társaság anyavállalat az (1) bekezdés szerinti kötvényjegyzésből származó pénzeszközt köteles az (1) bekezdés szerinti ügylet megvalósulásától számított egy éven belül az Integrációs Szervezet hitelintézet tagjai vagy a velük együtt összevont alapú felügyelet alatt álló további hitelintézetek saját tőkéjének növelésére fordítani az Integrációs Szervezet hitelintézet tagjainak és a velük együtt összevont alapú felügyelet alatt álló további hitelintézeteknek az Európai Parlament és a Tanács 575/2013/EU rendelete és a Hpt. szavatoló tőkére vonatkozó rendelkezéseinek való megfelelése biztosítása érdekében.
 
-20/I. § (1) Az Integrációs Szervezet hitelintézet tagjai kötelesek legkésőbb a 20/H. § (1) bekezdése szerinti kötvény lejegyzésétől számított huszadik naptári év utolsó napjáig kezdeményezni az Integrációs Szervezetből való kilépésüket. Az Integrációs Szervezet tájékoztatja hitelintézet tagjait az esedékesség napjáról a 20/H. § (1) bekezdése szerinti ügylet megvalósulásától számított 15 napon belül. Az Integrációs Szervezet valamennyi integrált hitelintézeti tagjának kilépése esetén az Integrációs Szervezet jogutód nélkül megszűnik, a célja megvalósul. Az 1/A. §-ban meghatározott célok megvalósulására tekintettel ezzel egyidejűleg az integrációs üzleti irányító szervezet e törvényben meghatározott feladatai, továbbá az ebből eredő jogosultságai és kötelezettségei megszűnnek, valamint az Integrációs Szervezet tagjai közötti, e törvény szerinti egyetemlegesség megszűnik.
+20/I. § (1) Az Integrációs Szervezet valamennyi integrált hitelintézeti tagja tagsági jogviszonyának a 11/H. § szerinti megszűnésével az Integrációs Szervezet jogutód nélkül megszűnik, a célja megvalósul. Az 1/A. §-ban meghatározott célok megvalósulására tekintettel ezzel egyidejűleg az integrációs üzleti irányító szervezet e törvényben meghatározott feladatai, továbbá az ebből eredő jogosultságai és kötelezettségei megszűnnek, valamint az Integrációs Szervezet tagjai közötti, e törvény szerinti egyetemlegesség megszűnik.
 
-(2) Az Integrációs Szervezet megszűnése esetén az Integrációs Szervezet – esetleges harmadik feleket megillető igények kielégítése után fennmaradó – vagyona a magyar államra száll.
+(2) Az Integrációs Szervezet megszűnése esetén az Integrációs Szervezet vagyona – esetleges harmadik feleket megillető igények kielégítésének kötelezettségével – a magyar államra száll.
 
 (3)
 
