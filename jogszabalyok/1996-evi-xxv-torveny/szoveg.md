@@ -427,6 +427,8 @@ Az Országgyűlés a helyi önkormányzatok fizetőképességének helyreállít
 - b) az államháztartásról szóló törvény szerinti költségvetési biztos kerül kijelölésre,
 - c) a helyi önkormányzat olyan fejlesztési pályázaton – kivéve a vis maior támogatást – nem vehet részt, amely a pályázótól önrész biztosítását követeli meg.
 
+(1a) Ha a költségvetési biztos megbízatásának időtartama alatt ismételten csődbiztos kerül kijelölésre, a költségvetési biztos megbízatása megszűnik.
+
 (2) Az adósságrendezési eljárás jogerős befejezését követő 180 napon belül az önkormányzati képviselő, a bizottság tagja, a részönkormányzat elnöke, a társulási tanács elnöke, a tanácsnok, valamint a polgármestert általános jogkörrel helyettesítő alpolgármester kivételével az alpolgármester a polgármesterhez benyújthatja az Mötv. 35. § (2b) bekezdésében és 80. § (2b) bekezdésében meghatározott, a miniszter egyedi döntésén alapuló felmentés megadására irányuló kérelmét.
 
 (3) A polgármester a (2) bekezdés alapján beérkezett kérelmeket együtt, a (4) bekezdés szerinti 180 nap leteltét követő 8 napon belül a miniszternek továbbítja, a költségvetési biztosnak a tiszteletdíj kifizetésének a helyi önkormányzat gazdasági helyzetére, pénzügyi stabilitására gyakorolt hatását bemutató tájékoztatásával együtt.
@@ -466,7 +468,7 @@ Az Országgyűlés a helyi önkormányzatok fizetőképességének helyreállít
 - d) 10000 fő feletti település esetén 10 millió forint,
 - e) megyei jogú város, fővárosi kerület és a fővárosi önkormányzat esetében 50 millió forint.
 
-#### 40. §
+40. § A Magyarország 2027. évi központi költségvetésének megalapozásáról szóló 2026. évi LXXXIX. törvénnyel (a továbbiakban: Módtv3.) megállapított 34/E. § (1a) bekezdését a Módtv3. hatálybalépésekor folyamatban lévő adósságrendezési eljárásokban is alkalmazni kell.
 
 ### 1. melléklet az 1996. évi XXV. törvényhez
 

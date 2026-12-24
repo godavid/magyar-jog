@@ -876,68 +876,42 @@ egy önkormányzati megrendelő egy állami gazdasági társasággal szemben fen
 
 118. § E Fejezet rendelkezéseit a közszolgáltatások ellenértékének rendezésével kapcsolatos szabályokról szóló 254/2024. (VIII. 22.) Korm. rendelet hatálybalépésekor meg nem fizetett, 117. § szerinti tartozások esetében is alkalmazni kell akkor, ha a tartozás érvényesítése iránt peres eljárás vagy nemperes eljárás, továbbá végrehajtási eljárás nincs folyamatban.
 
-### XVII. Fejezet — A KIEGÉSZÍTŐ BÁNYAJÁRADÉKKAL KAPCSOLATOS ÁTMENETI SZABÁLYOK
+### XVII. Fejezet
 
-119. § E Fejezet rendelkezéseit 2026. december 31-ig kell alkalmazni.
+#### 119. §
 
-120. § (1) Kiegészítő bányajáradék fizetésére köteles az a vállalkozás, amely
+#### 120. §
 
-- a) a bányászatról szóló 1993. évi XLVIII. törvény 20. § (2) bekezdés a) és b) pontja szerint bányajáradék fizetésére kötelezett, és
-- b) főtevékenységként
-  - ba) díszkő, mészkő, gipsz, pala és egyéb kő bányászata (TEÁOR 0811),
-  - bb) kavics-, homok-, agyag- és kaolinbányászat (TEÁOR 0812),
-  - bc) cementgyártás (TEÁOR 2351), illetve
-  - bd) mész-, gipszgyártás (TEÁOR 2352)
-  - be) égetett agyag építőanyag gyártása (TEÁOR 2332),
-  - bf) kerámiacsempe, -lap gyártása (TEÁOR 2331)
+#### 121. §
 
-tevékenységet végez, és
+#### 122. §
 
-- c) a 2019. évi nettó árbevétele – ide nem értve a társasági adóról és az osztalékadóról szóló törvény szerinti kapcsolt vállalkozást – elérte vagy meghaladta a 3 000 000 000 forintot.
+### XVII/A. Fejezet — A kiegészítő bányajáradék ügyében az Európai Unió Bírósága által hozott ítélet végrehajtásának különös szabályai
 
-(2) Az (1) bekezdés szerinti fizetésre kötelezett az általa kitermelt feldolgozott vagy gyártott, építési alapanyagként szolgáló
+122/A. § (1) Az a vállalkozás, amely a gazdaság újraindítása érdekében fizetendő kiegészítő bányajáradékról szóló 404/2021. (VII. 8.) Korm. rendelet vagy a XVII. Fejezetnek a Magyarország 2027. évi központi költségvetésének megalapozásáról szóló 2026. évi LXXXIX. törvény hatálybalépését megelőző napon hatályos rendelkezései alapján kiegészítő bányajáradékot fizetett be, a Szabályozott Tevékenységek Felügyeleti Hatóságától mint bányafelügyelettől (a továbbiakban: bányafelügyelet) kérheti a befizetett kiegészítő bányajáradék visszatérítését és a 122/B. § (1) bekezdése szerinti késedelmi kamat megfizetését.
 
-- a) osztályozott homok 700 forint/tonna,
-- b) osztályozott kavics 900 forint/tonna,
-- c) osztályozott homokos kavics 700 forint/tonna,
-- d) természetes homokos kavics 700 forint/tonna,
-- e) cement 20 000 forint/tonna
-- f) 2. melléklet szerinti termékcsoportba tartozó termék a (3)–(5) bekezdésben meghatározott mértékű
+(2) A vállalkozás a kérelmet akkor jogosult előterjeszteni, ha
 
-– általános forgalmi adó nélkül számított – áron felüli értékesítése esetén a tényleges árbevétel, az értékesített mennyiség és az e bekezdésben meghatározott ár alapján megállapított árbevétel különbségének 90 százalékát kiegészítő bányajáradékként fizeti meg.
+- a) nyilatkozik, hogy a kiegészítő bányajáradékkal és annak késedelmi kamataival összefüggő követelésének összege más úton nem térült meg,
+- b) nyilatkozik, hogy a kiegészítő bányajáradékkal és annak kamataival összefüggő még nem érvényesített követelését más hatósági vagy bírósági eljárásban nem érvényesíti,
+- c) a szünetelést megállapító bírósági végzés másolatának csatolásával igazolja, hogy a kiegészítő bányajáradékkal és annak késedelmi kamataival összefüggő követelésének érvényesítésére indított peres eljárás szünetel, vagy nyilatkozik, hogy a szünetelésre vonatkozó megegyezés érdekében az alperest megkereste, vagy
+- d) nyilatkozik, hogy a már bíróság előtt érvényesített követelésével kapcsolatos perben – a visszatérített összeg bankszámláján történő jóváírását követő 8 napon belül – bejelenti, hogy a visszatérítést megkapta és ezzel összefüggésben a keresetétől eláll.
 
-(3) A 2. mellékletben foglalt táblázat A oszlopa szerinti termékcsoportba tartozó termékek esetében a 2020. január 1-jén alkalmazott – általános forgalmi adó nélkül számított – értékesítési ár (a továbbiakban: nettó értékesítési ár) és a 2. mellékletben foglalt táblázat B oszlopa szerinti arányszám szorzatának megfelelő árat kell figyelembe venni az áron felüli értékesítés, valamint az ár alapján megállapított árbevétel esetében a kiegészítő bányajáradék-fizetési kötelezettség megállapításakor. Az (1) bekezdés szerint fizetésre kötelezett elvégzi az általa értékesített termék 2. melléklet szerinti termékcsoportnak történő megfeleltetését.
+(3) A kiegészítő bányajáradékkal és annak késedelmi kamataival összefüggő követelések érvényesítésére indított, a (2) bekezdés d) pontja szerinti peres eljárások megszüntetése esetén a peres eljárás illetékmentes.
 
-(4) A 2020. január 1-jén alkalmazott értékesítési ár helyett,
+(4) A visszatérítendő kiegészítő bányajáradékkal kapcsolatos igény a bányafelügyelet más eljárásában nem érvényesíthető.
 
-- a) ha a 2020. január 1-jén alkalmazott értékesítési ár nem áll rendelkezésre, akkor a 2020. január 1-jét megelőzően alkalmazott utolsó nettó értékesítési árat kell alkalmazni,
-- b) ha az a) pont szerint az értékesítési ár nem állapítható meg, értékesítési árnak az azonos fajtájú termékekre vonatkozó, 2020. január 1-jei értékesítési árak átlagát kell tekinteni, amelyet a bányafelügyelet erre vonatkozó igény esetén – a rendelkezésére álló adatok alapján – térítésmentesen bocsát az (1) bekezdése szerinti fizetésre kötelezett részére.
+(5) A vállalkozás a visszatérítés iránti kérelmet e fejezet hatálybalépésétől számított 90 napon belül nyújthatja be. A határidő jogvesztő. A kérelem tartalmazza azt a fizetési számlaszámot, amelyre a visszatérítést a vállalkozás kéri. A vállalkozás a (2) bekezdés szerinti nyilatkozatait mellékeli a kérelemhez.
 
-(5) Ha a (3) bekezdés szerint alkalmazandó értékesítési ár kiárusítás, leárazás, akció, szezonális kedvezmény, promóciós értékesítés (a továbbiakban együtt: kedvezményes értékesítés) során alkalmazott értékesítési ár lenne, akkor a kedvezményes értékesítés előtti legutolsó nem kedvezményes nettó értékesítési árat kell alkalmazni.
+122/B. § (1) A visszatérítendő kiegészítő bányajáradék után a befizetés időpontjától a visszatérítés teljesítéséről szóló végleges bányafelügyeleti határozat alapján történő teljesítés napjáig késedelmi kamat jár. A kamat mértéke megegyezik a jegybanki alapkamat mértékével. A kamat számításakor az érintett naptári félév első napján érvényes kamat irányadó az adott naptári félév teljes idejére.
 
-(6) A (2) bekezdés szerinti értékesítés esetén a számviteli bizonylaton szereplő értékesítési ár szolgáltatás költségét nem tartalmazhatja, az értékesítési ár szolgáltatás költségével nem csökkenthető.
+(2) A kiegészítő bányajáradékon és az (1) bekezdés szerinti késedelmi kamaton felül e fejezet alapján további igény nem érvényesíthető.
 
-(7) A (2) bekezdésben szereplő termékek értékesítése során, amennyiben az értékesítő nem kötelezett kiegészítő bányajáradék fizetésére, abban az esetben – a (2) és (3) bekezdésben rögzített értékek figyelembevételével – tisztességes haszonkulcs kialakítására kell törekednie.
+(3) A bányafelügyelet kiegészítő bányajáradék visszatérítésével kapcsolatos határozatában megállapítja a visszatérítendő kiegészítő bányajáradék összegét és rendelkezik arról, hogy ezen összeg után az (1) bekezdés szerinti késedelmi kamat jár.
 
-(8) A kiegészítő bányajáradék fizetésére nem kötelezett értékesítő, amennyiben a (7) bekezdésben foglaltaktól eltérően tisztességtelen haszon szerzésére irányuló ármegállapítást alkalmaz, abban az esetben a Nemzeti Adó- és Vámhivatal adóigazgatási eljárást kezdeményezhet.
+(4) A határozat véglegessé válását követően a bányafelügyelet 8 napon belül megállapítja a késedelmi kamat pontos összegét, és intézkedik a visszatérítés érdekében.
 
-(9) A kiegészítő bányajáradékot önbevallásban kell meghatározni, és az önbevallást a Szabályozott Tevékenységek Felügyeleti Hatóságának (a továbbiakban: bányafelügyelet) kell megküldeni. Az önbevallás az eladásokat tételenként tartalmazza. Az önbevallás megküldésével egyidejűleg a kiegészítő bányajáradékot is meg kell fizetni. A kiegészítő bányajáradékot forintban, havonta kell teljesíteni, a tárgyhót követő hónap 15. napjáig, a Magyar Államkincstárnál vezetett 10032000-00003141-09050012 számú, „Bányajáradék bevételi nyilvántartási számla” elnevezésű számlára, az utalás közleményében feltüntetve a kiegészítő bányajáradék megnevezést és a vonatkozó időszakot. Nem forintban denominált ellenérték esetén a kiegészítő bányajáradék alapjának és mértékének meghatározásakor a számla vagy más számviteli bizonylat kiállításának napján érvényes Magyar Nemzeti Bank szerinti deviza-középárfolyamot kell alkalmazni. A befizetett kiegészítő bányajáradék költségként számolható el. A kiegészítő bányajáradék önbevallásához szükséges nyomtatványt a bányafelügyelet a honlapján közzéteszi.
-
-(10) Késedelmes befizetés esetén a bányafelügyelet a késedelemmel érintett naptári félév első napján érvényes jegybanki alapkamattal megegyező mértékű késedelmi kamatot számít fel.
-
-(11) A kiegészítő bányajáradékot a közegészségügyi célú állami magasépítési beruházások finanszírozására kell fordítani.
-
-(12) Az (1) bekezdés szerinti főtevékenység alatt e Fejezet alkalmazásában azt a tevékenységet kell érteni, amelyet a vállalkozás a 2019. év során, bármely időpontban főtevékenységként végzett.
-
-121. § (1) Az e Fejezetben foglaltak megtartását – a 120. § (7) bekezdésében foglaltak kivételével – a bányafelügyelet ellenőrzi. A bányafelügyelet az ellenőrzés során a hatásköre gyakorlásának keretei között az ellenőrzéshez szükséges területre, építménybe és egyéb létesítménybe beléphet, ott az ellenőrzés tárgyával összefüggő bármely iratot, hatósági igazolványt, bizonyítványt, engedélyt, tárgyat vagy munkafolyamatot megvizsgálhat, az ügyféltől vagy képviselőjétől az általa meghatározott formátumban adatot, továbbá az ellenőrzés helyszínén tartózkodó bármely más személytől tájékoztatást kérhet, az ügyfelet nyilatkozat tételére hívhatja fel, a helyszínről, a megszemlélt tárgyakról, folyamatokról kép- és hangfelvételt készíthet, mintavételt eszközölhet, továbbá egyéb bizonyítást folytathat le.
-
-(2) A bányafelügyelet az ellenőrzés során a tényállás tisztázása szempontjából fontos iratot és más tárgyi bizonyítékot lefoglalhatja. A hatósági ellenőrzés során lefoglalt iratot és tárgyi bizonyítékot nyolc napon belül vissza kell adni az ügyfélnek, ha arra a tényállás tisztázásához a továbbiakban nincs szükség.
-
-(3) Ha a kiegészítő bányajáradék megfizetésére kötelezett a 120. § (9) bekezdése szerinti önbevallási, illetve a kiegészítőbányajáradék-fizetési kötelezettségének nem tesz eleget, vagy a kötelezettségét hibásan teljesíti, a bányafelügyelet – a 120. § (10) bekezdésében foglaltakon túl – közigazgatási bírságot szab ki, és a meg nem fizetett kiegészítő bányajáradék megfizetésére kötelezi. A bírság mértéke a meg nem fizetett kiegészítő bányajáradék összegének legalább 10%-a, de legfeljebb 40%-a. Figyelmeztetés közigazgatási szankció alkalmazásának nincs helye.
-
-122. § (1) E Fejezet rendelkezéseit az e Fejezet hatálybalépése napján a gazdaság újraindítása érdekében fizetendő kiegészítő bányajáradékról szóló 404/2021. (VII. 8.) Korm. rendelet szerint folyamatban lévő eljárásokban is alkalmazni kell.
-
-(2) A 120. § (1) bekezdése szerint fizetésre kötelezett a 120. § (2) bekezdés f) pontja szerinti termékcsoportba tartozó termékek tekintetében a 120. § (3)–(5) bekezdése alapján megállapított értékesítési árat az e Fejezet hatálybalépését követő 30 napon belül megküldi a bányafelügyeletnek. Ha a 120. § (1) bekezdése szerint fizetésre kötelezett a termékek értékesítési árát nem az 120. § (3) bekezdése szerint állapítja meg, az értékesítési ár bányafelügyeletnek történő megküldésével egyidejűleg igazolja, hogy az értékesítési ár megállapítása a 120. § (4) bekezdésének megfelel.
+(5) A visszatérítendő kiegészítő bányajáradék és a késedelmi kamat a számvitelről szóló 2000. évi C. törvény szerinti egyéb bevételnek minősül.
 
 ### XVIII. Fejezet — VESZÉLYES ÜZEMEK VILLAMOSENERGIA-ELLÁTÁSÁVAL KAPCSOLATOS INTÉZKEDÉSEK
 

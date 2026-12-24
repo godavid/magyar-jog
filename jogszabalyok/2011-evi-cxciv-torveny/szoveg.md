@@ -59,7 +59,7 @@ olyan irányban tér el a központi költségvetésről szóló törvényben meg
 
 (2)
 
-5/A. § (1) A Kormány évente legalább két alkalommal, a tárgyévre és az azt követő négy évre vonatkozóan makrogazdasági és költségvetési előrejelzést készít, és azt, valamint annak módszertanát nyilvánosságra hozza. A 3/A. §-ban és az Áht. 29. §-a szerinti középtávú tervezésnek az így készült legfrissebb előrejelzésen kell alapulnia.
+5/A. § (1) A Kormány évente legalább két alkalommal, a tárgyévre és az azt követő négy évre vonatkozóan makrogazdasági és költségvetési előrejelzést készít, és azt, valamint annak módszertanát nyilvánosságra hozza. A 3/A. §-ban szereplő egyenlegnek az így készült legfrissebb előrejelzésen kell alapulnia.
 
 (2) Az (1) bekezdés szerinti makrogazdasági és költségvetési előrejelzést a Kormány a zárszámadáshoz kapcsolódóan értékeli. Ha az értékelés alapján a tényleges makrogazdasági és költségvetési folyamatok az (1) bekezdés szerinti előrejelzéstől négy egymást követő évben lényegesen eltérnek, a makrogazdasági és költségvetési előrejelzést alátámasztó módszereket, felvetéseket és vonatkozó paramétereket felül kell vizsgálni, és azt közzé kell tenni.
 
@@ -91,6 +91,7 @@ olyan irányban tér el a központi költségvetésről szóló törvényben meg
 - e) a visszavásárlási kötelezettség kikötésével megkötött adásvételi szerződés eladói félként történő megkötése – ideértve az Szt. szerinti valódi penziós és óvadéki repóügyleteket is – a visszavásárlásig, és a kikötött visszavásárlási ár,
 - f) a szerződésben kapott, legalább háromszázhatvanöt nap időtartamú halasztott fizetés, részletfizetés, és a még ki nem fizetett ellenérték,
 - g) hitelintézetek által, származékos műveletek különbözeteként az Államadósság Kezelő Központ Zrt.-nél (a továbbiakban: ÁKK Zrt.) elhelyezett fedezeti betétek, és azok összege.
+- h) a kötelezettnek a jogosulttal szemben fennálló kötelezettsége vagy tartozása átvállalásáról szóló,harmadik személlyel kötött megállapodása, és az abban kikötött összeg.
 
 8/A. § Mindaddig, amíg az államadósság a bruttó hazai termék felét meghaladja, ha az államot terhelő olyan mértékű közvetlen kiadás keletkezik, amelynek teljesítésére a központi költségvetésről szóló törvényben megállapított, a Kormány irányítása alá tartozó fejezetekben rendelkezésre álló előirányzatok nem elegendők, a Kormány jogosult az Áht.-ban foglalt egyes intézkedések megtételére, vagy javaslatot tehet az ilyen kiadások teljesítéséhez szükséges, a 28. § szerinti fizetési kötelezettség törvényben történő megállapítására.
 
@@ -173,7 +174,7 @@ egybe kell számítani.
 
 köthet naptári éven túli futamidejű működési célú adósságot keletkeztető ügyletet.
 
-(2) A fővárosi önkormányzat csődjének elkerülését szolgáló hitel nyújtásáról szóló törvény (a továbbiakban: segélyhiteltörvény) szerinti, fizetési nehézséggel küzdő önkormányzat a Kormány előzetes hozzájárulása nélkül köthet a segélyhiteltörvény szerinti adósságot keletkeztető ügyletet.
+(2)
 
 10/B. § (1) Az önkormányzat adósságot keletkeztető ügyletéhez – e törvény eltérő rendelkezése hiányában – a Kormány a következő feltételek együttes fennállása esetén járul hozzá:
 

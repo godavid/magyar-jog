@@ -5847,7 +5847,16 @@ alkalmazni kell.
 
 E törvénynek a közszolgálati tárgyú törvények módosításáról szóló 2025. évi CXXI. törvénnyel módosított 168. §-a szerinti, a kormányzati igazgatási szervnél foglalkoztatott munkavállalók jogvitájára vonatkozó rendelkezéseit e rendelkezés hatálybalépését követően meghozott munkáltatói intézkedésre kell alkalmazni.
 
-#### 305. §
+#### 305. § [Átmeneti rendelkezés a Klebelsberg Központ átalakítása során]
+
+(1) 2027. január 1. és 2027. június 30. napja között a Klebelsberg Központ, tankerületi központok és az Oktatási és Gyermekügyi Minisztérium (e § vonatkozásában a továbbiakban együtt: átalakítással érintett szervek) közötti álláshely-átcsoportosítások tekintetében az e §-ban foglalt eltérésekkel kell eljárni.
+
+(2) Az 55. § (4) és (5) bekezdésétől eltérően
+
+- a) az átalakítással érintett szervek között a kormányzati igazgatási szerv alaplétszámába tartozó álláshelyet a köznevelésért felelős miniszter csoportosíthatja át egy másik kormányzati igazgatási szervhez,
+- b) az átalakítással érintett szervek alaplétszámába tartozó álláshely nem kerül a központosított álláshelyállományba, ha az átalakítással érintett szerveknek az álláshelyen ellátandó feladata megszűnik.
+
+(3) 2027. július 15-ig a Kormány határozattal hagyja jóvá az átalakítással érintett szervek közötti álláshely-átcsoportosításokat.
 
 #### 306. §
 

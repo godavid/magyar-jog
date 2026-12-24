@@ -1434,6 +1434,8 @@ vonatkozó önkormányzati rendelet kiadására.
 
 (27) A miniszter, valamint az országos közlekedésszervező a (17) bekezdésben meghatározott versenyeztetési eljárás megkezdése érdekében a 23. § (2a) bekezdése alapján kötött vasúti személyszállítási közszolgáltatási szerződésekben meghatározott kizárólagos jogokat a versenyeztetési eljárás keretében történő odaítélés érdekében a szerződés egyoldalú módosításával korlátozhatja.
 
+(28) Az OKK Országos Közlekedési Központ Zártkörűen Működő Részvénytársaság 2026. december 31-ig a BKK Budapesti Közlekedési Központ Zártkörűen Működő Részvénytársaság (a továbbiakban: BKK Zrt.) által kibocsátandó új törzsrészvények névértéken történő megvásárlásával végrehajtásra kerülő tőkeemelés keretében 50%-os tulajdonrészt szerez a BKK Zrt.-ben.
+
 #### 36. Az Európai Unió jogának való megfelelés
 
 52. § (1) Ez a törvény a következő uniós jogi aktusoknak való megfelelést szolgálja:

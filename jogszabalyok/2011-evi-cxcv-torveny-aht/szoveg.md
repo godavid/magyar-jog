@@ -201,6 +201,8 @@ látja el.
 
 (3) A központi kezelésű előirányzat, a fejezeti kezelésű előirányzat, az elkülönített állami pénzalapok és a társadalombiztosítás pénzügyi alapjai előirányzata esetében jogszabály, vagy ha a fejezetet irányító szerv vezetője jogalkotási joggal nem rendelkezik, az általa kiadott szabályzat a fejezetet irányító szerv (1) bekezdésben meghatározott feladatai – a tervezés, az előirányzatok módosítása, átcsoportosítása és az éves költségvetési beszámoló jóváhagyása kivételével – részbeni vagy teljes körű ellátására kezelő szervet jelölhet ki. Ha e törvény központi kezelésű előirányzat, fejezeti kezelésű előirányzat vagy elkülönített állami pénzalapok előirányzata kezelő szervéről rendelkezik, azon – kezelő szerv kijelölése hiányában – a fejezetet irányító szervet kell érteni.
 
+(4) A (3) bekezdésben foglaltaktól eltérően az Egészségbiztosítási Alap kezelő szerve és a Nyugdíjbiztosítási Alap kezelő szerve a fejezetet irányító szerv (1) bekezdésben meghatározott feladatait az előirányzatok módosítása, átcsoportosítása és az éves költségvetési beszámoló jóváhagyása tekintetében is ellátja.
+
 6/C. § (1) A helyi önkormányzat bevételeit és kiadásait a helyi önkormányzat költségvetése tartalmazza. A helyi önkormányzat bevételeivel és kiadásaival kapcsolatban a tervezési, gazdálkodási, ellenőrzési, finanszírozási, adatszolgáltatási és beszámolási feladatok ellátásáról az önkormányzati hivatal gondoskodik.
 
 (2) Az (1) bekezdést a helyi nemzetiségi önkormányzatra, az országos nemzetiségi önkormányzatra, a társulásra és a térségi fejlesztési tanácsra is alkalmazni kell, azzal, hogy
@@ -482,7 +484,7 @@ látja el. E rendelkezést nem kell alkalmazni – kormányrendeletben meghatár
 
 (3) A központi költségvetésről szóló törvény elkészítéséhez a kormányzati szektorba sorolt egyéb szervezet, valamint a besorolás szempontjából statisztikai módszertani vizsgálat alá vett jogi személy adatszolgáltatást teljesít az államháztartásért felelős miniszternek.
 
-(4) Az államháztartásért felelős miniszter a (2) bekezdés szerinti egyeztetés és a (3) bekezdés szerinti adatszolgáltatás alapján a 29. § (1) bekezdése szerinti tervszámoknak megfelelően készíti elő a központi költségvetésről szóló törvény tervezetét. A 29. § (1) bekezdése szerinti tervszámoktól való eltérést és annak indokát a központi költségvetésről szóló törvény tervezetének indokolásában ismertetni kell.
+(4) Az államháztartásért felelős miniszter a (2) bekezdés szerinti egyeztetés és a (3) bekezdés szerinti adatszolgáltatás alapján készíti elő a központi költségvetésről szóló törvény tervezetét.
 
 #### 13/A. §
 
@@ -570,7 +572,7 @@ költségvetési bevételeit és költségvetési kiadásait.
 (3) A Kormány a központi költségvetésről szóló törvényjavaslat indokolásában
 
 - a) tájékoztatást ad a több év költségvetési kiadási előirányzatait terhelő programok, beruházások és más fejlesztések későbbi évekre vonatkozó hatásairól,
-- b) a 29. § (1) bekezdése szerinti tervszámokkal, mint változatlan szakpolitikát jelentő fiskális pályával összhangban, indokolással együtt bemutatja a tárgyévet követő négy év tervezett költségvetési bevételi előirányzatainak és költségvetési kiadási előirányzatainak keretszámait főbb csoportokban, valamint a 29. § (1) bekezdése szerinti tervszámoktól mint változatlan szakpolitikától történő eltérés esetén az eltérés indokait,
+- b) bemutatja a tárgyévet követő négy év tervezett költségvetési bevételi előirányzatainak és költségvetési kiadási előirányzatainak keretszámait főbb csoportokban,
 - c) ismerteti a középtávú költségvetési tervezés részeként az állami kezességek, az állami garanciák és az állami viszontgaranciák – ideértve a természeti jelenségből vagy az emberi tevékenységből eredő természeti katasztrófákkal, valamint az éghajlatváltozás káros hatásainak elkerülésével kapcsolatban vállalt állami kezességek, állami garanciák és állami viszontgaranciák – állományát, valamint a fő kormányzati politikák hosszú távú fenntarthatóságának felmérését, a közvetlen hosszú távú hatással rendelkező szakpolitikák bemutatásával, így különösen bemutatja az állami nyugdíj, egészségügyi, oktatási és egyéb korfüggő kiadások hosszú távú alakulását,
 - d) ismerteti a kormányzati szektor Gst. 1. § c) pontja szerinti egyenlegére és a Gst. 1. § e) pontja szerinti strukturális egyenlegre vonatkozó tervezett mértékeket és azok indokait,
 - e) mellékeli a Nyugdíjbiztosítási Alap bevételeire és kiadásaira vonatkozó demográfiai folyamatokat és az azok hatásait figyelembevevő ötven évre szóló előrejelzését.
@@ -692,9 +694,7 @@ legutóbbi elfogadott beszámolóját, és amennyiben jogszabályi kötelezetts�
 
 #### 20. A középtávú tervezés
 
-29. § (1) A Kormány december 31-éig egyedi határozatban megállapítja a központi költségvetés – a központi költségvetésről szóló törvényben megállapított fejezetek szerinti bontású – költségvetési bevételeinek és költségvetési kiadásainak, valamint költségvetési egyenlegének és az államadósságnak a költségvetési évet követő három évre tervezett összegét.
-
-(2) A fejezetet irányító szerv vezetője az (1) bekezdés szerinti tervszámok megállapításához a Kormány rendeletében meghatározottak szerint adatot szolgáltat.
+#### 29. §
 
 29/A. § A helyi önkormányzat, a nemzetiségi önkormányzat és a társulás évente, legkésőbb a költségvetési rendelet, határozat elfogadásáig határozatban állapítja meg
 
@@ -807,16 +807,16 @@ céljára használható fel olyan módon, hogy az államháztartásért felelős
 
 (3c) Az ugyanazon középirányító szerv irányítása alá tartozó költségvetési szervek közötti előirányzat-átcsoportosításról, amennyiben a költségvetési szerv kiadási előirányzatain megtakarítás keletkezik vagy az átcsoportosítás a közfeladatok változásával, költségvetési szervek alapításával, átalakításával vagy megszüntetésével kapcsolatban szükséges, a középirányító szerv jogosult rendelkezni a fejezetet irányító szerv egyidejű tájékoztatása mellett.
 
-(4) A alapján
+(4) A (3), (3a) és (3c) bekezdés esetében
 
 - a) fejezeten belüli előirányzat-átcsoportosításra, valamint ha az előirányzat-átcsoportosítással érintett fejezetek fejezetet irányító szervének vezetője azonos személy, fejezetek közötti átcsoportosításra a fejezetet irányító szerv vezetőjének egyoldalú írásbeli jognyilatkozata, vagy
 - b) az a) pont hatálya alá nem tartozó fejezetek közötti előirányzat-átcsoportosításra az érintett fejezetet irányító szervek vezetőinek írásbeli megállapodása
 
 alapján kerülhet sor.
 
-(4a) A szerinti előirányzat-átcsoportosítás – a közfeladatok változásával, illetve a közfeladat ellátásának módjával, annak helyével, vagy a közfeladatot ellátó személyében bekövetkező változásával, költségvetési szervek alapításával, átalakításával vagy megszüntetésével, valamint a költségvetési szervek részére biztosított, a Kormány rendeletében meghatározott mérték szerinti költségvetési támogatásokkal kapcsolatos előirányzat-átcsoportosítás kivételével – nem irányulhat a személyi juttatások költségvetési kiadási előirányzatai növelésére.
+(4a) A (3a) és (3c) bekezdés szerinti előirányzat-átcsoportosítás – a közfeladatok változásával, illetve a közfeladat ellátásának módjával, annak helyével, vagy a közfeladatot ellátó személyében bekövetkező változásával, költségvetési szervek alapításával, átalakításával vagy megszüntetésével, valamint a költségvetési szervek részére biztosított, a Kormány rendeletében meghatározott mérték szerinti költségvetési támogatásokkal kapcsolatos előirányzat-átcsoportosítás kivételével – nem irányulhat a személyi juttatások költségvetési kiadási előirányzatai növelésére.
 
-(4b) Az államháztartásért felelős miniszter előzetes hozzájárulására van szükség a Kormány irányítása alá tartozó,
+(4b) A központi költségvetésről szóló törvény eltérő rendelkezése hiányában az államháztartásért felelős miniszter előzetes hozzájárulására van szükség a Kormány irányítása alá tartozó,
 
 - a) a központi költségvetés előirányzat-módosítási kötelezettség nélkül túlteljesíthető kiadási előirányzata,
 - b) az európai uniós forrásból finanszírozott költségvetési támogatások teljesítésére szolgáló kiadási előirányzata,
@@ -825,7 +825,10 @@ alapján kerülhet sor.
 
 terhére történő fejezeten belüli átcsoportosításhoz.
 
-(4c)
+(4c) Nincs szükség a (4b) bekezdés c) pontja szerinti esetben az előzetes hozzájárulásra,
+
+- a) ha a (3a) bekezdés a) pontja szerinti előirányzat-átcsoportosítás a Kormány irányítása alá tartozó fejezeten belül az azonos alaptevékenységet végző költségvetési szervekből álló önálló címen belüli központi költségvetési szervek között történik, valamint
+- b) a (3c) bekezdés szerinti előirányzat-átcsoportosítás esetén.
 
 (5) A Kormány irányítása alá tartozó fejezetek közötti és a fejezeten belüli, a (4b) bekezdésbe nem tartozó előirányzat-átcsoportosítás az államháztartásért felelős miniszter egyidejű tájékoztatása mellett történik.
 
@@ -866,6 +869,7 @@ terhére történő fejezeten belüli átcsoportosításhoz.
   - ba) a személyi juttatások, a munkaadókat terhelő járulékok és szociális hozzájárulási adó, a dologi kiadások és az ellátottak pénzbeli juttatásainak kiadási előirányzatai terhére azoknak a költségvetési évben jóváhagyott eredeti előirányzatának mértékéig,
   - bb) az egyéb működési célú kiadások és a felhalmozási kiadások előirányzatai terhére azoknak a költségvetési évben jóváhagyott eredeti előirányzatának ötven százalékáig,
 - c) a XIII. Honvédelmi Minisztérium fejezet 1–8. címe tekintetében a költségvetési évben jóváhagyott eredeti kiadási előirányzat száz százalékáig
+- d) a XIV. Belügyminisztérium fejezet 20. Fejezeti kezelésű előirányzatok cím 31. alcím 8. jogcímcsoportja tekintetében a költségvetési évben jóváhagyott eredeti kiadási előirányzat hetvenöt százalékáig
 
 vállalható.
 
@@ -932,7 +936,7 @@ vállalható.
 
 - a) az államháztartás központi alrendszerét érintő, jelentős költségvetési hatással járó intézkedések előkészítésének, végrehajtásának, hatásának, valamint egyes ágazatok tekintetében átfogó, a költségvetés tervezését és végrehajtását érintő feladatok végrehajtásának vizsgálatára és elemzésére,
 - b) a Kormány irányítása alá tartozó fejezetet irányító szervhez, a Kormány irányítása vagy felügyelete alá tartozó költségvetési szervhez, az elkülönített állami pénzalapok és a társadalombiztosítás pénzügyi alapjai kezelő szervéhez a gazdálkodás költségvetés-politikával való összhangja és a takarékos, szabályszerű, eredményes működés elősegítésére,
-- c) az állam legalább többségi tulajdonában álló gazdasági társasághoz, valamint az ilyen gazdasági társaság 100%-os tulajdonában álló gazdasági társaságához a társaságnak nyújtott költségvetési támogatások, a társaság által kezelt célelőirányzatok felhasználásával összefüggő intézkedések vizsgálatára.
+- c) az állam legalább többségi tulajdonában álló gazdasági társasághoz, valamint az ilyen gazdasági társaság 100%-os tulajdonában álló gazdasági társaságához a társaságnak nyújtott költségvetési támogatások, a társaság által kezelt célelőirányzatok felhasználásával összefüggő intézkedések vizsgálatára vagy a gazdálkodás költségvetés-politikával való összhangja és a takarékos, szabályszerű, eredményes működés elősegítésére.
 
 (2) Az államháztartásért felelős miniszter a költségvetési felügyelő (1) bekezdés szerinti kirendeléséről
 
@@ -969,21 +973,16 @@ a kirendeléssel egyidejűleg tájékoztatja.
 39/A. § (1) A kincstár elnöke – amennyiben a helyi önkormányzat kedvezőtlen gazdálkodási helyzete ezt indokolttá teszi –, a helyi önkormányzat gazdasági stabilitásának megteremtése érdekében a helyi önkormányzathoz költségvetési biztost jelölhet ki
 
 - a) 12 hónap időtartamra, ha a helyi önkormányzat a költségvetési év hatodik hónapjáról, a kilencedik hónapjáról és a tizenkettedik hónapjáról szóló időközi költségvetési jelentés közül kettőt a jogszabályi határidőt követő 30 napon belül nem teljesít, vagy az időközi mérlegjelentés alapján a 90 napon túl lejárt kötelezettségek összege meghaladja a helyi önkormányzat tárgyévet megelőző évi költségvetési bevételének 30%-át, vagy
-- b) 12 hónap időtartamra, a helyi önkormányzat képviselő-testülete felhatalmazása alapján a polgármester megkeresésére, továbbá
-- c) 12 hónap időtartamra, ha a helyi önkormányzat vagy annak legalább többségi tulajdonában álló gazdasági társasága, vagy az ilyen gazdasági társaság legalább többségi tulajdonában álló gazdasági társasága előzetes kormányzati engedélyhez kötött működési célú adósságot keletkeztető ügyletet keletkeztet.
+- b) 12 hónap időtartamra, a helyi önkormányzat képviselő-testülete felhatalmazása alapján a polgármester megkeresésére.
+- c)
 
-(1a) A kincstár elnöke a helyi önkormányzat gazdasági stabilitásának megteremtése érdekében költségvetési biztost jelöl ki
+(1a) A kincstár elnöke a helyi önkormányzat gazdasági stabilitásának megteremtése érdekében költségvetési biztost jelöl ki a helyi önkormányzathoz az adósságrendezési eljárás jogerős befejezését követő 24 hónap időtartamra.
 
-- a) a helyi önkormányzathoz az adósságrendezési eljárás jogerős befejezését követő 24 hónap időtartamra, vagy
-- b) 12 hónap időtartamra, ha a 20 000 főt meghaladó lakosságszámú települési önkormányzat költségvetési szerveivel együtt vizsgált pénzeszközei és állampapírban tartott forrásainak együttes összege a legutóbbi elfogadott, költségvetési szerveivel együtt vizsgált beszámolójának adatait és az azt megelőző negyedik év végi adatokat vizsgálva legalább 75%-kal mérséklődött, és ezen források összegének aránya kisebb, mint az önkormányzat legutóbbi elfogadott, költségvetési szerveivel együtt vizsgált beszámolójának adatai szerinti költségvetési kiadási összegének 4%-a
+(1b)
 
-[a b) pont e § alkalmazásában: súlyos, romló pénzügyi, gazdasági helyzet].
+(1c)
 
-(1b) A kincstár elnöke az (1a) bekezdés b) pontja szerinti esetben a költségvetési biztos kijelölésének időtartamát egy alkalommal, legfeljebb 12 hónap időtartammal meghosszabbíthatja. Erről a költségvetési biztos kijelölésének lejárta előtt 10 nappal tájékoztatja az érintett helyi önkormányzatot.
-
-(1c) Az (1a) bekezdés b) pontja alkalmazása során a lakosságszám tekintetében a személyiadat- és lakcímnyilvántartásért felelős miniszter által vezetett minisztérium – tárgyévet megelőző év január 1-jei állapotnak megfelelő – adatait kell figyelembe venni azzal, hogy a Budapest Főváros lakosságszámaként a fővárosi kerületek és a fővárosi önkormányzat által közvetlenül igazgatott terület együttes lakosságszámát kell figyelembe venni.
-
-(2) A kincstár elnöke által megbízott költségvetési biztos a helyi önkormányzat gazdasági stabilitásának megteremtése érdekében – a Kormány rendeletében meghatározott – intézkedéseket foganatosíthat –, amit a kijelöléssel érintett önkormányzat az (1) bekezdés a)–c) pontja, az (1a) bekezdés a) és b) pontja, valamint az (1b) bekezdés szerint meghatározott időtartam alatt tűrni köteles.
+(2) A kincstár elnöke által megbízott költségvetési biztos a helyi önkormányzat gazdasági stabilitásának megteremtése érdekében – a Kormány rendeletében meghatározott – intézkedéseket foganatosíthat –, amit a kijelöléssel érintett önkormányzat az (1) bekezdés a) és b) pontja és az (1a) bekezdés szerint meghatározott időtartam alatt tűrni köteles.
 
 (3) A költségvetési biztos a helyi önkormányzat eredményes működése érdekében
 
@@ -1000,7 +999,7 @@ a kirendeléssel egyidejűleg tájékoztatja.
 - b) az 50 001–100 000 fő lakosságszámú települések önkormányzatai esetében a 3 főt,
 - c) a 10 001–50 000 fő lakosságszámú települések önkormányzatai esetében az 1 főt.
 
-(3b) A költségvetési biztos a kincstár elnökének előzetes jóváhagyásával az (1a) bekezdésben meghatározott feladatai ellátása érdekében kezdeményezheti a fővárosi vagy megyei kormányhivatal Mötv. 111. § (4e) bekezdés f) pontja szerinti eljárását, illetve javaslatot tehet az Állami Számvevőszék gazdálkodás ellenőrzésére irányuló eljárására.
+(3b) A költségvetési biztos a kincstár elnökének előzetes jóváhagyásával az (1) és (1a) bekezdésben meghatározottak alapján történő feladat ellátása érdekében kezdeményezheti a fővárosi vagy megyei kormányhivatal Mötv. 111. § (4e) bekezdés f) pontja szerinti eljárását, illetve javaslatot tehet az Állami Számvevőszék gazdálkodás ellenőrzésére irányuló eljárására.
 
 (4) A költségvetési biztos a 39. § (10) és (11) bekezdésében meghatározottak szerinti adatok megismerésére és kezelésére is jogosult. A költségvetési biztos a 39. § (10) és (11) bekezdésében meghatározottak kivételével a működése során tett véleményeit, javaslatait, ajánlásait, megállapításait és egyéb, a működése során készített dokumentumait nyilvánosságra hozhatja a különleges adatok, a minősített adatok, a személyes adatok és a törvény által védett egyéb adótitkok kivételével.
 
@@ -1010,6 +1009,11 @@ a kirendeléssel egyidejűleg tájékoztatja.
 
 (7) Az (5) bekezdés szerinti közigazgatási szankciót a Közigazgatási Szankciók Nyilvántartásába nem kell bejegyezni.
 
+(8) A költségvetési biztos az (1) és (1a) bekezdés alapján lefolytatott vizsgálata során a (4) bekezdés szerinti adatok megismerésén és kezelésén túl jogosult azon jogi személy irataiba betekinteni, adatait megismerni és azokat kezelni, amely
+
+- a) költségvetési szerv a helyi önkormányzat irányítása alá tartozik,
+- b) gazdasági társaságban a helyi önkormányzat meghatározó befolyást biztosító részesedéssel rendelkezik.
+
 #### 28. Rendkívüli intézkedések
 
 40. § (1) A Kormány a központi költségvetés költségvetési egyenlegének, vagy a Gst. 4. § (1) bekezdése alapján a központi költségvetésről szóló törvényben megállapított értékeknek a tervezettől eltérő, kedvezőtlen alakulása esetén, vagy az év közben meghozott kormányzati döntésekből származó feladatok megvalósítása és a kiegyensúlyozott költségvetési gazdálkodás fenntartása érdekében a központi költségvetés költségvetési kiadási előirányzatait – a (2) bekezdésben foglalt kivételekkel – nyilvános határozatában zárolhatja, csökkentheti, törölheti azon költségvetési kiadási előirányzatok kivételével, amelyek évközi módosításának, átcsoportosításának jogát az Országgyűlés magának tartotta fenn.
@@ -1018,7 +1022,7 @@ a kirendeléssel egyidejűleg tájékoztatja.
 
 (3) A zárolás feloldásáról vagy a zárolt összegnek megfelelő költségvetési kiadási előirányzat csökkentéséről, törléséről legkésőbb a költségvetési év zárását megelőzően intézkedni kell.
 
-(4) Az Alaptörvény 51. cikke szerinti veszélyhelyzet esetén a Kormány e törvény rendelkezéseitől eltérő átmeneti intézkedéseket hozhat, amelyről az Országgyűlés legközelebbi ülésén be kell számolnia. E jogkörében a Kormány az (1) bekezdésben foglaltakon túl a központi költségvetésről szóló törvényben nem szereplő költségvetési kiadásokat teljesíthet és rendkívüli fizetési kötelezettséget írhat elő.
+(4) Az Alaptörvény 48. cikke szerinti különleges jogrend idején – az Alaptörvény 51. cikke szerinti veszélyhelyzet esetén az Országgyűlés felhatalmazásával – a Kormány e törvény rendelkezéseitől eltérő átmeneti intézkedéseket hozhat, amelyről az Országgyűlés legközelebbi ülésén be kell számolnia. E jogkörében a Kormány az (1) bekezdésben foglaltakon túl a központi költségvetésről szóló törvényben nem szereplő költségvetési kiadásokat teljesíthet és rendkívüli fizetési kötelezettséget írhat elő.
 
 (5) Az Alaptörvény 51. cikke szerinti veszélyhelyzet esetén, a katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló törvény rendelkezéseivel összhangban a megyei közgyűlés elnöke, a főpolgármester, a polgármester e törvény rendelkezéseitől eltérő, a helyi önkormányzat költségvetése körében a (4) bekezdés szerint átmeneti intézkedéseket hozhat, amelyekről a képviselő-testület, a megyei közgyűlés soron következő ülésén be kell számolnia.
 
@@ -1264,6 +1268,8 @@ jogszabály vagy egyedi döntés (a továbbiakban: támogatási döntés) alapj�
 (2a) A (2) bekezdésben meghatározott követeléssel kapcsolatos végrehajtás elrendelése esetén az Ákr. hatálya alá tartozó eljárásokban a végrehajtási megkeresés napját követően a késedelmi kamatot az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló törvény rendelkezései alapján – az ott meghatározott kivétellel – a végrehajtást foganatosító szerv számítja fel és arról a megkereső szervet értesíti.
 
 (2b) Nem terheli a (2) bekezdés szerinti ügyleti kamatfizetési kötelezettség a kedvezményezettet az általa fel nem használt támogatási összeg visszafizetése során, ha a kedvezményezett a támogatott tevékenységet a rendelkezésére bocsátott támogatási összeg kisebb mértékű felhasználásával és teljes mértékben valósította meg a támogatott tevékenység időtartamán belül.
+
+(2c) Ha a támogató az 53. § szerinti beszámoló ellenőrzésével és jóváhagyásával késedelembe esik, a késedelem időtartamát a (2) bekezdés szerinti ügyleti kamat számítása során figyelmen kívül kell hagyni.
 
 (3) Nemteljesítés esetén a visszafizetési kötelezettség érvényesítése elsősorban a biztosíték érvényesítésével történik. Ennek eredménytelensége esetén, ha a visszafizetendő összeg eléri vagy meghaladja az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi CLIII. törvény 106. § (1) bekezdésében meghatározott összeget, akkor a visszafizetendő összeget és annak kamatait az állami adóhatóság a támogató megkeresésére adók módjára behajtandó köztartozásként, – a 14. § (3) bekezdése szerinti fejezetből nyújtott költségvetési támogatás esetén a visszafizetendő összegre tekintet nélkül – a 60/A. § (2) bekezdésében meghatározott módon hajtja be. Ha a nem természetes személy kedvezményezett jogszabály alapján mentesül a biztosíték nyújtása vagy választása szerint az önrész rendelkezésre állásának igazolása alól, és a jogosulatlanul igénybe vett költségvetési támogatással összefüggésben keletkező visszafizetési kötelezettségét a támogató által meghatározott határnapig nem teljesíti, illetve annak részletekben történő teljesítése esetén a részletfizetési kötelezettségét elmulasztja, és a visszafizetendő összeget nem lehet tőle behajtani, a támogató kezdeményezése alapján az állami adóhatóság a kedvezményezett és a kedvezményezettben többségi befolyással rendelkező szervezet adószámát törli.
 
@@ -1531,6 +1537,16 @@ vizsgálatára terjed ki.
 
 69/A. § A kormányzati szektorba sorolt egyéb szervezetek belső kontrollrendszerére a költségvetési szervek belső kontrollrendszerére vonatkozó szabályokat alkalmazni kell. A Kormány rendeletében a kormányzati szektorba sorolt egyéb szervezetek sajátosságai figyelembevételével azokra nézve a költségvetési szervek belső kontrollrendszerére vonatkozó, e törvényben meghatározott szabályoktól eltérő szabályokat állapíthat meg.
 
+69/B. § A költségvetési szerv vezetője évente a Kormány rendeletében meghatározottak szerint nyilatkozatban értékeli a belső kontrollrendszer minőségét, valamint megállapítja az esetleges továbbfejlesztés irányait.
+
+69/C. § (1) A költségvetési szerv vezetője vagy az általa írásban kijelölt személy kétévente a belső kontrollrendszer témakörében továbbképzésen vesz részt az államháztartásért felelős miniszter rendeletében meghatározottak szerint. A költségvetési szerv vezetője a továbbképzésen való részvételre – a költségvetési szerv gazdasági vezetője vagy belső ellenőrzési vezetője kivételével – a költségvetési szerv valamely vezető állású munkatársát, a belső kontroll felelőst vagy az integritás tanácsadót jelölheti ki. A költségvetési szerv vezetője a részvételt az irányító szerv vezetője felé a tárgyév december 31-ig igazolja.
+
+(2) A költségvetési szerv gazdasági vezetője kétévente köteles a belső kontrollrendszer témakörében továbbképzésen részt venni az államháztartásért felelős miniszter rendeletében meghatározottak szerint. A részvételt a költségvetési szerv vezetője az irányító szerv vezetője felé december 31-ig igazolja.
+
+(3) A gazdasági vezető átmeneti vagy tartós akadályoztatása és a gazdasági vezetői álláshely megüresedése esetén a gazdasági vezetőt helyettesítő, továbbá a gazdasági vezető feladatainak ellátására kijelölt személy akkor köteles a (2) bekezdés szerinti továbbképzésen részt venni, ha a gazdasági vezető feladatait legalább egy évig folyamatosan ellátja.
+
+(4) A tárgyév június 30-a után megbízott, az (1)–(3) bekezdés alapján képzésre kötelezett személy a képzési kötelezettségét első alkalommal a kinevezését követő évben teljesíti.
+
 #### 47. Belső ellenőrzés
 
 70. § (1) A belső ellenőrzés kialakításáról, megfelelő működtetéséről és függetlenségének biztosításáról a költségvetési szerv vezetője köteles gondoskodni. A belső ellenőrzést végző személy vagy szervezet tevékenységét a költségvetési szerv vezetőjének közvetlenül alárendelve végzi, jelentéseit közvetlenül a költségvetési szerv vezetőjének küldi meg. Az irányító szerv belső ellenőrzést végezhet
@@ -1548,11 +1564,11 @@ vizsgálatára terjed ki.
 
 (4a) Az ellenőrzés során a büntetlen előéletet igazoltnak kell tekinteni akkor is, ha a kérelmező munkáltatója igazolja, hogy a kérelmező jogszabály alapján büntetlen előélethez vagy nemzetbiztonsági ellenőrzéshez kötött álláshelyen vagy munkakörben dolgozik.
 
-(4b)
+(4b) Az újbóli nyilvántartásba vételre a (4) és (4a) bekezdés rendelkezései irányadók.
 
 (4c)
 
-(5) Az államháztartásért felelős miniszter által a belső ellenőrzési tevékenység folytatására jogosult személyekről vezetett nyilvántartás tartalmazza az érintett
+(5) Az államháztartásért felelős miniszter által a belső ellenőrzési tevékenység folytatására jogosult személyekről hatósági nyilvántartást vezet. A nyilvántartás tartalmazza az érintett
 
 - a) természetes személyazonosító adatát,
 - b) nyilvántartási számát,
@@ -1562,13 +1578,15 @@ vizsgálatára terjed ki.
 - f) elektronikus elérhetőségét,
 - g) felsőfokú iskolai végzettségét igazoló oklevelének számát, a kiállító intézmény nevét és a kiállítás keltét vagy a szakirányú végzettség alóli felmentést igazoló dokumentum meglétére vonatkozó utalást,
 - h) egyéb képesítéseinek megnevezését, az ezen képesítést igazoló oklevél vagy bizonyítvány számát, a kiállító intézmény nevét, a kiállítás keltét,
-- i) a szakmai gyakorlat időtartamát vagy a gyakorlat alóli felmentést igazoló dokumentum meglétére vonatkozó utalást, és
-- j) a kötelező szakmai továbbképzésen történő részvétel idejét.
+- i) a szakmai gyakorlat időtartamát vagy a gyakorlat alóli felmentést igazoló dokumentum meglétére vonatkozó utalást,
+- j) a kötelező szakmai továbbképzésen történő részvétel idejét, és
 - k) a belső ellenőrzési tevékenység – meghatározott költségvetési szervre vagy köztulajdonban álló gazdasági társaságra – korlátozásának tényét.
 
 (5a) Az (5) bekezdés szerinti nyilvántartás az (5) bekezdés b) és k) pontjában meghatározott adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
 
 (6) Az (5) bekezdésben meghatározott adatok közül a belső ellenőr nyilvántartási száma, neve és választása alapján az (5) bekezdés c)–f) pontjában meghatározott adatainak egyike, valamint a belső ellenőrzési tevékenység (5) bekezdés k) pont szerinti korlátozásának ténye nyilvános, ezen adatokról bárki tájékoztatást kaphat. A nyilvántartásba vételt végző szervezet a nyilvántartásban szereplő belső ellenőr nyilvános adatait honlapján nyilvánosságra hozza, és biztosítja, hogy a nyilvános adatokról a nyilvántartásba vételt végző szervezettől bárki tájékoztatást kaphasson.
+
+(6a) A költségvetési szervnél belső ellenőrzést végző személy a belső kontrollrendszer témakörében továbbképzésen vesz részt az államháztartásért felelős miniszter rendeletében meghatározottak szerint.
 
 (7) A nyilvántartásba vételt végző szervezet a nyilvántartásba vétel szabályait meghatározó jogszabályban foglaltakat vagy a kötelező továbbképzési kötelezettségre vonatkozó feltételeket nem teljesítő személyt törli a nyilvántartásból, illetve a tevékenység gyakorlásától eltiltja. A nyilvántartásból törölt természetes személyek adatait a nyilvántartásba vételt végző szervezet a törlést követő tíz évig megőrzi.
 
@@ -1586,7 +1604,7 @@ vizsgálatára terjed ki.
 - c) a büntetett előélethez fűződő hátrányok alól nem mentesült vagy
 - d) a belső ellenőrzés körébe tartozó tevékenység vonatkozásában a foglalkozástól való eltiltás alól nem mentesült,
 
-nem végezhet a (7) bekezdés szerinti tevékenységet.
+nem végezhet belső ellenőrzési tevékenységet.
 
 (7c) A (7) bekezdés szerinti közigazgatási szankciót a Közigazgatási Szankciók Nyilvántartásába nem kell bejegyezni.
 
@@ -1658,7 +1676,7 @@ nem végezhet a (7) bekezdés szerinti tevékenységet.
 - a) a térségi fejlesztési tanácsok és azok költségvetési szervként működő munkaszervezetei,
 - b) a megyei önkormányzatok és a megyei önkormányzatok önkormányzati hivatalai,
 - c) a Nemzeti Média- és Hírközlési Hatóság, valamint a Nemzeti Média- és Hírközlési Hatóság Médiatanácsa,
-- d) a Médiaszolgáltatás-támogató és Vagyonkezelő Alap,
+- d) a Magyar Rádió és Televízió Zártkörűen Működő Nonprofit Részvénytársaság, a Magyar Távirati Iroda Zártkörűen Működő Nonprofit Részvénytársaság,
 - e) az MNV Zrt.,
 - f) a Diákhitel Központ Zártkörűen Működő Részvénytársaság,
 - g) az Országgyűlés által, a Kormány által és a megyei önkormányzat által alapított közalapítványok,
@@ -1670,14 +1688,17 @@ nem végezhet a (7) bekezdés szerinti tevékenységet.
 
 [az a)–l) pont a továbbiakban együtt: kincstári körön kívüli számlatulajdonosok].
 
-(2a) A kincstári körön kívüli számlatulajdonos kérelmére a (2) bekezdésben meghatározott kötelezettség teljesítése alól az államháztartásért felelős miniszter teljeskörűen vagy meghatározott feladatok ellátásához kapcsolódóan felmentést adhat. A felmentés nem terjedhet ki az 51. § (4) bekezdése szerinti előírások alapján kizárólag a kincstárnál vezethető fizetési számlára.
+(2a) A kincstári körön kívüli számlatulajdonos kérelmére a (2) és (3) bekezdésben meghatározottak teljesítése alól az államháztartásért felelős miniszter teljes körű vagy korlátozásokat előíró felmentést adhat. A felmentés nem terjedhet ki az 51. § (4) bekezdése szerinti előírások alapján kizárólag a kincstárnál vezethető fizetési számlára.
 
 (2b) Az államháztartásért felelős miniszter a (2a) bekezdés szerint biztosított felmentést háromévente felülvizsgálja és a (2a) bekezdés szerinti
 
 - a) teljeskörű felmentést meghatározott feladatok ellátásához kapcsolódó felmentésre módosítja, vagy visszavonja, vagy
 - b) a meghatározott feladatok ellátásához kapcsolódó felmentést teljeskörű felmentésre módosítja, vagy visszavonja.
 
-(3) A kincstári körön kívüli számlatulajdonosok – a Médiaszolgáltatás-támogató és Vagyonkezelő Alap, valamint a (2a) bekezdés szerinti felmentéssel rendelkező kincstári körön kívüli számlatulajdonos kivételével – hitelintézetnél forintban vezetett fizetési számlával – az általuk foglalkoztatott személyek lakásépítésének, lakásvásárlásának munkáltatói támogatására szolgáló számla kivételével –, valamint – a (2a) bekezdés szerinti felmentés ez irányú rendelkezésének hiányában – értékpapírszámlával nem rendelkezhetnek, értékpapírt nem vásárolhatnak.
+(3) A kincstári körön kívüli számlatulajdonos – a Magyar Rádió és Televízió Zártkörűen Működő Nonprofit Részvénytársaság, a Magyar Távirati Iroda Zártkörűen Működő Nonprofit Részvénytársaság, valamint a (2a) bekezdés szerinti felmentéssel rendelkező kincstári körön kívüli számlatulajdonos kivételével –
+
+- a) az általa foglalkoztatott személyek lakásépítésének, lakásvásárlásának munkáltatói támogatására szolgáló számla kivételével hitelintézetnél forintban vezetett fizetési számlával nem rendelkezhet és
+- b) a Vtv. szerinti tulajdonosi joggyakorláshoz kapcsolódó értékpapírok nyilvántartására szolgáló értékpapírszámla kivételével értékpapírszámlával nem rendelkezhet, értékpapírt nem vásárolhat.
 
 (3a)
 
@@ -1788,7 +1809,7 @@ előirányzat-felhasználási keretként nyitja meg.
 
 #### 57. Számlavezetés az államháztartás önkormányzati alrendszerében
 
-84. § (1) A települési önkormányzat, a nemzetiségi önkormányzat és a társulás – a 84. § (1a) bekezdésére figyelemmel – fizetési számláját választása alapján egy belföldi hitelintézet vagy a kincstár vezeti.
+84. § (1) A települési önkormányzat, a nemzetiségi önkormányzat és a társulás – az (1a) bekezdésre figyelemmel – fizetési számláját választása alapján egy belföldi hitelintézet vagy a kincstár vezeti. A települési önkormányzat és költségvetési szerve a választása szerinti fizetési számlavezető intézeten és a kincstáron kívül más hitelintézettel, befektetési vállalkozással, egyéb pénzügyi vagy befektetési szolgáltatóval, valamint biztosítóintézettel betétszerződést, lekötött betéti vagy más megtakarítási, befektetési célú jogviszonyt nem létesíthet.
 
 (1a) A fővárosi önkormányzat, a fővárosi kerületi önkormányzat és a megyei jogú városi önkormányzat (a továbbiakban együtt: beutalással érintett önkormányzat) és költségvetési szerve belföldi hitelintézetnél vezetett forint számláiról a kincstárnál vezetett fizetési számlájára (e § alkalmazásában a továbbiakban: kincstári számla) a számlát vezető hitelintézet forintban átutalja a beutalással érintett önkormányzat és költségvetési szerve tárgyévet megelőző második évi beszámolójában szereplő költségvetési kiadási összegének 5%-át meghaladó pénzeszközét.
 
@@ -1806,14 +1827,7 @@ előirányzat-felhasználási keretként nyitja meg.
 - b) felhatalmazza írásban a kincstárat, hogy az értékpapír nyilvántartási és az értékpapír számlája egyenlegéről folyamatosan tájékoztathatja a fizetési számláját vezető hitelintézetet,
 - c) felhatalmazza írásban a fizetési számláját vezető hitelintézetet, hogy a fizetési számlája egyenlegéről és a technikai fizetési számlája forgalmáról folyamatosan tájékoztathatja a kincstárat.
 
-(1g) Az e §-ban és az e § végrehajtására kiadott jogszabályokban foglaltak megsértése esetén a pénzügyi közvetítőrendszer felügyeletével kapcsolatos feladatkörében eljáró Magyar Nemzeti Bank a hitelintézettel szemben kétmillió forinttól egyszázmillió forintig terjedő bírságot szab ki azzal, hogy a bírság kiszabását megalapozó jogsértés megszüntetését a határozat közlését követően 1 hónappal ellenőrzi. Ha a jogsértő állapot nem szűnt meg, akkor a Magyar Nemzeti Bank
-
-- a) újabb bírság keretében ötmillió forint bírsággal sújtja a szolgáltatót és újabb 1 hónapos határidőt rendel el a határozatban foglaltak teljesítésére,
-- b) az első bírság kiszabását követő 4 hónap eredménytelen eltelte után újbóli bírság keretében tízmillió forint bírsággal sújtja a szolgáltatót,
-- c) az első bírság kiszabását követő 6 hónap eredménytelen eltelte után újbóli bírság keretében húszmillió forint bírsággal sújtja a szolgáltatót,
-- d) az első bírság kiszabását követő 8 hónap eredménytelen eltelte után újbóli bírság keretében negyvenmillió forint bírsággal sújtja a szolgáltatót,
-- e) az első bírság kiszabását követő 10 hónap eredménytelen eltelte után újbóli bírság keretében hetvenmillió forint bírsággal sújtja a szolgáltatót, és
-- f) az első bírság kiszabását követő 12 hónap eredménytelen eltelte után újbóli bírság keretében egyszázmillió forint bírsággal sújtja a szolgáltatót.
+(1g)
 
 (2)
 
@@ -2484,7 +2498,7 @@ kell kiszabni.
 - 10. a 32. § szerinti előirányzatoknál a jóváhagyott előirányzat túllépésének rendjét,
 - 11. a kötelezettségvállalás, pénzügyi ellenjegyzés, szakmai teljesítés igazolása, utalványozás, érvényesítés jogosultsági és összeférhetetlenségi szabályait, eljárásrendjét, a 36. § (3) bekezdése szerinti eseteket, a kötelezettségvállalás 36. § (6) bekezdése szerinti további feltételeit, a Kormány által egyedileg jóváhagyott többéves kiadási kötelezettséget jelentő fejlesztési programok kötelezettségvállalásának szabályait, a 36. § (1) bekezdése szerinti kivételeket, valamint a fedezet rendelkezésre állásának vizsgálatára és a kötelezettségek nyilvántartására vonatkozó előírásokat,
 - 12. a költségvetési felügyelő megbízásának feltételeit, módját, az ezzel kapcsolatos kizárási, összeférhetetlenségi okokat és körülményeket, feladatait, intézkedéseit, a 39. § (2) bekezdés szerinti nagy összegű kötelezettségvállalás fogalmát, a költségvetési felügyelő tevékenységével, helyettesítésével, beszámolásával kapcsolatos szabályokat,
-- 13. a költségvetési biztos megbízásának feltételeit, módját, az ezzel kapcsolatos kizárási, összeférhetetlenségi okokat és körülményeket, a költségvetési biztos feladatait, intézkedéseit, a költségvetési biztos tevékenységével, helyettesítésével, kapcsolatos szabályokat, valamint a 39/A. § (1a) bekezdés b) pontja szerinti kijelölés részletes szabályait,
+- 13. a költségvetési biztos megbízásának feltételeit, módját, az ezzel kapcsolatos kizárási, összeférhetetlenségi okokat és körülményeket, a költségvetési biztos feladatait, intézkedéseit, a költségvetési biztos tevékenységével, helyettesítésével, kapcsolatos szabályokat,
 - 14. a személyi juttatások felhasználásának korlátait, a kezelt állami vagyonnal való gazdálkodás államháztartási szempontú sajátos előírásait, valamint a költségvetési szervek vállalkozási tevékenysége végzésének és a vállalkozási maradvány megállapításának, felhasználásának részletszabályait,
 - 15. a költségvetési támogatások tekintetében
   - a) a támogatási igények benyújtásának, elbírálásának, folyósításának, a támogatási előleg összegének – ideértve a köztartozás-mentesség vizsgálatát is –, felhasználásának, a költségvetési támogatás felhasználására vonatkozó beszámolásnak, a felhasználás ellenőrzésének és a jogosulatlanul igénybe vett költségvetési támogatás visszakövetelésének, a támogatási szerződés módosításának,
@@ -2499,7 +2513,7 @@ részletes szabályait,
 - 15c. az európai uniós forrásból nyújtott támogatások tekintetében az uniós támogatásrészek fogadására és kifizetésére szolgáló fizetési számlák rendjére, az Európai Unióval és az Európai Gazdasági Térség Európai Unión kívüli tagállamával történő, a támogatások elszámolására és az elszámolható költségek igazolására vonatkozó szabályokat,
 - 15d. az állami támogatási programokra és az egyedi állami támogatásokra vonatkozó szabályozásoknak az Európai Unió versenyjogi szabályaival való összehangolása rendjét, beleértve az intézményi és az eljárási szabályokat,
 - 16. a 14. § (3) bekezdése szerinti fejezetben meghatározott támogatások igénylésére, az arról történő lemondásra, az évközi módosításra, az igénylés, igénybevétel évközi felülvizsgálatára, a felülvizsgálati eljárásra, a hatósági eljárásban meghozott határozatok, végzések kötelező tartalmi elemeire vonatkozó részletes szabályokat, a 60/A. § (2) bekezdése szerinti kamat alapját, mértékét, felszámításának szabályait, kezdő és záró napját, valamint a 83. § (5) és (6) bekezdésében a nettó finanszírozás keretében felfüggesztett támogatás visszatérítésének szabályait, továbbá a 83. § (6b) bekezdése szerinti jogcímeket,
-- 17. a kormányzati ellenőrzéssel, a belső kontrollrendszerrel, a belső ellenőrzéssel, a belső ellenőrzési tevékenységre vonatkozó jogosultsággal rendelkezőkről vezetett nyilvántartáshoz kapcsolódó bizonyítási eszközökkel, a belső kontrollrendszerrel és a belső ellenőrzéssel kapcsolatos kötelező továbbképzésekkel, a kormányzati szektorba sorolt egyéb szervezetek belső kontrollrendszerével, az önkormányzati biztos kijelöléséhez kapcsolódó, jogállásával, hatáskörével, a gazdálkodási önállóságában korlátozott költségvetési szerv működésével kapcsolatos részletes szabályokat, a belső ellenőrzési tevékenység folytatásával kapcsolatos bejelentések alapján vezetett nyilvántartás személyes adatot nem tartalmazó adattartalmát, a nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat,
+- 17. a kormányzati ellenőrzéssel, a kincstári ellenőrzéssel, a belső kontrollrendszerrel, a 69/B. § szerinti értékeléssel, illetve nyilatkozattal, a belső ellenőrzéssel, a belső ellenőrzési tevékenységre vonatkozó jogosultsággal rendelkezőkről vezetett nyilvántartáshoz kapcsolódó bizonyítási eszközökkel, a belső kontrollrendszerrel és a belső ellenőrzéssel kapcsolatos kötelező továbbképzésekkel, a kormányzati szektorba sorolt egyéb szervezetek belső kontrollrendszerével, az önkormányzati biztos kijelöléséhez kapcsolódó, jogállásával, hatáskörével, a gazdálkodási önállóságában korlátozott költségvetési szerv működésével kapcsolatos részletes szabályokat, a belső ellenőrzési tevékenység folytatásával kapcsolatos bejelentések alapján vezetett nyilvántartás személyes adatot nem tartalmazó adattartalmát, a nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat,
 - 18. a 81. § szerinti előirányzat-felhasználási keret tervezésének, megállapításának, megnyitásának, előrehozásának, köztartozás fennállása esetén zárolásának, az államháztartás központi alrendszerébe tartozó költségvetési szerv fizetési számlája – a költségvetési szervet terhelő közterhek megfizetése céljából történő – megterhelésének, továbbá a költségvetési szerv által beszedett központosított bevételek befizetésének, valamint a központosított beszedési számla feletti rendelkezés szabályait,
 - 19. a fejezeti kezelésű előirányzatok, az elkülönített állami pénzalapok és a társadalombiztosítás pénzügyi alapjai finanszírozási, elszámolási rendjét, az államháztartás önkormányzati alrendszere finanszírozási rendjének részletes szabályait,
 - 20. a 78. § (2) bekezdése szerinti likviditási tervek tartalmát, elkészítésének, aktualizálásának, valamint a 78. § (4) bekezdése szerinti finanszírozási igényeket és azok megelőlegezése feltételeinek, a megelőlegezett összeg visszapótlásának szabályait,
@@ -2708,6 +2722,10 @@ rendeletben szabályozza.
 
 (50) E törvénynek az államháztartási tárgyú törvényeknek a tagállamok költségvetési keretrendszerére vonatkozó követelményekről szóló 2011/85/EU irányelv módosításáról szóló, 2024. április 29-i (EU) 2024/1265 tanácsi irányelv átültetésével összefüggő módosításáról szóló 2025. évi XCI. törvénnyel megállapított 22. § (3) bekezdés c) pontját, valamint 22. § (4) bekezdés c) pontját első alkalommal a 2027. évi központi költségvetés tervezése során kell alkalmazni.
 
+(51) A Magyarország 2027. évi központi költségvetésének megalapozásáról szóló 2026. évi LXXXIX. törvénnyel (a továbbiakban: Módtv8.) megállapított 53/A. § (2c) bekezdését az e rendelkezés hatálybalépésekor folyamatban lévő ügyekben is alkalmazni kell.
+
+(52) A Módtv8.-cal megállapított 70. § (4b) és (6a) bekezdését a folyamatban lévő eljárásokban is alkalmazni kell.
+
 111/A. § A befektetési jegy megszerzésére visszatérítendő költségvetési támogatást nyújtó szerv olyan tartalommal módosíthatja a Magyarország 2021. évi központi költségvetésének megalapozásáról szóló 2020. évi LXXVI. törvény (a továbbiakban: Módtv1.) hatálybalépését megelőzően megkötött támogatási szerződést, amely lehetőséget ad számára, hogy a támogatási jogviszonyból eredő követelését a befektetési alap befektetési jegyeinek megszüntetéséből felszabaduló pénzeszköz értéke alapján határozza meg. Ha a pénzeszközök értéke kevesebb, mint a követelés eredeti összege, akkor ez a veszteség jellegű különbözet elengedett követelésnek minősül.
 
 111/B. § E törvénynek a Módtv1.-el megállapított 15. § (1) és (7) bekezdését valamint 16. § (1) bekezdését első alkalommal a Magyarország 2021. évi központi költségvetéséről szóló törvény szerkezete tekintetében kell alkalmazni.
@@ -2799,7 +2817,7 @@ lehet az államháztartás központi alrendszerébe tartozó költségvetési sz
 
 #### 74. Az Európai Unió jogának való megfelelés
 
-112. § (1) A 13. §, a 22–24. §, a 29. §, a 29/A. §, a 90. § (3) bekezdés f) pontja és a 103. § (4) bekezdése a tagállamok költségvetési keretrendszerére vonatkozó követelményekről szóló 2011. november 8-i 2011/85/EU tanácsi irányelvnek való megfelelést szolgálja.
+112. § (1) A 13. §, a 22–24. §, a 29/A. §, a 90. § (3) bekezdés f) pontja és a 103. § (4) bekezdése a tagállamok költségvetési keretrendszerére vonatkozó követelményekről szóló 2011. november 8-i 2011/85/EU tanácsi irányelvnek való megfelelést szolgálja.
 
 (2) Ez a törvény a kriptoeszközök piacairól, valamint az 1093/2010/EU és az 1095/2010/EU rendelet, továbbá a 2013/36/EU és az (EU) 2019/1937 irányelv módosításáról szóló 2023. május 31-i (EU) 2023/1114 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
 

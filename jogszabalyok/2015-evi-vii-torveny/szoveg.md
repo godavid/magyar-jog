@@ -41,7 +41,7 @@ a következő törvényt alkotja:
 
 #### 3. A Beruházást érintő különös polgári jogi és munkajogi rendelkezések
 
-3. § (1) A Beruházással összefüggő, az Egyezmény 8. cikke szerinti Megvalósítási Megállapodások (a továbbiakban: Megvalósítási Megállapodások) végrehajtására irányuló szerződést, alvállalkozási szerződést a Beruházás Fővállalkozója, valamint a Fővállalkozó alvállalkozója, vagy az Egyezmény 3. cikk 2. pontja szerinti megrendelője (a továbbiakban: Megrendelő) kizárólag olyan gazdasági szereplővel köthet, amely szerepel a védelmi és biztonsági célú beszerzésekről szóló 2016. évi XXX. törvény szerinti jegyzéken.
+3. § (1) A Beruházással összefüggő, az Egyezmény 8. cikke szerinti Megvalósítási Megállapodások (a továbbiakban: Megvalósítási Megállapodások) végrehajtására irányuló szállítási, kivitelezési, üzemeltetési szerződést, alvállalkozási szerződést a Beruházás Fővállalkozója, valamint a Fővállalkozó alvállalkozója, vagy az Egyezmény 3. cikk 2. pontja szerinti megrendelője (a továbbiakban: Megrendelő) kizárólag olyan gazdasági szereplővel köthet, amely szerepel a védelmi és biztonsági célú beszerzésekről szóló 2016. évi XXX. törvény szerinti jegyzéken.
 
 (2) A Megvalósítási Megállapodások alapján megvalósuló, a Fővállalkozó által lefolytatott beszerzések a közbeszerzésekről szóló 2015. évi CXLIII. törvény 9. § (1) bekezdés c) pontja szerinti beszerzésnek tekintendők azzal, hogy a Fővállalkozó e beszerzései során az Egyezmény 3. cikk 6. pontjában és a Megvalósítási Megállapodásokban meghatározott eljárási szabályok szerint jár el.
 

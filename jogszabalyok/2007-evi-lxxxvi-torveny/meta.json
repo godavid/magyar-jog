@@ -462,6 +462,14 @@
     {
       "datum": "2026-10-01",
       "verzio": 130
+    },
+    {
+      "datum": "2026-12-24",
+      "verzio": 131,
+      "modositok": [
+        "2025. évi XCVI. törvény",
+        "2026. évi LXXXIX. törvény"
+      ]
     }
   ]
 }

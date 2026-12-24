@@ -2689,11 +2689,12 @@ készít, és azt – a 14. § (1) bekezdésben foglalt eset kivételével – a
   - ae) a fertőző betegek szállítását,
 - b) a mentést, amennyiben az adott személy a 94. § (2) bekezdése szerint azonnali ellátásra szorul,
 - c) sürgős szükség esetén a külön jogszabályban meghatározott ellátásokat.
+- d) a születését követően egészségügyi intézményben rekedt gyermekek ellátását.
 
 (3) Ha törvény kivételt nem tesz, az e törvényben foglalt ellátások és feladatok közül a központi költségvetésben kell biztosítani
 
 - a) a (2) bekezdés a) pontjában meghatározott ellátások,
-- b) a (2) bekezdés b) és c) pontjában meghatározott ellátások máshonnan meg nem térülő,
+- b) a (2) bekezdés b–d) pontjában meghatározott ellátások máshonnan meg nem térülő,
 - c) a Magyarországon lakóhellyel rendelkező várandós és gyermekágyas anya részére a család- és nővédelmi gondozás keretében
   - ca) az egészségi állapotának védelmét és magzata egészséges fejlődésének ellenőrzését szolgáló szűrővizsgálatok,
   - cb) a magzat egészséges fejlődését biztosító életmódról való tájékoztatás,

@@ -1294,6 +1294,8 @@ kiállított számla érvénytelen.
 
 (3) A (2) bekezdés szerinti ellentételezést Szt. szerinti egyéb bevételnek kell tekinteni. Az ellentételezés nem minősül az általános forgalmi adóról szóló törvény szerinti szolgáltatásnyújtásnak, összege visszafizetési kötelezettség nélkül átadott pénzeszköznek tekintendő.
 
+(4) Az egyetemes szolgáltató (1) bekezdés szerinti feladat ellátásában való közreműködésének minősül a lakossági fogyasztó – ideértve az 50. § (4) bekezdése szerint lakossági fogyasztónak minősülő felhasználókat is – által fizetendő összegnek a rezsicsökkentések végrehajtásáról szóló 2013. évi LIV. törvény (a továbbiakban: Rezsitörvény) 9. §-a szerinti, a Rezsitörvény 2. § (1) bekezdésében foglalt összegre történő csökkentésének az egyetemes szolgáltató által kibocsátott számlán támogatás vagy kedvezmény jóváírásaként történő teljesítése. A számlán eszközölt jóváírás ellentételezésére a rezsivédelmi szolgáltatás ellentételezésére vonatkozó szabályok alkalmazandók.
+
 ### Végső menedékes kijelölési eljárása
 
 51. § (1) Abban az esetben, ha az egyetemes szolgáltatásra jogosultak részére villamos energiát értékesítő engedélyes gazdasági-pénzügyi ellehetetlenülése, fizetésképtelensége következik be, vagy az engedélyes által nyújtott villamosenergia-ellátás fenntartásához szükséges villamos energia beszerzése ellehetetlenül, illetve amennyiben a Hivatal az engedélyes engedélyét a 96. § (1) bekezdés c)–d) pontjai alapján visszavonta, és ezáltal az érintett egyetemes szolgáltatásra jogosult felhasználók villamos energiával történő ellátása veszélybe kerül, az érintett egyetemes szolgáltatásra jogosult felhasználók ellátásának biztosítására a Hivatal végső menedékest jelöl ki.
@@ -4710,7 +4712,7 @@ e törvény, valamint a villamosenergia-ipari építésügyi hatósági engedél
 
 (4)
 
-174/A. § E törvénynek a Mód.tv.-vel beiktatott 143/A. § (5) bekezdése szerinti rendeletet a Hivatal elnöke első alkalommal 2026. december 15-ig hirdeti ki.
+174/A. § E törvénynek a Mód.tv.-nyel beiktatott 143/A. § (5) bekezdése szerinti rendeletet a Hivatal elnöke első alkalommal 2027. december 15-ig adja ki.
 
 175. § (1) A Hivatal a 11/A. § (1) bekezdés szerinti felülvizsgálatot első alkalommal 2013. június 30-ig készíti el.
 
@@ -4904,7 +4906,7 @@ fizeti meg.
 
 177/H. § E törvénynek az Ukrajna területén fennálló fegyveres konfliktusra tekintettel kihirdetett veszélyhelyzeti rendeletek törvényi szintre emeléséről szóló 2025. évi L. törvénnyel megállapított 170. § (5) bekezdés 18. pontja szerinti rendelet hatálybalépéséig a kedvezményes lakossági sávhatár felett az egyes egyetemes szolgáltatási árszabások meghatározásáról szóló kormányrendelet alapján meghatározott, 2025. július 31-én alkalmazott lakossági piaci árat kell alkalmazni.
 
-177/I. § Az energetikai adatszolgáltató platform a 24. § (6) bekezdése szerinti tevékenységet 2027. január 1. napjától végzi. A hálózati engedélyesek a 24. § (7) bekezdése szerinti szolgáltatási szerződést legkésőbb 2026. december 31-ig kötik meg az energetikai adatszolgáltató platformot működtető engedélyessel.
+177/I. § Az energetikai adatszolgáltató platform a 24. § (6) bekezdése szerinti tevékenységet 2028. január 1. napjától végzi. A hálózati engedélyesek a 24. § (7) bekezdése szerinti szolgáltatási szerződést legkésőbb 2027. december 31-ig kötik meg az energetikai adatszolgáltató platformot működtető engedélyessel.
 
 177/J. § E törvénynek a Mód.tv.-vel módosított 60. § (5) bekezdését a Mód.tv. hatálybalépésekor fennálló jogviszonyok esetében is alkalmazni kell.
 

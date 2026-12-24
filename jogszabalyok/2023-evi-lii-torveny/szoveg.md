@@ -1917,6 +1917,8 @@ a havi illetményének pótlék és egyes köznevelési feladatokért járó meg
 
 (2) A nevelő-oktató munkát közvetlenül segítő munkakört betöltőre alkalmazni kell a 98. § (5) bekezdés a) pontját.
 
+(3) A Kormány rendeletében az (1) bekezdésben meghatározott személyek részére az (1) bekezdésben foglaltaktól kedvezőbb kötelező minimális illetményt is megállapíthat.
+
 #### 100. § [Havi illetmény a kinevezéstől eltérő foglalkoztatás esetén]
 
 (1) A köznevelési foglalkoztatotti jogviszonyban álló a kinevezéstől eltérő munkakörben, munkahelyen vagy más munkáltatónál foglalkoztatás esetén az ellátott munkakörre előírt, de legalább a havi illetményre jogosult.
@@ -2500,6 +2502,13 @@ kapcsolatos igény az elévülési időn belül érvényesíthető.
 
 (4) A nevelő-oktató munkát segítő munkakörben foglalkoztatott köznevelési dolgozó havi munkabére nem lehet kevesebb, mint a kötelező legkisebb munkabér vagy garantált bérminimum százhét százaléka. A 98. § (6)–(7) bekezdését alkalmazni kell.
 
+(4a) A Kormány rendeletében
+
+- a) a (4) bekezdésben meghatározott személyek részére a (4) bekezdésben foglaltaktól,
+- b) a gazdasági, ügyviteli, műszaki, kisegítő munkakört ellátó köznevelési dolgozók részére a minimálbérnél, garantált minimálbérnél
+
+kedvezőbb kötelező minimális munkabért is megállapíthat.
+
 (5) Költségvetési intézmény által foglalkoztatott köznevelési dolgozó munkaviszonyára alkalmazni kell a Mt. köztulajdonban álló munkáltatóval fennálló munkaviszonyra vonatkozó szabályait.
 
 (6) A köznevelésben foglalkoztatott köznevelési dolgozóra nem alkalmazható az Mt. 36–40. § és 71–76. §-a.
@@ -2858,9 +2867,9 @@ köznevelési foglalkoztatotti jogviszonyban álló vagy óraadó biztosíthatja
 - 20. a kedvezményezett és felzárkózó települések körét,
 - 21. vendégtanár óraadókénti megbízási díjának legkisebb összegét,
 - 22. a fegyelmi eljárásra vonatkozó részletes eljárási szabályokat,
-- 23. a nevelési-oktatási intézményekben alkalmazott vezetők körét, a nevelőoktató munkát közvetlenül segítő alkalmazottak körét, az egyéb nevelési-oktatási intézményekben alkalmazott vezetők, a foglalkoztatott pedagógusok, valamint a nevelő-oktató munkát közvetlenül segítő alkalmazottak körét és az átcsoportosítás esetén az átlagbéralapú támogatásra jogosító összlétszámot,
+- 23. a nevelési-oktatási intézményekben alkalmazott vezetők körét, a nevelőoktató munkát közvetlenül segítő alkalmazottak körét, az egyéb nevelési-oktatási intézményekben alkalmazott vezetők, a foglalkoztatott pedagógusok, valamint a nevelő-oktató munkát közvetlenül segítő alkalmazottak körét és az átcsoportosítás esetén az átlagbéralapú támogatásra jogosító összlétszámot, a 99. § (3) bekezdése szerinti kedvezőbb kötelező minimális illetményt, a 132. § (4a) bekezdése szerinti kedvezőbb kötelező minimális munkabért,
 - 24. a gyakornoknak járó havi illetmény összegét,
-- 25. a nevelési-oktatási intézményekben alkalmazottak finanszírozott létszámát.
+- 25. a nevelési-oktatási intézményekben, valamint a pedagógiai szakszolgálati intézményekben alkalmazottak finanszírozott létszámát.
 
 (2) Felhatalmazást kap a köznevelésért felelős miniszter, hogy a pedagógus munkavégzése színvonalára, nyújtott munkateljesítményére vonatkozó, kompetencia és teljesítményalapú értékelési rendszer részletes szabályait rendeletben határozza meg.
 

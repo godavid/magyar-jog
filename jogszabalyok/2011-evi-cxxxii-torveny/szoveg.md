@@ -507,7 +507,7 @@ kezeli.
 
 35. § (1) Az Egyetem központi költségvetési szerv.
 
-(2) Az Egyetem költségvetését a közigazgatás-fejlesztésért felelős miniszter által vezetett minisztérium költségvetési fejezetében önálló címen kell biztosítani. Az igazságügyért felelős miniszter, a rendészetért felelős miniszter, a felnőttképzésért felelős miniszter, a honvédelemért felelős miniszter, a felsőoktatásért felelős miniszter, valamint a külpolitikáért felelős miniszter az Egyetemmel kötött megállapodás alapján kiegészítő jelleggel költségvetési támogatást biztosíthat az általa vezetett minisztérium költségvetési fejezetében.
+(2) Az Egyetem költségvetését a felsőoktatásért felelős miniszter által vezetett minisztérium költségvetési fejezetében kell biztosítani. Az igazságügyért felelős miniszter, a rendészetért felelős miniszter, a felnőttképzésért felelős miniszter, a honvédelemért felelős miniszter, a közigazgatás-fejlesztésért felelős miniszter, valamint a külpolitikáért felelős miniszter az Egyetemmel kötött megállapodás alapján kiegészítő jelleggel költségvetési támogatást biztosíthat az általa vezetett minisztérium költségvetési fejezetében.
 
 36. § (1) A rendészeti ösztöndíjas hallgató, valamint a 21/A. § (1) bekezdés b) pontja szerinti hallgató pénzbeli juttatásának fedezetét – a (4) bekezdés a) pontjában meghatározott eltéréssel – a beiskolázó szerv éves költségvetésében kell biztosítani.
 

@@ -131,11 +131,11 @@ a szerződésből eredő tőke-, kamat-, illetve díjfizetési kötelezettsége 
 
 13. § Ezen alcím rendelkezéseit a ragadós száj- és körömfájás sújtotta gazdálkodók pénzügyi helyzetének stabilizálását szolgáló átmeneti rendelkezésekről szóló 68/2025. (IV. 4.) Korm. rendelet kihirdetése napján fennállt szerződések alapján ezen időpontban már folyósított kölcsönökre és pénzügyi lízingre kell alkalmazni.
 
-#### 5. A Bérgarancia Alapból történő támogatás-lehívással kapcsolatos átmeneti szabályok
+#### 5.
 
-14. § A Bérgarancia Alapról szóló 1994. évi LXVI. törvény (a továbbiakban: Btv.) szerinti bérgarancia-eljárást alkalmazni kell a 2025. április 4. napján vagy azt megelőzően a ragadós száj- és körömfájás elleni védekezésről szóló miniszteri rendelet alapján elrendelt – a gazdaságban lévő valamennyi fogékony állat helyszínen történő leölésére irányuló – intézkedéssel érintett, a ragadós száj- és körömfájás elleni védekezésről szóló miniszteri rendelet szerinti gazdaságban foglalkoztatott munkavállalóval szemben fennálló kiegyenlítetlen bértartozásra.
+#### 14. §
 
-15. § A Btv. 7. § (1) bekezdését a 14. § szerint igényelt támogatás vonatkozásában azzal az eltéréssel kell alkalmazni, hogy a támogatási igény meghatározása során jogosultanként legfeljebb a tárgyévet megelőző második év – Központi Statisztikai Hivatal által közzétett – nemzetgazdasági havi bruttó átlagkeresetének harmincszorosa vehető figyelembe.
+#### 15. §
 
 #### 6. Egyes mezőgazdasági termékek Magyarországra történő behozatalával kapcsolatos átmeneti intézkedések
 
@@ -237,39 +237,39 @@ késedelmi kamattal növelt összege.
 
 21. § (1) Ha a bíróság ideiglenes vagyonfelügyelőt rendelt ki, a felszámolási kérelem elbírálása során az ideiglenes vagyonfelügyelő kezdeményezi a Bérgarancia Alap terhére az adós munkavállalói bértartozásának [Btv. 1. § (2) bekezdés d) pont da) alpontja] kiegyenlítését, amennyiben az adós vagyonában ennek fedezete nem áll rendelkezésre, és az adós az ideiglenes vagyonfelügyelő felhívására a bérek folyósításának napját megelőző 3 nappal sem jelezte, hogy a fedezetet biztosítani tudja.
 
-(2) A Btv. 7. § (1) bekezdését az (1) bekezdés szerint igényelt támogatás vonatkozásában azzal az eltéréssel kell alkalmazni, hogy a támogatási igény meghatározása során egy felszámolási eljáráson belül jogosultanként legfeljebb a tárgyévet megelőző második év – Központi Statisztikai Hivatal által közzétett – nemzetgazdasági havi bruttó átlagkeresetének huszonhatszorosa vehető figyelembe.
+(2)
 
-(3) A Btv. 7. § (3) bekezdése az (1) bekezdés szerint igényelt támogatás vonatkozásában nem alkalmazandó.
+(3)
 
-(4) Felszámolás elrendelése esetén a felszámolási eljárás kezdő időpontja előtt az (1) bekezdés szerint lehívott bérgarancia támogatás (a továbbiakban: bérgarancia-előleg) összegét a Bérgarancia Alap terhére lehívható támogatás összegébe be kell számítani. Ha a felszámolás elrendelésére nem kerül sor, az adós az ezt megállapító végzés jogerőre emelkedésétől számított 30 napon belül köteles a Bérgarancia Alap terhére lehívott támogatás összegét visszafizetni a Bérgarancia Alap részére.
+(4)
 
-(5) Ha az ideiglenes vagyonfelügyelő igényli meg a Bérgarancia Alap terhére a bérgarancia-előleget a kiegyenlítetlen munkabérekre, akkor a Btv. 3. §-át és 6. § (2) bekezdését azzal az eltéréssel kell alkalmazni, hogy az ideiglenes vagyonfelügyelő a támogatás iránti kérelmeket összevont – egyösszegű – kérelemként, elektronikus úton az e célra rendszeresített informatikai rendszer mellőzésével is benyújthatja az állami foglalkoztatási szervhez. Az összevont támogatás iránti kérelemben a kérelemmel érintett munkavállalók adatait nem kell feltüntetni.
+(5)
 
-(6) A Btv. 5. §-át az összevont támogatás iránti kérelem intézése során azzal az eltéréssel kell alkalmazni, hogy az összevont támogatás iránti kérelemben megjelölt egyösszegű munkabértartozást az állami foglalkoztatási szerv a kérelem beérkezésétől számított 5 munkanapon belül a kérelemben megjelölt és e célra elkülönített bankszámlára átutalja.
+(6)
 
-(7) A (6) bekezdés szerint átutalt összevont támogatás alapján a munkavállalókat megillető munkabérek – munkavállalókat terhelő közterhekkel csökkentett – összegének a munkavállalók részére történő megfizetését az összevont támogatásnak az elkülönített bankszámlán történő jóváírását követő 5 munkanapon belül kell teljesíteni.
+(7)
 
-(8) A munkavállalók részére teljesített kifizetésekkel egyidejűleg intézkedni kell a munkavállalókat terhelő közterheknek az állami adó- és vámhatóság részére történő megfizetéséről az adós gazdálkodó szervezet nevében és a gazdálkodó szervezet adószámának feltüntetésével, valamint a munkabért – határozat vagy jogszabály alapján – terhelő levonásoknak a levonások jogosultjai részére történő kifizetéséről.
+(8)
 
-(9) A (7) és (8) bekezdésben foglalt kifizetések teljesítését követő 45 napon belül az állami foglalkoztatási szerv felé elektronikus úton munkavállalónkénti részletezettséggel elszámolást kell benyújtani, ezzel egyidejűleg az összevont támogatási kérelem alapján igényelt összeg fel nem használt részét az állami foglalkoztatási szerv részére vissza kell fizetni.
+(9)
 
-(10) A (6) bekezdés szerinti elkülönített bankszámla kizárólag a (7) bekezdés szerinti munkabérek és a (8) bekezdés szerinti munkavállalókat terhelő közterhek és munkabért terhelő levonások megtérítésére szolgálhat a munkavállalók javára, az más jogcímen nem terhelhető meg és nem zárolható.
+(10)
 
-(11) A csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény (a továbbiakban: Cstv.) 24/A. § (5) bekezdését azzal az eltéréssel kell alkalmazni, hogy az adós és az ideiglenes vagyonfelügyelő bejelentik a (6) bekezdés szerinti számlát vezető pénzforgalmi szolgáltatónak, hogy a számláról teljesítendő valamennyi fizetési megbízáshoz a vagyonfelügyelő ellenjegyzése szükséges.
+(11)
 
-(12) A Cstv. 24/A. § (8) bekezdését azzal az eltéréssel kell alkalmazni, hogy az adós együttműködési kötelezettségét súlyosan megsérti, ha az ideiglenes vagyonfelügyelő (1) bekezdés szerinti felhívására a bérfedezetet határidőre nem biztosítja, vagy a (6) bekezdés szerinti bankszámla megnyitásában és a munkabérek arról történő folyósításában nem működik együtt az ideiglenes vagyonfelügyelővel.
+(12) A Cstv. 24/A. § (8) bekezdését azzal az eltéréssel kell alkalmazni, hogy az adós együttműködési kötelezettségét súlyosan megsérti, ha az ideiglenes vagyonfelügyelő (1) bekezdés szerinti felhívására a bérfedezetet határidőre nem biztosítja.
 
-22. § (1) Ha a bíróság elrendeli annak az adósnak a felszámolását, amelyhez a 20. § alapján ideiglenes vagyonfelügyelőt rendelt ki, a felszámoló is jogosult a 21. § szerinti bérgarancia támogatás igénylésére a 21. § (2), (3) és (5)–(10) bekezdésének megfelelő alkalmazásával, amennyiben azt az ideiglenes vagyonfelügyelő korábban nem igényelte.
+22. § (1)
 
 (2) Ha az adós által foglalkoztatott munkavállalók éves átlagos statisztikai állományi létszáma eléri vagy meghaladja az 500 főt, és az adós a csődeljárása során a munkavállalók munkabére és munkabérjellegű követelései mint moratórium alá nem eső fizetési kötelezettségek kiegyenlítésére vonatkozó kötelezettségének határidőben részben vagy egészben nem tesz eleget, a vagyonfelügyelő ennek észlelése esetén haladéktalanul, de legkésőbb 3 napon belül bejelenti a munkabérfizetési kötelezettség elmaradását a bíróság felé.
 
-(3) A bíróság a vagyonfelügyelő (1) bekezdés szerinti bejelentése alapján haladéktalanul végzést hoz a csődeljárás megszüntetéséről és a vagyonfelügyelő ideiglenes vagyonfelügyelőként történő kijelöléséről. Ebben az esetben a Cstv. 21/B. §-ától eltérően külön végzésben rendelkezik a csődeljárás megszüntetéséről és az adós felszámolásának elrendeléséről, illetve a vagyonfelügyelő ideiglenes vagyonfelügyelőként való kijelöléséről.
+(3)
 
 (4) A bíróság ideiglenes vagyonfelügyelő kirendeléséről hozott végzése elleni fellebbezésnek nincs halasztó hatálya.
 
-(5) Az ideiglenes vagyonfelügyelőként eljáró vagyonfelügyelő a kirendeléstől számított 3 napon belül intézkedik a Bérgarancia Alap terhére a bérgarancia-előleg lehívása iránt a kiegyenlítetlen munkabérek kiegyenlítésére.
+(5)
 
-(6) A jelen alcímet a jelen alcím hatálybalépésekor folyamatban lévő bérgarancia eljárásokban, valamint csőd- és felszámolási eljárásokban is alkalmazni kell.
+(6)
 
 #### 8. A nemzetközi energiabiztonsági válsághelyzetre tekintettel a magyarországi üzemanyagellátással kapcsolatos átmeneti szabályok
 
