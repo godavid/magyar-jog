@@ -32,15 +32,9 @@ az államhoz kapcsolódó vagyon és az állami hátterű finanszírozás védel
 
 #### 6. §
 
-7. § Az Szhitv. I. Fejezete a következő 11/H. §-sal egészül ki:
+#### 7. §
 
-„11/H. § A 11/F–11/G. §-tól és 15/E. § (7) bekezdésétől eltérően az Integrációs Szervezet tagjainak tagsága megszűnik az Integrációs Szervezetben.”
-
-8. § Az Szhitv. 20/I. § (1) és (2) bekezdése helyébe a következő rendelkezés lép:
-
-„(1) Az Integrációs Szervezet valamennyi integrált hitelintézeti tagja tagsági jogviszonyának a 11/H. § szerinti megszűnésével az Integrációs Szervezet jogutód nélkül megszűnik, a célja megvalósul. Az 1/A. §-ban meghatározott célok megvalósulására tekintettel ezzel egyidejűleg az integrációs üzleti irányító szervezet e törvényben meghatározott feladatai, továbbá az ebből eredő jogosultságai és kötelezettségei megszűnnek, valamint az Integrációs Szervezet tagjai közötti, e törvény szerinti egyetemlegesség megszűnik.
-
-(2) Az Integrációs Szervezet megszűnése esetén az Integrációs Szervezet vagyona – esetleges harmadik feleket megillető igények kielégítésének kötelezettségével – a magyar államra száll.”
+#### 8. §
 
 #### 9. §
 
