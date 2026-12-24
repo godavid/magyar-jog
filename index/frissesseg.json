@@ -1,7 +1,7 @@
 {
-  "nap": "2026-12-23",
+  "nap": "2026-12-24",
   "sitemapRendben": true,
-  "esedekes": 2592,
+  "esedekes": 2590,
   "sikertelen": [],
   "potlando": [],
   "anomaliak": [],
@@ -2474,11 +2474,6 @@
       }
     ],
     "2026-87-00-00": [
-      {
-        "datum": "2026-12-24",
-        "verzio": 3,
-        "elsoEszleles": "2026-12-23"
-      },
       {
         "datum": "2027-01-01",
         "verzio": 4,
