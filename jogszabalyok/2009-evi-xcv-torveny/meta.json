@@ -78,6 +78,14 @@
     {
       "datum": "2026-01-01",
       "verzio": 18
+    },
+    {
+      "datum": "2026-12-26",
+      "verzio": 19,
+      "modositok": [
+        "2024. évi L. törvény",
+        "2026. évi XCVIII. törvény"
+      ]
     }
   ]
 }

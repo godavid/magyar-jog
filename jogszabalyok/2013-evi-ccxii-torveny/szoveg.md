@@ -338,7 +338,7 @@ használhatja fel.
 - a) a jegyző által a mezőgazdasági igazgatási szerv részére megküldött, a Földforgalmi törvény 21. § (2) bekezdésében előírtak szerint a jegyző által anonimizált és a kormányzati portálon közzétételre került adás-vételi szerződés másolatát,
 - b) az elfogadó jognyilatkozat olyan másolatát, amelyen a mezőgazdasági igazgatási szerv felismerhetetlenné teszi a jognyilatkozatot tevő nevén, lakcímén vagy értesítési címén kívül valamennyi természetes személyazonosító adatot.
 
-36. § (1) Ha a helyi földbizottság a mezőgazdasági igazgatási szerv megkeresésének beérkezésétől számított 45 napon belül nem adja meg az állásfoglalását, úgy a mezőgazdasági igazgatási szerv a helyi földbizottság állásfoglalása nélkül dönt az adásvételi szerződés jóváhagyásáról.
+36. § (1) Ha a helyi földbizottság a mezőgazdasági igazgatási szerv megkeresésének beérkezésétől számított 30 napon belül nem adja meg az állásfoglalását, úgy a mezőgazdasági igazgatási szerv a helyi földbizottság állásfoglalása nélkül dönt az adásvételi szerződés jóváhagyásáról.
 
 (2) A megismételt eljárásokban a mezőgazdasági igazgatási szerv köteles megkeresni a helyi földbizottságot új állásfoglalása kiadása céljából, kivéve, ha a megismételt eljárásra a Földforgalmi törvény 23. § (2), (3) és (4) bekezdésében, valamint 27. § (2) bekezdésében foglaltak megsértése miatt kerül sor.
 
@@ -470,6 +470,14 @@ kell érteni.
 
 (2) A haszonbért időszakonként utólag, de legkésőbb a naptári év végéig kell teljesíteni. Ha a hatósági jóváhagyáshoz nem kötött haszonbérleti szerződés a naptári év végét megelőzően 6 hónapon belül jött létre vagy a hatósági jóváhagyáshoz kötött haszonbérleti szerződést a mezőgazdasági igazgatási szerv a naptári év végét megelőző 90 napon belül hagyta jóvá, az első esedékes haszonbért a szerződés létrejöttét követő évre vonatkozó haszonbérrel együtt kell teljesíteni, kivéve, ha a felek más határidőben állapodnak meg.
 
+(2a) A mezőgazdasági termelést érintő időjárási és más természeti kockázatok kezeléséről szóló törvény szerinti aszálykár miatt elszenvedett hozamcsökkenés esetén a haszonbérlő a (2) bekezdés szerinti határidő lejártáig legalább a szerződés szerinti haszonbér 50%-át köteles teljesíteni.
+
+(2b) Ha a (2) bekezdés szerinti határidő lejártakor a 63. § szerinti haszonbérfizetési kedvezmény mértéke megállapítható, és az meghaladja a szerződés szerinti haszonbér 50%-át, a (2) bekezdés szerinti határidő lejártával a teljes kedvezményes haszonbérleti díj esedékessé válik.
+
+(2c) A (2) bekezdés szerinti határidő lejártáig a (2a) bekezdés szerint megfizetett haszonbérrészlet és a 63. § szerinti haszonbérfizetési kedvezmény alapján fizetendő haszonbér közötti különbözettel a szerződő felek megállapodásuk szerint, de legkésőbb a tárgyév december 31-ét követő 24 hónapon belül kötelesek elszámolni.
+
+(2d) A (2c) bekezdés szerinti halasztásra a haszonbérlő akkor jogosult, ha rendelkezik az agrárkár-megállapító szerv 63. § (1) bekezdésében foglaltak szerinti döntésével és ezt a haszonbérbeadó felé igazolja.
+
 (3) A haszonbért – ide nem értve a (4) bekezdésben meghatározott eseteket – banki átutalással vagy belföldi postautalvány útján kell megfizetni. A felek ettől eltérő megállapodása semmis.
 
 (4) A haszonbér megfizetésére a (3) bekezdésben meghatározottaktól eltérő módon is sor kerülhet
@@ -582,7 +590,7 @@ fog előállítani.
 - a) az írásban közölt felhívás ellenére nem tesz eleget a hasznosítási kötelezettségének vagy olyan gazdálkodást folytat, amely veszélyezteti a föld termőképességét,
 - b) a haszonbérbeadó hozzájárulása nélkül vagy attól eltérően a föld használatát másnak átengedte, más célra hasznosította, a föld művelési ágát megváltoztatta vagy a földet a termőföld védelméről szóló törvényben meghatározottak szerint más célra hasznosította,
 - c) a természetvédelmi jogszabályok vagy a természetvédelmi hatóság jogszabály alapján hozott előírásaitól eltérő, illetőleg a természeti terület állagát vagy állapotát kedvezőtlenül befolyásoló tevékenységet folytat, továbbá, ha a természeti értékek fennmaradását bármely módon veszélyezteti, vagy
-- d) a haszonbért vagy a földdel kapcsolatos terheket a lejárat után, írásban közölt felszólítás ellenére, a felszólítás közlésétől számított 15 napon belül sem fizeti meg.
+- d) a haszonbért vagy a földdel kapcsolatos terheket az esedékesség után, írásban közölt felszólítás ellenére, a felszólítás közlésétől számított 15 napon belül sem fizeti meg.
 
 (2) A Földforgalmi törvényben meghatározott mezőgazdasági termelőszervezet mint haszonbérlő és az annak legalább 3 éve foglalkoztatott alkalmazottja mint haszonbérbeadó között fennálló haszonbérleti szerződést a haszonbérbeadó azonnali hatállyal jogosult akkor is felmondani, ha a mezőgazdasági termelőszervezet a haszonbérbeadó munkaviszonyát rendes felmondással szünteti meg.
 
@@ -1226,7 +1234,7 @@ súlyos eljárási jogszabálysértésnek minősül, ezért az eljárásban hozo
 (7) A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személyek esetében a földhasználati nyilvántartás
 
 - a) a természetes személyazonosító adatok vagy
-- b) 2026. december 31-ig a születési név és a személyi azonosító
+- b) a születési név és a személyi azonosító
 
 alapján azonosítja a jogosultat.
 
@@ -1392,13 +1400,13 @@ elektronikus dokumentumként elektronikusan feldolgozható formában adatot szol
 (4c) A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személyek esetében a nyilvántartás
 
 - a) a természetes személyazonosító adatok vagy
-- b) 2026. december 31-ig a születési név és a személyi azonosító
+- b) a születési név és a személyi azonosító
 
 alapján azonosítja a jogosultat.
 
 (4d) A cégjegyzékbe bejegyzett jogi személy esetében a nyilvántartás a megnevezés és a cégjegyzékszám vagy az adószám alapján azonosítja a jogosultat.
 
-(4e) A mezőgazdasági igazgatási szerv a személyiadat- és lakcímnyilvántartás szerveitől természetes személyazonosító adatok vagy 2026. december 31-ig személyi azonosító alapján igényelhet adatot.
+(4e) A mezőgazdasági igazgatási szerv a személyiadat- és lakcímnyilvántartás szerveitől természetes személyazonosító adatok vagy személyi azonosító alapján igényelhet adatot.
 
 (5) A mezőgazdasági igazgatási szerv a nyilvántartás számítógépes adatbázisából papíralapú vagy elektronikus másolattal díj- és illetékmentesen szolgáltat adatot.
 
@@ -1766,7 +1774,9 @@ nyújthatja be.
 - a) 2022. január 1-jétől számított három, ültetvény esetében hét éven belül kell megkezdeni, ha a föld birtokbavételére 2022. január 1-jét megelőzően került sor,
 - b) a föld birtokbavételétől számított három, ültetvény esetében hét éven belül kell megkezdeni, ha a föld birtokbavételére 2021. december 31-ét követően került sor.
 
-110/H. § Az egyes agrártárgyú törvények módosításáról szóló 2024. évi XIX. törvénnyel megállapított 51/B. § (3) bekezdését a 2024. július 1-jén fennálló haszonbérleti szerződésekre is alkalmazni kell.
+110/H. § (1) Az egyes agrártárgyú törvények módosításáról szóló 2024. évi XIX. törvénnyel megállapított 51/B. § (3) bekezdését a 2024. július 1-jén fennálló haszonbérleti szerződésekre is alkalmazni kell.
+
+(2) Az egyes törvények földügyi tárgyú módosításáról szóló 2026. évi CII. törvénnyel (a továbbiakban: Módtv.4.) megállapított 50. § (2a)–(2d) bekezdését a Módtv.4. hatálybalépésekor fennálló haszonbérleti szerződésekre is alkalmazni kell.
 
 ### XIX. Fejezet — A FÖLDHASZNÁLATI SZERZŐDÉSEKRE VONATKOZÓ ÁTMENETI RENDELKEZÉSEK
 

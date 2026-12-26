@@ -919,7 +919,7 @@ szóló véglegessé vált határozatban szereplő földrészleteken.
 (2) Az (1) bekezdés szerinti nyilvántartás tartalmazza
 
 - a) a járulékmentességet élvező, valamint a járulék és bírság megfizetésére kötelezett igénybevevő (ezen alcím alkalmazásában a továbbiakban együtt: igénybevevő)
-  - aa) természetes személy természetes személyazonosító adatait, lakcímét, és 2026. december 31-ig a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítóját,
+  - aa) természetes személy természetes személyazonosító adatait, lakcímét, és a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítóját,
   - ab) nem természetes személy megnevezését, adószámát, statisztikai azonosítóját, székhelyét, és a cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló törvény hatálya alá tartozó cég cégjegyzékszámát;
 - b) az érintett földrészlet(ek) megjelölését (település, fekvés, helyrajzi szám);
 - c) a más célú hasznosítással érintett területet földrészletenkénti, azon belül művelési ág és minőségi osztály szerinti bontásban;
@@ -950,7 +950,7 @@ termőföldekről minőségi osztály szerinti bontásban, a 4. melléklet szeri
 
 felhasználására.
 
-(5) Az ingatlanügyi hatóság a személyiadat- és lakcímnyilvántartás szerveitől természetes személyazonosító adatok, 2026. december 31-ig személyi azonosító és lakcím alapján a természetes személy igénybevevő azonosításához díjmentesen igényelheti a (2) bekezdés a) pont aa) alpontjában foglalt adatokat.
+(5) Az ingatlanügyi hatóság a személyiadat- és lakcímnyilvántartás szerveitől természetes személyazonosító adatok, személyi azonosító és lakcím alapján a természetes személy igénybevevő azonosításához díjmentesen igényelheti a (2) bekezdés a) pont aa) alpontjában foglalt adatokat.
 
 (5a) Az ingatlanügyi hatóság a cégnyilvántartásból a cég megnevezése, adószáma, statisztikai azonosítója és cégjegyzékszáma alapján a nem természetes személy igénybevevő azonosításához díjmentesen igényelheti a (2) bekezdés a) pont ab) alpontjában foglalt adatokat.
 
@@ -1592,7 +1592,7 @@ A 26/A. § (2a) bekezdése szerinti nyilvántartás a következő adatokat tarta
 - 15. az engedély véglegessé válásának időpontja;
 - 16. az engedély hatályon kívül helyezésének időpontja.
 - 17. az igénybevevő
-- 17.1. természetes személy természetes személyazonosító adatai, lakcíme és 2026. december 31-ig a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítója,
+- 17.1. természetes személy természetes személyazonosító adatai, lakcíme és a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítója,
 - 17.2. nem természetes személy megnevezése, adószáma, statisztikai azonosítója, székhelye, valamint a cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló törvény hatálya alá tartozó cég cégjegyzékszáma.
 - 18. az igénybevétel megkezdésének napja.
 
@@ -1617,7 +1617,7 @@ A 26/A. § (2a) bekezdése szerinti nyilvántartás a következő adatokat tarta
 - 15. az eredeti állapot helyreállításának elfogadásáról rendelkező határozat száma;
 - 16. az eredeti állapot helyreállításának elfogadásáról rendelkező határozat véglegessé válásának napja.
 - 17. az igénybevevő
-- 17.1. természetes személy természetes személyazonosító adatai, lakcíme és 2026. december 31-ig a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítója,
+- 17.1. természetes személy természetes személyazonosító adatai, lakcíme és a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy személyi azonosítója,
 - 17.2. nem természetes személy megnevezése, adószáma, statisztikai azonosítója, székhelye, valamint a cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló törvény hatálya alá tartozó cég cégjegyzékszáma.
 
 ### 6. melléklet a 2007. évi CXXIX. törvényhez

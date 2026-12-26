@@ -134,6 +134,13 @@
     {
       "datum": "2025-12-24",
       "verzio": 33
+    },
+    {
+      "datum": "2026-12-26",
+      "verzio": 35,
+      "modositok": [
+        "2026. évi CII. törvény"
+      ]
     }
   ]
 }

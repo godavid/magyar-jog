@@ -67,7 +67,7 @@ Az Országgyűlés felismerve, hogy az emberek biztonságos élelmiszerrel tört
 - m) a géntechnológiával módosított szervezetek előállítására és forgalomba hozatalára, valamint a géntechnológiával módosított összetevőt tartalmazó termékek ellenőrzésére;
 - n) az élelmiszerrel rendeltetésszerűen érintkezésbe kerülő anyag, tárgy, eszköz és gép előállítására és forgalomba hozatalára;
 - o) az élelmiszerláncban felhasználásra szánt takarító- és fertőtlenítőszerek előállítására, forgalmazására, felhasználására;
-- p) az élelmiszerláncra kiterjedő vizsgálatokat végző laboratóriumokra, az ezek rendeltetésszerű működéséhez szükséges anyagokra, termékekre, berendezésekre, ezen anyagokat, termékeket, berendezéseket forgalomba hozó természetes és jogi személyekre;
+- p) az élelmiszerláncra kiterjedő vizsgálatokat végző laboratóriumokra, az ezek rendeltetés- és jogszerű működéséhez szükséges szolgáltatásokra, anyagokra, termékekre, berendezésekre, ezen anyagokat, termékeket, berendezéseket forgalomba hozó természetes és jogi személyekre;
 - q) az e törvény hatálya alá tartozó termék előállítására, forgalmazására vonatkozó ellenőrzési és felügyeleti feladatok ellátására;
 - r) az e törvény hatálya alá tartozó termékkel, szolgáltatásokkal és tevékenységekkel kapcsolatos tanúsítványokra vonatkozó ellenőrzési, felügyeleti és minősítési feladatok ellátására;
 - s) az e törvény hatálya alá tartozó termékekkel kapcsolatos tájékoztatási szabályok feltüntetésére;
@@ -137,7 +137,9 @@ valamint intézkedni annak megsemmisítéséről.
 
 (3) Élelmiszernek ionizáló energiával történő kezelését az élelmiszerlánc-felügyeleti szerv engedélyével rendelkező élelmiszer-vállalkozás végezheti.
 
-8/C. § Az élelmiszerláncra kiterjedő vizsgálatokat végző laboratórium az e törvény végrehajtására kiadott rendeletben, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusában meghatározottak szerint nyilvántartásba vételt követően, vagy a működési engedély alapján végezheti a tevékenységét.
+8/C. § (1) Az élelmiszerláncra kiterjedő vizsgálatokat végző laboratórium az e törvény végrehajtására kiadott rendeletben, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusában meghatározottak szerint működési engedély alapján vagy nyilvántartásba vételt követően végezheti a tevékenységét.
+
+(2) Az (1) bekezdéstől eltérően nem szükséges működési engedély vagy nyilvántartásba vétel a Magyar Állatorvosi Kamaráról, valamint az állatorvosi szolgáltatói tevékenység végzéséről szóló törvény szerinti praxisengedéllyel rendelkező állategészségügyi szolgáltató által bejelentési kötelezettség alá nem tartozó betegség kimutatására irányuló, az állatok gyógykezeléséhez közvetlenül kapcsolódó kiegészítő laboratóriumi diagnosztikai tevékenység végzéséhez.
 
 9. § Élő állatot, növényt vagy ezek szaporítóanyagát, állati eredetű vagy növényi terméket harmadik országból az ország területére behozni, onnan kiszállítani – az e törvény végrehajtására kiadott jogszabályban, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusaiban meghatározott feltételekkel és kivételekkel – csak állat-egészségügyi, illetve növény-egészségügyi határállomáson keresztül lehet.
 
@@ -217,7 +219,7 @@ gazdasági előny vagy haszonszerzés céljából.
 
 (2) Az (1) bekezdés szerinti jogszerű és objektív oknak minősül különösen, ha az élelmiszer összetételében vagy jellemzőjében jelentkező eltérést az e törvény végrehajtására kiadott rendeletben meghatározottak szerint jogszabály által előírt követelményeknek való megfelelés, valamely alapanyag élelmiszer-jelölésen feltüntetett eredete, időszakos jellege vagy a hazai fogyasztók egészséges és tápláló élelmiszerekhez való fokozottabb hozzáférése érdekében tett receptúramódosítás indokolja.
 
-14/C. § Az egészségügyért felelős miniszter – az élelmiszerlánc-felügyeletért felelős miniszter (a továbbiakban: miniszter) és a kereskedelemért felelős miniszter egyetértésével – rendeletében határozhat meg az étrend-kiegészítők vagy azok egyes csoportjai tekintetében olyan feltételeket, amely feltételeknek nem megfelelő étrend-kiegészítők – az egészségügyért felelős miniszter rendeletében meghatározottak szerint – csak gyógyszertárban vagy az egészségügyért felelős miniszter rendeletében meghatározott feltételeknek megfelelő üzletekben forgalmazhatóak.
+#### 14/C. §
 
 15. § (1) Az élelmiszer fogyaszthatósági vagy minőségmegőrzési időtartamának megállapítása az előállító felelőssége.
 
@@ -380,7 +382,11 @@ terheli.
 
 (2) Az élelmiszer-, illetve takarmány-vállalkozás az élelmiszer, illetve a takarmány előállítását, valamint forgalomba hozatalát megelőzően az e törvény végrehajtására kiadott jogszabályban meghatározott részletes, írásos dokumentációt (így különösen gyártmánylapot, anyaghányad-nyilvántartást) köteles készíteni és vezetni.
 
-(3) Ha az élelmiszer- vagy takarmányvállalkozás információval rendelkezik arról vagy okkal feltételezi, hogy az általa behozott, előállított, feldolgozott, gyártott vagy forgalmazott termék nem felel meg az élelmiszer- vagy takarmánybiztonsági vagy -minőségi követelményeknek, és a termék már kikerült a közvetlen ellenőrzése alól, haladéktalanul kezdeményezi a termék forgalomból való kivonását, valamint az élelmiszer- vagy takarmányfelhasználóktól való visszahívását, és erről tájékoztatja az élelmiszerlánc-felügyeleti szervet.
+(3) Ha az élelmiszer- vagy takarmányvállalkozás információval rendelkezik arról vagy okkal feltételezi, hogy az általa behozott, előállított, feldolgozott, gyártott vagy forgalmazott termék nem felel meg az élelmiszer- vagy takarmánybiztonsági követelményeknek, és a termék már kikerült a közvetlen ellenőrzése alól, haladéktalanul kezdeményezi a termék forgalomból való kivonását, és az élelmiszer- vagy takarmányfelhasználóktól való visszahívását, valamint ezen intézkedésekről tájékoztatja az élelmiszerlánc-felügyeleti szervet.
+
+(3a) Ha az élelmiszer- vagy takarmányvállalkozás információval rendelkezik arról vagy okkal feltételezi, hogy az általa behozott, előállított, feldolgozott, gyártott vagy forgalmazott termék nem felel meg az élelmiszer- vagy takarmányminőségi követelményeknek, és a termék már kikerült a közvetlen ellenőrzése alól, haladéktalanul kezdeményezi a termék forgalomból való kivonását, valamint ezen intézkedésről tájékoztatja az élelmiszerlánc-felügyeleti szervet.
+
+(3b) Ha az élelmiszerlánc szereplője információval rendelkezik arról vagy okkal feltételezi, hogy az általa behozott, előállított, feldolgozott, gyártott vagy forgalmazott élelmiszerrel rendeltetésszerűen érintkezésbe kerülő anyag vagy tárgy nem felel meg az élelmiszer-biztonsági előírásoknak, és az élelmiszerrel rendeltetésszerűen érintkezésbe kerülő anyag vagy tárgy már kikerült a közvetlen ellenőrzése alól, haladéktalanul kezdeményezi az anyag vagy tárgy forgalomból való kivonását, és a felhasználóktól való visszahívását, valamint ezen intézkedésekről tájékoztatja az élelmiszerlánc-felügyeleti szervet.
 
 (4) Az élelmiszer- és a takarmányvállalkozás haladéktalanul tájékoztatja az élelmiszerlánc-felügyeleti szervet, ha információval rendelkezik arról vagy okkal feltételezi, hogy az általa forgalomba hozott termék ártalmas lehet az emberi vagy állati egészségre, és haladéktalanul bejelenti az élelmiszerlánc-felügyeleti szervnek a veszély megelőzésére tett intézkedéseket.
 
@@ -419,7 +425,7 @@ köteles e tevékenység folytatására irányuló szándékát az élelmiszerl�
 - a) létrehozza és működteti az élelmiszerlánc-felügyeleti szervet valamint biztosítja függetlenségét;
 - b) működteti az élelmiszerek és takarmányok vonatkozásában hatékony gyorsriasztási rendszert;
 - c) az e törvény szerinti hatósági intézkedések megalapozása céljából állami laboratóriumokat működtet;
-- d) a költségvetési törvényben külön alcímen az állami kártalanítás, az állami, valamint a közérdekű védekezés céljára, továbbá a járványügyi intézkedés során keletkezett állati vagy növényi eredetű melléktermékek szállításának és ártalmatlanításának, valamint a rendkívüli élelmiszerlánc-esemény elhárítása során a hatóságnál felmerülő költségek fedezetére, továbbá az egyéb jogszabályban állami feladatként meghatározott vizsgálatok fedezetére célelőirányzatot biztosít;
+- d) a költségvetési törvényben külön alcímen az állami kártalanítás, az állami, valamint a közérdekű védekezés céljára, továbbá a járványügyi intézkedés során keletkezett állati vagy növényi eredetű melléktermékek szállításának és ártalmatlanításának, valamint a rendkívüli élelmiszerlánc-esemény elhárítása során a hatóságnál és az aktív közreműködésre kötelezettnél felmerülő költségek fedezetére, továbbá az egyéb jogszabályban állami feladatként meghatározott vizsgálatok fedezetére célelőirányzatot biztosít;
 - e) az élelmiszerlánc-felügyeleti szerven keresztül működteti az (EU) 2017/625 európai parlamenti és tanácsi rendelet 6. cikke szerinti audit rendszert, továbbá a szakmai minősítési rendszert.
 
 (2) Az állam az (1) bekezdésben foglaltak figyelembevételével – az éves költségvetési törvényben meghatározott módon – a központi költségvetésben biztosítja az élelmiszerlánc-felügyeleti szerv nemzeti és nemzetközi követelményeknek megfelelő szintű működésének fedezetét.
@@ -454,17 +460,17 @@ köteles e tevékenység folytatására irányuló szándékát az élelmiszerl�
 
 27. § (1) E törvény szerinti élelmiszerlánc-felügyeleti állami feladatokat lát el
 
-- a) a miniszter,
-- b) a kereskedelemért felelős miniszter,
+- a) az élelmiszerlánc-felügyeletért felelős miniszter (a továbbiakban: miniszter),
+- b)
 - c) az élelmiszerlánc-felügyelettel kapcsolatos vizsgálatot végző állami laboratóriumok,
 - d) az élelmiszerlánc-felügyeleti szerv,
 - e) az országos főállatorvos.
 
-(2) Az élelmiszerlánc-felügyeleti szerv egyes állami feladatainak megbízási jogviszony keretében történő elvégzésére az (EU) 2017/625 európai parlamenti és tanácsi rendeletben, valamint az e törvény végrehajtására kiadott jogszabályban meghatározott esetekben és feltételekkel, feljogosíthat természetes személyt vagy szervezetet. A feladatok ellátását olyan természetes személy vagy a megbízott szervezet személyesen közreműködő tagja végezheti, aki megfelelő képesítéssel és szakértelemmel rendelkezik (a továbbiakban: átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő).
+(2) Az élelmiszerlánc-felügyeleti szerv egyes állami feladatainak megbízási jogviszony keretében történő elvégzésére az (EU) 2017/625 európai parlamenti és tanácsi rendeletben, valamint az e törvény végrehajtására kiadott jogszabályban meghatározott esetekben és feltételekkel, feljogosíthat természetes személyt vagy szervezetet. A feladatok ellátását olyan természetes személy vagy a megbízott szervezet személyesen közreműködő tagja végezheti, aki megfelelő képesítéssel és szakértelemmel rendelkezik (a továbbiakban: átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy).
 
-(3) Ha az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő az élelmiszerlánc-felügyeleti szerv nevében állami feladatokat lát el, akkor az általános közigazgatási rendtartásról szóló törvény szabályainak alkalmazásával jár el.
+(3) Ha az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy az élelmiszerlánc-felügyeleti szerv nevében állami feladatokat lát el, akkor az általános közigazgatási rendtartásról szóló törvény szabályainak alkalmazásával jár el.
 
-(4) Az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő a feladatkörébe tartozó eljárásokért köteles az e törvény végrehajtására kiadott jogszabályban előírt igazgatási szolgáltatási díjat beszedni, és azt a jogszabályban meghatározott határidőben az élelmiszerlánc-felügyeleti szerv számlájára befizetni.
+(4) Az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy a feladatkörébe tartozó eljárásokért köteles az e törvény végrehajtására kiadott jogszabályban előírt igazgatási szolgáltatási díjat beszedni, és azt a jogszabályban meghatározott határidőben az élelmiszerlánc-felügyeleti szerv számlájára befizetni.
 
 (5) A 10/A. § szerinti tanúsítványt és az integrált gazdálkodási tanúsítványt az élelmiszerlánc-felügyeleti szerv által – az e törvény végrehajtására kiadott jogszabály szerint – elismert tanúsító szervezet (a továbbiakban: tanúsító szervezet), vagy tanúsító szervezet hiányában az élelmiszerlánc-felügyeleti szerv adja ki.
 
@@ -489,20 +495,14 @@ köteles e tevékenység folytatására irányuló szándékát az élelmiszerl�
 - i) gondoskodik a Növényvédelmi Módszertani Gyűjtemény összeállításáról és közzétételéről;
 - j) meghatározza a nemzetközi kötelezettségekkel, valamint az ország agrárgazdaságának céljaival összhangban az élelmiszerlánc-ellenőrzés feladatait az általa irányított élelmiszerlánc-felügyeleti szerv vonatkozásában;;
 - k) kinevezi, illetve felmenti a közvetlen irányítása alá tartozó országos főállatorvost és annak helyettesét;
-- l) az országos főállatorvos útján ellátja – a kereskedelemért felelős miniszter által irányított, élelmiszerlánc-felügyeleti szervként kijelölt hatóság kivételével – az élelmiszerlánc-felügyeleti szerv szakmai irányítását, amelynek keretében közvetlen szakmai utasítást adhat az élelmiszerlánc-felügyeleti szervek részére hatósági eljárás lefolytatására
-  - la) járványos állat- vagy növénybetegség megjelenése, valamint
+- l) az országos főállatorvos útján ellátja az élelmiszerlánc-felügyeleti szerv szakmai irányítását, amelynek keretében közvetlen szakmai utasítást adhat az élelmiszerlánc-felügyeleti szervek részére hatósági eljárás lefolytatására
+  - la) járványos állatbetegség vagy növényi károsító megjelenése, valamint
   - lb) nagy egészségügyi kockázattal járó, nagy gazdasági kárral fenyegető, több megye területét érintő vagy Magyarország területén kívüli hatással is bíró élelmiszerlánc-esemény
 - m) rendkívüli élelmiszerlánc-esemény esetén meghatározza az állattartó létesítmények közötti védőtávolságot.
 
 esetén.
 
-### A kereskedelemért felelős miniszter feladatai
-
-28/A. § A kereskedelemért felelős miniszter az élelmiszerlánc-felügyelet területén
-
-- a) ellátja az általa irányított élelmiszerlánc-felügyeleti szerv tevékenységével összefüggő feladatokat,
-- b) ellátja az e törvény végrehajtására kiadott rendeletben, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusában meghatározott feladatokat,
-- c) közreműködik a nemzetközi kötelezettségekkel, valamint az ország agrárgazdaságának és kereskedelempolitikai céljaival összhangban az élelmiszerlánc-ellenőrzés feladatainak meghatározásában.
+#### 28/A. §
 
 ### Az országos főállatorvos feladatai
 
@@ -510,12 +510,12 @@ esetén.
 
 - a) előkészíti a nemzeti középtávú élelmiszerlánc-biztonsági stratégiát (a továbbiakban: élelmiszerlánc-biztonsági stratégia);
 - b) kiadja a 47/A. § szerinti többéves tervet, irányítja annak végrehajtását, továbbá ellátja annak vonatkozásában a koordinációs és kapcsolattartói feladatokat;
-- c) ellátja – a kereskedelemért felelős miniszter által irányított élelmiszerlánc-felügyeleti szerv kivételével – az élelmiszerlánc-felügyeleti szerv operatív irányítását;
+- c) ellátja az élelmiszerlánc-felügyeleti szerv operatív irányítását;
 - d) szakmai útmutatót adhat ki az élelmiszerlánc egységes felügyeletének elősegítése céljából;
 - e) tájékoztatást ad a közvélemény részére az élelmiszerláncot érintő, országos vagy kiemelt jelentőségű ügyekről;
 - f) kijelöli a nemzeti referencialaboratóriumokat;
 - g) elrendeli az Országos Járványvédelmi Központ és a Helyi Járványvédelmi Központ létrehozatalát;
-- h) elrendeli élelmiszerlánc-esemény esetén válságstáb felállítását;
+- h) elrendeli rendkívüli élelmiszerlánc-esemény esetén válságstáb felállítását;
 - i) megszervezi és irányítja a Járványügyi Felügyeleti Rendszert;
 - j) elkészíti az élelmiszerlánccal kapcsolatos akcióterveket;
 - k) nyilvántartásba veszi az élelmiszer-rendészeket és vezeti az élelmiszer-rendészek névjegyzékét;
@@ -562,7 +562,7 @@ esetén.
 - d) laboratóriumokat működtet, illetve kijelöli az e törvény szerinti hatósági ellenőrzések során vett minták vizsgálatait végző nem állami laboratóriumokat, és ezek jegyzékét honlapján közzéteszi;
 - e) egyes állatbetegségek és károsítók területenkénti vagy országos előfordulásának és a fertőzöttség mértékének tisztázására, továbbá az élelmiszerek és takarmányok biztonságának és minőségének laboratóriumi vizsgálatára felmérő (monitoring) rendszert működtet, valamint ellenőrző, illetve engedélyezési eljárást megalapozó vizsgálatokat végeztet;
 - f) szervezi és felügyeli az állatbetegségek megelőzését, felderítését és felszámolását, az elrendelt mentesítési és monitoringprogramok végrehajtását, továbbá az integrált többéves nemzeti ellenőrzési tervvel összhangban az élelmiszerlánc-felügyeleti és élelmiszer- és takarmány-minőségi ellenőrzések egységes végrehajtását;
-- g) végzi az Európai Unió élelmiszerekre és takarmányokra vonatkozó gyorsriasztási rendszerének (RASFF) hazai működtetését és a rendszeren keresztül Magyarországra érkező bejelentés alapján, továbbá a Magyarországon észlelt veszély esetén megteszi a szükséges intézkedéseket;
+- g) végzi az Európai Unió Riasztási és Együttműködési Hálózatának (a továbbiakban: Hálózat) és az annak részeként működő rendszerek hazai működtetését, valamint a Hálózaton keresztül Magyarországra érkező bejelentések alapján, továbbá a Magyarországon észlelt veszélyek és a Hálózat rendszerei alá tartozó nem megfelelőségek esetén megteszi a szükséges intézkedéseket;
 - h) ellátja az ökológiai termeléssel és integrált gazdálkodással, az ahhoz kapcsolódó élelmiszer-előállítással és forgalomba hozatallal, valamint a géntechnológiával módosított szervezetekkel, szaporítóanyagokkal, élelmiszerekkel és takarmányokkal kapcsolatos, az e törvény végrehajtására kiadott jogszabályban meghatározott feladatait;
 - i) feladatai ellátására ügyeleti és készenléti szolgálatot szervez, az e törvény végrehajtására kiadott jogszabály szerint kezeli a rendkívüli élelmiszerlánc-eseményeket;
 - j) az integrált többéves nemzeti ellenőrzési terv alapján kidolgozza az élelmiszerlánc valamennyi elemére kiterjedő, kockázat alapú, területi éves ellenőrzési tervet, irányítja, szervezi és ellenőrzi annak végrehajtását;
@@ -577,7 +577,7 @@ esetén.
 - s) ellátja az e törvény hatálya alá tartozó termékekkel, szolgáltatásokkal és tevékenységekkel kapcsolatos tanúsítványok ellenőrzési, felügyeleti és minősítési feladatait;
 - t) központi kockázatkezelési rendszert működtet a járványos állatbetegségek, zárlati károsítók, illetve élelmiszerlánc-események megelőzése, felszámolása, utókezelése, valamint a hatósági intézkedések koordinációja érdekében;
 - u) a 24. § (1) bekezdés c) pontja szerinti állami laboratóriumokra alapozva létrehozza és működteti a nemzeti élelmiszerlánc-minősítési és eredetvizsgálati rendszert;
-- v) összehasonlító termékteszteket és vizsgálatokat végez;
+- v) összehasonlító termékteszteket és vizsgálatokat végez, amelyek személyes adatot nem tartalmazó eredményeit és az azokkal összefüggő információkat nyilvánosságra hozza;
 - w) részt vesz az élelmiszerláncot érintő nemzeti minőségrendszer ellenőrzésében.
 
 (2) Az élelmiszerlánc-felügyeleti szerv állat-egészségügyi feladatkörében
@@ -623,9 +623,9 @@ esetén.
 34. § (1) Állat-egészségügyi feladatainak keretében az élelmiszerlánc-felügyeleti szerv az e törvény végrehajtására kiadott jogszabályban, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusaiban foglaltak szerint engedélyezi vagy bejelentés alapján nyilvántartásba veszi
 
 - a) járművek élőállat-szállítás céljára történő használatát, illetve ezen járművek mosását és fertőtlenítését végző helyeket, valamint az állati eredetű mellékterméket szállító járműveket;
-- b) a gyepmesteri, illetve ebrendészeti tevékenység végzését;
+- b) a gyepmesteri tevékenység végzését;
 - c) az idegen állományból származó állatok fogadására kiválasztott elkülönítőt (karantén), valamint dönt az állatok elkülönítésének (karanténozásának) feltételeiről;
-- d) az állat-egészségügyi szolgáltató létesítmények, az e törvény végrehajtására kiadott jogszabályban meghatározott fajú és létszámú állatot tartó gazdaság, gyepmesteri telep, ebrendészeti telep, állatmenhely, állatpanzió, állatrakodó, gyűjtőállomás, kereskedői telep, állatvásártér, ellenőrző állomás (pihenőhely), valamint állati eredetű melléktermék kezelését, feldolgozását, ártalmatlanítását végző vállalkozás működését;
+- d) az állat-egészségügyi szolgáltató létesítmények, az e törvény végrehajtására kiadott jogszabályban meghatározott fajú és létszámú állatot tartó gazdaság, gyepmesteri telep, az (EU) 2016/429 európai parlamenti és tanácsi rendelet hatálya alá tartozó és a gazdasági haszonállatokat tartó állatmenhely, állatrakodó, gyűjtőállomás, kereskedői telep, állatvásártér, ellenőrző állomás (pihenőhely), valamint állati eredetű melléktermék kezelését, feldolgozását, ártalmatlanítását végző vállalkozás működését;
 - e) az élelmiszert előállító üzemekből származó, takarmányként felhasználható melléktermékek kezelését, felhasználását, további feldolgozását;
 - f) az állatok jelölésére szolgáló transzponder forgalomba hozatalát;
 - g) az állatgyógyászati termékek üzemi méretű előállítását, egyes állatgyógyászati termékek gyakorlati kipróbálását;
@@ -777,7 +777,7 @@ esetén.
 - 17. a Növényvédelmi Gépek Jegyzékében azokról a növényvédelmi géptípusokról, amelyekre a benyújtott nyilatkozat alapján forgalombahozatali engedélyt adott ki;
 - 18. a tanúsító szervezetekről;
 - 19. a gombaszakellenőrökről, a 853/2004/EK európai parlamenti és tanácsi rendelet III. melléklet IV. szakasz I. fejezet 2. pontja szerinti képzett személynek minősülő személyekről (a továbbiakban: vadhúsvizsgáló) és a hatósági állatorvos méhegészségüggyel kapcsolatos munkáját segítő, e törvény végrehajtására kiadott rendeletben meghatározott méhészeti ismeretekkel rendelkező személyekről (a továbbiakban: méhegészségügyi felelős);
-- 20.
+- 20. az állatmenhelyekről, ebrendészeti telepekről, állatpanziókról;
 - 21. a légi permetezés iránti kérelmekről és az ezzel kapcsolatos döntésekről;
 - 22. a növényorvosokról, a növényvédelmi gépek felülvizsgálatára jogosultakról, a használatban lévő növényvédelmi gépekről, a növényvédelmi szolgáltatási tevékenységet végzőkről és a növényvédelmi munkavégzőkről;
 - 23. kistermelői élelmiszer előállítást és forgalmazást végzőkről;
@@ -795,7 +795,7 @@ esetén.
 - 27. a bejelentett termésnövelő anyagokról;
 - 28. az élelmiszerláncban felhasználásra szánt fertőtlenítőszereket előállító létesítményekről,
 - 29. minősített vendéglátóipari és közétkeztetést végző létesítményekről.
-- 30. az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelőkről,
+- 30. az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személyekről,
 - 31. a vadbegyűjtő és a mobil vadfeldolgozó létesítményekről.
 - 32. a faanyag-kereskedelmi lánc tevékenységhez kapcsolódó nyomtatvány kiállító programokról.
 
@@ -916,7 +916,7 @@ való folyamatos hozzáférést.
 
 (10) Az élelmiszerlánc-felügyeleti szervtől a FELIR-ben nyilvántartott adatok, illetve az adatok meghatározott szempontú csoportosításban történő továbbítása rendszeres vagy eseti jelleggel is igényelhető.
 
-(10a) Az élelmiszerlánc-felügyeleti szerv a kereskedelemért felelős miniszter által irányított élelmiszerlánc-felügyeleti szerv részére az e törvényben meghatározott feladatai ellátása érdekében közvetlen hozzáférést biztosít a FELIR-ben tárolt egyedi és személyes adatokhoz.
+(10a)
 
 (10b) Az élelmiszerlánc-felügyeleti szerv az állami adó- és vámhatóság részére a felügyeleti díjjal kapcsolatos hatósági feladatai ellátása érdekében közvetlen hozzáférést biztosít a FELIR-ben tárolt egyedi és személyes adatokhoz.
 
@@ -981,7 +981,7 @@ az élelmiszerlánc-felügyeleti szervhez nyilvántartásba vétel céljából b
 - a) a 38. § szerint nyilvántartott állatorvosnak és növényorvosnak, valamint a segédszemélyzetnek tevékenysége végzéséhez,
 - b) az e törvény végrehajtására kiadott kormányrendeletben meghatározott tevékenységet végzőnek.
 - c) a 38/A. § (3a) bekezdése szerinti nyilvántartásban szereplő erdőgazdálkodónak és erdészeti szakszemélyzetnek tevékenységük végzéséhez.
-- d) az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelőnek tevékenysége végzéséhez.
+- d) az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személynek tevékenysége végzéséhez.
 
 (4) Az élelmiszerlánc-felügyeleti szerv a 38/A. § (8a) bekezdése alapján a támogatóhoz az adott évben egységes kérelmet benyújtó ügyfél részére FELIR azonosítót állapít meg, ha az ügyfél azzal az egységes kérelem benyújtásakor nem rendelkezik. A FELIR azonosító megállapításáról az élelmiszerlánc-felügyeleti szerv értesíti az ügyfelet.
 
@@ -1078,44 +1078,9 @@ az élelmiszerlánc-felügyeleti szervhez nyilvántartásba vétel céljából b
 
 ### Az élelmiszermentéssel kapcsolatos feladatok
 
-38/H. § (1) Az élelmiszerhulladék-képződés megelőzése és a rászorulók részére történő élelmiszer-elosztás fokozása érdekében a megelőző naptári évben a 47/B. § (2) bekezdése szerinti tevékenységből származó, jövedéki adó és népegészségügyi termékadó nélkül számított 100 milliárd forintot meghaladó nettó árbevétellel rendelkező, a kereskedelemről szóló törvény szerinti napi fogyasztási cikkeket értékesítő élelmiszer-kiskereskedő a kereskedelmi forgalmazás céljából a birtokában lévő élelmiszert jogosult karitatív szervezet javára felajánlani, valamint köteles az általa meghatározott élelmiszerhulladék-csökkentési tervében foglaltak szerint eljárva – a 48 óránál hosszabb minőségmegőrzési időtartammal forgalomba hozott élelmiszert – a minőségmegőrzési időtartam lejárta előtt legalább 48 órával az Élelmiszermentő Központ Nonprofit Korlátolt Felelősségű Társaság (a továbbiakban: ÉMK) részére felajánlani, és az ÉMK-val megkötött szerződés szerint eljárni.
+38/H. § Az élelmiszerhulladék-képződés megelőzése és a rászorulók részére történő élelmiszer-elosztás fokozása érdekében az élelmiszer-vállalkozó a birtokában lévő élelmiszert jogosult a Karitatív Tanács tagjaként működő karitatív szervezet, más karitatív szervezet vagy a 15. § (2b) bekezdésében foglalt feltételnek megfelelő egyéb szervezet részére felajánlani.
 
-(2) Az (1) bekezdésben meghatározott élelmiszer-kiskereskedőn kívüli más élelmiszer-vállalkozó a minőségmegőrzési időtartam lejárta előtt legalább 48 órával a kereskedelmi forgalmazás céljából a birtokában lévő élelmiszert jogosult karitatív szervezet javára felajánlani, valamint az ÉMK részére önkéntesen felajánlhatja az ÉMK-val történt megegyezés alapján.
-
-(2a) Az ÉMK logisztikai indokok alapján megjelölheti a felajánlott élelmiszer átadásának helyszínét és időpontját, ahova a felajánló az élelmiszert elszállítja. Az ÉMK az átadás helyszínét úgy határozza meg, hogy a felajánlott élelmiszer szállítása a lehető legkisebb káros környezeti hatással járjon, és a felajánlónak a lehető legkisebb hátrányt okozzon, figyelembe véve a felajánló és az élelmiszert lejegyző karitatív szervezet telephelyeinek földrajzi elhelyezkedését, és biztosítja, hogy a karitatív szervezet az ÉMK élelmiszermentési adatbázisán keresztül lejegyzett élelmiszert a lejegyzés időpontjától számított 24 órán belül átvehesse.
-
-(3) Az ÉMK az állam 100%-os tulajdonában álló társaság. Az ÉMK üzletrésze forgalomképtelen. Az ÉMK felett a tulajdonosi jogokat a magyar állam nevében az élelmiszerlánc-felügyeleti szerv gyakorolja.
-
-(4) Az ÉMK az élelmiszermentéssel kapcsolatban közhatalmi feladatként:
-
-- a) ellátja az élelmiszermentési folyamat országos szintű koordinálását,
-- b) nyilvántartja az élelmiszermentésben közreműködő szervezeteket, koordinációs szerződést köt velük az élelmiszer-elosztásra,
-- c) élelmiszer-elosztást és élelmiszer-újraelosztást végez,
-- d) figyelemmel kíséri a megelőző naptári évben a 47/B. § (2) bekezdése szerinti tevékenységből származó, jövedéki adó és népegészségügyi termékadó nélkül számított 100 milliárd forintot meghaladó nettó árbevétellel rendelkező, a kereskedelemről szóló törvény szerinti napi fogyasztási cikkeket értékesítő élelmiszer-kiskereskedő élelmiszerhulladék-csökkentési tervét, javaslatot tesz annak módosítására,
-- e) az élelmiszerhulladék-csökkentési terv ellenőrzése érdekében hatósági ellenőrzést kezdeményez,
-- f) kidolgozza a megelőző naptári évben a 47/B. § (2) bekezdése szerinti tevékenységből származó, jövedéki adó és népegészségügyi termékadó nélkül számított 100 milliárd forintot meg nem haladó nettó árbevétellel rendelkező, a kereskedelemről szóló törvény szerinti napi fogyasztási cikkeket értékesítő élelmiszer-kiskereskedők élelmiszer-felajánlásával kapcsolatos részletes szabályokat,
-- g) közreműködik az Országos Hulladékgazdálkodási Terv részét képező Országos Megelőzési Program kidolgozásában és felülvizsgálatában,
-- h) biztosítja a hulladékgazdálkodásért felelős miniszter részére az Európai Bizottság részére készülő jelentés elkészítéséhez szükséges adatokat és információkat.
-
-(5) Az élelmiszermentési adatbázis tartalmazza az élelmiszermentésben közreműködő szervezetek
-
-- a) (cég)nevét,
-- b) adóazonosító számát,
-- c) székhelyét, telephelyét,
-- d) elérhetőségét.
-
-38/I. § (1) A megelőző naptári évben a 47/B. § (2) bekezdése szerinti tevékenységből származó, jövedéki adó és népegészségügyi termékadó nélkül számított 100 milliárd forintot meghaladó nettó árbevétellel rendelkező, a kereskedelemről szóló törvény szerinti napi fogyasztási cikkeket értékesítő élelmiszer-kiskereskedő
-
-- a) élelmiszerhulladék-csökkentési tervet készít, és azt az ÉMK részére benyújtja,
-- b) élelmiszermentési tevékenységét az élelmiszerhulladék-csökkentési terv szerint végzi, és
-- c) élelmiszermentéssel összefüggő tevékenység koordinálására élelmiszermentési felelőst nevez ki.
-
-(2) Az élelmiszerhulladék-csökkentési terv tartalmazza
-
-- a) az élelmiszer-kiskereskedőnél keletkező élelmiszer-hulladék mennyiségét,
-- b) az elérni kívánt élelmiszerhulladék-csökkentés mértékét,
-- c) az ÉMK részére kötelezően felajánlott élelmiszer-adomány típusát és mennyiségét, és
-- d) az élelmiszer-kiskereskedő által önkéntesen felajánlott élelmiszer-adomány típusát és mennyiségét, amelyet az ÉMK részére vagy az ÉMK közreműködése nélkül ad át.
+38/I. § Az a kereskedelemről szóló törvény szerinti napi fogyasztási cikket értékesítő élelmiszer-kiskereskedő, amelynek a megelőző üzleti évben a 47/B. § (2) bekezdése szerinti tevékenységből származó, jövedéki adó és népegészségügyi termékadó nélkül számított nettó árbevétele meghaladta a 100 milliárd forintot, minden év május 31. napjáig e törvény végrehajtására kiadott rendeletben meghatározott módon és tartalommal tájékoztatja az élelmiszerlánc-felügyeleti szervet a megelőző üzleti évben nála keletkezett élelmiszer-hulladék, valamint az általa önkéntesen felajánlott élelmiszer-adomány típusáról és mennyiségéről.
 
 ### IV. Fejezet — HATÓSÁGI ELJÁRÁS
 
@@ -1185,7 +1150,7 @@ határozatát a miniszter által vezetett minisztérium hivatalos lapjában, hon
 - f)
 - g) élelmiszerlánc-esemény alapos gyanúja esetén továbbá élelmiszerlánc-esemény elhárítása érdekében a lezárt terület, épület, helyiség felnyitásával, az ott tartózkodó személyek akarata ellenére, illetve a jogosult távollétében is a lezárt ingatlanok területére, üzlethelyiségbe, üzemi helyiségbe belépni és ott az ellenőrzést lefolytatni akkor is, ha azok egyidejűleg lakás céljára szolgálnak, továbbá szállítóeszközöket, dokumentációt, számviteli bizonylatokat ellenőrizni.
 
-(1a) Az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő az e törvény végrehajtására kiadott jogszabályban meghatározott feladatok végzése során, valamint az ÉBC által megbízott, átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő, továbbá az ÉBC helyszíni ellenőrzésre feljogosított, megfelelő szakképzettséggel rendelkező munkavállalója az ÉBC hatáskörébe utalt hatósági feladatok végzése során jogosult az (1) bekezdés a)–e) pontjában meghatározott cselekmények végzésére
+(1a) Az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy az e törvény végrehajtására kiadott jogszabályban meghatározott feladatok végzése során, valamint az ÉBC által megbízott, átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy, továbbá az ÉBC helyszíni ellenőrzésre feljogosított, megfelelő szakképzettséggel rendelkező munkavállalója az ÉBC hatáskörébe utalt hatósági feladatok végzése során jogosult az (1) bekezdés a)–e) pontjában meghatározott cselekmények végzésére
 
 (1b) Az élelmiszer-rendész az (1) bekezdésben meghatározott cselekményeken túl jogosult a Rendészeti tv. 15–19. §-a szerinti intézkedések foganatosítására.
 
@@ -1332,7 +1297,18 @@ ellenmintát biztosít.
 
 (13) A fizetésre kötelezett az éves felügyeleti díjat két részletben, egyenlő összegben köteles megfizetni július 31. napjáig és január 31. napjáig. Az ezer forintot el nem érő felügyeleti díjat nem kell megfizetni.
 
-(14) A felügyeleti díjjal kapcsolatos hatósági feladatokat az állami adó- és vámhatóság látja el. A felügyeleti díjból származó bevétel az állam bevétele, amelyet az élelmiszerlánc felügyeleti szerv élelmiszerlánc hatósági felügyeleti tevékenységével összefüggő feladatai ellátására kell fordítani.
+(14) A felügyeleti díjból származó bevétel az állam bevétele. A felügyeleti díjjal kapcsolatos hatósági feladatokat az állami adó- és vámhatóság látja el. Az állami adó- és vámhatóság a befizetési határidőt követő harminc napon belül – a felügyeleti díj bevallásának, illetve megfizetésének ellenőrzésével, továbbá az élelmiszerlánc szereplőinek nyilvántartásával összefüggő feladatok ellátása céljából – tájékoztatja az élelmiszerlánc-felügyeleti szervet
+
+- a) az élelmiszerlánc-felügyeleti díj bevallott, illetve befizetett összesített összegéről, valamint
+- b) az egyes élelmiszerlánc szereplők által bevallott, illetve befizetett összegről
+  - ba) az élelmiszerlánc szereplő nevének, adószámának vagy adóazonosító jelének, és
+  - bb) a bevallási időszaknak
+
+a megadásával.
+
+(14a) Az élelmiszerlánc-felügyeleti szerv a (14) bekezdés szerinti adatokat a tájékoztatás megadását követő öt évig kezeli.
+
+(14b) A befizetett élelmiszerlánc-felügyeleti díj összegét az élelmiszerlánc-felügyeleti szerv élelmiszerlánc hatósági felügyeletével kapcsolatos feladatainak ellátására kell fordítani.
 
 (15) Az e §-ban nem szabályozott kérdésekben az adóigazgatási rendtartásról szóló törvény és az adózás rendjéről szóló törvény rendelkezései az irányadók.
 
@@ -1367,7 +1343,7 @@ ellenmintát biztosít.
 
 (3) Az élelmiszerlánc-felügyeleti szerv az e törvény végrehajtására kiadott rendeletben, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusában fel nem sorolt egyéb károsítóval erős mértékben fertőzött növény behozatalánál a szállítmányra e törvényben, e törvény végrehajtására kiadott rendeletben, valamint az Európai Unió közvetlenül alkalmazandó jogi aktusában foglaltak szerint növényvédelmi korlátozást rendelhet el, illetve a szállítmányt visszautasíthatja.
 
-(4) Növénybetegség megelőzése, megállapítása, továbbterjedésének megakadályozása, kártételének csökkentése, felszámolása érdekében az élelmiszerlánc-felügyeleti szerv természetes személyt, jogi személyt vagy jogi személyiséggel nem rendelkező szervezetet aktív közreműködésre kötelezhet.
+(4) Növényi károsító megjelenésének megelőzése, megállapítása, továbbterjedésének megakadályozása, kártételének csökkentése, felszámolása érdekében az élelmiszerlánc-felügyeleti szerv természetes személyt, jogi személyt vagy jogi személyiséggel nem rendelkező szervezetet aktív közreműködésre kötelezhet.
 
 ### Állami védekezés
 
@@ -1485,6 +1461,8 @@ lehet.
 
 az államtól e törvény végrehajtására kiadott jogszabályban meghatározottak szerint részleges kártalanításra jogosult. A kártalanításról az élelmiszerlánc-felügyeleti szerv határozatban dönt.
 
+(1a) A növényi károsító megjelenésének megelőzése, megállapítása, továbbterjedésének megakadályozása, kártételének csökkentése, felszámolása érdekében a 48. § (4) bekezdése szerint elrendelt aktív közreműködés esetében az arra kötelezett természetes személy, jogi személy vagy jogi személyiséggel nem rendelkező szervezet az államtól a közreműködéssel felmerült kára – ide nem értve az elmaradt hasznot – és igazolt költségei megtérítésére jogosult. A kártalanításról és a költségek megtérítéséről az aktív közreműködést elrendelő élelmiszerlánc-felügyeleti szerv dönt.
+
 (2) Nem jár kártalanítás
 
 - a) az országba jogellenesen behozott növény, növényi termék után (beleértve a kutatási célból behozott nem honos szervezeteket is);
@@ -1501,7 +1479,7 @@ az államtól e törvény végrehajtására kiadott jogszabályban meghatározot
 
 (3) A növényvédelmi védekezéssel okozott kárért nem jogosult kártalanításra az a méhész, aki letelepedésének bejelentését elmulasztotta.
 
-55. § (1) A 51. § (3) bekezdésének i)–q) pontjaiban felsorolt járványügyi intézkedések elrendelése esetében – a (2) és (3) bekezdésben meghatározott kivételekkel – az államtól kártalanításra jogosult
+55. § (1) A 51. § (3) bekezdésének i)–q) pontjaiban felsorolt járványügyi intézkedések elrendelése esetében – a (2) és (3) bekezdésben meghatározott kivételekkel – az államtól kártalanításra, igazolt költségei megtérítésére jogosult
 
 - a) az e törvény végrehajtására kiadott jogszabályban meghatározott állatbetegségben a 18. § (1) bekezdésének f) pontjában előírt bejelentés teljesítésének időpontját követően vagy járványügyi intézkedés következtében elhullott, illetve a járványügyi intézkedésként leölt bejelentett állat, megsemmisített termék, anyag, eszköz és tárgy tulajdonosa;
 - b) a 51. § (3) bekezdésének p) pontjában meghatározott földterület, jármű, épület, berendezés, eszköz és anyag tulajdonosa, használója, amennyiben az igénybevételre, illetve használatra kifejezetten az erre irányuló határozat alapján került sor;
@@ -1519,9 +1497,9 @@ az államtól e törvény végrehajtására kiadott jogszabályban meghatározot
 
 (3) Az elrendelt, az 51. § (3) bekezdésének a)–h) és r) pontja szerinti állat-járványügyi intézkedésben előírt kötelezettségek teljesítése állami kártalanítás szempontjából nem minősül az 51. § (3) bekezdésének p) és q) pontja szerinti aktív közreműködésnek.
 
-(4) A kártalanítás összege az állat, anyag, eszköz vagy tárgy forgalmi értéke, az 51. § (3) bekezdésének p) és q) pontja esetében pedig az igénybevétellel, illetve közreműködéssel okozott károkhoz – ide nem értve az elmaradt hasznot – igazodik.
+(4) A kártalanítás összege az állat, anyag, eszköz vagy tárgy forgalmi értékéhez, az 51. § (3) bekezdésének p) és q) pontja esetében pedig az igénybevétellel, illetve közreműködéssel okozott károkhoz – ide nem értve az elmaradt hasznot – igazodik.
 
-(5) A kárbecslés és kifizetés részletes szabályait az e törvény végrehajtására kiadott jogszabály tartalmazza. A kártalanítás kifizetésének módjáról az azt elrendelő határozatban kell rendelkezni.
+(5) A kárbecslés, a kártalanítás összegének meghatározása, az igazolt költségek megtérítése és a kifizetés részletes szabályait az e törvény végrehajtására kiadott jogszabály tartalmazza. A kártalanítás kifizetésének módjáról az azt elrendelő határozatban kell rendelkezni.
 
 (6) Az (1) bekezdés a) pontja szerinti kártalanítás jogosultja az általános forgalmi adó bevallásában – a bevallás benyújtására előírt határidőig – nyilatkozhat úgy, hogy a kártalanítás általános forgalmi adó tartalmának összegére a kártalanítás folyósítását követő 30. napig fizetési halasztást vesz igénybe.
 
@@ -1739,14 +1717,7 @@ vonatkozó, a 60–62. §-okban meghatározottaktól eltérő egyéb előíráso
 
 (4) A mulasztási bírság megállapításával egyidejűleg az élelmiszerlánc-felügyeleti szerv, a felügyeleti díjjal összefüggő mulasztás esetén az állami adó- és vámhatóság az ügyfelet – határidő tűzésével – teljesítésre hívja fel. A kiszabott bírság kétszeresét kell újabb határidő tűzésével megállapítani, ha a teljesítésre kötelező újabb végzésben előírt határidőt az ügyfél szintén elmulasztja. A kötelezettség teljesítése esetén az e bekezdés alapján kiszabott bírság korlátlanul mérsékelhető.
 
-### Élelmiszermentési bírság
-
-63/B. § (1) Az élelmiszerlánc-felügyeleti szerv élelmiszermentési bírságot szab ki, ha az élelmiszerhulladék-csökkentési terv benyújtására kötelezett
-
-- a) 2%-ot meghaladó mértékben átlépte az éves élelmiszerhulladék tervezett mértékét, vagy
-- b) nem nyújtott be élelmiszerhulladék-csökkentési tervet.
-
-(2) Az élelmiszermentési bírság legkisebb összege tizenötezer forint, legmagasabb összege a megelőző üzleti évre vonatkozó felügyeleti díj 0,6%-a.
+#### 63/B. §
 
 ### A bírságok megfizetésének szabályai
 
@@ -1842,6 +1813,7 @@ vonatkozó, a 60–62. §-okban meghatározottaktól eltérő egyéb előíráso
 - f) a mezőgazdasági és élelmiszeripari termékek vonatkozásában a beszállítókkal szemben alkalmazott tisztességtelen forgalmazói magatartás tilalmáról szóló törvény szerinti tisztességtelen forgalmazói magatartás tilalmának megsértése esetén a tisztességtelen forgalmazói magatartást tanúsító kereskedő nevét vagy cégnevét és lakcímét, székhelyét telephelyét vagy fióktelepét, a jogsértés időpontjában bejegyzett vezető tisztségviselő nevét;
 - g) távértékesítés útján forgalmazott lényeges tulajdonságára vonatkozóan félrevezető jelölést tartalmazó, nem megfelelő minőségű, illetve nem engedélyezett új élelmiszert összetevőként tartalmazó, valamint nem biztonságos élelmiszer vagy nem engedélyezett új élelmiszer megnevezését, a távközlő eszköz és az élelmiszer azonosítására alkalmas adatait, a feltárt szabálytalanságot, továbbá a jogsértést elkövető élelmiszer-vállalkozás nevét vagy cégnevét és lakcímét, székhelyét, telephelyét vagy fióktelepét, a jogsértés időpontjában bejegyzett vezető tisztségviselő nevét.
 - h) az e törvény végrehajtására kiadott jogszabályban vagy közvetlenül alkalmazandó európai uniós jogi aktusban meghatározott előírásoknak meg nem felelő élelmiszerrel rendeltetésszerűen érintkezésbe kerülő anyag, tárgy, eszköz és gép megnevezését, azonosításra alkalmas adatait, a feltárt szabálytalanságot, a jogsértést elkövető nevét vagy cégnevét és címét, székhelyét, telephelyét vagy fióktelepét, a jogsértés időpontjában bejegyzett vezető tisztségviselő nevét.
+- i) az e törvény végrehajtására kiadott rendeletben vagy közvetlenül alkalmazandó európai uniós jogi aktusban meghatározott előírásoknak meg nem felelő, az élelmiszerláncra kiterjedő vizsgálatokat végző laboratóriumok esetében a feltárt szabálytalanságot, a laboratórium működtetését végző természetes és jogi személyek nevét vagy cégnevét, székhelyét, telephelyét vagy fióktelepét, valamint a jogsértés időpontjában bejegyzett vezető tisztségviselő nevét.
 
 (5) Az élelmiszerlánc-felügyeleti szerv az általa ellenőrzött növény vagy növényi termék növényvédőszer-maradék, illetve termésnövelő anyagból származó, vagy egyéb toxikus anyag tartalmának laboratóriumi vizsgálati eredményeit a megengedett határértéket meghaladó tartalom esetén – a termelő, illetve az ellenőrzött személy nevével vagy cégnevével és lakcímével vagy székhelyével együtt – az e törvény végrehajtására kiadott jogszabályban meghatározottak szerint közzéteszi.
 
@@ -1890,7 +1862,7 @@ vonatkozó előírásokat;
 
 - c) határozza meg a Magyar Élelmiszerkönyv, a Magyar Takarmánykódex, az Állat-egészségügyi és Állatjóléti Kódex és a Növényvédelmi Módszertani Gyűjtemény összeállításának, közzétételének szabályait, az élelmiszerkönyvi és a takarmánykódex-irányelvek kiadásának rendjét, továbbá jelölje ki a gondozásukat, valamint a FAO/WHO Codex Alimentarius Bizottság munkájában való magyar részvétel szakmai irányítását végző szervet;
 - d) határozza meg az e törvény hatálya alá tartozó bírságok kiszámításának módját és mértékét;
-- e) állapítsa meg az átruházott feladatok ellátására jogosult élelmiszerlánc-felügyelő feladat- és hatáskörét;
+- e) állapítsa meg az átruházott élelmiszerlánc-felügyeleti feladatok ellátására jogosult személy feladat- és hatáskörét;
 - f) határozza meg az állami, illetve a közérdekű védekezés költségei megállapításának és a költségvetési törvényben meghatározott előirányzatból való igénylésének részletes szabályait;
 - g) állapítsa meg a parlagfű elleni közérdekű védekezés végrehajtásának részletes eljárási szabályait;
 - h) állapítsa meg a lófélék azonosításának, jelölésének, nyilvántartásának, az azonosító okmányának kiállításának, valamint az azonosító okmány használatának és hatósági ellenőrzésének szabályait;
@@ -1900,13 +1872,14 @@ vonatkozó előírásokat;
 - l) állapítsa meg az e törvény hatálya alá tartozó közigazgatási hatósági eljárások szabályait;
 - m) állapítsa meg az állatok jelölésére, nyilvántartására, a marhalevél kiállítására és kezelésére vonatkozó részletes szabályokat.
 - n) állapítsa meg a hullatott agancs gyűjtésének, jelölésének, forgalomba hozatalának és nyilvántartásának részletes szabályait.
-- o) állapítsa meg az élelmiszermentéssel kapcsolatos részletes szabályokat.
+- o) állapítsa meg az élelmiszerlánc-felügyeleti szerv által lefolytatott eljárás eljárási költségének mértékét és kiszámításának részletes szabályait;
+- p) állapítsa meg az élelmiszerlánc területén alkalmazható intézkedések részletes szabályait.
 
 (2) Felhatalmazást kap a miniszter arra, hogy rendeletben állapítsa meg
 
 - 1–2.
 - 3.
-- 4. a kártalanítás összegének megállapítására, a kártalanítási eljárásra és a kártalanításból való kizárásra vonatkozó részletes szabályokat;
+- 4. a kárbecslésre, a kártalanítás és a költségtérítés megállapítására és kifizetésére, valamint a kártalanítási eljárásra és a kártalanításból való kizárásra vonatkozó részletes szabályokat;
 - 5. a Magyar Élelmiszerkönyv, a Magyar Takarmánykódex, az Állat-egészségügyi és Állatjóléti Kódex és a Növényvédelmi Módszertani Gyűjtemény kötelező előírásait;
 - 6. a nemzeti növény-egészségügyi szabályozás alatt álló károsítók körét, valamint azok behurcolása és elterjedése elleni növény-egészségügyi intézkedésekre vonatkozó részletes szabályokat;
 - 7. a vetési, szaporítási és ültetvénytelepítési célra szolgáló növények növény-egészségügyi követelményeit és azok ellenőrzési rendszerét;
@@ -1915,12 +1888,12 @@ vonatkozó előírásokat;
 - 10. a növényi és állati eredetű élelmiszerekben és takarmányokban, illetve azok felületén megengedhető növényvédőszer-maradék, illetőleg termésnövelő anyagból származó megengedett toxikus vegyianyag-tartalom mértéket;
 - 11. a növényvédő szer kis- és nagykereskedelmi forgalomba hozatalának részletes szabályait;
 - 12. a termésnövelő anyagok engedélyezésének, nyilvántartásba vételének, tárolásának, jelölésének, forgalomba hozatalának, felhasználásának és ezek ellenőrzésének részletes szabályait;
-- 13.
+- 13. a zöldség és gyümölcs ellenőrzésének részletes szakmai szabályait;
 - 14. a takarmányok előállításának, tárolásának, szállításának, forgalomba hozatalának, felhasználásának, csomagolásának, jelölésének, a megengedettnél több nemkívánatos anyagot tartalmazó takarmány felhasználásának feltételeit és rendjét;
 - 15. az új takarmányok engedélyezésének és nyilvántartásba vételének, a nem engedélyezett és nyilvántartásba nem vett takarmányok előállítása, felhasználása és behozatala eseti jellegű engedélyezésének, az engedélyek feltételhez kötésének, módosításának, felfüggesztésének és megszüntetésének feltételeit és rendjét;
 - 16. a takarmány-ellenőrzés rendjét;
 - 17. a bejelentendő állatbetegségek körét és azok leküzdésének részletes szabályait;
-- 18.
+- 18. az élelmiszer-ellenőrzés részletes szakmai szabályait;
 - 19. az állat tartásának, tenyésztésének, szaporításának, forgalomba hozatalának, levágásának, leölésének, az állatvásár, az állatkiállítás, az állatbemutató, az állatverseny tartásának állat-egészségügyi szabályait;
 - 20. az állatállományok állat-egészségügyi védelmének, állatbetegségektől való mentesítésének részletes szabályait;
 - 21. az állatok belföldi forgalmára és szállítására, belső piaci kereskedelmére, behozatalára vonatkozó feltételeket;
@@ -1928,24 +1901,24 @@ vonatkozó előírásokat;
 - 23. az állati eredetű melléktermék előállításának, feldolgozásának, ártalmatlanításának, gyűjtésének, tárolásának, szállításának, forgalomba hozatalának, felhasználásának állat-egészségügyi szabályait;
 - 24. az állatgyógyászati készítmények és egyes állatgyógyászati termékek előállítására, törzskönyvezésére, gyakorlati kipróbálására, forgalomba hozatalára, rendelésére, felhasználására, az állatgyógyászatban használt elektroorvosi eszközök használatára vonatkozó részletes szabályokat, a gyógyszeres takarmányok előállításának, forgalomba hozatalának, felhasználásának, az állatgyógyászatban használatos gyógyhatású készítmények, ápolószerek, segédanyagok forgalomba hozatalának feltételeit;
 - 25. a nem állami laboratóriumok engedélyezésének, nyilvántartásba vételének és működésének részletes szabályait;
-- 26. az élelmiszer-előállítás, szabályait;
+- 26. az élelmiszer-előállítás, -jelölés, -tárolás, továbbá -szállítás szabályait;
 - 27. az élelmiszer-adalékanyagok, enzimek, aromák felhasználásának egyes szabályait;
 - 28.
 - 29. a kistermelői élelmiszer-előállítás és forgalmazás élelmiszer-higiéniai feltételeit;
 - 30. a vendéglátó-ipari termékek előállításának feltételeit;
 - 31.
-- 32.
+- 32. az ivóvíz, az ásványvíz, a forrásvíz és az ízesített víz palackozásának és forgalomba hozatalának szabályait;
 - 33. a mezőgazdasági termékek és élelmiszerek ökológiai termelési és integrált gazdálkodási követelmények szerinti tanúsításának, előállításának, forgalomba hozatalának és jelölésének egyes szabályait, valamint a tanúsító szervezet elismerésére, működésére, adatszolgáltatására, felügyeletére, az elismerés felfüggesztésére, visszavonására vonatkozó szabályokat;
-- 34.
+- 34. az élelmiszerrel rendeltetésszerűen érintkezésbe kerülő anyagok és tárgyak felhasználásának szabályait;
 - 35. az e törvény hatálya alá tartozó eljárásokért fizetendő igazgatási szolgáltatási díjak megfizetésével kapcsolatos eljárási szabályokat, valamint az igazgatási szolgáltatási díjak felhasználásának szabályait;
 - 36. az állat- és növény-egészségügyi határállomásokra vonatkozó részletes szabályokat;
-- 37.
-- 38.
+- 37. a gyógy- és fűszernövények gyűjtésére, termesztésére, feldolgozására, a gyógynövénytermékek és fűszernövények előállítására, forgalomba hozatalára vonatkozó részletes szabályokat, valamint ezen tevékenységek ellenőrzésének részletes szakmai szabályait;
+- 38. az étkezési célra kerülő vadon termett gombák gyűjtésére, feldolgozására, forgalomba hozatalára vonatkozó minőségi, élelmiszer-biztonsági és részletes szakmai ellenőrzési szabályokat;
 - 39. a gombaszakellenőri tevékenység folytatásának részletes feltételeit, a gombaszakellenőri tevékenység bejelentésére és a nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat, továbbá a gombaszakellenőri tevékenységre jogszabályban vagy hatósági határozatban előírt kötelezettségek be nem tartásának esetén alkalmazandó jogkövetkezményeket.
 - 40. az élelmiszer-vállalkozás működéséhez szükséges szakképesítéseket;
 - 41. az élelmiszerlánc területén alkalmazott iskolarendszeren kívüli hatósági jellegű képzések és vizsgáztatás részletes szabályait;
 - 42. az élelmiszerek ionizáló energiával való kezelésének feltételeit és szabályait;
-- 43.
+- 43. a 38/I. § szerinti adatszolgáltatás részletes szabályait;
 - 44. a méhek tartásának és a méz előállításának részletes szabályait;
 - 45. az élelmiszer-vállalkozás önellenőrzési kötelezettségeinek részletes szabályait.
 - 46. az élelmiszer-előállítás során alkalmazott technológiai segédanyagok felhasználásának részletes szabályait.
@@ -1953,7 +1926,7 @@ vonatkozó előírásokat;
 - 48.
 - 49. a géntechnológiával módosított szervezettől mentes élelmiszer és takarmány előállításának, jelölésének, forgalomba hozatalának és ellenőrzésének szabályait;
 - 50. az ízesített borászati termékek meghatározásának, megnevezésének és kiszerelésének szabályait;
-- 51.
+- 51. a vendéglátó-ipari létesítmények minősítési rendszerének, a higiéniai, élelmiszer-biztonsági és élelmiszer-minőségi szempontok szerinti vizsgálatának, értékelésének részletes szabályait, valamint a minősített vendéglátó-ipari létesítmények működésére vonatkozó követelményeket;
 - 52. a növényvédelmi szolgáltatás nyújtására irányuló szerződés élelmiszerlánc-felügyeleti szervnek történő bejelentésének részletes szabályait;
 - 53. a növényvédelmi gépek típusminősítésének és műszaki felülvizsgálatának részletes szabályait;
 - 54.
@@ -1964,7 +1937,7 @@ vonatkozó előírásokat;
 - 59. a vadbegyűjtő és a mobil vadfeldolgozó létesítmény üzemeltetésének és a vadhúsvizsgálói tevékenység folytatásának részletes feltételeit, valamint a vadbegyűjtő és a mobil vadfeldolgozó létesítmény, továbbá a vadhúsvizsgálói tevékenység bejelentésére, nyilvántartásba vételére és a nyilvántartásból való törlésre, továbbá a nyilvántartás vezetésére vonatkozó részletes szabályokat;
 - 60. a méhegészségügyi felelősi tevékenység folytatásának részletes feltételeit, valamint a méhegészségügyi felelősi tevékenység bejelentésére, a méhegészségügyi felelős nyilvántartásba vételére és a nyilvántartásból való törlésre, továbbá a nyilvántartás vezetésére vonatkozó részletes szabályokat.
 - 61. az Elektronikus Gazdálkodási Napló személyes adatok körébe nem tartozó tartalmát.
-- 62. a FELIR részét képező nyilvántartások közhiteles adattartalmát.
+- 62. a FELIR részét képező nyilvántartások adattartalmát és a közhiteles adatok körét.
 
 (3)
 
@@ -1980,44 +1953,32 @@ vonatkozó előírásokat;
 - b) a kereskedelemért felelős miniszterrel egyetértésben a vásári, a piaci és a vásárcsarnoki árusítás állat-egészségügyi és élelmiszer-biztonsági szabályait;
 - c) a kereskedelemért felelős miniszterrel egyetértésben az élelmiszerek forgalomba hozatalának szabályait;
 - d) a vendéglátásért, valamint a kereskedelemért felelős miniszterrel egyetértésben a vendéglátó-ipari termékek forgalomba hozatalának szabályait;
-- e) a kereskedelemért felelős miniszterrel egyetértésben
-  - ea) az élelmiszerlánc területén alkalmazható intézkedések részletes szabályait,
-  - eb) az élelmiszer-jelölés, -tárolás, továbbá -szállítás szabályait,
-  - ec) az ivóvíz, az ásványvíz, a forrásvíz és az ízesített víz palackozásának és forgalomba hozatalának szabályait,
-  - ed) az élelmiszerekkel érintkezésbe kerülő anyagok felhasználásának szabályait,
-  - ee) a gyógy- és fűszernövények gyűjtésére, termesztésére, feldolgozására, gyógynövénytermékek és fűszernövények előállítására, forgalomba hozatalára, valamint ezen tevékenységek ellenőrzésére vonatkozó részletes szabályokat,
-  - ef) az étkezési célra kerülő vadon termett gombák gyűjtésére, feldolgozására, forgalomba hozatalára vonatkozó minőségi, élelmiszerbiztonsági és ellenőrzési szabályokat,
-  - eg) az élelmiszerlánc-felügyeleti szerv által lefolytatott eljárás eljárási költségének mértékét és kiszámításának részletes szabályait, és
-  - eh) a vendéglátó-ipari létesítmények minősítési rendszerének, a higiéniai, élelmiszer-biztonsági és élelmiszer-minőségi szempontok szerinti vizsgálatának, értékelésének részletes szabályait, valamint a minősített vendéglátó-ipari létesítmények működésére vonatkozó követelményeket.
+- e)
 - f) a hulladékgazdálkodásért felelős miniszterrel egyetértésben a növényvédő szerrel érintkezésbe került csomagolóeszközök kezelésére vonatkozó részletes szabályokat;
 - g) a környezetvédelemért felelős miniszterrel egyetértésben a növényvédő szerek, biocid termékek, valamint termésnövelő anyagok légi kijuttatásának részletes szabályait;
 - h) a környezetvédelemért felelős miniszterrel egyetértésben az állati melléktermékből készített komposztok mezőgazdasági területen történő felhasználásának feltételeit;
-- i) az adópolitikáért felelős miniszterrel, valamint a kereskedelemért felelős miniszterrel egyetértésben az e törvény hatálya alá tartozó eljárásokért fizetendő igazgatási szolgáltatási díjak mértékét;
+- i) az adópolitikáért felelős miniszterrel egyetértésben az e törvény hatálya alá tartozó eljárásokért fizetendő igazgatási szolgáltatási díjak mértékét;
 - j) az adópolitikáért felelős miniszterrel egyetértésben az áruk behozatala, illetve kivitele során a vámhatóságra vonatkozó, e törvény hatálya alá tartozó eljárásokkal kapcsolatos rendelkezéseket;
 - k) a rendészetért felelős miniszterrel egyetértésben az élelmiszer-rendészek feladatellátásának és nyilvántartásba vételének részletes szabályait.
 
 (5a) Felhatalmazást kap a miniszter, hogy rendeletben állapítsa meg
 
 - a) az élelmiszer-előállítás, és
-- b) – a kereskedelemért felelős miniszterrel egyetértésben – az élelmiszer forgalomba hozatal
+- b) az élelmiszer forgalomba hozatal
 
 élelmiszer-higiéniai feltételeit.
 
 (6) Felhatalmazást kap az egészségügyért felelős miniszter, hogy a miniszter egyetértésével kiadott rendeletben szabályozza az élelmiszerekkel kapcsolatos tápanyag-összetételre és egészségre vonatkozó állításokra, továbbá a tápértékjelölésre vonatkozó részletes szabályokat.
 
-(7) Felhatalmazást kap a kereskedelemért felelős miniszter, hogy a miniszter egyetértésével kiadott rendeletben szabályozza
-
-- a) az előrecsomagolt élelmiszerek megengedett tömeg- és térfogatértékeit és azok ellenőrzési módszereit,
-- b) a zöldség és gyümölcs ellenőrzésére vonatkozó részletes szabályokat, valamint
-- c) az élelmiszer-ellenőrzés rendjét.
+(7) Felhatalmazást kap a kereskedelemért felelős miniszter, hogy a miniszter egyetértésével kiadott rendeletben szabályozza az előrecsomagolt élelmiszerek megengedett tömeg- és térfogatértékeit és azok ellenőrzési módszereit.
 
 (8) Felhatalmazást kap a honvédelemért felelős miniszter, hogy a miniszter egyetértésével kiadott rendeletben szabályozza a Magyar Honvédség élelmiszer-biztonsággal kapcsolatos feladatait.
 
-(9) Felhatalmazást kap az egészségügyért felelős miniszter, hogy a miniszterrel és a kereskedelemért felelős miniszterrel egyetértésben rendeletben szabályozza
+(9) Felhatalmazást kap az egészségügyért felelős miniszter, hogy a miniszterrel egyetértésben rendeletben szabályozza
 
 - a) a különleges táplálkozási célú élelmiszerek előállítására és forgalomba hozatalára;
-- b) azon feltételekre, amelyeknek nem megfelelő étrend-kiegészítők csak gyógyszertárban vagy jogszabályban meghatározott feltételeknek megfelelő üzletekben forgalmazhatóak;
-- c) a b) pont alapján meghatározott feltételeknek nem megfelelő étrend-kiegészítő forgalmazásra jogosultak körének meghatározására, valamint a forgalmazásra jogosult üzletekre vonatkozó feltételekre;
+- b)
+- c)
 - d) a vitaminok, ásványi anyagok és bizonyos egyéb anyagok élelmiszerekhez történő hozzáadására, az ilyen élelmiszerek bejelentésére, értékelésére
 - e) az étrend-kiegészítők előállítására és forgalomba hozatalára
 
@@ -2040,6 +2001,10 @@ vonatkozó előírásokat.
 (4) E törvénynek a Módtv. által hatályon kívül helyezett 38. § (1) bekezdés 20. pontját és 38. § (6) bekezdését a hatályvesztését megelőzően teljesítendő felügyeleti díj bevallási kötelezettség tekintetében a hatályvesztését követően is alkalmazni kell.
 
 (5) E törvénynek a Módtv. által módosított 47/C. § (1) bekezdése szerinti jelentés 2025. január 1-jét követően is tartalmazza az élelmiszerlánc-felügyeleti szerv saját bevételét képező felügyeleti díj felhasználását.
+
+76/E. § (1) Az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény, valamint a mezőgazdasági és élelmiszeripari termékek vonatkozásában a beszállítókkal szemben alkalmazott tisztességtelen forgalmazói magatartás tilalmáról szóló 2009. évi XCV. törvény módosításáról szóló 2026. évi XCVIII. törvénnyel (a továbbiakban: Módtv2.) megállapított 38/I. § szerinti adatszolgáltatási kötelezettséget első alkalommal 2028. május 31. napjáig kell teljesíteni a 2027. év vonatkozásában.
+
+(2) A Módtv2. hatálybalépését megelőző napon hatályos 38/I. § (1) bekezdés a) pontja szerinti kötelezettséget a 2026. év vonatkozásában 2027. május 31. napjáig kell teljesíteni, azzal, hogy az élelmiszerhulladék-csökkentési tervet az élelmiszerlánc-felügyeleti szerv részére kell benyújtani.
 
 ### Az Európai Unió jogának való megfelelés
 
@@ -2068,6 +2033,7 @@ vonatkozó előírásokat.
 - u) az élelmiszer- és takarmányjog, valamint az állategészségügyi és állatjóléti szabályok, a növényegészségügyi szabályok, és a növényvédő szerekre vonatkozó szabályok alkalmazásának biztosítása céljából végzett hatósági ellenőrzésekről és más hatósági tevékenységekről, továbbá a 999/2001/EK, a 396/2005/EK, az 1069/2009/EK, az 1107/2009/EK, az 1151/2012/EU, a 652/2014/EU, az (EU) 2016/429 és az (EU) 2016/2031 európai parlamenti és tanácsi rendelet, az 1/2005/EK és az 1099/2009/EK tanácsi rendelet, valamint a 98/58/EK, az 1999/74/EK, a 2007/43/EK, a 2008/119/EK és a 2008/120/EK tanácsi irányelv módosításáról, és a 854/2004/EK és a 882/2004/EK európai parlamenti és tanácsi rendelet, a 89/608/EGK, a 89/662/EGK, a 90/425/EGK, a 91/496/EGK, a 96/23/EK, a 96/93/EK és a 97/78/EK tanácsi irányelv és a 92/438/EGK tanácsi határozat hatályon kívül helyezéséről szóló, 2017. március 15-i (EU) 2017/625 európai parlamenti és tanácsi rendelet,
 - v) a gyógyszeres takarmányok előállításáról, forgalomba hozataláról és felhasználásáról, a 183/2005/EK európai parlamenti és tanácsi rendelet módosításáról, valamint a 90/167/EGK tanácsi irányelv hatályon kívül helyezéséről szóló, 2018. december 11-i (EU) 2019/4 európai parlamenti és tanácsi rendelet,
 - w) az (EU) 2017/625 európai parlamenti és tanácsi rendeletnek a határállomásokon végzett hatósági ellenőrzések alól mentesített bizonyos állat- és árukategóriák, valamint az utasok személyes poggyászára és a természetes személyeknek küldött, nem forgalomba hozatalra szánt áruk kisméretű szállítmányaira vonatkozó egyedi ellenőrzések tekintetében történő kiegészítéséről és a 142/2011/EU bizottsági rendelet módosításáról szóló, 2019. október 10-i (EU) 2019/2122 felhatalmazáson alapuló bizottsági rendelet
+- x) a fertőző állatbetegségekről és egyes állategészségügyi jogi aktusok módosításáról és hatályon kívül helyezéséről szóló, 2016. március 9-i (EU) 2016/429 európai parlamenti és tanácsi rendelet
 
 végrehajtásához szükséges rendelkezéseket állapítja meg.
 
@@ -2097,7 +2063,7 @@ való megfelelést szolgálja.
 
 81. § E törvénynek az egységes elektronikus ügyintézési rendszer kialakításához szükséges egyes törvények módosításáról szóló 2016. évi CXXI. törvénnyel megállapított 38/B. § (6) bekezdés c) pontját 2017. december 31-ig csak akkor kell alkalmazni, ha az érintett szerv az elektronikus ügyintézést az elektronikus ügyintézés és a bizalmi szolgáltatások általános szabályairól szóló 2015. évi CCXXII. törvény 108. § (2) bekezdése szerint 2018. január 1-jét megelőzően vállalta. Ezen vállalás hiányában 2017. december 31-ig az érintett szerv vonatkozásában az elektronikus kapcsolattartásra e törvény 2016. december 31-én hatályos rendelkezéseit kell alkalmazni.
 
-82. § Az élelmiszerhulladék-csökkentési tervet az annak készítésére kötelezett élelmiszer-kiskereskedő első alkalommal 2022. május 31-ig köteles elkészíteni és az ÉMK részére benyújtani.
+#### 82. §
 
 #### 83. §
 
@@ -2118,7 +2084,7 @@ E törvény alkalmazásában:
 - 1. adatelemzés: a nemzeti adatvagyonról szóló 2021. évi XCI. törvény 2. § c) pontjában meghatározott adatelemzés;
 - 1/A. alaptermék: az élelmiszer-higiéniáról szóló, 2004. április 29-i 852/2004/EK európai parlamenti és tanácsi rendelet (a továbbiakban: 852/2004/EK rendelet) 2. cikk (1) bekezdés b) pontja szerinti fogalom;
 
-1/B. állatbetegség: a fertőző állatbetegségekről és egyes állategészségügyi jogi aktusok módosításáról és hatályon kívül helyezéséről szóló, 2016. március 9-i (EU) 2016/429 európai parlamenti és tanácsi rendelet [a továbbiakban: (EU) 2016/429 európai parlamenti és tanácsi rendelet] 4. cikk 16. pontjában meghatározott betegség;
+1/B. állatbetegség: az (EU) 2016/429 európai parlamenti és tanácsi rendelet 4. cikk 16. pontjában meghatározott betegség;
 
 - 2. állat-egészségügy: az állattartással, az állatok tenyésztésével, szaporításával, levágásával, állatok etetésére szánt takarmány szállításával és forgalomba hozatalával összefüggő járványügyi, gyógyászati, állathigiéniai, állatvédelmi, szaporodásbiológiai és takarmányhigiéniai feladatok, állati eredetű élelmiszerrel, állati eredetű szaporító anyaggal, állati eredetű melléktermékkel, a zoonózisokkal és állatgyógyászati termékekkel kapcsolatos járványügyi és higiéniai feladatok, valamint az ezekkel kapcsolatos igazgatás, irányítás, szervezés, ellenőrzés, eszközellátás, továbbá az e feladatokkal összefüggő kutatást, képzést is magában foglaló tevékenységek összessége;
 - 3. állatgyógyászati készítmény (gyógyszer): bármely anyag vagy anyagok keveréke, amelyet állatok betegségeinek kezelésére vagy megelőzésére készítenek, továbbá bármely anyag vagy anyagok keveréke, amely farmakológiai, immunológiai vagy metabolikus hatások kiváltása révén az állatok valamely élettani funkciójának helyreállítása, javítása vagy módosítása, illetve orvosi diagnózis felállítása érdekében alkalmazható;
@@ -2142,7 +2108,7 @@ E törvény alkalmazásában:
 - 14. élelmiszer-csomagolóanyag: olyan anyag, amelyet az élelmiszerek burkolására, megóvására, kezelésére, szállítására használnak az élelmiszerlánc bármely szakaszában;
 - 14/A. élelmiszerekkel rendeltetésszerűen érintkezésbe kerülő anyagok és tárgyak: az 1935/2004/EK rendelet 1. cikkének 2. pontja szerinti fogalom;
 - 15. élelmiszer-előállítás: feldolgozatlan és feldolgozott termék – kivéve az alaptermék – előállítása érdekében történő alapanyag-tárolási, tisztítási, osztályozási, előkészítési, gyártástechnológiai, csomagolási, jelölési, tárolási és szállítási műveletek bármelyike;
-- 15a. élelmiszermentés: a várhatóan élelmiszer-hulladékká váló, de még emberi fogyasztásra szánt biztonságos élelmiszer a lehető legnagyobb mértékben történő hasznosítása és újraelosztása;
+- 15a.
 - 16. élelmiszer-vállalkozás: a 178/2002/EK rendelet 3. cikkének 2. pontjában meghatározott fogalom;
 - 17.
 - 18. élelmiszer-vállalkozó: a 178/2002/EK rendelet 3. cikkének 3. pontjában meghatározott fogalom;

@@ -1217,6 +1217,7 @@ az érintett földterület vonatkozásában az eredeti vételáron, e törvény 
 - h) föld végrehajtási vagy felszámolási, önkormányzati adósságrendezési eljárás keretében árverés útján történő értékesítésének szabályait;
 - i) a helyi földbizottság állásfoglalásának kialakítása során figyelembe veendő szempontok mérlegelésének módjára vonatkozó követelményeket;
 - j) a föld tulajdonjogának és a föld használati jogosultságának megszerzésével kapcsolatos hatósági eljárások részletes szabályait.
+- k) a tulajdonjog átruházására, illetve a föld tulajdonjogát érintő más jogügylet írásba foglalására, továbbá azok ingatlan-nyilvántartási bejegyzéséhez szükséges jognyilatkozatok megtételére szolgáló okmány biztonsági kellékeit, valamint kibocsátásának szabályait.
 
 73. § (1) Az egyes törvényeknek a mező- és erdőgazdasági földek forgalmával összefüggő módosításáról szóló 2018. évi CXXXVI. törvénnyel (a továbbiakban: 2018. évi CXXXVI. törvény) megállapított 23/A. §-t és 30. § (5) bekezdését a 2018. évi CXXXVI. törvény hatályba lépésekor folyamatban lévő azon eljárásokban – a megismételt eljárásokat is ideértve – kell alkalmazni, amelyek esetében a mezőgazdasági igazgatási szerv még nem kereste meg a helyi földbizottságot az állásfoglalása kiadása céljából.
 

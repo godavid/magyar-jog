@@ -82,7 +82,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 - a) elkészíti a Nemzeti Földalapba tartozó földrészletek hasznosításával kapcsolatos – a földbirtok-politikai irányelveken alapuló – középtávú stratégiai tervét;
 - b) érvényre juttatja az NFK-nak a Nemzeti Földalap feletti tevékenysége során a Kormány által elfogadott középtávú stratégiát;
-- c) véleményezi – a középtávú stratégiában és Nemzeti Vidékfejlesztési Tervben megfogalmazott célkitűzések alapján – az NFK által készített, a Nemzeti Földalapba tartozó földrészletek hasznosításával kapcsolatos éves tervet;
+- c) véleményezi – a középtávú stratégiában megfogalmazott célkitűzések alapján – az NFK által a Magyarország központi költségvetéséről szóló törvényben szereplő, a Nemzeti Földalappal kapcsolatos bevételek és kiadások fejezet alapján készített, a Nemzeti Földalapba tartozó földrészletek hasznosításával kapcsolatos éves tervet;
 - d) dönt a Nemzeti Földalapba tartozó földrészletek hasznosításával kapcsolatos egyedi ügyekben, ha az annak tárgyát képező földrészlet vagy földrészletek együttes értéke eléri a 100 millió forintot;
 - e) dönt 100 millió forintot, vagy 100 hektár térmértéket elérő földrészlet vagy földrészletek tulajdonjogának az állam javára történő megszerzésével kapcsolatos ügyekben;
 - f) dönt a 20. § (1) és (2) bekezdése, és a 21. § (2), (3), (3a) és (3d), valamint a (4) és (5) bekezdése szerinti jogügyletekről, ha az annak tárgyát képező földrészlet vagy földrészletek együttes ingatlanforgalmi értéke eléri az 5 millió forintot;
@@ -92,7 +92,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 (2) A Tanács ellátja továbbá az (1) bekezdésben meghatározottak körében a miniszter által jóváhagyott ügyrendben részére meghatározott feladatokat.
 
-(3) A Tanács tagja – a Tanács elnöke kivételével – tevékenységéért a miniszter által vezetett minisztérium helyettes államtitkári illetményének megfelelő összegű tiszteletdíjban részesül. A Tanács elnöke tevékenységéért a miniszter által vezetett minisztérium közigazgatási államtitkári illetményének megfelelő összegű tiszteletdíjban részesül.
+(3) A Tanács tagja tevékenységéért az előző naptári évben teljes munkaidőben alkalmazásban állók nemzetgazdasági bruttó átlagkeresete kétszeresének megfelelő összegű tiszteletdíjban részesül. A Tanács elnöke tevékenységéért az előző naptári évben teljes munkaidőben alkalmazásban állók nemzetgazdasági bruttó átlagkeresete háromszorosának megfelelő összegű tiszteletdíjban részesül. A Tanács elnökét és tagját a tiszteletdíj havonta illeti meg.
 
 9. § (1) A Tanács a jogait és kötelezettségeit testületként gyakorolja.
 
@@ -106,7 +106,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 (6) A Tanács üléséről összefoglaló készül, melynek a miniszter által vezetett minisztérium honlapján történő közzétételéről a Tanács elnöke az ülés napjától számított öt munkanapon belül gondoskodik. Az összefoglaló tartalmazza az ülés helyét és időpontját, az ülésen résztvevők nevét, a tárgyalt írásbeli anyagok címét és az előterjesztő megjelölését, a napirenden kívül szóba került ügyek tárgy szerinti ismertetését, a hozzászólók nevét, szavazás esetén annak tárgyát és számszerű arányát, a testületi döntés lényegét. Kérelmére az ülésen résztvevő nyilatkozatát, egyet nem értését szó szerint kell rögzíteni. Az összefoglaló mellékleteként meg kell őrizni az előterjesztést, továbbá a Tanács által hozott döntést tartalmazó iratoknak a Tanács elnöke általi aláírással ellátott eredeti egy-egy példányát.
 
-10. § (1) A Tanács elnökét és további hat tagját a miniszter nevezi ki.
+10. § (1) A Tanács elnökét és további legalább kettő, de legfeljebb hat tagját a miniszter nevezi ki.
 
 (2) A Tanács elnöke és tagja (a továbbiakban együtt: tag) magyar állampolgár lehet. A Tanács tagja nem lehet:
 
@@ -146,7 +146,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 (5) A Tanács tagja a (4) bekezdés b) pontjában megjelölt esetben az összeférhetetlenség megszüntetéséig a tisztségéből eredő jogkörét nem gyakorolhatja.
 
-### A Nemzeti Földalap ellenőrzése
+### A Nemzeti Földalap feletti tulajdonosi joggyakorlással kapcsolatos tevékenység ellenőrzése
 
 14. § (1) A Nemzeti Földalap feletti tulajdonosi joggyakorlással kapcsolatos tevékenységet az Állami Számvevőszék évente ellenőrzi.
 
@@ -247,9 +247,11 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 (3) A honvédelmi célra feleslegessé nyilvánított és az (1) bekezdésben foglaltak szerint átvett terület tényleges művelési ága megállapításának feltétele, hogy a terület szükséges környezetvédelmi, vegyvédelmi és tűzszerészeti mentesítése (a továbbiakban: mentesítés) igazolt módon megtörténjen, vagy az arra jogosult szerv hivatalosan igazolja, hogy a mentesítésre nincs szükség. Az ezzel összefüggésben felmerült költségeket az NFK viseli. A tényleges művelési ág megállapítását követően az NFK a mentesítés, valamint az ingatlan tényleges művelési ágának megállapításával és esetleges megosztásával – ide értve a szükséges változási vázrajz készítésével – kapcsolatban felmerült összes elszámolt és kimutatott költségének az adott földrészletre eső hányadát a földrészletnek a 18. § szerinti hasznosítása során a vele szerződést kötő félre hárítja, vagy vele szemben érvényesíti.
 
+(3c) A (3) bekezdésben foglaltaktól eltérően, ha az ingatlanügyi hatóság – a termőföld védelméről szóló törvény szerint – a végleges más célú hasznosítást engedélyező határozatában a beruházási célterületté nyilvánítás ellentételezése céljából az igénybevevő részére földvédelmi kompenzációként a Nemzeti Földalapba tartozó, honvédelmi célra feleslegessé nyilvánított terület mentesítésének elvégzését írja elő, az igénybevevőt terheli a mentesítéssel kapcsolatban felmerülő összes költség azzal, hogy azt az NFK-val szemben semmilyen jogcímen nem számolhatja el.
+
 (3a) A (3) bekezdésben foglaltaktól eltérően, ha a honvédelmi célra feleslegessé nyilvánított és az (1) bekezdésben foglaltak szerint átvett területet az NFK állandó jellegű növényház megvalósítása céljából kívánja hasznosítani, úgy a mentesítéssel, valamint az ingatlan művelési ágának megállapításával és esetleges megosztásával – ideértve a szükséges változási vázrajz készítését – kapcsolatban felmerült költséget az állandó jellegű növényházat megvalósító beruházó viseli, de az elszámolt és kimutatott költség összege az ingatlan hasznosításáért járó ellenszolgáltatás összegébe beszámítható.
 
-(3b) A (3) bekezdésben foglaltaktól eltérően a mentesítéssel, valamint az ingatlan művelési ágának megállapításával és esetleges megosztásával – ideértve a szükséges változási vázrajz készítését – kapcsolatban felmerült összes elszámolt és kimutatott költséget az ingatlan használója a hasznosítási szerződésben előzetesen is átvállalhatja.
+(3b) A (3) bekezdésben foglaltaktól eltérően a mentesítéssel, valamint az ingatlan művelési ágának megállapításával és esetleges megosztásával – ideértve a szükséges változási vázrajz készítését – kapcsolatban felmerülő összes költséget az ingatlan vagyonkezelője a vagyonkezelési szerződésben előzetesen is átvállalhatja azzal, hogy azt az NFK-val szemben semmilyen jogcímen nem számolhatja el.
 
 (4) Ha a tényleges művelési ág megállapítása alapján az (1) bekezdés szerint átadott terület – ideértve az annak megosztásával kialakuló földrészleteket is – nem tartozik e törvény hatálya alá, az NFK-nak a (3) bekezdés szerinti mentesítés, valamint a földrészlet tényleges művelési ágának megállapításával és megosztásával kapcsolatos összes elszámolt és kimutatott költségét a központi költségvetésből az NFK részére a tényleges művelési ág megállapítását tartalmazó véglegessé vált ingatlanügyi hatósági döntés kézbesítését követő 30 napon belül kell megtéríteni.
 
@@ -301,7 +303,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 17/B. § Az NFK köteles az ingatlan-nyilvántartásban az állam tulajdonában lévő területek vonatkozásában a vadászterületeket nyilvántartani, azok határainak változását figyelemmel kísérni.
 
-18. § (1) Az NFK a Nemzeti Földalapba tartozó földrészletet eladással, kompenzációs tulajdonszerzési szerződéssel, haszonbérbe adással, az (5) bekezdés szerinti megbízással, az öntözéses gazdálkodásról szóló törvény szerinti üzemeltetési szerződéssel, többlethasználati megállapodással, erdőgazdálkodási haszonbérbe adással, erdőgazdálkodási integrációs szerződés vagy erdőkezelési szerződés útján, továbbá vagyonkezelésbe adással, a közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló törvény szerinti közfeladathoz rendelt vagyonkezelői jog alapításáról rendelkező szerződéssel, mintagazdasági földhasználati szerződés útján vagy cserével hasznosítja. A (9) bekezdésben, valamint a 21. és 22. §-ban meghatározott kivételekkel az NFK Nemzeti Földalapba tartozó földrészletet nyilvános pályázat vagy árverés útján adhat el, továbbá nyilvános pályázat útján adhat haszonbérbe, erdőgazdálkodási haszonbérbe vagy köthet erdőgazdálkodási integrációs szerződést.
+18. § (1) Az NFK a Nemzeti Földalapba tartozó földrészletet eladással, kompenzációs tulajdonszerzési szerződéssel, haszonbérbe adással, az (5) bekezdés szerinti megbízással, az öntözéses gazdálkodásról szóló törvény szerinti üzemeltetési szerződéssel, többlethasználati megállapodással, erdőgazdálkodási haszonbérbe adással, erdőgazdálkodási integrációs szerződés vagy erdőkezelési szerződés útján, továbbá vagyonkezelésbe adással, a közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló törvény szerinti közfeladathoz rendelt vagyonkezelői jog alapításáról rendelkező szerződéssel, mintagazdasági földhasználati szerződés útján vagy cserével hasznosítja. A (9) bekezdésben, valamint a 21. és 22. §-ban meghatározott kivételekkel az NFK Nemzeti Földalapba tartozó földrészletet nyilvános pályázat vagy árverés útján adhat el, ideértve az elektronikus árverést is, továbbá nyilvános pályázat útján adhat haszonbérbe, erdőgazdálkodási haszonbérbe vagy köthet erdőgazdálkodási integrációs szerződést.
 
 (1a) Föld vagy tanya haszonbérbe adása során a jogszabály vagy szerződés alapján fennálló előhaszonbérleti jog nem gyakorolható.
 
@@ -317,7 +319,7 @@ Az Országgyűlés az állami tulajdonban lévő termőföldvagyonnal való éss
 
 (1g) A Nemzeti Földalapba tartozó földrészlet hasznosítása során az (5) bekezdésében meghatározott megbízási szerződés és a 20/A. §-ban meghatározott mintagazdasági földhasználati szerződés jogosultjai tekintetében a mező- és erdőgazdasági földek forgalmáról szóló törvényben meghatározott birtokmaximumba nem kell beleszámítani az állam tulajdonában álló olyan földrészlet területnagyságát, amelyet a szerződés jogosultja megbízottként vagy mintagazdaságként használ.
 
-(1h) Nemzeti Földalapba tartozó földrészlet árverés útján történő értékesítése során az elővásárlásra jogosult e jogát az árverésen történő részvétellel és a felajánlott legmagasabb összegű érvényes vételi ajánlattal megegyező összegű vételi ajánlat személyesen és haladéktalanul történő megtételével gyakorolhatja e törvény végrehajtására kiadott rendeletben meghatározottak szerint.
+(1h) Nemzeti Földalapba tartozó földrészlet nyilvános árverés útján történő értékesítése során az elővásárlásra jogosult e jogát árverésen – ideértve az elektronikus árverést is – történő részvétellel és a felajánlott legmagasabb összegű érvényes vételi ajánlattal megegyező összegű vételi ajánlat megtételével gyakorolhatja e törvény végrehajtására kiadott rendeletben meghatározottak szerint.
 
 (2) Az e törvény szerinti hasznosítás során a földbirtok-politikai irányelveknek megfelelően kell eljárni.
 
@@ -525,9 +527,15 @@ adható.
 
 (2) A bevett egyház vagy annak belső egyházi jogi személye a vagyonkezelői jogot nem adhatja tovább.
 
+(3) Az e § szerinti vagyonkezelésbe, illetve tulajdonba adásról az NFK javaslata alapján a Kormány nyilvános határozattal dönt.
+
 23. § (1) A Nemzeti Földalap vagyoni körébe tartozó földrészlet tekintetében a művelési ág megváltoztatást, más célú hasznosítást vagy a rendes gazdálkodás körét meghaladó beruházást végrehajtani kizárólag az NFK előzetes hozzájárulásával lehet.
 
 (2) A Nemzeti Földalapba tartozó védett természeti területek és a Natura 2000 területek vagyonkezelésbe adására, tulajdonjogának bármely jogcímen történő átruházására csak a természetvédelemért felelős miniszter egyetértése esetén kerülhet sor. A Nemzeti Földalapba tartozó erdők tulajdonjogának bármely jogcímen történő átruházására e törvényt az Evt. előírásaival összhangban kell alkalmazni. Az állam 100%-os tulajdonában álló erdő, továbbá erdőgazdálkodási tevékenységet közvetlenül szolgáló földterület vagyonkezelésbe adásához az erdőgazdálkodásért felelős miniszter egyetértése szükséges.
+
+(3) A Nemzeti Földalapba tartozó védett természeti területek és Natura 2000 területek vagyonkezelésbe adása, illetve tulajdonjogának bármely jogcímen történő átruházása esetén a területet kizárólag a vonatkozó természetvédelmi jogszabályi előírásokban, valamint a (2) bekezdés szerinti miniszteri egyetértő nyilatkozatban a természetvédelmi jogszabályi előírások betartása érdekében meghatározott követelményeknek megfelelően lehet használni és hasznosítani.
+
+(4) A (2) bekezdés szerinti miniszteri egyetértő nyilatkozatban foglalt követelményeknek megfelelő használatot, hasznosítást a természetvédelmi kezelésért felelős szerv ellenőrzi.
 
 23/A. § (1) A Nemzeti Földalapba tartozó, művelés alól kivett védett természeti terület értékesítésére akkor van lehetőség, ha
 
