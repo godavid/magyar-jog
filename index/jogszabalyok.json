@@ -30093,6 +30093,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-cii-torveny",
+    "documentId": "2026-102-00-00",
+    "megjeloles": "2026. évi CII. törvény",
+    "cim": "egyes törvények földügyi tárgyú módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-i-torveny",
     "documentId": "2026-1-00-00",
     "megjeloles": "2026. évi I. törvény",
@@ -30317,6 +30324,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-lxxxix-torveny",
+    "documentId": "2026-89-00-00",
+    "megjeloles": "2026. évi LXXXIX. törvény",
+    "cim": "Magyarország 2027. évi központi költségvetésének megalapozásáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-lxxxv-torveny",
     "documentId": "2026-85-00-00",
     "megjeloles": "2026. évi LXXXV. törvény",
@@ -30335,6 +30349,13 @@
     "documentId": "2026-87-00-00",
     "megjeloles": "2026. évi LXXXVII. törvény",
     "cim": "az államhoz kapcsolódó vagyon és az állami hátterű finanszírozás védelme és megerősítése érdekében szükséges egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lxxxviii-torveny",
+    "documentId": "2026-88-00-00",
+    "megjeloles": "2026. évi LXXXVIII. törvény",
+    "cim": "a Magyarország 2025. évi központi költségvetéséről szóló 2024. évi XC. törvény végrehajtásáról",
     "rovidites": null
   },
   {
@@ -30370,6 +30391,34 @@
     "documentId": "2026-10-00-00",
     "megjeloles": "2026. évi X. törvény",
     "cim": "a Magyarország Kormánya és Új-Zéland Kormánya közötti légiközlekedési megállapodás kihirdetéséről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xci-torveny",
+    "documentId": "2026-91-00-00",
+    "megjeloles": "2026. évi XCI. törvény",
+    "cim": "Magyarország 2026. évi központi költségvetéséről szóló 2025. évi LXIX. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xcii-torveny",
+    "documentId": "2026-92-00-00",
+    "megjeloles": "2026. évi XCII. törvény",
+    "cim": "az 1976. szeptember 20-i 76/787/ESZAK, EGK, Euratom tanácsi határozathoz csatolt, az Európai Parlament képviselőinek közvetlen és általános választójog alapján történő választásáról szóló okmány módosításáról szóló, 2026. május 26-i (EU, Euratom) 2026/1296 tanácsi határozat kihirdetéséről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xcv-torveny",
+    "documentId": "2026-95-00-00",
+    "megjeloles": "2026. évi XCV. törvény",
+    "cim": "a Nemzeti Média- és Hírközlési Hatóság 2026. évi egységes költségvetéséről szóló 2025. évi CXV. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xcviii-torveny",
+    "documentId": "2026-98-00-00",
+    "megjeloles": "2026. évi XCVIII. törvény",
+    "cim": "az élelmiszerláncról és hatósági felügyeletéről szóló 2008. évi XLVI. törvény, valamint a mezőgazdasági és élelmiszeripari termékek vonatkozásában a beszállítókkal szemben alkalmazott tisztességtelen forgalmazói magatartás tilalmáról szóló 2009. évi XCV. törvény módosításáról",
     "rovidites": null
   },
   {

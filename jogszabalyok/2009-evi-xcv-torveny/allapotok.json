@@ -88,5 +88,14 @@
     "datum": "2026-01-01",
     "verzio": 18,
     "sha": "0dbc837346ba393025b8873580baa6c877b7d4db"
+  },
+  {
+    "datum": "2026-12-26",
+    "verzio": 19,
+    "sha": "4f63cc0ab218c46fd1d7a61a1ad6fbc4f2ccfc59",
+    "modositok": [
+      "2024. évi L. törvény",
+      "2026. évi XCVIII. törvény"
+    ]
   }
 ]

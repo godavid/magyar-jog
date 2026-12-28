@@ -333,5 +333,14 @@
     "datum": "2026-11-14",
     "verzio": 69,
     "sha": "28fdccaab46168451852608b5a6d82504cc43758"
+  },
+  {
+    "datum": "2026-12-24",
+    "verzio": 70,
+    "sha": "1e7a395a96f7b8b0f534301e7991f104ad0eeb0b",
+    "modositok": [
+      "2010. évi CXXX. törvény",
+      "2026. évi LXXXIX. törvény"
+    ]
   }
 ]

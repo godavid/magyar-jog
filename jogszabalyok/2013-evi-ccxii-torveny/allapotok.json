@@ -268,5 +268,15 @@
     "datum": "2026-09-27",
     "verzio": 56,
     "sha": "6f08c7aad737f6a1eca774ca5e2fc445566feafc"
+  },
+  {
+    "datum": "2026-12-26",
+    "verzio": 57,
+    "sha": "4f63cc0ab218c46fd1d7a61a1ad6fbc4f2ccfc59",
+    "modositok": [
+      "2024. évi XIX. törvény",
+      "2024. évi LXXX. törvény",
+      "2026. évi CII. törvény"
+    ]
   }
 ]
