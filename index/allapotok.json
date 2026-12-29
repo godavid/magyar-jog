@@ -147292,6 +147292,14 @@
       "datum": "2026-12-26",
       "verzio": 0,
       "sha": "4f63cc0ab218c46fd1d7a61a1ad6fbc4f2ccfc59"
+    },
+    {
+      "datum": "2026-12-27",
+      "verzio": 2,
+      "sha": "a33ba819d1c09f789fafe3a226f0649cdb334b62",
+      "modositok": [
+        "2010. évi CXXX. törvény"
+      ]
     }
   ],
   "2026-evi-xci-torveny": [
@@ -147322,6 +147330,48 @@
       "modositok": [
         "2010. évi CXXX. törvény"
       ]
+    }
+  ],
+  "2026-evi-cix-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
+    }
+  ],
+  "2026-evi-cv-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
+    }
+  ],
+  "2026-evi-cvii-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
+    }
+  ],
+  "2026-evi-cviii-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
+    }
+  ],
+  "2026-evi-cx-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
+    }
+  ],
+  "2026-evi-cxii-torveny": [
+    {
+      "datum": "2026-12-29",
+      "verzio": 0,
+      "sha": "7ae746109e87fa4d88575fa560389a35fc9b6b7d"
     }
   ]
 }
