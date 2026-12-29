@@ -12,7 +12,7 @@ az épített környezet meghatározza az életminőségünket és a helyi, nemze
 
 a magyar építészeti alkotások körül vesznek bennünket, társadalmi korlátok nélkül elérhetők mindannyiunk számára, így rajtuk keresztül fogadható be leginkább akadálytalanul a nemzeti kultúra,
 
-az államnak nemcsak lehetősége, de feladata is, hogy az épített örökség megőrzése és gyarapítása során a polgári jó ízlést érvényesítse, e célunk megvalósítása során a nemzeti építészet leghaladóbb hagyományait képviselő életművek – Kós Károly, Lechner Ödön és Makovecz Imre építészete – a minta és a zsinórmérték,
+az államnak nemcsak lehetősége, de feladata is, hogy az épített örökség megőrzése és gyarapítása során a nemzeti építészet leghaladóbb hagyományait képviselő életművek – a magyar építészet kiemelkedő alkotóinak életműve – a minta és a zsinórmérték,
 
 az új törvény megalkotásával is hozzájárulunk az Alaptörvény Nemzeti Hitvallásában leírtak teljesedéséhez,
 
@@ -168,7 +168,7 @@ E törvény célja
 - d) hogy a település már beépítésre kijelölt területén belül nincs olyan szabad, építési tevékenységgel nem érintett terület vagy barnamezős terület, amely az új beépítést előirányzó rendeltetésnek és használatnak megfelel, és
 - e) a Magyarország és egyes kiemelt térségeinek területrendezési tervéről szóló 2018. évi CXXXIX. törvény (a továbbiakban: Trtv.) új beépítésre szánt terület kijelölésére vonatkozó követelményeinek teljesülését.
 
-(4) Kiemelt közérdek esetében az (1) bekezdés b) pontjában, a (2) bekezdésben és a (3) bekezdés c) és e) pontjában foglaltak teljesülése alól az országos főépítész országos főépítészi véleményében – részletes indokolás mellett – felmentést adhat, amellyel szemben az önkormányzati rendelet elfogadását követően, egyéni jogsérelem esetén az érintett bírósághoz fordulhat vagy a törvényességi felügyeletet gyakorló kormányhivatalnál eljárást kezdeményezhet.
+(4) Kiemelt közérdek vagy kiemelt beruházás esetében az (1) bekezdés b) pontjában, a (2) bekezdésben és a (3) bekezdés a), c) és e) pontjában foglaltak teljesülése alól az országos főépítész országos főépítészi véleményében – részletes indokolás mellett – felmentést adhat, amellyel szemben az önkormányzati rendelet elfogadását követően, egyéni jogsérelem esetén az érintett bírósághoz fordulhat vagy a törvényességi felügyeletet gyakorló kormányhivatalnál eljárást kezdeményezhet.
 
 #### 9. § [A barnamezős területek elsődlegességének elve]
 
@@ -280,7 +280,7 @@ E törvény alkalmazásában:
 - 18. építésgazdaság: a nemzetgazdaság része, gazdasági ág, amely magába foglalja az építőipar, az építési alapanyag kitermelés, előállítás és az építési termék, gyártás, a mérnöki-műszaki szolgáltatások, az ingatlanhasznosítás és üzemeltetés követelményeit, szereplőit, azok tevékenységét, továbbá az építésgazdaság körébe tartozó kutatást, műszaki fejlesztést és ezek eredményének alkalmazását, az építésgazdasággal kapcsolatos feladatokat, hatásköröket és hatósági jogköröket, továbbá a vonatkozó szabályokat, érvényre juttatásukat, az ellenőrzést;
 - 19. építésgazdaság irányítása: az az igazgatási tevékenység, amelynek során az állam ellátja az építőipar és az építési terméket, építési alapanyagot előállító ipar ágazati irányításával, minőségellenőrzésével kapcsolatos feladatokat, különös tekintettel az építési termék teljes életciklusának végigkövetésére a tervezés, a kivitelezés, az üzemeltetés és az újrahasznosítás során;
 - 20. építésgazdaság szereplői: azok a természetes vagy jogi személyek, jogi személyiséggel nem rendelkező szervezetek, akik az építésgazdaság körébe tartozó feladatok és tevékenységek vonatkozásában, annak bármely szakaszában tevékenységet végeznek;
-- 21. építési beruházás: építmény, építményrész, épületegyüttes, tájépítészeti alkotás, zöldinfrastruktúra beruházás építési tevékenység útján történő megvalósításával, felújításával, átalakításával, bővítésével, helyreállításával, újjáépítésével, korszerűsítésével, karbantartásával, lebontásával vagy a kapcsolódó építésgazdasági tevékenységgel összefüggésben végzett jogi, gazdasági, műszaki, építészeti és építésüggyel összefüggő tevékenységek összessége;
+- 21. építési beruházás: építmény, építményrész, épületegyüttes, tájépítészeti alkotás, zöldinfrastruktúra beruházás építési tevékenység útján történő megvalósításával, felújításával, átalakításával, bővítésével, helyreállításával, újjáépítésével, korszerűsítésével, karbantartásával, lebontásával vagy a kapcsolódó építésgazdasági szereplők tevékenységével összefüggésben végzett jogi, gazdasági, műszaki, építészeti és építésüggyel összefüggő tevékenységek;
 - 22. építési munkaterület: az építőipari kivitelezési tevékenység végzésének az építtető által a fővállalkozó kivitelezőnek, alvállalkozói szerződés esetén a megrendelő vállalkozó kivitelező által az alvállalkozónak átadott helye; ennek minősül a munkaszervezéssel összefüggő felvonulási, előkészítési, valamint a tevékenység végzéséhez szükséges építési anyagok, gépek, szerkezetek, szerelvények és felvonulási építmények elhelyezésére és az előkészítő technológiai munkafolyamatok elvégzésére szolgáló terület is;
 - 23. építési napló: az építőipari kivitelezési tevékenység megkezdésétől annak befejezéséig vezetett, hatósági és bírósági eljárásban felhasználható, a szerződés tárgya szerinti építőipari kivitelezési tevékenység teljes folyamatát lekövető, jogszabályban meghatározott tartalmú és formájú igazoló dokumentum;
 - 24.
@@ -308,9 +308,10 @@ E törvény alkalmazásában:
 - 42. épület: olyan építmény, amely szerkezeteivel fedett teret, helyiséget vagy ezek együttesét zárja körül meghatározott rendeltetés vagy rendeltetésével összefüggő tevékenység céljából;
 - 43. fejlesztési akcióterület: a település közigazgatási területén belül lehatárolt, a rövid, közép- és hosszú távú fejlesztési célok megvalósítását szolgáló területegység;
 - 44. fejlesztési céladat: a rövid, közép- és hosszú távú fejlesztési célhoz és feladathoz rendelt, a fejlesztési cél eredményét jelző mérhető adat, amely eléréséért a fejlesztési cél és feladat meghatározásra került;
-- 45. felújítás: meglévő építmény, építményrész, önálló rendeltetési egység, helyiség rendeltetésszerű és biztonságos használhatóságának, valamint üzembiztonságának megtartása érdekében végzett, az építmény térfogatát nem növelő építési tevékenység, ide nem értve az építmény teljes vagy alapokig – akár egyszerre, akár szakaszonként – történő elbontását és újraépítését;
+- 45. felújítás: meglévő építmény, építményrész, önálló rendeltetési egység, helyiség rendeltetésszerű és biztonságos használhatóságának, valamint üzembiztonságának megtartása érdekében végzett, az építmény térfogatát nem növelő építési tevékenység, ide nem értve az építmény, építményrész teljes vagy alapokig – akár egyszerre, akár szakaszonként – történő elbontását és újraépítését;
 - 46. felvonulási építmény: építmény, tájépítészeti alkotás építőipari kivitelezési tevékenységét szolgáló, annak befejezéséig fenntartható építmény;
 - 47. fenntartható használat: az építészeti örökség olyan módon történő használata – ideértve a kármegelőző és kárcsökkentő tevékenységeket is –, amely nem haladja meg a szakmailag indokolt mértéket és nem vezet az örökség elemeinek állapotromlásához, így biztosítva fennmaradásukat a jelen és jövő nemzedékek számára;
+- 47a. fenntartható közlekedésre alapozott fejlesztési terület: Budapesten, a budapesti agglomerációban, megyei jogú város és annak a közigazgatási határától mért 20 km-es agglomerációs zónájában elhelyezkedő kötöttpályás, vagy nagy kapacitású és kiszámítható közösségi közlekedési ellátottsággal rendelkező, valamint az azt kiegészítő gyalogos, kerékpáros és mikromobilitási közlekedési módokkal kiszolgálható területegység, amely funkcionális komplexitással rendelkező kompakt településszerkezet kialakítása vagy megerősítése érdekében a beépítési intenzitás növelésére, valamint a lakó-, intézményi, kereskedelmi, szolgáltatási és munkahelyi rendeltetések térbeli koncentrációjára közlekedési hatástanulmánnyal igazoltan alkalmas;
 - 48. forgalmazó: olyan kereskedő, aki vagy amely az értékesítési láncban az előállítótól, gyártótól vagy importőrtől eltérő természetes vagy jogi személy, aki vagy amely forgalmazza az építési anyagot;
 - 49. fővállalkozó kivitelező: az építtetővel kivitelezési szerződést kötő, építőipari kivitelezési tevékenységet végző vállalkozó kivitelező;
 - 50. fogyatékossággal élő személy: az a személy, aki megfelel a fogyatékos személyek jogairól és esélyegyenlőségük biztosításáról szóló 1998. évi XXVI. törvény 4. § a) pontjában foglalt feltételeknek;
@@ -328,18 +329,19 @@ E törvény alkalmazásában:
 - 62. hirdetőoszlop: kör alaprajzú, vertikálisan tagolt, szélesség-magasság arányát tekintve közel 1:3 arányú, kombinált anyagú reklámhordozót tartó berendezés, amelynek a reklámhordozó kihelyezésének módjától függően különböző típusai vannak;
 - 63. hozzátartozó: a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) szerinti hozzátartozó;
 - 64. importőr: a 305/2011/EU európai parlamenti és tanácsi rendelet 2. cikk 21. pontja szerinti személy vagy szervezet;
-- 65. információs vagy más célú berendezés: minden olyan, a helyi építési szabályzatban meghatározott berendezés, amely részben reklámnak nem minősülő információs cél vagy egyéb cél megvalósításával közérdeket is szolgál;
+- 65. információs vagy más célú berendezés: minden olyan, a települési önkormányzat (fővárosban a fővárosi önkormányzat) rendeletében meghatározott berendezés, amely részben reklámnak nem minősülő információs cél vagy egyéb cél megvalósításával közérdeket is szolgál;
 - 66. jelentős mértékben átépítésre kerülő terület: a barnamezős terület, valamint a használaton kívüli és alulhasznosított beépítésre szánt terület, amely a helyi építési szabályzattal összhangban, vagy a terület újraszabályozását követően környezeti és műszaki beavatkozással értéknövelt, a kialakult településszerkezethez és településképhez illeszkedő területté alakítható;
-- 67. kiemelt közérdek: katonai, honvédelmi, nemzetbiztonsági, rendvédelmi, katasztrófavédelmi, energetikai, oktatási, egészségügyi vagy vízgazdálkodási cél megvalósítása, továbbá a legalább 100 milliárd forint költségigényű és legalább 100 új munkahely létrehozásával járó építési beruházás;
+- 66a. kékinfrastruktúra: a települési zöldinfrastruktúra részét képező természetes és természetközeli mesterséges vízfelületek, valamint a csapadékvíz és az árhullám többletvizének helyben tartását, beszivárogtatását, késleltetett elvezetését vagy hasznosítását szolgáló, természetközeli kialakítású létesítmények – így különösen a vízfolyás, az állóvíz, a vizes élőhely, az esővízkert, valamint a nyílt, növényzettel borított csapadékvíz-szikkasztó és -elvezető rendszer – összessége;
+- 67. kiemelt közérdek: katonai, honvédelmi, nemzetbiztonsági, védelmi ipari, rendvédelmi, katasztrófavédelmi, energetikai, lakásépítési, oktatási, nevelési, kulturális, örökségvédelmi, egészségügyi, szociális, sport, egyházi, nemzetiségi, vízgazdálkodási, vagy vízvédelmi cél megvalósítása, továbbá a legalább 100 milliárd forint költségigényű és legalább 100 új munkahely létrehozásával járó építési beruházás;
 - 68. kiemelten közérdekű beruházás: olyan építési beruházás, amely kiemelt közérdek megvalósítását szolgálja;
 - 69. kiemelt nemzeti emlékhely: a nemzet és a magyar állam történelmében kiemelkedő jelentőségű nemzeti emlékhely, amelyet az Országgyűlés törvénnyel kiemelt nemzeti emlékhellyé nyilvánít;
 - 70. kioszk: a gazdasági reklámtevékenység alapvető feltételeiről és egyes korlátairól szóló 2008. évi XLVIII. törvény (a továbbiakban: Grt.) 3. § n) pontja szerinti sajtótermék kiskereskedelmi forgalmazására, vagy hideg, illetve meleg étel és ital árusítására, vagy virág, ajándék árusítására, illetve turisztikai funkciók biztosítására irányuló tevékenység folytatására szolgáló, nem mozgó, más üzletektől elkülönült, közterületen vagy közhasználatú területen elhelyezett, önálló építmény, létesítmény;
 - 71. közeli hozzátartozó: a Ptk. szerinti közeli hozzátartozó;
-- 72. közhasználatú építmény, építményrész, terület, tájépítészeti alkotás: az olyan építmény, építményrész, terület vagy tájépítészeti alkotás, amely
+- 72. közhasználatú építmény, építményrész, terület, tájépítészeti alkotás: a telek azon része, melyet az önkormányzattal kötött településrendezési szerződés alapján a tulajdonos megnyit a közhasználat számára, vagy az olyan építmény, építményrész, terület vagy tájépítészeti alkotás, amely
   - a) egy vagy több, a település, településrész ellátását szolgáló funkciót tartalmaz,
   - b) használata meghatározott esetekben kötelező, illetve elkerülhetetlen, jellemzően oktatási, egészségügyi, szociális, kulturális, hitéleti, sport, pénzügyi, kereskedelmi, szolgáltatási, közigazgatási, igazságszolgáltatási célú építmények, vagy
   - c) törvényben vagy kormányrendeletben közszolgáltatásként meghatározott;
-- 73. közterület: a szomszédjogok és a tulajdonjog korlátainak különös szabályairól szóló törvény szerinti reklámcélú hasznosítási jog gyakorlásával igénybe vett légi tér kivételével közhasználatra szolgáló minden olyan állami vagy önkormányzati tulajdonban álló földterület, amelyet az ingatlan-nyilvántartás ekként tart nyilván;
+- 73. közterület: közhasználatra szolgáló minden olyan állami vagy önkormányzati tulajdonban álló földterület, amelyet az ingatlan-nyilvántartás ekként tart nyilván;
 - 74. közművelődési célú hirdetőoszlop: olyan hirdetőoszlop, amely létesítésének célját tekintve kizárólag közművelődési intézmények által folytatott közösségi közművelődési tevékenység vagy e közösségi közművelődési tevékenység keretében szervezett egyes kulturális programok, rendezvények népszerűsítésére irányuló információk közzétételére szolgál és kizárólag e célra használják;
 - 75. reklám közzététele: a reklám reklámozás céljából történő megismerhetővé tétele akár nagyobb nyilvánosság, akár egyedi címzett számára;
 - 76. lakóépület: olyan épület, amelynek hasznos alapterülete több, mint 50%-ban lakófunkciót tartalmaz;
@@ -484,7 +486,7 @@ sajátos településrendezési, telekalakítási és építési előírásokat �
 
 (3) A településfejlesztésért és településrendezésért felelős miniszter
 
-- a) ellátja az országos főépítészen keresztül az országos tájépítész, a balatoni főtájépítész, az állami főépítészek, a területi építészeti és településrendezési tervtanácsok, valamint a főmérnökök szakmai irányítását, és
+- a) ellátja az országos főépítészen keresztül az országos tájépítész, a Balatoni főtájépítész, a Balatoni főépítész, az állami főépítészek, a területi építészeti és településrendezési tervtanácsok, valamint a főmérnökök szakmai irányítását, és
 - b) szakmai segítséget nyújt az országos főépítészen keresztül az önkormányzati főépítészek és a helyi építészeti tervtanácsok munkájához.
 
 (4) A településkép védelméért felelős miniszter elősegíti – a környezetvédelemért, a víziközművekért, a vízgazdálkodásért, a klímavédelemért, a természetvédelemért, valamint az erdőgazdálkodásért felelős miniszter bevonásával – a települési zöldinfrastruktúra megőrzését, fejlesztését és védelmét.
@@ -511,12 +513,14 @@ A kulturális örökség védelméért felelős miniszter
 (2) A települési önkormányzat képviselő-testülete a fenti feladatainak keretében
 
 - a) településfejlesztési tervet, kézikönyvet és helyi építési szabályzatot fogad el, meghatározza a helyi értékvédelem tárgyait és helyi szabályait, továbbá gondoskodik azok szükséges módosításáról, valamint a helyi építészeti örökség elemeit védetté nyilvánítja és védettségüket megszünteti,
-- b) településképi véleményezési vagy bejelentési eljárásban érvényesíti a településképi követelményeket, valamint a követelmények nem teljesítése esetén kötelezést és bírságot állapít meg, és
+- b) településképi véleményezési vagy bejelentési eljárásban érvényesíti a településképi követelményeket, településképi bejelentési eljárásban érvényesíti a reklámeszközök elhelyezésére vonatkozó követelményeket, valamint a követelmények nem teljesítése esetén településkép-érvényesítési eszközöket alkalmaz, és
 - c) törvényben meghatározott módon – a helyi jogszabályi követelmények építési tevékenységek során való érvényesítése érdekében – önkormányzati főépítészt alkalmaz, és helyi építészeti tervtanácsot működtet.
 
 (3) A fővárosi kerületi önkormányzat, valamint a fővárosi önkormányzat által közvetlenül igazgatott terület tekintetében és a törvényben meghatározott egyéb esetekben a fővárosi önkormányzat a (2) bekezdés szerinti jogokat gyakorolja azzal, hogy a helyi építési szabályzatának elnevezése kerületi építési szabályzat.
 
-(4) A fővárosi önkormányzat közgyűlése – a (3) bekezdés szerinti helyi építési szabályzatok mellett – településfejlesztési tervet, kézikönyvet és fővárosi rendezési szabályzatot fogad el, önkormányzati főépítészt alkalmaz és helyi építészeti tervtanácsot működtet. A fővárosi rendezési szabályzat keretszabályokat rögzít, amely építési jogot nem keletkeztet.
+(4) A fővárosi önkormányzat közgyűlése – a (3) bekezdés szerinti helyi építési szabályzatok mellett – településfejlesztési tervet, kézikönyvet és fővárosi rendezési szabályzatot fogad el, önkormányzati főépítészt alkalmaz és helyi építészeti tervtanácsot működtet. A fővárosi rendezési szabályzat építési jogot nem keletkeztető településrendezési keretszabályokat rögzít, valamint a fővárosi rendezési szabályzatban megállapított területeken a gépjármű-elhelyezésre vonatkozó követelményeket, amely előírásokat a közigazgatási eljárásokban közvetlenül alkalmazni kell.
+
+(5) A fővárosi önkormányzat közgyűlése által megállapított településképi követelmények, valamint településkép-érvényesítési eszközök tekintetében a fővárosi önkormányzat jár el. A fővárosi önkormányzat az általa lefolytatott eljárása során szükség esetén kikérheti a kerületi önkormányzat véleményét is.
 
 #### 23. § [Országos közérdek érvényesítése]
 
@@ -532,7 +536,7 @@ Ha kiemelt közérdekből szükséges, törvény a települési önkormányzatot
 
 (2) A mérnöki és építészeti tevékenységet a kamara tagja az ország egész területén végezheti.
 
-(3) Ha az e törvény szerinti szakmagyakorlási tevékenységet, valamint az (1) bekezdésben megjelölt mérnöki és építészeti tevékenységet cég vagy egyéni vállalkozó (a továbbiakban együtt: vállalkozás) főtevékenységként folytatja, akkor – a főtevékenységnek cég esetén a cégjegyzékbe való bejegyzését, egyéni vállalkozó esetén az egyéni vállalkozók nyilvántartásában történő rögzítését követő 5 munkanapon belül – köteles a tevékenységét a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló 2009. évi LXXVI. törvény (a továbbiakban: Szolgtv.) rendelkezései szerint bejelenteni a székhelye szerint illetékes területi kamarának. A területi kamara a vállalkozást nyilvántartásba veszi.
+(3) Ha az e törvény szerinti szakmagyakorlási tevékenységet, valamint az (1) bekezdésben megjelölt mérnöki és építészeti tevékenységet cég vagy egyéni vállalkozó (a továbbiakban együtt: vállalkozás) üzletszerűen gazdasági tevékenységként folytatja, akkor – a tevékenységnek cég esetén a cégjegyzékbe való bejegyzését, egyéni vállalkozó esetén az egyéni vállalkozók nyilvántartásában történő rögzítését követő 5 munkanapon belül – köteles a tevékenységét a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló 2009. évi LXXVI. törvény (a továbbiakban: Szolgtv.) rendelkezései szerint bejelenteni a székhelye szerint illetékes területi kamarának. A területi kamara a vállalkozást nyilvántartásba veszi.
 
 (4) Kamarai tagság nélkül végezhetnek mérnöki és építészeti tevékenységet
 
@@ -810,6 +814,8 @@ rendelkezik.
 
 (8) Az országos kamarák szerve az egyes feladatai ellátásának elősegítésére tanácsadó, döntés-előkészítő testületeket hozhat létre.
 
+(9) Az elsőfokú etikai-fegyelmi bizottság az országos kamarák mellett működik, azokhoz kizárólag szervezetileg kapcsolódik. Az elsőfokú etikai-fegyelmi bizottság adminisztratív működését az országos kamarák biztosítják.
+
 #### 34. § [Az országos kamarák tisztségviselői és a főtitkárság]
 
 (1) Az országos kamarák tisztségviselői: az elnök, az alelnök vagy alelnökök, az országos elnökség tagjai, a főtitkár, az országos felügyelőbizottság elnöke és tagjai, valamint a másodfokú etikai-fegyelmi bizottság elnöke és tagjai.
@@ -950,7 +956,7 @@ ha nem áll büntetőügyben hozott ítélet alapján foglalkozástól való elt
 
 (2) Az (1) bekezdés c) pontja szerinti viszonosság fennállásáról a kamara nyilatkozik.
 
-(3) A kamarai felvételre jogosító feltétel elsősorban a szakterületnek megfelelő szakirányú képzést nyújtó egyetemen vagy főiskolán szerzett oklevél, vagy azzal egyenértékűnek elismert diploma. Az építésügyi és az építésüggyel összefüggő szakmagyakorlási tevékenységekről szóló kormányrendelet ettől eltérő képzési feltételeket is meghatározhat.
+(3) A kamarai felvételre jogosító feltétel a szakterületnek megfelelő szakirányú képzést nyújtó egyetemen vagy főiskolán szerzett oklevél vagy azzal egyenértékűnek elismert diploma.
 
 (4) Nem tagadható meg a kamarai felvétele annak, aki az (1)–(3) bekezdésben meghatározott feltételekkel rendelkezik, és nem esik az (5) bekezdésben foglalt tiltó rendelkezések hatálya alá.
 
@@ -968,7 +974,9 @@ ha nem áll büntetőügyben hozott ítélet alapján foglalkozástól való elt
 
 (9) A tagfelvételi kérelmet írásban ahhoz a területi kamarához kell előterjeszteni, amelynek területén a tevékenységet folytató természetes személy lakóhelye van. A kamarába való felvételről a területi kamara elnöksége a törvényi feltételek igazolása után 30 napon belül határoz. A felvételt megtagadó határozat ellen a kérelmező a döntés közlésétől számított 15 napon belül az országos kamarákhoz fellebbezhet. A fellebbezést 30 napon belül el kell bírálni.
 
-(10) A kamara tagját lakóhelye megváltozása esetén – kérelmére – az illetékes területi kamarához kell átjegyezni. Az átjegyzési kérelmet a lakóhelyváltozástól számított 30 napon belül annál a kamaránál kell előterjeszteni, ahol a kérelmezőt a lakóhelyváltozást megelőzően tagként nyilvántartották. Az átjegyzéssel a kérelmező előző területi kamarai tagsága megszűnik.
+(10) A kamara tagját lakóhelye megváltozása esetén kérelmére az illetékes területi kamarához kell átjegyezni. Az átjegyzési kérelmet a lakóhelyváltozástól számított 30 napon belül annál a kamaránál kell előterjeszteni, ahol a kérelmezőt a lakóhelyváltozást megelőzően tagként nyilvántartották. Ha a kamara tagja az átjegyzését a megszabott határidőn belül nem kérelmezi, a kérelmezőt nyilvántartó kamara titkára kezdeményezi átjegyzését az új lakóhely szerinti területi kamara titkáránál, aki a törvényi feltételek fennállása esetén az átjegyzést elvégzi. Az átjegyzéssel az előző területi kamarai tagság megszűnik.
+
+(10a) Az a magyar állampolgár, aki nem rendelkezik magyarországi lakóhellyel, de a 40. § (1)–(5) bekezdésében foglaltaknak egyebekben megfelel és vállalja, hogy az e törvényben és a végrehajtására kiadott jogszabályokban meghatározott, a kamarai tagsággal járó kötelezettségeknek eleget tesz, a kamarai tagok közé felvehető. E kamarai tagokat a budapesti illetékességi területtel rendelkező területi kamarák tartják nyilván.
 
 (11) A területi kamara titkára bejelentés esetén hatósági ellenőrzés keretében vizsgálja, egyéb esetben vizsgálhatja, hogy a kamarai tagnak a személyiadat- és lakcímnyilvántartást kezelő szerv nyilvántartásában szereplő lakóhelye egyezik-e a polgárok személyi- és lakcímadatait tartalmazó nyilvántartásban foglaltakkal, székhelye egyezik-e a cégnyilvántartásban foglaltakkal.
 
@@ -1020,7 +1028,7 @@ ha nem áll büntetőügyben hozott ítélet alapján foglalkozástól való elt
 
 (2) A fegyelmi felelősséget az elkövetés idején hatályban lévő jogszabályok és kamarai szabályzatok szerint kell elbírálni. Ha az elbíráláskor hatályban lévő rendelkezések enyhébb elbírálást tesznek lehetővé, abban az esetben az elbíráláskor hatályban lévő rendelkezéseket kell alkalmazni.
 
-(3) A 24. § (4) bekezdés a) pontja szerinti személyekkel szemben etikai-fegyelmi eljárás kizárólag – a kamarai szabályzatok keretein kívül – a szakmai szabályok megszegésével elkövetett fegyelmi vétség esetén folytatható le, azzal, hogy
+(3) A 24. § (4) bekezdés a) és e) pontja szerinti személyekkel szemben etikai-fegyelmi eljárás kizárólag – a kamarai szabályzatok keretein kívül – a szakmai szabályok megszegésével elkövetett fegyelmi vétség esetén folytatható le, azzal, hogy
 
 - a) a tagsági viszony legfeljebb egy évig történő felfüggesztése helyett a tevékenység folytatásának egy évig történő megtiltása, valamint
 - b) a kamarából történő kizárás fegyelmi büntetés helyett a tevékenység folytatásának megtiltása
@@ -1106,7 +1114,7 @@ folytatja le.
 
 (6) A hároméves határidőt a büntetőeljárásnak a bíróság jogerős ügydöntő határozatával vagy véglegessé vált nem ügydöntő végzésével történő befejezésétől, valamint az ügyészségnek, az NVVH-nak vagy a nyomozó hatóságnak a feltételes ügyészi felfüggesztés vagy közvetítői eljárás céljából történő felfüggesztéséről szóló, valamint további jogorvoslattal nem támadható eljárást megszüntető határozata meghozatalától kell számítani.
 
-(7) Az etikai-fegyelmi eljárást annak megindításától számított 90 napon belül be kell fejezni.
+(7) Az etikai-fegyelmi eljárás lefolytatására 90 nap áll rendelkezésre, amelyet az eljáró tanács elnöke 30 nappal meghosszabbíthat, ha a tényállás tisztázása vagy az ügy összetettsége ezt szükségessé teszi.
 
 (8) A fegyelmi tanács végzésében visszautasítja a panaszt, ha
 
@@ -1133,7 +1141,7 @@ folytatja le.
 
 (7) Az eljárás alá vont személy és képviselője a tárgyalás bármely szakában bizonyítási indítványt tehet.
 
-(8) Az etikai-fegyelmi tárgyalásról jegyzőkönyvet kell készíteni. A fegyelmi tanács elrendelheti a tárgyalás anyagának hangszalagra történő rögzítését. Ez esetben a tárgyalásról készült jegyzőkönyvet 8 napon belül el kell készíteni.
+(8) Az etikai-fegyelmi tárgyalásról jegyzőkönyvet kell készíteni. A fegyelmi tanács elrendelheti a tárgyalás anyagának hangszalagra történő rögzítését. Ez esetben a tárgyalásról készült jegyzőkönyvet 15 napon belül el kell készíteni.
 
 (9) Amennyiben az etikai-fegyelmi eljárás előkészítése során a fegyelmi tanács elnöke megállapítja, hogy a kötelességszegés kisebb súlyú, tájékoztatja az eljárás alá vont személyt, illetve annak képviselőjét, hogy a kötelezettségszegés egyidejű elismerése mellett tárgyalástartáshoz fűződő jogáról lemondhat. Ez esetben a fegyelmi tanács figyelmeztetésnél súlyosabb szankciót nem alkalmazhat.
 
@@ -1184,11 +1192,11 @@ folytatja le.
 
 (12) A másodfokon eljáró fegyelmi tanács az első fokú határozatot helybenhagyja, megváltoztatja, vagy megsemmisíti.
 
-(13) Ha az elsőfokú határozat megalapozatlan, a tényállás nincs tisztázva vagy hiányos, ellentétes az iratok tartalmával vagy helytelen ténybeli következtetést tartalmaz – és a helyes tényállás az iratok tartalma, ténybeli következtetés vagy részbizonyítás felvétele útján nem állapítható meg –, a másodfokú fegyelmi tanács az elsőfokú fegyelmi határozatot hatályon kívül helyezi és az elsőfokú fegyelmi tanácsot új eljárásra utasítja.
+(13) Ha az elsőfokú határozat megalapozatlan, a tényállás nincs tisztázva vagy hiányos, ellentétes az iratok tartalmával vagy helytelen ténybeli következtetést tartalmaz – és a helyes tényállás az iratok tartalma, ténybeli következtetés vagy részbizonyítás felvétele útján nem állapítható meg –, a másodfokú fegyelmi tanács az elsőfokú fegyelmi határozatot hatályon kívül helyezi és az elsőfokú fegyelmi tanácsot új eljárásra utasítja. A másodfokú fegyelmi tanács dönthet úgy, hogy az új eljárásban a megsemmisített határozatot hozó elsőfokú fegyelmi tanács tagjai nem vehetnek részt.
 
 (14) Hatályon kívül kell helyezni az elsőfokú fegyelmi határozatot akkor is, ha azt az elsőfokú eljárás lényeges szabályainak megsértésével hozták meg.
 
-(15) Az elsőfokú fegyelmi eljárás költségeit a területi kamarák az éves ügyteher figyelembevételével az etikai-fegyelmi szabályzatban foglaltak szerinti arányban, a másodfokú fegyelmi eljárás költségeit az eljáró országos kamara előlegezi meg. A fegyelmi eljárás költsége az országos kamarák kamarai szabályzata szerint megállapított, a fegyelmi tanács működését fedező költségátalány, valamint a fegyelmi tanács tagjainak és az eljárás résztvevőinek igazolt utazási költsége.
+(15) Az elsőfokú fegyelmi eljárás költségeit a területi kamarák az éves ügyteher figyelembevételével az etikai-fegyelmi szabályzatban foglaltak szerinti arányban, a másodfokú fegyelmi eljárás költségeit az eljáró országos kamara előlegezi meg. A fegyelmi eljárás költsége az országos kamarák kamarai szabályzata szerint megállapított, a fegyelmi tanács működését fedező költségátalány, valamint a fegyelmi tanács tagjainak és az eljárás résztvevőinek igazolt utazási költsége. Az első- és másodfokú fegyelmi eljárás végleges költségei viselésének módjáról kamarai szabályzat rendelkezik.
 
 #### 12. A kamara működésének közjogi garanciái
 
@@ -1254,7 +1262,9 @@ folytatja le.
 
 (3) A főépítészi szervezetrendszert az országos főépítész szakmailag irányítja.
 
-(4) A területi kamara – szakmagyakorlási jogosultságot nem keletkeztető – kormányrendeletben meghatározottak szerint közhiteles és bárki számára elérhető nyilvántartást vezet a területén lakóhellyel rendelkező állami és az önkormányzati főépítészekről. A nyilvántartásba vétel iránti kérelmet írásban kell előterjeszteni. A nyilvántartásba vételről – valamint ha az adott főépítész még nem kamarai tag, akkor a kamarai tagságról is – a területi kamara elnöksége a törvényi feltételek igazolása után 30 napon belül határoz.
+(4) A területi építész kamara kormányrendeletben meghatározottak szerint szakmagyakorlási jogosultságot nem keletkeztető közhiteles és bárki számára elérhető nyilvántartást vezet a területén lakóhellyel rendelkező állami és az önkormányzati főépítészekről. A nyilvántartásba vétel iránti kérelmet írásban kell előterjeszteni. A nyilvántartásba vételről a területi építész kamara titkára a törvényi feltételek igazolása után 30 napon belül határoz.
+
+(5) A (4) bekezdés szerinti területi építész kamarák által vezetett nyilvántartásról adatszolgáltatás alapján a Magyar Építész Kamara összesített nyilvántartást vezet és biztosítja annak nyilvánosságát.
 
 #### 54. § [Az országos és a Balatoni főépítész jogállása és feladatai]
 
@@ -1281,12 +1291,13 @@ folytatja le.
 (6) A Balatoni főépítész
 
 - a) tagként vesz részt az Országos Építészeti Tervtanács ülésén, ha a tervtanács az illetékességi területén megvalósuló beruházást tárgyal,
-- b) tagként vesz részt a területi építészeti tervtanács ülésén, ha a tervtanács az illetékességi területén megvalósuló beruházást tárgyal,
+- b) vezeti a Balatoni Építészeti Tervtanácsot,
 - c) az állami főépítész megkeresése alapján véleményezi az illetékességi területén lévő település településtervét, illetve annak módosítását az egyeztetési eljárás záró szakaszában,
 - d) véleményt nyilvánít az illetékességi területét érintő területrendezési hatósági eljárás során, amelyet az állami főépítésznek a döntése meghozatala során figyelembe kell vennie,
 - e) az illetékességi területére vonatkozó különös előírások figyelembevételével javaslatot tesz az országos főépítésznek az új beépítésre szánt terület kijelölésére vonatkozó véleménye kialakítására,
 - f) a Balaton kiemelt üdülőkörzet területén tervezési tevékenységet végző szakemberek, önkormányzati főépítészek számára szakmai képzéseket szervez,
-- g) a Balaton kiemelt üdülőkörzet területén lévő ingatlantulajdonosok számára ismertetőanyagokat készít, lakossági fórumokat tart és részt vesz az építészeti szemléletformálásban.
+- g) a Balaton kiemelt üdülőkörzet területén lévő ingatlantulajdonosok számára ismertetőanyagokat készít, szakmai és lakossági fórumokat tart és részt vesz az építészeti szemléletformálásban,
+- h) szakmai segítséget nyújt a Balaton kiemelt üdülőkörzethez tartozó települések esetén az önkormányzati főépítészi feladatok ellátásához.
 
 #### 55. § [Az állami főépítész jogállása és feladatai]
 
@@ -1294,7 +1305,7 @@ folytatja le.
 
 (2) Az állami főépítész
 
-- a) vezeti a területi építészeti tervtanácsot, valamint a településrendezési tervtanácsot,
+- a) vezeti – a 61/A. § (2) bekezdésében foglalt esetek kivételével – a területi építészeti tervtanácsot, valamint a településrendezési tervtanácsot,
 - b) véleményezi és indokolt záró szakmai véleményt ad a településtervekhez, illetve azok módosításához, amelyet az önkormányzati rendelet és határozat elfogadásánál figyelembe kell venni,
 - c) szakmai segítséget nyújt az önkormányzati főépítészi feladatok ellátáshoz,
 - d) ellátja a kormányrendeletben meghatározott egyéb feladatokat.
@@ -1307,16 +1318,18 @@ folytatja le.
 
 (2) Az önkormányzati főépítész feladatát köztisztviselőként vagy megbízási jogviszonyban látja el. Az önkormányzati főépítész az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott szakmai végzettséggel és szakmai gyakorlattal rendelkezik.
 
-(3) Az önkormányzati főépítész az illetékességi területén is tervezhet, az általa készített építészeti-műszaki dokumentációt azonban sem önkormányzati főépítészként, sem a helyi építészeti tervtanács elnökeként nem bírálhatja el és a bírálat előkészítésében sem vehet részt. Ilyen esetben a kizárás a helyi építészeti tervtanács egészével szemben áll fenn. Az önkormányzati főépítész által tervezett építészeti-műszaki dokumentáció településképi véleményezését az állami főépítész végzi.
+(3) Az önkormányzati főépítész az illetékességi területén is tervezhet, azzal, hogy az általa készített építészeti-műszaki dokumentációt sem önkormányzati főépítészként, sem a helyi építészeti tervtanács elnökeként nem bírálhatja el és a bírálat előkészítésében sem vehet részt. Ilyen esetben a kizárás a helyi építészeti tervtanács egészével szemben áll fenn. Az önkormányzati főépítész által tervezett építészeti-műszaki dokumentáció településképi véleményezését – a (3a) bekezdésben foglalt esetek kivételével – az állami főépítész végzi.
+
+(3a) A Balaton kiemelt üdülőkörzethez tartozó települések esetén az önkormányzati főépítész által tervezett építészeti-műszaki dokumentáció településképi véleményezését a Balatoni főépítész végzi.
 
 (4) A (3) bekezdés szerinti tervezést a megbízástól számított 15 napon belül az illetékes területi kamarának be kell jelenteni.
 
-(5) A fővárosban, a fővárosi kerületekben és városi jogállású településeken kötelező önkormányzati főépítészt alkalmazni. Ha a város a főépítészi feladatot társulásban látja el, az önkormányzati főépítész székhelye a városi jogállású önkormányzat székhelye.
+(5) A fővárosban, a fővárosi kerületekben és városi jogállású településeken kötelező önkormányzati főépítészt alkalmazni. Ha a járásszékhely város a főépítészi feladatot társulásban vagy közigazgatási szerződés alapján látja el, az önkormányzati főépítész székhelye a járásszékhely város. A társulást létrehozó vagy a közigazgatási szerződést megkötő települések között több városi jogállású település is lehet azzal, hogy a települések között legfeljebb egy járásszékhely város lehet.
 
 (6) A községi jogállású település
 
 - a) saját települési főépítészt alkalmaz, vagy
-- b) a település fekvése szerinti járásban lévő más önkormányzattal társulásban, közösen alkalmaz térségi főépítészt.
+- b) más önkormányzattal társulásban vagy közigazgatási szerződés alapján közösen alkalmaz térségi főépítészt.
 
 (7) Ha a községi jogállású települési önkormányzat legalább 30 napig nem alkalmaz települési vagy térségi főépítészt, a továbbiakban a település vonatkozásában a törvény erejénél fogva a település fekvése szerinti járásszékhely város települési főépítésze látja el az önkormányzati főépítészi feladatokat azzal, hogy a községi jogállású települési önkormányzat köteles a teherviselésről a járásszékhely város önkormányzatával megállapodni. Az alkalmazási kötelezettség elmulasztását – a település jegyzőjének a mulasztás időpontjának beálltától számított 15 napon belül megfogalmazott jelzése alapján – a település fekvése szerinti járásszékhely város jegyzője állapítja meg, és e jelzéstől számított 15 napon belül intézkedik a települési főépítészi feladatoknak a járásszékhely város települési főépítésze általi átvételéről és ellátásáról.
 
@@ -1329,17 +1342,17 @@ folytatja le.
 - a) vezeti a helyi építészeti tervtanácsot, ha e törvény vagy az önkormányzat döntése alapján ilyen működik azon a településen, ahol a főépítészi feladatot ellátja,
 - b) közreműködik a kézikönyv és a településterv előkészítésében, módosításában, és gondoskodik az abban foglaltak végrehajtásáról,
 - c) szakmailag közreműködik a településképi bejelentési és kötelezési eljárás során a döntés előkészítésében – ideértve a helyi emlékeket és a műemléki környezetben lévő nem műemlék építményeket érintő településképi bejelentési és kötelezési eljárásokat is –,
-- d) szakmailag előkészíti a településképi véleményezési eljárás során a véleményt, kivéve ha a település közigazgatási területére kiterjedő illetékességgel működik helyi építészeti tervtanács, és az önkormányzat rendeletében a településképi véleményezés szakmai előkészítését – a főépítész helyett – a helyi építészeti tervtanács hatáskörébe utalja,
+- d) szakmailag előkészíti a településképi véleményezési eljárás során a véleményt, kivéve azoknál az eljárásoknál, amelyeknél a településképi véleményezést az önkormányzat a 63. § (2) bekezdése szerint a helyi építészeti tervtanács hatáskörébe utalta,
 - e) elősegíti az építészeti örökség – különösen a helyi emlékek – védelmét,
 - f) ellátja az önkormányzati rendeletben meghatározott egyéb feladatokat.
 
-(11) A (10) bekezdés d) pontjában foglalt esetekben a településképi vélemény ellen az állami főépítészhez a kérelmező ügyfél kifogást nyújthat be a közléstől számított 15 napon belül.
+(11) A (10) bekezdés d) pontjában foglalt esetekben a településképi vélemény ellen az állami főépítészhez – a Balaton kiemelt üdülőkörzethez tartozó települések esetén a Balatoni főépítészhez – a kérelmező ügyfél kifogást nyújthat be a közléstől számított 15 napon belül.
 
 #### 15. A főmérnök, az országos tájépítész és a Balatoni főtájépítész
 
 #### 57. § [A főmérnök]
 
-(1) Az országos főmérnök az ágazati miniszter által irányított minisztériumban szakmai vezető, aki kormányrendeletben meghatározott szakmai végzettséggel és szakmai gyakorlattal rendelkezik, és munkáját hivatali szervezet segíti.
+(1) Az országos főmérnök az ágazati miniszter által irányított minisztériumban vezető, aki kormányrendeletben meghatározott végzettséggel és gyakorlattal rendelkezik, és munkáját hivatali szervezet segíti.
 
 (2) A térségi főmérnök a megyében működik, a megyei önkormányzatnál köztisztviselő, aki kormányrendeletben meghatározott szakmai végzettséggel és szakmai gyakorlattal rendelkezik, és munkáját hivatali szervezet segíti.
 
@@ -1353,7 +1366,7 @@ folytatja le.
 
 #### 58. § [Az országos tájépítész és a Balatoni főtájépítész]
 
-(1) Az országos tájépítész az ágazati miniszter által irányított minisztériumban szakmai vezető, aki kormányrendeletben meghatározott szakmai végzettséggel, illetve szakmai gyakorlattal rendelkezik, és munkáját hivatali szervezet segíti.
+(1) Az országos tájépítész az ágazati miniszter által kijelölt személy, aki kormányrendeletben meghatározott szakmai végzettséggel, illetve szakmai gyakorlattal rendelkezik, és munkáját hivatali szervezet segíti.
 
 (2) Az országos tájépítész
 
@@ -1368,7 +1381,7 @@ folytatja le.
 
 érdekében az országos főépítész munkáját segíti.
 
-(3) A Balatoni főtájépítész főosztályvezetői besorolású kormánytisztviselő, aki kormányrendeletben meghatározott szakmai végzettséggel, illetve szakmai gyakorlattal rendelkezik és munkáját hivatali szervezet segíti.
+(3) A Balatoni főtájépítész olyan kormánytisztviselő, aki kormányrendeletben meghatározott szakmai végzettséggel, illetve szakmai gyakorlattal rendelkezik és munkáját hivatali szervezet segíti.
 
 (4) A Balatoni főtájépítész a Balatoni főépítész munkáját segíti, és feladatát
 
@@ -1388,8 +1401,9 @@ folytatja le.
 (1) A tervtanácsi szervezetrendszer áll
 
 - a) az Országos Építészeti Tervtanácsból, amelynek elnöke az országos főépítész,
-- b) a területi építészeti tervtanácsokból és a területi településrendezési tervtanácsokból, amelyek elnöke az állami főépítész, valamint
-- c) a helyi építészeti tervtanácsokból, amelyek elnöke az önkormányzati főépítész.
+- b) a Balatoni Építészeti Tervtanácsból, amelynek elnöke a Balatoni főépítész,
+- c) a területi építészeti tervtanácsokból és a területi településrendezési tervtanácsokból, amelyek elnöke az állami főépítész, valamint
+- d) a helyi építészeti tervtanácsokból, amelyek elnöke az önkormányzati főépítész.
 
 (2) A tervtanácsi szervezetrendszert az országos főépítész szakmailag irányítja.
 
@@ -1398,6 +1412,8 @@ folytatja le.
 (4) Ha az építési tevékenység végzése hatósági engedélyhez kötött és e törvény tervtanácsi vélemény beszerzését írja elő, az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott módon az engedély iránti kérelemhez mellékelni kell a tervtanács támogató véleményét. Ha az eljáró építészeti tervtanács véleményével szemben kifogással éltek, a kifogást elbíráló építészeti tervtanács véleményét kell az engedély iránti kérelemhez mellékelni. A kifogást elbíráló építészeti tervtanácsnak a feladatkörébe tartozó, jogszabályon alapuló véleménye köti az építésügyi hatóságot.
 
 (5) Ha ugyanabban az ügyben a véleményezési eljárás több tervtanács feladatkörét is érinti, a magasabb szintű tervtanács jár el.
+
+(6) Ha az ügy jellege vagy összetettsége indokolja, a véleményezési eljárás lefolytatására jogosult tervtanács kezdeményezheti annak másik tervtanács általi véleményezését. A területi építészeti tervtanács, valamint a Balatoni Építészeti Tervtanács az országos, az Országos Építészeti Tervtanács pedig az illetékes területi építészeti tervtanács vagy a Balatoni Építészeti Tervtanács eljárását kezdeményezheti.
 
 #### 60. § [Az építészeti tervtanácsi szervezetrendszer célja és az építészeti tervtanácsok tagjai]
 
@@ -1430,13 +1446,33 @@ folytatja le.
 
 (3) A (2) bekezdés szerinti tervtanácsi ülésén tagként részt vesz az építmény fekvése szerint illetékes állami főépítész, valamint az önkormányzati – fővárosban a fővárosi és a fővárosi kerületi – főépítész is.
 
-(4) Amennyiben a (2) bekezdésben foglalt ügy érinti az illetékességi területét, a tervtanács ülésén részt vesz a Balatoni főépítész is.
+(4) Amennyiben a (2) bekezdésben foglalt ügy érinti az illetékességi területét, az Országos Építészeti Tervtanács ülésén részt vesz a Balatoni főépítész is.
 
 (5) Az Országos Építészeti Tervtanács megvizsgálja és elbírálja a területi építészeti tervtanács véleménye ellen a 62. § (5) és (7) bekezdése szerint benyújtott kifogást.
 
+#### 61/A. § [A Balatoni Építészeti Tervtanács feladatköre]
+
+(1) A Balatoni Építészeti Tervtanács illetékessége, működési területe a Trtv. 1/2. melléklete szerinti Balaton kiemelt üdülőkörzethez tartozó településekre terjed ki.
+
+(2) A Balaton kiemelt üdülőkörzethez tartozó települések esetén a területi építészeti tervtanácsok – 62. § (2) és (3) bekezdése szerinti – feladatait a Balatoni Építészeti Tervtanács látja el.
+
+(3) A Balatoni Építészeti Tervtanács – a (2) bekezdés szerinti területi építészeti tervtanácsi feladatokon túl – véleményezi
+
+- a) a Balaton-felvidéki kultúrtáj világörökség várományos területet érintően az új építménnyel kapcsolatos építésügyi hatósági engedélyezési eljárást, valamint az egyszerű bejelentési eljárást megelőzően a kérelem kötelező mellékletét képező építészeti-műszaki dokumentációját
+  - aa) külterületen, különleges külterületen,
+  - ab) belterület esetén természeti területen, országos jelentőségű védett természeti területen, Natura 2000 területen, helyi jelentőségű védett természeti területen,
+  - ac) barlang védőövezetén történő építési tevékenység esetén, továbbá a barlangot, egyedi tájértéket közvetlenül érintő építési tevékenységgel létrejövő építmény építészeti-műszaki dokumentációját,
+- b) a Balaton vízparti területeinek területfelhasználási követelményeiről szóló kormányrendelet szerinti Vízparti Terv hatálya alá tartozó területeken építési tevékenységgel létrejövő új építménnyel kapcsolatos építésügyi hatósági engedélyezési eljárást, valamint az egyszerű bejelentési eljárást megelőzően a kérelem kötelező mellékletét képező építészeti-műszaki dokumentációját,
+- c) az építésügyi hatósági engedélyezési eljárást megelőzően az engedély iránti kérelem kötelező mellékletét képező építészeti-műszaki dokumentációt, ha az építési tevékenységgel érintett, vagy annak eredményeként létrejövő épület hasznos alapterülete az 1000 négyzetméter összes hasznos alapterületet meghaladja, valamint
+- d) az engedély iránti kérelem kötelező mellékletét képező építészeti-műszaki dokumentációt azokban az eljárásokban, amelyek tekintetében e törvény felhatalmazása alapján kiadott kormányrendelet véleményezőként kijelölte.
+
+(4) A Balaton kiemelt üdülőkörzethez tartozó települések esetén a településképi véleményezési eljárásban – a települési önkormányzati főépítész javaslatára – a hatáskör gyakorlójának megkeresése alapján a Balatoni Építészeti Tervtanács általi véleményezés lefolytatása kezdeményezhető.
+
+(5) A (3) bekezdés szerinti tervtanácsi ülésen tagként részt vesz az építmény fekvése szerint illetékes állami főépítész, önkormányzati főépítész és a Balatoni főtájépítész is.
+
 #### 62. § [A területi építészeti tervtanács feladatköre]
 
-(1) A területi építészeti tervtanács illetékességi területe megegyezik az állami főépítészi hatáskörében eljáró fővárosi és megyei kormányhivatal illetékességi területével.
+(1) A területi építészeti tervtanács illetékességi területe – a 61/A. § (2) bekezdésében foglaltak kivételével – megegyezik az állami főépítészi hatáskörében eljáró fővárosi és megyei kormányhivatal illetékességi területével.
 
 (2) A területi építészeti tervtanács véleményezi a világörökségi területen
 
@@ -1462,7 +1498,7 @@ folytatja le.
 
 (1) Helyi építészeti tervtanács működik a járásszékhely városokban, a fővárosban és a fővárosi kerületekben, kivéve, ha a világörökségi területen való elhelyezkedés miatt a tervtanácsi feladatokat a területi építészeti tervtanács látja el. Egyéb település esetében helyi építészeti tervtanács akkor működik, ha az önkormányzat a helyi építési szabályzatban helyi építészeti tervtanácsot állít fel.
 
-(2) A helyi építészeti tervtanács szakmailag előkészíti a településképi véleményezési eljárás során a településképi véleményt, kivéve, ha a település közigazgatási területére kiterjedő illetékességgel nem működik helyi építészeti tervtanács.
+(2) A helyi építészeti tervtanács szakmailag előkészíti a településképi véleményezési eljárás során a településképi véleményt, ha a vélemény új épület létesítésére irányuló építésügyi hatósági eljáráshoz kapcsolódik, valamint ezen túl az önkormányzat rendeletében meghatározott területek, építési tevékenységek, vagy rendeltetések tekintetében, kivéve, ha a település közigazgatási területére kiterjedő illetékességgel nem működik helyi építészeti tervtanács.
 
 (3) A helyi építészeti tervtanács véleményezi a helyi emlékkel és telkével kapcsolatos építésügyi hatósági engedélyezési eljárást, valamint a helyi védelemben részesített épületek egyszerű bejelentési eljárását megelőzően a kérelem kötelező mellékletét képező építészeti-műszaki dokumentációt.
 
@@ -1525,7 +1561,7 @@ folytatja le.
 - c) az építésügyi hatósági engedély vagy az egyszerű bejelentés tudomásulvételének megszerzéséért,
 - d) az építőipari kivitelezési tevékenység megkezdéséhez szükséges, jogszabályban előírt dokumentumok, tervek meglétéért,
 - e) az építésügyi hatósági eljárásban záradékolt vagy az egyszerű bejelentés során tudomásul vett építészeti-műszaki dokumentációban, valamint a kivitelezési dokumentációban foglaltak betartatásáért,
-- f) az elektronikus építési napló készenlétbe helyezéséért és ellenőrzéséért,
+- f) az elektronikus építési napló készenlétbe helyezéséért, ellenőrzéséért és – kormányrendeletben meghatározottak kivételével – készenlétének megszüntetéséért,
 - g) az építési munkaterület átadásáért,
 - h) az építőipari kivitelezési tevékenység végzésének ellenőrzéséért,
 - i) azért, hogy az elektronikus építési napló a hatósági ellenőrzések és eljárások során az építésügyi hatóság rendelkezésére álljon,
@@ -1709,7 +1745,7 @@ kell elkészíteni.
 
 #### 76. § [Védelmi előírások]
 
-(1) Új beépítésre szánt terület kijelölésére irányuló településterv készítése vagy módosítása esetén – ide nem értve, ha a szabályozási vonal vagy közlekedési terület változása miatt keletkezik új beépítésre szánt terület, vagy ha az új beépítésre szánt terület nagysága nem éri el az egy hektárt – az állami főépítész az egyeztetés záró szakaszában a településterv tervezetét köteles véleményezésre megküldeni az országos főépítésznek.
+(1) Új beépítésre szánt terület kijelölésére irányuló településterv készítése vagy módosítása esetén – ide nem értve, ha a szabályozási vonal vagy közlekedési terület változása miatt keletkezik új beépítésre szánt terület, vagy ha az új beépítésre szánt terület nagysága nem éri el az egy hektárt –, továbbá a Trtv. 1/2. mellékletében foglalt, a Balaton kiemelt üdülőkörzethez tartozó településeket érintő településterv készítése vagy módosítása esetén az állami főépítész az egyeztetés záró szakaszában a településterv tervezetét köteles véleményezésre megküldeni az országos főépítésznek.
 
 (2) Az állami főépítész már az (1) bekezdés szerinti egyeztetési eljárás – záró szakaszát megelőző – véleményezési szakaszában kikérheti az országos főépítésznek az új beépítésre szánt terület kijelölését tartalmazó tervezettel kapcsolatos véleményét. Ha a véleményezési eljárást követően a településterv tervezete nem változik, a záró szakaszban az országos főépítészt köti a véleményezési szakaszban adott véleménye.
 
@@ -1818,8 +1854,10 @@ kell elkészíteni.
 - a) a település összehangolt, rendezett és fenntartható fejlődési keretének meghatározása,
 - b) a település adottságait és lehetőségeit hatékonyan kihasználva elősegíteni a környezeti ártalmak legkisebbre való csökkentését,
 - c) biztosítani a település működéséhez szükséges műszaki és zöldinfrastruktúra-hálózatot,
-- d) településképi követelmények és azok betartását biztosító szabályok megállapításával az értékes településkép és a település építészeti, természeti és tájképi arculatának védelme, valamint
-- e) az akadálymentes épített környezet megteremtése és a közszolgáltatásokhoz való egyenlő esélyű hozzáférés biztosítása.
+- d) településképi követelmények és azok betartását biztosító szabályok megállapításával az értékes településkép és a település építészeti, természeti és tájképi arculatának védelme,
+- e) az akadálymentes épített környezet megteremtése és a közszolgáltatásokhoz való egyenlő esélyű hozzáférés biztosítása,
+- f) a g) pont szerinti éghajlatvédelmi és alkalmazkodási szempontok érvényesítése mellett és a helyi adottságokhoz igazodva a városokban a kompakt településszerkezet kialakításának elősegítése, valamint a közösségi közlekedés, a gyalogos közlekedés és a mikromobilitás ösztönzése, valamint
+- g) a klímavédelmi szempontok érvényesítése és az éghajlatváltozás hatásaihoz való alkalmazkodás elősegítése.
 
 (3) Építési tevékenységet végezni, telket alakítani – az e törvényben és a végrehajtására kiadott kormányrendeletekben foglaltakkal összhangban – csak a helyi építési szabályzat előírásainak megfelelően szabad. A települési önkormányzat a helyi építési szabályzatát legalább hétévente felülvizsgálja, és dönt annak változatlan tartalommal való hatályban tartásáról vagy módosításáról.
 
@@ -1857,14 +1895,22 @@ kell elkészíteni.
 
 (12) A helyi önkormányzatok a parkolók kialakításának rendjét az akadálymentesítési előírások figyelembevételével állapítják meg. A helyi építési szabályzat az általános településrendezési és építési követelményeket tartalmazó kormányrendeletben foglaltaknál kevesebb akadálymentesített parkolóhelyet és parkolóhely-fásítást nem állapíthat meg.
 
+(13) A (12) bekezdésben, az általános településrendezési és építési követelményekről szóló kormányrendeletben foglaltak, valamint a település egyedi és közösségi közlekedési adottságainak figyelembevételével a helyi önkormányzat a helyi építési szabályzatban, a fővárosi önkormányzat a fővárosi településtervekben meghatározhatja a gépjármű-elhelyezésre vonatkozó követelményeket. Azokon a területeken, ahol a fővárosi rendezési szabályzat meghatározza a közvetlenül alkalmazandó gépjármű-elhelyezésre vonatkozó követelményeket, a kerületi építési szabályzat nem rendelkezhet a kialakítandó vagy kialakítható gépjármű-elhelyezésre vonatkozó követelményekről.
+
 #### 82. § [Egyéb településrendezési tervek]
 
 (1) A fővárosban a településrendezés és az építés összehangolt rendjének biztosítása érdekében a fővárosi rendezési szabályzat állapítja meg
 
 - a) a főváros teljes közigazgatási területére a beépítésre szánt és a beépítésre nem szánt területek használatának általános jellegét,
 - b) az a) pont szerinti területi egységekre vonatkozóan alkalmazható szintterületi átlagértéket,
-- c) az a) pont szerinti területi egységek közül a nagyvárosias lakóterületre, a településközponti vegyes területre és az intézményi vegyes területre vonatkozóan a kerületi építési szabályzatban alkalmazható legnagyobb beépítési magasságot, és
-- d) a fővárosi műszaki infrastruktúra elemek területbiztosítását.
+- c) az a) pont szerinti területi egységek közül a nagyvárosias lakóterületre, a településközponti vegyes területre és az intézményi vegyes területre vonatkozóan a kerületi építési szabályzatban alkalmazható legnagyobb beépítési magasságot,
+- d) a fővárosi műszaki infrastruktúra elemek területbiztosítását, és
+- e) a fővárosi rendezési szabályzatban lehatárolt területen a gépjármű-elhelyezés követelményeit.
+
+(1a) Az (1) bekezdésben foglaltakon túl a fővárosi rendezési szabályzat tartalmazhatja:
+
+- a) a főváros teljes közigazgatási területére a beépítésre szánt és a beépítésre nem szánt területekre vonatkozóan alkalmazható szintterületi minimum- és maximumértéket,
+- b) a főváros teljes közigazgatási területére vonatkozóan a kerületi építési szabályzatban alkalmazható legkisebb és legnagyobb beépítési magasságot, a legkisebb és legnagyobb beépíthetőség mértékét, az általa lehatárolt területeken a kerékpár és motorkerékpár, valamint a gépjármű-elhelyezés követelményeit.
 
 (2) Az építés helyi rendjének biztosítása érdekében – az (1) bekezdésben foglaltakon túlmenően – a fővárosi önkormányzat
 
@@ -1872,6 +1918,8 @@ kell elkészíteni.
 - b) a Városliget megújításáról és fejlesztéséről szóló törvény hatálya alá tartozó terület
 
 felhasználásával és beépítésével, továbbá a környezet természeti, táji és épített értékeinek védelmével kapcsolatos, a telkekhez fűződő sajátos helyi követelményeket, jogokat és kötelezettségeket megállapító helyi építési szabályzatot is elfogad. A Duna-parti építési szabályzat a Duna vízfelületére vonatkozóan az úszóművek elhelyezésére és használatára vonatkozó előírásokat is tartalmazhat.
+
+(2a) A településkép védelme érdekében a fővárosi önkormányzat rendeletben állapítja meg a fővárosi helyi emlékek körét és a rájuk vonatkozó településképi követelményeket, valamint településkép-érvényesítési eszközöket.
 
 (3) Ha a fővárosi önkormányzat a törvényben vagy kormányrendeletben meghatározott határidőre az (1) bekezdés szerinti jogszabályokat vagy azok módosítását nem fogadja el, és ezzel akadályozza a fővárosi kerületi önkormányzat jogalkotási kötelezettségét, a fővárosi kerület a kerületi építési szabályzatot vagy annak módosítását a területfejlesztési és területrendezési tervek alapján fogadja el azzal, hogy az (1) bekezdés szerinti jogszabály elfogadása után, legkésőbb két éven belül a kerületi építési szabályzatot a fővárosi rendelkezéseknek meg kell feleltetni.
 
@@ -1909,7 +1957,7 @@ felhasználásával és beépítésével, továbbá a környezet természeti, t�
 - j) az útépítési és közművesítési hozzájárulás, és
 - k) a közterület-alakítás.
 
-(2) A kisajátítási szabályokról a kisajátításról szóló törvény rendelkezik. A településképi követelményeket és településkép-érvényesítési eszközöket a IX. Fejezet tartalmazza. Az (1) bekezdés h)–k) pontja szerinti jogintézmények részletszabályait az e törvény felhatalmazása alapján kiadott kormányrendelet állapítja meg.
+(2) A kisajátítási szabályokról a kisajátításról szóló törvény rendelkezik. A településképi követelményeket és településkép-érvényesítési eszközöket a IX. Fejezet tartalmazza. Az (1) bekezdés d) pontja szerinti településrendezési szerződés megkötésére vonatkozó eljárási szabályokat, valamint az (1) bekezdés k) pontja szerinti jogintézmények részletszabályait az e törvény felhatalmazása alapján kiadott kormányrendelet állapítja meg.
 
 #### 85. § [A tilalmak]
 
@@ -2014,7 +2062,7 @@ kivételével más építési munkát végezni nem szabad, és telket alakítani
 - d) a külön önkormányzati rendeletben elrendelt változtatási tilalom,
 - e) a szabálytalan építmény, építményrész és használat miatt elrendelt változtatás,
 - f) a toronyházak elhelyezhetőségével összefüggő változtatás, és
-- g) – ha korábban ilyen tartalmú rendelkezést a helyi építési szabályzat nem rögzített – az építményben elhelyezhető rendeltetések körének vagy az elhelyezhető rendeltetési egységek számának meghatározása
+- g) – ha korábban ilyen tartalmú rendelkezést a helyi építési szabályzat nem rögzített – a telken elhelyezhető építmények összességében elhelyezhető rendeltetések körének vagy az elhelyezhető rendeltetési egységek számának meghatározása, továbbá a településképi rendeletből a helyi építési szabályzatba változatlan szakmai tartalommal átkerülő településképi követelmények
 
 esetében.
 
@@ -2038,9 +2086,13 @@ esetében.
 
 (1) A települési önkormányzat egyes településfejlesztési vagy településrendezési célok megvalósítására településrendezési szerződést köthet az érintett telek tulajdonosával vagy a telken beruházni szándékozóval (a továbbiakban együtt: a cél megvalósítója), az e törvényben és a törvény végrehajtására kiadott kormányrendeletben foglaltak alapján. A településrendezési szerződés közigazgatási szerződésnek minősül.
 
-(2) A településrendezési szerződés megkötése előtt a települési önkormányzat képviselő-testülete dönt a cél megvalósítója által benyújtott telepítési tanulmányterv elfogadhatóságáról, annak hiánytalan benyújtásától számított 30 napon belül.
+(2) A településrendezési szerződés megkötése előtt a települési önkormányzat képviselő-testülete dönt a cél megvalósítója által benyújtott telepítési tanulmányterv elfogadhatóságáról a partnerek véleményének kiértékelésétől számított 30 napon belül.
 
 (3) A telepítési tanulmánytervet kizárólag településtervezési, illetve településrendezési szakértői jogosultsággal rendelkező személy jogosult elkészíteni, és a tanulmányterv tartalmazza azon közfejlesztések körét és előzetes költségbecslését, amelyek kizárólag a tervezett beruházással kapcsolatos szabályváltozás miatt válnak szükségessé.
+
+(3a) A telepítési tanulmányterv kormányrendeletben meghatározott véleményezési eljárását megelőzően a tervezést végző települési önkormányzat részére a kormányrendeletben meghatározott központi adatszolgáltató adatszolgáltatást teljesít.
+
+(3b) Az adatszolgáltató a (3a) bekezdés szerinti adatszolgáltatásért díjat nem számíthat fel.
 
 (4) A településrendezési szerződés tárgya lehet különösen
 
@@ -2048,9 +2100,18 @@ esetében.
 - b) új beépítésre szánt terület kijelölése esetén a szükséges zöldterület, erdőterület vagy véderdő megvalósítása, szükség szerinti tulajdonba adása, vagy
 - c) azon egyéb költségeknek vagy egyéb ráfordításoknak a cél megvalósítója általi átvállalása, amelyek az önkormányzatot terhelnék, és amelyek a cél megvalósításának előfeltételei vagy következményei.
 
+(4a) Ha a telepítési tanulmányterv készítésével érintett telken lakások, illetve lakások és más rendeltetési egységek építésére kerül sor, akkor a településrendezési szerződésben a cél megvalósítója részére – a (4) bekezdés a) pontjában foglaltakon túl – kizárólag a megfizethető lakhatás biztosítása érdekében egyes lakások állami vagy önkormányzati bérlakásként történő átadása, valamint
+
+- a) a tervezett beruházással összefüggő közlekedési infrastruktúra,
+- b) a tervezett beruházással összefüggő települési zöldinfrastruktúra és kékinfrastruktúra, valamint a kékinfrastruktúrát támogató szürkeinfrastruktúra,
+- c) a lakások és a lakók számának növekedése miatt szükséges közműkapacitás, közműrendszer-fejlesztés,
+- d) a települési önkormányzat humán közszolgáltatásokkal kapcsolatos kötelező feladatainak, valamint az állam által a településen ellátott köznevelési feladatoknak a lakások és a lakók számának növekedése miatt szükséges bővítését szolgáló infrastruktúra megvalósítására irányuló beruházás vagy kifejezetten megjelölt ilyen beruházás pénzügyi fedezetének kötött felhasználással történő biztosítása
+
+írható elő.
+
 (5) A (4) bekezdés a) pontja szerinti szerződés esetén az önkormányzat a szerződésben arra vállal kötelezettséget, hogy a településterv készítésének vagy módosításának egyeztetési eljárását a megállapított határidőn belül lefolytatja. A szerződésben rendelkezni kell a településtervek véleményezési eljárása során a véleményezők részéről felmerülő vélemények megválaszolásának kötelezettségéről, a tervekben szükséges módosítások átvezetéséről, valamint a változtatás miatti esetleges ismételt véleményeztetési kötelezettségről.
 
-(6) A (4) bekezdés b) és c) pontja szerinti szerződésben vállalt kötelezettségek és a megvalósuló településrendezési cél között településfejlesztési vagy településrendezési összefüggésnek kell lennie. Igazolni szükséges, hogy a vállalt kötelezettség
+(6) A (4) és (4a) bekezdés szerinti szerződésben vállalt kötelezettségek és a megvalósuló településrendezési cél között településfejlesztési vagy településrendezési összefüggésnek kell lennie. Igazolni szükséges, hogy a vállalt kötelezettség
 
 - a) és a módosítással elérni kívánt településrendezési cél vagy a beruházás által kiváltott hatások között közvetlen okozati összefüggés áll fenn,
 - b) a beruházás jellegéhez és mértékéhez képest nem aránytalanul nagymértékű,
@@ -2063,6 +2124,8 @@ esetében.
 - b) a vállalt kötelezettséget milyen határidőre teljesítik, és melyek a határidő elmulasztásának jogkövetkezményei.
 
 (8) A településrendezési szerződésben történt kötelezettségvállalás tényét – kivéve az önálló közlekedési infrastruktúra-beruházások esetében kötött szerződést, amennyiben a kisajátítási vázrajz ingatlanügyi hatóság általi záradékolása megtörtént vagy a végleges építési engedély rendelkezésre áll – a teljesítés biztosítása érdekében a települési önkormányzat jegyzőjének felhívására az ingatlan-nyilvántartásba be kell jegyeztetni. A felhíváshoz a szerződést mellékelni kell. A kötelezettség megszűnését követő 15 napon belül az önkormányzat jegyzője felhívja az ingatlanügyi hatóságot a tény törlése érdekében.
+
+(8a) Ha a településrendezési szerződés tartalma a fővárosban a fővárosi kerületi önkormányzat mellett a fővárosi önkormányzat feladatkörét is érinti, az önkormányzatok a cél megvalósítójával egy szerződésben állapodnak meg.
 
 (9) A településrendezési szerződés megkötésének eljárásrendjével kapcsolatos szabályokat kormányrendelet állapítja meg.
 
@@ -2088,6 +2151,50 @@ rendelhető el.
 (6) A települési önkormányzat önkormányzati hatósági döntésben – a környezet- és természetvédelmi, valamint a településrendezési célok megvalósítása érdekében – az ingatlan növényzettel történő meghatározott módon és időn belüli beültetési kötelezettségét írhatja elő, ha a beültetési kötelezettség településrendezési okból indokolt és a helyi építési szabályzat a beültetési kötelezettséggel kapcsolatos szabályokat tartalmazza.
 
 (7) A településrendezési kötelezést tartalmazó határozat közlésével egyidejűleg a települési önkormányzat jegyzője felhívja az ingatlanügyi hatóságot a kötelezettség tényének ingatlan-nyilvántartásba történő bejegyzésére. A kötelezettség megszűnését követő 15 napon belül az önkormányzat jegyzője felhívja az ingatlanügyi hatóságot a kötelezettség tényének törlésére.
+
+#### 93/A. § [Az elővásárlási jog]
+
+(1) A települési önkormányzatot elővásárlási jog illeti meg a helyi építési szabályzat mellékletében felsorolt elővásárlási joggal érintett ingatlanokra, amelyek tervezett tulajdonszerzése az ott meghatározott településrendezési célokat szolgálja.
+
+(2) A fővárosban a fővárosi vagy azt a kerületi önkormányzatot illeti meg az elővásárlás joga, amely a megosztott feladatkör alapján az adott településrendezési cél megvalósítója.
+
+(3) Az (1) és (2) bekezdés szerinti elővásárlási jogot az önkormányzat köteles az ingatlan-nyilvántartásba bejegyeztetni. Ha az elővásárlási jog fenntartásának indokai megszűnnek, az önkormányzatnak haladéktalanul kérni kell az ingatlan-nyilvántartásból való törlést.
+
+(4) Az önkormányzat (1)–(3) bekezdésben szabályozott elővásárlási joga a szerződésen alapuló elővásárlási jogot megelőzi.
+
+(5) Ha az önkormányzat az elővásárlási joga gyakorlásával kapcsolatos megkereséstől számított hatvan napon belül nem nyilatkozik, az ingatlan elidegeníthető. A bejegyzett elővásárlási jogot az elidegenítés nem érinti.
+
+#### 93/B. § [A helyi közút céljára történő lejegyzés]
+
+(1) Ha telek, illetve építmény megfelelő megközelítésének vagy rendeltetésszerű használatának biztosítása érdekében a helyi építési szabályzat szerint helyi közút létesítése, bővítése vagy szabályozása szükséges, és ehhez az adott telek egy részének igénybevétele indokolt, vagy a más telken történő megvalósítás a tulajdonban nagyobb sérelemmel járna, a fővárosi és megyei kormányhivatal lejegyzési határozata alapján a teleknek a helyi közút céljára szükséges részét a telek fekvése szerinti települési önkormányzat igénybe veheti.
+
+(2) Az (1) bekezdés szerinti lejegyzési eljárásnak előfeltétele, hogy a lejegyzéssel érintett telek vonatkozásában a szabályozási vonal szerepeljen a szabályozási terven.
+
+(3) A telek helyi közút céljára igénybe vett részéért a lejegyzési határozatban meghatározott és a kisajátítás szabályai szerint megállapított kártalanítás jár. A kártalanítás a telek fekvése szerinti települési önkormányzat kötelezettsége. A lejegyzési határozat – a (4) bekezdés szerinti telekérték növekedésre, valamint az érintett telektulajdonosnak a kártalanításról való lemondására tekintettel – kártalanítás nélküli lejegyzésről is rendelkezhet.
+
+(4) A (3) bekezdés szerinti lejegyzési határozatban a kártalanítás összegét a szabályozás alapján kialakítható építési telek, továbbá a helyi közút megépítéséből, illetve az ezzel összefüggő közművesítésből eredő telekérték növekedés figyelembevételével kell megállapítani. A telekérték növekedését akkor is figyelembe kell venni a kártalanítás összegének meghatározásakor, ha a helyi közút és a közművesítés nem közvetlenül a (3) bekezdés szerinti lejegyzési határozat véglegessé válását követően valósul meg.
+
+(5) Ha a helyi közút és a közművek megépítése a (3) bekezdés szerinti lejegyzési határozat véglegessé válását követő egy éven belül nem kezdődik meg és három éven belül nem valósul meg, a kártalanítás összegének megállapításánál figyelembe vett telekérték-növekedést a tulajdonos részére az egy év elteltétől számított mindenkori jegybanki alapkamat összegével növelten, a három év elteltét követő 15 napon belül meg kell fizetni. A telekérték-növekedés összegeként legfeljebb a lejegyzéssel igénybe vett telekhányad értéke állapítható meg.
+
+(6) Ha a helyi közút létesítését, bővítését vagy szabályozását szolgáló lejegyzés műszaki vagy egyéb indok alapján csak az egyik oldali teleksorból lehetséges, akkor a helyi közút másik oldalán lévő teleksor tulajdonosait a települési önkormányzat hatósági határozatában egyszeri hozzájárulás fizetésére kötelezheti a helyi közút változásából eredő telekérték-növekedés arányában.
+
+(7) A (6) bekezdés szerinti hozzájárulás fizetésére kötelezés esetén a hozzájárulás teljes mértéke nem haladhatja meg az igénybe vett telekterületek értékének fele részét. Az így megállapított összeget a lejegyzéssel nem érintett telektulajdonosok között a tulajdonukban álló telek nagyságának arányában kell megosztani.
+
+(8) A helyi közút létesítését, bővítését vagy szabályozását követően visszamaradt közterületet az érintett tulajdonosok részére vételre fel kell ajánlani. Ha az ilyen területet korábban kártalanítás nélkül jegyezték le, azt az érintett tulajdonosnak térítés nélkül kell visszaadni.
+
+(9) A fővárosi és megyei kormányhivatal lejegyzéssel kapcsolatos eljárására egyebekben a kisajátítási eljárásra vonatkozó szabályokat kell alkalmazni.
+
+(10) Ha a teleknek a helyi közút céljára szükséges részén építésügyi hatósági engedély vagy egyszerű bejelentés alapján épített, vagy 10 évnél régebbi építmény vagy építményrész áll, az (1)–(8) bekezdésben foglalt lejegyzési eljárás nem alkalmazható, ilyen esetben kisajátítási eljárást kell lefolytatni.
+
+#### 93/C. § [Az útépítési és közművesítési hozzájárulás]
+
+(1) A helyi építési szabályzatban a területre előírt helyi közutakat, azok tartozékait és a közműveket legkésőbb az általuk kiszolgált építmények használatbavételéig meg kell valósítani. E kötelezettség teljesítése, ha törvény, kormányrendelet, helyi építési szabályzat vagy megállapodás arra mást nem kötelez, a települési – a fővárosban megosztott feladatkörüknek megfelelően a fővárosi, illetve a fővárosi kerületi – önkormányzat feladata.
+
+(2) Ha a helyi közutat, azok tartozékait vagy közművet a települési önkormányzat létesíti, bővíti vagy szilárd burkolattal látja el, annak költségét részben vagy egészben az érintett ingatlanok tulajdonosaira, vagy a beruházás építtetőjére átháríthatja. Az útépítési és közművesítési hozzájárulás mértékét az érintett ingatlanok közötti megosztás arányát és módját, valamint a megfizetés arányát és módját a települési önkormányzat képviselő-testülete helyi építési szabályzatban állapítja meg. Az útépítési és közművesítési hozzájárulás nem róható ki, ha az út- és közműépítéshez szükséges terület kialakítása érdekében korábban lejegyzett telekrészért járó kártalanítás összegének megállapítása során az út és a közmű megépítéséből eredő értéknövekedést figyelembe vették.
+
+(3) A hozzájárulás megfizetésére a kötelezettet a (2) bekezdés szerinti rendelet alapján önkormányzati hatósági ügyben hozott határozatban kell kötelezni; a hatáskör a polgármesterre átruházható. A határozatban részletfizetés engedélyezhető. A meg nem fizetett hozzájárulás adók módjára behajtandó köztartozás.
+
+(4) A fővárosban a (2) és (3) bekezdés szerinti feladatkör gyakorlására – megosztott hatáskörüknek megfelelően – a fővárosi közgyűlés, illetve a fővárosi kerületi önkormányzat képviselő-testülete rendelkezik hatáskörrel. A (3) bekezdés szerinti hatósági jogkör a főpolgármesterre, illetve a polgármesterre átruházható. A hozzájárulásból befolyt bevétel olyan arányban illeti meg a fővárosi és a kerületi önkormányzatot, amilyen arányban a helyi közút és közmű kialakításával kapcsolatos költségeket viselték.
 
 ### IX. Fejezet — ORSZÁGOS ÉS HELYI TELEPÜLÉSKÉP-VÉDELEM
 
@@ -2185,15 +2292,17 @@ településképi követelményt állapíthat meg.
 
 (1) A helyi önkormányzat településképi véleményezési eljárásban – a megkeresés beérkezésétől számított 15 napon belül, a településképi követelmények teljesítésével kapcsolatban – véleményt adhat kormányrendeletben meghatározott építésügyi hatósági engedély iránti kérelemhez.
 
-(2) Az önkormányzat az (1) bekezdés szerinti véleményének kialakításához köteles kikérni a helyi építészeti-műszaki tervtanács – vagy ha a településen a 63. § (1) bekezdése szerint nem működik helyi építészeti tervtanács, az önkormányzati főépítész – szakmai véleményét. A tervtanács eljárása és a főépítész szakmai előkészítése beszámít az (1) bekezdés szerinti eljárási határidőbe.
+(2) Az önkormányzat az (1) bekezdés szerinti véleményének kialakításához köteles kikérni a helyi építészeti-műszaki tervtanács – vagy ha a településen a 63. § (1) bekezdése szerint nem működik helyi építészeti tervtanács, az önkormányzati főépítész – szakmai véleményét, amennyiben az nem áll rendelkezésre az eljárás megindításakor. A tervtanács eljárása és a főépítész szakmai előkészítése beszámít az (1) bekezdés szerinti eljárási határidőbe.
 
 (3) Ha az önkormányzat az (1) bekezdésben foglalt határidőn belül nem nyilvánít véleményt, azt támogató véleménynek kell tekinteni.
 
 (4) Ha a kérelmező az önkormányzat véleményével, jogszabálysértésre hivatkozással nem ért egyet, az építésügyi hatósági engedély iránti kérelem benyújtása előtt, a vélemény közlésétől számított 15 napon belül az ügyfél kifogással élhet. Ha a településképi vélemény az önkormányzati főépítész szakmai véleményét tartalmazza, a kifogást az állami főépítészhez, ha a helyi építészeti tervtanács szakmai véleményét tartalmazza, a kifogást a területi építészeti tervtanácshoz kell benyújtani.
 
-(5) Amennyiben a településképi vélemény a jogszabályban foglaltakkal ellentétes, annak egyedi ügyben való alkalmazását az állami főépítész vagy a területi építészeti tervtanács a kifogás benyújtásától számított 30 napon belül meghozott döntésével kizárhatja.
+(4a) A Balaton kiemelt üdülőkörzethez tartozó települések esetén a (4) bekezdés szerinti kifogást a Balatoni főépítészhez, illetve a Balatoni Építészeti Tervtanácshoz kell benyújtani.
 
-(6) Az állami főépítész és a területi építészeti tervtanács feladatkörébe tartozó, jogszabályon alapuló véleménye köti az építésügyi hatóságot.
+(5) Amennyiben a településképi vélemény a jogszabályban foglaltakkal ellentétes, annak egyedi ügyben való alkalmazását az állami főépítész, a Balatoni főépítész, a területi építészeti tervtanács, vagy a Balatoni Építészeti Tervtanács a kifogás benyújtásától számított 30 napon belül meghozott véleményével – új eljárás lefolytatására történő felhívás mellett – kizárja, vagy a településképi véleményt a jogszabályban foglaltak szerint módosítja.
+
+(6) Az állami főépítész és a területi építészeti tervtanács, valamint a Balatoni főépítész és a Balatoni Építészeti Tervtanács feladatkörébe tartozó véleménye köti az építésügyi hatóságot.
 
 #### 99. § [A településképi bejelentési eljárás]
 
@@ -2234,7 +2343,7 @@ A helyi önkormányzat a településképi követelmények megvalósulása és en
 - b) a járművön elhelyezett gazdasági reklámot, és
 - c) a tulajdonos által az ingatlanán elhelyezett, annak elidegenítésére vonatkozó ajánlati felhívást, hirdetést, valamint a helyi önkormányzat által lakossági apróhirdetések közzétételének megkönnyítése céljából biztosított táblán vagy egyéb felületen elhelyezett, kisméretű hirdetéseket.
 
-(2) E törvény hatálya kiterjed a reklámnak és reklámeszköznek a közúti közlekedési jogszabályok szerinti közút úttesten kívüli burkolatlan részén és a közút tengelyétől számított 100 méteren belüli elhelyezésére is.
+(2)
 
 (3) E törvény hatálya nem terjed ki a Vetv. szerinti politikai reklámra és annak közzétételére.
 
@@ -2272,9 +2381,9 @@ helyezhető el, vagy tehető közzé, hogy az e törvény és a végrehajtásár
 
 (6)
 
-(7) Reklámeszköz – ide nem értve a kiemelt településkép-védelmi környezetre irányuló eljárásokat – kizárólag az önkormányzati hatósági ügynek minősülő településképi bejelentési eljárás lefolytatását követően helyezhető el.
+(7) Reklámeszköz – ide nem értve a kiemelt településkép-védelmi környezetre irányuló eljárásokat – kizárólag az önkormányzati hatósági ügynek minősülő településképi bejelentési eljárás lefolytatását követően helyezhető el és alakítható át.
 
-(8) A (7) bekezdésnek, valamint az egyéb településkép-védelmi előírásoknak megfelelően telepített reklámeszközön kizárólag akkor helyezhető el reklám, ha a reklámeszközt a Nemzeti Média- és Hírközlési Hatóság – az e törvény felhatalmazása alapján kiadott rendeletben foglaltak szerint – az országos reklámkataszterbe bejegyezte. A bejelentés kizárólag elektronikus úton tehető meg.
+(8) A (7) bekezdésnek, valamint az egyéb településkép-védelmi előírásoknak megfelelően telepített és átalakított reklámeszközön kizárólag akkor helyezhető el reklám, ha a reklámeszközt a Nemzeti Média- és Hírközlési Hatóság – az e törvény felhatalmazása alapján kiadott rendeletben foglaltak szerint – az országos reklámkataszterbe bejegyezte. A bejelentés kizárólag elektronikus úton tehető meg.
 
 (9) Az országos reklámkataszter – a reklámeszközök és az azokon történő reklámelhelyezések jelentette vizuális környezetterhelés országos léptékű nyomon követhetősége, valamint az egyes reklámeszköz-típusokra vonatkozó, rendeletben foglalt követelmények egységes szempontok alapján történő érvényre juttatása céljából – a következő adatokat és nyilatkozatokat tartja nyilván:
 
@@ -2284,7 +2393,7 @@ helyezhető el, vagy tehető közzé, hogy az e törvény és a végrehajtásár
   - bb) gazdálkodó szervezet tulajdonos esetében adószáma,
 - c) a reklámeszköz elhelyezésére szolgáló ingatlan címe,
 - d) a reklámeszköz – Nemzeti Média- és Hírközlési Hatóság elnökének rendeletében meghatározott – pontos elhelyezkedésére vonatkozó adatok,
-- e) a reklámeszköz létesítésének vagy elhelyezésének időpontja,
+- e) a reklámeszköz elhelyezésének vagy átalakításának időpontja,
 - f) a Nemzeti Média- és Hírközlési Hatóság elnökének rendeletében foglalt további – személyes adatnak nem minősülő – adatok és nyilatkozatok.
 
 (10) A Nemzeti Média- és Hírközlési Hatóság a reklámeszközt hivatalból törli az országos reklámkataszterből a (7) bekezdés szerinti eljárásban hozott döntés visszavonása, megsemmisítése vagy hatályon kívül helyezése esetén, valamint a tulajdonosnak a nyilvántartásból való törlés iránti kérelme esetében.
@@ -3121,9 +3230,9 @@ valósult meg.
 - e) használatbavételi,
 - f) bontási engedélyezési,
 - g) hatósági bizonyítvány kiállítása iránti, valamint
-- h) veszélyhelyzet, összehangolt védelmi tevékenység, továbbá tömeges bevándorlás okozta válsághelyzet esetén szükségessé váló építési tevékenység tudomásulvételi
+- h) kihirdetett veszélyhelyzet, összehangolt védelmi tevékenység, továbbá tömeges bevándorlás okozta válsághelyzet esetén szükségessé váló építési tevékenység tudomásulvételi
 
-eljárásokat folytat, és jogszabályban meghatározott esetben és módon építésügyi hatósági szolgáltatást nyújt.
+eljárásokat folytat.
 
 (3) Az építésügyi hatóság – közreműködő hatóság részvételével – integrált eljárást folytat le vagy ilyen eljárásban vesz részt kormányrendeletben meghatározott esetben.
 
@@ -3159,7 +3268,7 @@ eljárásokat folytat, és jogszabályban meghatározott esetben és módon ép�
 
 (4) Fennmaradási engedélyezési eljárásban – a honvédelmi és katonai, valamint nemzetbiztonsági célú és rendeltetésű építmények kivételével – az eljárás szünetelése nem kérhető.
 
-(5) Az építésügyi hatóság jogszabályban meghatározott esetekben és módon folytatja le a hatósági ellenőrzést. Szabálytalanság észlelése esetén hivatalból megteszi a 177. § (9) vagy (10) bekezdése szerinti intézkedést. Az intézkedésnek, vagy az eljárás megindításának legkésőbb az építés befejezésétől – ha az nem állapítható meg, akkor az építmény használatbavételétől – számított tíz éven belül van helye.
+(5) Az építésügyi hatóság jogszabályban meghatározott esetekben és módon folytatja le a hatósági ellenőrzést. Szabálytalanság észlelése esetén hivatalból megteszi a 177. § (9), (10) vagy (11) bekezdése szerinti intézkedést. Az intézkedésnek, vagy az eljárás megindításának legkésőbb az építés befejezésétől – ha az nem állapítható meg, akkor az építmény használatbavételétől – számított tíz éven belül van helye.
 
 (6) Az (5) bekezdés szerinti hatósági ellenőrzés újrakezdődik
 
@@ -3168,7 +3277,7 @@ eljárásokat folytat, és jogszabályban meghatározott esetben és módon ép�
 - c) a fennmaradási és továbbépítési engedélyben előírt szabályossá tételi kötelezettség nem teljesítése esetén, a teljesítési határidő lejártát követő napon,
 - d) az új eljárás lefolytatását elrendelő döntés ügyfél részére történt kézbesítést követő napon.
 
-(7) Az építésügyi hatóság az engedélyezési eljárásban szakkérdést nem vizsgál, szakhatóságot nem keres meg, ha a kérelmet vissza kell utasítani vagy el kell utasítani, mert az sérti az általános településrendezési és építési követelményeket vagy a helyi építési szabályzat előírásait.
+(7) Az építésügyi hatóság az engedélyezési eljárásban szakkérdést nem vizsgál, szakhatóságot nem keres meg, ha a kérelmet vissza kell utasítani vagy el kell utasítani.
 
 (8) Az ügyfél elektronikus ügyintézési rendelkezése esetén a képviseletre vonatkozó jognyilatkozat csak a meghatalmazás elfogadásával és ennek a rendelkezési nyilvántartásban való rögzítésével érvényes.
 
@@ -3276,7 +3385,7 @@ felelős miniszterek képviselőinek részvételével működő, az egyes keresk
 
 (1) Minden olyan építmény, építményrész, amely építési engedély vagy egyszerű bejelentés alapján építhető, használatbavételi engedély vagy használatbavétel tudomásulvétele alapján vehető használatba. Az építtetőnek a használatbavételi eljárást az építmény, építményrész használatbavétele előtt kell kezdeményeznie.
 
-(2) Használatbavételi engedély vagy használatbavétel tudomásulvétele hiányában az építésügyi hatóság kormányrendeletben meghatározottak szerint elrendelheti a használatba vett építmény, építményrész használatának megszüntetését.
+(2) Használatbavételi engedély vagy használatbavétel tudomásulvétele hiányában az építésügyi hatóság elrendelheti a használatba vett építmény, építményrész használatának megszüntetését.
 
 (3) A használatbavételi engedélyt meg kell adni, a használatbavételt tudomásul kell venni, ha az építményt vagy egy részét az építési engedélynek vagy az egyszerű bejelentésnek megfelelően, rendeltetésszerű és biztonságos használatra alkalmas módon építették meg. Ettől eltérő szabályokat kormányrendelet megállapíthat.
 
@@ -3298,7 +3407,7 @@ felelős miniszterek képviselőinek részvételével működő, az egyes keresk
 
 (2) A tulajdonos köteles az építmény, tájépítészeti alkotás állapotát, állékonyságát közhasználatú építmények esetében akadálymentességét a jogszabályokban meghatározott esetekben és módon időszakonként felülvizsgáltatni, és a jó műszaki állapothoz szükséges munkálatokat elvégeztetni.
 
-(3) A meglévő építmény, építményrész állékonyságát és az életet veszélyeztető állapot fennállása esetén kormányrendeletben meghatározott esetekben és módon az építésügyi hatóság kötelezéssel elrendeli a használat megszüntetését, elrendelheti az épület műszaki felülvizsgálatát, továbbá a szükséges építési tevékenység elvégzését.
+(3) A meglévő építmény, építményrész állékonyságát és az életet veszélyeztető állapot fennállása esetén az építésügyi hatóság kötelezésként elrendeli a használat megszüntetését, elrendelheti az építmény műszaki felülvizsgálatát, továbbá a szükséges építési tevékenység elvégzését.
 
 (4) Az építmény, építményrész, tájépítészeti alkotás, önálló rendeltetési egység rendeltetése abban az esetben változtatható meg, ha az építmény a rendeltetésmód-változás után is megfelel valamennyi vonatkozó jogszabályi előírásnak.
 
@@ -3351,7 +3460,7 @@ jogszabályban meghatározottakat kell alkalmazni.
   - ca) hatósági intézkedést tesz,
   - cb) az építési folyamat résztvevőivel szemben építésügyi bírságot szab ki.
 
-(2) A kivitelezés alatt álló építmény, építményrész állékonyságát és az életet veszélyeztető állapot fennállása esetén kormányrendeletben meghatározott esetekben és módon az építésügyi hatóság megtiltja az építőipari kivitelezési tevékenység folytatását, továbbá kötelezéssel elrendeli a szükséges építési tevékenység elvégzését.
+(2) A kivitelezés alatt álló építmény, építményrész állékonyságát és az életet veszélyeztető állapot fennállása esetén az építésügyi hatóság megtiltja az építőipari kivitelezési tevékenység folytatását, továbbá kötelezéssel elrendeli a szükséges építési tevékenység elvégzését.
 
 #### 176. § [Szabálytalan tevékenység]
 
@@ -3365,8 +3474,8 @@ megkezdett és végzett tevékenység.
 
 (2) Jogszerűtlen az építési tevékenység, ha a jogszabály alapján hatósági engedélyhez vagy egyszerű bejelentéshez kötött építési tevékenységet
 
-- a) engedély vagy egyszerű bejelentés nélkül,
-- b) az engedélytől vagy egyszerű bejelentéstől kormányrendeletben meghatározott tűrési határt meghaladó eltéréssel,
+- a) hatósági engedély, tudomásulvétel vagy egyszerű bejelentés nélkül,
+- b) a hatósági engedélytől, tudomásulvételtől vagy egyszerű bejelentéstől kormányrendeletben meghatározott tűrési határt meghaladó eltéréssel,
 - c) az engedély véglegessé válása nélkül – kivéve, ha a döntés azonnal végrehajthatóvá válik –, vagy
 - d) a keresetlevél benyújtásának halasztó hatályát elrendelő bírósági döntés ellenére
 
@@ -3410,13 +3519,13 @@ végzik vagy végezték.
 
 (11) Ha az építményt, építményrészt jogszerűtlenül bontották le, az építésügyi hatóság azt kormányrendeletben meghatározottak szerint kérelemre vagy hivatalból tudomásul veszi.
 
-(12) Veszélyhelyzet elhárítása érdekében történő vagy összehangolt védelmi tevékenység során vagy tömeges bevándorlás okozta válsághelyzetben nemzetbiztonsági érdekből végzett építési tevékenységek, valamint az építmények, építményszerkezetek veszélyes állapotának jogszerűtlen építési tevékenységgel történő, halasztást nem tűrő elhárítása vagy részleges elbontása esetén az építésügyi hatóság a megvalósult építmény, építményrész, építményszerkezet fennmaradását vagy elbontását – ha az az (1) bekezdésben foglaltaknak megfelel – kérelemre tudomásul veszi.
+(12) Kihirdetett veszélyhelyzet elhárítása érdekében történő vagy összehangolt védelmi tevékenység során vagy tömeges bevándorlás okozta válsághelyzetben nemzetbiztonsági érdekből végzett építési tevékenységek, valamint az építmények, építményszerkezetek veszélyes állapotának jogszerűtlen építési tevékenységgel történő, halasztást nem tűrő elhárítása vagy részleges elbontása esetén az építésügyi hatóság a megvalósult építmény, építményrész, építményszerkezet fennmaradását vagy elbontását – ha az az (1) bekezdésben foglaltaknak megfelel – kérelemre tudomásul veszi.
 
 (13) A 164. § (5) bekezdése szerinti tíz éves intézkedési határidőnél régebben épült vagy használatba vett építményre, valamint a (2) bekezdésben meghatározott építményre az építésügyi hatóság építésügyi bírság kiszabása nélkül, kormányrendeletben meghatározottak szerint hatósági bizonyítványt állít ki.
 
 #### 178. § [A közigazgatási szabályszegések szankciói és az egyéb jogkövetkezmények]
 
-(1) Az építésügyi hatóság az építési folyamat résztvevőivel szemben – az e törvény végrehajtására kiadott kormányrendeletben meghatározott módon és mértékben, a 176. § szerinti szabálytalanságok esetén – a közigazgatási szabályszegések szankcióiról szóló 2017. évi CXXV. törvény 2. § (3) bekezdés a) és c) pontja szerinti közigazgatási szankciót, valamint egyéb jogkövetkezményt alkalmaz.
+(1) Az építésügyi hatóság az építési folyamat résztvevőivel szemben a 178/A. §-ban foglaltak figyelembevételével – az e törvény végrehajtására kiadott kormányrendeletben meghatározott módon és mértékben, a 176. § szerinti szabálytalanságok esetén – a közigazgatási szabályszegések szankcióiról szóló 2017. évi CXXV. törvény 2. § (3) bekezdés a) és c) pontja szerinti közigazgatási szankciót, valamint egyéb jogkövetkezményt alkalmaz.
 
 (2) Az építésügyi hatóság által alkalmazott egyéb jogkövetkezmények:
 
@@ -3605,7 +3714,7 @@ Az építészeti-műszaki dokumentációt készítő tervező – kormányrendel
 
 (8) Az építtető a vállalkozó kivitelezőt, a vállalkozó kivitelező az alvállalkozót kormányrendeletben meghatározottak szerint értékeli.
 
-(9) A vállalkozó kivitelező értékelése során objektív és arányosítható minősítést szükséges alkalmazni, amelynek részleteit az e törvény felhatalmazása alapján kiadott miniszteri rendelet határozza meg.
+(9) A vállalkozó kivitelező értékelése során objektív és arányosítható értékelést szükséges alkalmazni, amelynek részleteit az e törvény felhatalmazása alapján kiadott miniszteri rendelet határozza meg.
 
 (10) A vállalkozó kivitelező – jogszabályban meghatározott esetekben és módon – elektronikus építési naplót vezet.
 
@@ -3665,9 +3774,25 @@ megvalósítására irányul.
 
 (3a) Az építési beruházás magáncélú kiemelt beruházássá és a kiemelt beruházással összefüggő közigazgatási hatósági ügy kiemelt jelentőségű üggyé nyilvánítható – abban az esetben is, ha az építési beruházás központi költségvetési vagy európai uniós támogatás felhasználása nélkül valósul meg, továbbá az (1) bekezdés g) pontja szerinti feltételek nem teljesülnek –, ha
 
-- a) az építési beruházás fő célja a FIX 3% hitelprogram feltételeit teljesítő lakásokat tartalmazó, egybefüggő területen elhelyezkedő egy vagy több lakóépület megépítése,
-- b) a kiemelt beruházás keretében legalább 250 lakás valósul meg és
-- c) a b) pont szerinti egy vagy több lakóépületben megvalósuló lakások legalább 70 százaléka megfelel a FIX 3% hitelprogram lakásokra vonatkozó feltételrendszernek.
+- a) a beruházás fenntartható közlekedésre alapozott fejlesztési területen valósul meg,
+- b) a mestertervvel és közlekedési hatástanulmánnyal megalapozott építési beruházás fő célja a Wekerle lakásépítési program feltételeit teljesítő lakásokat tartalmazó, egybefüggő területen elhelyezkedő egy vagy több lakóépület, vagy kollégium megépítésére irányul,
+- c) legalább 100 lakás vagy 200 kollégiumi férőhely valósul meg, és
+- d) a b) pont szerinti egy vagy több lakóépületben megvalósuló lakások legalább 70 százaléka megfelel a Wekerle lakásépítési program lakásokra, kollégiumokra vonatkozó feltételrendszernek.
+
+(3b) A (3a) bekezdés szerinti kiemelt beruházás esetében az építtető kikéri a települési önkormányzat, a fővárosban a főváros és az illetékes kerületi önkormányzat véleményét, amely kiterjed az önkormányzat helyi szabályozásától eltérő előírásokra is.
+
+(3c) A Budapesten megvalósuló (3a) bekezdés szerinti építési beruházás a Fővárosi Közfejlesztések Tanácsának egyetértésével nyilvánítható kiemelt beruházássá és a kiemelt beruházással összefüggő közigazgatási hatósági ügy kiemelt jelentőségű üggyé.
+
+(3d) A (3a) bekezdés szerinti építési beruházás kiemelt beruházássá nyilvánítása során az alábbi szempontokat kell figyelembe venni:
+
+- a) kötöttpályás vagy nagy kapacitású és kiszámítható közösségi közlekedési kapcsolatok rendelkezésre állnak 300 méteres távolságon belül az alábbiak szerint:
+  - aa) amennyiben a beruházás Budapesten vagy megyei jogú városban valósul meg, akkor legalább óránként négyszer a városközpont irányába kötöttpályás vagy a torlódások hatásaitól legalább szakaszosan mentesített autóbusz forgalmi sávon haladó autóbuszos szolgáltatás biztosított,
+  - ab) amennyiben a beruházás a budapesti agglomeráció valamely településén vagy megyei jogú város közigazgatási határától mért 20 km-es agglomerációs zónájában elhelyezkedő területen valósul meg, legalább óránként kétszeri kötöttpályás vagy autóbusz szolgáltatás biztosított a főváros vagy a megyei jogú város irányába,
+- b) a beruházás helyszínének a környezetével egységben vizsgálva vegyes területhasználat és rendeltetés kerül kialakításra,
+- c) a közmű- és közszolgáltatási infrastruktúra kapacitása képes kiszolgálni a beruházással megnövekvő igényt, vagy a kapacitásfejlesztés biztosított,
+- d) a gyalogos, kerékpáros és a közösségi közlekedés előnyben részesítése biztosított,
+- e) magas minőségű, mindenki által hozzáférhető és több funkciós zöldinfrastruktúra-hálózat kerül kialakításra,
+- f) biztosítani kell az éghajlatváltozással szembeni ellenálló képességet, a hőszigethatás csökkentését, valamint fenntartható csapadékvíz kezelési rendszer kiépülését.
 
 (4) Az az építési beruházás (e bekezdés alkalmazásában a továbbiakban: beszállító) is kiemelt beruházássá és a kiemelt beruházással összefüggő közigazgatási hatósági ügy kiemelt jelentőségű üggyé nyilvánítható, amely az (1) bekezdésben megállapított feltételeket nem teljesíti – ideértve azt is, hogy európai uniós és központi költségvetési támogatás felhasználása nélkül valósul meg a beszállító építési beruházása –, azonban az (1) bekezdés g) pontja szerinti építési beruházás megvalósítójával (e bekezdés alkalmazásában a továbbiakban: anyacég) írásbeli megállapodást köt a termeléséhez kapcsolódó beszállítói tevékenységről. Ilyen esetben az anyacég az (1) bekezdés g) pontja szerinti feltételeket önállóan vagy a beszállítóval együtt is teljesítheti. Az anyacég és a beszállító kiemelt beruházásának helyszínét és közvetlen környezetét a kiemelt beruházássá nyilvánító törvényben vagy kormányrendeletben meg kell határozni. A beszállítóra egyebekben a magáncélú kiemelt beruházásokra irányadó szabályokat kell alkalmazni.
 
@@ -3693,11 +3818,20 @@ megvalósítására irányul.
 
 (4) A 193. § (1) bekezdés c)–g) pontja, valamint a 193. § (3)–(5) bekezdése szerinti építmények megvalósítására irányuló kiemelt beruházás építészeti-műszaki dokumentációját az építési engedély iránti kérelem benyújtása előtt meg kell küldeni az Országos Építészeti Tervtanácsnak. Az Országos Építészeti Tervtanács eljárására a településrendezési és az építészeti-műszaki tervtanácsokról szóló kormányrendelet eljárási rendelkezései irányadóak.
 
-(5) Kiemelt beruházás esetében az (1) bekezdés szerinti jogszabályban a kiemelt beruházás helyszínére és közvetlen környezetére vonatkozóan törvényben vagy miniszteri rendeletben foglalt területrendezési követelményekhez, törvényben vagy kormányrendeletben foglalt településrendezési, építési, településképi és telekalakítási követelményekhez, törvényben vagy kormányrendeletben foglalt örökségvédelmi követelményekhez, kormányrendeletbe foglalt fás szárú növényekre vonatkozó követelményekhez képest eltérő követelmény állapítható meg. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
+(4a) A (4) bekezdés szerinti eljárást megelőzően a 193. § (3a) bekezdése szerinti kiemelt beruházás esetében az Országos Építészeti Tervtanács által biztosított konzultációt kell lefolytatni. A konzultációt a 194/A. § (1) bekezdés a)–c) pontjában foglalt dokumentumok benyújtásával kell kezdeményezni.
 
-(6) A 193. § (1) bekezdés a)–e) pontja és a 193. § (2) bekezdése szerinti közcélú kiemelt beruházások esetében – az (5) bekezdésében és a (7) bekezdésében foglaltakon túl – a miniszteri rendeletben foglalt országos tűzvédelmi követelményekhez, továbbá a kormányrendeletben vagy miniszteri rendeletben foglalt környezetvédelmi követelményekhez képest is megállapítható eltérő szabály. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
+(5) Kiemelt beruházás esetében az (1) bekezdés szerinti jogszabályban a kiemelt beruházás helyszínére és közvetlen környezetére vonatkozóan törvényben, kormányrendeletben vagy miniszteri rendeletben foglalt területrendezési követelményekhez, törvényben vagy kormányrendeletben foglalt településrendezési, építési, településképi és telekalakítási követelményekhez, törvényben vagy kormányrendeletben foglalt örökségvédelmi követelményekhez, kormányrendeletbe foglalt fás szárú növényekre vonatkozó követelményekhez képest eltérő követelmény állapítható meg. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
 
-(7) Kiemelt beruházás esetében az (1) bekezdés szerinti jogszabályban a kiemelt beruházás helyszínére és közvetlen környezetére vonatkozóan a helyi építési szabályzatban foglalt településrendezési, építési és telekalakítási követelményhez, az önkormányzati rendeletben foglalt településképi követelményekhez, valamint a helyi önkormányzat által megállapított helyi védelemre, helyi emlékekre és fás szárú növényekre vonatkozó követelményekhez képest eltérő követelmény állapítható meg. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
+(6) A 193. § (1) bekezdés a)–e) pontja és a 193. § (2) bekezdése szerinti közcélú kiemelt beruházások esetében – az (5) bekezdésében és a (7) bekezdésében foglaltakon túl – a miniszteri rendeletben foglalt országos tűzvédelmi követelményekhez, továbbá a törvényben, kormányrendeletben vagy miniszteri rendeletben foglalt környezetvédelmi követelményekhez képest is megállapítható eltérő szabály. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
+
+(7) Kiemelt beruházás esetében az (1) bekezdés szerinti jogszabályban a kiemelt beruházás helyszínére és közvetlen környezetére vonatkozóan a helyi építési szabályzatban foglalt településrendezési, építési és telekalakítási követelményhez, az önkormányzati rendeletben foglalt területrendezési és településképi követelményekhez, valamint a helyi önkormányzat által megállapított helyi védelemre, helyi emlékekre és fás szárú növényekre vonatkozó követelményekhez képest eltérő követelmény állapítható meg. Az anyagi jogszabályi követelmények meghatározásával együtt az (1) bekezdés szerinti jogszabályban különös eljárási szabályok is megállapíthatóak.
+
+(7a) A 193. § (3a) bekezdése szerinti kiemelt beruházás esetében, az (1) bekezdés szerinti jogszabály megállapíthatja
+
+- a) a kiemelt beruházáshoz kapcsolódóan közcélú létesítmények és közszolgáltatási kapacitások megvalósításának, valamint a közmű- és infrastruktúra-fejlesztésének kötelezettségét,
+- b) a megfizethető lakáskínálat biztosítása érdekében szükséges és vállalt intézkedések megtételét,
+- c) az a) és b) pont szerinti kötelezettségek teljesítésének településrendezési szerződésben történő rögzítését azzal, hogy ebben az esetben rendelkezni kell a szerződésbe bevonható felekről is,
+- d) az a) és b) pont szerinti kötelezettségek teljesítését előzetesen vállaló természetes vagy jogi személyek – kötelezettségvállalásuk alapján – kötelezettként történő kijelölését.
 
 (8) Az (1) bekezdés szerinti jogszabály a változtatási tilalom, valamint a telekalakítási és építési tilalom alkalmazását kizárhatja, amely alapján az eljáró hatóság a tilalmat figyelmen kívül hagyja.
 
@@ -3717,56 +3851,53 @@ megvalósítására irányul.
 
 (16) Az (1) bekezdés szerinti jogszabály előírhatja, hogy a kiemelt beruházáshoz kapcsolódó eljárás során a környezetvédelmi vagy természetvédelmi hatóság döntésével megállapított jogsértés esetén a beruházás megvalósításához építési vagy létesítési engedély nem adható ki a jogsértő állapot megszüntetéséig, de legalább a döntés véglegessé válásától számított hat hónapig.
 
-#### 194/A. § [A FIX 3% hitelprogram feltételeit teljesítő lakásokat tartalmazó egy vagy több lakóépület megépítése érdekében magáncélú kiemelt beruházássá nyilvánított beruházásokra vonatkozó szabályok]
+#### 194/A. § [A Wekerle lakásépítési program feltételeit teljesítő lakásokat tartalmazó egy vagy több lakóépület megépítése érdekében magáncélú kiemelt beruházássá nyilvánított beruházásokra vonatkozó szabályok]
 
-(1) A 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítás kezdeményezése során az építtető közokiratban vagy teljes bizonyító erejű magánokiratban nyilatkozik – több építtető esetén az építtetők együttesen nyilatkoznak – arról, hogy a beruházás a 193. § (3a) bekezdése szerinti feltételeknek maradéktalanul megfelel, amelyhez csatolja – a kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter által vezetett minisztérium honlapján közzétett tájékoztató szerint – az e feltételeknek való megfelelést és a beruházás kiemelt beruházássá nyilvánításának szükségességét alátámasztó, a tervezett lakásépítési beruházás megvalósításával kapcsolatos következő információkat tartalmazó dokumentumokat:
+(1) A 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítás kezdeményezése során az építtető közokiratban vagy teljes bizonyító erejű magánokiratban nyilatkozik – több építtető esetén az építtetők együttesen nyilatkoznak – arról, hogy a beruházás a 193. § (3a) bekezdése szerinti feltételeknek maradéktalanul megfelel, amelyhez csatolja – a településfejlesztésért és településrendezésért felelős miniszter által vezetett minisztérium hivatalos honlapján közzétett tájékoztató szerint – az e feltételeknek való megfelelést és a beruházás kiemelt beruházássá nyilvánításának szükségességét alátámasztó, a tervezett lakásépítési beruházás megvalósításával kapcsolatos következő információkat tartalmazó dokumentumokat:
 
-- a) a beruházási terület pontos meghatározását,
-- b) a területen megvalósítani tervezett beruházások bemutatását,
-- c) koncepciótervet, látványtervet,
-- d) tulajdoni lapokat, térképmásolatot, földhasználati lapokat,
-- e) szükség esetén a tulajdonosi hozzájárulásokat,
-- f) a területen korábban folytatott tevékenységek bemutatását,
+- a) a beruházást bemutató mestertervet és annak részletes szöveges leírását,
+- b) a közlekedési hatástanulmányt,
+- c) a látványtervet,
+- d) a tulajdoni lapokat, térképmásolatot, földhasználati lapokat,
+- e) ha az ingatlan nem a kérelmező tulajdonában áll, akkor a tulajdonosi hozzájárulásokat,
+- f) a területen a nyilatkozat benyújtását megelőzően folytatott tevékenységek bemutatását,
 - g) a nyilatkozat (2) bekezdés szerinti benyújtásakor fennálló környezeti állapot, környezethasználat vizsgálatát, főbb jellemzőinek bemutatását,
 - h) a beruházás becsült költségigényének meghatározását,
 - i) a területtel kapcsolatos környezeti felelősségi kérdéseket,
 - j) a fejlesztések pozitív és negatív hatásait, externáliákat,
 - k) a terület fejlesztésre való alkalmassá tételének egyéb feltételeit és az ehhez szükséges intézkedések bemutatását,
-- l) a beruházási területre vonatkozó, speciális jogi szabályozás szükségességének meghatározását, a hatályos jogszabályoktól való eltérések összefoglalását.
+- l) a hőszigethatás elemzését a fennálló állapothoz viszonyítva – a felszíni hőmérsékleti, zöldfelületi és burkolt felületi arányok alapján – a beruházás hatására bekövetkező változás bemutatásával,
+- m) a beruházási területre vonatkozó, speciális jogi szabályozás szükségességének meghatározását, a hatályos jogszabályoktól való eltérésre vonatkozó igények összefoglalását.
 
-(2) Az építtető az (1) bekezdés szerinti nyilatkozatát és az ahhoz csatolt dokumentumokat a kormányzati stratégiák kidolgozásának támogatásáért felelős miniszterhez nyújtja be az általa vezetett minisztérium honlapján közzétett postai vagy elektronikus levelezési címre. A kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter a nyilatkozatot – véleményével kiegészítve – megküldi az építésügyi szabályozásért és építéshatósági ügyekért felelős miniszter részére.
+(2) Az építtető az (1) bekezdés szerinti nyilatkozatát és az ahhoz csatolt dokumentumokat a településfejlesztésért és településrendezésért felelős miniszterhez nyújtja be az általa vezetett minisztérium honlapján közzétett postai vagy elektronikus levelezési címre.
 
 (3) A beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítását követően
 
-- a) a 193. § (3a) bekezdése szerinti feltételek teljesítéséért a mindenkori építtető felelős azzal, hogy a 193. § (3a) bekezdés c) pontja szerinti feltételnek legkésőbb az építési engedély véglegessé válásának napjától számított három éven belül kell teljesülnie, amely határidő a lakások kevesebb, mint 50 százalékának értékesítése esetén egy évvel meghosszabbodik, továbbá
-- b) az építtető személyében bekövetkező változás esetén a régi és az új építtető köteles e tényt a kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter részére az arra vonatkozó szerződés megkötésétől számított 30 napon belül a (2) bekezdés szerinti postai vagy elektronikus úton bejelenteni, az (1) bekezdés szerinti nyilatkozat új építtető általi megtételével együtt.
+- a) a 193. § (3a) bekezdése szerinti feltételek teljesítéséért a mindenkori építtető felelős azzal, hogy a 193. § (3a) bekezdés c) pontja szerinti feltételnek legkésőbb az építési engedély véglegessé válásának napjától számított négy éven belül kell teljesülnie, amely határidő a lakások kevesebb, mint 50 százalékának értékesítése esetén egy évvel meghosszabbodik, továbbá
+- b) az építtető személyében bekövetkező változás esetén a régi és az új építtető köteles e tényt a településfejlesztésért és településrendezésért felelős miniszter részére az arra vonatkozó szerződés megkötésétől számított 30 napon belül a (2) bekezdés szerinti postai vagy elektronikus úton bejelenteni, az (1) bekezdés szerinti nyilatkozat új építtető általi megtételével együtt.
 
 (4) Több építtető esetén a (3) bekezdés a) pontját azzal az eltéréssel kell alkalmazni, hogy a 193. § (3a) bekezdése szerinti feltételek, illetve az e § szerinti kötelezettségek teljesítéséért az építtetők egyetemlegesen felelősek.
 
-(5) A 193. § (3a) bekezdése szerint magáncélú kiemelt beruházássá nyilvánított beruházás esetén az építtető köteles a kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter részére az általa vezetett minisztérium honlapján közzétett formanyomtatvány alkalmazásával beszámolót benyújtani
+(5) A 193. § (3a) bekezdése szerint magáncélú kiemelt beruházássá nyilvánított beruházás esetén az építtető köteles a településfejlesztésért és településrendezésért felelős miniszter részére az általa vezetett minisztérium honlapján közzétett formanyomtatvány alkalmazásával beszámolót benyújtani
 
 - a) első alkalommal a beruházásra vonatkozó építési engedély véglegessé válását követő év március 31. napjáig, valamint
 - b) második alkalommal a kiemelt beruházássá nyilvánított beruházás tekintetében a használatbavételi engedély véglegessé válásának napját követő 120 napon belül.
 
 (6) Az (5) bekezdés a) és b) pontja szerinti beszámolónak tartalmaznia kell
 
-- a) az építési engedéllyel rendelkező lakások számát és azok alapterületét, valamint
-- b) a már értékesített lakások vonatkozásában a vevők természetes vagy jogi személy jellegére, valamint a természetes személy vevők állampolgárságára és életkorára vonatkozó összesített adatokat, továbbá e lakások számát és négyzetméterárát, az alábbi elkülönítésben:
-  - ba) az 1 500 000 forint/négyzetméterár felett és 100 000 000 forint vételár felett értékesített lakások,
-  - bb) az 1 500 000 forint/négyzetméterár felett és 100 000 000 forint vételár alatt értékesített lakások,
-  - bc) az 1 500 000 forint/négyzetméterár alatt és 100 000 000 forint vételár felett értékesített lakások,
-  - bd) az 1 500 000 forint/négyzetméterár alatt és 100 000 000 forint vételár alatt értékesített lakások,
+- a) az építési engedéllyel rendelkező lakások számát és azok alapterületét,
+- b) a már értékesített lakások vonatkozásában a vevők természetes vagy jogi személy jellegét,
+- c) az értékesített lakások forint/négyzetméterárát, valamint
+- d) lakásonkénti bontásban az egyes lakások négyzetméterárát azzal, hogy annak számításakor a lakás nettó alapterületét és az erkély, loggia, valamint a terasz nettó alapterületének 50%-át kell figyelembe venni.
 
-azzal, hogy az egyes lakások négyzetméterárának számításakor a lakás nettó alapterületét és az erkély, loggia, valamint a terasz nettó alapterületének 50%-át kell figyelembe venni.
+(7) A 193. § (3a) bekezdése szerint magáncélú kiemelt beruházássá nyilvánított beruházás esetén az építtető az építési engedélyezési eljárás megindításától számított 30 napon belül tájékoztatja az építésügyi szabályozásért és építéshatósági ügyekért felelős minisztert az építési engedélyezési eljárás megindításáról. Az építtető köteles továbbá az építési engedély véglegessé válásának napjától számított 60 napon belül az építési munkaterületet átadni a kivitelező részére.
 
-(7) A 193. § (3a) bekezdése szerint magáncélú kiemelt beruházássá nyilvánított beruházás esetén az építtető az építési engedélyezési eljárás megindításától számított 30 napon belül tájékoztatja a kormányzati stratégiák kidolgozásának támogatásáért felelős minisztert, valamint az építésügyi szabályozásért és építéshatósági ügyekért felelős minisztert az építési engedélyezési eljárás megindításáról. Az építtető köteles továbbá az építési engedély véglegessé válásának napjától számított 60 napon belül az építési munkaterületet átadni a kivitelező részére.
-
-(8) A beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítása és a beruházással összefüggő közigazgatási hatósági ügyek kiemelt jelentőségű üggyé nyilvánítása e törvény erejénél fogva megszűnik, és a Kormány gondoskodik a beruházást kiemelt beruházássá és a beruházással összefüggő közigazgatási hatósági ügyeket kiemelt jelentőségű üggyé nyilvánító kormányrendelet ezzel összhangban történő módosításáról, illetve hatályon kívül helyezéséről, ha az építtető a beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánításáról és a beruházással összefüggő közigazgatási hatósági ügyek kiemelt jelentőségű üggyé nyilvánításáról szóló rendelkezés hatálybalépésének napjától számított hat hónapon belül
+(8) A beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítása és a beruházással összefüggő közigazgatási hatósági ügyek kiemelt jelentőségű üggyé nyilvánítása e törvény erejénél fogva megszűnik, és a Kormány gondoskodik a beruházást kiemelt beruházássá és a beruházással összefüggő közigazgatási hatósági ügyeket kiemelt jelentőségű üggyé nyilvánító kormányrendelet ezzel összhangban történő módosításáról, illetve hatályon kívül helyezéséről, ha az építtető a beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánításáról és a beruházással összefüggő közigazgatási hatósági ügyek kiemelt jelentőségű üggyé nyilvánításáról szóló rendelkezés hatálybalépésének napjától számított egy éven belül
 
 - a) a 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánított beruházásra vonatkozóan nem nyújt be építési engedély iránti kérelmet az építésügyi hatóság részére, vagy
 - b) az a) pont szerinti kérelmet olyan tartalommal nyújtja be az építésügyi hatóság részére, hogy a kérelemben megjelölt, megvalósítandó lakások száma nem éri el a 193. § (3a) bekezdés b) pontja szerinti lakásszámot.
 
-A kiemelt jelentőségű ügy koordinációjára kijelölt kormánymegbízott a kormányrendeletben előírt tájékoztatási kötelezettségének teljesítése körében az a) és b) pontban foglaltakról tájékoztatja a közigazgatás-szervezésért felelős minisztert, és ezzel egyidejűleg a kormányzati stratégiák kidolgozásának támogatásáért felelős minisztert, valamint az építésügyi szabályozásért és építéshatósági ügyekért felelős minisztert.
+A kiemelt jelentőségű ügy koordinációjára kijelölt kormánymegbízott a kormányrendeletben előírt tájékoztatási kötelezettségének teljesítése körében az a) és b) pontban foglaltakról tájékoztatja a közigazgatás-szervezésért felelős minisztert, és ezzel egyidejűleg a településfejlesztésért és településrendezésért felelős minisztert.
 
 (9) A beruházás 193. § (3a) bekezdése szerinti magáncélú kiemelt beruházássá nyilvánítását követően
 
@@ -3782,10 +3913,10 @@ A kiemelt jelentőségű ügy koordinációjára kijelölt kormánymegbízott a 
 
 (11) A (10) bekezdés b) pontja szerinti bírság
 
-- a) összege a 193. § (3a) bekezdés c) pontjában meghatározott, a FIX 3% hitelprogram feltételeinek megfelelő, értékesített lakásoknak az építési engedély szerinti lakások számához viszonyított 70 százalékos arányszám elmaradása esetén
-  - aa) ha az értékesített és a FIX 3% hitelprogram lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya eléri legalább az építési engedély szerinti lakások számának 60 százalékát, de nem éri el a 70 százalékot, jogsértéssel érintett lakásonként legalább 1 000 000 forint, legfeljebb 3 000 000 forint,
-  - ab) ha az értékesített és a FIX 3% hitelprogram lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya eléri legalább az építési engedély szerinti lakások 50 százalékát, de nem éri el a 60 százalékát, jogsértéssel érintett lakásonként legalább 3 000 000 forint, legfeljebb 5 000 000 forint,
-  - ac) ha az értékesített és a FIX 3% hitelprogram lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya nem éri el az építési engedély szerinti lakások 50 százalékát, jogsértéssel érintett lakásonként legalább 5 000 000 forint, legfeljebb 10 000 000 forint,
+- a) összege a 193. § (3a) bekezdés c) pontjában meghatározott, a Wekerle lakásépítési program feltételeinek megfelelő, értékesített lakásoknak az építési engedély szerinti lakások számához viszonyított 70 százalékos arányszám elmaradása esetén
+  - aa) ha az értékesített és a Wekerle lakásépítési program lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya eléri legalább az építési engedély szerinti lakások számának 60 százalékát, de nem éri el a 70 százalékot, jogsértéssel érintett lakásonként legalább 1 000 000 forint, legfeljebb 3 000 000 forint,
+  - ab) ha az értékesített és a Wekerle lakásépítési program lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya eléri legalább az építési engedély szerinti lakások 50 százalékát, de nem éri el a 60 százalékát, jogsértéssel érintett lakásonként legalább 3 000 000 forint, legfeljebb 5 000 000 forint,
+  - ac) ha az értékesített és a Wekerle lakásépítési program lakásokra vonatkozó feltételrendszerének megfelelő lakások aránya nem éri el az építési engedély szerinti lakások 50 százalékát, jogsértéssel érintett lakásonként legalább 5 000 000 forint, legfeljebb 10 000 000 forint,
 - b) a (3) bekezdés b) pontja szerinti bejelentési, az (5) bekezdés szerinti beszámolási, illetve a (7) bekezdés szerinti tájékoztatási kötelezettség határidőre történő nemteljesítésének, illetve az annak keretében történt hiányos vagy valótlan tartalmú adatszolgáltatás esetén ismételten is kiszabható, azzal, hogy a bírság összege
   - ba) első alkalommal 5 000 000 forint,
   - bb) második alkalommal 10 000 000 forint,
@@ -3807,7 +3938,7 @@ A kiemelt jelentőségű ügy koordinációjára kijelölt kormánymegbízott a 
 
 (14) A (9) bekezdés szerinti jogsértő magatartás észlelése esetén – a bejelentésre vonatkozó szabályok kivételével – a Tpvt. IX. Fejezetét alkalmazni kell.
 
-(15) A kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter az (5) bekezdés a) és b) pontja szerinti beszámolókat a beérkezéstől számított nyolc napon belül továbbítja a Gazdasági Versenyhivatal részére. Amennyiben az építtető a beszámolót az (5) bekezdés a) és b) pontja szerinti határidőben nem nyújtja be, a kormányzati stratégiák kidolgozásának támogatásáért felelős miniszter a mulasztást követő harminc napon belül e tényről tájékoztatja a Gazdasági Versenyhivatalt.
+(15) A településfejlesztésért és településrendezésért felelős miniszter az (5) bekezdés a) és b) pontja szerinti beszámolókat a beérkezéstől számított nyolc napon belül továbbítja a Gazdasági Versenyhivatal részére. Amennyiben az építtető a beszámolót az (5) bekezdés a) és b) pontja szerinti határidőben nem nyújtja be, a településfejlesztésért és településrendezésért felelős miniszter a mulasztást követő harminc napon belül e tényről tájékoztatja a Gazdasági Versenyhivatalt.
 
 #### 195. § [A közcélú nyomvonalas építmények, mint közcélú kiemelt beruházások megvalósítása során irányadó különös szabályok]
 
@@ -3860,11 +3991,11 @@ A kiemelt jelentőségű ügy koordinációjára kijelölt kormánymegbízott a 
 
 (1) A kiemelt jelentőségű ügyben eljáró hatóság az általa meghozott döntéseket – az eljárás során a személyesen az ügyfélnek szóló végzések, az eljárásban közreműködő szakhatóságok részére kézbesítendő, valamint a katonai, honvédelmi, nemzetbiztonsági és védelmi ipari célú és rendeltetésű építményekkel kapcsolatos építésügyi hatósági eljárásban hozott döntések kivételével – hirdetményi úton közli.
 
-(2) Az (1) bekezdés szerinti hirdetményi úton történő közlés esetén, ha a döntés az ügyfél számára kötelezettséget állapít meg, vagy alapvető jogát vonja el vagy korlátozza, a kiemelt jelentőségű ügyben a hatóság az ismert ügyfelet a döntés szövegéről – a hirdetmény kifüggesztésével egyidejűleg – az ügyfél tekintetében az adott ügyfajtára vonatkozó jogszabály szerint alkalmazható egyéb kapcsolattartási forma használatával is tájékoztatja. A közlés jogkövetkezményei ilyen esetben is a hirdetményi úton történő közléshez kapcsolódóan állnak be. A döntés közlésének napja – a kiemelt jelentőségű üggyé nyilvánító kormányrendelet eltérő rendelkezése hiányában – a hirdetmény kifüggesztését követő 5. nap.
+(2) Az (1) bekezdés szerinti hirdetményi úton történő közlés esetén, ha a döntés az ügyfél számára kötelezettséget állapít meg, vagy alapvető jogát vonja el vagy korlátozza, a kiemelt jelentőségű ügyben a hatóság az ismert ügyfelet a döntés szövegéről – a hirdetmény hatóság honlapján történő közzétételével egyidejűleg – az ügyfél tekintetében az adott ügyfajtára vonatkozó jogszabály szerint alkalmazható egyéb kapcsolattartási forma használatával is tájékoztatja. A közlés jogkövetkezményei ilyen esetben is a hirdetményi úton történő közléshez kapcsolódóan állnak be. A döntés közlésének napja – a kiemelt jelentőségű üggyé nyilvánító kormányrendelet eltérő rendelkezése hiányában – a hirdetmény honlapon történő közzétételét követő 5. nap.
 
-(3) A kiemelt jelentőségű ügyben az építési tevékenységgel érintett telek – a használatbavételi engedélyezési vagy tudomásulvételi eljárás kivételével – az építésügyi és építésfelügyeleti hatósági eljárásokról és ellenőrzésekről, valamint az építésügyi hatósági szolgáltatásról szóló jogszabály értelmében rendezett akkor is, ha a telek kialakítása végleges telekalakítási engedéllyel megtörtént.
+(3) A kiemelt jelentőségű ügyben az építési tevékenységgel érintett telek – a használatbavételi eljárás kivételével – az építésügyi hatósági eljárásokról és ellenőrzésekről szóló jogszabály értelmében rendezett akkor is, ha a telek kialakítása végleges telekalakítási engedéllyel megtörtént.
 
-(4) A (3) bekezdés szerinti esetben a telekalakítást legkésőbb a használatbavételi engedélyezési vagy tudomásulvételi eljárás megindulásáig az ingatlan-nyilvántartásban át kell vezetni.
+(4) A (3) bekezdés szerinti esetben a telekalakítást legkésőbb a használatbavételi eljárás megindulásáig az ingatlan-nyilvántartásban át kell vezetni.
 
 (5) Ügygondnokot vagy eseti gondnokot kell kirendelni abban az esetben is, ha a tulajdonos vagy más kártalanításra jogosult személye nem állapítható meg egyértelműen. Az ügygondnokot az eljáró hatóság, az eseti gondnokot a hatóság megkeresésére a gyámhatóság rendeli ki. A gyámhatósági eljárás ügyintézési ideje 15 nap.
 
@@ -4113,6 +4244,7 @@ kimagasló színvonalának elismerése.
 - 19. betöltött kamarai tisztség,
 - 20. tagozati tagság,
 - 21. szakmai cím, tanúsítvány.
+- 22. ha jogszabály kötelező felelősségbiztosítást ír elő, és a szakmagyakorló nem rendelkezik ilyennel, az erre való utalás, valamint az utalás bejegyzésének dátuma.
 
 (3) A 24. § (3) bekezdés szerinti vállalkozások nyilvántartása a következő adatokat tartalmazza:
 
@@ -4121,10 +4253,19 @@ kimagasló színvonalának elismerése.
 - c) a vállalkozás tagjainak, vezetőinek természetes személyazonosító adatai,
 - d) a mérnöki, illetve építészeti tevékenység folytatására jogosultsággal rendelkező alkalmazottak vagy tagok természetes személyazonosító adatai, névjegyzéki száma,
 - e) a cégjegyzékbe bejegyzett vállalkozás esetén a bejegyzés időpontja, cégjegyzékszáma,
-- f) a nyilvántartásba történő felvétel időpontja, valamint
-- g) a nyilvántartásból történő törlés időpontja.
+- f) a nyilvántartásba történő felvétel időpontja,
+- g) a nyilvántartásból történő törlés időpontja, valamint
+- h) ha jogszabály kötelező felelősségbiztosítást ír elő, és a vállalkozás nem rendelkezik ilyennel, az erre való utalás, valamint az utalás bejegyzésének dátuma.
 
-(4) A névjegyzékben szereplő személy, illetve a kamarai tag családi és utóneve, valamint a (2) bekezdés 4., 6., 8., 9., 14., 18–21. pontja szerinti adatai, a vállalkozás (3) bekezdés a) és b) pontjai szerinti adatai, valamint a vállalkozás (3) bekezdés d) pontja szerinti tagjának, alkalmazottjának családi és utóneve – mint közérdekből nyilvános adatok – nyilvánosak, azokat a kamara az interneten bárki számára ingyenesen és korlátozásmentesen megismerhető módon kötelezően közzéteszi.
+(3a) Az 53. § (4) bekezdése szerinti nyilvántartás tartalmazza az állami vagy önkormányzati főépítész
+
+- a) nevét,
+- b) tagnyilvántartási számát,
+- c) a foglalkoztató államigazgatási szerv vagy önkormányzat megjelölését,
+- d) a foglalkoztatási jogviszony kezdőnapját, valamint
+- e) a főépítészi vizsgára vonatkozó adatokat.
+
+(4) A névjegyzékben szereplő személy, illetve a kamarai tag családi és utóneve, valamint a (2) bekezdés 4., 6., 8., 9., 14., 18–22. pontja szerinti adatai, a vállalkozás (3) bekezdés a), b) és h) pontja szerinti adatai, valamint a vállalkozás (3) bekezdés d) pontja szerinti tagjának, alkalmazottjának családi és utóneve – mint közérdekből nyilvános adatok – nyilvánosak, azokat a kamara az interneten bárki számára ingyenesen és korlátozásmentesen megismerhető módon kötelezően közzéteszi.
 
 (5) A (2) bekezdés 15. pontjában foglalt adatokat zártan kell kezelni, amelyet kizárólag az illetékes területi kamara elnöke és titkára, az országos kamara elnöke és főtitkára, az országos etikai-fegyelmi bizottságnak az ügyben eljáró tagjai és a fegyelmi büntetés hatálya alatt álló személy ismerhet meg.
 
@@ -4205,7 +4346,10 @@ Az MKIK személyes adatokra vonatkozó adatkezelési tevékenységének célja a
 - i) a felelős műszaki vezető,
 - j) az energetikai tanúsító,
 - k) a zöldfelületi tanúsító,
-- l) az építésügyi vizsgára kötelezett
+- l) az építésügyi vizsgára kötelezett,
+- m) a beruházáslebonyolító,
+- n) a tervezői művezető,
+- o) a „rehabilitációs környezettervezés területén gyakorlott” címmel rendelkező szakmagyakorló
 
 (2) bekezdésben meghatározott személyes adatait.
 
@@ -4480,9 +4624,11 @@ ellenőrzi.
 - 1. a településrendezéssel kapcsolatos általános szakmai követelményeket és az azoktól való eltérés lehetőségét,
 - 2. az építményekkel kapcsolatos általános szakmai követelményeket és az azoktól való eltérés lehetőségét, valamint a tervezési program tartalmi követelményeit és azok részletes szakmai szabályait,
 - 3. a főépítészi feladatellátás vonatkozásában
-  - a) országos és az állami főépítész által ellátandó, törvényben nem szereplő egyéb feladatokat,
+  - a) az országos, a Balatoni főépítész és az állami főépítész által ellátandó, törvényben nem szereplő egyéb feladatokat,
   - b) az önkormányzati főépítész megbízási jogviszonya esetében a jogviszony sajátos tartalmi elemeit és tevékenységet ellátó személyre vonatkozó sajátos összeférhetetlenségi szabályokat, a járásszékhely város települési főépítész megbízási jogviszonyának sajátos tartalmi elemeit, valamint a községi önkormányzattól a járásszékhely városhoz kerülő feladatellátás átadás-átvétel szabályait,
   - c) az országos tájépítész, az állami főépítész, az önkormányzati főépítész, a Balatoni főépítész és a Balatoni főtájépítész vizsgakötelezettségét, a főépítészi és főtájépítészi vizsga és továbbképzés tartalmát, követelményeit, eljárási szabályait és a vizsgáztató szervek kijelölését,
+  - d) az országos tájépítész, az országos és térségi főmérnök, az állami főépítész, az önkormányzati főépítész, a Balatoni főépítész és a Balatoni főtájépítész tevékenység ellátásának részletes szakmai szabályait, a tevékenység foglalkoztatási feltételeit,
+  - e) az állami, valamint az önkormányzati főépítészként foglalkoztatni kívánt személy kamarai nyilvántartásba vételének szabályait,
 - 4. a településrendezési és építészeti tervtanácsok
   - a) törvényben nem szabályozott egyéb feladatkörét,
   - b) összetételére, elnökére, a tagokra és a bírálóra, továbbá e személyek összeférhetetlenségére és finanszírozására vonatkozó szabályokat,
@@ -4490,7 +4636,7 @@ ellenőrzi.
   - d) eljárására vonatkozó részletszabályokat, a tervtanácsi jegyzőkönyv és a tervtanácsi vélemény tartalmi követelményeit,
 - 5. a településfejlesztési terv tartalmára, elkészítésére és elfogadására vonatkozó részletes szabályokat,
 - 6. a helyi építési szabályzat és a fővárosi rendezési szabályzat tartalmára, elkészítésére, alátámasztására és elfogadására vonatkozó részletes szabályokat,
-- 7. a 84. § (1) bekezdés h)–k) pontja szerinti településrendezési sajátos jogintézmények részletszabályait, valamint a településrendezési szerződés megkötésének eljárásrendjére vonatkozó szabályokat,
+- 7. a közterület-alakítás részletszabályait, a telepítési tanulmányterv és a beépítési terv előkészítésére és tartalmára vonatkozó szabályokat, valamint a településrendezési szerződés megkötésének eljárásrendjére vonatkozó szabályokat,
 - 8. a kézikönyv tartalmi elemeit, az elkészítésére, egyeztetésére, elfogadására és módosítására vonatkozó részletes szabályokat,
 - 9. az önkormányzat településkép-védelmi feladatait, a településképi követelmények megállapítására, a településképi véleményezési, a településképi bejelentési, a településképi kötelezési eljárásra, a településkép-védelmi bírság megállapítására és kiszabására, a meghatározott cselekmény végrehajtására és mindezekről hatósági bizonyítvány kiállítására vonatkozó szabályokat, valamint az önkormányzatnak a településkép-védelmi tájékoztatásra és szakmai konzultációra irányadó általános szabályait,
 - 10. a reklám-elhelyezési tilalommal nem érintett területeken a reklámhordozók és a reklámhordozót tartó berendezések elhelyezési módjára, méretére, megjelenési formájára és az elhelyezés időtartamára vonatkozó szabályokat, valamint az egyéb reklámeszközök körét és a reklámeszközöknek a település közigazgatási területén belüli elhelyezhetőségének követelményeit,
@@ -4501,13 +4647,14 @@ ellenőrzi.
   - b) hatósági ügyek döntésre való szakmai előkészítését, végrehajtását, az építési folyamat felügyeletét ellátó döntéshozó és döntést előkészítő kormánytisztviselők foglalkoztatási feltételeit,
   - c) hatósági tevékenységet ellátó személyekre vonatkozó összeférhetetlenségi szabályokat,
   - d) hatósági feladatellátás minimális technikai feltételeit,
-  - e) vizsga és továbbképzés tartalmát, követelményeit, eljárási szabályait és a vizsgáztató szervek kijelölését,
+  - e) vizsga és szakmai továbbképzés tartalmát, követelményeit, eljárási szabályait és a vizsgáztató szervek kijelölését,
 - 14. a településtervezési, a településrendezési szakértői, az építészeti-műszaki tervezési, az építésügyi műszaki szakértői, az építési műszaki ellenőri és a felelős műszaki vezetői
   - a) tevékenység folytatásának részletes feltételeit,
   - b) tevékenységre vonatkozó szerződések tartalmi követelményeit, a szerződést biztosító mellékkötelezettségre és a szerződés teljesítésére vonatkozó szabályokat,
   - c) tevékenység megkezdésére és folytatására jogosító engedély kiadásának rendjét,
   - d) tevékenységet folytatók névjegyzékét vezető szerv kijelölését, a névjegyzék személyes adatot nem tartalmazó adattartalmát, valamint a névjegyzék vezetésére vonatkozó részletes eljárási szabályokat, és
   - e) tevékenységet ellátó személyre vonatkozó összeférhetetlenségi szabályokat,
+  - f) tevékenységet ellátó szakmagyakorlókkal szemben az e törvény alapján kiszabható szankciók alkalmazásának részletes szabályait.
 - 15. az összehangolt védelmi tevékenység során, illetve a tömeges bevándorlás okozta válsághelyzetben alkalmazható építésügyi hatósági eljárási szabályokat,
 - 16. az energetikai tanúsítói
   - a) tevékenység folytatásának részletes feltételeit,
@@ -4526,10 +4673,10 @@ ellenőrzi.
   - c) az építésügyi hatósági engedélyezési és kötelezési eljárások, valamint az építésügyi hatósági ellenőrzés részletes szakmai szabályait, a hatósági határozatok és végzések, valamint az építészeti-műszaki tervek részletes tartalmi követelményeit, továbbá
   - d) az e tevékenységek ellátásához szükséges nyilvántartások létesítésének és működésének sajátos szabályait,
   - e) az összehangolt védelmi tevékenység során, illetve a tömeges bevándorlás okozta válsághelyzetben alkalmazható építésügyi hatósági eljárás részletes szabályait,
-- 23. az építőipari kivitelezési tevékenység folytatásával összefüggő előírások és feltételek, az építési folyamat résztvevői feladatának, felelősségének, összeférhetetlenségi szabályainak,a felelős műszaki vezető foglalkoztatása szabályainak, a kivitelezési szerződés részletes tartalmi követelményeinek meghatározását, az elektronikus építési napló formájának, tartalmának, megnyitásának és vezetésének, valamint az építőipari kivitelezési tevékenységben résztvevő kivitelező közreműködése értékelésének részletes szabályait,
+- 23. az építőipari kivitelezési tevékenység folytatásával összefüggő előírások és feltételek, az építési folyamat résztvevői feladatának, felelősségének, összeférhetetlenségi szabályainak,a felelős műszaki vezető foglalkoztatása szabályainak, a kivitelezési szerződés részletes tartalmi követelményeinek meghatározását, az elektronikus építési napló formájának, tartalmának, megnyitásának és vezetésének, az építész tervezői és a közhasználatú építmény akadálymentességére vonatkozó nyilatkozat megtétele eseteinek és tartalmának, valamint a szervizkönyv vezetésének, adattartalmának és alkalmazásának részletes szabályait,
 - 24. az építtetői fedezetkezelés alkalmazásának eseteit, az építtetői fedezetkezelést végzők körét, működésük személyi és tárgyi feltételeit, az építtetői fedezetkezelés résztvevői jogait és kötelezettségeit, az eljárás szabályait, a fedezetkezelő megbízásának, feladatellátásának, díjának és a fedezetkezelői számla kezelésének szabályait,
 - 25. az építőipari kivitelezési folyamat költségtervezési tevékenységének, becsült és tételes árképzésének, ezen belül a rezsióradíj, a többletmunka, pótmunka műszaki tartalmi meghatározásának és elszámolási módjának feltételeit és részletes szabályait,
-- 26. az építésügyi hatósági tevékenység, az építésügyi hatósági engedélyezési, tudomásulvételi, kötelezési eljárások, a hatósági bizonyítvány kiállításának, az egyszerű bejelentésnek, valamint az építésügyi hatósági ellenőrzés részletes szakmai szabályait, a hatósági határozatok és végzések tartalmi követelményeinek részletes szabályait, az elektronikus építésügyi hatósági ügyintézés részletes szabályait, a szolgáltatásnyújtás részletes szabályait, az építésügyi hatósági eljáráshoz kötött építési tevékenységek körét,
+- 26. az építésügyi hatósági tevékenység, az építésügyi hatósági engedélyezési, tudomásulvételi, kötelezési eljárások, a hatósági bizonyítvány kiállításának, az egyszerű bejelentésnek, valamint az építésügyi hatósági ellenőrzés részletes szakmai szabályait, a hatósági határozatok és végzések tartalmi követelményeinek részletes szabályait, az elektronikus építésügyi hatósági ügyintézés részletes szabályait, az építésügyi hatósági eljáráshoz kötött építési tevékenységek körét,
 - 27. az építési beruházások megvalósításához szükséges eljárások integrált intézéséhez a közreműködő hatóságok kijelölését és feladatait, az integrált eljárásban a hatóságok együttműködésének közös és különös szabályait, továbbá az integrált eljárás kötelezően alkalmazandó esetköreit,
 - 28. az építészeti-műszaki dokumentációk tartalmi követelményeit, ellenőrzésének módját és eseteit,
 - 29. az építési termék teljesítményigazolásának, építménybe történő betervezésének és beépítésének – ide értve a környezeti minősítési követelményeknek való megfelelést is – szabályait,
@@ -4537,7 +4684,7 @@ ellenőrzi.
 - 31. az összevont telepítési eljárás szabályait,
 - 32. a magyar történelem kiemelkedő jelentőségű helyszínein lévő, a nemzeti vagyonról szóló törvény szerint az állam kizárólagos tulajdonába tartozó építmények vagy nemzetgazdasági szempontból kiemelt jelentőségű nemzeti vagyonnak minősülő műemlékek és műemlékegyüttesek építési tevékenységgel érintett telekre, valamint az országos jelentőségű kulturális és sport rendeltetésű építmények telkére, valamint az azok közvetlen környezetébe tartozó telkekre vonatkozóan az ott megvalósítandó közérdekű beruházás érdekében, valamint a nemzetbiztonsági célú építmények telkére vonatkozóan a sajátos településrendezési és építési követelményeket, és a beruházásokkal összefüggő különös hatósági eljárási szabályokat,
 - 33. az építésügyi monitoringrendszer létrehozásáról, az adatforgalom rendjéről, a monitoringrendszer működtetéséről és a működés finanszírozásának pénzügyi rendjéről szóló szabályokat,
-- 34. az egységes elektronikus közműnyilvántartás létrehozásáról, az adatok előállításáról és karbantartásáról, az adatforgalom rendjéről, az adatszolgáltatásra és a rendszer használatára kötelezettek köréről, az adatokhoz való hozzáférési jogosultságokról, az adatok védelméről, a nyilvántartási rendszer működtetéséről és a működés finanszírozásának pénzügyi rendjéről szóló szabályokat,
+- 34. az egységes elektronikus közműnyilvántartás létrehozásáról, az adatok előállításáról és karbantartásáról, az adatforgalom rendjéről, az adatszolgáltatásra és a rendszer használatára kötelezettek köréről, az adatokhoz való hozzáférési jogosultságokról, az adatok védelméről, a nyilvántartási rendszer működtetéséről, a felügyeleti hatóságok által alkalmazható szankciók köréről és a szankciók kiszabásának részletszabályairól, valamint a működés finanszírozásának pénzügyi rendjéről szóló szabályokat,
 - 35. az építészeti-műszaki tervezés során a tervezési díjfizetési kötelezettség nem teljesítése tárgyában hozott, az építészeti-műszaki tervezőt marasztaló jogerős bírósági ítéletről szóló értesítést vagy a nemfizetési jelzést követően lefolytatandó vizsgálat és az ennek alapján megállapítható jogkövetkezmények részletes szabályait,
 - 36. a 400 m2-nél nagyobb bruttó alapterületű kereskedelmi építményekre vonatkozó különös környezetvédelmi, közlekedési és településfejlesztési követelményeket, az azoktól való eltérés feltételeit, az engedély iránti kérelem tartalmi követelményeit,
 - 37. a rendeltetésmódosítási eljárás részletes szabályait, az eljáró hatóság kijelölését és az eljárás során vizsgálandó szempontokat,
@@ -4603,7 +4750,7 @@ ellenőrzi.
   - g) az Üvegkapuba tartozó építési anyagok azonosítására, továbbá az építési munkaterületre be- vagy kiszállított építési anyagok naplózására vonatkozó részletes szabályokat,
   - h) az Üvegkapu megvalósítóját, üzemeltetőjét és tárhelyszolgáltatóját,
   - i) a nemzetbiztonsági célú, illetve rendeltetésű építményekre vonatkozó sajátos szabályokat,
-- 68. a rehabilitációs szakmérnöki tervezési jogosultságra vonatkozó szabályokat,
+- 68.
 - 69. az akadálymentesítési stratégia tartalmi követelményeit,
 - 70. a közhasználatú építmények építésekor – az építési beruházás helyszínén vagy annak környezetében – a képzőművészeti és iparművészeti alkotások elhelyezésére vonatkozó követelményeket,
 - 71. a települési zöldinfrastruktúra, a zöldfelületek és a tájépítészeti alkotások tervezésének, kialakításának, fejlesztésének, fenntartásának, nyilvántartásának és monitoringjának sajátosságaira, a biológiai aktivitás növelésére, mérésére, követelményértékének megállapítására, az ingatlanok – ide nem értve a honvédelmi és katonai, valamint nemzetbiztonsági célú ingatlanokat – zöldfelületeinek tanúsítására valamint a zöld védjegy rendszer kialakítására, a zöld védjeggyel ellátott termékek előállítására és forgalmazására vonatkozó szabályokat,
@@ -4613,9 +4760,13 @@ ellenőrzi.
 - 75. a Nemzeti Építési Anyag-kereskedelmi Hálózat létrehozására és működésére vonatkozó részletes szabályokat,
 - 76. azon eljárások körét, amelyben az Országos Építészeti Tervtanács szakmai véleményét ki kell kérni az engedély iránti kérelem kötelező mellékletét képező építészeti-műszaki dokumentációról,
 - 77. a zöldfelületi tanúsítvány kiállításának kötelezettségével érintett ingatlanok körét,
-- 78. az építésügyi hatóság, a szakmai kamarák és a Magyar Kereskedelmi és Iparkamara által az építési folyamat résztvevői tevékenységére vonatkozó szabályok be nem tartása esetén kiszabható bírság mértékét és a szabálytalan tevékenység jogkövetkezménye megállapításának részletes szabályait,
+- 78. az építésügyi hatóság, a szakmai kamarák és a Magyar Kereskedelmi és Iparkamara által a jogszerűtlenül végzett építési tevékenység és az építési folyamat résztvevői tevékenységére vonatkozó szabályok be nem tartása esetén kiszabható bírság mértékét és a szabálytalan tevékenység jogkövetkezménye megállapításának részletes szabályait,
 - 79. az országos barnamezős kataszter – személyes adatot nem tartalmazó – adatkörét és azok felhasználásának szabályait,
 - 80. a 174. § (5) bekezdése szerinti állami ünnep megszervezőjét, a 174. § (7) bekezdés a) pontja szerinti értesítésre, a 174. § (7) bekezdés b) pontja szerinti nyilatkozat megadására, a 174. § (8) bekezdése szerinti tájékoztatás megtételére vonatkozó részletes szabályokat, továbbá a 174. § (10) bekezdése szerinti eljárási szabályokat és az eljáró hatóság kijelölését.
+- 81. a telekalakítási eljárás lefolytatására hatáskörrel rendelkező hatóságok kijelölését, feladat- és hatáskörét, valamint az illetékességi területük lehatárolását, a telekalakítási eljárás és dokumentáció elkészítésének részletes szabályait és az ezzel kapcsolatos eljárás rendjét, a telekalakítási eljárásban vizsgálandó szakkérdések tartalmát, továbbá a cseretelekadás részletes szabályait,
+- 82. a kialakult állapothoz való illeszkedés követelménye alkalmazásának részletes szabályait, az illeszkedés egyedi tartalmát,
+- 83. az E-TÉR létrehozásáról és működtetéséről, az E-TÉR működését elősegítő elektronikus alkalmazásokról, az államigazgatási szervek és költségvetési szervek – a 210. § (4) bekezdése szerinti, a Kormány által rendeletben kijelölt szervezet részére történő – személyes adatokat nem érintő adatszolgáltatásáról, az adatok továbbításáról és a véleményezésről, az E-TÉR-be történő regisztrációról, az E-TÉR adatok előállításáról és karbantartásáról, az adatforgalom rendjéről, valamint az E-TÉR működése finanszírozásának pénzügyi rendjéről szóló szabályokat,
+- 84. a településfejlesztési terv előkészítése során bevonásra kerülő személyekre irányadó szakirányú végzettséget.
 
 (2) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg
 
@@ -4629,6 +4780,7 @@ ellenőrzi.
 - h) a kiemelt jelentőségű ügyek vonatkozásában a beruházó tájékoztatási kötelezettségének részletes szabályait.
 - i) a közcélú kiemelt beruházás esetében a közúti közlekedésről szóló törvény szerinti közútkezelői nyilatkozat kiadására – ideértve az érvényben lévő súlykorlátozás alóli felmentést, a közútkezelői hozzájárulást az építési, bontási és felújítási munkálatokhoz, a forgalomtechnikai tervek elfogadását is – jogosult szerv kijelölését.
 - j) azt az időtartamot, ameddig a kiemelt jelentőségű ügyek vonatkozásában a beruházás megvalósításához építési engedély vagy létesítési engedély nem adható ki.
+- k) a kiemelt beruházáshoz kapcsolódó közcélú létesítmények és közszolgáltatási kapacitások megvalósításának, valamint közmű- és infrastruktúra-fejlesztés kötelezettségét, a megfizethető lakáskínálat biztosítása érdekében szükséges intézkedések körét, valamint a kötelezettségteljesítés részleteinek településrendezési szerződésben történő meghatározásának előírását és ezekkel összefüggésben a kötelezett meghatározását.
 
 (3) Felhatalmazást kap az építésügyi szabályozásért és építéshatósági ügyekért felelős miniszter, hogy rendeletben szabályozza
 
@@ -4645,7 +4797,7 @@ ellenőrzi.
 - 1. az ajánlott építőipari rezsióradíj mértékét,
 - 2. az építésügyi műszaki irányelvek kidolgozásáért felelős bizottság létrehozására, összetételére, feladatkörére és működésére vonatkozó részletes szabályokat,
 - 3. az épületek energetikai jellemzőinek meghatározására vonatkozó szabályokat,
-- 4.
+- 4. az építőipari kivitelezési tevékenységben résztvevő kivitelező közreműködése értékelésének, minősítésének részletes szabályait.
 
 (5) Felhatalmazást kap a kulturális örökség védelméért felelős miniszter, hogy rendeletben megállapítsa
 
@@ -4683,6 +4835,8 @@ ellenőrzi.
 - 10. a reklámeszközök településképi bejelentésének tartalmára vonatkozó követelményeket, valamint a 105. § szerinti jogkövetkezmények érvényesítésére vonatkozó kiegészítő eljárási szabályokat.
 
 (11) Felhatalmazást kap a települési önkormányzat (fővárosban a fővárosi és a fővárosi kerületi önkormányzat is), hogy a széles körű társadalmi bevonás és a nyilvánosság biztosítása érdekében, a helyi adottságoknak megfelelően rendeletben állapíthatja meg a településterv és a kézikönyv készítéséhez, módosításához a lakossággal, az érdekképviseleti, civil és gazdálkodó szervezetekkel, a vallási közösségekkel, valamint a település közigazgatási területén működő nemzetiségi önkormányzattal, több nemzetiségi önkormányzat esetén valamennyi nemzetiségi önkormányzattal történő partnerségi egyeztetés részletes szabályait.
+
+(11a) Felhatalmazást kap a települési önkormányzat (fővárosban a fővárosi önkormányzat), hogy rendeletben állapítsa meg az utcabútornak minősülő információs és más célú berendezések elhelyezésére és átalakítására vonatkozó szabályokat.
 
 (12) Felhatalmazást kap a közigazgatás-szervezésért felelős miniszter, hogy rendeletben állapítsa meg a kiemelt jelentőségű ügyben eljáró hatóságok és szakhatóságok által a koordinációs feladatokat ellátó kormánymegbízottak felé, továbbá a koordinációs feladatokat ellátó kormánymegbízottak által a közigazgatás-szervezésért felelős miniszter és a Kormány tagjai felé teljesítendő, törvényben vagy kormányrendeletben előírt rendszeres és eseti jellegű jelentések, valamint tájékoztatások részletszabályait.
 
@@ -4726,13 +4880,15 @@ ellenőrzi.
 
 (2) Az (1) bekezdés szerinti nyilvántartás felállítása és vezetése, valamint a barnamezős területek lehatárolása érdekében a települési önkormányzatok, az állami főépítészek és az ingatlantulajdonosok díjmentesen kötelesek a településfejlesztésért és településrendezésért felelős miniszter részére – a megkeresésétől számított 30 napon belül – rendelkezésre bocsátani önkormányzat esetén a közigazgatási területük, állami főépítész esetén az illetékességi területük, ingatlantulajdonosok esetén a tulajdonukban álló ingatlan környezeti állapotáról szóló, személyes adatot nem tartalmazó adatokat. A barnamezős területek lehatárolása és későbbi hasznosíthatósága érdekében az érintett hatóságok kötelesek – a megkeresésétől számított 30 napon belül – rendelkezésre bocsátani a barnamezős terület fogalmának megfelelő ingatlanokat érintő hatósági döntések személyes adatot nem tartalmazó adatait.
 
-(3) Azon településeknek, amelyek a településfejlesztési koncepcióról, az integrált településfejlesztési stratégiáról és a településrendezési eszközökről, valamint egyes településrendezési sajátos jogintézményekről szóló 314/2012. (XI. 8.) Korm. rendelet (a továbbiakban: korábbi R.) tartalmi követelményei alapján készítettek településfejlesztési koncepciót, integrált településfejlesztési stratégiát és településrendezési eszközöket – vagy egyáltalán nem készítettek a korábbi R. tartalmi követelményeinek megfelelő tervet –, az új településfejlesztési tervüket és településrendezési tervüket legkésőbb 2027. július 1-ig hatályba kell léptetniük, és a 2012. augusztus 6-án hatályos szabályoknak vagy a korábbi R.-nek megfelelő településfejlesztési koncepciójuk, integrált településfejlesztési stratégiájuk vagy településrendezési eszközeik módosítására 2027. június 30-ig van lehetőségük. Az e rendelkezés hatálybalépésekor a korábbi R. tartalmi követelményei alapján folyamatban lévő településrendezési eszközök készítésénél, azok elfogadását követően 2027. június 30-ig maradhatnak hatályban, valamint módosításukra is eddig az időpontig van lehetőség. A 2021. június 30-ig elkészített fővárosi településfejlesztési koncepció, stratégia és településrendezési eszköz – a kerületi településtervek 2027. június 30-ig történő elkészítése érdekében – 2025. december 31-ig maradhat hatályban.
+(3) Azon településeknek, amelyek a településfejlesztési koncepcióról, az integrált településfejlesztési stratégiáról és a településrendezési eszközökről, valamint egyes településrendezési sajátos jogintézményekről szóló 314/2012. (XI. 8.) Korm. rendelet (a továbbiakban: korábbi R.) tartalmi követelményei alapján készítettek településfejlesztési koncepciót, integrált településfejlesztési stratégiát és településrendezési eszközöket – vagy egyáltalán nem készítettek a korábbi R. tartalmi követelményeinek megfelelő tervet –, a 2012. augusztus 6-án hatályos szabályoknak vagy a korábbi R.-nek megfelelő településfejlesztési koncepciójuk, integrált településfejlesztési stratégiájuk vagy településrendezési eszközeik módosítására 2027. június 30-ig van lehetőségük. Az e rendelkezés hatálybalépésekor a korábbi R. tartalmi követelményei alapján folyamatban lévő településrendezési eszközök készítésénél, azok elfogadását követően módosításukra 2027. június 30-ig van lehetőség.
 
 (4) A településtervek készítése és módosítása, valamint a korábbi településfejlesztési koncepció, integrált településfejlesztési stratégia és településrendezési eszköz módosítása során a településtervek tartalmáról, elkészítésének és elfogadásának rendjéről, valamint egyes településrendezési sajátos jogintézményekről szóló 419/2021. (VII. 15.) Korm. rendelet (a továbbiakban: új R.) eljárási rendelkezéseit kell alkalmazni.
 
-(5) A 2021. július 1-jét megelőzően elfogadott integrált településfejlesztési stratégia és településfejlesztési koncepció, ha megfelel az új R. szerinti településfejlesztési terv tartalmi követelményeinek, 2027. június 30-ig településfejlesztési tervként felhasználható. Ha a település nem készített 2021. július 1-jét megelőzően integrált településfejlesztési stratégiát vagy az nem felel meg az új R. követelményeinek, az új R.-nek való átmeneti megfelelés érdekében a szükséges kiegészítések elkészítésével településfejlesztési tervnek tekintendő integrált településfejlesztési stratégiát készíthet, amely 2027. június 30-ig hatályos.
+(4a) Az e törvény alapján elkészített fővárosi kerületi településtervet, a 82. § (1) és (1a) bekezdés alapján módosított fővárosi rendezési szabályzattal annak kihirdetését követő egy éven belül összhangba kell hozni.
 
-(6) Az e rendelkezés hatálybalépése előtt elfogadott településképi rendeletet 2027. június 30-ig kell a helyi építési szabályzatba beépíteni. A helyi emlékek egyedi és területi védelmére, védetté nyilvánítására és a védettség megszüntetésére vonatkozó követelményeket a megyei jogú városban, a fővárosban és a fővárosi kerületekben külön helyi védelmi rendelet is tartalmazhatja. Helyi emlékké nyilvánításra csak abban az esetben kerülhet sor, ha a képviselőtestületi döntéshozatal során a képviselőtestület elé terjesztették a helyi emlékre vonatkozóan a védelem szükségességét alátámasztó szakértői dokumentációt is.
+(5) A 2021. július 1-jét megelőzően elfogadott integrált településfejlesztési stratégia és településfejlesztési koncepció, ha megfelel az új R. szerinti településfejlesztési terv tartalmi követelményeinek településfejlesztési tervként felhasználható. Ha a település nem készített 2021. július 1-jét megelőzően integrált településfejlesztési stratégiát vagy az nem felel meg az új R. követelményeinek, az új R.-nek való átmeneti megfelelés érdekében a szükséges kiegészítések elkészítésével településfejlesztési tervnek tekintendő integrált településfejlesztési stratégiát készíthet.
+
+(6) Az e rendelkezés hatálybalépése előtt elfogadott településképi rendelet előírásait településrendezési eszköz (3) bekezdés szerinti módosítása során, de legkésőbb az új településterv készítésekor kell a helyi építési szabályzatba beépíteni. A helyi emlékek egyedi és területi védelmére, védetté nyilvánítására és a védettség megszüntetésére vonatkozó követelményeket a megyei jogú városban, a fővárosban és a fővárosi kerületekben külön helyi védelmi rendelet is tartalmazhatja. Helyi emlékké nyilvánításra csak abban az esetben kerülhet sor, ha a képviselő-testületi döntéshozatal során a képviselő-testület elé terjesztették a helyi emlékre vonatkozóan a védelem szükségességét alátámasztó szakértői dokumentációt is.
 
 (7) A 76. § (10)–(13) bekezdésében foglaltakat e rendelkezés hatálybalépésekor folyamatban lévő településterv készítéseknél és módosításoknál, valamint a folyamatban lévő hatósági eljárásokban is alkalmazni kell.
 
@@ -4821,6 +4977,8 @@ bizonyos időtartammal automatikusan meghosszabbodik.
 (9) A Módtv2.-vel megállapított 194. § (15) és (16) bekezdésében foglaltakat alkalmazni kell akkor is, ha a környezetvédelmi vagy természetvédelmi hatóság jogsértést megállapító döntése az e rendelkezés hatálybalépését megelőző hat hónapon belül vált véglegessé, és a jogsértő állapot még fennáll.
 
 (10) A (7) bekezdésben foglaltakkal összefüggésben az államot kártalanítási kötelezettség nem terheli.
+
+(11) A Módtv3.-mal módosított 194/A. § (3)–(15) bekezdés rendelkezéseit alkalmazni kell a Módtv3. hatálybalépését megelőzően kiemeltté nyilvánított, a FIX 3%-os hitelprogram feltételeit teljesítő lakások építésére irányuló kiemelt beruházásokra is, azzal, hogy esetükben a kiemeltté nyilvánításuk időpontjában hatályos 193. § (3a) bekezdése szerinti feltételeket kell irányadónak tekinteni.
 
 #### 234/A. § [Szélerőművekre vonatkozó átmeneti rendelkezések]
 

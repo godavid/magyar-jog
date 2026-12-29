@@ -70,8 +70,8 @@ a feladatuk ellátása során használnak, Magyarország zászlaját (a további
 
 (2) A nemzetpolitikáért felelős miniszter az (1) bekezdés szerinti engedély megadása előtt kikéri
 
-- a) nemzetközi vásár (különösen kiállítás, árubemutató) esetén a külpolitikáért felelős miniszter, valamint a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter,
-- b) nemzetközi kulturális vagy társadalmi rendezvény esetén a külpolitikáért felelős miniszter, továbbá a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter, valamint a rendezvény jellege szerint feladatkörrel rendelkező miniszter
+- a) nemzetközi vásár (különösen kiállítás, árubemutató) esetén a külpolitikáért felelős miniszter,
+- b) nemzetközi kulturális vagy társadalmi rendezvény esetén a külpolitikáért felelős miniszter, valamint a rendezvény jellege szerint feladatkörrel rendelkező miniszter
 
 véleményét.
 
@@ -131,7 +131,7 @@ tesz javaslatot a miniszterelnöknek az előterjesztésre.
 
 (3) Az e törvény szerinti állami kitüntetések adományozásáról szóló határozatot a Magyar Közlönyben közzé kell tenni.
 
-(4) A miniszterelnöki előterjesztéssel kapcsolatos teendőket a nemzetpolitikáért felelős miniszter látja el. Az e törvény szerinti állami kitüntetések adományozásával összefüggő további teendőket a Sándor-palota látja el, az ezekkel összefüggő kiadások fedezetét a Sándor-palota költségvetésében kell biztosítani.
+(4) A miniszterelnöki előterjesztéssel kapcsolatos teendőket az általános politikai koordinációért felelős miniszter látja el. Az e törvény szerinti állami kitüntetések adományozásával összefüggő további teendőket a Sándor-palota látja el, az ezekkel összefüggő kiadások fedezetét a Sándor-palota költségvetésében kell biztosítani.
 
 20. § Az e törvény szerinti állami kitüntetésekre és adományozásuk előkészítésére vonatkozó alapvető közös szabályokat az 1. melléklet, az egyes, e törvény szerinti állami kitüntetésekkel kapcsolatos részletes szabályokat a 2. melléklet tartalmazza.
 

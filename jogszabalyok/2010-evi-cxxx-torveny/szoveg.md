@@ -150,6 +150,8 @@ terjed ki.
 
 (5) A Kormány tagja rendeletével hatályon kívül helyezheti a feladatkörébe tartozó azon miniszteri rendeletet, miniszterelnöki rendeletet vagy azok rendelkezését, amelyet felhatalmazás nélkül alkottak meg, vagy amely módosítására vagy hatályon kívül helyezésére – a felhatalmazás hatályvesztése miatt – már nincs felhatalmazása.
 
+(5a) Az ugyanazon tárgykör szabályozására törvényben alkotott új felhatalmazó rendelkezés alapján a felhatalmazás jogosultja az önálló szabályozó szerv vezetőjének rendeletét vagy annak rendelkezését hatályon kívül helyezheti vagy módosíthatja.
+
 (6) A hatályvesztés időpontjának meghatározása esetén rögzíteni kell a hatályvesztés naptári napját, vagy azt valamely jövőbeli feltétel bekövetkeztének időpontjához kell kötni. Ha a szabályozás célja másként nem érhető el, a hatályvesztés időpontja órában is meghatározható.
 
 (7) A hatályvesztés napjának meghatározása esetén a jogszabály vagy jogszabályi rendelkezés – jogszabály eltérő rendelkezése hiányában – a nap kezdetén veszti hatályát.
@@ -558,7 +560,7 @@ minősül.
 
 38. § Az Alkotmánybíróság Határozatai mint hivatalos lapnak a Magyarország Alaptörvényének tizenhetedik módosításával összefüggésben az Alkotmánybíróság működését érintő egyes törvények módosításáról szóló 2026. évi LII. törvény hatálybalépését megelőzően közzétett számainak nyilvánosságát az Alkotmánybíróság honlapján továbbra is biztosítani kell, ahonnan azok nem távolíthatóak el, és archiválásukra az elektronikus archiválásról szóló jogszabály rendelkezéseit kell alkalmazni.
 
-#### 39. §
+39. § Ha jogszabály a Kormány vagy a Kormány tagja rendeletére hivatkozik, és a tárgykör szabályozására az új felhatalmazó rendelkezés hatálybalépését megelőzően önálló szabályozó szerv vezetője rendelkezett felhatalmazással, a Kormány vagy a Kormány tagja rendeletén az önálló szabályozó szerv vezetője által a korábbi felhatalmazás alapján megalkotott rendeletet vagy annak rendelkezését is érteni kell annak hatályvesztéséig.
 
 #### 40. §
 

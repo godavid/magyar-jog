@@ -2570,7 +2570,7 @@ esetén.
 
 (2) Felhatalmazást kap a miniszter, hogy rendeletben határozza meg
 
-- 1.
+- 1. a nemzeti hatáskörbe tartozó erdészeti állami támogatás igénybevételére vonatkozó különös feltételeket;
 - 2. az erdészeti hatósági eljárásokhoz kapcsolódó bejelentés, kérelem, valamint adatszolgáltatás tartalmának részletes szabályait;
 - 3. az erdészeti létesítményekre vonatkozó szabályokat;
 - 4. az erdő rendeltetése, elsődleges rendeltetése, üzemmódja meghatározásának részletes szabályait;

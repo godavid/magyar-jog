@@ -5910,7 +5910,9 @@ hivatásos állománya tagjainak és rendvédelmi igazgatási alkalmazottainak, 
 
 (4) Nem lehet jogosultságot vagy juttatást valamely szakszervezethez való tartozástól vagy az attól való távolmaradástól függővé tenni.
 
-(5) A rendvédelmi szervnél működő szakszervezetek vonatkozásában a munkavállalói érdek-képviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvényt nem kell alkalmazni, a rendvédelmi szerv a hivatásos állomány tagjának illetményéből a szakszervezeti tagdíjat a rendvédelmi szerv és a hivatásos állomány tagjának erre vonatkozó megállapodása esetén vonja le. A rendvédelmi szerv szakszervezeti tagdíj levonásáért és a szakszervezet részére történő átutalásáért ellenértéket nem követelhet.
+(5) A rendvédelmi szerv által a hivatásos állomány tagjának illetményéből a szakszervezeti vagy egyéb érdekképviseleti tagdíj (a továbbiakban: tagdíj) levonására a munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvény megfelelően alkalmazandó.
+
+(6) A rendvédelmi szerv a tagdíj levonásáért és a szakszervezet vagy egyéb érdekképviselet részére történő átutalásáért ellenértéket nem követelhet.
 
 #### 123. Szakszervezeti érdekegyeztetés a rendvédelmi szervvel
 

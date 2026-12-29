@@ -83,7 +83,7 @@ meghatározottak az irányadóak.
 - b) tulajdonos és üzemeltető esetében a (3) bekezdés szerinti regisztrációköteles alkalmazások vonatkozásában az alkalmazás töltetmennyiségére vonatkoztatva 60 forint/tCO2 egyenérték, de alkalmazásonként legalább 4000 forint, legfeljebb 2 000 000 forint,
 - c) tulajdonos és üzemeltető esetében a (4)–(6) bekezdés szerinti regisztrációköteles alkalmazások vonatkozásában az alkalmazás töltetmennyiségére vonatkoztatva 30 forint/tCO2 egyenérték, de alkalmazásonként legalább 2000 forint, legfeljebb 2 000 000 forint.
 
-(10) A felügyeleti díj megfizetésére kötelezettek a felügyeleti díjat két egyenlő részletben, naptári félévenként utólag, minden év szeptember 30. napjáig és március 31. napjáig kötelesek megfizetni. A január 1. és június 30., valamint július 1. és december 31. közötti időszakra vonatkozó felügyeleti díj összegéről az energiapolitikáért felelős miniszter által vezetett minisztérium részeként működő klímavédelemért felelős hatóság az adatbázison keresztül, egyenlegértesítő megküldése útján, augusztus 31. és február 28. napját követő 5 munkanapon belül tájékoztatja a felügyeleti díj megfizetésére kötelezetteket. A tevékenység tárgyév január 1. és június 30. napja vagy július 1. és december 31. napja között történő megkezdése esetén a felügyeleti díjat a tevékenység megkezdésétől időarányosan kell megfizetni.
+(10) A felügyeleti díj megfizetésére kötelezettek a felügyeleti díjat két egyenlő részletben, naptári félévenként utólag, minden év szeptember 30. napjáig és március 31. napjáig kötelesek megfizetni. A január 1. és június 30., valamint július 1. és december 31. közötti időszakra vonatkozó felügyeleti díj összegéről a klímavédelemért felelős hatóság az adatbázison keresztül, egyenlegértesítő megküldése útján, augusztus 31. és február 28. napját követő 5 munkanapon belül tájékoztatja a felügyeleti díj megfizetésére kötelezetteket. A tevékenység tárgyév január 1. és június 30. napja vagy július 1. és december 31. napja között történő megkezdése esetén a felügyeleti díjat a tevékenység megkezdésétől időarányosan kell megfizetni.
 
 (11) Egyéni vállalkozói tevékenység szünetelése esetén az egyéni vállalkozó a szünetelés kezdő időpontját követő naptári félév első napjától kezdődően a szünetelés időtartama alatt mentesül a felügyeleti díj megfizetésére vonatkozó kötelezettsége alól.
 
@@ -301,7 +301,7 @@ esetén.
 - j) az Európai Unió más tagállamában kiadott képesítések elismerésének részletszabályait;
 - k) a klímavédelmi felügyeleti igazolvány kiadásának részletszabályait.
 
-(2) Felhatalmazást kap a miniszter, hogy rendeletben állapítsa meg:
+(2) Felhatalmazást kap a klímapolitikáért felelős miniszter, hogy rendeletben állapítsa meg:
 
 - a) a klímavédelmi felügyeleti díj megfizetésének részletszabályait;
 - b) a klímagázokkal kapcsolatos tevékenységeket végző természetes személyek képzésére, képesítésére és vizsgáztatására, a szerzett tudás elismerésére, a vizsgáztatás és képesítés rendjére vonatkozó részletes szabályokat;

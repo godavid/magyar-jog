@@ -648,10 +648,10 @@ van lehetőség.
 - o) a közúti közlekedési nyilvántartó szerv, valamint a közlekedési igazgatási hatóság a nyilvántartásban szereplő polgárok adatai változásának követéséhez.
 - p) a személyazonosító igazolványt kiadó és nyilvántartó hatóság az e hatósági hatáskörében ellátandó feladatai végrehajtásához.
 - q) a jegyző és a közjegyző
-  - qa) az örökhagyó tekintetében a nyilvántartásból való kikerülés okára, helyére és idejére vonatkozó adatok kivételével,
-  - qb) a hagyatéki eljárásban érdekelt tekintetében az állampolgárságra, a családi állapotra, a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére, a nemre, a nyilvántartásból való kikerülés okára, helyére és idejére vonatkozó adatok kivételével,
-  - qc) az öröklésben érdekelt tekintetében a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére és a nyilvántartásból való kikerülés okára, helyére és idejére vonatkozó adatok kivételével,
-  - qd) a kieséses örökös tekintetében az állampolgárságra, a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére és a nyilvántartásból való kikerülés okára, helyére és idejére vonatkozó adatok kivételével,
+  - qa) az örökhagyó tekintetében a nyilvántartásból való kikerülés – elhalálozáson kívüli – okára, helyére és idejére vonatkozó adatok kivételével,
+  - qb) a hagyatéki eljárásban érdekelt tekintetében az állampolgárságra, a családi állapotra, a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére, a nemre, a nyilvántartásból való kikerülés – elhalálozáson kívüli – okára, helyére és idejére vonatkozó adatok kivételével,
+  - qc) az öröklésben érdekelt tekintetében a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére és a nyilvántartásból való kikerülés – elhalálozáson kívüli – okára, helyére és idejére vonatkozó adatok kivételével,
+  - qd) a kieséses örökös tekintetében az állampolgárságra, a házasságkötés vagy bejegyzett élettársi kapcsolat létesítésének helyére és a nyilvántartásból való kikerülés – elhalálozáson kívüli – okára, helyére és idejére vonatkozó adatok kivételével,
 
 a hagyatéki eljáráshoz, az európai öröklési bizonyítvány kiállítása iránti eljáráshoz és az ingatlan-nyilvántartási feladatok ellátásához.
 
@@ -974,7 +974,7 @@ a lakcímadatot jogszabályban meghatározott eljárásban utólagosan, a polgá
 
 ### Személyazonosítás és személyazonosság igazolására alkalmas hatósági igazolványok
 
-29. § (1) A személyazonosító igazolvány a polgár írásbeli nyilatkozata, valamint az anyakönyv és a nyilvántartás – nem magyar állampolgár esetén ezeken túlmenően a polgár útlevele és a magyarországi tartózkodásának jogcímét igazoló közokirat – alapján kiállított olyan hatósági igazolvány, amely a polgár személyazonosságát és az e törvényben meghatározott adatait közhitelűen igazolja. Az állandó személyazonosító igazolvány alkalmas a polgár elektronikus úton történő közhiteles azonosítására, e törvényben megjelölt kivételekkel minősített elektronikus aláírás létrehozására, valamint a polgár törvényben megjelölt esetekben gyakorolhatja vele a külföldre utazás jogát.
+29. § (1) A személyazonosító igazolvány a polgár írásbeli nyilatkozata, valamint az anyakönyv és a nyilvántartás – nem magyar állampolgár esetén ezeken túlmenően a polgár útlevele és a magyarországi tartózkodásának jogcímét igazoló közokirat – alapján kiállított olyan hatósági igazolvány, amely a polgár személyazonosságát és az e törvényben meghatározott adatait közhitelűen igazolja. Az állandó személyazonosító igazolvány alkalmas a polgár elektronikus úton történő közhiteles azonosítására, valamint a polgár törvényben megjelölt esetekben gyakorolhatja vele a külföldre utazás jogát.
 
 (2) A személyazonosító igazolvány vizuálisan észlelhető módon tartalmazza
 
@@ -1104,27 +1104,7 @@ a tároló elemen elhelyezi.
 
 (5) A 29. § (7) bekezdés b) pontja szerinti ujjnyomatot – ha azt az állandó személyazonosító igazolvány tároló eleme tartalmazza – a személyazonosság igazolására alkalmas hatósági igazolvány kiadása iránti kérelem előterjesztésekor az eljáró hatóság a személyazonosítás céljából összeveti a polgár ujjnyomatával, kizárólag abból a célból, hogy a személyazonosság igazolására bemutatott állandó személyazonosító igazolvány és a polgár közötti kapcsolat kétséget kizáróan megállapítható legyen. Az eljáró hatóság az összevetés elvégzéséig kezeli az ujjnyomatot.
 
-29/C. § (1) Az állandó személyazonosító igazolvány tároló eleme minősített elektronikus aláírást létrehozó eszköz.
-
-(2) Az (1) bekezdésben meghatározott esetben
-
-- a)
-- b) a Kormány által kijelölt szolgáltató elektronikus aláírással kapcsolatos szolgáltatást nyújt,
-- c) a Kormány által kijelölt szolgáltató a b) ponthoz kapcsolódóan a Kormány rendeletében meghatározott bizalmi szolgáltatást nyújt.
-
-(3) Az állandó személyazonosító igazolvány tároló elemének a (2) bekezdés b) pontja szerinti funkciója (a továbbiakban: e-aláírási funkció), valamint c) pontja szerinti szolgáltatás vonatkozásában a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény rendelkezéseit az e §-ban, valamint e törvény felhatalmazása alapján kiadott kormányrendeletben foglalt eltérésekkel kell alkalmazni.
-
-(4)
-
-(5) A nyilvántartást kezelő szerv a (2) bekezdés b) pontja szerinti szolgáltató részére a (2) bekezdésben megjelölt feladatok ellátása érdekében az állandó személyazonosító igazolvány érvénytelenné válásáról adatot szolgáltat. A (2) bekezdés b) pontja szerinti szolgáltató – feladatainak ellátása érdekében – a szolgáltatásra való jogosultság megszűnésétől számított 10 évig kezelheti a nyilvántartást kezelő szervtől átvett adatokat.
-
-(6) A tároló elemen elhelyezett aláíró tanúsítvány érvényességi idejének lejárta nem érinti a személyazonosító igazolvány érvényességi idejét. Az aláíró tanúsítványt a (2) bekezdés szerinti szolgáltató visszavonja, ha a személyazonosító igazolvány érvénytelen.
-
-(7) A tároló elemen elhelyezett aláíró tanúsítvány személyazonosító adatként a polgár családi és utónevét, valamint okmányazonosítóját tartalmazza. A tanúsítványban álnév nem tüntethető fel, továbbá a tanúsítvány nem bocsátható ki olyan céllal, hogy az a polgárt más személy, illetve szervezet képviseletében történő aláírásra jogosítsa fel.
-
-(7a) A polgár a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti szerepkör-tanúsítvány szerepkörének megfelelően az e-aláírási funkcióval más személy, illetve szervezet képviseletében is eljárhat.
-
-(8) A (2) bekezdés szerinti szolgáltató a tanúsítvány kibocsátásról, visszavonásáról és azok időpontjáról értesíti a nyilvántartást kezelő szervet.
+29/C. § Az állandó személyazonosító igazolvány tároló eleme minősített elektronikus aláírás létrehozására alkalmas eszköz.
 
 29/D. § (1) Az állandó személyazonosító igazolvány a Nektv. szerinti elsődleges kártyának tekintendő, és ahhoz a polgár kérelmére a Nektv. 1. § (4) bekezdés a) pontja szerinti kártyakibocsátó által e törvény végrehajtására kiadott kormányrendeletben meghatározott, Nektv. szerinti másodlagos kártya rendelhető.
 
@@ -1563,7 +1543,7 @@ kell érteni.
 - d) a nyilvántartást kezelő szerv kijelölését;
 - e) a 29/B. § (4) bekezdése szerinti hatóságot,
 - f) a 29/D. § alapján az állandó személyazonosító igazolványhoz rendelhető másodlagos kártyák körét,
-- g) a 29/C. § (2) bekezdés a) pontja szerinti szervet, a 29/C. § (2) bekezdés b) és c) pontja szerinti szolgáltatót, valamint az e-aláírás funkcióra és az ahhoz kapcsolódó bizalmi szolgáltatásokra vonatkozó részletes szabályokat,
+- g)
 - h) a 29/J. § (1) bekezdése szerinti, a személyazonosság igazolására alkalmas hatósági igazolványok nyilvántartását vezető szervet,
 - i) azon eljárásokat és feltételeket, amelyek esetén a nyilvántartás szerve az eljárást a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvény szerinti automatikus döntéshozatal útján folytatja le;
 
@@ -1671,11 +1651,13 @@ végrehajtását szolgálja.
 
 52/M. § A polgárok személyi adatainak és lakcímének nyilvántartását kezelő szerv adategyeztetés céljából egyszeri, eseti módon átadja az ingatlanügyi hatóság részére az ingatlan-nyilvántartásban és a földhasználati nyilvántartásban szereplő polgárok természetes személyazonosító adatait, továbbá az állampolgárságra, személyi azonosítóra, családi állapotra, valamint elhalálozás tényére, helyére és idejére vonatkozó adatokat.
 
+52/N. § A tároló elemet tartalmazó állandó személyazonosító igazolványhoz tartozó elektronikus aláírás szolgáltatást nyújtó szolgáltató a korábban kiadott tanúsítványokhoz kapcsolódó adatmegőrzési kötelezettségének teljesítése céljából a részére e szolgáltatás ellátása érdekében a nyilvántartást kezelő szervtől átvett adatokat a szolgáltatásra való jogosultság megszűnésétől számított 10 évig kezelheti.
+
 53. § (1) Ez a törvény a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja.
 
 (2) E törvény tervezetének a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelv 15. cikk (7) bekezdése szerinti előzetes bejelentése megtörtént.
 
-54. § Ez a törvény az uniós polgárok személyazonosító igazolványai és a szabad mozgás jogával élő uniós polgárok és azok családtagjai részére kiállított tartózkodási okmányok biztonságának megerősítéséről szóló, 2019. június 20-i (EU) 2019/1157 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
+54. § Ez a törvény az uniós polgárok személyazonosító igazolványai és a szabad mozgás jogával élő uniós polgárok és azok családtagjai részére kiállított tartózkodási okmányok biztonságának megerősítéséről szóló, 2025. június 12-i (EU) 2025/1208 tanácsi rendeletnek a végrehajtásához szükséges rendelkezéseket állapít meg.
 
 ### Melléklet az 1992. évi LXVI. törvény 13. §-ához
 

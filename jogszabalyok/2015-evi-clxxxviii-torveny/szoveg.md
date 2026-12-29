@@ -498,7 +498,7 @@ személyazonosságának megállapítása, valamint ellenőrzése érdekében.
 - a) a központi szervet, valamint
 - b) az arcképelemző tevékenységet végző szervet.
 
-(2) Felhatalmazást kap a személyiadat- és lakcímnyilvántartás szabályozásáért felelős miniszter, hogy rendeletben szabályozza az arcképelemző rendszer működtetésének részletes szabályait.
+(2) Felhatalmazást kap a személyiadat- és lakcímnyilvántartásért felelős miniszter, hogy rendeletben szabályozza az arcképelemző rendszer működtetésének részletes szabályait.
 
 #### 16. Módosuló jogszabályok
 

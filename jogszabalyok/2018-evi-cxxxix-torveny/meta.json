@@ -70,6 +70,18 @@
     {
       "datum": "2026-10-01",
       "verzio": 17
+    },
+    {
+      "datum": "2026-12-29",
+      "verzio": 18,
+      "modositok": [
+        "2019. évi LXIV. törvény",
+        "2021. évi XXXIX. törvény",
+        "2021. évi CXLVI. törvény",
+        "2023. évi C. törvény",
+        "2026. évi XLIX. törvény",
+        "2026. évi CIX. törvény"
+      ]
     }
   ]
 }

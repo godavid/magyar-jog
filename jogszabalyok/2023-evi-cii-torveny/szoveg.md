@@ -283,6 +283,7 @@ Magyarország kiegyensúlyozott területi fejlődése, az ország térségeit je
 - g) a turizmusért felelős miniszter képviselője;
 - h) a természetvédelemért felelős miniszter képviselője;
 - i) a Balaton Borrégiós Tanács elnöke.
+- j) a Balatoni főépítész.
 
 (3) A Tokaj Borvidék Fejlesztési Tanács tagjai:
 

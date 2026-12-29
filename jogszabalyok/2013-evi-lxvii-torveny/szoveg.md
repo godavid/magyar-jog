@@ -162,7 +162,7 @@ alapján.
 
 (2) A levegőszennyezés és a zajártalom tekintetében kivetett külsőköltségdíjnak a díjjal terhelt közlekedési hálózathoz vagy hálózatrészhez, és az útdíjköteles gépjárművekhez kell kapcsolódniuk.
 
-(3) A legszigorúbb Euro kibocsátási előírásoknak eleget tevő útdíjköteles gépjárművekre a közlekedésnek tulajdonítható levegőszennyezéshez kapcsolódóan külsőköltségdíj nem vethető ki.
+(3) A legszigorúbb Euro kibocsátási előírásoknak az Európai Unió általános hatályú, közvetlenül alkalmazandó jogi aktusa szerinti kötelező alkalmazásától számított négy évig az e kibocsátási előírásoknak eleget tevő útdíjköteles gépjárművekre a közlekedésnek tulajdonítható levegőszennyezéshez kapcsolódóan külsőköltségdíj nem vethető ki.
 
 (4) A külsőköltségdíj tekintetében kedvezmény vagy csökkentett díj alkalmazásának nincs helye.
 
@@ -257,12 +257,12 @@ feladatokat lát el.
 - a) a Magyar Honvédséget, a Katonai Nemzetbiztonsági Szolgálatot, továbbá a központi államigazgatási szervekről, valamint a Kormány tagjai és az államtitkárok jogállásáról szóló törvény szerinti rendvédelmi szerveket, a polgári nemzetbiztonsági szolgálatokat és a Nemzeti Adó- és Vámhivatalt az általuk üzemben tartott gépjárművek után,
 - b) a Magyarországon szolgálati céllal tartózkodó vagy átvonuló külföldi fegyveres erőket és a Magyarországon felállított nemzetközi katonai parancsnokságokat hivatali vagy szolgálati gépjárműveik után, valamint az egyéb szervezeteket a nemzetközi szerződés, nemzetközi egyezmény és viszonosság alapján mentességet élvező gépjárműveik után,
 - c) útdíjköteles elemi útszakasz kezelői feladatait ellátó,
-  - ca) a koncessziós közúton végzett üzemeltetői feladata ellátása érdekében a koncessziós társaság vagy az általa üzemeltetői feladatokkal megbízott gazdasági társaság által üzemeltetett gépjárműveket,
+  - ca) a koncessziós közúton végzett üzemeltetői feladata ellátása érdekében a koncessziós társaság vagy a koncessziós társaság által útüzemeltetői feladatokkal megbízott gazdasági társaság által – a koncessziós társaság cégjegyzésre jogosult képviselője által kiállított nyilatkozat szerint igazoltan – az útüzemeltetői feladatok ellátásához üzemeltetett gépjárműveket,
   - cb) a ca) alpont alá nem tartozó országos közút esetében az országos közút kezelésére a miniszter által kijelölt közútkezelő által a közútkezelői feladata ellátása érdekében üzemeltetett, valamint a téli időszakban az országos közút kezelőjével kötött szerződés szerint, az országos közút kezelőjének cégjegyzésre jogosult képviselője által igazoltan a téli úttisztítási-, síkosságmentesítési feladatokat végző gépjárműveket;
 - d) az útdíjszedőt a feladatait ellátó gépjárművei után,
 - e) a megkülönböztető jelzés használatára jogosultat a Magyarországon kiadott forgalmi rendszámú gépjárművek után, függetlenül attól, hogy a megkülönböztető jelzést az útdíjköteles elemi útszakaszon való haladás közben használják-e,
 - f) a katasztrófavédelemről szóló törvény értelmében meghatározott katasztrófa által okozott károk megelőzésében vagy elhárításában részt vevő gépjárművek üzemeltetőit, ezen feladatok ellátása során, továbbá az önkéntes tűzoltó egyesületek, az önkormányzati és létesítményi tűzoltóságok, valamint az önkéntes vagy köteles polgári védelmi egységek tagjait az elrendelt gyakorlat során igénybe vett gépjárművek után,
-- g) a közlekedési hatóságot az általa üzemben tartott, közlekedési hatósági feladat teljesítése érdekében igénybe vett gépjárművek után,
+- g) a közlekedési hatóságot a közlekedési hatósági feladat teljesítése érdekében igénybe vett gépjárművek után,
 - h) a nemzetközi szerződés, nemzetközi egyezmény (NATO, Schengheni Megállapodás) és viszonosság körébe tartozó járművek,
 - i) a humanitárius segélyszállítmányokat szállító gépjárművek üzemeltetőit, ezen feladatok ellátása során,
 - j) a Magyarországgal szomszédos állam közúthálózatának kezelői feladatait ellátó, a közút kezelésére létrehozott szervezetet az általa közútkezelési feladatai ellátása érdekében üzemben tartott gépjármű után, ha az a két érintett ország államhatártól számított legközelebbi két útdíjköteles elemi útszakaszt használja,
@@ -285,7 +285,7 @@ feladatokat lát el.
 
 tett előzetes bejelentés alapján, a mentességi nyilvántartásba bejegyzett időponttól illeti meg.
 
-#### 10/A. §
+10/A. § Az útdíj ellenőrzésére jogosult hatóság az ellenőrzés során jogosult annak ellenőrzésére, hogy az adott úthasználat tekintetében a 9. § (1) bekezdése szerinti útdíjfizetési és bevallási kötelezettség alóli mentesség feltételei fennállnak-e. A mentesség igazolásának hiányában az útdíj ellenőrzésére jogosult hatóság jogosulatlan úthasználatot állapít meg.
 
 11. § A mentességi nyilvántartásba történő bejegyzést követően megfizetett útdíj visszatérítésének nincs helye.
 
@@ -606,6 +606,8 @@ jogosult kezelni.
 #### 16. Átmeneti rendelkezések
 
 30. § E törvénynek az állam működésének további egyszerűsítésével összefüggő rendelkezésekről szóló 2023. évi LXX. törvénnyel megállapított 2. § 73. pont szerinti fizetési közreműködők a tényleges tevékenységüket legkorábban 2024. január 1-jén kezdhetik meg.
+
+30/A. § E törvénynek az egyes közlekedési tárgyú törvények módosításáról szóló 2026 évi CVIII. törvény (a továbbiakban: Módtv1.) hatálybalépése előtt a 9. § (1) bekezdés c) pont ca) alpontja alapján bejelentett mentesség hatálya a Módtv1. hatálybalépését követő 30. nap.
 
 #### 17. Az Európai Unió jogának való megfelelés
 

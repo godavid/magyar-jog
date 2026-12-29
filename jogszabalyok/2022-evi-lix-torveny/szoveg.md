@@ -274,7 +274,7 @@ egyes felsőoktatással, szakképzéssel és felnőttképzéssel összefüggő t
 
 (6) A 27. §, a 32. §, a 35. §, a 39. §, a 40. §, a 41. §, a 43. § (2) bekezdése, a 49. § és az 54. § 1–5., 8., 14., 15. és a 21–22. pontja 2023. szeptember 1-jén lép hatályba.
 
-(7) Az 1. alcím, a 63. §, a 64. § és a 65. § (2) bekezdése 2027. január 1-jén lép hatályba.
+(7) Az 1. alcím, a 63. §, a 64. § és a 65. § (2) bekezdése 2028. január 1-jén lép hatályba.
 
 (8) A 85. §, a 86. §, a 89. § (2) bekezdése, a 90. § és a 4. melléklet 2025. január 1-jén lép hatályba.
 

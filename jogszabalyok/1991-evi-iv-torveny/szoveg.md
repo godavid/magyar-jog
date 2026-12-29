@@ -245,6 +245,8 @@ miatt kerül sor.
 
 26. § (1) Az álláskeresési járadék összegét a kérelem benyújtását megelőző, vagy – ha az álláskeresőként való nyilvántartásba vételre későbbi időpontban kerül sor – az álláskeresőnek az álláskeresővé válását megelőző négy naptári negyedévben az ezen időszakkal érintett jogviszonyokban elért, a társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről szóló 2019. évi CXXII. törvény (a továbbiakban: Tbj.) 23. § (1) bekezdés a) pontjában meghatározott társadalombiztosítási járulék alapja (a továbbiakban: járulékalap) havi átlagos összegének alapulvételével kell kiszámítani. A havi átlagos összeg kiszámítása során ezen időszak alatt elért járulékalap összegét osztani kell azoknak a hónapoknak a számával, amelyekben az álláskeresőnek volt járulékalapot képező jövedelme. Ha az álláskereső adott hónapban nem az egész hónapra vonatkozóan rendelkezik járulékalappal, akkor a hónapot a havi átlagos összeg kiszámítása során töredékhónapként kell figyelembe venni.
 
+(1a) Ha a munkáltató az (1) bekezdésben nevesített járulékalapot nem az 58. § (5) bekezdés e) pontja szerinti kereső tevékenység után fizette be, azt az álláskeresési járadék mértékének megállapításakor nem kell figyelembe venni.
+
 (2) Ha az álláskereső az álláskeresővé válását megelőző négy naptári negyedévben több munkaadóval állt munkaviszonyban, vagy több vállalkozói tevékenységet is folytatott, vagy munkaviszonyban állt és vállalkozói tevékenységet is folytatott, az álláskeresési járadék összegét valamennyi munkaadónál, illetőleg vállalkozói tevékenysége során elért járulékalap alapulvételével kell az (1) bekezdés szerint kiszámítani.
 
 (3) Megelőző négy naptári negyedévi járulékalap hiányában a járadék számításának alapja a négy naptári negyedévnél rövidebb időszakban elért járulékalap havi átlagos összege. Ha a megelőző négy naptári negyedévben egyáltalán nincs az álláskeresőnek járulékalapja, akkor az álláskeresési járadék megállapításának alapja a jogosultság kezdő napján hatályos kötelező legkisebb munkabér 130 százaléka.
@@ -329,7 +331,7 @@ időtartamával.
   - bb) reintegrációs őrizetben van,
 - c) a 25. § (5) bekezdésében meghatározott időtartamú közfoglalkoztatás alatt, a közfoglalkoztatási jogviszony kezdő napjától,
 - d) rövid időtartamú, legfeljebb 120 napig tartó kereső tevékenységet folytat – az 58. § (5) bekezdés n) pontjában meghatározott egyszerűsített foglalkoztatásnak minősülő munkaviszony kivételével –, feltéve, hogy bejelentési kötelezettségének eleget tett, a kereső tevékenység végzésére irányuló jogviszony kezdő napjától,
-- e)
+- e) az állami foglalkoztatási szerv által támogatott munkaerőpiaci képzés keretében álláskeresést ösztönző juttatásban vagy keresetpótló juttatásban részesül, a juttatások kezdő napjától,
 - f) az önkéntes tartalékos katonai szolgálat keretében tényleges szolgálatot teljesít, ezen időszak teljes időtartamára.
 
 (2) Ha az álláskeresési járadék folyósítása szünetelésének oka megszűnik, és fennállnak a 25. § (1) bekezdésében meghatározott feltételek, az álláskeresési járadékot a megállapító határozatban meghatározott feltételekkel tovább kell folyósítani.
@@ -362,7 +364,7 @@ időtartamával.
 
 (7) Szünetel az álláskeresési segély folyósítása
 
-- a) a 29. § (1) bekezdés b) és c) pontjában, valamint f) pontjában meghatározott esetben,
+- a) a 29. § (1) bekezdés b) és c) pontjában, valamint e) és f) pontjában meghatározott esetben,
 - b) – az 58. § (5) bekezdés n) pontjában meghatározott egyszerűsített foglalkoztatásnak minősülő munkaviszony kivételével – a keresőtevékenység időtartamára, függetlenül az időtartam mértékétől,
 - c) 90 napra, ha az álláskereső a 36. § (1) bekezdésében meghatározott bejelentési kötelezettséget elmulasztotta,
 - d) ha az álláskereső az álláskeresési segély folyósításának szünetelése alatt folytatott keresőtevékenység eredményeként álláskeresési járadékra szerzett jogosultságot.
@@ -568,7 +570,7 @@ időtartamával.
 - j) uniós forrás terhére megvalósuló operatív program finanszírozására szolgáló előleg;
 - k) az Európai Globalizációs Alkalmazkodási Alaptól társfinanszírozás címen befolyó bevétel.
 
-(2) Az Alapba teljesített visszafizetések azt az alaprészt növelik, amelyből a támogatást, illetőleg az ellátást folyósították.
+(2)
 
 (3) Az Alapba önkéntes befizetések is teljesíthetők, amelyek közérdekű kötelezettségvállalásnak minősülnek.
 
@@ -606,7 +608,7 @@ időtartamával.
 
 - a) központi foglalkoztatási, foglalkoztatáspolitikai, képzési és munkaerőpiaci integrációs programok, kutatások és a foglalkoztatási, munkaügyi szakkiadvány kiadásának támogatására;
 - b) a foglalkoztatást elősegítő támogatásra;
-- c) a miniszter által alapított, közfeladatot ellátó közhasznú szervezet részére – foglalkoztatási és képzési célú támogatás, valamint foglalkoztatást elősegítő szolgáltatás nyújtása érdekében – támogatás nyújtására;
+- c) a miniszter által alapított, közfeladatot ellátó közhasznú szervezet részére – foglalkoztatási és képzési célú támogatás, foglalkoztatást elősegítő szolgáltatás nyújtása, valamint a csoportos létszámleépítés munkavállalót érintő hátrányos következményei enyhítése érdekében – támogatás nyújtására;
 - d) foglalkoztatást elősegítő támogatások továbbfejlesztésére vonatkozó kutatások és programok támogatására;
 - e) az Európai Szociális Alap, valamint az Európai Szociális Alap Plusz (a továbbiakban együtt: ESZA) társfinanszírozásával megvalósuló programok hazai finanszírozására;
 - f) 1996. január 1-je előtt a Foglalkoztatási Alap terhére vállalt kötelezettségek teljesítéséből adódó kifizetésekre;
@@ -665,7 +667,7 @@ jár el.
 
 42. § (1) A foglalkoztatást elősegítő támogatás iránti kérelem a Dáptv.-ben foglaltak szerint nyújtható be.
 
-(2)
+(2) Az előzetes csoportos munkavállalási jóváhagyás iránti kérelmet és a hatósági szerződéseket teljes bizonyító erejű magánokiratba kell foglalni. Cégkapun keresztül elektronikus úton érkezett küldemény esetén szükséges a minősített vagy a minősített tanúsítványon alapuló fokozott biztonságú elektronikus aláírás és időbélyegző használata.
 
 43. § Az ügyfél az adatok megjelölésével kérheti az iratbetekintési jog korlátozását üzleti és más méltányolható magánérdekének védelmében. Az állami foglalkoztatási szerv a kérelemnek – a körülmények körültekintő mérlegelése alapján – akkor ad helyt, ha az adatok megismerésének hiánya az iratbetekintésre jogosultakat nem akadályozza jogaik gyakorlásában.
 
@@ -772,7 +774,7 @@ jár el.
 
 (9c) A foglalkoztatást elősegítő szolgáltatások igénybevétele esetén, valamint – a (9a) bekezdésben foglaltak figyelembevételével – a (9) bekezdésben foglalt együttműködési kötelezettség keretében a személyes megjelenés kötelező.
 
-(9d) Az álláskereső a (9) bekezdés c) pontjában foglalt bejelentési kötelezettségének a Dáptv.-ben foglaltak szerint is eleget tehet.
+(9d)
 
 (10) Az álláskeresési járadékra vagy nyugdíj előtti álláskeresési segélyre jogosult vagy abban részesülő álláskereső az 58. § (5) bekezdés d) pontjának 5. alpontjában meghatározott együttműködési kötelezettség keretében a 25. § (2) bekezdésében meghatározott megfelelő munkahelyet köteles elfogadni.
 
@@ -810,7 +812,7 @@ törli az álláskeresők nyilvántartásából az álláskeresőt.
 
 (14a) Az álláskereső aktív munkahelykereső tevékenysége és álláskeresőként való nyilvántartása – a (18) bekezdésben foglaltak figyelembe vételével – szünetel, ha az álláskereső
 
-- a)
+- a) az állami foglalkoztatási szerv által támogatott munkaerőpiaci képzésben vesz részt,
 - b) rövid, 120 napot meg nem haladó időtartamú keresőtevékenységet (kivéve az 58. § (5) bekezdés n) pontjában meghatározott egyszerűsített foglalkoztatásnak minősülő munkaviszonyt) folytat,
 - c) – az időtartamtól függetlenül – közfoglalkoztatásban vesz rész,
 - d) csecsemőgondozási díjra, örökbefogadói díjra, gyermekgondozási díjra vagy gyermekgondozást segítő ellátásra való jogosultságának megállapítását jelenti be, csecsemőgondozási díj, örökbefogadói díj és gyermekgondozási díj esetén a jogosultság megállapítását követő naptól, gyermekgondozást segítő ellátás esetén a jogosultság megállapításának napjától,
@@ -887,7 +889,7 @@ köt a támogatásban részesülővel hatósági szerződést.
 
 57/A. § (1) Az állami foglalkoztatási szerv hatáskörében eljáró fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatala (a továbbiakban: járási hivatal) a (2c) bekezdésben meghatározott célokból nyilvántartást vezet. A nyilvántartás tartalmazza:
 
-- a) a természetes személyazonosító adatokat, a TAJ számát, valamint a bankszámlaszámot,
+- a) a természetes személyazonosító adatokat, a TAJ számát, az adóazonosító jelet, valamint a bankszámlaszámot,
 - b) az állampolgárságot, a huzamos tartózkodási jogosultságot, a menekült vagy az oltalmazott jogállást, a menekültügyi hatóságnál a menekültként, oltalmazottként történő elismerésre irányuló kérelem benyújtásának, vagy a harmadik országbeli állampolgár kijelölt helyen való tartózkodása elrendelésének tényét, külföldi állampolgár esetén a családi állapot megjelölését,
 - c) a lakcím (lakóhely, tartózkodási hely) és elérhetőség adatait,
 - d) a foglalkozást, a munkahelyet, a munkakört (tevékenység), a munkaviszonyt,
@@ -1004,7 +1006,7 @@ szerinti adatok igénylésére jogosultak.
 
 (13) Ha az állami foglalkoztatási szerv a foglalkoztatást elősegítő támogatást az ESZA által finanszírozott intézkedések keretében nyújtja, akkor a támogatáskezelő szervezet e feladat ellátásához a támogatással érintett természetes személyek (1) bekezdés a) és i) pontja, n) pont nc) alpontja, valamint r) pontja szerinti adatait kezeli.
 
-(14)
+(14) Az állami foglalkoztatási szerv az (1) bekezdés a) pontja szerinti adatokat, az (1) bekezdés b) pontja szerinti adatok közül az állampolgárságot, és a külföldi állampolgár esetén a családi állapot megjelölését, az (1) bekezdés c) pontja szerinti adatokat, illetve a nyilvántartásba vételhez, az álláskeresési ellátás megállapításához szükséges, e törvényben és más törvényben meghatározott adatokat az ügyfél adminisztratív terheinek csökkentése és az űrlapok automatizált adatelőtöltése céljából a Dáptv.-ben meghatározott digitális szolgáltatásokhoz kapcsolódó aggregátum szolgáltatás útján veszi át a szolgáltatáshoz csatlakozott közhiteles nyilvántartásból.
 
 ### Foglalkoztatási és Közfoglalkoztatási Adatbázis
 
@@ -1153,8 +1155,23 @@ tekinthet be.
 - a) munkaviszony: a magyar jog hatálya alá tartozó munkaviszony, közszolgálati jogviszony, állami szolgálati jogviszony, kormányzati szolgálati jogviszony, politikai szolgálati jogviszony, adó- és vámhatósági szolgálati jogviszony, biztosi jogviszony, közalkalmazotti jogviszony, köznevelési foglalkoztatotti jogviszony, egészségügyi szolgálati jogviszony, szakképzési munkaszerződéssel keletkezett jogviszony, rendvédelmi igazgatási szolgálati jogviszony, honvédelmi alkalmazotti jogviszony, nemzetbiztonsági alkalmazotti jogviszony, bírói és igazságügyi szolgálati, valamint ügyészségi szolgálati viszony, a közfoglalkoztatási jogviszony, a biztosított bedolgozói és az – 1994. június 1-jét megelőzően létesített – ezzel egy tekintet alá eső bedolgozói jogviszony, a nevelőszülői foglalkoztatási jogviszony, a szövetkezeti tag munkaviszony jellegű munkavégzésre irányuló jogviszonya – ide nem értve az iskolaszövetkezet nappali tagozatos tanuló, hallgató tagját, a közérdekű nyugdíjas szövetkezet öregségi nyugdíjban vagy átmeneti bányászjáradékban részesülő tagját, a szociális szövetkezet tagi munkavégzésre irányuló jogviszonyban munkát végző tagját és a kisgyermekkel otthon lévők szövetkezetének csecsemőgondozási díjban, gyermekek otthongondozási díjában, gyermeknevelési támogatásban, örökbefogadói díjban, nem nagyszülőként gyermekgondozási díjban vagy gyermekgondozást segítő ellátásban részesülő tagját –, a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerinti hivatásos szolgálati jogviszony, a honvédek jogállásáról szóló kormányrendelet szerinti hivatásos és szerződéses állományú katonák szolgálati viszonya, valamint a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszony,
 - b) munkavállaló: az, aki az a) pontban meghatározott munkaviszonyban áll,
 - c) munkaadó: az a jogi személy, jogi személyiséggel nem rendelkező szervezet, valamint természetes személy, aki munkavállalót foglalkoztat, illetve foglalkoztatni kíván,
-- d) álláskereső: az a személy, aki 1. a munkaviszony létesítéséhez szükséges feltételekkel rendelkezik, és 2. oktatási intézmény nappali tagozatán nem folytat tanulmányokat, és 3. öregségi nyugdíjra nem jogosult, valamint a megváltozott munkaképességű személyek ellátásaiban nem részesül és 4. az alkalmi foglalkoztatásnak minősülő munkaviszony és a nevelőszülői foglalkoztatási jogviszony kivételével munkaviszonyban nem áll, és egyéb keresőtevékenységet sem folytat, és 5. elhelyezkedése érdekében az állami foglalkoztatási szervvel együttműködik, és akit 6. az állami foglalkoztatási szerv álláskeresőként nyilvántart. Az Európai Gazdasági Térségről szóló megállapodásban nem részes, az Európai Közösséggel és tagállamaival nemzetközi szerződést kötött állam állampolgára, az 1. pontban foglalt rendelkezés alkalmazása során, a nemzetközi szerződésben foglaltak szerint álláskeresőként akkor is nyilvántartásba vehető, ha Magyarországon engedély alapján végezhet munkát.
-- e) kereső tevékenység: – az 1–6. pontban foglaltak figyelembevételével – minden olyan munkavégzés, amelyért díjazás jár, továbbá kereső tevékenységet folytatónak kell tekinteni azt a személyt is, aki külön törvény szerint egyéni vállalkozónak minősül, valamint aki gazdasági társaság tevékenységében személyes közreműködés vagy mellékszolgáltatás keretében történő munkavégzés útján vesz részt, illetve aki a társaság vezető tisztségviselője vagy a társasági szerződésben közreműködési/munkavégzési kötelezettsége/joga fel van tüntetve. 1. Az olyan munkavégzés, amelyért jogszabály alapján tiszteletdíj jár, akkor minősül kereső tevékenységnek, ha a havi tiszteletdíj mértéke a kötelező legkisebb munkabér 30 százalékát meghaladja. 2. A a családi gazdaságokról szóló törvényben meghatározott mezőgazdasági őstermelőként folytatott tevékenység akkor minősül kereső tevékenységnek, ha az abból származó bevételt a személyi jövedelemadóról szóló szabályok szerint a jövedelem kiszámításánál figyelembe kell venni. 3. A külön törvény alapján végzett közérdekű önkéntes tevékenység nem minősül kereső tevékenységnek. 4. Nevelőszülői foglalkoztatási jogviszonyban álló nevelőszülő e törvény alkalmazása szempontjából nem tekinthető keresőtevékenységet folytató személynek, ha nevelőszülői jogviszonya mellett más keresőtevékenységet nem végez. 5. A szociális szövetkezet tagja által a szövetkezetben végzett személyes közreműködés akkor minősül keresőtevékenységnek, ha a személyes közreműködés ellenértékeként megszerzett bevétel meghaladja havonta a minimálbér összegét. 6. Nem kell kereső tevékenységet folytató személynek tekinteni az s) pont szerint egyéni vállalkozónak minősülő személyt arra az időtartamra, amely alatt tevékenységét a jogszabályban meghatározott módon szünetelteti.
+- d) álláskereső: az a személy, aki
+  - 1. a munkaviszony létesítéséhez szükséges feltételekkel rendelkezik, és
+  - 2. oktatási intézmény nappali tagozatán nem folytat tanulmányokat, és
+  - 3. öregségi nyugdíjra nem jogosult, valamint a megváltozott munkaképességű személyek ellátásaiban nem részesül és
+  - 4. az alkalmi foglalkoztatásnak minősülő munkaviszony és a nevelőszülői foglalkoztatási jogviszony kivételével munkaviszonyban nem áll, és egyéb keresőtevékenységet sem folytat, és
+  - 5. elhelyezkedése érdekében az állami foglalkoztatási szervvel együttműködik, és akit
+  - 6. az állami foglalkoztatási szerv álláskeresőként nyilvántart.
+
+Az Európai Gazdasági Térségről szóló megállapodásban nem részes, az Európai Közösséggel és tagállamaival nemzetközi szerződést kötött állam állampolgára, az 1. pontban foglalt rendelkezés alkalmazása során, a nemzetközi szerződésben foglaltak szerint álláskeresőként akkor is nyilvántartásba vehető, ha Magyarországon engedély alapján végezhet munkát.
+
+- e) kereső tevékenység: – az 1–6. pontban foglaltak figyelembevételével – minden olyan munkavégzés, amelyért díjazás jár, továbbá kereső tevékenységet folytatónak kell tekinteni azt a személyt is, aki külön törvény szerint egyéni vállalkozónak minősül, valamint aki gazdasági társaság tevékenységében személyes közreműködés vagy mellékszolgáltatás keretében történő munkavégzés útján vesz részt, illetve aki a társaság vezető tisztségviselője vagy a társasági szerződésben közreműködési/munkavégzési kötelezettsége/joga fel van tüntetve.
+  - 1. Az olyan munkavégzés, amelyért jogszabály alapján tiszteletdíj jár, akkor minősül kereső tevékenységnek, ha a havi tiszteletdíj mértéke a kötelező legkisebb munkabér 30 százalékát meghaladja.
+  - 2. A a családi gazdaságokról szóló törvényben meghatározott mezőgazdasági őstermelőként folytatott tevékenység akkor minősül kereső tevékenységnek, ha az abból származó bevételt a személyi jövedelemadóról szóló szabályok szerint a jövedelem kiszámításánál figyelembe kell venni.
+  - 3. A külön törvény alapján végzett közérdekű önkéntes tevékenység nem minősül kereső tevékenységnek.
+  - 4. Nevelőszülői foglalkoztatási jogviszonyban álló nevelőszülő e törvény alkalmazása szempontjából nem tekinthető keresőtevékenységet folytató személynek, ha nevelőszülői jogviszonya mellett más keresőtevékenységet nem végez.
+  - 5. A szociális szövetkezet tagja által a szövetkezetben végzett személyes közreműködés akkor minősül keresőtevékenységnek, ha a személyes közreműködés ellenértékeként megszerzett bevétel meghaladja havonta a minimálbér összegét.
+  - 6. Nem kell kereső tevékenységet folytató személynek tekinteni az s) pont szerint egyéni vállalkozónak minősülő személyt arra az időtartamra, amely alatt tevékenységét a jogszabályban meghatározott módon szünetelteti.
 - f) magas szintű képzettséget igénylő munkavállalás: olyan személy foglalkoztatása legalább a harmadik országbeli állampolgár részére fizetendő minimális díjazás mértékének kiszámítási módjáról szóló jogszabályban meghatározott mértékű ellenérték fejében, aki rendelkezik a munkavégzéshez szükséges felsőfokú szakmai képesítéssel vagy jogszabály szerinti, meghatározott idejű releváns magas szintű szakmai képzettséggel,
 - g) kötelező legkisebb munkabér, garantált bérminimum: a jogszabályban meghatározott kötelező legkisebb havi munkabér legmagasabb mértéke.
 - h) öregségi nyugdíjkorhatár: a személyre irányadó öregségi nyugdíjkorhatár,
@@ -1163,7 +1180,10 @@ tekinthet be.
   - ib) az öregségi nyugdíjkorhatár betöltése előtt öregségi nyugdíjban részesül, vagy
   - ic) a Magyar Alkotóművészeti Közalapítvány által folyósított ellátásokról szóló kormányrendelet alapján folyósított öregségi nyugdíjsegélyben (nyugdíjban), egyházi jogi személytől egyházi, felekezeti nyugdíjban, öregségi járadékban vagy növelt összegű öregségi járadékban részesül,
 - j) munkaközvetítő tevékenység: olyan szolgáltatás, amelynek célja a munkát keresők és a munkát kínálók találkozásának elősegítése,
-- k) pályakezdő álláskereső: a 25. életévét — felsőfokú végzettségű személy esetén 30. életévét — be nem töltött, a munkaviszony létesítéséhez szükséges feltételekkel rendelkező, az állami foglalkoztatási szerv által nyilvántartott álláskereső, feltéve, ha álláskeresési járadékra a tanulmányainak befejezését követően nem szerzett jogosultságot. Nem tekinthető pályakezdő álláskeresőnek, aki 1. csecsemőgondozási díjban, örökbefogadói díjban, gyermekgondozási díjban részesül, 2. letartóztatásban van, szabadságvesztés büntetését tölti, kivéve, ha a fogvatartott reintegrációs őrizetben van, valamint elzárás büntetését tölti, 3. önkéntes tartalékos katonai szolgálat keretében tényleges szolgálatot teljesít,
+- k) pályakezdő álláskereső: a 25. életévét — felsőfokú végzettségű személy esetén 30. életévét — be nem töltött, a munkaviszony létesítéséhez szükséges feltételekkel rendelkező, az állami foglalkoztatási szerv által nyilvántartott álláskereső, feltéve, ha álláskeresési járadékra a tanulmányainak befejezését követően nem szerzett jogosultságot. Nem tekinthető pályakezdő álláskeresőnek, aki
+  - 1. csecsemőgondozási díjban, örökbefogadói díjban, gyermekgondozási díjban részesül,
+  - 2. letartóztatásban van, szabadságvesztés büntetését tölti, kivéve, ha a fogvatartott reintegrációs őrizetben van, valamint elzárás büntetését tölti,
+  - 3. önkéntes tartalékos katonai szolgálat keretében tényleges szolgálatot teljesít,
 - l) rövid időtartamú munka: olyan, az állami foglalkoztatási szerv által felajánlott, vagy az álláskereső által megtalált munka, amelynek időtartama összefüggően a 120 napot nem haladja meg,
 - m) megváltozott munkaképességű személy:
   - ma) a rehabilitációs hatóság vagy jogelődjei által végzett hatályos minősítés alapján maa) akinek az egészségi állapota a rehabilitációs hatóság komplex minősítése alapján 60 százalékos vagy kisebb mértékű, mab) aki legalább 40 százalékos egészségkárosodással rendelkezik, az erről szóló szakvélemény, szakhatósági állásfoglalás, hatósági bizonyítvány alapján, mac) akinek a munkaképesség-csökkenése 50–100 százalékos mértékű,

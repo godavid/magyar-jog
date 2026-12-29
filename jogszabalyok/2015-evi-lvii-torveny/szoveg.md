@@ -1239,7 +1239,7 @@ hatálya alá tartozik.
 
 (9) A helyszíni vizsgálaton alapuló felülvizsgálati jelentés egy példányát az energetikai felülvizsgáló köteles átadni a rendszerüzemeltetőnek. A rendszerüzemeltető a felülvizsgálati jelentést köteles átadni az épület tulajdonosának és bérlőjének.
 
-(10) Az energetikai felülvizsgálat akkor minősül teljesítettnek, amikor a felülvizsgálati jelentés átadása a (9) bekezdés szerint megtörtént, és az energiapolitikáért felelős miniszter rendeletében meghatározott díját az energetikai felülvizsgáló megfizette.
+(10) Az energetikai felülvizsgálat akkor minősül teljesítettnek, amikor a felülvizsgálati jelentés átadása a (9) bekezdés szerint megtörtént, és a klímapolitikáért felelős miniszter rendeletében meghatározott díját az energetikai felülvizsgáló megfizette.
 
 (11) Az energetikai felülvizsgálati kötelezettség alól a (3)–(4b) bekezdésben meghatározottak alapján mentesülő épület esetében a rendszerüzemeltető gondoskodik az energetikai felülvizsgáló útján a mentességi kérelem Magyar Mérnöki Kamarához történő benyújtásáról a (6) bekezdés szerinti Adatbázison keresztül. A Magyar Mérnöki Kamara a mentességi kérelemről hatósági eljárásban dönt. A Magyar Mérnöki Kamara a döntéséről az ügyféllel való közlésen felül az Adatbázis útján értesíti a Hatóságot.
 
@@ -1306,7 +1306,7 @@ hatálya alá tartozik.
 
 (2) Az energetikai felülvizsgálók továbbképzési és vizsgáztatási feladatait a Magyar Mérnöki Kamara látja el. A Magyar Mérnöki Kamara az energetikai felülvizsgáló által teljesítendő képzési, továbbképzési és vizsgakötelezettségek tartalmáról és eljárásrendjéről szabályzatot dolgoz ki, amelyről tájékoztatja a Hatóságot. Az energetikai felülvizsgálók által teljesített képzést és továbbképzést a Magyar Mérnöki Kamara az Adatbázisban igazolja.
 
-(3) Az éves felügyeleti díj megfizetésére kötelezett a felügyeleti díjat a nyilvántartásba vétel kezdeményezésekor, majd azt követően minden év január 31. napjáig köteles az energiapolitikáért felelős miniszter rendeletében meghatározott módon megfizetni.
+(3) Az éves felügyeleti díj megfizetésére kötelezett a felügyeleti díjat a nyilvántartásba vétel kezdeményezésekor, majd azt követően minden év január 31. napjáig köteles a klímapolitikáért felelős miniszter rendeletében meghatározott módon megfizetni.
 
 (4) Az éves felügyeleti díj mértéke 50 000 Ft. Az éves felügyeleti díj a Hatóság bevételét képezi, amely kizárólag a Hatóság feladatellátásával összefüggő költségekre fordítható.
 
@@ -1372,11 +1372,18 @@ rendeletben állapítsa meg.
 - c) az első kötelezettségi időszak vonatkozásában az alternatív szakpolitikai intézkedések és egyéni fellépések révén elért energiamegtakarítás számbavételéhez és hitelesítéséhez szükséges adatok körét és az adatszolgáltatás rendjét,
 - d) az energiahatékonysági járulék bejelentésének, megfizetésének, nyilvántartásának, valamint a bevételek felhasználásának részletszabályait
 - e) a felülvizsgálati jelentés tartalmára vonatkozó minimális tartalmi követelményeket,
-- f) az energetikai felülvizsgáló által teljesítendő díjfizetési kötelezettség mértékére és teljesítésére vonatkozó részletszabályokat – az igazgatási szolgáltatási díjnak minősülő fizetési kötelezettség esetén az adópolitikáért felelős miniszterrel egyetértésben –,
-- g) az energetikai felülvizsgáló nyilvántartásba vételéhez, névjegyzékbe való felvételéhez szükséges jogosultságokat
+- f)
+- g)
 - h) az egyes energiahatékonyság-javító intézkedésekből származó energiamegtakarítás mértékét meghatározó jegyzéket,
 - i) az általános politikai koordinációért felelős miniszterrel egyetértésben az állami támogatási programokban megvalósuló, lakóépületek és középületek energiahatékonyságát javító egyéni fellépés során keletkező energiamegtakarításokra vonatkozó kötelező állampolgári tájékoztatás részletes szabályait,
 - j) a 15. § (2c) bekezdés szerinti építési kulcstermékek körét
+
+rendeletben állapítsa meg.
+
+45/A. § Felhatalmazást kap a klímapolitikáért felelős miniszter, hogy
+
+- a) az energetikai felülvizsgáló nyilvántartásba vételéhez, névjegyzékbe való felvételéhez szükséges jogosultságokat,
+- b) az energetikai felülvizsgáló által teljesítendő díjfizetési kötelezettség mértékére és teljesítésére vonatkozó részletszabályokat – az igazgatási szolgáltatási díjnak minősülő fizetési kötelezettség esetén az adópolitikáért felelős miniszterrel egyetértésben –
 
 rendeletben állapítsa meg.
 

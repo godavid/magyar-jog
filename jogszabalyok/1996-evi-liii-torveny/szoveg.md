@@ -843,7 +843,7 @@ tervet készít, készíttet, illetőleg kezdeményezi annak elkészítését.
 
 (2) A természetvédelmi hatóság eljárásához szükséges adatokat valamennyi hatóság, állami, önkormányzati szervezet köteles a természetvédelmi hatóság rendelkezésére bocsátani.
 
-(3) A védett természeti területek és értékek nyilvántartása, törzskönyvének vezetése – a miniszter által meghatározottak szerint – a természetvédelmi hatóság feladata.
+(3) A védett természeti területek és értékek nyilvántartása, törzskönyvének vezetése a miniszter által vezetett minisztérium feladata.
 
 (4) Az erdészeti hatóság és a természetvédelmi hatóság jogszabályban meghatározott feladatai ellátása céljából jogosult a természetvédelmi információs rendszer adataihoz való közvetlen hozzáférésre.
 

@@ -526,7 +526,7 @@ rendeletben állapítsa meg.
 
 (2)
 
-(3) Felhatalmazást kap a miniszter, hogy a fizetendő igazgatási szolgáltatási díj mértékét, megfizetésének részletes szabályait – az adópolitikáért felelős miniszterrel egyetértésben – rendeletben állapítsa meg.
+(3) Felhatalmazást kap a klímapolitikáért felelős miniszter, hogy a fizetendő igazgatási szolgáltatási díj mértékét, megfizetésének részletes szabályait – az adópolitikáért felelős miniszterrel egyetértésben – rendeletben állapítsa meg.
 
 40. § (1) E törvény – a (2)–(6) bekezdésben meghatározott kivétellel – 2012. december 31-én lép hatályba.
 

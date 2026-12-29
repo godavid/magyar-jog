@@ -62,7 +62,7 @@ terjed ki.
 
 1.15. nemzeti előírás: olyan vasúti műszaki előírás, amely a magyar vasúti rendszernek az uniós vasúti rendszerhez nem tartozó részére, vagy az uniós vasúti rendszer átjárhatósági műszaki előírások hatálya alá nem tartozó alrendszer valamely elemére vonatkozóan jogszabályban kihirdetett vagy jogszabály felhatalmazása alapján kiadott kötelező erejű, az egyes alrendszerekre vagy alrendszerrészekre, a vasúti társaságokra vagy harmadik felekre vonatkozó műszaki vagy biztonsági követelményeket határoz meg;
 
-1.16. nemzeti ajánlás: a vasúti műszaki bizottság által kiadott, nem kötelező erejű vélemény, amely meghatározza a megfelelés nemzeti szinten elfogadható módját, a nemzeti előírásoknak való megfelelés megállapításának különböző módjait, vagy a vasúti rendszer biztonságos üzemeltethetősége érdekében, a vasúti pályára és tartozékaira, a vasúti üzemi létesítményekre és az azokhoz kapcsolódó felvonókra, mozgólépcsőkre és mozgójárdákra, valamint a felszín alatti vasúti pályahálózat vasúti állomási épületeire vonatkozó elvárt rendszerintegritási követelményeket, a vasúti pálya és tartozékai, a vasúti üzemi létesítmények létesítése, átalakítása vagy korszerűsítése során az elvárt szintű rendszerintegritás érdekében teljesítendő feltételeket és eljárásokat;
+1.16. nemzeti ajánlás: a vasúti műszaki bizottság által kiadott, nem kötelező erejű vélemény, amely meghatározza a megfelelés nemzeti szinten elfogadható módját, a nemzeti előírásoknak való megfelelés megállapításának különböző módjait;
 
 1.17. a megfelelés nemzeti szinten elfogadható módja: a vasúti műszaki bizottság által kiadott, nem kötelező erejű vélemény, amely meghatározza a vasúti műszaki előírásoknak (nemzeti szabály, nemzeti előírás, nemzeti ajánlás) való megfelelés megállapításának ajánlott módjait;
 
@@ -78,7 +78,7 @@ terjed ki.
 
 2.2. elővárosi vasúti pályahálózat: elővárosi vasúti szolgáltatás végzéséhez szükséges vasúti pályahálózat;
 
-2.3. fejlesztési közreműködő: törvényben kijelölt olyan szerv vagy a Kormány rendeletében kijelölt olyan közvetett vagy közvetlen állami tulajdonú gazdasági társaság vagy szerv, amely a vasúti pályahálózat létesítését, fejlesztését, felújítását végzi, és nem minősül pályahálózat-működtetőnek, valamint tevékenységének folytatásához nincs szüksége az e törvény szerinti vasútbiztonsági engedélyre;
+2.3. fejlesztési közreműködő: törvényben kijelölt olyan szerv vagy a Kormány rendeletében kijelölt olyan szerv vagy közvetett vagy közvetlen állami tulajdonú gazdasági társaság, amely a vasúti pályahálózat létesítését, fejlesztését, felújítását, illetve a vasúti pályahálózat részét képező GSM-R rendszerhálózat és más fejlett informatikai rendszer létesítését, fejlesztését, felújítását közfeladatként végzi, és – a fejlesztéssel érintett pályahálózat tekintetében – nem minősül pályahálózat-működtetőnek, valamint fejlesztési tevékenységének folytatásához nincs szüksége az e törvény szerinti vasútbiztonsági engedélyre;
 
 2.4. gazdasági társaság: a Polgári Törvénykönyvről szóló 2013. évi V. törvény szerinti gazdasági társaság;
 
@@ -140,7 +140,7 @@ terjed ki.
 
 3.1. díjbeszedés: a pályahálózat-működtető által biztosított teljesítésigazolási dokumentumok alapján a hálózat-hozzáférési díj, illetve annak összetevőiről szóló számlák, azzal egyenértékű bizonylatok – továbbá külső számviteli szolgáltató alkalmazása esetén a számlakiállítás alapjául szolgáló bizonylat – kiállítása a pályahálózat-működtető nevében, és a hálózat-hozzáférési díjnak a pályahálózat-működtetőnél történő befolyásának ellenőrzése;
 
-3.2. elosztás: a vasúti pályahálózat-kapacitás pályahálózat-működtető általi elosztása;
+3.2. vasúti pályakapacitás-elosztás: a nyílt hozzáférésű vasúti pályahálózaton a menetvonalak elosztásával kapcsolatos döntéshozatal, ideértve az egyes menetvonalak meghatározását, rendelkezésre állását;
 
 3.3. ésszerű nyereség: a kiszolgáló létesítmények üzemeltetői esetében a saját tőke olyan megtérülési aránya, amely figyelembe veszi a kiszolgáló létesítmény üzemeltetője által vállalt – többek között a bevételt érintő – kockázatot vagy annak hiányát, és amely összhangban van az érintett ágazatban az utolsó három évben mért átlagos mértékű nyereséggel;
 
@@ -158,15 +158,15 @@ terjed ki.
 
 3.10. keretmegállapodás: az a polgári jogi szerződés, amely rögzíti a kapacitásigénylőnek és a pályahálózat-működtetőnek az egy üzemi menetrend érvényességénél hosszabb időtartamra elosztandó pályahálózat-kapacitással és a felszámítandó díjakkal kapcsolatos jogait és kötelezettségeit;
 
-3.11. menetvonal: egy vonat vagy vasúti gördülőállomány két pont között adott időtartam alatt (indulási és érkezési időpont között) történő közlekedtetéséhez szükséges pályahálózat-kapacitás;
+3.11. menetvonal: egy vonat vagy vasúti gördülőállomány két pont között adott időtartam alatt (indulási és érkezési időpont között) történő közlekedtetéshez szükséges nyíltvonali és vonat esetén állomási pályahálózat-kapacitás;
 
 3.12. nagymértékben kihasználatlan pályaszakasz: az a pályaszakasz, amelynek kihasználtsága nem éri el a napi elméleti kapacitás 25%-át;
 
-3.13. összehangolási eljárás: a pályahálózat-működtetőnek és a kapacitásigénylőnek az az eljárása, amely során egyeztetik az egymással ütköző pályahálózat-kapacitási kérelmeket;
+3.13. összehangolási eljárás: a VPSZ-nek és a kapacitásigénylőnek az az eljárása, amely során egyeztetik az egymással ütköző pályahálózat-kapacitási kérelmeket;
 
 3.14. pályahálózat-kapacitás: a vasúti pályahálózat egy szakaszára, egy adott időszakra kért menetvonalak beállítási lehetősége;
 
-3.15. pályafenntartási munkák: a vasúti pálya és tartozékai karbantartási, felújítási, fejlesztési és üzemeltetési munkái;
+3.15. pályafenntartási munkák: a vasúti pálya és tartozékai karbantartási, felújítási és fejlesztési munkái;
 
 3.16. túlterhelt pályahálózat: a pályahálózat olyan szakasza, amelynek tekintetében a pályahálózat-kapacitás iránti igények adott időszakokban még az egyes kapacitáskérelmek összehangolását követően sem elégíthetők ki teljes mértékben;
 
@@ -194,9 +194,9 @@ terjed ki.
 
 4.10. vasúti árutovábbítás: vasúti árufuvarozás, valamint a vasúti áruszállítás;
 
-4.11. vasúti pálya üzemeltetése: a vasúti pálya és tartozékai, valamint ezek működéséhez szükséges eszközök üzem- és forgalombiztos-állapotban tartása, folyamatos működésének biztosítása és műszaki felügyelete;
+4.11. vasúti pályahálózat üzemeltetése: a vasúti forgalomirányítás, az ellenőrző-irányító, biztosító- és a jelzőrendszer működtetése, a pályafenntartás műszaki felügyelete, a vasúti pálya és tartozékainak elhelyezését biztosító ingatlanok üzemeltetése, a vasúti pályahálózat használatával összefüggő – a 2. számú mellékletben meghatározott – szolgáltatások nyújtása, továbbá a pénzügyi és beruházás-tervezés valamint a hálózat-hozzáférési díjak beszedése, a működtetés adminisztrációja és belső ellenőrzése;
 
-4.12. vasúti pályahálózat működtetésea) a vasúti pályahálózat fejlesztése: hálózattervezés, pénzügyi és beruházástervezés, valamint a vasúti pályahálózat építése és korszerűsítése;b) a vasúti pályahálózat üzemeltetése: a menetvonalak elosztása, forgalomirányítás és a hálózat-hozzáférési díjak meghatározása és beszedése;c) a vasúti pályahálózat karbantartása: a meglévő vasúti pályahálózat állagának és kapacitásának megőrzését célzó munkák;d) a vasúti pályahálózat felújítása: a meglévő vasúti pályahálózaton belüli cserékre irányuló nagyobb munkák, amelyek nem változtatják meg annak összteljesítményét;e) a vasúti pályahálózat korszerűsítése: a vasúti pályahálózaton belüli módosításokra irányuló nagyobb munkák, amelyek javítják annak összteljesítményét;f) a vasúti pályahálózat megszüntetése, valamint az ezekhez közvetlenül kapcsolódó tevékenységek, továbbág) az ellenőrző-irányító, biztosító- és a jelzőrendszer működtetése, továbbá vasúti pályahálózat használatával összefüggő – a 2. mellékletben meghatározott – szolgáltatások nyújtása;
+4.12. vasúti pályahálózat működtetése:a) a vasúti pályahálózat 4. pont 4.11. alpontja szerinti üzemeltetése;b) a vasúti pályahálózat karbantartása: a vasúti pálya és tartozékai, valamint ezek működéséhez szükséges eszközök üzem- és forgalombiztos-állapotban tartása és hibaelhárítása, állagának és kapacitásának megőrzése, folyamatos működésének biztosítása;c) a vasúti pályahálózat felújítása: a meglévő vasúti pályahálózaton belüli cserékre irányuló nagyobb munkák, amelyek nem változtatják meg annak a műszaki hatósági engedélyben szereplő pályaparaméterek alapján megállapított összteljesítményét;d) a vasúti pályahálózat fejlesztése a vasúti pályahálózat építése és korszerűsítése;e) a vasúti pályahálózat korszerűsítése: a vasúti pályahálózaton belüli módosításokra irányuló nagyobb munkák, amelyek javítják annak összteljesítményét;f) a vasúti pályahálózat megszüntetése, valamint az ezekhez közvetlenül kapcsolódó tevékenységek.
 
 4.13. vasúti személyközlekedtetés: természetes személyek vasúti járművel, nem fő tevékenységként, saját célból, ellenszolgáltatás nélkül végzett szállítása;
 
@@ -204,7 +204,7 @@ terjed ki.
 
 4.15. vasúti személyszállítási szolgáltatás: a személyszállítási szolgáltatásokról szóló törvény szerinti vasúti személyszállítási szolgáltatás;
 
-4.16.
+4.16. elvárt szolgáltatási szint: az egyes vasútvonalakon, vasúti vonalszakaszokon a műszaki hatósági engedélyben szereplő pályaparaméterek mértékéig teljesítendő minimális szolgáltatási paraméterek, beleértve az alkalmazandó pályasebességet, az egyes jellemző vonatok elvárt menetidejét, valamint elvárt mennyiségű vonat számára menetvonal rendelkezésre állását;
 
 4.17. vállalkozó vasúti tevékenység: a személyszállítási szolgáltatásokról szóló törvény szerinti vasúti személyszállítási szolgáltatás, vasúti árufuvarozás és vontatási szolgáltatás;
 
@@ -222,9 +222,9 @@ terjed ki.
 
 5.5.
 
-5.6. nem független pályahálózat-működtető: az a pályahálózat-működtető, amely a pályahálózat-működtető függetlenségét biztosító jogi, szervezeti és döntéshozatali függetlenségi feltételekről szóló rendeletben meghatározott feltételeknek nem felel meg;
+5.6. nem független pályahálózat-működtető: az a pályahálózat-működtető, amely nem lát el alapvető feladatot;
 
-5.7. pályahálózat-működtető: olyan szervezet vagy társaság, amely egy hálózat vasúti infrastruktúrájának működtetését, karbantartását és felújítását biztosítja, valamint részt vesz annak fejlesztésében.
+5.7. pályahálózat-működtető: olyan szervezet vagy társaság, amely egy hálózat vasúti pályahálózatának üzemeltetését, karbantartását és felújítását biztosítja, valamint részt vesz annak fejlesztésében.
 
 5.8. vasúti társaság: a pályahálózat-működtető, a vállalkozó vasúti társaság, valamint a vasúti tevékenységet bejelentés alapján végző gazdálkodó szervezet;
 
@@ -362,7 +362,7 @@ terjed ki.
 
 3. § (1) Az állam feladata az országos jelentőségű vasútvonalak tervezése, valamint az országos pályahálózat működtetése igénybevételének szabályozása.
 
-(2) Az országos jelentőségű vasútvonalak közé tartozó vasúti pályaszakasz, valamint a nemzetgazdasági szempontból kiemelt jelentőségű beruházások megvalósításának gyorsításáról és egyszerűsítéséről szóló törvény szerinti kiemelt jelentőségű egyéb vasúti pályaszakasz létesítése, felújítása, fejlesztése közérdekű és közcélú tevékenység.
+(2) Az országos jelentőségű vasútvonalak közé tartozó vasúti pályaszakasz, valamint a kiemelt beruházásnak minősülő egyéb vasúti pályaszakasz létesítése, felújítása, fejlesztése közérdekű és közcélú tevékenység.
 
 (3) A vasúti telekalakítási eljárás és az ahhoz kapcsolódó feladatok ellátása közérdekű és közcélú tevékenység.
 
@@ -376,7 +376,7 @@ terjed ki.
 
 3/B. § (1) A közlekedésért felelős miniszter (a továbbiakban: miniszter) készíti elő a vasúti közlekedéspolitikát és a vasúti fejlesztési koncepciót, a vasúti pályahálózati (infrastruktúra) fejlesztési stratégiát és szervezi ezek végrehajtását, az országos jelentőségű vasútvonalak fenntartására és üzemeltetésére gazdasági társaságokat alapít vagy jelöl ki.
 
-(2) A miniszter biztosítja a vasúti pályahálózat működtetését végző társaság, valamint a nem független pályahálózat-működtető alapvető feladatainak ellátását végző szervezet működését és megköti a pályahálózat-működtetési szerződéseket.
+(2) A miniszter biztosítja a vasúti pályahálózat működtetését végző társaság működését, megköti a pályahálózat-működtetési szerződéseket, valamint az általa kijelölt szervezet útján megrendeli a pályaműködtetés a vasúti közlekedéspolitika által meghatározott elvárt szolgáltatási szintjét.
 
 (3) A miniszter felel a vasútbiztonság fenntartásáért és fejlesztéséért, továbbá a vasúti balesetek megelőzésének érdekében – figyelemmel a műszaki és tudományos fejlődésre – nyílt és megkülönböztetéstől mentes, rendszerszintű megközelítésű vasútbiztonsági szabályrendszer meghatározásáért és érvényesítéséért, valamint gondoskodik a vasúti közlekedés hatósági feladatainak ellátása útján a biztonsági jelentés közzétételéről és az Európai Bizottság (a továbbiakban: Bizottság) részére történő elküldéséről.
 
@@ -396,7 +396,7 @@ terjed ki.
 
 (7a) A (7) bekezdés szerinti kijelölt szervezet számára – jogszabályban meghatározott forrásból, a miniszter által vezetett minisztérium igazgatási előirányzata terhére – a miniszter döntése alapján támogatás is nyújtható.
 
-(8) Országos jelentőségű vasútvonalat működtető független pályahálózat-működtető esetében a 67/P. § (3) bekezdésében foglalt feladatokat a Vasúti Pályakapacitás-elosztó Szervezet (a továbbiakban: VPSZ) látja el a díjbeszedés kivételével, amelyet a független pályahálózat-működtető is elláthat.
+(8) A miniszter az általa a Vasúti Pályakapacitás-elosztó Szervezet (a továbbiakban: VPSZ) felé megfogalmazott stratégiai iránymutatás és követelmények útján gondoskodik a nyílt hozzáférésű vasúti pályahálózat kapacitásainak elosztása során a vasúti közlekedéspolitika érvényesítéséről.
 
 (9) Koncessziós pályázatot
 
@@ -596,9 +596,9 @@ a működési engedélyt hivatalból felfüggeszti.
 
 (2) A műszaki engedélyt a közlekedési hatóság – az (1) bekezdés 1. és 2. pontja esetén az e törvény felhatalmazása alapján kiadott kormányrendeletben, az (1) bekezdés 3–5. pontja esetén e törvény felhatalmazása alapján kiadott miniszteri rendeletben meghatározott feltételek szerint – adja ki.
 
-(3) Ha a (2) bekezdés szerinti jogszabály nem zárja ki, az (1) bekezdés 1. és 2. pontjában felsorolt engedély kiadásának feltétele, hogy a kérelmező a jogszabályban meghatározottak szerint igazolja, hogy az építéssel, átalakítással vagy korszerűsítéssel érintett vasúti alrendszer vagy alrendszerek vasúti rendszerbe illesztése teljesíti az elvárt szintű rendszerintegritást. E feltétel teljesülését a közlekedési hatóság egyedi kockázatértékelési alapú rendszerintegritási vizsgálat során értékeli. Nincs szükség egyedi kockázatértékelési alapú vizsgálatra azon szempontok tekintetében, amelyekre vonatkozóan a kérelmező a (2) bekezdés szerinti jogszabályban meghatározottak szerint igazolja, hogy a 2. § 1. pont 1.16. alpontja szerinti nemzeti ajánlásokban meghatározott előírásoknak megfelelően járt el.
+(3) Nyílt hozzáférésű vasúti pálya esetében az (1) bekezdés 1. pontjában meghatározott engedélyek kiadásának feltétele – az (1) bekezdés 1. pont 1.6., 1.7. és 1.13. alpontja szerinti engedélyek kivételével –, hogy a kérelmező igazolja, hogy az építéssel, átalakítással vagy korszerűsítéssel érintett vasúti alrendszer vagy alrendszerek vasúti rendszerbe illesztése teljesíti a nyílt hozzáférésű vasúti pályahálózattal szemben támasztott pályakapacitás-követelményeket.
 
-(4) Jogszabály a (3) bekezdés szerinti feltételek teljesülésének igazolására megfelelőségértékelő szervezet által kiállított tanúsítványt írhat elő.
+(4) Jogszabály a (3) bekezdés szerinti feltételek teljesülésének igazolására a VPSZ hozzájáruló nyilatkozatának meglétét írhatja elő.
 
 ### III. Fejezet — A VASÚTI INFRASTRUKTÚRA MŰKÖDTETÉSE
 
@@ -612,11 +612,11 @@ a működési engedélyt hivatalból felfüggeszti.
 
 (4) Az egyéb vasútvonal működtetését bármely gazdasági társaság végezheti.
 
-(5) A nyílt hozzáférésű vasúti pályahálózat használatáért fizetendő hálózat-hozzáférési díj az azt működtető pályahálózat-működtetőt illeti, aki köteles hálózat-hozzáférési díjból keletkező bevételét a nyílt hozzáférésű pályahálózat működtetésére fordítani.
+(5) A nyílt hozzáférésű vasúti pályahálózat használatáért a pályahálózat-működtetőt hálózat-hozzáférési díj illeti, aki köteles a hálózat-hozzáférési díjból keletkező bevételét a nyílt hozzáférésű pályahálózat karbantartására és felújítására fordítani.
 
-(6) Az országos pályahálózat-működtető és a fejlesztési közreműködő éves üzleti tervének tartalmaznia kell a beruházási és pénzügyi tervet. Az üzleti tervnek biztosítania kell az országos jelentőségű vasútvonalak optimális és hatékony használatát és fejlesztését, valamint a pénzügyi és egyéb eszközöket e célok eléréséhez.
+(6) Az országos pályahálózat-működtető és a fejlesztési közreműködő éves üzleti tervének tartalmaznia kell a beruházási és pénzügyi tervet. Az üzleti tervnek biztosítania kell az országos jelentőségű vasútvonalak elvárt szolgáltatási szint szerinti használatát és hatékony fejlesztését, valamint a pénzügyi és egyéb eszközöket e célok eléréséhez.
 
-(7) Az állam közvetlen vagy közvetett tulajdonába lévő vagy irányítása alá tartozó pályahálózat-működtető a díjképzési és a vasúti pályakapacitás-elosztási keretek betartásán túl felelős saját üzemeltetéséért, adminisztrációjáért és belső ellenőrzéséért.
+(7) Az országos pályahálózat-működtető éves üzleti terve részeként pályafenntartási tervet készít, amely a megrendelt pályaműködtetési tevékenységben elvárt szolgáltatás szint fenntartásához szükséges karbantartási és felújítási tevékenységeket a megfelelő vasútvonal-szakaszonkénti mennyiségi lebontásban tartalmazza.
 
 (8) A pályahálózat-működtető felel az általa működtetett vasúti pályahálózat működtetéséért, üzemeltetésért, ezen belül a karbantartásáért és a felújításáért, valamint pályaműködtetési szerződésben vagy a fejlesztés finanszírozását biztosító támogatási szerződésben meghatározott feltételek szerinti fejlesztésért.
 
@@ -626,14 +626,9 @@ a működési engedélyt hivatalból felfüggeszti.
 
 (11) A nemzeti vagyonról szóló törvény rendelkezésével összhangban pályahálózat-működtetőnek minősül minden 3/B. § (9) bekezdése szerinti koncessziós pályázatot elnyert jogi személy is. Ezen jogi személyek tekintetében az (1)–(3) bekezdésben rögzített korlátozások nem alkalmazhatóak.
 
-11/A. § (1) A pályahálózat-működtető felügyelőbizottságának és igazgatóságának tagjai, illetve a nekik közvetlenül alárendelt vezetők a pályahálózat-működtető alapvető feladatainak ellátása során megkülönböztetéstől mentes módon és pártatlanul kötelesek eljárni. Ennek biztosítása érdekében – az (1a) bekezdésben meghatározott kivétellel – ugyanazon személyek nem lehetnek egyidejűleg:
+11/A. § (1)
 
-- a) pályahálózat-működtető és valamely vállalkozó vasúti társaság igazgatóságának tagjai;
-- b) a pályahálózat-működtetőnél az alapvető feladatokkal kapcsolatos döntéshozatallal megbízott személyek és egyben valamely vállalkozó vasúti társaság igazgatóságának tagjai;
-- c) ha a pályahálózat-működtetőnél felügyelőbizottság működik, úgy a pályahálózat-működtető és valamely vállalkozó vasúti társaság felügyelőbizottságának tagjai;
-- d) vertikálisan integrált vállalkozás részét alkotó olyan felügyelőbizottság tagjai, amely a vállalkozó vasúti társaság és a pályahálózat-működtető felett egyaránt ellenőrzést gyakorol, továbbá ezen pályahálózat-működtető igazgatóságának tagjai.
-
-(1a) Olyan pályahálózat-működtető esetében, amelynél a 67/P. § (3) bekezdésében foglalt feladatokat a VPSZ látja el, az (1) bekezdés c) és d) pontjait nem kell alkalmazni.
+(1a)
 
 (2) Vertikálisan integrált vállalkozások esetében a pályahálózat-működtető igazgatóságának tagjai és az alapvető feladatokkal kapcsolatos döntéshozatallal megbízott személyek nem részesülhetnek teljesítményalapú díjazásban a vertikálisan integrált vállalkozás más jogi személyétől, és nem kaphatnak olyan juttatásokat, amelyek vállalkozó vasúti társaság pénzügyi teljesítményéhez kapcsolódnak.
 
@@ -643,13 +638,13 @@ a működési engedélyt hivatalból felfüggeszti.
 
 11/B. § (1) A pályahálózat-működtető a forgalomirányítási és a karbantartás-tervezési feladatait pártatlanul, átlátható és megkülönböztetésmentes módon köteles ellátni, amelynek érdekében biztosítja, hogy a forgalomirányítási és karbantartás-tervezési feladatokkal kapcsolatos döntésekért felelős személyekkel kapcsolatban ne álljon fenn a 11/A. §-ban meghatározott összeférhetetlenség.
 
-(2) A pályahálózat-működtető a forgalomirányítás terén biztosítja, hogy a vállalkozó vasúti társaságokat érintő hálózati üzemzavar esetén a vállalkozó vasúti társaságok kellő időben és teljeskörűen hozzáférhessenek minden releváns információhoz.
+(2) A pályahálózat-működtető a forgalomirányítás terén biztosítja, hogy mind a normál üzemvitel, mind pedig üzemzavar esetén a vállalkozó vasúti társaságok kellő időben és teljeskörűen hozzáférhessenek minden releváns információhoz.
 
-(3) Amennyiben a pályahálózat-működtető hálózati üzemzavar esetén, az ezzel összefüggő adatokon és információkon felül további hozzáférést biztosít a forgalomirányítási eljárásokhoz, ezt a vállalkozó vasúti társaságok számára átlátható és megkülönböztetésmentes módon kell lehetővé tennie.
+(3) Amennyiben a pályahálózat-működtető a (2) bekezdésben meghatározott, a vállalkozó vasúti társaságokat érintő hálózati üzemzavarral összefüggő adatokon és információkon felül további hozzáférést biztosít a forgalomirányítási eljárásokhoz, ezt a vállalkozó vasúti társaságok számára átlátható és megkülönböztetésmentes módon kell lehetővé tennie.
 
-(4) A pályahálózat-működtető megkülönböztetésmentes módon ütemezi a karbantartási munkákat.
+(4) A pályahálózat-működtető konzultál a kapacitásigénylőkkel a pályafenntartási munkák tervezéséről, és megkülönböztetésmentesen, az igényelt pályakapacitást a lehető legkisebb mértékben korlátozó módon ütemezi a pályafenntartási munkákat.
 
-(5) A pályahálózat-működtető konzultál a kapacitásigénylőkkel a vasúti infrastruktúra nagyobb karbantartási, illetve felújítási munkáinak hosszú távú tervezéséről, és a lehető legnagyobb mértékben figyelembe veszi a kapacitásigénylők által a tárgyban felvetett aggályokat.
+(5) A miniszter rendeletben határozza meg a megkülönböztetésmentes forgalomirányításra és az azt lehetővé tevő információcserére vonatkozó részletes szabályokat.
 
 11/C. § (1) A pályahálózat-működtető biztosítja pénzügyi-gazdasági tevékenysége átláthatóságát.
 
@@ -671,7 +666,7 @@ a működési engedélyt hivatalból felfüggeszti.
 
 (9) A vertikálisan integrált vállalkozásokon belül a pályahálózat-működtetőnek részletes nyilvántartást kell vezetnie a vállalkozáshoz tartozó más jogi személyekhez fűződő kereskedelmi és pénzügyi kapcsolatairól.
 
-11/D. § (1) Az országos vasúti pályahálózat-működtető, a vállalkozó vasúti társaságok és a kapacitásfoglalásra jogosultak legalább évente egyszeri gyakorisággal koordinációs tevékenységet folytatnak, amely koordinációs tevékenységben a vasúti igazgatási szerv megfigyelőként jogosult részt venni.
+11/D. § (1) Az országos vasúti pályahálózat-működtető, a VPSZ, a vállalkozó vasúti társaságok és a kapacitásfoglalásra jogosultak legalább évente egyszeri gyakorisággal koordinációs tevékenységet folytatnak, amely koordinációs tevékenységben a vasúti igazgatási szerv megfigyelőként jogosult részt venni.
 
 (2) A koordináció kiterjed:
 
@@ -689,7 +684,7 @@ a működési engedélyt hivatalból felfüggeszti.
 
 (6) A koordinációban való részvétel nem érinti a vasúti igazgatási szerv XIV. Fejezetben meghatározott hatáskörét.
 
-11/E. § Az országos pályahálózat-működtetők
+11/E. § Az országos pályahálózat-működtetők és a VPSZ
 
 - a) az uniós vasúti pályahálózat fejlesztése,
 - b) az egységes európai vasúti térség kialakításának, pályaműködtetési szolgáltatások egységes rendszere kialakításának és fenntartásának támogatása,
@@ -701,7 +696,7 @@ a működési engedélyt hivatalból felfüggeszti.
 
 érdekében együttműködnek.
 
-11/F. § A pályahálózat-működtetők alapvető feladatai körébe tartozik a menetvonalak elosztásával kapcsolatos döntéshozatal, ideértve az egyes menetvonalak meghatározását, rendelkezésre állásuknak vizsgálatát és elosztásukat, továbbá a hálózat-hozzáférési díjakkal kapcsolatos döntéshozatal, ideértve a díjak meghatározását és beszedését is, összhangban a díjszabási és kapacitáselosztási rendszerrel.
+11/F. § A pályahálózat-működtetők és a VPSZ alapvető feladatai körébe tartozik a menetvonalak elosztásával kapcsolatos döntéshozatal, ideértve az egyes menetvonalak meghatározását, rendelkezésre állásuknak vizsgálatát és elosztásukat, továbbá a hálózat-hozzáférési díjakkal kapcsolatos döntéshozatal, ideértve a díjak meghatározását és beszedését is, összhangban a díjszabási és kapacitáselosztási rendszerrel.
 
 ### A pályahálózat-működtető üzleti terve
 
@@ -792,7 +787,7 @@ a működési engedélyt hivatalból felfüggeszti.
 - c) a XIV/A. fejezetben meghatározott, kizárólag térségi vasúti árufuvarozási szolgáltatást nyújtó vállalkozó vasúti társaságra; valamint
 - d) arra a vasúti társaságra, amely kizárólag iparvágányon, saját célú vasúti pályahálózaton végez árutovábbítást.
 
-(4) A 3. §, a 3/A. § a)–c) pont, a 3/B. §, a 3/C. §, a 11. § (5) és (8) bekezdés, a 11/A–11/C. §, a 12. §, a 13. §, a 14. § (7) bekezdés, a 28. § (2) és (4) bekezdés, a 29. § (1)–(2), (4) és (5) bekezdés, a 29/A. §, a 31. § (2) bekezdés a) és b) pont, a 31. § (3) bekezdés, az 51/A. §, az 52–67/M. §, a 67/O. § (1)–(4) bekezdés, a 67/P–67/W. §, a 69. § 11–13., 15. és 17. pont rendelkezéseit nem kell alkalmazni:
+(4) A 3. §, a 3/A. § a)–c) pont, a 3/B. §, a 3/C. §, a 11. § (5) és (8) bekezdés, a 11/A–11/C. §, a 12. §, a 13. §, a 14. § (7) bekezdés, a 28. § (2) és (4) bekezdés, a 29. § (1)–(2), (4) és (5) bekezdés, a 29/A. §, a 31. § (2) bekezdés a) és b) pont, a 31. § (3) bekezdés, az 51/A. §, az 52–67/L. §, a 67/O. § (1)–(4) bekezdés, a 67/P–67/W. §, a 69. § 11–13., 15. és 17. pont rendelkezéseit nem kell alkalmazni:
 
 - a) a vasúti személyszállítási szolgáltatások számára fenntartott különálló helyi és térségi vasúti pályahálózatra;
 - b) a kizárólag városi és elővárosi vasúti személyszállítás számára fenntartott pályahálózatra;
@@ -880,7 +875,7 @@ a működési engedélyt hivatalból felfüggeszti.
 
 24/C. § (1) A gördülőállomány-kezelő társaság feladata különösen
 
-- a) a gördülőállomány beszerzésének előkészítése és lebonyolítása, ideértve a beszerzési eljárások lefolytatását, a vasúti járművek beszerzését, műszaki követelményeinek kialakítását, valamint a vasúti járműveknek a személyszállítási szolgáltatásokról szóló törvényben meghatározott országos közlekedésszervező (a továbbiakban: országos közlekedésszervező) szolgáltatástervezési igényeivel összehangolt meghatározását,
+- a) a gördülőállomány beszerzésének előkészítése és lebonyolítása, ideértve a beszerzési eljárások lefolytatását, a vasúti járművek beszerzését, műszaki követelményeinek kialakítását, valamint a vasúti járműveknek a személyszállítási szolgáltatásokról szóló törvényben meghatározott országos közlekedésszervező, illetve az országos közlekedésszervezővel közös megrendelői funkciókat ellátó közös közlekedésszervező (a továbbiakban: országos közlekedésszervező) szolgáltatástervezési igényeivel összehangolt meghatározását,
 - b) gördülőállomány-beszerzés finanszírozásának megszervezése és kezelése, ideértve különösen a támogatási források kezelését, a beszerzésekhez kapcsolódó hitel-, kötvény-, lízing- és finanszírozási konstrukciók kialakítását és kezelését, valamint a számviteli politika és a pénzügyi ütemezés meghatározását,
 - c) a gördülőállományhoz kapcsolódó eszközgazdálkodási feladatok ellátása, különösen a járműállomány üzemképes állapotának fenntartása, a karbantartási és nagyjavítási ciklusok megszervezése, kezelése vagy ellátása, valamint a járművek életciklus-menedzsmentje;
 - d) az országos közlekedésszervezővel a gördülőállomány rendelkezésére bocsátására kötött szerződés előkészítése, megkötése és teljesítése, ideértve a díjazási rendszer kialakítását és alkalmazását annak érdekében, hogy az megfelelően fedezze a gördülőállomány beszerzésével, finanszírozásával és fenntartásával összefüggésben felmerülő költségeket.
@@ -984,9 +979,8 @@ meghatározása érdekében.
 
 - a) pályahálózat-működtető,
 - b) a vertikálisan integrált vállalkozás,
-- c) központi költségvetési szerv,
-- d) az állam 100%-os tulajdonába tartozó más nem pályahálózat-működtető vagyonkezelő gazdasági társaság, vagy
-- e) a nemzeti vagyonról szóló 2011. évi CXCVI. törvény 3. § (1) bekezdés 19. pont ah) alpontja szerinti vagyonkezelő gazdasági társaság [a c)–e) pont a továbbiakban együtt: nem pályaműködtető vagyonkezelő]
+- c) központi költségvetési szerv, vagy
+- d) az állam 100%-os tulajdonába tartozó más nem pályahálózat-működtető vagyonkezelő gazdasági társaság [a c) és d) pont a továbbiakban együtt: nem pályaműködtető vagyonkezelő]
 
 a vagyonkezelési szerződést – a miniszter és az állami vagyon felügyeletéért felelős miniszter egyetértésével – a magyar állam nevében eljáró Magyar Nemzeti Vagyonkezelő Zrt.-vel (a továbbiakban: MNV Zrt.) köti meg.
 
@@ -1000,9 +994,11 @@ a vagyonkezelési szerződést – a miniszter és az állami vagyon felügyelet
 
 (6) Az országos vasúti pályahálózat-működtető az állami tulajdonú áruterminál, konténerterminál, logisztikai központ üzemeltetését közfeladatként látja el.
 
-(7) A nemzeti vagyonról szóló 2011. évi CXCVI. törvény 3. § (1) bekezdés 19. pont a) alpont ah) alpontja szerinti vagyonkezelőt – ha a vagyonkezelési szerződésben a felek másként nem rendelkeznek – nem terheli az állami vagyonról szóló 2007. évi CVI. törvény 27. § (2a) bekezdése szerinti díjfizetési és a 27. § (7) bekezdése szerinti visszapótlási kötelezettség azzal, hogy a vagyonkezelő ilyen esetben a jogviszony megszűnésekor a vagyonkezelésében álló állami vagyon tekintetében megvalósult értéknövelő beruházás, felújítás megvalósításával, új eszköz létrehozatalával vagy beszerzésével összefüggésben az állammal szemben követelést nem támaszthat.
+(7) Az (1) bekezdés a) pontja szerinti pályahálózat-működtető vagyonkezelőt – ha a vagyonkezelési szerződésben a felek másként nem rendelkeznek – nem terheli az állami vagyonról szóló 2007. évi CVI. törvény (a továbbiakban: Ávtv.) 27. § (2a) bekezdése szerinti díjfizetési kötelezettség. Az Ávtv. 27. § (7) bekezdése szerinti visszapótlási kötelezettséget a vagyonkezelő az elvárt szolgáltatási szintnek megfelelő pályaműködtetés útján teljesíti, azzal, hogy a vagyonkezelő ilyen esetben a jogviszony megszűnésekor a vagyonkezelésében álló állami vagyon tekintetében megvalósult értéknövelő beruházás, felújítás megvalósításával, új eszköz létrehozatalával vagy beszerzésével összefüggésben az állammal szemben követelést nem támaszthat.
 
-27. § (1) A nem pályaműködtető vagyonkezelő az MNV Zrt.-vel megkötött vagyonkezelési szerződés alapján a pályahálózat használatát és hasznosítási jogát a pályahálózat-működtetőnek – a hasznosítási jog átengedésére, fejlesztési, felújítási és karbantartási feladatok ellátására vonatkozó szerződés keretében – ingyenesen átengedi. A nem pályaműködtető vagyonkezelő – a 26. § (1) bekezdés e) pontjában meghatározott vagyonkezelő kivételével – a vagyonkezelt vagyonra vonatkozó indokolt költségeit és ráfordításait a pályahálózat-működtetőre átháríthatja.
+(8) A nyílt hozzáférésű vasúti pályahálózatot működtető vagyonkezelő a vagyonkezelésében lévő állami vagyon hasznosítását a nemzeti vagyonról szóló 2011. évi CXCVI. törvény 7. § (1) bekezdése szerinti rendeltetés értelmében első sorban a vasúti pályahálózatot használók számára a magas szolgáltatási színvonal biztosítása érdekében végzi. A hasznosításból közvetlenül származó, a hálózat-hozzáférési díjon felüli bevételeit kizárólag a vagyonkezelt állami vagyon értékének fenntartására fordíthatja.
+
+27. § (1) A nem pályaműködtető vagyonkezelő az MNV Zrt.-vel megkötött vagyonkezelési szerződés alapján a pályahálózat használatát és hasznosítási jogát a pályahálózat-működtetőnek – a hasznosítási jog átengedésére, fejlesztési, felújítási és karbantartási feladatok ellátására vonatkozó szerződés keretében – ingyenesen átengedi. A nem pályaműködtető vagyonkezelő a vagyonkezelt vagyonra vonatkozó indokolt költségeit és ráfordításait a pályahálózat-működtetőre átháríthatja.
 
 (2) A nem pályaműködtető vagyonkezelő és az MNV Zrt. közötti vagyonkezelési szerződésben rögzíteni kell a vagyonkezelés keretében átadásra kerülő vagyon rendezésével és a nyilvántartások egységesítésével összefüggésben alkalmazandó eljárásokat, ideértve az egyes vagyoni kimutatások között fellelt eltérések rendezésével és átvezetésével összefüggésben alkalmazandó szabályokat is.
 
@@ -1033,7 +1029,7 @@ a vagyonkezelési szerződést – a miniszter és az állami vagyon felügyelet
 (6) A pályaműködtetési szerződésnek tartalmaznia kell:
 
 - a) a költségvetési támogatás mértékét,
-- b) a támogatás folyósításának jogcímét, ezen belül a vasúti pályára vonatkozóan a vasúti pálya és tartozékai fejlesztésének és felújításának fő irányait és pénzügyi forrásait,
+- b) a támogatás folyósításának jogcímeit, ezen belül a támogatás pályaüzemeltetési feladatokra, valamint a pályafenntartási munkákra fordítható részeinek mértékét; a vasúti pályára vonatkozóan a vasúti pálya és tartozékai fejlesztésének és felújításának fő irányait és pénzügyi forrásait,
 - c) a támogatás folyósításának módját és ütemezését,
 - d) a támogatás felhasználásának célját,
 - e) az (1) bekezdés szerint megtérítendő indokoltnak elismert költség meghatározásának módját,
@@ -1047,8 +1043,8 @@ a vagyonkezelési szerződést – a miniszter és az állami vagyon felügyelet
 
 (3) Az ellenőrzés kiterjedhet különösen:
 
-- a) a vasúti pálya karbantartásának, a használható pályaállapot szinten tartásának a pályaműködtetési szerződésben foglaltaknak megfelelő ellátására,
-- b) az e törvényben meghatározott vasúti pálya, vasúti alépítmény és felépítmény, vasúti pálya tartozékai és vasúti üzemi létesítmények pályaműködtetési szerződésben foglaltaknak megfelelő működtetésére, így fejlesztésére, karbantartására, felújítására és korszerűsítésére,
+- a) a vasúti pálya és tartozékainak a pályaműködtetési szerződés keretein belül megrendelt, elvárt szolgáltatási szintnek megfelelő fenntartására,
+- b) a nyílt hozzáférésű vasúti pályán a pályaműködtető általi fenntartási munkák miatt nem hozzáférhető pályakapacitás és lemondott menetvonalak mennyiségére,
 - c) a menetrendszerűségre és a vonatkésések összesített mértékére,
 - d) az utasforgalom által használt épületek és berendezések működésére és azok állapotára
 - e) az árutovábbítás megfelelő kiszolgálására, továbbá
@@ -1057,6 +1053,8 @@ a vagyonkezelési szerződést – a miniszter és az állami vagyon felügyelet
 (4) A miniszter a pályahálózat-működtető feladatellátására vonatkozóan a pályaműködtetési szerződésben a 28. § (2) bekezdés d) pontja szerint meghatározott minőségi követelmények betartásának folyamatos nyomon követése érdekében a (3) bekezdésben foglalt területeken előírt mennyiségi és minőségi szintelőírások teljesülésére vonatkozó ellenőrzési rendszert határoz meg és működtet.
 
 (5) A miniszter rendeletben határozza meg a pályaműködtetési szerződésben meghatározott követelmények teljesülésének ellenőrzéséért felelős szervezetet, a szervezet ellenőrzési feladataira, az ellenőrzés tárgyára, tartalmára és eljárására vonatkozó, valamint az ellenőrzési feladat ellentételezését biztosító díjazásával összefüggő feltételeket és részletes szabályokat.
+
+(6) A (4) bekezdés szerinti ellenőrzési rendszer kimenetele alapján a 28. § (1) bekezdés szerinti pályaműködtetési szerződés a 28. § (6) bekezdés b) pontja szerinti támogatási jogcímek között az államháztartásért felelős miniszter előzetes egyetértése esetén csoportosítható át.
 
 29. § (1) A pályahálózat-működtető üzleti tervének összhangban kell lennie a pályaműködtetési szerződéssel.
 
@@ -1580,9 +1578,9 @@ irányul.
 
 43. § (1) A vasúti pályával szomszédos ingatlan tulajdonosa (használója) tűrni köteles, hogy a pályahálózat-működtető vagy a fejlesztési közreműködő és a GSM-R fejlesztő az ingatlanon, az alatt vagy felett gyengeáramú vezetéket, elektronikus hírközlési hálózati elemeket – beleértve a GSM-R hálózati elemeket is –, ehhez tartószerkezetet, jelzőkövet, egyéb jelzést vagy ideiglenes eszközt helyezzen el, ezeket javítsa, karbantartásukat elvégezze. A legfeljebb 1000 V – fogaskerekű vasút esetében legfeljebb 1500 V – vontatási üzemfeszültséggel villamosított vasúti pálya pályahálózat-működtetőjét megilleti ezen jogosultság az erősáramú vezetékek és az ehhez tartozó tartószerkezet elhelyezése, javítása és karbantartásának elvégzése során is. Az elhelyezés, a javítás és a karbantartás során a környezet- és természetvédelmi érdekeket figyelembe kell venni.
 
-(2) A pályahálózat-működtető, a fejlesztési közreműködő és a GSM-R fejlesztő jogosult a vasúti pályán és a vasúti pálya védősávján belül, a vasúti pályát magán hordozó ingatlanon vagy a szomszédos ingatlanon – az ingatlan tulajdonosának (használójának) kártalanítása mellett – a szabad kilátást akadályozó, továbbá a vasúti vezetékek nyomvonalában lévő növényzet eltávolítására, ha azt a közlekedés biztonsága, üzemzavar megelőzése vagy vezeték létesítése, javítása, karbantartása indokolja. A növényzet eltávolítása nem okozhat aránytalan sérelmet az érintett tulajdonosok érdekei vagy a környezet- és természetvédelmi érdekek szempontjából. A vasúti közlekedés célját szolgáló erősáramú vezetékek és tartószerkezetek idegen ingatlanon történő elhelyezésére és üzemben tartására, valamint a növényzet eltávolítására a villamos energiáról szóló törvényben foglaltakat kell alkalmazni, azzal, hogy a pályahálózat-működtetőt ugyanazok a jogok megilletik, mint a hálózati engedélyest a vezetékjog alapján.
+(2) A pályahálózat-működtető vagy a fejlesztési közreműködő jogosult a vasúti pályán és a vasúti pálya védősávján belül, a vasúti pályát magán hordozó ingatlanon vagy a szomszédos ingatlanon – az ingatlan tulajdonosának (használójának) kártalanítása mellett – a szabad kilátást akadályozó, továbbá a vasúti vezetékek nyomvonalában lévő növényzet eltávolítására, ha azt a közlekedés biztonsága, üzemzavar megelőzése vagy vezeték létesítése, javítása, karbantartása indokolja. A növényzet eltávolítása nem okozhat aránytalan sérelmet az érintett tulajdonosok érdekei vagy a környezet- és természetvédelmi érdekek szempontjából. A vasúti közlekedés célját szolgáló erősáramú vezetékek és tartószerkezetek idegen ingatlanon történő elhelyezésére és üzemben tartására, valamint a növényzet eltávolítására a villamos energiáról szóló törvényben foglaltakat kell alkalmazni, azzal, hogy a pályahálózat-működtetőt ugyanazok a jogok megilletik, mint a hálózati engedélyest a vezetékjog alapján. A pályahálózat-működtetőt és a fejlesztési közreműködőt nem terheli pótlási kötelezettség a jelen bekezdés szerinti tevékenység végzése körében a vasúti pálya védősávján belül bármely fás szárú növény, a vasúti védősávon kívül pedig a települési zöldinfrastruktúráról, a zöldfelületi tanúsítványról és a zöld védjegyről szóló kormányrendelet szerinti inváziós fajú fás szárú növény kivágása esetén.
 
-(2a) A pályahálózat-működtető, a fejlesztési közreműködő és a GSM-R fejlesztő vagy megbízottja a szabad kilátást akadályozó, továbbá a vasúti vezetékek nyomvonalában lévő növényzet eltávolítása feladatok ellátásához a (2) bekezdésben meghatározott ingatlanra a tulajdonos előzetes tájékoztatása mellett – a lakás céljára szolgáló helyiségek kivételével – beléphet.
+(2a) A pályahálózat-működtető, fejlesztő és a GSM-R fejlesztő vagy megbízottjuk a szabad kilátást akadályozó, továbbá a vasúti vezetékek nyomvonalában lévő növényzet eltávolítása feladatok ellátásához a (2) bekezdésben meghatározott ingatlanra a tulajdonos előzetes tájékoztatása mellett – a lakás céljára szolgáló helyiségek kivételével – beléphet.
 
 (2b) Az ingatlan tulajdonosa vagy használója a (2a) bekezdésben felsorolt munkák végzését tűrni köteles, a munkák végzését nem akadályozhatja.
 
@@ -1594,7 +1592,7 @@ irányul.
 
 (4) A trolibusz felsővezetéket üzemeltető – az ingatlan tulajdonosának és használójának kártalanítása mellett – jogosult a felsővezetéken és a felsővezeték közvetlen közelében a szabad kilátást akadályozó, továbbá felsővezeték nyomvonalában lévő növényzet eltávolítására, ha azt a közlekedés biztonsága, üzemzavar megelőzése vagy felsővezeték létesítése, javítása, karbantartása indokolja. A növényzet eltávolítása nem okozhat aránytalan sérelmet az érintett lakosság érdeke, illetve a környezet- és természetvédelmi érdekek szempontjából.
 
-43/A. § (1) A pályahálózat-működtető, illetve a fejlesztési közreműködő vasúti üzemi létesítmény idegen ingatlanon történő létesítésére használati jog birtokában jogosult.
+43/A. § (1) A pályahálózat-működtető, illetve a fejlesztési közreműködő vasúti üzemi létesítmény idegen ingatlanon történő létesítésére használati jog birtokában jogosult (vasúti használati jog).
 
 (2) A használati jog az idegen ingatlan tulajdonosával kötött megállapodás alapján, annak hiányában a közlekedési hatóság határozatával keletkezik. A használati jog alapítására egyebekben a Ptk. közérdekű használati jogra vonatkozó rendelkezései az irányadók.
 
@@ -1602,7 +1600,7 @@ irányul.
 
 (4) A használati joggal érintett területként a vasúti üzemi létesítmény által ténylegesen elfoglalt területének jogszabály szerinti védősávval, biztonsági övezettel megnövelt területét kell kijelölni.
 
-(5) A pályahálózat-működtető, illetve a fejlesztési közreműködő a használati jog alapján a vasúti üzemi létesítményeket üzemeltetheti, karbantarthatja, kijavíthatja és átalakíthatja, felújíthatja, továbbá a biztonsági övezetet sértő növényzetet eltávolíthatja, a felsorolt tevékenységek elvégzése céljából a használati joggal érintett ingatlanra beléphet.
+(5) A pályahálózat-működtető, illetve a fejlesztési közreműködő a használati jog alapján a vasúti üzemi létesítményeket megépítheti, elhelyezheti, üzemeltetheti, karbantarthatja, kijavíthatja és átalakíthatja, felújíthatja, továbbá a biztonsági övezetet sértő növényzetet eltávolíthatja, a felsorolt tevékenységek elvégzése céljából a használati joggal érintett ingatlanra beléphet.
 
 (6) A használati jog gyakorlása során a pályahálózat-működtető, illetve a fejlesztési közreműködő a létesítmények elhelyezésével, vagy azok megközelítésével, azokon való munkavégzéssel, az ingatlan használatának akadályozásával vagy korlátozásával okozott kárt – az állami tulajdonban álló ingatlan kivételével – az ingatlan tulajdonosának vagy használójának köteles megtéríteni. Az állami tulajdonban álló ingatlanra már meglévő létesítmény üzemeltetéséhez kapcsolódó használati jog alapítása a pályahálózat működtető részére ingyenesen történik. Az okozott kár megtérítésére a 85/J. § (2)–(5) bekezdését kell alkalmazni, azzal, hogy a felszín alatti vasútlétesítési joggal terhelt ingatlanon a használati joggal terhelt ingatlant, a felszín alatti vasúti pálya létesítőjén pedig a használati jog jogosultját kell érteni.
 
@@ -1622,14 +1620,14 @@ irányul.
 
 44. § (1) A vasúti pályahálózat működtetésének elemei közül
 
-- a) a létesítést, felújítást és fejlesztést a pályahálózat-működtető vagy a fejlesztési közreműködő,
+- a) a létesítést, felújítást és fejlesztést a pályahálózat-működtető vagy a fejlesztési közreműködő (a továbbiakban együtt: fejlesztő),
 - b) a GSM-R rendszerhálózat létesítését az a) pontban meghatározottakon kívül a GSM-R fejlesztő is végezheti (az a) és b) pont a továbbiakban együtt: építtető).
 
-(2) Ha a létesítést, felújítást és fejlesztést a fejlesztési közreműködő végzi, a létesítésben, felújításban és fejlesztésben az érintett pályahálózat-működtető közreműködik. A pályahálózat-működtető és a fejlesztési közreműködő, valamint a GSM-R fejlesztő a feladatok megosztásáról együttműködési szerződést köt.
+(2) Ha a létesítést, fejlesztést és felújítást a fejlesztési közreműködő végzi, a létesítésben, felújításban és fejlesztésben az érintett pályahálózat-működtető közreműködik. A pályahálózat-működtető és a fejlesztési közreműködő, valamint a GSM-R fejlesztő a feladatok megosztásáról együttműködési szerződést köt.
 
 (3) A fejlesztési közreműködő mint építtető az országos jelentőségű és egyéb vasútvonalakon, az elővárosi és városi pályahálózathoz tartozó vasútvonalakon, az azokhoz kapcsolódó ingatlanokon, valamint a vasútvonalak megállóhelyei megközelítésének fejlesztése és a ráhordás feltételeinek javítása érdekében létrehozott parkolók és kapcsolódó létesítmények, tekintetében központi költségvetési és uniós támogatásból beruházási (létesítés, felújítás és fejlesztés) feladatokat lát el az állam nevében és állami tulajdonon megvalósuló fejlesztés esetén az állam javára, amely fontos közérdekű és közcélú tevékenységnek minősül.
 
-(3a) A fejlesztési közreműködő a beruházás előkészítéseként teljeskörűen elkészítteti a szükséges terveket, tanulmányokat. A fejlesztési közreműködő ügyfélként részt vesz a hatósági eljárásokban, saját nevére megszerzi vagy megszerezteti az építési engedélyeket, elvégzi vagy elvégezteti a munkaterület előkészítését (beleértve különösen a területszerzést, a régészeti feltárást és a közműkiváltást vagy -fejlesztést), továbbá lefolytatja a közbeszerzési eljárásokat. A fejlesztési közreműködő építési és egyéb szerződéseket köt a megvalósításra, gondoskodik az építés ideje alatt a műszaki ellenőri tevékenység ellátásáról, valamint lebonyolítja az átadás-átvételt. A fejlesztési közreműködőre mint építtetőre egyebekben a magyar építészetről szóló törvény rendelkezései az irányadók.
+(3a) A fejlesztő a beruházás előkészítéseként teljeskörűen elkészítteti a szükséges terveket, tanulmányokat. A fejlesztő ügyfélként részt vesz a hatósági eljárásokban, saját nevére megszerzi vagy megszerezteti az építési engedélyeket, elvégzi vagy elvégezteti a munkaterület előkészítését (beleértve különösen a területszerzést, a régészeti feltárást és a közműkiváltást vagy -fejlesztést), továbbá lefolytatja a közbeszerzési eljárásokat. A fejlesztő építési és egyéb szerződéseket köt a megvalósításra, gondoskodik az építés ideje alatt a műszaki ellenőri tevékenység ellátásáról, valamint lebonyolítja az átadás-átvételt. A fejlesztőre mint építtetőre egyebekben a magyar építészetről szóló törvény rendelkezései az irányadók.
 
 (4) A vasúti társaság a tulajdonosi jogkörében, vagyonkezelésében vagy vagyonműködtetésében álló területen megvalósuló vasútfejlesztés esetén a beruházás végleges döntés alapján történő használatbavételéig a beruházás megvalósításához szükséges beavatkozásokat tűrni köteles.
 
@@ -1643,7 +1641,7 @@ irányul.
 
 (9) A MÁV Zrt.-nek az ingatlannyilvántartás szerinti vagyonkezelésében lévő, vagyonmérlegében meghatározott, jogutódlás jogcímén a MÁV Zrt.-ből leválás útján létrejött MÁV Pályaműködtetési Zrt. vagyonkezelésébe került ingatlanok tekintetében a vagyonkezelői jog ingatlan-nyilvántartási bejegyzésére a MÁV Pályaműködtetési Zrt. egyoldalú nyilatkozatát tartalmazó kérelme alapján kerülhet sor.
 
-44/A. § (1) A magyar állam tulajdonába és ingyenesen a fejlesztési közreműködő vagyonkezelésébe és a tulajdonosi joggyakorlóval fennálló, hatályos vagyonkezelési szerződése hatálya alá kerül a 44. § (3) bekezdés szerinti közérdekű és közcélú tevékenység folytatása érdekében megvásárolt, kisajátított vagy egyéb jogcímen a fejlesztési közreműködő által megszerzett földrészlet, ezeken a földterületeken létrehozott vagy megszerzett vasúti pályahálózat működéséhez szükséges eszközök, a vasútvonalak megállóhelyei megközelítésének fejlesztése és a ráhordás feltételeinek javítása érdekében létrehozott parkolók és kapcsolódó létesítmények. A fejlesztési közreműködő vagyonkezelésébe kerül továbbá a megvalósítást megelőzően állami tulajdonban álló ingatlan beruházással érintett területrésze az ingatlanon fennálló vagyonkezelési vagy haszonbérleti szerződés módosítását vagy megszüntetését, illetve ezen jogok ingatlan-nyilvántartásból vagy földhasználati nyilvántartásból történő törlését követően. A vagyonkezelői jog ingatlan-nyilvántartásba történő bejegyzéséről a fejlesztési közreműködő gondoskodik. A fejlesztési közreműködő a vagyonkezelői jog bejegyzésére vonatkozó ingatlanügyi hatósági határozatot annak kézhezvételét követően haladéktalanul megküldi a tulajdonosi joggyakorló részére.
+44/A. § (1) A magyar állam tulajdonába és ingyenesen a fejlesztő vagyonkezelésébe és a tulajdonosi joggyakorlóval fennálló, hatályos vagyonkezelési szerződése hatálya alá kerül a 44. § (3) bekezdés szerinti közérdekű és közcélú tevékenység folytatása érdekében megvásárolt, kisajátított vagy egyéb jogcímen a fejlesztő által megszerzett földrészlet, ezeken a földterületeken létrehozott vagy megszerzett vasúti pályahálózat működéséhez szükséges eszközök, a vasútvonalak megállóhelyei megközelítésének fejlesztése és a ráhordás feltételeinek javítása érdekében létrehozott parkolók és kapcsolódó létesítmények. A fejlesztő vagyonkezelésébe kerül továbbá a megvalósítást megelőzően állami tulajdonban álló ingatlan beruházással érintett területrésze az ingatlanon fennálló vagyonkezelési vagy haszonbérleti szerződés módosítását vagy megszüntetését, illetve ezen jogok ingatlan-nyilvántartásból vagy földhasználati nyilvántartásból történő törlését követően. A vagyonkezelői jog ingatlan-nyilvántartásba történő bejegyzéséről a fejlesztő gondoskodik. A fejlesztő a vagyonkezelői jog bejegyzésére vonatkozó ingatlanügyi hatósági határozatot annak kézhezvételét követően haladéktalanul megküldi a tulajdonosi joggyakorló részére. A fejlesztő a vagyonkezelést közfeladatként végzi.
 
 (1a) Az (1) bekezdésben foglaltaktól eltérően a fejlesztési közreműködőként jogszabályban kijelölt költségvetési szerv (e § alkalmazásában a továbbiakban: költségvetési szerv) tulajdonosi joggyakorlásába kerül a 44. § (3) bekezdés szerinti közérdekű és közcélú tevékenység folytatása érdekében szükséges,
 
@@ -1658,7 +1656,7 @@ irányul.
 
 (1e) A költségvetési szerv a tulajdonosi joggyakorlásának (1d) bekezdés szerinti megszűnését követő hat hónapon belül elszámolási kimutatást készít annak céljából, hogy az érintett eszközöket, ingatlanokat a megszűnés napján nyilvántartott könyv szerinti értéken a könyveiből kivezesse és a tulajdonosi joggyakorló vagy a tulajdonosi joggyakorló döntése alapján az új vagyonkezelő könyveiben azokat nyilvántartásba vegye.
 
-(1f) Az állami tulajdonban álló ingatlanok tekintetében, a beruházás előkészítése során a fejlesztési közreműködő által a beruházás megvalósítása céljából kezdeményezett hatósági eljárásokban, valamint a kisajátítási terv elkészítéséről, felülvizsgálatáról, záradékolásáról, valamint a kisajátítással kapcsolatos értékkülönbözet megfizetésének egyes kérdéseiről szóló kormányrendeletben meghatározott telekalakítási eljárásokban a tulajdonosi joggyakorló hozzájárulását megadottnak kell tekinteni.
+(1f) Az állami tulajdonban álló ingatlanok tekintetében, a beruházás előkészítése során a fejlesztő által a beruházás megvalósítása céljából kezdeményezett hatósági eljárásokban, valamint a kisajátítási terv elkészítéséről, felülvizsgálatáról, záradékolásáról, valamint a kisajátítással kapcsolatos értékkülönbözet megfizetésének egyes kérdéseiről szóló kormányrendeletben meghatározott telekalakítási eljárásokban a tulajdonosi joggyakorló hozzájárulását megadottnak kell tekinteni.
 
 (2) A fejlesztési közreműködő által végzett közérdekű és közcélú tevékenység alapján megszerzett, az állam tulajdonában álló egyes földterületek, valamint a fejlesztési közreműködő által ezen földterületeken létrehozott vagy megszerzett vasúti pályahálózat működéséhez szükséges eszközök az átadás-átvétel fordulónapján, e törvény erejénél fogva, a fejlesztési közreműködő által nyilvántartott könyv szerinti értéken, ellenérték nélkül, közvetlenül a vasúti pályahálózat vagyonkezelője vagyonkezelésébe kerülnek, a fejlesztési közreműködő vagyonkezelési jogának egyidejű megszűnése mellett. Az átadás-átvétel fordulónapjától számított hat hónapon belül a fejlesztési közreműködő elszámolási kimutatást készít annak céljából, hogy az érintett eszközöket az átadás-átvétel fordulónapján nyilvántartott könyv szerinti értéken a könyveiből kivezesse és jelen bekezdés szerinti új vagyonkezelő könyveiben azokat nyilvántartásba vegye.
 
@@ -1674,11 +1672,11 @@ vasúti pályahálózathoz kapcsolódó – állami tulajdont keletkeztető – 
 
 (5) Azon, vasúti pályahálózat részét képező és akár az ingatlan-nyilvántartás, akár a vasúti pályahálózat vagyonkezelőjének nyilvántartása szerint a vasúti pályahálózat vagyonkezelője vagyonkezelésében, kezelésében, használatában vagy saját tulajdonában lévő eszközök vonatkozásában, amelyek tulajdonjogi vagy vagyonkezelési helyzete nem rendezett – azaz az érintett eszköz az ingatlan-nyilvántartás vagy a vasúti pályahálózat vagyonkezelőjének nyilvántartása szerint nincs állami tulajdonban és a vasúti pályahálózat vagyonkezelőjének vagyonkezelésében – a fejlesztés előkészítő szakaszában, de legkésőbb az átadás-átvételig a vagyonrendezést az állami vagyonról szóló törvény szerint el kell végezni.
 
-(6) A nem állami tulajdonban lévő ingatlanon, állami beruházás keretében, a tulajdonos érdekében végzett, nem vasúti pályahálózathoz kapcsolódó értéknövelő beruházások, felújítások átadás-átvételéről a tulajdonos köteles megállapodni a fejlesztési közreműködővel, a fejlesztési közreműködő értesítésének kézhezvételét követő 30 napon belül. A települési önkormányzatok és az állami tulajdonú víziközmű szolgáltató társaságok ingatlanain végzett beruházás esetén a tulajdonos részére történő átadás ellenérték nélkül, történik.
+(6) A nem állami tulajdonban lévő ingatlanon, állami beruházás keretében, a tulajdonos érdekében végzett, nem vasúti pályahálózathoz kapcsolódó értéknövelő beruházások, felújítások átadás-átvételéről a tulajdonos köteles megállapodni a fejlesztővel, a fejlesztő értesítésének kézhezvételét követő 30 napon belül. A települési önkormányzatok és az állami tulajdonú víziközmű szolgáltató társaságok ingatlanain végzett beruházás esetén a tulajdonos részére történő átadás ellenérték nélkül, történik.
 
-(6a) Az állami beruházás érdekében a városi, elővárosi vagy helyi vasúti pályahálózattal kapcsolatban végzett beruházás keretében létrehozott és a vasúti pályahálózat működéséhez szükséges eszközök az átadás-átvétel fordulónapján, e törvény erejénél fogva, ellenérték nélkül a fejlesztési közreműködő által nyilvántartott könyv szerinti értéken, közvetlenül a városi, elővárosi vagy helyi vasút pályahálózat tulajdonosának tulajdonába kerülnek, amelyről az építtető és a tulajdonos megállapodást köt.
+(6a) A városi, elővárosi vagy helyi vasúti pályahálózatot érintő állami beruházás keretében a fejlesztési közreműködő által az (1) bekezdés szerint megszerzett ingatlanok, továbbá a fejlesztési közreműködő által létrehozott és a vasúti pályahálózat működéséhez szükséges eszközök az átadás-átvétel fordulónapján, e törvény erejénél fogva, ellenérték nélkül a fejlesztési közreműködő által nyilvántartott könyv szerinti értéken, közvetlenül a városi, elővárosi vagy helyi vasút pályahálózat tulajdonosának tulajdonába kerülnek azzal, hogy a jelen rendelkezésben nem szereplő járulékos kérdések tekintetében az építtető és a pályahálózat tulajdonosa megállapodást köt.
 
-(7) Az állami tulajdonú, de a vasúti pályahálózat vagyonkezelőjétől eltérő vagyonkezelő vagyonkezelésében álló ingatlanon, állami beruházás keretében, a vagyonkezelő érdekében végzett, nem vasúti pályahálózathoz kapcsolódó értéknövelő beruházások, felújítások közvetlen átadás-átvételéről a vagyonkezelő köteles megállapodni a fejlesztési közreműködővel, a fejlesztési közreműködő értesítésének kézhezvételét követő 30 napon belül.
+(7) Az állami tulajdonú, de a vasúti pályahálózat vagyonkezelőjétől eltérő vagyonkezelő vagyonkezelésében álló ingatlanon, állami beruházás keretében, a vagyonkezelő érdekében végzett, nem vasúti pályahálózathoz kapcsolódó értéknövelő beruházások, felújítások közvetlen átadás-átvételéről a vagyonkezelő köteles megállapodni a fejlesztővel, a fejlesztő értesítésének kézhezvételét követő 30 napon belül.
 
 (8) A vasúti társaság tulajdonában vagy vagyonkezelésében álló területen megvalósuló vasútfejlesztés esetén a vasúti társaság a beruházás végleges döntés alapján történő használatba vételéig a beruházás megvalósításához szükséges beavatkozásokat tűrni köteles.
 
@@ -1686,29 +1684,31 @@ vasúti pályahálózathoz kapcsolódó – állami tulajdont keletkeztető – 
 
 (10) A többségi állami tulajdonú vagy többségi önkormányzati tulajdonban álló gazdálkodó szervezet tulajdonában lévő ingatlanon, az állami beruházás keretében megvalósuló értéknövelő beruházások az érintett gazdálkodó szervezet tulajdonaként jönnek létre az országos törzshálózati vasúti pályák és azok tartozékai kivételével.
 
-(11) Ha a többségi tulajdonú állami vagy önkormányzati tulajdonú gazdasági társaság érdekében végzett beruházásban érintett eszközöket hordozó ingatlanok tulajdonjoga az ingatlan-nyilvántartás szerint nem rendezett, úgy azok rendezését a fejlesztés előkészítő szakaszában, de legkésőbb az átadás-átvételig a gazdasági társaságnak a fejlesztési közreműködővel együttműködve el kell végeznie.
+(11) Ha a többségi tulajdonú állami vagy önkormányzati tulajdonú gazdasági társaság érdekében végzett beruházásban érintett eszközöket hordozó ingatlanok tulajdonjoga az ingatlan-nyilvántartás szerint nem rendezett, úgy azok rendezését a fejlesztés előkészítő szakaszában, de legkésőbb az átadás-átvételig a gazdasági társaságnak a fejlesztővel együttműködve el kell végeznie.
 
 (12) A helyi önkormányzati tulajdonban álló ingatlanokon a vasútvonalak megállóhelyei megközelítésének fejlesztése, a ráhordás feltételeinek javítása érdekében létrehozott parkolók és kapcsolódó létesítmények, továbbá a helyi vasúti pályahálózat működéséhez szükséges létesítmények az ingatlantulajdonos helyi önkormányzat tulajdonában jönnek létre.
 
-(13) A (10) és (12) bekezdés szerinti vagyonelemeknek az önkormányzat vagy a (10) bekezdés szerinti gazdálkodó szervezet részére történő ingyenes, könyv szerinti értéken történő számviteli átadásáról a fejlesztési közreműködő gondoskodik. A fejlesztési közreműködő az átadás-átvételt követő hat hónapon belül elszámolási kimutatást készít annak céljából, hogy a (10) és a (12) bekezdés szerinti eszközöket az átadás-átvétel fordulónapján nyilvántartott könyv szerinti értéken a könyveiből kivezesse és az érintett önkormányzat vagy a (10) bekezdés szerinti gazdálkodó szervezet a könyveiben azokat nyilvántartásba vegye.
+(13) A (10) és (12) bekezdés szerinti vagyonelemeknek az önkormányzat vagy a (10) bekezdés szerinti gazdálkodó szervezet részére történő ingyenes, könyv szerinti értéken történő számviteli átadásáról a fejlesztő gondoskodik. A fejlesztő az átadás-átvételt követő hat hónapon belül elszámolási kimutatást készít annak céljából, hogy a (10) és a (12) bekezdés szerinti eszközöket az átadás-átvétel fordulónapján nyilvántartott könyv szerinti értéken a könyveiből kivezesse és az érintett önkormányzat vagy a (10) bekezdés szerinti gazdálkodó szervezet a könyveiben azokat nyilvántartásba vegye.
 
 (14) A vasútvonalak megállóhelyei megközelítésének fejlesztése és a ráhordás feltételeinek javítása érdekében létrehozott parkolók és kapcsolódó létesítmények üzemeltetéséről annak tulajdonosa vagy vagyonkezelője gondoskodik.
 
-(15) A fejlesztési közreműködő által végzett közérdekű és közcélú tevékenység során megszerzett, és az (1) bekezdés alapján vagyonkezelésében álló, vasúti pályahálózatnak nem minősülő ingatlanon a fejlesztési közreműködő vagyonkezelői joga megszűnik e törvény erejénél fogva az átadás-átvétel fordulónapján. Az építtető vagyonkezelői jogának megszűnését követően az ingatlant a tulajdonosi joggyakorló könyveiben, nyilvántartásában kell feltüntetni.
+(15) A fejlesztő által végzett közérdekű és közcélú tevékenység során megszerzett, és az (1) bekezdés alapján vagyonkezelésében álló, vasúti pályahálózatnak nem minősülő ingatlanon a fejlesztő vagyonkezelői joga megszűnik e törvény erejénél fogva az átadás-átvétel fordulónapján. A fejlesztő vagyonkezelői jogának megszűnését követően az ingatlant a tulajdonosi joggyakorló könyveiben, nyilvántartásában kell feltüntetni.
 
 (16) Országos, térségi, elővárosi és városi pályahálózatba tartozó vasútvonalak és a honvédelmi célra használt saját célú vasúti pályahálózatok és vasúti üzemi létesítmények létesítése, felújítása és fejlesztése során a helyi önkormányzati tulajdonban álló ingatlanokon az építtető vagy megbízottja az ingatlanra a tulajdonos előzetes tájékoztatása mellett beléphet, a beruházáshoz szükséges munkákat elvégezheti. Az ingatlan tulajdonosa vagy használója ezen munkák végzését tűrni köteles, azok végzését nem akadályozhatja, valamint ezekért ellenértéket nem számolhat fel.
 
+(17) A Budapest és az agglomeráció fejlesztésével összefüggő állami feladatokról, valamint egyes fejlesztések megvalósításáról, továbbá egyes törvényeknek a Magyarország filmszakmai támogatási programjáról szóló SA.50768 számú Európai Bizottsági határozattal összefüggő módosításáról szóló 2018. évi XLIX. törvény 4/C. § (1) bekezdése szerint kijelölt gazdasági társaság – a kisajátításról szóló 2007. évi CXXIII. törvény 1. § (2) bekezdésében foglaltaktól eltérően – a beruházás megvalósításához szükséges ingatlan kisajátítása iránti eljárásban Budapest Főváros Önkormányzata javára, saját nevében kisajátítást kérőként is eljárhat.
+
 45. § (1) Az országos jelentőségű vasútvonalak, elővárosi pályahálózatba tartozó, illetve kiemelt budapesti fejlesztésként megvalósuló városi pályahálózatba tartozó vasútvonalak építési beruházásánál a nyomvonalat keresztező, kiváltásra kerülő és a vasúti pályahálózatot ellátó közmű a hatósági eljárásban közcélúnak minősül.
 
-(2) Az építtető a létesítéssel, felújítással és fejlesztéssel érintett vasúti pályaszakasz meghatározását követően haladéktalanul köteles írásban értesíteni a létesítéssel, felújítással, fejlesztéssel érintett közmű üzemeltetőjét és tulajdonosát (a továbbiakban együtt: üzemeltető) arról, hogy a fejlesztési tevékenység során mely közműszakasz átalakítása, áthelyezése (a továbbiakban együtt: kiváltása) vagy fejlesztése szükséges.
+(2) A fejlesztő a létesítéssel, felújítással és fejlesztéssel érintett vasúti pályaszakasz meghatározását követően haladéktalanul köteles írásban értesíteni a létesítéssel, felújítással, fejlesztéssel érintett közmű üzemeltetőjét és tulajdonosát (a továbbiakban együtt: üzemeltető) arról, hogy a fejlesztési tevékenység során mely közműszakasz átalakítása, áthelyezése (a továbbiakban együtt: kiváltása) vagy fejlesztése szükséges.
 
-(3) A tulajdonos és az állami tulajdonú víziközmű vagyonkezelője (e § alkalmazásában a továbbiakban együtt: tulajdonos) – a (2) bekezdés szerinti értesítés kézhezvétele után az abban feltüntetett határidőn belül köteles a közműszakasz kiváltását vagy fejlesztését elvégezni vagy elvégeztetni. A fejlesztési közreműködő, a műszakilag feltétlenül szükséges mértékű, a tulajdonossal egyeztetett határidőt – ami 30 napnál nem rövidebb, közműszakasz fejlesztés esetén, ha azt jogszabályi és más kötelezettségek lehetővé teszik, maximum 12 hónap – határoz meg a közműszakasz kiváltására vagy fejlesztésére. A tulajdonos a véleményét a fejlesztési közreműködő értesítésének kézhezvételétől számított 8 munkanapon belül köteles közölni a fejlesztési közreműködővel. Az építtető és az üzemeltető a tulajdonos véleményének kézhezvételétől számított 30 napon belül a közműkiváltás vagy fejlesztés elvégzésére vonatkozóan egymással megállapodást kötnek, amely megállapodás kiterjed a közműkiváltás vagy fejlesztés műszakilag feltétlenül szükséges mértékének meghatározására is.
+(3) A tulajdonos és az állami tulajdonú víziközmű vagyonkezelője (e § alkalmazásában a továbbiakban együtt: tulajdonos) – a (2) bekezdés szerinti értesítés kézhezvétele után az abban feltüntetett határidőn belül köteles a közműszakasz kiváltását vagy fejlesztését elvégezni vagy elvégeztetni. A fejlesztő, a műszakilag feltétlenül szükséges mértékű, a tulajdonossal egyeztetett határidőt – ami 30 napnál nem rövidebb, közműszakasz fejlesztés esetén, ha azt jogszabályi és más kötelezettségek lehetővé teszik, maximum 12 hónap – határoz meg a közműszakasz kiváltására vagy fejlesztésére. A tulajdonos a véleményét a fejlesztő értesítésének kézhezvételétől számított 8 munkanapon belül köteles közölni a fejlesztővel. A fejlesztő és az üzemeltető a tulajdonos véleményének kézhezvételétől számított 30 napon belül a közműkiváltás vagy fejlesztés elvégzésére vonatkozóan egymással megállapodást kötnek, amely megállapodás kiterjed a közműkiváltás vagy fejlesztés műszakilag feltétlenül szükséges mértékének meghatározására is.
 
-(4) A fejlesztési közreműködő köteles a közműkiváltás vagy -fejlesztés indokolt költségeit a tulajdonosnak, vagy annak jogutódjának – állami tulajdonú víziközmű kiváltása vagy -fejlesztése esetén a víziközmű vagyonkezelőjének – megfizetni, vagy a fejlesztési közreműködő által létrehozott közművet annak rendeltetésszerű használatbavételét – így különösen a közmű műszaki átadás-átvételi eljárásának eredményes lezárását vagy üzembe helyezését – követően, e törvény erejénél fogva, ingyenesen, könyv szerinti értéken, a közműkiváltás vagy -fejlesztés megvalósítása előtti tulajdonos vagy annak jogutódja tulajdonába, üzemeltetőjének üzemeltetésébe – az állami tulajdonba kerülő víziközmű esetén egyúttal a víziközmű vagyonkezelőjének vagyonkezelésébe – kerülnek.
+(4) A fejlesztő köteles a közműkiváltás vagy -fejlesztés indokolt költségeit a tulajdonosnak, vagy annak jogutódjának – állami tulajdonú víziközmű kiváltása vagy -fejlesztése esetén a víziközmű vagyonkezelőjének – megfizetni, vagy a fejlesztő által létrehozott közművet annak rendeltetésszerű használatbavételét – így különösen a közmű műszaki átadás-átvételi eljárásának eredményes lezárását vagy üzembe helyezését – követően, e törvény erejénél fogva, ingyenesen, könyv szerinti értéken, a közműkiváltás vagy -fejlesztés megvalósítása előtti tulajdonos vagy annak jogutódja tulajdonába, üzemeltetőjének üzemeltetésébe – az állami tulajdonba kerülő víziközmű esetén egyúttal a víziközmű vagyonkezelőjének vagyonkezelésébe – kerülnek.
 
-(5) A közmű ingyenesen, könyv szerinti értéken akkor adható át a tulajdonosnak – állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelőjének – ha a közműkiváltásra vagy -fejlesztésre műszakilag feltétlenül szükséges mértékben került sor és a közműkiváltás vagy -fejlesztés költségei nem haladták meg a közmű szokásos piaci költségét. Amennyiben a közműkiváltásra vagy -fejlesztésre a műszakilag feltétlenül szükséges mértéket meghaladóan került sor, úgy a műszakilag feltétlenül szükséges mértéket meghaladó közműkiváltással vagy -fejlesztéssel arányos költséget a tulajdonos – állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelője – köteles megtéríteni. A közműkiváltás vagy -fejlesztés elvégzését követő 90 napon belül a fejlesztési közreműködő és a tulajdonos – az állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelője kötelesek egymással tételesen elszámolni, valamint megállapodást kötni.
+(5) A közmű ingyenesen, könyv szerinti értéken akkor adható át a tulajdonosnak – állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelőjének – ha a közműkiváltásra vagy -fejlesztésre műszakilag feltétlenül szükséges mértékben került sor és a közműkiváltás vagy -fejlesztés költségei nem haladták meg a közmű szokásos piaci költségét. Amennyiben a közműkiváltásra vagy -fejlesztésre a műszakilag feltétlenül szükséges mértéket meghaladóan került sor, úgy a műszakilag feltétlenül szükséges mértéket meghaladó közműkiváltással vagy -fejlesztéssel arányos költséget a tulajdonos – állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelője – köteles megtéríteni. A közműkiváltás vagy -fejlesztés elvégzését követő 90 napon belül a fejlesztő és a tulajdonos – az állami tulajdonú víziközmű kiváltása vagy fejlesztése esetén a víziközmű vagyonkezelője kötelesek egymással tételesen elszámolni, valamint megállapodást kötni.
 
-(6) A közműkiváltás vagy -fejlesztés elvégzésének vagy elvégeztetésének megtagadása esetén a fejlesztési közreműködő jogosult a közműkiváltást vagy -fejlesztést (beleértve a tervezési munkákat is) a vonatkozó jogszabályok szerinti eljárásban általa kiválasztott, megfelelő szakmai képesítéssel rendelkező vállalkozóval elvégeztetni, amelyet a tulajdonos tűrni köteles.
+(6) A közműkiváltás vagy -fejlesztés elvégzésének vagy elvégeztetésének megtagadása esetén a fejlesztő jogosult a közműkiváltást vagy -fejlesztést (beleértve a tervezési munkákat is) a vonatkozó jogszabályok szerinti eljárásban általa kiválasztott, megfelelő szakmai képesítéssel rendelkező vállalkozóval elvégeztetni, amelyet a tulajdonos tűrni köteles.
 
 (7) A törzshálózati vasutat ellátó, annak üzemeléséhez szükséges és a közcélú hálózat részét nem képező közművek üzemeltetéséről – a csatlakozási ponttól – a pályavasút üzemeltetője köteles gondoskodni.
 
@@ -1774,7 +1774,7 @@ vasúti pályahálózathoz kapcsolódó – állami tulajdont keletkeztető – 
 
 ### A vasúti pályahálózat-kapacitáshoz fűződő jogok elosztása
 
-52. § (1) A nyílt hozzáférésű vasúti pályahálózat kapacitását – közvetlenül alkalmazandó uniós jogi aktus eltérő rendelkezése hiányában – a pályahálózat-működtető osztja el.
+52. § (1) A nyílt hozzáférésű vasúti pályahálózat kapacitásának elosztását, a hálózat-hozzáférési díjakkal kapcsolatos döntéshozatalt, ideértve a díjak a díjszabási és kapacitáselosztási rendszerrel összhangban való meghatározását – összhangban a 2012/34/EU európai parlamenti és tanácsi irányelv 7a. cikk (3) bekezdésével – a VPSZ végzi.
 
 (2) A hozzáférésre jogosult a részére biztosított vasúti pályahálózat-kapacitást harmadik személyre nem ruházhatja át és azzal nem kereskedhet. Nem minősül átruházásnak, ha a hozzáférésre jogosult a kapacitást kapacitásfoglalásra jogosult kijelölése alapján használja.
 
@@ -1782,7 +1782,7 @@ vasúti pályahálózathoz kapcsolódó – állami tulajdont keletkeztető – 
 
 (4) Az adott pályahálózat-kapacitás menetvonal formájában legfeljebb egy üzemi menetrend érvényességi időszakára adható a kapacitásigénylőnek.
 
-(5) A pályahálózat-működtetőnek alkalmasnak kell lennie arra, hogy tájékoztassa a kapacitásigénylőket a már elosztott pályahálózat-kapacitásról.
+(5) A VPSZ-nek alkalmasnak kell lennie arra, hogy tájékoztassa a kapacitásigénylőket a már elosztott pályahálózat-kapacitásról.
 
 (6) A kapacitáselosztás folyamatának lehetővé kell tennie a pályahálózat-működtető számára a rendelkezésre álló pályahálózat-kapacitás értékesítését és lehető leghatékonyabb kihasználását.
 
@@ -1792,6 +1792,8 @@ vasúti pályahálózathoz kapcsolódó – állami tulajdont keletkeztető – 
 
 - a) az átláthatóság és az egyenlő bánásmód követelményének a megtartásával kell eljárni,
 - b) a kapacitáselosztási szabályok kialakítása során figyelembe kell venni a vasúti személyszállításra, vasúti árutovábbításra vagy vegyes használatra szolgáló vasúti pályák vagy pályaszakaszok eltérő rendeltetését.
+- c) törekedni kell az elérhető vasúti pályakapacitás a lehető legnagyobb társadalmi hasznosságot eredményező felhasználására, valamint
+- d) figyelembe kell venni a 3/B. § (8) bekezdése szerint kiadott stratégiai iránymutatást és követelményeket.
 
 (2) A vasúti pályahálózat-kapacitás elosztása során lehetőség szerint minden igényt ki kell elégíteni, törekedve a vasúti közlekedés igénybevételének ösztönzésére. A túlterhelt és szakosított pályahálózatra vonatkozó esetek kivételével a vasúti pályahálózat-kapacitás valamennyi vasúti tevékenység végzése céljából használható.
 
@@ -1830,11 +1832,11 @@ biztosítható.
 
 ### Egyablakos ügyintézés
 
-56. § (1) A kapacitásigénylő – egyablakos ügyintézés keretében – több vasúti pályahálózat-működtető vasúti pályahálózatára kiterjedő kapacitást is igényelhet a nyílt hozzáférésű vasúti pályahálózatot működtető pályahálózat-működtetőnél, a menetvonalon érintett pályahálózat-működtetők által létrehozott közös szervnél vagy a nem független pályahálózat-működtető esetén a VPSZ-nél, amely a kapacitásigénylő nevében az érintett pályahálózat-működtetőnél eljár.
+56. § (1) A kapacitásigénylő – egyablakos ügyintézés keretében – több vasúti pályahálózat-működtető vasúti pályahálózatára kiterjedő kapacitást is igényelhet a VPSZ-nél.
 
 (2) Az (1) bekezdés szerinti rendelkezés nem érinti a 913/2010/EU európai parlamenti és tanácsi rendeletben foglaltakat.
 
-(3) A pályahálózat-működtetők együttműködnek az Unió területén belül működő pályahálózat-működtetőkkel az Unió területén fekvő vasúti rendszerekhez tartozó több hálózatra kiterjedő pályahálózat-kapacitás hatékony kialakításában és elosztásában, beleértve a vasúti pályahálózat-kapacitás biztosítására vonatkozó keretmegállapodások alapján történő együttműködést is. A pályahálózat-működtetők részt vesznek a pályahálózat-kapacitás kialakításában és az elosztási eljárásokban. A pályahálózat-működtetők a több hálózatra kiterjedő menetvonalakat ezen eljárások szerint szervezik.
+(3) A VPSZ együttműködik az Unió területén belül működő pályahálózat-működtetőkkel az Unió területén fekvő vasúti rendszerekhez tartozó több hálózatra kiterjedő pályahálózat-kapacitás hatékony kialakításában és elosztásában, az ennek nyújtásához szükséges hatékony díjképzési rendszerek alkalmazásának lehetővé tételében, beleértve a vasúti pályahálózat-kapacitás biztosítására vonatkozó keretmegállapodások, a felárak lehetővé tétele és a teljesítményösztönző rendszerek hatékony alkalmazása alapján történő együttműködést is. A VPSZ kiemelt feladata a nemzetközi vasúti szolgáltatások optimális versenyképességének és a hálózatok hatékony kihasználásának biztosítása, melynek érdekében részt vesz a pályahálózat-kapacitás kialakításában és az elosztási eljárásokban. A VPSZ a több hálózatra kiterjedő menetvonalakat ezen eljárások szerint szervezi.
 
 ### Hálózat-hozzáférési szerződés
 
@@ -1852,48 +1854,50 @@ biztosítható.
 
 (5) Ha a pályahálózat-működtető a (3) bekezdésben meghatározott ajánlattételi kötelezettségének a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott határidőben nem tesz eleget, vagy a hozzáférésre jogosult a pályahálózat-működtető a 61. § (2) bekezdése szerinti eltérő ajánlatát nem fogadja el, a hozzáférésre jogosult jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
 
+(6) A hozzáférésre jogosult köteles az elvárható gondosságra annak érdekében, hogy a kiutalt pályakapacitást az elfogadott ajánlatban szereplő menetvonalnak megfelelően használja fel.
+
 ### Vasúti pályahálózat-kapacitás biztosítására vonatkozó keretmegállapodás
 
-59. § (1) A vasúti pályahálózat-kapacitás biztosítására a pályahálózat-működtető, nem független pályahálózat-működtető esetén a VPSZ és a kapacitásigénylő a következő éves üzemi menetrend időbeli hatályát meghaladó időszakra vonatkozó keretmegállapodást köthetnek az EUMSZ 101., 102 és 106. cikkének sérelme nélkül. A keretmegállapodást kötött kapacitásigénylő a keretmegállapodásban rögzített feltételek szerint jogosult vasúti pályahálózat-kapacitás igénylésére. A keretmegállapodás nem zárhatja ki harmadik személy jogosultaknak a vasúti pályahálózathoz történő hozzáférését.
+59. § (1) A vasúti pályahálózat-kapacitás biztosítására a VPSZ és a kapacitásigénylő a következő éves üzemi menetrend időbeli hatályát meghaladó időszakra vonatkozó keretmegállapodást köthetnek az EUMSZ 101., 102 és 106. cikkének sérelme nélkül. A keretmegállapodást kötött kapacitásigénylő a keretmegállapodásban rögzített feltételek szerint jogosult vasúti pályahálózat-kapacitás igénylésére. A keretmegállapodás nem zárhatja ki harmadik személy jogosultaknak a vasúti pályahálózathoz történő hozzáférését.
 
 (2) A keretmegállapodás létrejöttéhez a vasúti igazgatási szerv jóváhagyása szükséges. A jóváhagyás nem tagadható meg, ha a keretmegállapodás az e törvényben, valamint a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott feltételeknek megfelel.
 
-(3) A keretmegállapodás tartalmazza a kapacitásigénylő által igényelt és a pályahálózat-működtető, vagy nem független pályahálózat-működtető esetén a VPSZ által felajánlott pályahálózat-kapacitás jellemzőit.
+(3) A keretmegállapodás tartalmazza a kapacitásigénylő által igényelt és a VPSZ által felajánlott pályahálózat-kapacitás jellemzőit.
 
 60. § (1) A keretmegállapodás a (2) bekezdésben meghatározott kivétellel ötéves időtartamra köthető, és az eredeti időtartamával megegyező időtartammal meghosszabbítható, indokolt esetben azonban a keretmegállapodás hatálya rövidebb vagy hosszabb időtartamban is meghatározható. A keretmegállapodás öt évnél hosszabb időtartamra kereskedelmi szerződések, különleges beruházások vagy kockázatok által indokolt esetben köthető.
 
 (2) Az (1) bekezdéstől eltérően, a szakosított pályahálózatot használó, jelentős és hosszú távú befektetéseket igénylő szolgáltatás esetében – a kapacitásigénylő kellő indokolása esetén – a keretmegállapodás 15 évre köthető meg. Az időtartam csak kivételes esetekben, elsősorban nagyléptékű, hosszú távú beruházások esetében haladhatja meg a 15 évet és különösen akkor, ha a beruházásra vonatkozó kötelezettségvállalásokat a többéves amortizációs tervvel együtt szerződésbe foglalták. A kapacitásigénylő ebben az esetben megkövetelheti a számára a keretmegállapodás alatt biztosítandó kapacitásmutatók részletes meghatározását, ideértve a menetvonalak kihasználtságát, mennyiségét és minőségét.
 
-(3) A keretmegállapodást a pályahálózat-működtető, vagy – nem független pályahálózat-működtető esetén – a VPSZ a vasúti igazgatási szerv előzetes hozzájárulásával egyoldalúan módosíthatja – ideértve a rögzített kapacitás mértékének korlátozását is –, ha:
+(3) A keretmegállapodást a VPSZ a vasúti igazgatási szerv előzetes hozzájárulásával egyoldalúan módosíthatja – ideértve a rögzített kapacitás mértékének korlátozását is –, ha:
 
 - a) a vasúti pályahálózat jobb kihasználása indokolja, és
 - b) a keretmegállapodás megkötésére a körülmények utóbb bekövetkezett változásából eredően már nem lenne jogszabályi lehetőség.
 
 (4) A keretmegállapodás megszüntetésének és a (3) bekezdés szerinti módosításának esetére a keretmegállapodásban a kapacitásigénylő részére arányos kártalanítás vagy kártérítés is kiköthető.
 
-(5) Az üzleti titok sérelme nélkül az egyes keretmegállapodásokban lekötött kapacitások adatait a pályahálózat-működtető a Hálózati Üzletszabályzat mellékleteként közzé teszi.
+(5) Az üzleti titok sérelme nélkül az egyes keretmegállapodásokban lekötött kapacitások adatait a VPSZ a Hálózati Üzletszabályzat mellékleteként közzé teszi.
 
 ### Összehangolási eljárás
 
-61. § (1) A vasúti pályahálózat valamely szakaszára vonatkozó vasúti pályahálózat-kapacitás iránt bejelentett igények ütközése esetén a pályahálózat-működtető az érintett igényeket bejelentő kapacitásigénylők között egyeztetést kezdeményez, és összehangolási eljárás keretében egyezség létrehozását kísérli meg. Az egyezség létrehozása érdekében a pályahálózat-működtető az érintett kapacitásigénylők részére az általuk bejelentett igénytől eltérő vasúti pályahálózat-kapacitás igénybevételére tehet javaslatot és az érintett felek jogosultak a vasúti pályahálózat-kapacitás iránti igényüket a bejelentési határidő elteltét követően is módosítani.
+61. § (1) A vasúti pályahálózat valamely szakaszára vonatkozó vasúti pályahálózat-kapacitás iránt bejelentett igények ütközése esetén a VPSZ az érintett igényeket bejelentő kapacitásigénylők között egyeztetést kezdeményez, és összehangolási eljárás keretében egyezség létrehozását kísérli meg. Az egyezség létrehozása érdekében a VPSZ az érintett kapacitásigénylők részére az általuk bejelentett igénytől eltérő vasúti pályahálózat-kapacitás igénybevételére tehet javaslatot és az érintett felek jogosultak a vasúti pályahálózat-kapacitás iránti igényüket a bejelentési határidő elteltét követően is módosítani.
 
-(2) Ha az összehangolási eljárás tíz munkanapon belül nem vezet eredményre, a pályahálózat-működtető – a kapacitáselosztás elvei alapján, szakosított és túlterhelt pályahálózatokra vonatkozó szabályokra is figyelemmel – dönt az összehangolási eljárással érintett igényekről, és ennek eredményeként az összehangolási eljárással érintett kapacitásigénylők részére az általa bejelentett igénytől eltérő ajánlatot tehet.
+(2) Ha az összehangolási eljárás tíz munkanapon belül nem vezet eredményre, a VPSZ – a kapacitáselosztás elvei alapján, szakosított és túlterhelt pályahálózatokra vonatkozó szabályokra is figyelemmel – dönt az összehangolási eljárással érintett igényekről, és ennek eredményeként az összehangolási eljárással érintett kapacitásigénylők részére az általa bejelentett igénytől eltérő ajánlatot tehet.
 
-(3) Ha a pályahálózat-működtető az 58. § (3) bekezdésében meghatározott ajánlattételi kötelezettségének a Hálózati Üzletszabályzatban meghatározott határidőben nem tesz eleget, vagy a kapacitásigénylő a pályahálózat-működtetőnek a (2) bekezdés szerinti eltérő ajánlatát nem fogadja el, a kapacitásigénylő a jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
+(3) Ha a VPSZ az 58. § (3) bekezdésében meghatározott ajánlattételi kötelezettségének a Hálózati Üzletszabályzatban meghatározott határidőben nem tesz eleget, vagy a kapacitásigénylő a VPSZ a (2) bekezdés szerinti eltérő ajánlatát nem fogadja el, a kapacitásigénylő a jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
 
 ### Túlterhelt pályahálózat
 
-62. § Ha a pályahálózat-kapacitás iránti igények a kért menetvonalak összehangolása és a kapacitásigénylőkkel folytatott konzultációk után nem elégíthetőek ki a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott mértékben, a pályahálózat-működtető haladéktalanul köteles a kérdéses pályahálózatot vagy annak egy részét túlterheltnek minősíteni. Ugyanezt az eljárást kell alkalmazni, ha egy pályahálózaton vagy annak egy részén – a kapacitásigények benyújtásától számítva – legfeljebb az érintett üzemi menetrend által érintett menetrendi időszakon belül kapacitáshiány lép fel.
+62. § Ha a pályahálózat-kapacitás iránti igények a kért menetvonalak összehangolása és a kapacitásigénylőkkel folytatott konzultációk után nem elégíthetőek ki a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott mértékben, a VPSZ haladéktalanul köteles a kérdéses pályahálózatot vagy annak egy részét túlterheltnek minősíteni. Ugyanezt az eljárást kell alkalmazni, ha egy pályahálózaton vagy annak egy részén – a kapacitásigények benyújtásától számítva – legfeljebb az érintett üzemi menetrend által érintett menetrendi időszakon belül kapacitáshiány lép fel.
 
 63. § (1) A túlterhelt vasúti pályahálózaton a kapacitás elosztására vonatkozó eljárást a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendelet írja elő. Az eljárásban – elsősorban a pályahálózat-működtető túlterheltté minősítésnek a megszüntetésére irányuló kapacitás igénye, a közszolgáltatási kötelezettségek teljesítése, a vasúti árutovábbítás, különösen a nemzetközi árutovábbítás fejlesztése, a vasúti közlekedés folyamatos és kiegyensúlyozott működése vagy egyéb közlekedéspolitikai célok teljesítése érdekében – meghatározott vállalkozó vasúti tevékenységeknek előnyben részesítését írhatja elő.
 
-(2) Túlterhelt pályahálózat esetén a pályahálózat-működtető kapacitáselemzést végez, kivéve ha a kapacitásbővítési terv megvalósítása már folyamatban van.
+(2) Túlterhelt pályahálózat esetén a VPSZ kapacitáselemzést végez, kivéve ha a kapacitásbővítési terv megvalósítása már folyamatban van.
 
 ### Kapacitáselemzés, kapacitásbővítési terv
 
-64. § (1) A pályahálózat-működtető a pályahálózat vagy annak egy része túlterheltté nyilvánítását követő hat hónapon belül kapacitáselemzést készít.
+64. § (1) A VPSZ a pályahálózat vagy annak egy része túlterheltté nyilvánítását követő hat hónapon belül kapacitáselemzést készít.
 
-(2) A pályahálózat-működtető a kapacitáselemzésben meghatározza a pályahálózat-kapacitás igények teljesítésének korlátait, valamint javaslatokat dolgoz ki a korlátok megszüntetésére. A kapacitáselemzés meghatározza a túlterheltség okait, valamint a túlterheltség enyhítésére irányuló rövid és középtávú intézkedéseket.
+(2) A VPSZ a kapacitáselemzésben meghatározza a pályahálózat-kapacitás igények teljesítésének korlátait, valamint javaslatokat dolgoz ki a korlátok megszüntetésére. A kapacitáselemzés meghatározza a túlterheltség okait, valamint a túlterheltség enyhítésére irányuló rövid és középtávú intézkedéseket.
 
 (3) A kapacitáselemzés elvégzését követő hat hónapon belül a pályahálózat-működtető a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott módon és tartalommal kapacitásbővítési tervet készít.
 
@@ -1909,9 +1913,9 @@ biztosítható.
 
 ### Szakosított pályahálózat
 
-65. § (1) A pályahálózat-működtető a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott keretek között a Hálózati Üzletszabályzatban – megfelelő alternatív vasútvonal biztosítása esetén – az érdekelt felekkel történő egyeztetési eljárást követően egyes pályahálózatokat vagy azok egy részét meghatározott vállalkozó vasúti tevékenységek részére kijelölhet (szakosított pályahálózat kijelölése).
+65. § (1) A VPSZ a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott keretek között a Hálózati Üzletszabályzatban – megfelelő alternatív vasútvonal biztosítása esetén – az érdekelt felekkel történő egyeztetési eljárást követően egyes pályahálózatokat vagy azok egy részét meghatározott vállalkozó vasúti tevékenységek részére kijelölhet (szakosított pályahálózat kijelölése).
 
-(2) A szakosított pályahálózaton a pályahálózat-működtető a pályahálózat-kapacitás elosztása során – az EUMSZ 101., 102. és 106. cikkének sérelme nélkül – elsőbbségben részesíti az (1) bekezdés szerinti vállalkozó vasúti tevékenységeket.
+(2) A szakosított pályahálózaton a VPSZ a pályahálózat-kapacitás elosztása során – az EUMSZ 101., 102. és 106. cikkének sérelme nélkül – elsőbbségben részesíti az (1) bekezdés szerinti vállalkozó vasúti tevékenységeket.
 
 (3) A fel nem használt kapacitásra az (1) bekezdésen kívüli vasúti közlekedési tevékenység végzésére is lehet kapacitást igényelni.
 
@@ -1919,7 +1923,7 @@ biztosítható.
 
 66. § (1) A pályafenntartási munkák elvégzéséhez szükséges pályakapacitási igényeket a menetrend-készítési folyamat során kell benyújtani.
 
-(2) A pályahálózat-működtető figyelembe veszi a rendszeres pályafenntartási munkákra fenntartott pályahálózat-kapacitásnak a kapacitásigénylőkre gyakorolt hatását.
+(2) A VPSZ a gazdaságossági szempontok figyelembevétele mellett minimalizálja a rendszeres pályafenntartási munkák céljára fenntartott pályahálózat-kapacitásnak a kapacitásigénylőkre gyakorolt hatását.
 
 (3) A pályahálózat-működtető a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott időn belül értesíti az érdekelt feleket, ha a nem tervszerű pályafenntartási munkák következtében a pályakapacitás nem vehető igénybe.
 
@@ -1950,29 +1954,29 @@ biztosítható.
 
 áll.
 
-(2) A pályahálózat-működtető a megállapított díjképzési rendszerrel és díjképzési szabályokkal összhangban megállapítja és beszedi a pályahálózat használatáért fizetendő díjat.
+(2) A VPSZ a díjképzési rendszerrel és díjképzési szabályokkal összhangban megállapítja a pályahálózat használatáért fizetendő díjat, amelyet a pályahálózat-működtető szed be.
 
 ### Díjképzési elvek
 
-67/B. § (1) A pályahálózat-működtető biztosítja, hogy
+67/B. § (1) A VPSZ biztosítja, hogy
 
 - a) a 67/A. § (1) bekezdésében meghatározott díjképzési rendszer – a 67/G. § (2) bekezdésében meghatározott díjmódosítás kivételével – a vasúti pályahálózat egészére vonatkozóan azonos elveken alapuljon,
 - b) a díjképzési rendszer alkalmazása egyenértékű és hátrányos megkülönböztetéstől mentes díjakat eredményezzen a hasonló vasúti szolgáltatási piacon azonos jellegű vasúti szolgáltatásokat nyújtó vállalkozó vasúti társaságok számára,
 - c) a fizetett vagy elszámolt hálózat-hozzáférési díjak megfeleljenek az adott menetrendi évre vonatkozó hálózati üzletszabályzatban közzétett díjképzési rendszer szabályainak.
 
-(2) A 67/C. § (1) és (2) bekezdésében, valamint a 67/E. §-ban és 67/G. §-ban meghatározott kivételekkel a 2. melléklet 1. pontjában meghatározott szolgáltatásért, valamint a 2. melléklet 2. pontja szerinti, a kiszolgáló létesítményekhez való hozzáférést biztosító pályahálózat használatáért fizetendő díjak nem haladhatják meg a vonatközlekedtetésből közvetlenül eredő költségeket.
+(2) A 67/C. § (1) bekezdésében, valamint a 67/E. §-ban és a 67/G. §-ban meghatározott kivételekkel a 2. számú melléklet 1. pontjában meghatározott szolgáltatásért, valamint a 2. számú melléklet 2. pontja szerinti, a kiszolgáló létesítményekhez való hozzáférést biztosító pályahálózat használatáért fizetendő díjak nem haladhatják meg a vonatközlekedtetésből közvetlenül eredő költségeket, vagy a pályafenntartási terv alapján, a vasúti szolgáltatások működtetésével kapcsolatban közvetlenül felmerülő költségek kiszámításának módjairól szóló, 2015. július 12-i (EU) 2015/909 bizottsági végrehajtási rendelet 6. cikke szerinti költségmodell szerinti egységköltségeket.
 
 67/C. § (1) A vasúti pályahálózat hatékony kihasználásának elősegítése érdekében a 67/B. § (2) bekezdésében rögzített díjak a csúcsidőszakban fellépő kapacitáshiány esetén módosíthatóak a túlterhelt pályahálózat egyértelműen azonosítható részei vonatkozásában úgy, hogy tartalmazhatnak kapacitáshiányt tükröző díjat.
 
-(2) A 67/B. § (2) bekezdésében rögzített díjak az adott vonat közlekedtetése által okozott környezeti hatások költségének megfelelő mértékben módosíthatóak a környezeti hatás nagyságának megfelelő mértékben. Ha a meghatározott módosítások figyelembe veszik a zajhatások csökkentésének költségeit, úgy a módosításoknak támogatni kell a vasúti járművek elérhető leggazdaságosabb, alacsony zajszintű féktechnológiával történő utólagos felszerelését.
+(2)
 
-(3) A (2) bekezdésben meghatározott, módosított díj mindaddig alkalmazható, ameddig az a pályahálózat-működtető összbevételében növekedést nem eredményez. Ha a díj a pályahálózat-működtető összbevételében növekedést eredményez, csak akkor tartható fenn, ha a közúti árufuvarozás esetén is alkalmaznak a környezeti hatások költségeit magában foglaló díjat.
+(3)
 
-(4) Ha a (2) bekezdésben meghatározott, módosított díj a pályahálózat-működtetőnél többletbevételt eredményez, azt a vasúti pályahálózat állapotának javítására kell fordítani.
+(4)
 
-(5) A pályahálózat-működtető a (2) bekezdésben meghatározott díjak vonatkozásában köteles azokat az adatokat 5 évig megőrizni, amelyekből a környezeti hatások költségeit magában foglaló díjak eredete és azok alkalmazása ellenőrizhető. A miniszter a Bizottság kérésére ezeket az adatokat a Bizottság részére megküldi.
+(5)
 
-(6) A díjak aránytalan ingadozásainak elkerülése érdekében a 2. mellékletben meghatározott vasúti szolgáltatásokra és meghatározott időszakra, de legfeljebb egy menetrendi évre, a 67/B. § (2) bekezdésében, valamint az (1) és (2) bekezdésben meghatározott díjak átlagolhatóak a szokásos vonatszám és időszak alapján. A hálózat-hozzáférési díjak mértékének ebben az esetben is arányban kell lenniük a különböző szolgáltatások költségeivel.
+(6) A díjak aránytalan ingadozásainak elkerülése érdekében a 2. mellékletben meghatározott vasúti szolgáltatásokra és meghatározott időszakra, de legfeljebb egy menetrendi évre, a 67/B. § (2) bekezdésében, valamint az (1) bekezdésben meghatározott díjak átlagolhatóak a szokásos vonatszám és időszak alapján. A hálózat-hozzáférési díjak mértékének ebben az esetben is arányban kell lenniük a különböző szolgáltatások költségeivel.
 
 67/D. § (1) A 2. melléklet 2. pontjában meghatározott kiszolgáló létesítményekben nyújtott szolgáltatásért fizetendő díj nem haladhatja meg a pályahálózat használatának és a szolgáltatás nyújtásának ésszerű nyereséggel megnövelt költségét.
 
@@ -1989,7 +1993,7 @@ biztosítható.
 
 ### Kivételek a díjképzési elvek alól
 
-67/E. § (1) Ha a vasúti szolgáltatások piaca lehetővé teszi és a hálózat-hozzáférési díjak várhatóan nem fedezik a nyílt hozzáférésű vasúti pályahálózatot működtető pályahálózat-működtetőnek összes indokolt költségét és ráfordítását, a 2. mellékletben meghatározott szolgáltatások díja legfeljebb az összes indokolt költségre és ráfordításra fedezetet nyújtó mértékig olyan általános felárral növelhető, amely figyelembe veszi
+67/E. § (1) Ha a vasúti szolgáltatások piaca lehetővé teszi és a hálózat-hozzáférési díjak várhatóan nem fedezik a nyílt hozzáférésű vasúti pályahálózatot működtető pályahálózat-működtető összes, az elvárt szolgáltatási szint fenntartásához szükséges és indokolt pályafenntartási munkáinak a költségét és ráfordítását, a 2. számú mellékletben meghatározott szolgáltatások díja legfeljebb az összes indokolt pályafenntartási munka költségére és ráfordítására fedezetet nyújtó mértékig olyan általános felárral növelhető, amely figyelembe veszi:
 
 - a) a vállalkozó vasúti társaságok termelékenységének növekedését,
 - b) a vasúti pályahálózat hatékony használatának a követelményét,
@@ -1998,17 +2002,17 @@ biztosítható.
 
 (2) Az (1) bekezdésben meghatározott felárak mértéke nem zárhatja ki, hogy a pályahálózatot olyan piaci szegmensek használják, amelyek legalább a vasúti szolgáltatás nyújtása következtében közvetlenül felmerült költségeket, továbbá a piac által megengedett megtérülési arányt fedezni tudják.
 
-(3) Az (1) bekezdésben meghatározott felárak alkalmazását megelőzően a pályahálózat-működtető – a vasúti hálózat-hozzáférési díjrendszer kereteiről, valamint a hálózat-hozzáférési díjak képzésének és alkalmazásának alapvető szabályairól szóló rendeletben meghatározott eljárásban – értékeli a felárak hatásait az egyes piaci szegmensek vonatkozásában.
+(3) Az (1) bekezdésben meghatározott felárak alkalmazását megelőzően a VPSZ – a vasúti hálózat-hozzáférési díjrendszer kereteiről, valamint a hálózat-hozzáférési díjak képzésének és alkalmazásának alapvető szabályairól szóló rendeletben meghatározott eljárásban – értékeli a felárak hatásait az egyes piaci szegmensek vonatkozásában.
 
-(4) A pályahálózat-működtető által meghatározott piaci szegmensek között legalább a következő három szegmensnek szerepelnie kell: vasúti teherszállítás, közszolgálati szerződés keretében végzett személyszállítás, valamint egyéb személyszállítás. A pályahálózat-működtető ezen túlmenően a szállított áruk vagy személyek szerint további piaci szegmenseket különböztethet meg.
+(4) A VPSZ által meghatározott piaci szegmensek között legalább a következő három szegmensnek szerepelnie kell: vasúti teherszállítás, közszolgálati szerződés keretében végzett személyszállítás, valamint egyéb személyszállítás. A VPSZ ezen túlmenően a szállított áruk vagy személyek szerint további piaci szegmenseket különböztethet meg.
 
 (5) A hálózati üzletszabályzatnak tartalmaznia kell a piaci szegmensek listáját, amelyet legalább ötévente felül kell vizsgálni. A listát a vasúti igazgatási szerv piacfelügyeleti eljárás keretében ellenőrzi.
 
 67/F. § (1) A hátrányos megkülönböztetés elkerülése érdekében az egyes pályahálózat-működtetők pályahálózata egyenlő feltételek melletti használatáért kiszabott díjai átlagos és határértékeinek összehasonlíthatóaknak kell lenni. Az egy piaci szegmensen belüli, a hozzáférésre jogosultak számára nyújtott azonos szolgáltatások ugyanazon díjképzés alá esnek.
 
-(2) A pályahálózat-működtető – az üzleti titokra vonatkozó rendelkezések figyelembevételével – a Hálózati Üzletszabályzat mellékletében teszi közzé, hogy díjazási rendszere megfelel az (1) bekezdésben meghatározott követelményeknek.
+(2) A VPSZ – az üzleti titokra vonatkozó rendelkezések figyelembevételével – a Hálózati Üzletszabályzat mellékletében teszi közzé, hogy díjazási rendszere megfelel az (1) bekezdésben meghatározott követelményeknek.
 
-67/G. § (1) A normál nyomtávtól eltérő nyomtávú hálózatot üzemeltető nem EGT-tagállamba irányuló vagy ilyen országokból érkező vasúti árufuvarozási szolgáltatások tekintetében a pályahálózat-működtető a szolgáltatásokkal kapcsolatban felmerült költségek teljes megtérülése érdekében magasabb díjakat is meghatározhat.
+67/G. § (1) A normál nyomtávtól eltérő nyomtávú hálózatot üzemeltető nem EGT-tagállamba irányuló vagy ilyen országokból érkező vasúti árufuvarozási szolgáltatások tekintetében a VPSZ a szolgáltatásokkal kapcsolatban felmerült költségek teljes megtérülése érdekében magasabb díjakat is meghatározhat.
 
 (2) A meglévő vasúti pályahálózat meghatározott szakaszán végzett beruházások, valamint új vasúti pályaszakasz létesítése esetén a pályahálózat-működtető által készített hosszú távú költségterv alapján magasabb díj érvényesíthető az adott vasúti pályaszakaszra vonatkozóan, ha a beruházás a vasúti pályahálózat jobb kihasználását eredményezi, vagy a pályahálózat-működtető és a hozzáférésre jogosultak közül legalább az egyik számára eredményjavulást okoz és a beruházás a magasabb díj alkalmazása nélkül nem valósulhatna meg. Az alkalmazott magasabb díj mértékének megállapításakor figyelembe lehet venni a beruházással kapcsolatos kockázatok megosztására vonatkozó megállapodásokat is.
 
@@ -2038,17 +2042,17 @@ biztosítható.
 
 ### A Díjképzési Módszertan és a Díjszámítási Dokumentum
 
-67/J. § (1) A pályahálózat-működtető a díjszabási rendszer elemei meghatározásának módját az e törvény, valamint a vasúti hálózat-hozzáférési díjrendszer kereteiről, valamint a hálózat-hozzáférési díjak képzésének és alkalmazásának alapvető szabályairól szóló rendelet alapján kiadott Díjképzési Módszertanban rögzíti.
+67/J. § (1) A VPSZ a díjszabási rendszer elemei meghatározásának módját az e törvény, valamint a vasúti hálózat-hozzáférési díjrendszer kereteiről, valamint a hálózat-hozzáférési díjak képzésének és alkalmazásának alapvető szabályairól szóló rendelet alapján kiadott Díjképzési Módszertanban rögzíti.
 
 (2) A Díjképzési Módszertant évente felül kell vizsgálni, és a legjobb nemzetközi gyakorlat alapján – szükség szerint – módosítani kell.
 
-(3) A pályahálózat-működtető a hálózat-hozzáférési díjak meghatározására vonatkozó részletes számításokat és a számítások alapjául szolgáló adatokat a Díjszámítási Dokumentumban rögzíti. A pályahálózat-működtető a Díjszámítási Dokumentumban meghatározott díjakat a Hálózati Üzletszabályzatban teszi közzé.
+(3) A VPSZ a hálózat-hozzáférési díjak meghatározására vonatkozó részletes számításokat és a számítások alapjául szolgáló adatokat a Díjszámítási Dokumentumban rögzíti. A VPSZ a Díjszámítási Dokumentumban meghatározott díjakat a Hálózati Üzletszabályzatban teszi közzé.
 
 ### Teljesítményösztönző rendszer
 
 67/K. § (1) A hálózat-hozzáférési díjképzés rendszere a teljesítményösztönző rendszerrel együtt a vasúti pályahálózat zavarainak, késéseinek minimalizálására és a vasúti pályahálózat teljesítményének javítására ösztönzi a kapacitásigénylőt és a pályahálózat-működtetőt.
 
-(2) A teljesítményösztönző rendszert a pályahálózat-működtető vagy – nem független pályahálózat-működtető esetén – a VPSZ határozza meg.
+(2) A teljesítményösztönző rendszert a VPSZ határozza meg.
 
 (3) A teljesítményösztönző rendszer e §-ban, valamint a teljesítményösztönző rendszerre vonatkozó részletes szabályokról szóló rendeletben meghatározott alapelvei az országos jelentőségű vasútvonalak egészére vonatkozóan azonosak.
 
@@ -2060,31 +2064,25 @@ biztosítható.
 
 ### Foglalási díj
 
-67/L. § (1) A hozzáférésre jogosult és a pályahálózat-működtető között a vasúti pályahálózat-kapacitás biztosítására vonatkozó szerződésben – vertikálisan integrált vállalkozás esetében az általa működtetett vasúti pályahálózatra vonatkozóan a belső megállapodás alapján – a pályahálózat-működtető foglalásidíj-fizetési kötelezettséget állapíthat meg, amelynek célja a kapacitás hatékony kihasználása.
+67/L. § (1) A VPSZ a Hálózati Üzletszabályzatban foglalásidíj-fizetési kötelezettséget állapíthat meg, amelynek célja a kapacitás hatékony kihasználása.
 
 (2) A foglalási díjat a pályahálózat-működtető köteles kiszabni azon hozzáférésre jogosultak esetében, amelyek rendszeresen nem használják ki a nekik odaítélt menetvonalakat vagy azok egy részét.
 
 (3) A lekötött, de ténylegesen igénybe nem vett kapacitásért a hozzáférésre jogosult vasúti társaság a menetvonalért fizetendő alapszolgáltatás díjának a teljesítményösztönző rendszerben meghatározott mértékű hányadát fizeti. A teljesítményösztönző rendszerben meghatározott egyéb szolgáltatások vonatkozásában a lekötött, de ténylegesen igénybe nem vett szolgáltatásokért a hozzáférésre jogosult a szolgáltatásért fizetendő díj teljesítményösztönző rendszerben meghatározott mértékű hányadát fizeti.
 
-(4) A pályahálózat-működtető a hálózati üzletszabályzatban közzéteszi azokat a feltételeket, amelyek alapján megállapítható a kihasználás elmulasztása. A feltételek hálózati üzletszabályzatban való meglétét és azt, hogy az hátrányos megkülönböztetést nem valósít meg, a vasúti igazgatási szerv ellenőrzi.
+(4) A VPSZ a Hálózati Üzletszabályzatban közzéteszi azokat a feltételeket, amelyek alapján megállapítható a kihasználás elmulasztása. A feltételek Hálózati Üzletszabályzatban való meglétét és azt, hogy az hátrányos megkülönböztetést nem valósít meg, a vasúti igazgatási szerv ellenőrzi.
 
-### A több hálózatra kiterjedő díjképzési rendszerekkel kapcsolatos együttműködés
-
-67/M. § (1) Az EGT-tagállamok területén fekvő vasúti rendszerekhez tartozó több pályahálózatot igénybe vevő vasúti szolgáltatások nyújtásához szükséges hatékony díjképzési rendszerek alkalmazásának lehetővé tétele érdekében a pályahálózat-működtetők együttműködnek, és együttesen koordinálják vagy végzik a díjképzést. Nem független pályahálózat-működtető esetén a díjképzést a VPSZ koordinálja és végzi.
-
-(2) A pályahálózat-működtetők kiemelt feladata a nemzetközi vasúti szolgáltatások optimális versenyképességének és a hálózatok hatékony kihasználásának biztosítása. Ennek érdekében megfelelő eljárásokat alakíthatnak ki az e törvényben meghatározott szabályok alapján.
-
-(3) Az (1) bekezdés végrehajtása érdekében a pályahálózat-működtetők – nem független pályahálózat-működtető esetén a VPSZ – az Unió területén fekvő vasúti rendszerekhez tartozó több hálózatra kiterjedő forgalom tekintetében együttműködnek a felárak lehetővé tétele és a teljesítményösztönző rendszerek hatékony alkalmazása érdekében.
+#### 67/M. §
 
 ### A hálózat-hozzáférési díjak ellenőrzése
 
 67/N. § (1) A hálózat-hozzáférési díjrendszer keretében alkalmazott díjak, kedvezmények és felárak alkalmazásának feltételeit – különösen a nyílt hozzáférésű vasúti pályahálózat egyes szakaszainak fenntartásával és a nyújtott szolgáltatásokkal kapcsolatos költségeket – a vasúti igazgatási szerv ellenőrizheti. A pályahálózat-működtető és a kiszolgáló létesítmény üzemeltetője köteles a költség- és árbevétel-struktúra átláthatóságát nyilvántartási és elszámolási rendszerében biztosítani és a vasúti igazgatási szerv számára az ellenőrzéshez szükséges adatszolgáltatást teljesíteni.
 
-(2) A pályahálózat-működtetőnek és a kiszolgáló létesítmény üzemeltetőjének a hozzáférésre jogosult ilyen irányú kérése esetén a hozzáférésre jogosult felé igazolnia kell, hogy a hozzáférésre jogosultnak ténylegesen kiszámlázott hálózat-hozzáférési díj megfelel a hálózati üzletszabályzatban rögzített módszernek, szabályoknak és adott esetben a díjtáblázatoknak.
+(2) A VPSZ-nek, a pályahálózat-működtetőnek és a kiszolgáló létesítmény üzemeltetőjének a hozzáférésre jogosult ilyen irányú kérése esetén a hozzáférésre jogosult felé igazolnia kell, hogy a hozzáférésre jogosultnak ténylegesen kiszámlázott hálózat-hozzáférési díj megfelel a hálózati üzletszabályzatban rögzített módszernek, szabályoknak és adott esetben a díjtáblázatoknak.
 
 ### A hálózati üzletszabályzat
 
-67/O. § (1) A pályahálózat-működtető
+67/O. § (1) A VPSZ
 
 - a) a vasúti pályahálózat-kapacitás biztosítására vonatkozó általános szerződési feltételeit,
 - b) a díjképzési rendszer elemeit, valamint azok alkalmazásának részletes feltételeit,
@@ -2093,7 +2091,7 @@ biztosítható.
 - e) a pályahálózat-működtető hálózatához kapcsolódó kiszolgáló létesítményekhez való hozzáférés és az azokon belüli szolgáltatásnyújtás feltételeivel kapcsolatos, a kiszolgáló létesítményben nyújtott szolgáltatások igénybevétele érdekében szükséges, a kiszolgáló létesítmény üzemeltetője által nyújtott naprakész információk felsorolásáról szóló rendeltben meghatározott információkat vagy olyan honlap elérhetőségét, amelyen ezek az adatok elektronikus formában térítésmentesen hozzáférhetőek,
 - f) a teljesítményösztönző rendszerrel kapcsolatos megállapodásokat a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározott követelményeknek megfelelően magyar és angol nyelven Hálózati Üzletszabályzatban hozzáférhetővé teszi.
 
-(2) A pályahálózat-működtető az adott menetrendi évre vonatkozó Hálózati Üzletszabályzatot az éves menetvonaligények benyújtási határidejének lejárata előtt legalább négy hónappal közzéteszi, és a közzétételt megelőzően az érdekelt felek részére lehetőséget biztosít az egyeztetésre. A hálózati üzletszabályzat tervezetét – annak közzétételét megelőző harminc nappal a honlapján nyilvánosságra hozza. A pályahálózat-működtető a vasúti igazgatási szervet a Hálózati Üzletszabályzat tervezetére vonatkozóan beérkezett észrevételekről és az egyeztetéssel kapcsolatos minden körülményről haladéktalanul tájékoztatja. A vasúti igazgatási szerv a Hálózati Üzletszabályzat összeállítására vonatkozó szabályok megsértése esetén az érintett felet vagy feleket hivatalból a jogszerű magatartás tanúsítására kötelezi.
+(2) A VPSZ az adott menetrendi évre vonatkozó Hálózati Üzletszabályzatot az éves menetvonaligények benyújtási határidejének lejárata előtt legalább négy hónappal közzéteszi, és a közzétételt megelőzően az érdekelt felek részére lehetőséget biztosít az egyeztetésre. A hálózati üzletszabályzat tervezetét – annak közzétételét megelőző harminc nappal a honlapján nyilvánosságra hozza. A VPSZ a vasúti igazgatási szervet a Hálózati Üzletszabályzat tervezetére vonatkozóan beérkezett észrevételekről és az egyeztetéssel kapcsolatos minden körülményről haladéktalanul tájékoztatja. A vasúti igazgatási szerv a Hálózati Üzletszabályzat összeállítására vonatkozó szabályok megsértése esetén az érintett felet vagy feleket hivatalból a jogszerű magatartás tanúsítására kötelezi.
 
 (3) A Hálózati Üzletszabályzat készítője köteles a Hálózati Üzletszabályzatot honlapján – mindenkor hatályos szövegével – közzétenni, valamint a szabályzat kiadásának költségeit meg nem haladó összegű ellenérték fejében nyomtatott formában rendelkezésre bocsátani.
 
@@ -2101,29 +2099,13 @@ biztosítható.
 
 (5) A vasúti igazgatási szerv a Hálózati Üzletszabályzatot hivatalból megvizsgálja, és ha annak tartalma ellentétes az e törvényben, valamint a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben foglaltakkal, annak módosítását hivatalból elrendeli.
 
-(6) Ha a kiszolgáló létesítmény üzemeltetője nem azonos a kiszolgáló létesítményhez kapcsolódó vasúti pályahálózat pályahálózat-működtetőjével, akkor a kiszolgáló létesítmény üzemeltetője a pályahálózat-működtető rendelkezésére bocsátja azokat a kiszolgáló létesítményben nyújtott szolgáltatások igénybevétele érdekében szükséges, a kiszolgáló létesítmény üzemeltetője által nyújtott naprakész információk felsorolásáról szóló rendeletben meghatározott naprakész információkat, amelyeket az (1) bekezdés e) pontja alapján a Hálózati Üzletszabályzatnak tartalmaznia kell, vagy azon honlap elérhetőségét, amelyen ezek az adatok elektronikus formában, naprakész állapotban térítésmentesen hozzáférhetőek.
+(6) Ha a kiszolgáló létesítmény üzemeltetője nem azonos a kiszolgáló létesítményhez kapcsolódó vasúti pályahálózat pályahálózat-működtetőjével, akkor a kiszolgáló létesítmény üzemeltetője a VPSZ rendelkezésére bocsátja azokat a kiszolgáló létesítményben nyújtott szolgáltatások igénybevétele érdekében szükséges, a kiszolgáló létesítmény üzemeltetője által nyújtott naprakész információk felsorolásáról szóló rendeletben meghatározott naprakész információkat, amelyeket az (1) bekezdés e) pontja alapján a Hálózati Üzletszabályzatnak tartalmaznia kell, vagy azon honlap elérhetőségét, amelyen ezek az adatok elektronikus formában, naprakész állapotban térítésmentesen hozzáférhetőek.
 
 ### A nem független pályahálózat-működtetőre és az általa működtetett vasúti pályahálózatra vonatkozó eltérő rendelkezések
 
-67/P. § (1) Ha a vasúti pályahálózatot nem független pályahálózat-működtető működteti, akkor az alapvető feladatok ellátása tekintetében az 52–56. §-t, az 59–66. §-t, valamint a 67/A–67/O. §-t az 67/P–67/V. §-ban meghatározott eltérésekkel kell alkalmazni.
+67/P. § Ha a vasúti pályahálózatot nem független pályahálózat-működtető működteti, akkor a 67/A. §-ban meghatározott hálózat-hozzáférési díjak beszedését a VPSZ végzi.
 
-(2) A (3) bekezdésben meghatározott feladatokat a nem független pályahálózat-működtető helyett a VPSZ látja el.
-
-(3) A VPSZ által ellátott feladatok a következők:
-
-- a) a vasúti pályahálózat kapacitásának elosztása, beleértve mind az egyes menetvonalak meghatározását, mind azok rendelkezésre állásának felmérését, mind pedig azok elosztását,
-- b) nem független pályahálózat-működtető esetén a nem független pályahálózat-működtető által működtetett vasúti pályahálózathoz történő hozzáférése költségeinek a meghatározása,
-- c) a Díjképzési Módszertan és a Díjszámítási Dokumentum megállapítása, illetőleg a hozzáférésre jogosult által fizetendő hálózat-hozzáférési díjak összegének meghatározása, valamint a díjak beszedése, amely szolgáltatás nem minősül adóköteles tevékenységnek,
-- d) a nem független pályahálózat-működtető Hálózati Üzletszabályzatának kidolgozása.
-
-(4) A nem független pályahálózat-működtető – a VPSZ (3) bekezdésben meghatározott feladatai ellátása érdekében – a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározottak szerint köteles
-
-- a) az általa működtetett vasúti pályahálózat forgalmi és műszaki jellemzőire vonatkozó adatokat, valamint a pályahálózat kapacitásának meghatározásához szükséges egyéb iratot, információt, továbbá
-- b) a vasúti pályahálózat működtetésére, valamint a nyílt hozzáférés keretében nyújtandó szolgáltatásokra vonatkozó költség-, ráfordítás- és eredménykimutatásait
-
-a VPSZ rendelkezésére bocsátani.
-
-67/Q. § A nem független pályahálózat-működtető Hálózati Üzletszabályzatának tartalmaznia kell az általa működtetett, nyílt hozzáférésű vasúti pályahálózathoz történő hozzáférésére vonatkozó részletes szabályokat is.
+#### 67/Q. §
 
 ### A kapacitáselosztás folyamata
 
@@ -2136,28 +2118,22 @@ a VPSZ rendelkezésére bocsátani.
 - a) a kapacitásigénylő rendelkezésére bocsátható vasúti pályahálózat-kapacitást, továbbá
 - b) a hálózat-hozzáférési díjak összegét,
 
-és erről a nem független pályahálózat-működtetőt és a kapacitásigénylőt tizenöt napon belül értesíti.
+és erről a pályahálózat-működtetőt és a kapacitásigénylőt tizenöt napon belül értesíti.
 
-(4) A nem független pályahálózat-működtetőt a (3) bekezdés szerinti értesítésben foglaltaknak megfelelő tartalommal a vasúti pályahálózat-kapacitás biztosítása tárgyában a kapacitásigénylővel szemben szerződéskötési kötelezettség terheli. Ha a szerződő felek a Hálózati Üzletszabályzatban foglaltaktól el kívánnak térni, a szerződés tervezetét a pályahálózat-működtető előzetes hozzájárulás céljából a vasúti igazgatási szerv részére megküldi. A szerződés a Hálózati Üzletszabályzatban foglaltaktól csak a vasúti igazgatási szerv előzetes hozzájárulásának megfelelően térhet el. A döntés meghozatala során a vasúti igazgatási szerv figyelembe veszi különösen, hogy a Hálózati Üzletszabályzattól a kérelemben foglaltak szerinti eltérés nem sérti-e a nyílt hozzáférés díj ellenében történő, egyenlő, hátrányos megkülönböztetéstől mentes és átlátható feltételek mellett való biztosítását. A létrejött szerződés egy-egy példányát a nem független pályahálózat-működtető köteles a vasúti igazgatási szerv részére elektronikus úton – ideértve az elektronikus levelet (e-mail) is – és a VPSZ részére a mindkét fél által történő aláírástól számított tizenöt napon belül megküldeni.
+(4) A pályahálózat-működtető – a VPSZ (3) bekezdésben meghatározott feladatai ellátása érdekében – a vasúti pályahálózathoz történő nyílt hozzáférés részletes szabályairól szóló rendeletben meghatározottak szerint köteles
 
-(5) A nem független pályahálózat-működtető számára az összehangolási eljárással kapcsolatos feladatokat a VPSZ látja el.
+- a) az általa működtetett vasúti pályahálózat forgalmi és műszaki jellemzőire vonatkozó adatokat, valamint a pályahálózat kapacitásának meghatározásához szükséges egyéb iratot, információt, továbbá
+- b) a vasúti pályahálózat üzemeltetésére, fenntartására, valamint a nyílt hozzáférés keretében nyújtandó szolgáltatásokra vonatkozó költség-, ráfordítás- és eredménykimutatásait
 
-(6) Ha a nem független pályahálózat-működtető a VPSZ-nek a (3) bekezdés szerinti értesítésében foglaltakkal nem ért egyet, a jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
+a VPSZ rendelkezésére bocsátani.
 
-### A vertikálisan integrált vállalkozás hozzáférése az általa működtetett, nyílt hozzáférésű vasúti pályahálózathoz
+(5)
 
-67/S. § (1) A nyílt hozzáférésű vasúti pályahálózatot működtető integrált vasúti társaság a vasúti pályahálózat-kapacitási igényét, valamint a 2. mellékletben meghatározott szolgáltatások igénybevételére vonatkozó tervét a VPSZ-nek bejelenti.
+(6) Ha a pályahálózat-működtető a VPSZ-nek a (3) bekezdés szerinti értesítésében foglaltakkal nem ért egyet, a jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
 
-(2) A VPSZ a Hálózati Üzletszabályzatban foglaltaknak megfelelően – a vertikálisan integrált vállalkozásnak megküldött értesítésben – meghatározza
+#### 67/S. §
 
-- a) a vertikálisan integrált vállalkozás rendelkezésére bocsátható vasúti pályahálózat-kapacitást, továbbá
-- b) a vertikálisan integrált vállalkozás által történő igénybevételnek a – Hálózati Üzletszabályzat hálózat-hozzáférési díjszabási rendelkezéseinek megfelelően számított – belső hálózat-hozzáférési díját.
-
-(3) Ha a vertikálisan integrált vállalkozás a VPSZ-nek a (2) bekezdés szerinti értesítésében foglaltakkal nem ért egyet, a jogvitás eljárás megindítására irányuló kérelmet nyújthat be.
-
-67/T. § (1) A vertikálisan integrált vállalkozásnak az általa működtetett, nyílt hozzáférésű vasúti pályahálózathoz történő hozzáférésére a 21. § (1) bekezdés b)–d) pontjában meghatározott tevékenységet végző szervezeti egységei, és a vasúti pályahálózat működtetését ellátó szervezeti egysége közötti – a VPSZ által kidolgozott – belső megállapodás alapján kerül sor.
-
-(2) A vertikálisan integrált vállalkozásnak a 67/S. § (2) bekezdés b) pontjában foglaltak szerint meghatározott belső hálózat-hozzáférési díjat a 21. §-ban foglaltaknak megfelelően kell a vállalkozó vasúti tevékenységet és a vasúti pályahálózat működtetését végző szervezeti egységei között elszámolni.
+#### 67/T. §
 
 ### A vasúti pályakapacitás-elosztó szervezet
 
@@ -2185,15 +2161,15 @@ kell alkalmazni.
 
 - a) a vasúti igazgatási szervvel kormányzati szolgálati jogviszonyt és munkaviszonyt, vasúti társasággal vagy annak kapcsolt vállalkozásával munkaviszonyt, valamint munkavégzésre irányuló egyéb jogviszonyt nem létesíthet,
 - b) vasúti társaságban vagy annak kapcsolt vállalkozásában részesedést nem szerezhet,
-- c) munkafeltételeit, hatásköreit, beszámolási kötelezettségeit olyan módon kell meghatározni, hogy a 67/P. § (3) bekezdése szerinti feladatok ellátásával kapcsolatos ügyekben a független döntéshozatal biztosított legyen, továbbá
-- d) munkaszerződésében vagy megbízási szerződésében foglalt jogait és kötelezettségeit, valamint a munkavégzésének feltételeit – független döntéshozatali eljárás keretében – úgy kell meghatározni, hogy a 67/P. § (3) bekezdése szerinti feladatok ellátásával összefüggő döntések meghozatala során a befolyásmentesség és az egyenlő bánásmód követelményének megfelelően járjon el.
+- c) munkafeltételeit, hatásköreit, beszámolási kötelezettségeit olyan módon kell meghatározni, hogy a 52. § (1) bekezdése szerinti feladatok ellátásával kapcsolatos ügyekben a független döntéshozatal biztosított legyen, továbbá
+- d) munkaszerződésében vagy megbízási szerződésében foglalt jogait és kötelezettségeit, valamint a munkavégzésének feltételeit – független döntéshozatali eljárás keretében – úgy kell meghatározni, hogy a 52. § (1) bekezdése szerinti feladatok ellátásával összefüggő döntések meghozatala során a befolyásmentesség és az egyenlő bánásmód követelményének megfelelően járjon el.
 
 (2) A költségvetési szervként működő VPSZ vezetője, valamint a díjszabási vagy kapacitáselosztási feladatait ellátó foglalkoztatottja
 
 - a) a vasúti igazgatási szervvel kormányzati szolgálati jogviszonyt és munkaviszonyt, vasúti társasággal vagy annak kapcsolt vállalkozásával munkaviszonyt, valamint munkavégzésre irányuló egyéb jogviszonyt nem létesíthet,
 - b) vasúti társaságban vagy annak kapcsolt vállalkozásában részesedést nem szerezhet,
-- c) munkafeltételeit, hatásköreit, beszámolási kötelezettségeit olyan módon kell meghatározni, hogy a 67/P. § (3) bekezdése szerinti feladatok ellátásával kapcsolatos ügyekben a független döntéshozatal biztosított legyen, továbbá
-- d) jogait és kötelezettségeit, valamint a munkavégzésének feltételeit – független döntéshozatali eljárás keretében – úgy kell meghatározni, hogy a 67/P. § (3) bekezdése szerinti feladatok ellátásával összefüggő döntések meghozatala során a befolyásmentesség és az egyenlő bánásmód követelményének megfelelően járjon el.
+- c) munkafeltételeit, hatásköreit, beszámolási kötelezettségeit olyan módon kell meghatározni, hogy a 52. § (1) bekezdése szerinti feladatok ellátásával kapcsolatos ügyekben a független döntéshozatal biztosított legyen, továbbá
+- d) jogait és kötelezettségeit, valamint a munkavégzésének feltételeit – független döntéshozatali eljárás keretében – úgy kell meghatározni, hogy a 52. § (1) bekezdése szerinti feladatok ellátásával összefüggő döntések meghozatala során a befolyásmentesség és az egyenlő bánásmód követelményének megfelelően járjon el.
 
 (3) A gazdasági társaságként működő VPSZ vezető tisztségviselőjének, felügyelőbizottsága tagjának, vezető állású munkavállalójának, valamint a díjszabási vagy kapacitáselosztási feladatait ellátó munkavállalójának a Ptk. 8:1. § (1) bekezdés 1. pontja szerinti közeli hozzátartozója
 
@@ -2217,13 +2193,13 @@ kell alkalmazni.
 
 (7) A VPSZ a pályahálózat-működtető számára nyújtott szolgáltatások ellenértékeként az általa elosztott vasúti pályahálózat-kapacitás után – a 79/D. § (1) bekezdés b) pont bd), be) és bf) alpontjára is figyelemmel – kiszámlázott hálózat-hozzáférési díj, valamint az elszámolt belső hálózat-hozzáférési díj után a Vasúti Pályakapacitás-elosztó Szervezet és a vasúti pályahálózat-működtető társaságok közötti jogviszonyról szóló kormányrendeletben meghatározott összegű megbízási díjra jogosult a pályahálózat-működtetőtől. A pályahálózat-működtető és a VPSZ közötti jogviszonyra a Vasúti Pályakapacitás-elosztó Szervezet és a vasúti pályahálózat-működtető társaságok közötti jogviszonyról szóló kormányrendeletben foglaltakat kell alkalmazni.
 
-(8) A gazdasági társaságként működő VPSZ vezető tisztségviselője, vezető állású munkavállalója, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó munkavállalója feladatainak ellátása során korlátozás nélkül jogosult a VPSZ e fejezetben meghatározott feladataival összefüggő üzleti titok megismerésére. E személyek a tudomásukra jutott üzleti titkot kötelesek megőrizni. A VPSZ feladatait ellátó gazdasági társaság biztosítja a 67/P. § (3) bekezdése szerinti feladatokkal összefüggő tevékenységhez használt informatikai rendszerek fizikai és logikai elkülönítését a gazdasági társaság által ellátott más feladatoktól, ide nem értve a munkavállalók munkavégzés során használt informatikai eszközeit.
+(8) A gazdasági társaságként működő VPSZ vezető tisztségviselője, vezető állású munkavállalója, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó munkavállalója feladatainak ellátása során korlátozás nélkül jogosult a VPSZ e fejezetben meghatározott feladataival összefüggő üzleti titok megismerésére. E személyek a tudomásukra jutott üzleti titkot kötelesek megőrizni. A VPSZ feladatait ellátó gazdasági társaság biztosítja a 52. § (1) bekezdése szerinti feladatokkal összefüggő tevékenységhez használt informatikai rendszerek fizikai és logikai elkülönítését a gazdasági társaság által ellátott más feladatoktól, ide nem értve a munkavállalók munkavégzés során használt informatikai eszközeit.
 
-(9) A költségvetési szervként működő VPSZ vezetője, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó foglalkoztatottja feladatainak ellátása során korlátozás nélkül jogosult a VPSZ e fejezetben meghatározott feladataival összefüggő üzleti titok megismerésére. E személyek a tudomásukra jutott üzleti titkot kötelesek megőrizni. A VPSZ feladatait ellátó költségvetési szerv biztosítja a 67/P. § (3) bekezdése szerinti feladatokkal összefüggő tevékenységhez használt informatikai rendszerek fizikai és logikai elkülönítését a költségvetési szerv által ellátott más feladatoktól, ide nem értve a foglalkoztatottak munkavégzés során használt informatikai eszközeit.
+(9) A költségvetési szervként működő VPSZ vezetője, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó foglalkoztatottja feladatainak ellátása során korlátozás nélkül jogosult a VPSZ e fejezetben meghatározott feladataival összefüggő üzleti titok megismerésére. E személyek a tudomásukra jutott üzleti titkot kötelesek megőrizni. A VPSZ feladatait ellátó költségvetési szerv biztosítja a 52. § (1) bekezdése szerinti feladatokkal összefüggő tevékenységhez használt informatikai rendszerek fizikai és logikai elkülönítését a költségvetési szerv által ellátott más feladatoktól, ide nem értve a foglalkoztatottak munkavégzés során használt informatikai eszközeit.
 
-(10) A 67/P. § (3) bekezdése szerinti feladatok ellátása során a gazdasági társaságként működő VPSZ vezető tisztségviselője, vezető állású munkavállalója, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó munkavállalója részére a tulajdonosi jogokat gyakorló szerv, valamint a 67/U. § (4) bekezdése esetén a VPSZ feladatait ellátó gazdasági társaság vezető tisztségviselője vagy a VPSZ szervezeti egységhez nem tartozó más munkavállalója egyedi utasítást nem adhat.
+(10) A 52. § (1) bekezdése szerinti feladatok ellátása során a gazdasági társaságként működő VPSZ vezető tisztségviselője, vezető állású munkavállalója, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó munkavállalója részére a tulajdonosi jogokat gyakorló szerv, valamint a 67/U. § (4) bekezdése esetén a VPSZ feladatait ellátó gazdasági társaság vezető tisztségviselője vagy a VPSZ szervezeti egységhez nem tartozó más munkavállalója egyedi utasítást nem adhat.
 
-(11) A 67/P. § (3) bekezdése szerinti feladatok ellátása során a költségvetési szervként működő VPSZ vezetője, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó foglalkoztatottja részére az irányító szerv vezetője, valamint a 67/U. § (5) bekezdése esetén a VPSZ feladatait ellátó költségvetési szerv vezetője vagy a VPSZ költségvetési szervezeti egységhez nem tartozó más foglalkoztatottja egyedi utasítást nem adhat.
+(11) A 52. § (1) bekezdése szerinti feladatok ellátása során a költségvetési szervként működő VPSZ vezetője, továbbá díjszabási vagy kapacitáselosztási feladatot ellátó foglalkoztatottja részére az irányító szerv vezetője, valamint a 67/U. § (5) bekezdése esetén a VPSZ feladatait ellátó költségvetési szerv vezetője vagy a VPSZ költségvetési szervezeti egységhez nem tartozó más foglalkoztatottja egyedi utasítást nem adhat.
 
 ### Üzleti titok védelme
 
@@ -2343,7 +2319,7 @@ alapján vezethető.
 - 20. a vasúti személyszállítási közszolgáltatási szerződésben rögzített kötelezettségek ellentételezésének biztosítása érdekében a személyszállítási törvényben meghatározott pénzügyi ellentételezési kötelezettség megállapítása,
 - 21. a vasúti személyszállítást igénybe vevő utasok jogaira vonatkozó rendelkezések betartásának ellenőrzése,
 - 22. a vasúti pályahálózat-kapacitás elosztási folyamatának, és a vasúti pályahálózathoz való nyílt hozzáférésre jogosult, valamint a pályahálózat-működtető között a Hálózati Üzletszabályzatban foglaltak szerinti kedvezmények biztosítására vonatkozó tárgyalások felügyelete,
-- 23. vertikálisan integrált vállalkozás 67/T. § (1) bekezdése szerinti belső megállapodásában foglaltak ellenőrzése,
+- 23.
 - 24. a térségi és az elővárosi pályahálózat kijelölése, valamint – ha e törvény eltérően nem rendelkezik – a pályahálózat-működtető, a hozzáférésre jogosult vagy a VPSZ kérelme alapján döntés nyílt hozzáférés alól mentessé történő minősítéséről,
 - 25. a vasúti társaság személyszállítási üzletszabályzatának, valamint a közlekedésszervező és az országos közlekedésszervező személyszállítási üzletszabályzatának jóváhagyása,
 - 26. külön jogszabályban meghatározott adatgyűjtési, adatszolgáltatási feladatok ellátása,
@@ -2385,7 +2361,7 @@ alapján vezethető.
 
 #### 74. §
 
-75. § A vasúti igazgatási szerv feladatkörében eljáró kormánytisztviselő ezen jogviszonya megszűnését követően egy évig sem pályahálózat-működtetővel, sem vállalkozó vasúti társasággal, sem a vasúti pályakapacitás-elosztó szervezettel nem létesíthet munkaviszonyt vagy munkavégzésre irányuló egyéb jogviszonyt. A vasúti igazgatási szerv e korlátozás alapján ellenértéket köteles fizetni a kormánytisztviselőnek, amelynek mértékére a munka törvénykönyvéről szóló törvény versenytilalmi megállapodásra vonatkozó szabályait kell alkalmazni.
+75. § A vasúti igazgatási szerv feladatkörében eljáró kormánytisztviselő ezen jogviszonya megszűnését követően egy évig sem pályahálózat-működtetővel, sem vállalkozó vasúti társasággal, sem a vasúti pályakapacitás-elosztó szervezettel nem létesíthet munkaviszonyt vagy munkavégzésre irányuló egyéb jogviszonyt. A vasúti igazgatási szerv e korlátozás alapján ellenértéket köteles fizetni a kormánytisztviselőnek, amelynek mértékére a munka törvénykönyvéről szóló törvény versenytilalmi megállapodásra vonatkozó szabályait kell alkalmazni. Amennyiben a kormányzati szolgálati jogviszony a próbaidő alatt szűnik meg, e rendelkezésben foglaltakat – a vasúti igazgatási szerv vezetőjének kivételével – nem kell alkalmazni.
 
 75/A. § A 73. § (1)–(5) bekezdésében, valamint a 75. §-ban foglaltakat a vasúti igazgatási szervvel munkaviszonyban álló személyre is alkalmazni kell.
 
@@ -2566,7 +2542,7 @@ során.
 - a) a műszaki engedély kiadása,
 - b) ha a vállalkozó vasúti társaság szolgáltatási területe Magyarország területére korlátozódik, és a vállalkozó vasúti társaság a közlekedési hatóság eljárását kérelmezte, az egységes biztonsági tanúsítvány, valamint a vasútbiztonsági engedély kiállítása, meghosszabbítása, módosítása, visszavonása, valamint az abban foglalt feltételek teljesítésének ellenőrzése és felügyelete,
 - c) a vasúti közlekedés biztonságával összefüggő munkakört betöltő munkavállalók képzésére és vizsgáztatására vonatkozó rendelkezések munkavállalók, vállalkozó vasúti társaságok, pályahálózat-működtetők, oktatók, vizsgabiztosok és képzőszervek által történő betartásának rendszeres ellenőrzése, a képzési tevékenység folytatására irányuló bejelentések nyilvántartásba vétele, az alapképzés és az időszakos oktatás rendszeres ellenőrzése, az alapvizsga és az időszakos vizsga alapján a hatósági igazolás kiállítása, továbbá annak rendszeres ellenőrzése, hogy a vasúti közlekedés biztonságával összefüggő tevékenységet végző munkavállaló a jogszabályban előírt alapvizsgával és időszakos vizsgával rendelkezik-e,
-- d) a vasúti pálya, a vasúti üzemi létesítmények, a vasúti járművek, a vasúti forgalom lebonyolításának, valamint a vasúti közlekedéssel összefüggő tevékenységek ellenőrzése és felügyelete abból a szempontból, hogy azok megfelelnek-e a jogszabályok előírásainak, a hatósági engedélyekben és a hálózati műszaki, a forgalmi és a biztonsági szabályzatokban foglaltaknak, továbbá a járművek vagy járműtípusok az alapvető követelményeknek való megfelelőségének ellenőrzése és felügyelete,
+- d) a vasúti pálya, a vasúti üzemi létesítmények, a vasúti járművek, a vasúti forgalom lebonyolításának, valamint a vasúti közlekedéssel összefüggő tevékenységek ellenőrzése és felügyelete, kockázatértékelése abból a szempontból, hogy azok megfelelnek-e a jogszabályok előírásainak, a hatósági engedélyekben és a hálózati műszaki, a forgalmi és a biztonsági szabályzatokban foglaltaknak, továbbá a járművek vagy járműtípusok az alapvető követelményeknek való megfelelőségének ellenőrzése és felügyelete,
 - e) a vasúti járművek és a vasúti járműre szerelt, vasútüzemi célt szolgáló kazánok és nyomástartó edények hatósági jelzésének kiadása,
 - f) a vasúti járművek és járműtípusok nyilvántartásának, az országos vasúti pályahálózat nyilvántartásának és a 1300/2014/EU rendelet szerinti eszközleltár vezetése, valamint a 1300/2014/EU rendelet szerinti hozzáférhetőségi adatok gyűjtése, karbantartása és cseréje,
 - g) a biztonsági keretszabályok érvényesítése és fejlesztése, a nemzeti szabályok érvényesítése és érvényesülésének figyelemmel kísérése, azok módosítására vonatkozó javaslat kidolgozása, a nem jogszabályban kihirdetett nemzeti szabályok kiadását megelőző vizsgálata,
@@ -2611,6 +2587,8 @@ során.
 (3b) A vasúti pálya létesítésével, korszerűsítésével, átalakításával, használatbavételével, az egységes biztonsági tanúsítvánnyal, a vasútbiztonsági engedéllyel, valamint a vasúti járművek forgalomba hozatalának engedélyezésével, típusengedélyezésével összefüggő hatósági eljárások tekintetében a közlekedési hatóság a kérelem beérkezését követő egy hónapon belül tájékoztatja a kérelmezőt arról, hogy a dokumentáció hiánytalan vagy hiánypótlás keretében – határidő tűzésével – felhívja a kérelmezőt a megfelelő kiegészítő információk benyújtására.
 
 (3c) Az ügyintézési határidő azt a napot követő napon kezdődik, amikor a kérelmező a döntés meghozatalához szükséges valamennyi lényeges információt a közlekedési hatóság rendelkezésre bocsátja. A közlekedési hatóság a kérelem beérkezésétől számított tizenöt napon belül értesíti az ügyfeleket és az érdekelteket az eljárás megindításáról.
+
+(3d) Az (EU) 2016/796 európai parlamenti és tanácsi rendelet 12. cikkében említett egyablakos információs és kommunikációs rendszeren keresztül benyújtott, a vasúti járművek és az (EU) 2016/797 európai parlamenti és tanácsi irányelv alapján a vasúti járművek és a vasúti járműtípusok engedélyezési eljárására vonatkozó gyakorlati szabályok megállapításáról szóló, 2018. április 4-i (EU) 2018/545 bizottsági végrehajtási rendelet 14. cikk (1) bekezdés e) pontja szerinti típusmegfelelőségi engedély esetében a közlekedési hatóság a kérelem kézhezvételétől számított egy hónapon belül határozatot hoz.
 
 (4) A vasúti közlekedési hatóság által meghozott elsőfokú hatósági döntések végrehajtása esetén – a pénzfizetési kötelezettséget megállapító hatósági döntések kivételével – a végrehajtást foganatosító szerv az elsőfokon eljárt hatóság.
 
@@ -2723,6 +2701,7 @@ felfüggesztheti, megtilthatja vagy visszavonhatja,
 
 - b) a képzőszervezettel vagy a vasúti társasággal szemben bírságot szabhat ki, és
 - c) a vizsgabiztost és a vasútszakmai oktatót a tevékenységétől meghatározott időre eltilthatja.
+- d) a vizsgabiztost a kinevezés visszavonásával a vizsgabiztosi névjegyzékből törölheti.
 
 (8) A közlekedési hatóság a vasúti közlekedés biztonságával összefüggő munkakörök betöltésének feltételeire vonatkozó rendelkezések megsértése esetén:
 
@@ -3408,7 +3387,7 @@ amely a Vtvmódtv1. hatálybalépésekor vasútbiztonsági engedéllyel rendelke
 
 87/D. § (1) A Vtvmódtv1. hatálybalépésekor már működő pályahálózat-működtetőknek – nem független pályahálózat-működtető esetén a VPSZ-nek – a Vtvmódtv1. -nek megfelelő Díjképzési Módszertant, Díjszámítási Dokumentumot, Hálózati Üzletszabályzatot, teljesítményösztönző rendszert első ízben a 2016. december második vasárnapjától kezdődő menetrendi évre kell elkészíteniük.
 
-(2)
+(2) A Pályaműködtetési Szerződést, Díjképzési Módszertant, Díjszámítási Dokumentumot, Hálózati Üzletszabályzatot első ízben a 2028. december második vasárnapján kezdődő menetrendi év és a 2029. január 1-én kezdődő üzleti év vonatkozásában kell a vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény módosítását tartalmazó egyes közlekedési tárgyú törvények módosításáról szóló 2026. évi CVIII. törvény előírásaival összhangban módosítani.
 
 87/E. § (1) A legalább többségi állami tulajdonban lévő, a vasúti pályahálózat működtetésére engedéllyel rendelkező gazdasági társaság (e § alkalmazásában a továbbiakban: jogelőd pályavasúti társaság) számára kiadott határozatlan idejű
 
@@ -3456,6 +3435,8 @@ amely a Vtvmódtv1. hatálybalépésekor vasútbiztonsági engedéllyel rendelke
 
 87/M. § A 24/B. § (1) bekezdésében meghatározott gördülőállomány-kezelő társaságnak a tevékenységét 2026. augusztus 31-ig meg kell kezdeni.
 
+87/N. § Az egyes vasúti fejlesztési feladatok átadásáról, valamint a vasúti közlekedési feladatok ellátásához kapcsolódó jogszabályok módosításáról szóló Korm. rendelet alapján a MÁV Pályaműködtetési Zrt.-nek átadott fejlesztésekkel érintett ingatlanok e törvény erejénél fogva a Közlekedési és Beruházási Minisztérium tulajdonosi joggyakorlásából az MNV Zrt. tulajdonosi joggyakorlásába és ingyenesen a MÁV Pályaműködtetési Zrt. vagyonkezelésébe – a tulajdonosi joggyakorlóval fennálló, hatályos vagyonkezelési szerződése hatálya alá – kerülnek. Az érintett ingatlanok körét a Közlekedési és Beruházási Minisztérium és az MNV Zrt. e törvény hatálybalépését követő 180 napon belül felvett jegyzőkönyvben állapítja meg. A tulajdonosi joggyakorló és a vagyonkezelő ingatlan-nyilvántartási bejegyzésére az MNV Zrt. egyoldalú nyilatkozatát tartalmazó kérelme alapján kerül sor.
+
 ### FELHATALMAZÁS
 
 88. § (1) Felhatalmazást kap a Kormány, hogy
@@ -3469,7 +3450,7 @@ amely a Vtvmódtv1. hatálybalépésekor vasútbiztonsági engedéllyel rendelke
 - 7. a jogszabályban meghatározott vasúti munkaköröket betöltő munkavállalókkal szemben támasztott egészségügyi követelményeket és az egészségügyi vizsgálat feltételeit, valamint az egészségi alkalmasság megállapítását végző szerv vagy személyek kijelölését, az egészségi alkalmasság vizsgálatát és véleményezését végző személyek nyilvántartásának részletes szabályait,
 - 8. az e törvény szerinti szakértői tevékenység folytatásának a részletes feltételeit, a szakértői tevékenység bejelentésének és a szakértők nyilvántartásának személyes adatot nem tartalmazó adattartalmát, valamint a bejelentésre és a nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat, továbbá a szakértői tevékenységre jogszabályban vagy hatósági határozatban előírt kötelezettségek be nem tartásának esetén alkalmazandó jogkövetkezményeket,
 - 9. az EUROFIMA Európai Vasúti Gördülőállomány-finanszírozási Társaság által nyújtott gördülőállomány-finanszírozás esetében az állami kezességre vonatkozó részletes szabályokat,
-- 10. a vasúti pályákkal, a vasúti pálya tartozékaival és a vasúti üzemi létesítményekkel kapcsolatos építésügyi hatósági engedélyezési eljárások, üzemeltetésük és üzemben tartásuk ellenőrzésének, továbbá a rendszerintegritási vizsgálat lefolytatásának részletes szabályait, valamint az országos jelentőségű pályahálózathoz történő csatlakozás hatósági megszüntetése elrendelésének feltételeit,
+- 10. a vasúti pályákkal, a vasúti pálya tartozékaival és a vasúti üzemi létesítményekkel kapcsolatos építésügyi hatósági engedélyezési eljárások, üzemeltetésük és üzemben tartásuk ellenőrzésének, valamint az országos jelentőségű pályahálózathoz történő csatlakozás hatósági megszüntetése elrendelésének feltételeit,
 - 11. az országos vasúti mellékvonalak felsorolását,
 - 12. a veszélyes áruk vasúti szállításának ellenőrzésére és bírság kivetésére jogosult hatóság kijelölését, a kijelölt hatóság által végzett ellenőrzésére és a bírság kivetésére vonatkozó egységes eljárás szabályait, továbbá az egyes szabálytalanságokért kiszabható bírságok összegét, valamint a bírságolással összefüggő hatósági feladatok általános szabályait,
 - 13. a villamos és a fogaskerekű vasút felsővezetéki infrastruktúrájának létesítésével összefüggésben egyes idegen ingatlanok igénybevételének részletes szabályait,
@@ -3507,7 +3488,7 @@ rendeletben állapítsa meg.
 - 15. a számviteli elkülönítésnek és az önálló belső mérlegkészítésnek a szabályait az államháztartásért felelős miniszter egyetértésével kiadott,
 - 16. a különleges vasutak működésének és hatósági engedélyezésének a anyagi jogi feltételeit,
 - 17. a teljesítményösztönző rendszerre vonatkozó részletes szabályokat,
-- 18.
+- 18. a megkülönböztetésmentes forgalomirányításra és az azt lehetővé tevő információcserére vonatkozó részletes szabályokat,
 - 19. a kölcsönös átjárhatóságot lehetővé tevő műszaki előírásokat,
 - 20. a vasúti forgalom lebonyolítására és a hálózati műszaki, forgalmi szabályzatokra, valamint azok hatósági jóváhagyására vonatkozó anyagi jogi szabályokat,
 - 21. a vasúti igazgatási szerv részére fizetendő felügyeleti díj megfizetésének módját és feltételeit tartalmazó anyagi jogi szabályokat,
@@ -3526,8 +3507,8 @@ rendeletben állapítsa meg.
 - 34. az országos, a térségi és az elővárosi vasúti pályahálózatba tartozó vasúti pálya esetén a felszín alatti vasúti pálya nyomvonala által érintett ingatlanok jegyzékét,
 - 35. a különleges kötöttpályás közlekedési rendszer üzemeltetési szabályzatának tartalmi és a formai követelményeire, valamint vasúti közlekedési hatósági jóváhagyására vonatkozó szabályokat, valamint a különleges kötöttpályás közlekedési rendszer üzemeltetési engedélyezési szabályait,
 - 36. közutaknak és magánutaknak turisztikai hajtánypálya által történő keresztezésére vonatkozó szabályokat
-- 37. a 3/B. § (7) bekezdésében meghatározott szervezet kijelölését és a szervezet által ellátandó, a vasúti közlekedés biztonságát és környezetvédelmét szolgáló kutatási, fejlesztési és koordinációs, az átjárhatósági rendszerelemek és kapcsolódási pontok rendszerintegrációjának ellenőrzésére, a vonatkozó európai uniós előírásoknak való teljes körű adminisztrációs megfelelésének biztosítására vonatkozó, továbbá a vasúti rendszert érintő jelentős változások által felmerülő kockázatok kezelésének ellenőrzésével kapcsolatos feladatokat,
-- 38.
+- 37. a 3/B. § (7) bekezdésében meghatározott szervezet kijelölését és a szervezet által ellátandó, a vasúti közlekedés biztonságát és környezetvédelmét szolgáló kutatási, fejlesztési és koordinációs, a vonatkozó európai uniós előírásoknak való teljes körű adminisztrációs megfelelésének biztosítására vonatkozó, továbbá a vasúti rendszert érintő jelentős változások által felmerülő kockázatok kezelésének ellenőrzésével kapcsolatos feladatokat,
+- 38. a közlekedési hatóság által kiszabható bírság megfizetésének módjával kapcsolatos részletszabályokat,
 - 39. a vasúti műszaki előírások kidolgozásáért és kiadásáért felelős szakértői testület létrehozására, összetételére, feladatkörére és működésére, valamint a tevékenységével összefüggő feladatokra és a közlekedési hatósággal történő együttműködésére vonatkozó részletes szabályokat,
 - 40. az utasok biztonságát szolgáló védelmi rendszerek tervezésére, karbantartására és üzemeltetésére vonatkozó követelmények anyagi jogi szabályait,
 - 41. a vasúti jármű tervezése, gyártása, átalakítása, típusvizsgálata, üzembe helyezését és forgalomba adását megelőző vizsgálata, üzembe helyezése, forgalomba helyezése, karbantartása, üzemeltetése, valamint használata során betartandó anyagi jogi szabályokat,

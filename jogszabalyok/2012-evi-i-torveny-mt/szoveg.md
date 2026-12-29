@@ -466,7 +466,7 @@ azon személyes adatait, amelyeket a bűnügyi nyilvántartó szerv által kiál
 - b) a munkaviszony kezdetéről, tartamáról,
 - c) a munkahelyről,
 - d) a munkakörbe tartozó feladatokról,
-- e) a napi munkaidő tartamáról, a hét azon napjairól, amelyekre munkaidő osztható be, a beosztás szerinti napi munkaidő lehetséges kezdő és befejező időpontjáról, a rendkívüli munkaidő lehetséges tartamáról, a munkáltató tevékenységének sajátos jellegéről (90. §),
+- e) a napi munkaidő tartamáról, a hét azon napjairól, amelyekre munkaidő osztható be, a munkaidő-beosztás közlésének határidejéről [97. § (4) és (5) bekezdése, 135. § (7) bekezdése], a beosztás szerinti napi munkaidő lehetséges kezdő és befejező időpontjáról, a rendkívüli munkaidő lehetséges tartamáról, a munkáltató tevékenységének sajátos jellegéről (90. §),
 - f) a munkabérről való elszámolás módjáról, a munkabérfizetés gyakoriságáról, a kifizetés napjáról,
 - g) az alapbéren túli munkabérről és egyéb juttatásról,
 - h) a szabadságnapok számáról, számítási módjáról és kiadásának szabályairól,

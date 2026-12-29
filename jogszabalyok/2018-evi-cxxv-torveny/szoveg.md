@@ -3766,9 +3766,9 @@ tárgyában.
 
 (13) Nem lehet jogosultságot vagy juttatást valamely szakszervezethez való tartozástól vagy az attól való távolmaradástól függővé tenni.
 
-(14)
+(14) A kormányzati igazgatási szerv által a kormánytisztviselők illetményéből a szakszervezeti vagy egyéb érdekképviseleti tagdíj (a továbbiakban: tagdíj) levonására a munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvény megfelelően alkalmazandó.
 
-(15) A munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvénytől eltérően a kormányzati igazgatási szerv a kormánytisztviselők illetményéből szakszervezeti vagy egyéb érdekképviseleti tagdíjat nem vonhat le és nem utalhat tovább.
+(15) A kormányzati igazgatási szerv a tagdíj levonásáért és a szakszervezet vagy egyéb érdekképviselet részére történő átutalásáért ellenértéket nem követelhet.
 
 #### 171. § [A központi érdekegyeztetés]
 

@@ -68,6 +68,8 @@ látja el.
 
 (6) A miniszter feladata a Kormány rendeletében meghatározott regionális vagy elővárosi személyszállítási közszolgáltatási feladatot ellátó komp- és révközlekedésnek minősített, a helyi személyszállítási közszolgáltatás körébe nem sorolható komp- és révközlekedés működtetése.
 
+(7) A miniszter, a vízvédelemért felelős miniszter, a vízgazdálkodásért felelős miniszter, a környezetvédelemért felelős miniszter, a természetvédelemért felelős miniszter, valamint honvédelmi érdeket érintő kérdés esetén a honvédelemért felelős miniszter együttműködik a 2. § (1) bekezdés a) pontja szerinti hajózásra, a kikötők, valamint vízi utak fejlesztésére irányuló koncepciók kialakítása során.
+
 ### Az önkormányzatok feladatai
 
 3. § (1) A települési, a fővárosban a fővárosi önkormányzat feladata

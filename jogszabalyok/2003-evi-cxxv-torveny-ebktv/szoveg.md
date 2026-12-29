@@ -150,16 +150,20 @@ miatt részesül kedvezőtlenebb bánásmódban, mint amelyben más, összehason
 - d) javaslatot tesz az egyenlő bánásmódot érintő kormányzati döntésekre, jogi szabályozásra;
 - e) rendszeresen tájékoztatja a közvéleményt és az Országgyűlést az egyenlő bánásmód érvényesülésével kapcsolatos helyzetről;
 - f) feladatainak ellátása során együttműködik a civil és érdekképviseleti szervezetekkel, valamint az érintett állami szervekkel;
-- g) az érintettek számára folyamatos tájékoztatást ad és segítséget nyújt az egyenlő bánásmód megsértése elleni fellépéshez;
+- g) az érintettek számára folyamatos tájékoztatást ad és segítséget nyújt az egyenlő bánásmód megsértése elleni fellépéshez, különös figyelmet fordítva a hátrányos megkülönböztetés kockázatának kitett egyénekre és csoportokra;
 - h) közreműködik az egyenlő bánásmód követelményével kapcsolatban nemzetközi szervezetek, így különösen az Európa Tanács számára készülő kormányzati jelentések elkészítésében;
 - i) közreműködik az Európai Unió Bizottsága számára az egyenlő bánásmódra vonatkozó irányelvek harmonizációjáról szóló jelentések elkészítésében;
 - j) – kormányrendeletben meghatározott kivétellel – ellátja a légijárműveken utazó fogyatékkal élő, illetve csökkent mozgásképességű személyek jogairól szóló, 2006. július 5-i 1107/2006/EK európai parlamenti és tanácsi rendelet 14. cikkében meghatározott végrehajtó szerv feladatait.
+
+(1a) A 14. § (1) bekezdésében foglalt hatósági tevékenységek magukban foglalhatják többek között a pozitív fellépések és a nemek közötti egyenlőség általános érvényesítésének előmozdítását az állami és magánszervezetek körében, a megfelelő képzés, tanácsadás és támogatás biztosítását ezek részére, a nyilvános viták folytatását, az érintett érdekelt felekkel, köztük a szociális partnerekkel folytatott kommunikációt, valamint a jó gyakorlatok cseréjének előmozdítását. Az ilyen tevékenységek végzése során a hatóság figyelembe veheti azon sajátos hátrányos helyzeteket, amelyek az interszekcionális megkülönböztetésből erednek, amely a nem és bármely más, a 79/7/EGK, a 2000/43/EK, a 2000/78/EK vagy a 2004/113/EK, valamint a 2006/54/EK és a 2010/41/EU irányelv szerinti védett tulajdonság vagy tulajdonságok kombinációján alapuló hátrányos megkülönböztetésként értendő.
 
 (2) A hatóság a közvélemény folyamatos tájékoztatása érdekében jelentéseit, javaslatait, valamint a működésével kapcsolatos részletes információkat honlapján rendszeresen közzéteszi.
 
 (3) A hatóság nem vizsgálhatja az Országgyűlés, a köztársasági elnök, az Alkotmánybíróság, az Állami Számvevőszék, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal, valamint a bíróságok és az ügyészség közhatalmi döntéseit és intézkedéseit.
 
 (4) Az eljárásban az ügyintézési határidő hetvenöt nap.
+
+(4a) A hatóság a kérelem benyújtásától számított negyvenöt napon belül tájékoztatja a kérelmezőt arról, hogy a hatóság folytat-e vizsgálatot a kérelme alapján, amennyiben az ügyben eddig az időpontig a hatóság nem hozott döntést, nem bocsátott ki hiánypótlást, illetve más módon nem nyújtott tájékoztatást a kérelmezőnek.
 
 (5) A hatóság a kiskorú ügyfél érdekeinek veszélyeztetettsége esetén soron kívül, de legkésőbb negyvenöt napon belül dönt.
 
@@ -209,7 +213,7 @@ miatt részesül kedvezőtlenebb bánásmódban, mint amelyben más, összehason
 
 16. § (1)
 
-(2) A látássérült ügyfél számára – kérelmére – a tárgyalás során készült jegyzőkönyvet, továbbá az eljárást lezáró döntést Braille-írásban is el kell készíteni.
+(2) A hatóság a fogyatékossággal élő személyek számára az észszerű alkalmazkodás keretein belül biztosítja az akadálymentességet. Ennek keretében biztosítja az áldozatoknak történő segítségnyújtást, a panaszkezelést, az alternatív vitarendezést, a tájékoztatást és a kiadványokat, valamint a megelőzési, előmozdító és figyelemfelkeltő tevékenységeket. A látássérült ügyfél számára – kérelmére – a tárgyalás során készült jegyzőkönyvet, továbbá az eljárást lezáró döntést Braille-írásban is el kell készíteni.
 
 (3) A kérelemre indult eljárásban az eljárási költségeket a hatóság, illetve az eljárásban való részvételével kapcsolatban felmerülő költségek tekintetében az eljárás alá vont személy előlegezi meg.
 
@@ -630,6 +634,8 @@ olyan vallási vagy más világnézeti meggyőződésen alapuló oktatást szerv
 - l) a harmadik országbeli állampolgárok valamely tagállam területén való tartózkodására és munkavállalására vonatkozó összevont engedélyre irányuló összevont kérelmezési eljárásról, valamint a harmadik országból származó, valamely tagállam területén jogszerűen tartózkodó munkavállalók közös jogairól szóló, 2011. december 13-i 2011/98/EU európai parlamenti és tanácsi irányelv,
 - m) a munkavállalók szabad mozgásával összefüggésben a munkavállalóknak biztosított jogok gyakorlását megkönnyítő intézkedésekről szóló, 2014. április 16-i 2014/54/EU európai parlamenti és tanácsi irányelv 2. cikk (1) bekezdés b) és c) pontja.
 - n) az Európai Unióban biztosítandó megfelelő minimálbérekről szóló, 2022. október 19-i (EU) 2022/2041 európai parlamenti és tanácsi irányelv.
+- o) a személyek közötti, faji vagy etnikai származásra való tekintet nélküli egyenlő bánásmód, a foglalkoztatás és a munkavégzés terén a személyek közötti, vallásra vagy meggyőződésre, fogyatékosságra, életkorra vagy szexuális irányultságra való tekintet nélküli egyenlő bánásmód, a szociális biztonság, továbbá az árukhoz és szolgáltatásokhoz való hozzáférés, valamint azok értékesítése, illetve nyújtása terén a férfiak és a nők közötti egyenlő bánásmód tekintetében az esélyegyenlőséggel foglalkozó szervekre vonatkozó előírásokról, valamint a 2000/43/EK és a 2004/113/EK irányelv módosításáról szóló, 2024. május 7-i (EU) 2024/1499 tanácsi irányelv,
+- p) a foglalkoztatás és munkavégzés terén a nők és férfiak közötti egyenlő bánásmód és esélyegyenlőség tekintetében az esélyegyenlőséggel foglalkozó szervekre vonatkozó előírásokról, valamint a 2006/54/EK és a 2010/41/EU irányelv módosításáról szóló, 2024. május 14-i (EU) 2024/1500 európai parlamenti és tanácsi irányelv.
 
 66. § A 32. § és a 32/A. § a Szerződés 87. és 88. cikke alkalmazásában a támogatások bizonyos fajtáinak a közös piaccal összeegyeztethetőnek nyilvánításáról szóló 2008. augusztus 6-i 800/2008/EK bizottsági rendelet 38. és 39. cikkének hatálya alá tartozó támogatást tartalmaz.
 

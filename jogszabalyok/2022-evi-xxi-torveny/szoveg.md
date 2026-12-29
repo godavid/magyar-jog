@@ -744,6 +744,7 @@ részére az egyes nyilvántartásokban kezelhető adatok esetében adattovább�
 
 - a) az (1) bekezdés szerinti személyeket pénzben, illetve egyéb módon megillető járandóság, juttatás, költségtérítés és átvállalt tagdíj, valamint az ösztöndíj, járadék, díj megállapítása és kifizethetőségének, továbbá az ehhez fűződő adatszolgáltatási kötelezettségek teljesítésének biztosítása, kérelmek elbírálása,
 - b) a partnertörzsben szereplő személyeket a honvédelmi szervezettel fennálló jogviszonyukkal összefüggő jogok gyakorolhatóságának és kötelezettségek teljesíthetőségének, továbbá az adatszolgáltatási kötelezettségek teljesítésének biztosítása.
+- c) a személyi állomány szakszervezeti vagy egyéb érdekképviseleti tagdíjának megállapítása, levonása és a szakszervezet vagy egyéb érdekképviselet részére történő átutalása.
 
 (5) A pénzügyi szakterület által kezelt adatokat az adatkezelő az érintett pénzügyi ellátásával, valamint az ehhez fűződő adatszolgáltatási kötelezettségekkel kapcsolatos törvényekben előírt időtartamig kezeli.
 
@@ -2299,6 +2300,10 @@ részben vagy egészben elengedheti, ha a kötelezett igazolja, hogy a tanulmán
 
 (2) Az (1) bekezdés a) pontja szerinti, a miniszter által vezetett minisztériumot megillető bevétel a honvédelmi szervezet technikai modernizációjára és infrastrukturális fejlesztéseire is felhasználható.
 
+110/N. § (1) A személyi állomány illetményéből a szakszervezeti vagy egyéb érdekképviseleti tagdíj (a továbbiakban: érdekképviseleti tagdíj) levonására a munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvény megfelelően alkalmazandó.
+
+(2) Az érdekképviseleti tagdíj levonásáért és a szakszervezet vagy egyéb érdekképviselet részére történő átutalásáért a honvédtől ellenérték nem követelhető.
+
 ### VI. Fejezet — ZÁRÓ RENDELKEZÉSEK
 
 #### 60. Felhatalmazó rendelkezések
@@ -3141,6 +3146,7 @@ A bejelentésre kötelezett személy
 - 12. a Magyar Egészségügyi Szakdolgozói Kamara részére történő tagdíjátvállalás adatai: a tagság ténye, a hozzájárulás mértéke és összege, a tagság kezdetének és végének dátuma,
 - 13. a honvédelmi szolgálati juttatás és ehhez kapcsolódó további juttatás megállapításával összefüggő adatok,
 - 14. kérelemben foglalt egyéb adatok.
+- 15. a szakszervezeti vagy egyéb érdekképviseleti tagság ténye, a szakszervezet vagy egyéb érdekképviselet megnevezése, szakszervezeti vagy egyéb érdekképviseleti tagdíj mértéke és összege.
 
 ### 17. melléklet a 2022. évi XXI. törvényhez
 

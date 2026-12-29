@@ -310,6 +310,16 @@
     {
       "datum": "2026-10-01",
       "verzio": 144
+    },
+    {
+      "datum": "2026-12-29",
+      "verzio": 145,
+      "modositok": [
+        "2020. évi CXXXV. törvény",
+        "2021. évi CXLVII. törvény",
+        "2022. évi LXXIV. törvény",
+        "2026. évi CV. törvény"
+      ]
     }
   ]
 }

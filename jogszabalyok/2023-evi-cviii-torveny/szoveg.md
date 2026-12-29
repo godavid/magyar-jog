@@ -176,7 +176,7 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 
 (3) A Tanács szakmai tanácsadó testületként
 
-- a) a körforgásos gazdasághoz és a hulladékgazdálkodáshoz kapcsolódóan a fenntartható fejlődési feladatok összehangolásáért felelős miniszter,
+- a) a fenntartható fejlődéssel összefüggő kormányzati feladatok összehangolásáért felelős miniszter,
 - b) a miniszter,
 - c) az informatikáért felelős miniszter,
 - d) a családpolitikáért felelős miniszter,
@@ -231,7 +231,7 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 (3) A Bizottság szakmai tanácsadó testületként
 
 - a) a miniszter,
-- b) a körforgásos gazdasághoz és a hulladékgazdálkodáshoz kapcsolódóan a fenntartható fejlődési feladatok összehangolásáért felelős miniszter,
+- b) a fenntartható fejlődéssel összefüggő kormányzati feladatok összehangolásáért felelős miniszter,
 - c) az informatikáért felelős miniszter,
 - d) a családpolitikáért felelős miniszter,
 - e) a Hatóság elnöke, és

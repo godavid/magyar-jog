@@ -187,6 +187,8 @@ hatósági eljárásokban.
 
 (5) A jogszabályban meghatározott veszélyes áruk légi szállításra történő előkészítésének, valamint a légi úton beérkezett veszélyes áruk nem közvetlenül légi úton történő továbbításának ellenőrzését a Kormány rendeletében kijelölt hatóság (a továbbiakban: a Kormány rendeletében kijelölt hatóság) is végzi.
 
+(6) A légi járművek üzemben tartásához kapcsolódó műszaki követelményeknek és igazgatási eljárásoknak a 216/2008/EK európai parlamenti és tanácsi rendelet értelmében történő rögzítéséről szóló, 2012. október 5-i 965/2012/EU bizottsági rendelet (a továbbiakban: 965/2012/EU bizottsági rendelet) alapján kiadott ETOPS üzemeltetési engedélyezési eljárás esetén az ügyintézési határidő 6 hónap.
+
 3/A. § (1) A légiközlekedési hatóság, vagy az állami célú légiközlekedéssel összefüggő feladatok tekintetében a katonai légügyi hatóság a kérelmező és az eljárás egyéb résztvevője lakcímadatait, az ügyfél által választott kapcsolattartási formára vonatkozó adatot, valamint
 
 - a) a légiközlekedési szakszemélyzet szakszolgálati engedélyével összefüggésben a kérelmező a tevékenység ellátásához szükséges alkalmasság igazolása céljából az igazoláshoz szükséges egészségi állapotára, kóros szenvedélyére vonatkozó adatait, a vizsgaeredményeket, alkalmassági minősítéseket, képesítéseket, továbbá, amennyiben a szakszolgálati engedély kiadásának feltétele, a nyelvvizsga eredményeket,
@@ -201,7 +203,7 @@ hatósági eljárásokban.
 
 a légiközlekedés biztonsága, a tevékenység ellátásához szükséges alkalmasság igazolása valamint a véglegessé vált döntésben foglaltak ellenőrzése céljából, a kiadott engedély hatályának időtartama alatt kezeli.
 
-(1a) A távoli pilóták képzésére jogosult szervezet a képzésre jelentkező személy természetes személyazonosító adatait a képzésre jelentkezéstől a képzés befejezését követően öt évig kezelheti. A távoli pilóták vizsgáztatására kijelölt szervezet jogosult a vizsgázó természetes személyazonosító adatait, valamint abban az esetben, ha a vizsgára jelentkezésnek az feltétele, az egészségi állapotra, kóros szenvedélyre vonatkozó különleges adatait kezelni, továbbá a vizsgaeredményeket – ezek hitelességének utólagos igazolása céljából – a kompetenciatanúsítvány időbeli hatályának megszűnését követő öt évig nyilvántartani.
+(1a) A távoli pilóták képzésére jogosult szervezet a képzésre jelentkező személy természetes személyazonosító adatait a képzésre jelentkezéstől a képzés befejezését követően öt évig kezelheti. A távoli pilóták vizsgáztatására kijelölt szervezet jogosult a vizsgázó természetes személyazonosító adatait, lakcímadatait, kapcsolattartási adatait, állampolgárságra vonatkozó adatait, valamint abban az esetben, ha a vizsgára jelentkezésnek az feltétele, az egészségi állapotra, kóros szenvedélyre vonatkozó különleges adatait kezelni, továbbá a vizsgaeredményeket – ezek hitelességének utólagos igazolása céljából – a kompetenciatanúsítvány időbeli hatályának megszűnését követő öt évig nyilvántartani.
 
 (2) A légiközlekedési hatóság az általa tanúsított vizsgáztatókról vezetett nyilvántartását honlapján közzéteszi. A nyilvántartás az engedélyben foglalt adatokat és a vizsgáztató elérhetőségeit tartalmazza azokkal a feladatkörökkel, amelyre tanúsítást kaptak.
 
@@ -229,7 +231,7 @@ jogosult hatósági eljárás esetén, a döntés véglegessé válásának idő
 
 (9) A pilóta nélküli légijárművekre vonatkozó szabályok megsértése miatt indult eljárással összefüggésben az eljáró hatóság a pilóta nélküli légijárművet használatba adó üzembentartó és a pilóta nélküli légijárművet használatba vevő, valamint távoli pilóta természetes személy esetén a személyazonosító adataira, lakcímére, jogi személy esetén annak megnevezésére, székhelyére vonatkozó adatokat az eljárás lefolytatása, a tényállás megállapítása és a döntés meghozatala, a jogorvoslati eljárások lefolytatása érdekében a pilóta nélküli légijárművekre vonatkozó szabályok megsértése miatt indult eljárás kezdetétől kezeli a döntés véglegessé válásától számított öt év elteltéig.
 
-(10) A légiközlekedési vizsgaközpont az e törvényben, valamint az e törvény felhatalmazása alapján kiadott jogszabályokban meghatározott vizsgáztatási tevékenységével összefüggésben jogosult a vizsgára jelentkező és a vizsgát tett személy természetes személyazonosító adatait, képesítéssel kapcsolatos adatait kezelni és ezek hitelességének utólagos igazolása céljából – uniós jogi aktus vagy törvény eltérő rendelkezése hiányában – nyilvántartani a vizsga teljesítését követő 40 évig.
+(10) A légiközlekedési vizsgaközpont az e törvényben, valamint az e törvény felhatalmazása alapján kiadott jogszabályokban meghatározott vizsgáztatási tevékenységével összefüggésben jogosult a vizsgára jelentkező és a vizsgát tett személy természetes személyazonosító adatait, lakcímadatait, kapcsolattartási adatait, állampolgárságra vonatkozó adatait és képesítéssel kapcsolatos adatait kezelni és ezek hitelességének utólagos igazolása céljából – uniós jogi aktus vagy törvény eltérő rendelkezése hiányában – nyilvántartani a vizsga teljesítését követő 40 évig.
 
 (11) A légiközlekedési hatóság a 61/A. § (2) bekezdésében meghatározott légiforgalmi szolgálatot tájékoztatja
 
@@ -279,6 +281,8 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 (4) A légiközlekedési hatóság a polgári légiközlekedés védelmének szabályait megállapító kormányrendeletben foglalt feladatainak ellátása érdekében – nemzetközi szerződésben foglaltakkal, valamint az egységes légiközlekedés-védelmi követelményrendszer végrehajtásához szükséges intézkedések meghatározásáról szóló uniós jogi aktusokkal összhangban – a 67. § (1) bekezdésben foglalt szervezetekre és személyekre, illetve ezek meghatározott körére vonatkozóan nemzeti légiközlekedés-védelmi határozatot bocsáthat ki.
 
+(4a) A légiközlekedési hatóság – az (1)–(4) bekezdés hatálya alá nem tartozó esetekben – a repülés biztonságát közvetlenül veszélyeztető helyzet elhárítása érdekében repülésbiztonsági határozatot hoz, amelyben a veszélyhelyzet elhárításához feltétlenül szükséges mértékben kötelezettséget állapíthat meg, veszélyeztető tevékenység végzését korlátozhatja vagy megtilthatja, továbbá azonnal végrehajtható intézkedést rendelhet el, amelynek keretében kötelezettséget állapíthat meg, tevékenység végzését korlátozhatja.
+
 (5) A légiközlekedési hatóság az (1)–(4) bekezdésben meghatározott határozatot ad ki, ha az engedélyes bejelentése alapján, vagy ha eljárása során hivatalból észleli, hogy az eszköz, berendezés, alkatrész vagy eljárás hibája következtében a légiközlekedés biztonságát veszélyeztető helyzet áll fenn.
 
 (6) Az (1)–(4) bekezdésben meghatározott határozat az alábbiakat is tartalmazza:
@@ -290,9 +294,9 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 (7)
 
-(8) Az (1)–(4) bekezdésben meghatározott határozat anyagi jogi okból történő módosítása vagy visszavonása, illetve közigazgatási per eredményeként történő hatályon kívül helyezése esetén a légiközlekedési hatóság azonos tényállás alapján más ügyekben hozott határozatait megfelelően módosítja vagy visszavonja.
+(8) Az (1)–(4a) bekezdésben meghatározott határozat anyagi jogi okból történő módosítása vagy visszavonása, illetve közigazgatási per eredményeként történő hatályon kívül helyezése esetén a légiközlekedési hatóság azonos tényállás alapján más ügyekben hozott határozatait megfelelően módosítja vagy visszavonja.
 
-(9) Az (1)–(3) bekezdésben meghatározott határozatokat a légiközlekedési hatóság a honlapján, a Magyar Közlöny mellékleteként megjelenő Hivatalos Értesítőben közzéteszi, valamint az (1) bekezdés szerinti határozatot az Európai Repülésbiztonsági Ügynökségnek tájékoztatás céljából megküldi.
+(9) Az (1)–(4) bekezdésben, valamint a (4a) bekezdésben meghatározott határozatokat a légiközlekedési hatóság a honlapján, a Magyar Közlöny mellékleteként megjelenő Hivatalos Értesítőben közzéteszi, valamint az (1) bekezdés szerinti határozatot az Európai Repülésbiztonsági Ügynökségnek tájékoztatás céljából megküldi.
 
 (10) A légiközlekedési hatóság meghatározza és honlapján közzéteszi azokat az általa készített kérelem-formanyomtatványokat és kitöltési útmutatókat, amelyeket az eljárás indításához az ügyfél használni köteles, továbbá
 
@@ -371,12 +375,14 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 (4) A (3) bekezdéstől eltérően a magyar légtérben a médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvény 136. §-a szerinti jogi személy közszolgálati médiaszolgáltatási feladatai ellátása érdekében működtetett pilóta nélküli légijármű lakott terület felett eseti légtér kijelölése nélkül jogosult UAS-műveletet végrehajtani, továbbá a környezetvédelmi érdekből korlátozott légtérben is UAS-műveletet végrehajtani, a kormányhivatal előzetes tájékoztatása mellett.
 
+(5) Az (1) bekezdés a)–f) pontjában meghatározott légterekre vonatkozó információk a magyar légiforgalmi tájékoztató kiadványban (Aeronautical Information Publication – AIP) kerülnek közzétételre.
+
 ### A magyar légtér igénybevétele
 
 6. § (1) A magyar légteret az a légijármű veheti igénybe,
 
 - a) amely felségjellel és lajstromjellel, illetőleg jogszabályban meghatározott egyéb azonosító jelzéssel rendelkezik, továbbá
-- b) amelynek vezetője a légiközlekedési hatóság, illetve a katonai légügyi hatóság által kiadott szakszolgálati engedéllyel rendelkezik, repülőeszköz és pilóta nélküli légijármű esetében a jogszabályban meghatározott feltételeknek megfelel.
+- b) amelynek vezetője a légiközlekedési hatóság, illetve a katonai légügyi hatóság által kiadott szakszolgálati engedéllyel rendelkezik, repülőeszköz és pilóta nélküli légijármű, valamint állami repülőeszköz és pilóta nélküli állami légijármű esetében a jogszabályban meghatározott feltételeknek megfelel.
 
 (2) Az (1) bekezdés b) pontja szerinti feltétel nem vonatkozik a kiképzés ideje alatt légijárművezető-növendék által vezetett légijárműre, valamint az állami célú légiközlekedésben a szakszolgálati engedély megszerzésére, megújítására irányuló képzés, vagy típus átképzés alatt álló személy által vezetett állami légijárműre.
 
@@ -397,7 +403,9 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 (5) A magyar légtérben a pilóta nélküli légijármű-rendszerek távirányításához szükséges berendezést és a pilóta nélküli légijárműre rögzített hasznos teher vagy bármilyen eszköz adatkommunikációjához szükséges berendezést üzemeltetni a nemzeti frekvenciafelosztásról, valamint a Nemzeti Média és Hírközlési Hatóság elnökének a frekvenciasávok felhasználási szabályairól szóló rendeletének megfelelően lehet.
 
-(6) A magyar légtér pilóta nélküli légijárművel és pilóta nélküli állami légijárművel jogszerűen végrehajtott UAS-műveletre – ide nem értve a zárt térben az ingatlan tulajdonosának vagy használójának jóváhagyásával végrehajtott UAS-műveletet – a pilóta nélküli légijárművek használatát támogató, az aktuális légtér információkat és egyéb korlátozásokat tartalmazó honlap és mobilalkalmazás kormányrendeletben meghatározott használatával vehető igénybe.
+(6) A magyar légtér pilóta nélküli légijárművel és kormányrendeletben meghatározott esetben pilóta nélküli állami légijárművel jogszerűen végrehajtott UAS-műveletre – ide nem értve a zárt térben az ingatlan tulajdonosának vagy használójának jóváhagyásával végrehajtott UAS-műveletet – a pilóta nélküli légijárművek használatát támogató, az aktuális légtér információkat és egyéb korlátozásokat tartalmazó honlap és mobilalkalmazás kormányrendeletben meghatározott használatával vehető igénybe.
+
+(7) Az állami repülőeszköz akkor veheti igénybe a magyar légteret és a légiközlekedésben akkor vehet részt, ha az üzemben tartóját a katonai légügyi hatóság nyilvántartásba vette és jogszabályban meghatározott feltételeknek megfelel.
 
 7. § (1) Külföldi állami légi járműnek a magyar légtérbe való berepülése iránti kérelmet – a (3) és (4) bekezdésben foglalt kivétellel – a külpolitikáért felelős miniszternek kell benyújtani. A külpolitikáért felelős miniszter a kérelmet a magyar légtér igénybevételéről szóló kormányrendeletben meghatározott módon továbbítja a légiközlekedési hatóságnak.
 
@@ -449,6 +457,7 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 - a) a magyar állami légijárművet,
 - b) kormányrendeletben meghatározott esetben és feltételek szerint a pilóta nélküli állami légijárművet, illetve a pilóta nélküli állami légijármű üzemben tartóját.
+- c) az állami repülőeszköz üzemben tartóját.
 
 (3) A lajstromba és a katonai légügyi hatóság nyilvántartásába vett légijármű magyar légijárműnek minősül.
 
@@ -472,7 +481,7 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 - a) a típusalkalmassági követelményeknek, így
   - aa) a légijárművön esetlegesen végrehajtott módosítások megfelelnek az illetékes hatóság által jóváhagyott vagy elfogadott kiegészítő típusalkalmassági bizonyítványnak, tanúsítványnak, és
-  - ab) a légijárművön végrehajtott módosításokat az előírásoknak megfelelően dokumentálták és a felépített komponensek megfelelnek az alkalmazott típusalkalmassági és kiegészítő típusalkalmassági bizonyítványok tulajdonosai által kiadott előírásoknak, és
+  - ab) a légijárművön esetlegesen végrehajtott módosításokat az előírásoknak megfelelően dokumentálták és a felépített komponensek megfelelnek az alkalmazott típusalkalmassági és kiegészítő típusalkalmassági bizonyítványok tulajdonosai által kiadott előírásoknak, vagy
 - b) a jóváhagyott repülési feltételeknek.
 
 14. § (1) A légijárművet, a repülőeszközt a lajstromból törölni kell, ha
@@ -597,7 +606,7 @@ vezetett nyilvántartások adatait a nemzetbiztonsági szolgálatokról szóló 
 
 18. § (1) A magyar állami légijármű felségjele a piros-fehér-zöld színjelzés. A szövetséges fegyveres erők kötelékében alkalmazni tervezett állami légijárműveken alacsony láthatóságú felségjel felfesthető. Az állami légijármű jelzéseinek részletes szabályait a Kormány rendeletben szabályozza.
 
-(2) Az állami légi jármű nyilvántartásának szabályait a Kormány rendeletben állapítja meg.
+(2) Az állami légi jármű, a pilóta nélküli állami légijármű, a pilóta nélküli állami légijármű üzemben tartója és az állami repülőeszköz üzemben tartója nyilvántartásának szabályait a Kormány rendeletben állapítja meg.
 
 ### II. Fejezet — Engedélyek és bejelentési kötelezettség
 
@@ -1171,7 +1180,7 @@ vagy légiközlekedéssel összefüggő tevékenység
 - a) típusalkalmassági tanúsítvánnyal vagy
 - b) egyedi repülési engedéllyel.
 
-(2) Az állami célú légiközlekedésben légijármű, a pilóta nélküli állami légijárművek repüléséről szóló kormányrendeletben meghatározott esetben a pilóta nélküli állami légijármű, valamint egyes légiközlekedéssel kapcsolatos eszköz abban az esetben tartható üzemben, ha olyan típushoz tartozik, amelyre a katonai légügyi hatóság típusalkalmassági bizonyítványt adott ki.
+(2) Az állami célú légiközlekedésben légijármű, a pilóta nélküli állami légijárművek repüléséről szóló kormányrendeletben meghatározott esetben a pilóta nélküli állami légijármű abban az esetben tartható üzemben, ha olyan típushoz tartozik, amelyre a katonai légügyi hatóság típusalkalmassági bizonyítványt adott ki.
 
 (3) A típusalkalmassági tanúsítvány és a katonai légügyi hatóság által kiadott típusalkalmassági bizonyítvány igazolja, hogy a légijármű, pilóta nélküli állami légijármű, vagy a légiközlekedéssel kapcsolatos eszköz típusa megfelel a légiközlekedés-biztonság előírásainak.
 
@@ -1193,15 +1202,15 @@ vagy légiközlekedéssel összefüggő tevékenység
 - a) megfelelőségi tanúsítvánnyal vagy
 - b) korlátozott megfelelőségi tanúsítvánnyal.
 
-(2) Amennyiben az állami célú légiközlekedésben a katonai légügyi hatóság a légijárművet az első üzembe helyezése előtt saját vizsgálata alapján is alkalmasnak találja a rendeltetésszerű használatra, és a légijármű megfelel a típusalkalmassági bizonyítványban előírt követelményeknek, akkor a légijárműre légialkalmassági bizonyítványt ad ki.
+(2) Amennyiben az állami célú légiközlekedésben a katonai légügyi hatóság a légijárművet az első üzembe helyezése előtt saját vizsgálata alapján is alkalmasnak találja a rendeltetésszerű használatra, és a légijármű megfelel a típusalkalmassági bizonyítványban előírt követelményeknek, akkor a légijárműre katonai légialkalmassági bizonyítványt, továbbá katonai légialkalmassági felülvizsgálati bizonyítványt ad ki.
 
-(3) A légiközlekedési hatóság az európai uniós és a nemzeti előírásoknak való megfelelés esetén, az állami célú légiközlekedéssel összefüggő feladatok tekintetében a katonai légügyi hatóság az állami légijárművek nyilvántartásáról, gyártásáról és javításáról, valamint a típus- és légialkalmasságáról szóló miniszteri rendeletben foglalt feltételeknek való megfelelés esetén a légijármű légialkalmasságának vizsgálata során elfogadja más állam hatóságának a légialkalmasságot tanúsító igazolását.
+(3) A légiközlekedési hatóság az európai uniós és a nemzeti előírásoknak való megfelelés esetén, az állami célú légiközlekedéssel összefüggő feladatok tekintetében a katonai légügyi hatóság az állami légijárművek nyilvántartásáról, gyártásáról és javításáról, valamint a típus- és légialkalmasságáról szóló kormányrendeletben foglalt feltételeknek való megfelelés esetén a légijármű légialkalmasságának vizsgálata során elfogadja más állam hatóságának a légialkalmasságot tanúsító igazolását.
 
-(4) A légialkalmassági tanúsítvány határozatlan időtartamig érvényes. A légialkalmassági felülvizsgálati tanúsítvány egy évig érvényes, és a légijárművek gyártásáról, építéséről és műszaki alkalmasságáról szóló miniszteri rendeletben meghatározott feltételek mellett két alkalommal meghosszabbítható alkalmanként további egy évvel. Az állami célú légiközlekedésben a légialkalmassági bizonyítvány határozott időtartamig érvényes, időbeli hatályát a katonai légügyi hatóság időszakos alkalmassági vizsgálat után meghosszabbíthatja.
+(4) A légialkalmassági tanúsítvány határozatlan időtartamig érvényes. A légialkalmassági felülvizsgálati tanúsítvány egy évig érvényes, és a légijárművek gyártásáról, építéséről és műszaki alkalmasságáról szóló miniszteri rendeletben meghatározott feltételek mellett két alkalommal meghosszabbítható alkalmanként további egy évvel. Az állami célú légiközlekedésben a katonai légialkalmassági bizonyítvány visszavonásig érvényes. A katonai légialkalmassági felülvizsgálati bizonyítvány legfeljebb egy évig érvényes, és időbeli hatálya kormányrendeletben meghatározott feltételek mellett két alkalommal meghosszabbítható alkalmanként legfeljebb egy évvel.
 
-(5) A légialkalmassági tanúsítvány, valamint a katonai légügyi hatóság által kiadott légialkalmassági bizonyítvány hatályának fennállása alatt biztosítani kell a légijármű jogszabályban meghatározott folyamatos légialkalmasságának fenntartását. A légialkalmassági vizsgálatot soron kívül akkor is el kell végezni, ha a légijárművön a légialkalmasságot befolyásoló – külön jogszabályban meghatározott – javítást vagy módosítást végeztek.
+(5) A légialkalmassági tanúsítvány, valamint a katonai légügyi hatóság által kiadott katonai légialkalmassági felülvizsgálati bizonyítvány hatályának fennállása alatt biztosítani kell a légijármű jogszabályban meghatározott folyamatos légialkalmasságának fenntartását. A légialkalmassági vizsgálatot, valamint a légialkalmassági felülvizsgálatot soron kívül akkor is el kell végezni, ha a légijárművön a légialkalmasságot befolyásoló – jogszabályban meghatározott – javítást vagy módosítást végeztek.
 
-(6) Amennyiben a légijárművet a lajstromból törlik, a légialkalmassági tanúsítványa vagy a katonai légügyi hatóság által kiadott légialkalmassági bizonyítványa hatályát veszti.
+(6) Amennyiben a légijárművet a lajstromból, vagy állami légijármű esetén az állami légijármű nyilvántartásból törlik, a légialkalmassági tanúsítványa vagy a katonai légügyi hatóság által kiadott katonai légialkalmassági bizonyítványa, katonai légialkalmassági felülvizsgálati bizonyítványa hatályát veszti.
 
 (7)
 
@@ -1313,6 +1322,8 @@ köteles elhelyezni és karbantartani.
 
 (3) Szakszolgálati engedély nélkül vezethető repülőeszközt az vezethet, aki teljesíti a légijármű és a repülőeszköz személyzet, valamint a repülésüzemi tiszt képzéséről, vizsgáztatásáról, engedélyeiről és a képzésükben részt vevő képző szervezetek engedélyezéséről szóló miniszteri rendeletben az adott repülőeszköz vonatkozásában előírt követelményeket, továbbá rendelkezik a polgári légiközlekedési személyzet egészségi alkalmasságának feltételeiről, valamint az egészségi alkalmasság megállapítását végző szervek kijelölésének és tevékenységének szabályairól szóló miniszteri rendeletben meghatározott, érvényes orvosi minősítéssel.
 
+(3a) Állami repülőeszközt az vezethet, aki az adott repülőeszköz vonatkozásában teljesíti a honvédelemért felelős miniszternek a hivatásos és a szerződéses katonai szolgálatra való egészségi, pszichikai és fizikai alkalmassági követelmények és ellenőrzésük keretszabályairól szóló rendeletében meghatározott követelményeket.
+
 (4) A repülések végrehajtásának részletes szabályait a miniszter a honvédelemért felelős miniszterrel egyetértésben rendeletben állapítja meg.
 
 (5) Az állami repülések céljára kijelölt légterekben végrehajtott repülések szabályait a honvédelemért felelős miniszter – a miniszterrel, a rendészetért felelős miniszterrel és a polgári nemzetbiztonsági szolgálatok irányításáért felelős miniszterrel egyetértésben – rendeletben állapítja meg.
@@ -1362,6 +1373,8 @@ köteles elhelyezni és karbantartani.
 
 (2) A repülőeszköz parancsnoka a légijármű vezetője.
 
+(2a) Az állami repülőeszköz parancsnoka az állami repülőeszköz vezetője.
+
 (3) A pilóta nélküli légijármű parancsnoka a légijármű vezetője.
 
 (3a) A pilóta nélküli állami légijármű parancsnoka a pilóta nélküli állami légijármű kezelője.
@@ -1397,6 +1410,8 @@ köteles elhelyezni és karbantartani.
 - b) a repülés, illetve az utasok biztonságát veszélyeztető cselekmény esetén a cselekmény folytatásában az elkövető megakadályozása;
 - c) a légijárművön elkövetett bűncselekmény esetén — külföldön — a nyomozóhatóságot megillető intézkedések alkalmazása;
 - d) abban az esetben, ha más légijármű vagy tengeri jármű veszélybe került — utasainak és személyzetének veszélyeztetése nélkül — az adott helyzetben szükséges és teljesíthető segítség nyújtása.
+
+(3) A légijármű parancsnoka az (EU) 2018/1139 európai parlamenti és tanácsi rendelet hatálya alá nem tartozó légijárművek esetében köteles betartani a légijármű típusra a légiközlekedési hatóság vagy más állam légiközlekedési hatósága által jóváhagyott kézikönyvet.
 
 59. § A parancsnok köteles
 
@@ -1538,29 +1553,7 @@ a felhasználói fiókja érvényességi idejének lejártától számított 60 
 
 63/D. § A munkáltató az (EU) 2015/340 bizottsági rendelet IV. melléklet A. alrész 1. szakasz ATCO.MED.A.020 pontjának, továbbá az (EU) 2017/373 bizottsági végrehajtási rendelet IV. melléklet ATS.OR.305 pontjának és XIII. melléklet A. alrészének végrehajtása érdekében ellenőrzési rendszert alakít ki.
 
-63/E. § (1) Az e törvény 61/A. § (2) bekezdésében meghatározott munkáltatónál a sztrájkról szóló 1989. évi VII. törvény 4. § (2) bekezdésében meghatározott még elégséges szolgáltatás mértéke a munkabeszüntetéssel érintett időszakra vetítve
-
-- a) a Budapest CTA légterében a Körzeti Irányítás (ACC) esetében – a légiforgalmi szolgáltatási (ATM) hálózati funkciók végrehajtására vonatkozó részletes szabályok megállapításáról és a 677/2011/EU bizottsági rendelet hatályon kívül helyezéséről szóló 2019. január 24-i 2019/123/EU bizottsági végrehajtási rendelet alapján – a kijelölt hálózatirányító (a továbbiakban: Network Manager) által az adott napon a sztrájkkal érintett időszakra megadott forgalmi igényhez rendelt szektorok kapacitásának 75%-a;
-- b) a Budapest Liszt Ferenc Nemzetközi Repülőtér (a továbbiakban: LHBP) Torony Irányítása esetében az LHBP-re rendelkezésre álló futópályához tartozó, a Network Manager felé előzetesen megadott érkező kapacitás 75%-a, továbbá az összes induló járat;
-- c) a Budapest Közelkörzeti Irányítás (APP) esetében a b) pontban meghatározott kapacitás, valamint a teljes átrepülő forgalom;
-- d) a Magyarország Kormánya és a Koszovói Nemzetközi Biztonsági Erő (KFOR) között a Koszovó felett kijelölt légtérben egyes léginavigációs szolgálatok nyújtásáról és egyéb kapcsolódó tevékenységek ellátásáról szóló Végrehajtási Megállapodás kihirdetéséről szóló 2013. évi CCXLVIII. törvény alapján nyújtott szolgáltatás esetében a Network Manager által az adott napon a sztrájkkal érintett időszakra megadott forgalmi igényhez rendelt szektorok kapacitásának 75%-a;
-- e) a Körzeti Repüléstájékoztatás (FIC) esetében a nemzetközi VFR repülések és a nem ellenőrzött légtérben végrehajtott IFR repülések kezelése, valamint a belföldi VFR repülések kezelése legalább napi 6 órában azzal, hogy a belföldi VFR repülések kötelező kezelésére vonatkozó időszakot a sztrájk alatt a munkáltató jogosult meghatározni.
-
-(2) Az (1) bekezdésben meghatározott kapacitásértéknek megfelelően szolgáltatásban részesülő légijárművek számát tört szám esetén felfelé kerekítve kell meghatározni.
-
-(3) Az (1) bekezdésben meghatározott szolgáltatásokon túlmenően a munkabeszüntetés ideje alatt is teljes körűen kell biztosítani a kutató-mentő repülések, egészségügyi és mentőrepülések, az állami célú légiközlekedés, az állam- vagy kormányfőt szállító repülések, a tűzoltási célú repülések, a bajba jutott légijárművek, a humanitárius célú repülések, továbbá valamely humánjárvány megelőzését és következményeinek elhárítását biztosító légijárművek léginavigációs kiszolgálását.
-
-(4) A léginavigációs szolgáltatást nyújtó munkavállalók az (1) bekezdésben meghatározott szolgáltatási mérték teljesülését saját munkakörükben kötelesek biztosítani.
-
-(5) A még elégséges szolgáltatás mértékét a munkabeszüntetés szervezői és a munkáltató közös megállapodásukban az (1) bekezdésben meghatározott mértéket meghaladóan is meghatározhatják.
-
-(6) Az (1) bekezdésben meghatározott mértéket a munkabeszüntetés teljes ideje alatt óránkénti bontásban kell teljesíteni.
-
-(7) A munkabeszüntetés szervezői a sztrájkot annak megkezdése előtt legalább 5 nappal kötelesek írásban bejelenteni a munkáltató részére.
-
-(8) Azonos kollektív munkaügyi vitához tartozó munkabeszüntetés – a figyelmeztető sztrájkon túlmenően – legfeljebb három napig tarthat azzal, hogy a sztrájk időtartama legfeljebb napi hat óra lehet.
-
-(9) Ha a munkabeszüntetésben résztvevők az (1)–(8) bekezdés szerinti szolgáltatás nyújtását akadályozzák vagy ellehetetlenítik, a munkáltató a munkabeszüntetés szervezőivel és résztvevőivel szemben kártérítési igénnyel élhet, továbbá jogosult a vele szemben harmadik fél által érvényesített kárigényeket rájuk továbbhárítani.
+#### 63/E. §
 
 63/F. § (1) A 61/A. § (3) bekezdés j) pontja szerinti feladatot a polgári légiforgalmi irányító szolgálat az általa foglalkoztatott légiforgalmi irányító és körzeti repüléstájékoztató közreműködésével látja el.
 
@@ -1641,7 +1634,7 @@ fennmaradó részét. A megszüntetés időpontját követően a felek köthetne
 
 ### VI/A. Fejezet — REPÜLÉSBIZTONSÁGI SZERVEZETEK
 
-65/A. § (1) A légiközlekedés biztonsága érdekében annak a polgári légijármű üzemben tartónak, karbantartó szervezetnek, légi járművet és légiközlekedéssel kapcsolatos eszközt tervező és gyártó szervezetnek, repülőtér üzemben tartónak, valamint földi kiszolgáló szervezetnek, – kivéve, aki a 2018/1139/EU európai parlamenti és tanácsi rendelet rendelkezései alapján Repülésbiztonság-irányítási Rendszer működtetésére köteles – repülésbiztonsági szervezetet kell fenntartania, vagy a feladat ellátására más szervezettel szerződést kell kötnie.
+65/A. § (1) A légiközlekedés biztonsága érdekében annak a polgári légijármű üzemben tartónak, karbantartó szervezetnek, légi járművet és légiközlekedéssel kapcsolatos eszközt tervező és gyártó szervezetnek, repülőtér üzemben tartónak, tanúsító szervezetnek, valamint földi kiszolgáló szervezetnek, – kivéve, aki a 2018/1139/EU európai parlamenti és tanácsi rendelet rendelkezései alapján Repülésbiztonság-irányítási Rendszer működtetésére köteles – repülésbiztonsági szervezetet kell fenntartania, vagy a feladat ellátására más szervezettel szerződést kell kötnie.
 
 (2) Az (1) bekezdésben meghatározott szervezet engedélyét a légiközlekedési hatóság adja ki. A légiközlekedési hatóság – a légi-, a vasúti és a víziközlekedési balesetek és egyéb közlekedési események szakmai vizsgálatáról szóló törvényben meghatározott szakmai vizsgálattal összefüggésben történő kapcsolattartás biztosítása céljából – tájékoztatja az illetékes közlekedésbiztonsági szervet a kiadott, felfüggesztett és visszavont engedélyekről.
 
@@ -1651,7 +1644,7 @@ fennmaradó részét. A megszüntetés időpontját követően a felek köthetne
 
 (4) A repülésbiztonsági szervezetek működésével kapcsolatos részletes szabályokat a Kormány rendeletben állapítja meg.
 
-65/B. § (1) A légiközlekedés biztonsága érdekében az állami légijármű üzembentartójának és üzemeltetőjének, az állami repülések céljára szolgáló és a közös felhasználású repülőtér üzemeltetőjének, a légvédelmi irányító és a katonai légiforgalmi szolgálatnak, a pilóta nélküli állami légijármű repüléséről szóló kormányrendeletben meghatározott esetben a pilóta nélküli állami légijármű üzemben tartójának a vezetőjük közvetlen alárendeltségében repülésbiztonsági szervezetet kell fenntartania, vagy a feladat ellátására más szervezettel szerződést kell kötnie.
+65/B. § (1) A légiközlekedés biztonsága érdekében az állami légijármű üzembentartójának és üzemeltetőjének, az állami repülések céljára szolgáló és a közös felhasználású repülőtér üzemeltetőjének, a légvédelmi irányító és a katonai légiforgalmi szolgálatnak, a pilóta nélküli állami légijármű repüléséről szóló kormányrendeletben meghatározott esetben a pilóta nélküli állami légijármű üzemben tartójának, valamint az állami repülőeszköz üzembentartójának a vezetőjük közvetlen alárendeltségében repülésbiztonsági szervezetet kell fenntartania, vagy a feladat ellátására más szervezettel szerződést kell kötnie.
 
 (2) Az (1) bekezdés szerinti repülésbiztonsági szervezet működési engedélyét a katonai légügyi hatóság adja ki, amely a kiadott, felfüggesztett és visszavont engedélyekről tájékoztatja az állami közlekedésbiztonsági szervet.
 
@@ -1973,15 +1966,18 @@ céljából is felhasználható.
 
 (3) A kötelező felelősségbiztosítás az üzemben tartó által a légijármű vezetésével vagy a fedélzeten egyéb szolgálat teljesítésével megbízott személyek által feladatuk ellátása során harmadik személynek okozott károk megtérítésére is kiterjed.
 
+(4) Állami légijármű, pilóta nélküli állami légijármű és állami repülőeszköz üzemben tartása – harmadik személynek okozott kár megtérítése céljából fennálló – felelősségbiztosítási fedezet nélkül végezhető. Az állami légijármű, pilóta nélküli állami légijármű és állami repülőeszköz által harmadik személynek okozott kár megtérítéséért az üzembentartó tartozik felelősséggel.
+
 70. § A kötelező felelősségbiztosítás szabályait a Kormány rendeletben határozza meg.
 
 ## NYOLCADIK RÉSZ — FOGALOMMEGHATÁROZÁSOK
 
 71. § A törvény alkalmazásában
 
-- 1. állami célú légiközlekedés: a honvédelmi, a nemzetbiztonsági, a vámhatósági és a rendvédelmi célú légiközlekedés, amely végezhető állami légijárművel, pilóta nélküli állami légijárművel, valamint polgári légijárművel, vagy pilóta nélküli légijárművel abban az esetben, ha a repülés honvédelmi, nemzetbiztonsági, vámhatósági vagy rendvédelmi célt szolgál;
-- 2. állami légijármű: a honvédelemért felelős miniszter rendeletében meghatározott nyilvántartásba bejegyzett, honvédelmi, vám, rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok vagy a rendvédelmi feladatot ellátó szervek céljára szolgáló légijármű;
+- 1. állami célú légiközlekedés: a honvédelmi, a nemzetbiztonsági, a vámhatósági és a rendvédelmi célú légiközlekedés, amely végezhető állami légijárművel, pilóta nélküli állami légijárművel, valamint polgári légijárművel, repülőeszközzel vagy pilóta nélküli légijárművel abban az esetben, ha a repülés honvédelmi, nemzetbiztonsági, vámhatósági vagy rendvédelmi célt szolgál;
+- 2. állami légijármű: a kormányrendeletben meghatározott nyilvántartásba bejegyzett, honvédelmi, vám, rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok vagy a rendvédelmi feladatot ellátó szervek céljára szolgáló légijármű;
 - 2a. külföldi állami légijármű: a nemzetközi polgári repülésről Chicagóban, az 1944. évi december hó 7. napján aláírt Egyezmény és az annak módosításáról szóló jegyzőkönyvek kihirdetéséről szóló 1971. évi 25. törvényerejű rendelet 3. cikk b) pontjában meghatározott, a katonai, a vám- és a rendőri szervek repülései céljára szolgáló külföldi légijármű, ide nem értve a külföldi állam- és kormányfők, kormánytagok és hasonlóan magas állami tisztséget viselő személyek szállítását végző légijárműveket;
+- 2b. állami repülőeszköz: honvédelmi, nemzetbiztonsági, vám, rendvédelmi vagy rendvédelmi feladatot ellátó szervek céljára szolgáló, kormányrendeletben meghatározott üzemben tartó által üzemben tartott ejtőernyő, ide nem értve a személyi mentőernyőt és a teher kijuttatására szolgáló ejtőernyőt;
 - 3. ellenőrzött repülőtér: olyan repülőtér, ahol a repülőtéri forgalom részére légiforgalmi irányító szolgálatot, állami repülések céljára szolgáló repülőtér esetében katonai légiforgalmi irányító szolgálatot, közös felhasználású repülőtér esetében olyan légiforgalmi irányító szolgálatot biztosítanak, amely mind a polgári, mind a katonai előírásoknak megfelel;
 - 3a. gazdálkodó szervezet: a polgári perrendtartásról szóló törvény szerinti gazdálkodó szervezet;
 - 3b. állami befolyás alatt álló gazdasági társaság: olyan gazdasági társaság, amelyben az állam a Ptk. 8:2. §-a szerinti befolyással rendelkezik;
@@ -1999,7 +1995,7 @@ céljából is felhasználható.
   - e) a légijármű sport-, valamint magáncélú alkalmazása,
   - f) a vállalati célú légiközlekedés,
   - g) a légiközlekedési szakszemélyzet gyakorlati repülő kiképzése,
-  - h) a légvédelmi készenléti repülések kivételével az állami légijárművel végzett repülés;
+  - h) a légvédelmi készenléti repülések kivételével az állami légijárművel, pilóta nélküli állami légijárművel vagy állami repülőeszközzel végzett repülés;
 - 11. légiközlekedéssel kapcsolatos eszköz: jogszabályban meghatározott, légijárműnek nem minősülő, a légiközlekedést elősegítő, illetőleg kiszolgáló berendezés, gép vagy szerkezet, amely a légiközlekedés biztonságára hatást gyakorolhat;
 - 12. légiközlekedéssel összefüggő tevékenység:
   - a) a légijármű, légijármű komponens, valamint a légiközlekedéssel kapcsolatos eszköz gyártása, valamint karbantartása,
@@ -2038,7 +2034,7 @@ céljából is felhasználható.
 - 39. repülőeszköz: a siklórepülő eszköz, az ultralight repülőgép, az ultralight helikopter, a könnyű autogiro és az ejtőernyő;
 - 40. siklórepülő eszköz: a légijárművek gyártásáról, építéséről és műszaki alkalmasságáról szóló miniszteri rendeletben meghatározott sárkányrepülő eszköz vagy siklóernyő;
 - 41. közös felhasználású repülőtér: olyan, elsősorban az általános légiforgalomtól eltérő légijármű-mozgásokat kiszolgáló közforgalom számára nyitva nem álló repülőtér, amely kialakítása folytán rendelkezik a polgári légiközlekedés szabályainak megfelelő, polgári légiközlekedési tevékenység céljára szolgáló területtel, és amelyre eltérő rendelkezés hiányában az állami repülések céljára szolgáló repülőterekre vonatkozó jogszabályokat kell alkalmazni.
-- 42. pilóta nélküli állami légijármű: honvédelmi, nemzetbiztonsági, vám, rendvédelmi vagy rendvédelmi feladatot ellátó szervek céljára szolgáló, a honvédelemért felelős miniszter rendeletében meghatározott nyilvántartásba felvett légijármű, továbbá a pilóta nélküli állami légijárművek repüléséről szóló kormányrendeletben meghatározott üzembentartó által üzemben tartott pilóta nélküli légijármű;
+- 42. pilóta nélküli állami légijármű: honvédelmi, nemzetbiztonsági, vám, rendvédelmi vagy rendvédelmi feladatot ellátó szervek céljára szolgáló, a a pilóta nélküli állami légijárművek repüléséről szóló kormányrendeletben meghatározott üzembentartó által üzemben tartott pilóta nélküli légijármű;
 - 43. harmadik országbeli állampolgár: a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló 2023. évi XC. törvény 8. §-ában meghatározott személy.
 - 44. légialkalmassági tanúsítvány: típusalkalmassági tanúsítvánnyal rendelkező légijármű esetében az adott típushoz tartozó, gyártási számmal, lajstromjellel rendelkező egyedi légijármű esetében a típusalkalmasságra vonatkozó előírásoknak való megfelelést tanúsító, határozatlan időtartamig érvényes hatósági okmány;
 - 45. légialkalmassági felülvizsgálati tanúsítvány: a 44. pontban meghatározott légialkalmassági tanúsítvánnyal rendelkező légijárműhöz tartozó, a folyamatos légialkalmassági feltételeknek a kiadás napján való megfelelést igazoló, meghatározott ideig érvényes hatósági okmány.
@@ -2072,6 +2068,8 @@ céljából is felhasználható.
 - 72. könnyű autogiro: egy- és kétüléses, a levegőnél nehezebb légijármű, amit repülés közben egy vagy több rotoron keletkező felhajtóerő tart a levegőben, amely rotorok szabadon forognak az alapvetően függőleges tengely körül, és aminek a maximális felszállótömege nem nagyobb, mint 600 kg;
 - 73. ultralight helikopter: az (EU) 2018/1139 európai parlamenti és tanácsi rendelet 2. cikk (8) bekezdés b) pontjában meghatározott mentesítés hatálya alá tartozó, vagy az (EU) 2018/1139 európai parlamenti és tanácsi rendelet I. melléklet 1. e) pontja szerinti helikopter;
 - 74. helikopter: a forgószárnyas légijárművek egyik típusa, amelynek levegőben maradását főként a legfeljebb két függőleges tengelyre szerelt, hajtóművel üzemeltetett forgószárnyra ható aerodinamikai erő biztosítja.
+- 75. Légiforgalmi Tájékoztató Kiadvány (Aeronautical Information Publication – AIP): az (EU) 2017/373 bizottsági végrehajtási rendelet I. MELLÉKLET 118. pontjában meghatározott légi navigáció szempontjából lényeges, tartós jellegű léginavigációs információkat tartalmazó kiadvány, melyet a 61/A. § (3) bekezdés 7. pontja alapján légiforgalmi tájékoztató szolgálatot ellátó szervezet a honlapján tesz közzé,
+- 76. NOTAM: az (EU) 2017/373 bizottsági végrehajtási rendelet I. MELLÉKLET 73. pontjában meghatározott fogalom szerinti telekommunikációs eszközök segítségével terjesztett, olyan információkat tartalmazó tájékoztatás a légiforgalmi létesítmények, szolgálatok, eljárások vagy veszélyek létrejöttéről, állapotáról és változásairól, amelyeknek kellő időben történő megismerése alapvető fontosságú a repülési műveletekben érintett személyzet számára;
 
 #### 71/A. §
 
@@ -2148,12 +2146,12 @@ céljából is felhasználható.
 
 - a) a polgári légiközlekedés tekintetében az üzembentartási engedély kiadásának, felfüggesztésének és visszavonásának eljárásjogi szabályait, valamint az üzembentartási engedély kötelező tartalmi elemeit,
 - b) a polgári légiközlekedési szakszemélyzet tekintetében a szakszolgálati engedélyek kiadásának, felfüggesztésének, valamint helyszíni elvételük és visszavonásuk szabályait,
-- c) a polgári légiközlekedés tekintetében a légialkalmassági bizonyítvány kiadásának, felfüggesztésének a részletes szabályait, valamint helyszíni elvételének és visszavonásának a szabályait,
+- c) a polgári légiközlekedés tekintetében a katonai légialkalmassági bizonyítvány kiadásának, felfüggesztésének a részletes szabályait, valamint helyszíni elvételének és visszavonásának a szabályait,
 - d) a pilóta nélküli légi járművek légialkalmassági vizsgálatának rendjének, a légialkalmassági tanúsítvány kiadásának, felfüggesztésének részletes szabályait,
 - e) a pilóta nélküli légi járművekkel kapcsolatos hatósági eljárás részletes szabályait,
 - f) az állami célú légiközlekedésben a földi kiszolgálás engedélyezésének rendjét,
 - g) az állami szerv által igazolt állami célú nemzetközi repülésekhez és a magyar állami légi járművek nemzetközi repüléseihez szükséges engedélyezési eljárásrend részletes szabályait,
-- h) az állami légijármű nyilvántartásának, gyártásának és javításának, valamint annak típus- és légialkalmasságának részletes szabályait,
+- h) az állami légijármű nyilvántartásával, gyártásával és javításával, valamint annak típus- és légialkalmasságával, továbbá az állami repülőeszköz jelzéseivel összefüggő szabályokat,
 - i) a pilóta nélküli állami légijárművek nyilvántartásának, gyártásának, javításának, típus- és légialkalmasságának, üzemben tartásának, üzemeltetésének, repülésének, a kezelő személyzet képesítésének, valamint a vonatkozó hatósági eljárásoknak a részletes szabályait,
 - j) az (EU) 2018/1139 európai parlamenti és tanácsi rendelet I. Mellékletében szereplő Magyarországon regisztrált vagy nyilvántartott polgári légijárművek légijármű-komponens és légiközlekedéssel kapcsolatos eszköz tervezésével, gyártásával, építésével, típus- és légialkalmassági tanúsításával, egyedi repülési engedélyezésével, folyamatos légialkalmasságának fenntartásával, megfelelőségi tanúsításával összefüggő közigazgatási hatósági eljárás kiegészítő eljárásjogi szabályait,.
 - k) a 376/2014/EU európai parlamenti és tanácsi 16. cikk (12) bekezdésével összhangban létrehozott bizottság működésével, valamint a 376/2014/EU európai parlamenti és tanácsi rendelet 15. cikk (4) bekezdésben szereplő előzetes igazgatási megállapodással összefüggő szabályokat,
@@ -2218,7 +2216,7 @@ rendeletben állapítsa meg.
 - v) a honvédelemért felelős miniszter, hogy az adópolitikáért felelős miniszterrel egyetértésben a katonai légügyi hatóság eljárásáért fizetendő igazgatási szolgáltatási díj mértékét, valamint a díj beszedésével, kezelésével, nyilvántartásával, visszatérítésével kapcsolatos részletes szabályokat
 - w) a honvédelemért felelős miniszter, hogy az állami célú légiközlekedés repülőhajózó szakszemélyzet szakszolgálati engedélyeinek és képzéseinek részletes szabályait a miniszterrel és a rendészetért felelős miniszterrel egyetértésben,
 - x) a honvédelemért felelős miniszter, hogy az állami célú légiközlekedés léginavigációs szakszemélyzet szakszolgálati engedélyeinek és képzéseinek részletes szabályait a miniszterrel és a rendészetért felelős miniszterrel egyetértésben,
-- y) a honvédelemért felelős miniszter, hogy az állami célú légiközlekedés repülőműszaki földi szakszemélyzet szakszolgálati engedélyeinek és képzéseinek részletes szabályait a miniszterrel és a rendészetért felelős miniszterrel egyetértésben,
+- y) a honvédelemért felelős miniszter, hogy az állami célú légiközlekedés repülőműszaki földi szakszemélyzet tevékenységének, szakszolgálati engedélyeinek és képzéseinek részletes szabályait a miniszterrel és a rendészetért felelős miniszterrel egyetértésben,
 - z) a miniszter, hogy a veszélyes áruk légi úton történő továbbítására használt csomagolóeszközök megfelelőség-értékelésének szabályait
 
 rendeletben állapítsa meg,

@@ -94,7 +94,7 @@ a Dáptv. szerinti, a Kormány által kötelezően biztosított elektronikus azo
 
 7. § A honvédelmi alkalmazott vonatkozásában a munkaügyi, foglalkoztatási, bér- és jövedelempolitikai kérdések országos szintű érdekegyeztetési fóruma az Országos Közszolgálati Érdekegyeztető Tanács, valamint ágazati érdekegyeztetési fóruma a Honvédelmi Érdekegyeztető Fórum.
 
-7/A. § A munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvénytől eltérően a honvédelmi szervezet a honvédelmi alkalmazottak illetményéből szakszervezeti vagy egyéb érdekképviseleti tagdíjat nem vonhat le és nem utalhat tovább.
+#### 7/A. §
 
 #### 5. A honvédelmi alkalmazottak részvételi jogai
 

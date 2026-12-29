@@ -104,7 +104,9 @@ tervezetét.
 
 (4) Országos szinten azt az országos szakszervezeti konföderációt kell reprezentatívnak tekinteni, amelynek legalább három reprezentatív ágazati szakszervezet a tagja, és tagszervezetei a közalkalmazottak legalább 5%-át képviselik.
 
-(5) A (2)–(4) bekezdés szerinti reprezentativitást 2014. március 31-ével, ezt követően minden hatodik év március 31-ével kell ismételten megállapítani.
+(5) A (2)–(4) bekezdés szerinti reprezentativitást 2028. március 31-ével, ezt követően minden hatodik év március 31-ével kell ismételten megállapítani.
+
+(5a) A 2022. évi közalkalmazotti reprezentativitás megállapítási eljárást lezáró, a különböző szintű reprezentativitást megállapító bizottságok által készített és közzétett jelentések a 2028. évi megállapítási eljárást lezáró jelentések közzétételéig, legkésőbb 2028. december 31. napjáig hatályban maradnak.
 
 (6) Amennyiben a reprezentativitás kérdésében vita merül fel, az Mt. 289. §-ában meghatározott eljárásnak van helye.
 
@@ -124,7 +126,7 @@ tervezetét.
 
 #### 12. §
 
-12/A. § A munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvénytől eltérően a munkáltató a közalkalmazottak munkabéréből szakszervezeti vagy egyéb érdekképviseleti tagdíjat nem vonhat le és nem utalhat tovább.
+#### 12/A. §
 
 13. § Kollektív szerződés
 

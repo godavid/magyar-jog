@@ -2392,9 +2392,9 @@ kapcsolatos ügyekben. Egyéb esetekben a köztisztviselő az igény érvényes�
 
 (14) Nem lehet jogosultságot vagy juttatást valamely szakszervezethez való tartozástól vagy az attól való távolmaradástól függővé tenni.
 
-(15)
+(15) A különleges jogállású szerv által a köztisztviselők illetményéből a szakszervezeti vagy egyéb érdekképviseleti tagdíj (a továbbiakban: tagdíj) levonására a munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvény megfelelően alkalmazandó.
 
-(16) A munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvénytől eltérően a különleges jogállású szerv a köztisztviselők illetményéből szakszervezeti vagy egyéb érdekképviseleti tagdíjat nem vonhat le és nem utalhat tovább.
+(16) A különleges jogállású szerv a tagdíj levonásáért és a szakszervezet vagy egyéb érdekképviselet részére történő átutalásáért ellenértéket nem követelhet.
 
 #### 96. § [A központi érdekegyeztetés]
 

@@ -53,6 +53,7 @@ az állatok ésszerű védelmének és kíméletének biztosítása érdekében 
 - 11. cirkuszi menazséria: olyan, állatok tartására szolgáló létesítmény, amelyet cirkuszi előadásra, mutatványra betanított, illetve betanítandó állatokból álló állatsereglet tartására létesítettek, illetve tartanak fenn, és amely az állatok tartására a jogszabályi és a hatósági előírásoknak megfelelő létesítménnyel, berendezésekkel és eszközökkel, továbbá az állatok ellátására, betanítására, felügyeletére az ilyen előírásoknak megfelelő szakszemélyzettel rendelkezik.
 - 12. állat kábítása: minden olyan szándékos eljárás, amelynek alkalmazása a tudat és az érzékelés fájdalom nélkül történő elvesztését okozza, beleértve a közvetlen halált okozó eljárásokat is;
 - 13. beszállító: a tenyésztők kivételével bármely olyan természetes vagy jogi személy, aki kísérletben való felhasználás céljából, vagy szervek vagy szövetek tudományos célú felhasználása céljából állatot szállít.
+- 14. mezőgazdasági haszonállatok jóléte: a Gazdasági haszonállatok védelméről szóló, Strasbourgban, 1998. december 9-én aláírt, a 147/2004. (V. 4.) Korm. rendelettel kihirdetett Európai Egyezmény 3–7. cikkeiben foglalt, az állatok jólétére vonatkozó alapelvek által meghatározott mindazon tevékenységek és körülmények összessége, amelyek célja az állat élettani, mentális jólétének, valamint a termeléshez szükséges feltételeknek a biztosítása élete teljes szakaszában.
 
 ### II. Fejezet — AZ ÁLLAT VÉDELMÉNEK ÁLTALÁNOS SZABÁLYAI
 
@@ -177,11 +178,11 @@ az állatok ésszerű védelmének és kíméletének biztosítása érdekében 
 - b) közepesen veszélyes állatfajok,
 - c) elővigyázatosságot igénylő állatfajok.
 
-21. § (1) A különösen veszélyes állatfaj egyedét – kivéve ha e törvény végrehajtására kiadott rendelet eltérően rendelkezik – kizárólag állatkertben szabad tartani. A különösen veszélyes állatfaj egyedének tartására, szaporítására, elidegenítésére, másik állatkertbe történő át- vagy kihelyezésére, országba történő behozatalára, országból történő kivitelére, illetve bemutatására a állategészségügyi hatóság adhat engedélyt. Az engedély kizárólag abban az esetben adható meg, ha az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
+21. § (1) A különösen veszélyes állatfaj egyedét – kivéve ha e törvény végrehajtására kiadott rendelet eltérően rendelkezik – kizárólag állatkertben szabad tartani. A különösen veszélyes állatfaj egyedének tartására, szaporítására, elidegenítésére, másik állatkertbe történő át- vagy kihelyezésére, országba történő behozatalára, országból történő kivitelére, az országon keresztül történő átszállítására, illetve bemutatására a természetvédelmi hatóság adhat engedélyt. Az engedély kizárólag abban az esetben adható meg, ha az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
 
-(2) A közepesen veszélyes állatfaj egyedének tartására, szaporítására, elidegenítésére, megvételére, felügyeletének átengedésére, eladásra való felkínálására, országba történő behozatalára, országból történő kivitelére, illetve bemutatására a állategészségügyi hatóság adhat engedélyt. Az engedély kizárólag abban az esetben adható meg, ha a tartás, szaporítás, elidegenítés, felügyelet átengedése, eladásra való felkínálás, országba történő behozatal, illetve bemutatás a környezet nyugalmát és biztonságát nem sérti vagy veszélyezteti, és az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
+(2) A közepesen veszélyes állatfaj egyedének tartására, szaporítására, elidegenítésére, megvételére, felügyeletének átengedésére, eladásra való felkínálására, országba történő behozatalára, országból történő kivitelére, az országon keresztül történő átszállítására, illetve bemutatására a természetvédelmi hatóság adhat engedélyt. Az engedély kizárólag abban az esetben adható meg, ha a tartás, szaporítás, elidegenítés, felügyelet átengedése, eladásra való felkínálás, országba történő behozatal, illetve bemutatás a környezet nyugalmát és biztonságát nem sérti vagy veszélyezteti, és az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
 
-(3) Az elővigyázatosságot igénylő állatfaj egyedének tartását, szaporítását, elidegenítését, tartásának átengedését, országba történő behozatalát a állategészségügyi hatóságnak be kell jelenteni. Az elővigyázatosságot igénylő állatfaj egyede akkor tartható, ha az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
+(3) Az elővigyázatosságot igénylő állatfaj egyedének tartását, szaporítását, elidegenítését, tartásának átengedését, országba történő behozatalát a természetvédelmi hatóságnak be kell jelenteni. Az elővigyázatosságot igénylő állatfaj egyede akkor tartható, ha az egyed tartási feltételei – ideértve a tartáshoz, illetve szaporításhoz szükséges szakismeretet is – biztosítottak.
 
 (3a) Az (1)–(3) bekezdés hatálya alá tartozó hüllőket, madarakat és emlősöket egyedi azonosítóval kell ellátni.
 
@@ -191,7 +192,7 @@ az állatok ésszerű védelmének és kíméletének biztosítása érdekében 
 
 (6) A veszélyes állat tartójának gondoskodnia kell az állat szökésének megakadályozásáról.
 
-(7) A állategészségügyi hatóság nyilvántartja
+(7) A természetvédelmi hatóság nyilvántartja
 
 - a) az állat tulajdonosának nevét és címét,
 - b) az állat felügyeletét ellátó természetes személy nevét, születési helyét és idejét, lakcímét, telefonszámát, elektronikus levélcímét,
@@ -199,17 +200,17 @@ az állatok ésszerű védelmének és kíméletének biztosítása érdekében 
 - d) az állat faját, nemét, születési idejét, egyéb egyedi jellemzőit,
 - e) egyedileg jelölt állat esetén az állat azonosítására szolgáló adatokat.
 
-(8) A állategészségügyi hatóság nyilvántartása alapján a természetvédelemért felelős miniszter országos adatbázist működtet.
+(8) A természetvédelmi hatóság nyilvántartása alapján a természetvédelemért felelős miniszter országos adatbázist működtet.
 
-(9)
+(9) A természetvédelmi hatóság a (8) bekezdés szerinti nyilvántartás adataihoz az élelmiszerlánc-felügyeleti szerv részére hozzáférést biztosít.
 
-22. § (1) A veszélyes állat eltűnését a veszélyes állat tartója haladéktalanul köteles bejelenteni a állategészségügyi hatóságnak. Különösen és közepesen veszélyes állatfaj egyedének eltűnésekor a rendőrséget is értesíteni kell.
+22. § (1) A veszélyes állat eltűnését a veszélyes állat tartója haladéktalanul köteles bejelenteni a természetvédelmi hatóságnak. Különösen és közepesen veszélyes állatfaj egyedének eltűnésekor a rendőrséget is értesíteni kell.
 
-(2) Veszélyes állat elhullását a veszélyes állat tartója 30 napon belül köteles bejelenteni a állategészségügyi hatóságnak.
+(2) Veszélyes állat elhullását a veszélyes állat tartója 30 napon belül köteles bejelenteni a természetvédelmi hatóságnak.
 
-23. § (1) Ha a veszélyes állat tartója a jogszabályban, illetve az engedélyben foglalt feltételeket nem vagy nem megfelelően teljesíti, veszélyes állatot az előírt engedély nélkül tart, szaporít, elidegenít, eladásra felkínál, felügyeletét átengedi, bemutatja vagy behoz az országba, illetve bejelentési kötelezettségét elmulasztja, a állategészségügyi hatóság – a tulajdonos költségére, a feltételek biztosításáig – a veszélyes állat állatkertbe vagy más megfelelő helyre való szállítását rendelheti el.
+23. § (1) Ha a veszélyes állat tartója a jogszabályban, illetve az engedélyben foglalt feltételeket nem vagy nem megfelelően teljesíti, veszélyes állatot az előírt engedély nélkül tart, szaporít, elidegenít, eladásra felkínál, felügyeletét átengedi, bemutatja vagy behoz az országba, illetve bejelentési kötelezettségét elmulasztja, a természetvédelmi hatóság – a tulajdonos költségére, a feltételek biztosításáig – a veszélyes állat állatkertbe vagy más megfelelő helyre való szállítását rendelheti el.
 
-(2) Ha az állattartó a állategészségügyi hatóság által előírt időpontig gondoskodik a jogszabályszerű állattartási feltételek biztosításáról, úgy az (1) bekezdés szerint elszállított állatot részére vissza kell szolgáltatni, ellenkező esetben a állategészségügyi hatóság az állatot elkobozza és gondoskodik annak végleges elhelyezéséről. Ha az állat végleges elhelyezése csak rendszeres költségráfordítással biztosítható, a korábbi tulajdonos a jogsértés súlyától, ismétlődésétől függően legfeljebb 12 hónapra jutó költség fizetésére kötelezhető. Az elhelyezés eredménytelensége esetén az állat életét megengedett módon ki lehet oltani.
+(2) Ha az állattartó a természetvédelmi hatóság által előírt időpontig gondoskodik a jogszabályszerű állattartási feltételek biztosításáról, úgy az (1) bekezdés szerint elszállított állatot részére vissza kell szolgáltatni, ellenkező esetben a természetvédelmi hatóság az állatot elkobozza és gondoskodik annak végleges elhelyezéséről. Ha az állat végleges elhelyezése csak rendszeres költségráfordítással biztosítható, a korábbi tulajdonos a jogsértés súlyától, ismétlődésétől függően legfeljebb 12 hónapra jutó költség fizetésére kötelezhető. Az elhelyezés eredménytelensége esetén az állat életét megengedett módon ki lehet oltani.
 
 24. § A veszélyes állat tartójának felelősségére a Polgári Törvénykönyvnek a fokozott veszéllyel járó tevékenységet folytatókra vonatkozó szabályait kell alkalmazni.
 
@@ -269,7 +270,7 @@ az állatok ésszerű védelmének és kíméletének biztosítása érdekében 
 
 ### Az ország őshonos növény-, illetve állatvilágára ökológiai szempontból veszélyes állatokkal kapcsolatos tilalmak
 
-24/F. § Az ország őshonos növény-, illetve állatvilágára ökológiai szempontból veszélyes, külön jogszabályban meghatározott állatok kedvtelésből való tartása, szaporítása és forgalomba hozatala tilos. A tilalom megszegésével tartott állatot az állatvédelmi hatóság elkobozza, majd gondoskodik az állat tulajdonjogának átruházásáról, ha ezt jogszabály kizárja vagy az eredménytelen, az állat végleges elhelyezéséről. Ha az állat végleges elhelyezése csak rendszeres költségráfordítással biztosítható, a korábbi tulajdonos a jogsértés súlyától, ismétlődésétől függően legfeljebb 12 hónapra jutó költség fizetésére kötelezhető. Az elhelyezés eredménytelensége esetén az állat életét megengedett módon ki lehet oltani.
+24/F. § Az ország őshonos növény-, illetve állatvilágára ökológiai szempontból veszélyes, külön jogszabályban meghatározott állatok kedvtelésből való tartása, szaporítása és forgalomba hozatala tilos. A tilalom megszegésével tartott állatot a természetvédelmi hatóság elkobozza, majd gondoskodik az állat tulajdonjogának átruházásáról, ha ezt jogszabály kizárja vagy az eredménytelen, az állat végleges elhelyezéséről. Ha az állat végleges elhelyezése csak rendszeres költségráfordítással biztosítható, a korábbi tulajdonos a jogsértés súlyától, ismétlődésétől függően legfeljebb 12 hónapra jutó költség fizetésére kötelezhető. Az elhelyezés eredménytelensége esetén az állat életét megengedett módon ki lehet oltani.
 
 ### IV. Fejezet — A KÍSÉRLETI, OKTATÁSI VAGY EGYÉB TUDOMÁNYOS CÉLLAL TARTOTT ÁLLATOKRA VONATKOZÓ KÜLÖN SZABÁLYOK
 
@@ -427,17 +428,17 @@ teszi szükségessé.
 
 (4) Delfin és cápa országba történő behozatala, utaztatása és bemutatása – az (5) bekezdésben foglalt kivétellel – tilos.
 
-(5) A állategészségügyi hatóság engedélyezheti állatkert részére cápa behozatalát, utaztatását, illetve bemutatását, ha a megfelelő tartás feltételei tartósan biztosítottak.
+(5) A természetvédelmi hatóság engedélyezheti állatkert részére cápa behozatalát, utaztatását, illetve bemutatását, ha a megfelelő tartás feltételei tartósan biztosítottak.
 
 (6) Kedvtelésből tartott állatok kereskedésének létesítéséhez és működtetéséhez a kereskedelmi hatóság engedélye szükséges. A hatóság az engedély megadásával egyidejűleg nyilvántartásba veszi a szolgáltatót.
 
 (7) A cirkuszi menazséria, valamint a kedvtelésből tartott állatok kereskedése létesítésének, működtetésének engedélyezésére, működésére, továbbá a kedvtelésből tartott állatokra, a cirkuszi állatokra és a bemutatás céljára tartott állatokra vonatkozó részletes szabályokat külön jogszabály állapítja meg.
 
-### VII. Fejezet — Az állatpanzió és állatmenhely létesítésének
+### VII. Fejezet — Az állatpanzió, az állatmenhely és az ebrendészeti telep létesítésének
 
-és fenntartásának általános szabályai
+és fenntartásának, valamint az ebrendészeti tevékenység végzésének általános szabályai
 
-41. § (1) Állatpanzió és állatmenhely (a továbbiakban együtt: állatotthon) létesítésére irányuló szándékát a szolgáltató az állatvédelmi hatóságnak köteles a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény szerint bejelenteni.
+41. § (1) Állatpanzió és állatmenhely (a továbbiakban együtt: állatotthon), valamint ebrendészeti telep létesítésére, illetve ebrendészeti tevékenység végzésére irányuló szándékát a szolgáltató az állatvédelmi hatóságnak köteles a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény szerint bejelenteni.
 
 (2) Állatotthon akkor létesíthető, ha
 
@@ -464,7 +465,7 @@ teszi szükségessé.
 
 42/A. § (1) A transzponderrel megjelölve tartható ebekről az állat tartója és más személyek jogainak, személyi biztonságának és tulajdonának védelme, valamint az ebrendészeti feladatok ellátása céljából nyilvántartást kell vezetni (a továbbiakban: ebnyilvántartás).
 
-(1a) Az állatvédelmi hatóság a veszélyes ebek hatékony azonosítása érdekében az ebnyilvántartásban rögzíti az eb veszélyessé nyilvánításának tényét.
+(1a) A veszélyes ebek hatékony azonosítása érdekében az állatvédelmi hatóság gondoskodik a veszélyessé nyilvánítás tényének az ebnyilvántartásban történő rögzítéséről.
 
 (2) Az ebnyilvántartásba való regisztrációért e törvény végrehajtására kiadott jogszabályban meghatározott díjat kell fizetni, mely díj az ebnyilvántartás működtetőjének a bevétele. Az eb transzponderrel történő megjelöléséért legfeljebb 3500 Ft összeg kérhető az állat tartójától, amely magában foglalja a transzponder árát, a beültetés díját és az ebnyilvántartásba való regisztráció díját.
 
@@ -544,18 +545,25 @@ eb után.
 
 42/D. § (1) A közigazgatási szankció kiszabása mellett, az e törvény végrehajtására kiadott jogszabályban meghatározottak szerint az állatvédelmi hatóság
 
-- a) az ebtartót az eb közterületen való vezetésekor szigorúbb szabályok betartására kötelezheti,
-- b) az ebtartót az eb tartási körülményeinek megváltoztatására és szigorúbb tartási feltételek kialakítására kötelezheti,
-- c) az ebtartót az ebek viselkedésének megítélésében jártas szakértővel egyeztetett képzés elvégzésére kötelezheti,
-- d) elrendelheti az eb ivartalanítását,
-- e) az ebet veszélyesnek minősítheti,
-- f) elrendelheti az eb életének kioltását a 24/C. § szerinti esetekben,
+- a)
+- b)
+- c)
+- d)
+- e)
+- f)
 - g) működési engedélyt módosíthatja, visszavonhatja,
 - h) létesítményt vagy annak egy részét bezárathatja,
 - i) tartási engedélyt visszavonhatja,
 - j) az állatjóléti felelőst új képzés elvégzésére kötelezheti.
 
-(2) Ha az eb ismételten nyolc napon túl gyógyuló, vagy annál súlyosabb sérülést okozott embernek, a sérülés keletkezésének vizsgálata során az állatvédelmi hatóság az (1) bekezdés szerinti intézkedéssel élhet.
+(2) Ha az eb ismételten nyolc napon túl gyógyuló, vagy annál súlyosabb sérülést okozott embernek, a sérülés keletkezésének vizsgálata során az állatvédelmi hatóság
+
+- a) az ebtartót az eb közterületen való vezetésekor szigorúbb szabályok betartására kötelezheti,
+- b) az ebtartót az eb tartási körülményeinek megváltoztatására és szigorúbb tartási feltételek kialakítására kötelezheti,
+- c) az ebtartót az ebek viselkedésének megítélésében jártas szakértővel egyeztetett képzés elvégzésére kötelezheti,
+- d) elrendelheti az eb ivartalanítását,
+- e) az ebet veszélyesnek minősítheti, és
+- f) elrendelheti az eb életének kioltását a 24/C. § szerinti esetekben.
 
 (3) E § rendelkezései nem alkalmazhatóak
 
@@ -567,7 +575,7 @@ eb után.
 
 (2) Ha az állattartó a madarak kötelező zárt gyűrűs jelölésére vonatkozó rendelkezéseket megsérti, a természetvédelmi hatóság a madarat elkobozza.
 
-(3) Az (1) bekezdésben meghatározott szankció mellett a hatóság
+(3) Az állatvédelmi hatóság vagy a természetvédelmi hatóság
 
 - a) az állattartót az állat megfelelő és biztonságos elhelyezése, valamint szökésének megakadályozása érdekében meghatározott építési munka elvégzésére kötelezheti,
 - b) az állatvédelmi és az állattartási szabályok megsértése esetén az állattartót meghatározott cselekmény végzésére, tűrésére vagy abbahagyására kötelezheti az állatok védelme érdekében.
@@ -598,14 +606,14 @@ eb után.
 
 (10) Ha nem kedvtelésből tartott állat tartója az állatvédelemre vonatkozó jogszabályok vagy hatósági határozat rendelkezésének szándékos és ismételt megsértésével állatának maradandó egészségkárosodását vagy elpusztulását okozza, és a tartott vagy a jövőben tartandó állat jóléte állatvédelmi bírság kiszabásával és az állatvédelmi képzésen való részvételre kötelezéssel sem biztosítható, az állatvédelmi hatóság – állatvédelmi bírság kiszabása mellett – az állattartót az érintett állatfaj tartásától a jogsértés súlyától függően 2–8 évre eltiltja.
 
-(11) Ha nem kedvtelésből tartott állat tartója az állatvédelemre vonatkozó jogszabályok vagy hatósági határozat rendelkezéseinek szándékos vagy ismételt megsértésével állatának maradandó egészségkárosodását vagy elpusztulását okozza, és a tartott vagy a jövőben tartandó állat jóléte állatvédelmi bírság kiszabásával és az állatvédelmi képzésen való részvételre kötelezéssel sem biztosítható, az állatvédelmi hatóság – állatvédelmi bírság kiszabása mellett – az állattartót a jogsértés súlyától függően 2–8 évre
+(11) Ha nem kedvtelésből tartott állat tartója az állatvédelemre vonatkozó jogszabályok vagy hatósági határozat rendelkezéseinek szándékos vagy ismételt megsértésével állatának maradandó egészségkárosodását vagy elpusztulását okozza, és a tartott vagy a jövőben tartandó állat jóléte állatvédelmi bírság kiszabásával és az állatvédelmi képzésen való részvételre kötelezéssel sem biztosítható, az állatvédelmi hatóság – állatvédelmi bírság kiszabása mellett – az állattartót a jogsértés súlyától függően meghatározott ideig
 
 - a) az állatok tartása, egészségi állapota tekintetében rendszeres jelentéstételre kötelezheti, vagy
 - b) az érintett állatfaj vonatkozásában tartási gyakorlattal rendelkező személy igénybevételére kötelezheti.
 
 (12) Ha az állattartó a (11) bekezdés szerinti kötelezettségeit megsérti, az állatvédelmi hatóság a (10) bekezdésben foglalt jogkövetkezményt alkalmazhatja.
 
-(13) Ha a büntetőügyben eljáró bíróság arról értesíti az állatvédelmi hatóságot, hogy állatkínzás vagy tiltott állatviadal szervezése bűncselekmény miatt az állattartót jogerősen elítélte, az állatvédelmi hatóság a bíróság értesítése alapján hatósági ellenőrzést folytat.
+(13) Ha a büntetőügyben eljáró bíróság arról értesíti az állatvédelmi hatóságot, hogy állatkínzás vagy tiltott állatviadal szervezése bűncselekmény miatt az állattartót jogerősen elítélte, az állatvédelmi hatóság a bíróság értesítése alapján hatósági ellenőrzést rendel el.
 
 (14) Az állatvédelmi hatóság az állattartástól való eltiltást – a közigazgatási szabályszegések szankcióiról szóló 2017. évi CXXV. törvény 3. § (1) bekezdésében foglaltak figyelembevételével – haladéktalanul bejegyzi a Közigazgatási Szankciók Nyilvántartásába.
 
@@ -676,7 +684,7 @@ az állatvédelmi hatóság az állatot a (2) bekezdés szerint elkobozza.
 
 (4) Ha a kóbor állat tulajdonosa ismertté válik, a tulajdonos köteles az állatot visszavenni, valamint a befogásával és elhelyezésével kapcsolatos költségeket megtéríteni. Ha a tulajdonos az állatot nem veszi vissza, vagy az állat egészségét súlyosan veszélyeztető tartási körülmények miatt az állat a tulajdonos részére nem adható ki, az állatvédelmi hatóság – az addig felmerült költségek megtérítésére való kötelezés mellett – az állatot elkobozza, ezt követően gondoskodik az állat tulajdonjogának átruházásáról, ha ezt jogszabály kizárja vagy az eredménytelen, az állat végleges elhelyezéséről. Ha az állat végleges elhelyezése csak rendszeres költségráfordítással biztosítható, a korábbi tulajdonos a jogsértés súlyától, ismétlődésétől függően legfeljebb 12 hónapra jutó költség fizetésére kötelezhető. Az elhelyezés eredménytelensége esetén – a külön jogszabályban meghatározott időtartam elteltével – az állat életét megengedett módon ki lehet oltani.
 
-48/B. § A 24/F. §-ban foglalt tartási tilalom nem vonatkozik a külön jogszabályban foglaltak szerint – az állatvédelmi hatóságnak – bejelentett állatokra. A bejelentésben meg kell jelölni az állat tulajdonosának vagy az állat tartójának nevét, címét, valamint az állat azonosítását szolgáló adatokat és az állat tartási helyének adatait. A bejelentett adatokról az állatvédelmi hatóság nyilvántartást vezet.
+48/B. § A 24/F. §-ban foglalt tartási tilalom nem vonatkozik a külön jogszabályban foglaltak szerint – a természetvédelmi hatóságnak – bejelentett állatokra. A bejelentésben meg kell jelölni az állat tulajdonosának vagy az állat tartójának nevét, címét, valamint az állat azonosítását szolgáló adatokat és az állat tartási helyének adatait. A bejelentett adatokról a természetvédelmi hatóság nyilvántartást vezet.
 
 48/C. § Az állatvédelmi hatóság az általa nyilvántartott adatokat az élelmiszerlánc-felügyeleti információs rendszerben kezeli.
 
@@ -687,7 +695,7 @@ az állatvédelmi hatóság az állatot a (2) bekezdés szerint elkobozza.
 (3) Felhatalmazást kap a Kormány, hogy
 
 - a) az állatvédelmi bírság mértékét, kiszabásának és felhasználásának részletes szabályait,
-- b) az állatvédelmi hatóság kijelölését, valamint az állatok nyilvántartásával kapcsolatos részletes feladat- és hatáskörét,
+- b) az állatvédelmi hatóság kijelölését, valamint az állatvédelmi hatóság eljárásával kapcsolatos részletes szabályokat,
 - c) az önkormányzati állatvédelmi őrszolgálat létrehozására, működtetésére, feladat- és hatáskörére, valamint tagjaira vonatkozó részletes szabályokat,
 - d) az állatkísérletek végzésének részletes szabályait, a kísérleti célú állattenyésztés, -szaporítás, -tartás, -szállítás tevékenység folytatásának részletes feltételeit, az e tevékenységre jogosító engedély kiadásának rendjét, a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat, továbbá a tevékenységre jogszabályban vagy hatósági határozatban előírt kötelezettségek be nem tartása esetén alkalmazandó jogkövetkezményeket,
 - e) a cirkuszi menazséria létesítése és működtetése engedélyezésének, fenntartásának, valamint a nyilvántartás vezetésének részletes szabályait, továbbá a nyilvántartás személyes adatot nem tartalmazó adattartalmát, továbbá a tevékenységre jogszabályban vagy hatósági határozatban előírt kötelezettségek be nem tartása esetén alkalmazandó jogkövetkezményeket,
@@ -701,21 +709,21 @@ rendeletben állapítsa meg.
 
 (4) Felhatalmazást kap
 
-- a) az élelmiszerlánc-felügyeletért felelős miniszter (a továbbiakban: miniszter), hogy a mezőgazdasági haszonállatok tartásának részletes szabályait;
-- b) a miniszter, hogy
+- a) az élelmiszerlánc-felügyeletért felelős miniszter, hogy
+  - aa) az állatvédelemért és állatjólétért felelős miniszterrel egyetértésben a mezőgazdasági haszonállatok jólétének, valamint tartásának, tenyésztésének, szaporításának, forgalomba hozatalának, kereskedelmének, kezelésének részletes szabályait,
+  - ab) a rendészetért felelős miniszterrel egyetértésben az állatok elkábítására szolgáló eszközök, lövedékek körét, az állatok elkábításának részletes szabályait,
+  - ac) a szőrméjükért tartott állatfajok körét, tartásuk, tenyésztésük és szaporításuk különleges szabályait,
+  - ad) a vágóállatok körét, az állatok levágásának és leölésének részletes szabályait,
+  - ae) az állatvédelemért és állatjólétért felelős miniszterrel egyetértésben az ebnyilvántartás működési feltételeit,
+- b) az állatvédelemért és állatjólétért felelős miniszter, hogy
   - ba) a veszélyes állatok körét, egyedi azonosításának szabályait,
-  - bb) a különösen veszélyes állatfaj egyede tartásának, szaporításának, elidegenítésének, másik állatkertbe történő át- vagy kihelyezésének, országba történő behozatalának, országból történő kivitelének, és bemutatásának részletes szabályait,
-  - bc) a közepesen veszélyes állatfaj egyede tartásának, szaporításának, elidegenítésének, megvételének, felügyelete átengedésének, eladásra való felkínálásának, országba történő behozatalának, országból történő kivitelének, és bemutatásának részletes szabályait,
+  - bb) a különösen veszélyes állatfaj egyede tartásának, szaporításának, elidegenítésének, másik állatkertbe történő át- vagy kihelyezésének, országba történő behozatalának, országból történő kivitelének és bemutatásának részletes szakmai szabályait,
+  - bc) a közepesen veszélyes állatfaj egyede tartásának, szaporításának, elidegenítésének, megvételének, felügyelete átengedésének, eladásra való felkínálásának, országba történő behozatalának, országból történő kivitelének és bemutatásának részletes szabályait,
   - bd) az elővigyázatosságot igénylő állatfaj egyede tartásának, szaporításának, elidegenítésének, tartása átengedésének, országba történő behozatalának részletes szabályait,
-  - be) a ebnyilvántartás működési feltételeit,
-- c) a miniszter, hogy a rendészetért felelős miniszterrel egyetértésben az állatok elkábítására szolgáló eszközök, lövedékek körét, az állatok elkábításának részletes szabályait,
-- d) a miniszter, hogy az állatkert és állatotthon létesítésének, működésének és fenntartásának részletes szabályait,
-- e)
-- f) a miniszter, hogy az állatvédelmi képzés és oktatás részletes szabályait,
-- g) a miniszter, hogy az Európai Gazdasági Térség más szerződő államaiban megszerzett, az állatok tartása során alkalmazandó állatvédelmi előírásokra vonatkozó képesítést igazoló bizonyítványok elismerésének feltételeit és rendjét,
-- h) a miniszter, hogy a veszélyes eb tartása engedélyezésének igazgatási szolgáltatási díját, valamint a díj beszedésével, kezelésével, nyilvántartásával, visszatérítésével kapcsolatos szabályokat az adópolitikáért felelős miniszterrel egyetértésben,
-- i) a miniszter, hogy a szőrméjükért tartott állatfajok körét, tartásuk, tenyésztésük és szaporításuk különleges szabályait,
-- j) miniszter, hogy a vágóállatok körét, az állatok levágásának és leölésének részletes szabályait
+  - be) az állatkert és állatotthon létesítésének, működésének és fenntartásának részletes szabályait,
+  - bf) az élelmiszerlánc-felügyeletért felelős miniszterrel egyetértésben az Európai Gazdasági Térség más szerződő államaiban megszerzett, az állatok tartása során alkalmazandó állatvédelmi előírásokra vonatkozó képesítést igazoló bizonyítványok elismerésének feltételeit és rendjét,
+  - bg) az élelmiszerlánc-felügyeletért felelős miniszterrel egyetértésben az állatvédelmi képzés és oktatás részletes szabályait,
+  - bh) az adópolitikáért felelős miniszterrel egyetértésben a veszélyes eb tartása engedélyezésének igazgatási szolgáltatási díját, valamint a díj beszedésével, kezelésével, nyilvántartásával, visszatérítésével kapcsolatos szabályokat
 
 rendeletben állapítsa meg.
 

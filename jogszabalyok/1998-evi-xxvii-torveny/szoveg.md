@@ -61,18 +61,36 @@ terjed ki.
 
 (5) Az e törvény hatálya alá tartozó eljárásokban az eljáró hatóság döntését akkor is módosíthatja vagy visszavonhatja, ha az jóhiszeműen szerzett és gyakorolt jogot sért.
 
-(6) A bíróság az egészségügyi géntechnológiai hatóság, valamint a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság (a továbbiakban együtt: géntechnológiai hatóság) közigazgatási cselekményét nem változtathatja meg.
+(6) A bíróság az egészségügyi géntechnológiai hatóság, a környezetvédelmi és ipari géntechnológiai hatóság, valamint a mezőgazdasági géntechnológiai hatóság (a továbbiakban együtt: géntechnológiai hatóság) közigazgatási cselekményét nem változtathatja meg.
 
 ### Géntechnológiai hatóságok
 
 4. § (1) Géntechnológiai tevékenység végzését a Géntechnológiai Eljárásokat Véleményező Bizottság (a továbbiakban: Géntechnológiai Bizottság) 8. § szerint kialakított véleménye alapján
 
 - a) humán-egészségügyi, humán gyógyszergyártási célú, valamint az emberi testtel közvetlenül érintkező vegyi anyagokkal kapcsolatos géntechnológiai tevékenység esetén az egészségügyi géntechnológiai hatóság,
-- b) a mezőgazdaság és az élelmiszeripar területén történő (beleértve az élelmiszer-előállításban alkalmazott technológiai segédanyagokat is), illetve zárt rendszerű, valamint egyéb ipari célú géntechnológiai tevékenység esetén a környezetvédelmi és mezőgazdasági vonatkozású szempontok figyelembevételével a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság engedélyezi, amennyiben az engedélyezés nemzeti hatáskörbe tartozik.
+- b) a következő géntechnológiai tevékenység esetén:
+  - ba) természetes szervezetek géntechnológiával való módosítása,
+  - bb) géntechnológiai módosítást végző létesítmény létrehozása,
+  - bc) géntechnológiával módosított szervezetek és az azokból előállított termékek zárt rendszerű felhasználása, behozatala, kivitele és szállítása,
+  - bd) géntechnológiával módosított növények nem forgalomba hozatali kibocsátása a mezőgazdasági célú nem forgalomba hozatali kibocsátás kivételével,
+  - be) géntechnológiával módosított állatok nem forgalomba hozatali kibocsátása a mezőgazdasági haszonállatok kivételével,
+  - bf) géntechnológiával módosított mikroorganizmusok nem forgalomba hozatali kibocsátása,
+  - bg) ártalmatlanítás,
+  - bh) ipari célú géntechnológiai tevékenység,
 
-(2) Az uniós hatáskörbe tartozó engedélyezési eljárásokban a nemzeti hatósági feladatokat a géntechnológiai hatóság látja el, mely a feladatának ellátása során – az adminisztratív feladatokat kivéve – egyeztet a Géntechnológiai Bizottsággal. A környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság az uniós hatáskörbe tartozó, élelmiszerekre és takarmányokra vonatkozó engedélyezési eljárások során egyeztet az egészségügyi géntechnológiai hatósággal. Az egészségügyi géntechnológiai hatóság az uniós hatáskörbe tartozó engedélyezési eljárások során egyeztet a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatósággal.
+a környezetvédelmi és ipari géntechnológiai hatóság,
 
-(3) Az egészségügyi géntechnológiai hatóság az (1) bekezdés b) pontjában, a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság az (1) bekezdés a) pontjában meghatározott szakterületeken történő engedélyezés során szakhatóságként jár el.
+- c) a géntechnológiával módosított
+  - ca) növények mezőgazdasági célú, valamint
+  - cb) mezőgazdasági haszonállatok
+
+nem forgalomba hozatali kibocsátására vonatkozó géntechnológiai tevékenység esetén a mezőgazdasági géntechnológiai hatóság
+
+engedélyezi, amennyiben az engedélyezés nemzeti hatáskörbe tartozik.
+
+(2) Az uniós hatáskörbe tartozó engedélyezési eljárásokban a nemzeti hatósági feladatokat a géntechnológiai hatóság látja el, amely a feladatának ellátása során – az adminisztratív feladatokat kivéve – egyeztet a Géntechnológiai Bizottsággal. A mezőgazdasági géntechnológiai hatóság az uniós hatáskörbe tartozó engedélyezési eljárások során egyeztet a környezetvédelmi és ipari, valamint az egészségügyi géntechnológiai hatósággal. Az egészségügyi géntechnológiai hatóság az uniós hatáskörbe tartozó engedélyezési eljárások során egyeztet a környezetvédelmi és ipari géntechnológiai hatósággal. A környezetvédelmi és ipari géntechnológiai hatóság az uniós hatáskörbe tartozó engedélyezési eljárások során egyeztet az egészségügyi és a mezőgazdasági géntechnológiai hatósággal.
+
+(3) Az egészségügyi géntechnológiai hatóság az (1) bekezdés b) és c) pontjában, a környezetvédelmi és ipari géntechnológiai hatóság az (1) bekezdés a) és c) pontjában meghatározott szakterületeken történő engedélyezés során szakhatóságként jár el. A mezőgazdasági géntechnológiai hatóság – az 1. § (1) bekezdés a) és b) pontjában, valamint 1. § (1) bekezdés c) pont 1., 4., 5., 6. és 7. alpontjában foglalt géntechnológiai tevékenységek kivételével – az (1) bekezdés b) pontjában meghatározott szakterületeken történő engedélyezés során szakhatóságként jár el.
 
 (4) Az (1) bekezdés szerinti engedélyezési eljárásokban való szakhatósági közreműködés szabályait az e törvény felhatalmazása alapján kiadott jogszabály határozza meg.
 
@@ -83,8 +101,8 @@ terjed ki.
 (2) A Géntechnológiai Bizottságba
 
 - a) a Magyar Tudományos Akadémia és a HUN-REN Kutatási Hálózat közösen a genetika, a környezettudományok, az orvostudományok, az agrártudományok, a jogtudományok és az állatorvostudományok területéről egy-egy, összesen hat,
-- b) az agrárpolitikáért felelős miniszter a mezőgazdaság és az ipar területéről egy-egy,
-- c) a természetvédelemért felelős miniszter a környezetvédelem és a természetvédelem területéről egy-egy,
+- b) az agrárpolitikáért felelős miniszter a mezőgazdaság területéről egy,
+- c) a természetvédelemért felelős miniszter a környezetvédelem, a természetvédelem és az ipar területéről egy-egy,
 - d) az egészségügyért felelős miniszter az egészségügy területéről egy,
 - e) a felsőoktatásért felelős miniszter a felsőoktatás területéről egy,
 - f) Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal elnöke egy,
@@ -97,7 +115,7 @@ képviselőt küldenek.
 
 (4) Nem lehetnek a Géntechnológiai Bizottság tagjai a minisztériumokkal kormányzati szolgálati jogviszonyban lévő személyek. A Géntechnológiai Bizottság tagjai géntechnológiai tevékenységben anyagilag sem közvetlenül, sem közvetve nem lehetnek érdekeltek. A tagok a Géntechnológiai Bizottság munkájában való részvétel előtt összeférhetetlenségi nyilatkozatot tesznek, amely a géntechnológiai hatóság honlapján közzétételre kerül.
 
-(5) A Géntechnológiai Bizottság ülésein a Bizottság meghívására tanácskozási joggal részt vehet a hasznosító is. A Bizottság működési feltételeiről a Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal elnökével, valamint az egészségügyért felelős miniszterrel együttesen – a szakterületükön véleményezett ügyekkel arányosan – az agrárpolitikáért felelős miniszter gondoskodik, aki felkéri a tagokat a Bizottság működésében való részvételre.
+(5) A Géntechnológiai Bizottság ülésein a Bizottság meghívására tanácskozási joggal részt vehet a hasznosító is. A Bizottság működési feltételeiről a Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal elnökével, valamint az agrárpolitikáért felelős miniszterrel és az egészségügyért felelős miniszterrel együttesen – a szakterületükön véleményezett ügyekkel arányosan – a természetvédelemért felelős miniszter gondoskodik, aki felkéri a tagokat a Bizottság működésében való részvételre.
 
 (6) A Géntechnológiai Bizottság a tagjai közül titkos szavazással, egyszerű szótöbbséggel elnököt választ. Az elnök megbízatása két évre szól. A Bizottság munkáját a tagok közül választott titkár segíti. Az elnöki és a titkári tisztségek betöltésének időtartama nem haladhatja meg a négy évet.
 
@@ -149,7 +167,7 @@ kérelmet köteles benyújtani a géntechnológiai hatósághoz az engedély meg
 
 – a természetes változása következtében kialakuló új hatást.
 
-(5) A (2) bekezdés c) pontjában meghatározott ellenőrző kísérletek és vizsgálatok elvégzésének költségeit a hasznosító viseli. A (3) bekezdésben meghatározott szakértők közreműködésének költségeit a szakterületüknek megfelelően a természetvédelemért, az egészségügyért, valamint a felsőoktatásért felelős miniszter által vezetett minisztérium, továbbá a Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal költségvetési előirányzataiban kell biztosítani.
+(5) A (2) bekezdés c) pontjában meghatározott ellenőrző kísérletek és vizsgálatok elvégzésének költségeit a hasznosító viseli. A (3) bekezdésben meghatározott szakértők közreműködésének költségeit a szakterületüknek megfelelően a természetvédelemért, az agrárpolitikáért, az egészségügyért, valamint a felsőoktatásért felelős miniszter által vezetett minisztérium, továbbá a Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal költségvetési előirányzataiban kell biztosítani.
 
 (6) A Géntechnológiai Bizottság a kérelemre vonatkozó véleményét a géntechnológiai hatóságnak a kérelem kézhezvételétől számított 30 napon belül megküldi.
 
@@ -181,11 +199,11 @@ kérelmet köteles benyújtani a géntechnológiai hatósághoz az engedély meg
 
 (2) A géntechnológiával módosított szervezetek és az azokból előállított termékek nem forgalomba hozatali célú kibocsátására vonatkozó engedélyt – az üzleti titok, a szerzői jog, a szabadalom és a növényfajta-oltalom körébe eső adatok kivételével – a géntechnológiai hatóság, illetve az azt irányító miniszter által vezetett minisztérium honlapján is közzé kell tenni a kibocsátó nevének és a géntechnológiával módosított tulajdonság megjelölésével együtt.
 
-(3) A hasznosító kizárólag a 3. § (1) bekezdése szerinti engedély birtokában, az abban meghatározott jogosultsági ideig végezhet nem forgalomba hozatali célú kibocsátást. Az érintett területre kifejtett környezeti hatások megítélése érdekében – az e törvény felhatalmazása alapján kiadott jogszabály szerinti esetben – a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság az engedélyben az e törvény felhatalmazása alapján kiadott jogszabály szerinti kiegészítő, ellenőrző vizsgálatok lefolytatását írhatja elő, meghatározva azok részletes feltételeit, illetve ilyen vizsgálatokat folytathat le.
+(3) A hasznosító kizárólag a 3. § (1) bekezdése szerinti engedély birtokában, az abban meghatározott jogosultsági ideig végezhet nem forgalomba hozatali célú kibocsátást. Az érintett területre kifejtett környezeti hatások megítélése érdekében – az e törvény felhatalmazása alapján kiadott jogszabály szerinti esetben – a mezőgazdasági géntechnológiai hatóság az engedélyben az e törvény felhatalmazása alapján kiadott jogszabály szerinti kiegészítő, ellenőrző vizsgálatok lefolytatását írhatja elő, meghatározva azok részletes feltételeit, illetve ilyen vizsgálatokat folytathat le.
 
-(4) A (3) bekezdés szerinti, a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság által elvégzendő vizsgálatok lefolytatásához a hasznosító az engedély véglegessé válását követő 30 napon belül köteles a géntechnológiával módosított növény szaporítóanyagából, valamint a növény géntechnológiával nem módosított, a vizsgálatokban kontrollként alkalmazható változatának szaporítóanyagából a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóságnál az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott módon az engedélyben előírt mennyiségű mintát elhelyezni. Amennyiben a hasznosító ezen kötelezettségének nem tesz eleget, a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság a kiadott engedélyt visszavonja.
+(4) A (3) bekezdés szerinti, a mezőgazdasági géntechnológiai hatóság által elvégzendő vizsgálatok lefolytatásához a hasznosító az engedély véglegessé válását követő 30 napon belül köteles a géntechnológiával módosított növény szaporítóanyagából, valamint a növény géntechnológiával nem módosított, a vizsgálatokban kontrollként alkalmazható változatának szaporítóanyagából a mezőgazdasági géntechnológiai hatóságnál az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott módon az engedélyben előírt mennyiségű mintát elhelyezni. Amennyiben a hasznosító ezen kötelezettségének nem tesz eleget, a mezőgazdasági géntechnológiai hatóság a kiadott engedélyt visszavonja.
 
-(5) A (4) bekezdés szerint átadott mintákat – a szellemi tulajdonhoz fűződő jogok tiszteletben tartása mellett – a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság kizárólag az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott kiegészítő, ellenőrző vizsgálatok céljára használhatja fel, illetve bocsáthatja harmadik személy rendelkezésére. Az engedélyben meghatározott jogosultsági idő lejártát vagy az engedély visszavonását követő 30 napon belül a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság a minta fel nem használt részét visszaszolgáltatja a hasznosítónak.
+(5) A (4) bekezdés szerint átadott mintákat – a szellemi tulajdonhoz fűződő jogok tiszteletben tartása mellett – a mezőgazdasági géntechnológiai hatóság kizárólag az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott kiegészítő, ellenőrző vizsgálatok céljára használhatja fel, illetve bocsáthatja a környezetvédelmi és ipari géntechnológiai hatóság, valamint harmadik személy rendelkezésére. Az engedélyben meghatározott jogosultsági idő lejártát vagy az engedély visszavonását követő 30 napon belül a mezőgazdasági géntechnológiai hatóság a minta fel nem használt részét visszaszolgáltatja a hasznosítónak.
 
 (6) A nem forgalomba hozatali célú kibocsátás engedélyezésére vonatkozó kérelemhez a kérelmezőnek a kibocsátás végrehajtásának módjára vonatkozó, e törvény felhatalmazása alapján kiadott jogszabályban meghatározott részletes kísérleti tervet is csatolnia kell.
 
@@ -221,7 +239,7 @@ kérelmet köteles benyújtani a géntechnológiai hatósághoz az engedély meg
 
 (6) A (4) bekezdés g) pontjában meghatározott indokra csak más indokkal együttesen lehet hivatkozni. A (4) bekezdés a) pontjában foglalt indok csak az engedélyezési eljárás során értékelt környezeti kockázatoktól eltérő szempontokon alapulhat.
 
-(7) Az agrárpolitikáért felelős miniszter a géntechnológiával módosított szervezet, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának magyarországi vagy annak egy részére kiterjedő termesztését – az Európai Bizottság (3) bekezdés szerinti értesítését követő 75 napos várakozási idő leteltét követően, de legkorábban a forgalomba hozatali engedély hatálybalépésének napján – rendeletben tiltja meg. Az agrárpolitikáért felelős miniszter a rendeletben a termesztési tilalommal érintett géntechnológiával módosított szervezet, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának tárolásával, szállításával, forgalmazásával kapcsolatban speciális előírásokat vagy a termesztési tilalom betartásához szükséges egyéb biztonsági intézkedéseket állapíthat meg.
+(7) Az agrárpolitikáért felelős miniszter a géntechnológiával módosított szervezet, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának magyarországi vagy annak egy részére kiterjedő termesztését – az Európai Bizottság (3) bekezdés szerinti értesítését követő 75 napos várakozási idő leteltét követően, de legkorábban a forgalomba hozatali engedély hatálybalépésének napján – rendeletben tiltja meg. Az agrárpolitikáért felelős miniszter a természetvédelemért felelős miniszterrel egyetértésben kiadott rendeletben a termesztési tilalommal érintett géntechnológiával módosított szervezet, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának tárolásával, szállításával, forgalmazásával kapcsolatban speciális előírásokat vagy a termesztési tilalom betartásához szükséges egyéb biztonsági intézkedéseket állapíthat meg.
 
 (8) A termesztési tilalom alá vont géntechnológiával módosított szervezet szaporítóanyagként kiskereskedelmi forgalomba nem hozható.
 
@@ -238,7 +256,7 @@ kérelmet köteles benyújtani a géntechnológiai hatósághoz az engedély meg
 - c) a feltételezett kockázatokról és azok indokairól, mellékelve a környezeti kockázatértékelés felülvizsgálatát, valamint
 - d) az engedély módosítására vagy visszavonására vonatkozó javaslatáról.
 
-(3) Az agrárpolitikáért felelős miniszter a (2) bekezdés szerinti értesítéssel egyidejűleg rendeletben
+(3) Az agrárpolitikáért felelős miniszter a természetvédelemért felelős miniszterrel egyetértésben a (2) bekezdés szerinti értesítéssel egyidejűleg kiadott rendeletben
 
 - a) megállapítja a védzáradéki eljárás alá vont termékként vagy termékekben megjelenő géntechnológiával módosított szervezetek listáját, és
 - b) meghatározza a védzáradéki eljárás időtartamára szükséges biztonsági intézkedéseket, így különösen a termékként vagy termékekben megjelenő géntechnológiával módosított szervezetek behozatalának, kivitelének, tárolásának, szállításának, előállításának, forgalmazásának, felhasználásának korlátozását vagy tilalmát, forgalomból történő kivonását, a termékek tárolás során való elkülönítését, illetve a növényállomány megsemmisítését.
@@ -339,7 +357,7 @@ létrehozása
 
 21. § (1) Az ellenőrzésre jogosult hatóság évente tájékoztatót készít a géntechnológiai hatóságnak a géntechnológiával módosított szervezetek és az azokból előállított termékek zárt rendszerű felhasználásának és kibocsátásának ellenőrzéséről, amelyet tájékoztatásul megküld a Géntechnológiai Bizottság részére is.
 
-(2) A Géntechnológiai Bizottság tevékenységével összefüggő feladatok teljesítéséről annak elnöke és titkára évente összefoglaló beszámolót készít, amelynek részét képezik az (1) bekezdésben meghatározott tájékoztatók. A beszámolót az agrárpolitikáért felelős miniszter által vezetett minisztérium a honlapján közzéteszi.
+(2) A Géntechnológiai Bizottság tevékenységével összefüggő feladatok teljesítéséről annak elnöke és titkára évente összefoglaló beszámolót készít, amelynek részét képezik az (1) bekezdésben meghatározott tájékoztatók. A beszámolót a természetvédelemért felelős miniszter által vezetett minisztérium a honlapján közzéteszi.
 
 ### Baleset
 
@@ -362,6 +380,8 @@ létrehozása
 - c) a termesztés helyét, helyrajzi számát, nagyságát, a parcellák blokkazonosítóját, valamint
 - d) a termeszteni kívánt növényfajtát és annak európai uniós egyedi azonosítóját, valamint a módosított tulajdonságot.
 
+(4a) Az egymás melletti termesztés engedélyezése során a környezetvédelmi és ipari géntechnológiai hatóság szakhatóságként jár el. A környezetvédelmi és ipari géntechnológiai hatóság a szakhatósági állásfoglalást 15 napon belül adja ki.
+
 (5) A termesztési hatóság
 
 - a) a termesztési engedély iránti kérelem beérkezését írásban visszaigazolja a kérelmezőnek, és egyidejűleg országos adatbázisban nyilvánosságra hozza a beérkezett kérelem tartalmát (kérelmező neve, növényfaj, -fajta, terület, MEPAR azonosító és helyrajzi szám),
@@ -369,11 +389,11 @@ létrehozása
 
 (5a) Amennyiben a termesztési engedély iránti kérelmet a 11/A. § (7) bekezdése szerinti várakozási idő alatt nyújtja be a kérelmező, a termesztési hatóság az engedélyezési eljárást a várakozási idő tartamára felfüggeszti.
 
-(6) A termesztési hatóság a kérelem megérkezését követő 40 napon belül előzetes állásfoglalást bocsát ki a géntechnológiával módosított növények termesztése során biztosítandó pufferzóna méretéről és a termesztés egyéb feltételeiről. Az előzetes állásfoglalás nem jogosít a termesztés megkezdésére.
+(6) A termesztési hatóság – a környezetvédelmi és ipari géntechnológiai hatóság egyetértésének beszerzését követően – a kérelem megérkezését követő 40 napon belül előzetes állásfoglalást bocsát ki a géntechnológiával módosított növények termesztése során biztosítandó pufferzóna méretéről és a termesztés egyéb feltételeiről. Az előzetes állásfoglalás nem jogosít a termesztés megkezdésére.
 
-(7) A géntechnológiával módosított növények és a hagyományos módon, valamint az ökológiai gazdálkodással termesztett növények közötti pufferzóna e törvény felhatalmazása alapján kiadott jogszabályban meghatározott minimális méreténél a termesztési hatóság speciális esetben nagyobb távolságot is megállapíthat, a helyi természeti, földrajzi és egyéb, a termesztést befolyásoló adottságok alapján. A termesztési hatóság a pufferzóna e törvény felhatalmazása alapján kiadott jogszabályban meghatározott minimális méreténél nagyobb távolságot megállapíthat továbbá akkor is, ha a védett, fokozottan védett és érzékeny természeti területek, a NATURA 2000 területek, valamint a génbanki területek és a géntechnológiával módosított növények termőterületének határvonala között a távolság kisebb, mint a pufferzóna minimális méretének kétszerese. A termesztési hatóság által meghatározott pufferzóna mérete nem haladhatja meg a minimális méret kétszeresét.
+(7) A géntechnológiával módosított növények és a hagyományos módon, valamint az ökológiai gazdálkodással termesztett növények közötti pufferzóna e törvény felhatalmazása alapján kiadott jogszabályban meghatározott minimális méreténél a termesztési hatóság speciális esetben nagyobb távolságot is megállapíthat, a helyi természeti, földrajzi és egyéb, a termesztést befolyásoló adottságok alapján. A termesztési hatóság, illetve a környezetvédelmi és ipari géntechnológiai hatóság a pufferzóna e törvény felhatalmazása alapján kiadott jogszabályban meghatározott minimális méreténél nagyobb távolságot megállapíthat továbbá akkor is, ha a védett, fokozottan védett és érzékeny természeti területek, a NATURA 2000 területek, valamint a génbanki területek és a géntechnológiával módosított növények termőterületének határvonala között a távolság kisebb, mint a pufferzóna minimális méretének kétszerese. A termesztési hatóság, illetve a környezetvédelmi és ipari géntechnológiai hatóság által meghatározott pufferzóna mérete nem haladhatja meg a minimális méret kétszeresét.
 
-(8) A termesztési hatóság a természetes élőhelyek, valamint a vadon élő állatok és növények védelméről, továbbá a vadon élő madarak védelméről szóló uniós jogi aktusoknak való megfelelést biztosító jogszabályi rendelkezések, illetve a védetté nyilvánító és az érzékeny természeti területekről szóló jogszabályokban foglalt előírások teljesítése érdekében speciális termesztési feltételeket állapíthat meg. Amennyiben ezen előírások ilyen módon sem teljesíthetők, a termesztés nem engedélyezhető.
+(8) A szakhatóság állásfoglalásában a természetes élőhelyek, valamint a vadon élő állatok és növények védelméről, továbbá a vadon élő madarak védelméről szóló uniós jogi aktusoknak való megfelelést biztosító jogszabályi rendelkezések, illetve a védetté nyilvánító és az érzékeny természeti területekről szóló jogszabályokban foglalt előírások teljesítése érdekében speciális termesztési feltételeket állapíthat meg. Amennyiben ezen előírások ilyen módon sem teljesíthetők, a szakhatóság a termesztés engedélyezéséhez nem járul hozzá, és a termesztés nem engedélyezhető.
 
 (9) A pufferzónában a géntechnológiával módosított növénnyel ivarilag kompatibilis növény nem termeszthető. A pufferzónában a keresztbeporzásra alkalmas gyomokat a helyes gazdálkodási gyakorlatnak megfelelően irtani kell.
 
@@ -435,7 +455,7 @@ létrehozása
 
 ### IV. Fejezet — HATÓSÁGI ELLENŐRZÉS ÉS JOGKÖVETKEZMÉNYEK
 
-22. § (1) A géntechnológiai tevékenységgel kapcsolatos jogszabályokban és az engedélyben foglaltak betartását az ellenőrzésre jogosult hatóság a tevékenység helyszínén ellenőrzi. Az ellenőrzésre jogosult hatóság a helyszíni ellenőrzés során a tevékenységet felfüggeszti a géntechnológiai hatóság n25. § (1) bekezdése szerinti döntéséig, ha
+22. § (1) A géntechnológiai tevékenységgel kapcsolatos jogszabályokban és az engedélyben foglaltak betartását az ellenőrzésre jogosult hatóság a tevékenység helyszínén ellenőrzi. Az ellenőrzésre jogosult hatóság a helyszíni ellenőrzés során a tevékenységet felfüggeszti a géntechnológiai hatóság 25. § (1) bekezdése szerinti döntéséig, ha
 
 - a) a tevékenység eltér az engedélyben, valamint a vonatkozó jogszabályokban foglaltaktól,
 - b) nem engedélyezett géntechnológiai tevékenységet észlel,
@@ -500,10 +520,13 @@ esetén.
 
 26. § (1) A géntechnológiai tevékenységre vonatkozó jogszabályi előírásoknak a lakosság széles körét érintő, az emberek életét, egészségét veszélyeztető, továbbá a nagy nemzetgazdasági, illetve környezeti kárral fenyegető, valamint a gazdasági haszonállat-állomány széles körét érintő, az állatok egészségét veszélyeztető megsértése (a továbbiakban: rendkívüli GM-esemény) esetén
 
-- a) a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az agrárpolitikáért,
-- b) az egészségügyi géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az egészségügyért felelős miniszter közérdekű közleményben tájékoztatást ad a lakosság számára a veszély elhárítása érdekében szükséges információkról.
+- a) a mezőgazdasági géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az agrárpolitikáért,
+- b) az egészségügyi géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az egészségügyért
+- c) a környezetvédelmi és ipari géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél a természetvédelemért
 
-(2) Az (1) bekezdésben foglalt feladatkörében az agrárpolitikáért, illetve az egészségügyért felelős miniszter a rendkívüli GM-esemény bekövetkeztekor
+felelős miniszter közérdekű közleményben tájékoztatást ad a lakosság számára a veszély elhárítása érdekében szükséges információkról.
+
+(2) Az (1) bekezdésben foglalt feladatkörében a természetvédelemért, az agrárpolitikáért, illetve az egészségügyért felelős miniszter a rendkívüli GM-esemény bekövetkeztekor
 
 - a) adatszolgáltatásra – így a személyes adatok körében név, cím, elérhetőség megadására – kötelező,
 - b) termék vagy termékcsoport felhasználását, forgalmazását felfüggesztő, illetve megtiltó határozatot hoz, amelyet a miniszter által vezetett minisztérium hivatalos lapjában, honlapján, valamint a nemzeti hírügynökségen keresztül kell közzétenni. Az így közzétett határozat azonnal végrehajtandó. A határozat közlése időpontjának az első közzététel időpontja minősül.
@@ -530,9 +553,9 @@ pénzügyi fedezete
 
 30. § Az állami feladatok ellátása során a Kormány gondoskodik arról, hogy a géntechnológiával módosított szervezetek felhasználóival, fogyasztóival az iskolai és az iskolán kívüli oktatás, képzés, tájékoztatás keretében ismertetésre kerüljön a géntechnológia lényege és alkalmazásai, az így módosított szervezetek használatának környezeti, egészségügyi, gazdasági, társadalmi hatásai és kockázatai.
 
-31. § A 4. § (1) bekezdés b) pontja szerinti hatóság kérelemre igazolást ad ki a Magyarországon köztermesztés céljára engedélyezett géntechnológiával módosított növényfajtákról, illetve ezek hiányában ennek tényéről. E hatósági igazolás nem alkalmas egy adott szaporítóanyagnak, takarmánynak vagy élelmiszernek szánt árutétel genetikailag módosított fajtától való mentességének igazolására. Ennek tényét a hatósági igazolás szövegszerűen is tartalmazza.
+31. § A 4. § (1) bekezdés c) pontja szerinti hatóság kérelemre igazolást ad ki a Magyarországon köztermesztés céljára engedélyezett géntechnológiával módosított növényfajtákról, illetve ezek hiányában ennek tényéről. E hatósági igazolás nem alkalmas egy adott szaporítóanyagnak, takarmánynak vagy élelmiszernek szánt árutétel genetikailag módosított fajtától való mentességének igazolására. Ennek tényét a hatósági igazolás szövegszerűen is tartalmazza.
 
-31/A. § A környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság az egymás melletti termesztéssel kapcsolatos iskolarendszeren kívüli hatósági jellegű – a géntechnológiával módosított növényekkel kapcsolatos általános tudnivalókra, a magyar termesztési viszonyokra, jogi ismeretekre, a speciális termesztés-technológiai, valamint környezetvédelmi szempontokra kiterjedő – képzést tart és vizsgáztatást folytat.
+31/A. § A mezőgazdasági géntechnológiai hatóság a környezetvédelmi és ipari géntechnológiai hatóság bevonásával az egymás melletti termesztéssel kapcsolatos iskolarendszeren kívüli hatósági jellegű – a géntechnológiával módosított növényekkel kapcsolatos általános tudnivalókra, a magyar termesztési viszonyokra, jogi ismeretekre, a speciális termesztés-technológiai, valamint környezetvédelmi szempontokra kiterjedő – képzést tart és vizsgáztatást folytat.
 
 ### V. Fejezet — VEGYES ÉS ZÁRÓ RENDELKEZÉSEK
 
@@ -557,6 +580,9 @@ pénzügyi fedezete
 - e) a nem forgalomba hozatali célú kibocsátás engedélyezésével kapcsolatban a környezeti hatások megítéléséhez szükséges vizsgálatok elvégzésének eseteit, körét és szabályait, valamint a minta szolgáltatásának szabályait,
 - f) a géntechnológiai bírság mértékét és kiszabásának részletes szabályait,
 - g) a géntechnológiával módosított szervezetek országhatárokon történő átvitelének szabályait.
+- h) a környezetvédelmi és ipari géntechnológiai hatóság, valamint a mezőgazdasági géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységre vonatkozó nyilvántartás, illetve adatszolgáltatás szabályait,
+- i) a környezetvédelmi és ipari géntechnológiai hatóság, valamint a mezőgazdasági géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységgel, valamint az egymás melletti termesztéssel összefüggő hatósági ellenőrzés szabályait,
+- j) az egymás melletti termesztésre vonatkozó képzésre és vizsgáztatásra vonatkozó előírásokat.
 
 (2) Felhatalmazást kap a Kormány, hogy rendeletben jelölje ki
 
@@ -574,27 +600,38 @@ pénzügyi fedezete
 - a) géntechnológiai tevékenységre vonatkozó nyilvántartás, illetve adatszolgáltatás szabályait, valamint a géntechnológiai tevékenységhez szükséges engedély iránti kérelemhez csatolandó dokumentáció tartalmát,
 - b) géntechnológiai tevékenységgel összefüggő hatósági ellenőrzés szabályait, valamint a törvény alapján alkalmazható intézkedések részletes szabályait.
 
-(5) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy az egészségügyért felelős miniszterrel egyetértésben rendeletben szabályozza
+(5) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel, valamint az egészségügyért felelős miniszterrel egyetértésben rendeletben szabályozza
 
-- a) a mezőgazdasági, az élelmiszer-ipari (beleértve az élelmiszer-előállításban alkalmazott technológiai segédanyagokat is), illetve zárt rendszerű, valamint egyéb ipari területeken a géntechnológiai tevékenység szakmai szabályait, és az azok folytatásához szükséges műszaki, technológiai, környezetvédelmi, természetvédelmi és egészségügyi feltételeket
+- a) a mezőgazdasági és az élelmiszer-ipari (beleértve az élelmiszer-előállításban alkalmazott technológiai segédanyagokat is) géntechnológiai tevékenység szakmai szabályait, és az azok folytatásához szükséges műszaki, technológiai, környezetvédelmi, természetvédelmi és egészségügyi feltételeket
 - b) a géntechnológiai módosításnak tekinthető, illetve annak nem minősülő eljárásokat.
 
-(6) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy az egészségügyért felelős miniszterrel, valamint az adópolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza a géntechnológiai hatósági és a termesztési hatósági eljárás során alkalmazandó igazgatási szolgáltatási díjak mértékét és megfizetésének szabályait.
+(5a) Felhatalmazást kap a természetvédelemért felelős miniszter, hogy az agrárpolitikáért felelős miniszterrel, valamint az egészségügyért felelős miniszterrel egyetértésben rendeletben szabályozza a zárt rendszerű, valamint az ipar területén folytatott géntechnológiai tevékenység szakmai szabályait, és az azok folytatásához szükséges műszaki, technológiai, környezetvédelmi, természetvédelmi és egészségügyi feltételeket.
 
-(7) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy az adópolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza az egymás melletti termesztésre vonatkozó hatósági jellegű képzés és vizsga díjának mértékét és megfizetésének szabályait.
+(6) Felhatalmazást kap
 
-(8) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy rendeletben szabályozza
+- a) a természetvédelemért felelős miniszter, hogy az agrárpolitikáért felelős miniszterrel, az egészségügyért felelős miniszterrel, valamint az adópolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza a környezetvédelmi és ipari géntechnológiai hatósági eljárás,
+- b) az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel, valamint az adópolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza a mezőgazdasági géntechnológiai hatósági és a termesztési hatósági eljárás
 
-- a) a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységre vonatkozó nyilvántartás, illetve adatszolgáltatás szabályait, valamint a géntechnológiai tevékenységhez szükséges engedély iránti kérelemhez csatolandó dokumentáció tartalmát,
-- b) a környezetvédelmi, mezőgazdasági és ipari géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységgel összefüggő hatósági ellenőrzés szabályait, valamint a törvény alapján alkalmazható intézkedések részletes szabályait,
-- c) az egymás melletti termesztés szakmai szabályait és feltételeit, a pufferzóna minimális méretét, valamint az egymás melletti termesztés ellenőrzésének szabályait,
-- d) az egymás melletti termesztésre vonatkozó képzésre és vizsgáztatásra vonatkozó előírásokat.
+során alkalmazandó igazgatási szolgáltatási díjak mértékét és megfizetésének szabályait.
 
-(9) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy rendeletben megállapítsa a védzáradéki eljárás alá vont termékként vagy termékekben megjelenő géntechnológiával módosított szervezetek listáját és meghatározza a védzáradéki eljárás időtartamára szükséges biztonsági intézkedéseket.
+(7) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel, valamint az adópolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza az egymás melletti termesztésre vonatkozó hatósági jellegű képzés és vizsga díjának mértékét és megfizetésének szabályait.
 
-(10) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a felsőoktatásért felelős miniszter és az egészségügyért felelős miniszter egyetértésével kiadott rendeletben állapítsa meg a Géntechnológiai Bizottság szervezeti felépítésének és működésének részletes szabályait.
+(8) Felhatalmazást kap a természetvédelemért felelős miniszter, hogy az agrárpolitikáért felelős miniszterrel egyetértésben rendeletben szabályozza
 
-(11) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy rendeletben állapítsa meg a termesztési tilalommal érintett géntechnológiával módosított szervezetek, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának körét és a termesztési tilalom elrendelése alapján szükséges tárolási, szállítási, forgalmazási vagy egyéb biztonsági intézkedésekre vonatkozó előírásokat.
+- a) a környezetvédelmi és ipari géntechnológiai tevékenységhez szükséges engedély iránti kérelemhez csatolandó dokumentáció tartalmát,
+- b) a környezetvédelmi és ipari géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységek ellenőrzése során alkalmazható intézkedések részletes szabályait.
+
+(8a) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel egyetértésben rendeletben szabályozza
+
+- a) az egymás melletti termesztés szakmai szabályait és feltételeit, valamint a pufferzóna minimális méretét,
+- b) a mezőgazdasági géntechnológiai tevékenységhez szükséges engedély iránti kérelemhez csatolandó dokumentáció tartalmát,
+- c) a mezőgazdasági géntechnológiai hatóság hatáskörébe tartozó géntechnológiai tevékenységek ellenőrzése során alkalmazható intézkedések részletes szabályait.
+
+(9) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel egyetértésben rendeletben megállapítsa a védzáradéki eljárás alá vont termékként vagy termékekben megjelenő géntechnológiával módosított szervezetek listáját és meghatározza a védzáradéki eljárás időtartamára szükséges biztonsági intézkedéseket.
+
+(10) Felhatalmazást kap a természetvédelemért felelős miniszter, hogy az agrárpolitikáért felelős miniszter, a felsőoktatásért felelős miniszter és az egészségügyért felelős miniszter egyetértésével kiadott rendeletben állapítsa meg a Géntechnológiai Bizottság szervezeti felépítésének és működésének részletes szabályait.
+
+(11) Felhatalmazást kap az agrárpolitikáért felelős miniszter, hogy a természetvédelemért felelős miniszterrel egyetértésben rendeletben állapítsa meg a termesztési tilalommal érintett géntechnológiával módosított szervezetek, illetve növényfaj vagy jelleg alapján meghatározott géntechnológiával módosított szervezetek csoportjának körét és a termesztési tilalom elrendelése alapján szükséges tárolási, szállítási, forgalmazási vagy egyéb biztonsági intézkedésekre vonatkozó előírásokat.
 
 #### 35. §
 

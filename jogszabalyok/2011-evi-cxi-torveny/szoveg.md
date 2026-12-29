@@ -21,7 +21,9 @@ a védelmére.
 
 (3) Az alapvető jogok biztosa – a civil társadalom, különösen a fogyatékossággal élő személyek és az őket képviselő szervezetek bevonásával – biztosítja a 2007. évi XCII. törvénnyel kihirdetett, a Fogyatékossággal élő személyek jogairól szóló egyezmény (a továbbiakban: Fogyatékosságügyi Egyezmény) 33. cikk 2. pontja szerinti független mechanizmus feladatainak teljesítését.
 
-2. § (1) Az alapvető jogok biztosa áttekinti és elemzi az alapvető jogok magyarországi helyzetét, és az alapvető jogokkal összefüggő, Magyarországon történt jogsértésekről statisztikai kimutatást készít. A Nemzeti Adatvédelmi és Információszabadság Hatóság, valamint az oktatási jogok biztosa az alapvető jogok biztosának megkeresése alapján a statisztikai kimutatáshoz személyes adatokat nem tartalmazó összesített adatokat szolgáltat.
+2. § (1) Az alapvető jogok biztosa áttekinti és elemzi az alapvető jogok magyarországi helyzetét, és az alapvető jogokkal összefüggő, Magyarországon történt jogsértésekről statisztikai kimutatást készít. Az alapvető jogok biztosa az általa gyűjtött adatokat a férfiak és a nők közötti egyenlő bánásmód elvének a szociális biztonság területén történő fokozatos megvalósításáról szóló 1978. december 19-i 79/7/EGK tanácsi irányelv (a továbbiakban: 79/7/EGK tanácsi irányelv), 2000/43/EK, a foglalkoztatás és a munkavégzés során alkalmazott egyenlő bánásmód általános kereteinek létrehozásáról szóló 2000. november 27-i 2000/78/EK tanácsi irányelv (a továbbiakban: 2000/78/EK tanácsi irányelv) és 2004/113/EK, valamint a 2006/54/EK és a 2010/41/EU irányelv hatálya alá tartozó tulajdonságok és területek szerinti bontásban, valamint az (EU) 2024/1499 irányelv 18. cikkében, illetve az (EU) 2024/1500 irányelv 18. cikkében megjelölt mutatóknak megfelelően adja meg. Az összegyűjtött személyes adatokat anonimizálja vagy – amennyiben ez nem lehetséges – álnevesíti. A Nemzeti Adatvédelmi és Információszabadság Hatóság, valamint az oktatási jogok biztosa az alapvető jogok biztosának megkeresése alapján a statisztikai kimutatáshoz személyes adatokat nem tartalmazó összesített adatokat szolgáltat.
+
+(1a) Az alapvető jogok biztosa ajánlásokat tesz arra vonatkozóan, hogy a 79/7/EGK tanácsi irányelv, a 2000/43/EK, a 2000/78/EK tanácsi irányelv és a 2004/113/EK, valamint a 2006/54/EK és a 2010/41/EU irányelvből eredő jogokkal és kötelezettségekkel kapcsolatban milyen adatokat kell gyűjteni az állami és magánszervezeteknek, köztük a hatóságoknak, a szociális partnereknek, a vállalatoknak és a civil társadalmi szervezeteknek.
 
 (2) Az alapvető jogok biztosa véleményezi a feladat- és hatáskörét érintő jogszabályok tervezetét, a hosszú távú fejlesztési, területrendezési és a jövő nemzedékek életminőségét egyébként közvetlenül érintő terveket és koncepciókat, valamint javaslatot tehet az alapvető jogokat érintő jogszabályok módosítására, megalkotására, illetve nemzetközi szerződés kötelező hatályának elismerésére.
 
@@ -657,6 +659,7 @@ tevékenységét.
 - a) tájékoztat az alapjogvédelmi tevékenységéről, külön fejezetekben bemutatva az 1. § (2) és (3) bekezdésében, a 2. § (6) bekezdésében és a III/B. Fejezetben meghatározottak szerinti, valamint a közérdekű bejelentések vizsgálatával kapcsolatos tevékenységét is,
 - b) tájékoztat az általa tett kezdeményezések, ajánlások fogadtatásáról és eredményéről, valamint
 - c) az alapvető jogokkal kapcsolatos jogsértésekről készült statisztikai kimutatás alapján értékeli az alapvető jogok helyzetét.
+- d) ismerteti a Hivatal éves költségvetésének végrehajtására és pénzügyi gazdálkodására vonatkozó főbb adatokat, valamint a Hivatal személyi állományának létszámadatait.
 
 (3) Az Országgyűlés a beszámolót benyújtásának évében megtárgyalja.
 
@@ -810,6 +813,8 @@ tevékenységét.
 - c) a nők és férfiak közötti egyenlő bánásmód elvének az árukhoz és szolgáltatásokhoz való hozzáférés, valamint azok értékesítése, illetve nyújtása tekintetében történő végrehajtásáról szóló, 2004. december 13-i 2004/113/EK tanácsi irányelvnek, és
 - d) a férfiak és nők közötti esélyegyenlőség és egyenlő bánásmód elvének a foglalkoztatás és munkavégzés területén történő megvalósításáról szóló, 2006. július 5-i 2006/54/EK tanácsi irányelvnek
 - e) az uniós jog megsértését bejelentő személyek védelméről szóló, 2019. október 23-i (EU) 2019/1937 európai parlamenti és tanácsi irányelvnek
+- f) a személyek közötti, faji vagy etnikai származásra való tekintet nélküli egyenlő bánásmód, a foglalkoztatás és a munkavégzés terén a személyek közötti, vallásra vagy meggyőződésre, fogyatékosságra, életkorra vagy szexuális irányultságra való tekintet nélküli egyenlő bánásmód, a szociális biztonság, továbbá az árukhoz és szolgáltatásokhoz való hozzáférés, valamint azok értékesítése, illetve nyújtása terén a férfiak és a nők közötti egyenlő bánásmód tekintetében az esélyegyenlőséggel foglalkozó szervekre vonatkozó előírásokról, valamint a 2000/43/EK és a 2004/113/EK irányelv módosításáról szóló, 2024. május 7-i (EU) 2024/1499 tanácsi irányelvnek,
+- g) a foglalkoztatás és munkavégzés terén a nők és férfiak közötti egyenlő bánásmód és esélyegyenlőség tekintetében az esélyegyenlőséggel foglalkozó szervekre vonatkozó előírásokról, valamint a 2006/54/EK és a 2010/41/EU irányelv módosításáról szóló, 2024. május 14-i (EU) 2024/1500 európai parlamenti és tanácsi irányelvnek
 
 való megfelelést szolgálja.
 

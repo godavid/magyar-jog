@@ -544,6 +544,12 @@ biztosítja az alapítványnak.
 
 25/H. § (1) Ha a nem felsőoktatási alapítvány feladatát, egyes feladatait központi költségvetési szerv veszi át, a feladat átvételének időpontja 2026. augusztus 31. Az átvevő költségvetési szerv a nem felsőoktatási alapítvány mindazon vagyoni és személyes jogainak, továbbá kötelezettségeinek jogutódjává válik, amelyeket költségvetési szerv megszerezhet, illetve amely költségvetési szervet terhelhet. A költségvetési szerv által meg nem szerezhető jogok és kötelezettségek jogutódja az állam. Az állam tulajdonába kerülő vagyon tekintetében a vagyonkezelői jog e törvény erejénél fogva ingyenesen az átvevő költségvetési szervet illeti meg.
 
+(1a) Az (1) bekezdés alapján keletkező vagyonkezelői jogviszonyra egyebekben a tulajdonosi joggyakorlóval kötött vagyonkezelési szerződésre vonatkozó jogszabályi rendelkezéseket kell alkalmazni.
+
+(1b) Az (1) bekezdésben foglaltaktól eltérően ha az átvevő költségvetési szerv támogatási kötelezettség jogutódja, annak teljesítése során az államháztartásról szóló 2011. évi CXCV. törvény 41. § (2) bekezdését nem kell alkalmazni.
+
+(1c) Ha a nem felsőoktatási alapítvány megszüntetésével összefüggésben az átvevő költségvetési szerv által jogutódlással átvett támogatási vagy egyéb jogviszony célja szerinti feladat a Kormány tagjainak feladat- és hatásköréről szóló kormányrendelet alapján nem az átvevő költségvetési szervet vezető vagy irányító miniszter feladatkörébe tartozik, a jogviszonyból eredő jogok és kötelezettségek tekintetében a feladatkörrel rendelkező miniszter által vezetett minisztérium (e bekezdés alkalmazásában a továbbiakban: ágazati jogutód) az átvevő költségvetési szerv jogutódja. A jogutódlás az átvevő költségvetési szerv és az ágazati jogutód által készített, a jogviszonyokat egyedileg megjelölő átadás-átvételi jegyzőkönyvben meghatározott napon, de legkorábban a jegyzőkönyvnek az ágazati jogutód általi kézhezvételét követő nyolcadik napon következik be; ahhoz a jogviszonyban részes más fél hozzájárulása nem szükséges. Ha az átvevő költségvetési szerv a jogviszonyokat egyedileg megjelölő jegyzőkönyvet vagy jegyzéket az ágazati jogutódnak e bekezdés hatálybalépése előtt megküldte, a jogutódlás e bekezdés hatálybalépésének napján következik be. Az átvevő költségvetési szerv a jogviszonyhoz kapcsolódó iratokat – ha azokat korábban nem adta át – legkésőbb a jogutódlás napján átadja, az ágazati jogutód a jogutódlásról a jogviszonyban részes más felet a jogutódlás napját követő harminc napon belül írásban tájékoztatja. A jogutódlásra a (2) és a (4) bekezdést, az ágazati jogutódra az (1b) bekezdést megfelelően alkalmazni kell.
+
 (2) Az (1) bekezdés szerinti jogutódlás a nem felsőoktatási alapítvánnyal szemben fennálló követeléseket nem teszi lejárttá, és a jogutódlásra hivatkozással szerződésszegési igényt vagy biztosíték nyújtására vonatkozó igényt nem lehet érvényesíteni.
 
 (3) Azon jogviszony, amelynek kizárólagos jogosultjává az átvevő költségvetési szerv és kizárólagos kötelezettjévé az állam válik, a feladat átvételének napján e törvény erejénél fogva megszűnik.
@@ -560,7 +566,9 @@ biztosítja az alapítványnak.
 
 (3) A feladat átvételekor folyamatban lévő közbeszerzési eljárásokban a feladat átvételének napján a nem felsőoktatási alapítvány helyébe az átvevő költségvetési szerv lép.
 
-25/J. § Azon feladatokat érintő jogviszonyok lezárására, amelyet az állami feladatátvétel nem érint, a 17. alcím rendelkezéseit kell alkalmazni.
+25/J. § (1) Azon feladatokat érintő jogviszonyok lezárására, amelyet az állami feladatátvétel nem érint, a 17. alcím rendelkezéseit kell alkalmazni.
+
+(2) Ezen alcím hatálya alá tartozó jogviszonyokban az átvevő költségvetési szerv vagy a jogszabály alapján a nevében eljáró szerv az általa megjelölt szerződéses vagy egyéb jogviszony tekintetében meghatalmazhatja az elszámolási biztost a 25/N. § (2)–(4) bekezdése szerinti intézkedések megtételére. A meghatalmazás csak határozott időre adható, és legfeljebb 2026. december 31-ig szólhat.
 
 #### 17. A nem felsőoktatási alapítvány vagyoni viszonyainak lezárása
 
@@ -630,6 +638,31 @@ biztosítja az alapítványnak.
 
 25/S. § Az elszámolási eljárás befejezésének napján folyamatban lévő bírósági és hatósági, peres és nemperes eljárásokban, valamint a 2026. október 31-ig le nem zárható jogviszonyokban az állam nevében a Magyar Nemzeti Vagyonkezelő Zrt. jár el.
 
+#### 19. A felsőoktatási tevékenységet közfeladatként ellátó alapítványok és az általuk fenntartott felsőoktatási intézmények 2027. évi finanszírozásával kapcsolatos átmeneti szabályok
+
+25/T. § (1) A 20. § (1) bekezdésétől eltérően a 2027. év vonatkozásában a felsőoktatási közfeladat tekintetében egy év időtartamra szóló közfeladat-finanszírozási szerződés is köthető, amennyiben erről a felsőoktatási alapítvány, mint fenntartó és a felsőoktatási alapítvány felett alapítói jogok gyakorlására kijelölt miniszter a keretmegállapodás módosításával kifejezetten megállapodott.
+
+(2) Amennyiben az egy év időtartamú felsőoktatási közfeladat vonatkozásában közfeladat-finanszírozási szerződés kerül megkötésre, a szerződő felek – a 31/G. §-ra is tekintettel – az állam nevében a felsőoktatási alapítvány felett alapítói jogok gyakorlására kijelölt miniszter, valamint a felsőoktatási alapítvány által fenntartott felsőoktatási intézmény.
+
+(3) A felsőoktatási alapítvány, mint fenntartó a (2) bekezdés szerinti közfeladat-finanszírozási szerződés megkötése során egyetértését a közfeladat-finanszírozási szerződés elválaszthatatlan részét képező záradék formájában teszi meg, amelynek hatálya az adott felsőoktatási intézményre vonatkozóan az új fenntartói modell létrejöttéig, de legkésőbb a 31/G. §-ban a felsőoktatási alapítványok megszüntetésére meghatározott határidőig tart. Az új modell létrejöttét követően a felsőoktatási intézmény az új fenntartói modellben teljesíti a közfeladat-finanszírozási szerződését az arra vonatkozó előírások szerint.
+
+(4) A 20. § (1) bekezdésétől eltérően a 2027. év vonatkozásában a legfeljebb a 31/G. §-ban a felsőoktatási alapítványok megszüntetésére meghatározott határidőig tartó időtartamra szóló részletes feladatfinanszírozási megállapodás is köthető a felsőoktatási alapítvánnyal az 1. melléklet szerinti feladatra.
+
+(5) A közfeladat-finanszírozási szerződés megkötése során az állam nevében eljáró miniszter a 2026. évben a megállapodás időtartamára vállalhat éven túli kötelezettséget.
+
+(6) E § alkalmazásában felsőoktatási közfeladat az az 1. melléklet szerinti közfeladat, amelyet a felsőoktatási alapítvány
+
+- a) az általa fenntartott felsőoktatási intézmény működési feltételei, intézményfejlesztési céljai megvalósításának biztosításaként,
+- b) az 1. melléklet szerint az általa fenntartott felsőoktatási intézmény útján, vagy
+- c) a magyar felsőoktatás gazdasági, társadalmi és nemzetközi kapcsolatainak fejlesztése érdekében
+  - ca) oktatási, tudományos kutatási, hallgatói, tanulói, oktatói, kutatói, tanári támogatási program működtetéseként,
+  - cb) rászorultsági alapú támogatás biztosításaként vagy
+  - cc) tehetséggondozó programok működésének támogatásaként
+
+lát el.
+
+(7) Az (1) bekezdés szerinti keretmegállapodás módosításának elmaradása esetén az állam a 18. § (1) bekezdése szerinti finanszírozással legfeljebb 2027. augusztus 1-ig biztosítja az alapítvány 17. § (1) bekezdése szerinti tevékenységeit. Ezen időpontot követően – a (2) bekezdés szerinti közfeladat-finanszírozási szerződés hiányában – a felsőoktatási tevékenység az állami fenntartású felsőoktatási intézmények finanszírozására vonatkozó szabályok szerint kerül biztosításra.
+
 ### VI. Fejezet — ZÁRÓ RENDELKEZÉSEK
 
 26. § Ez a törvény a kihirdetést követő napon lép hatályba.
@@ -677,6 +710,16 @@ biztosítja az alapítványnak.
 31/I. § (1) A 6. § (4) bekezdése a Módtv3. hatálybalépésekor az alapítvány által létesített vagy fenntartott jogi személy vezető tisztségviselője tekintetében, a Módtv3. hatálybalépésekor fennálló megbízatására figyelemmel, 2027. augusztus 1. napjáig nem alkalmazható.
 
 (2) Az (1) bekezdés szerinti eltérés 2027. augusztus 2. napjától nem alkalmazható. Az e rendelkezés alapján 2027. augusztus 1. napján az alapítvány által létesített vagy fenntartott jogi személy vezető tisztségviselőjének megbízatása 2027. augusztus 2. napján e törvény erejénél fogva megszűnik.
+
+31/J. § (1) Amennyiben a felek a 25/G. § (6) bekezdésétől eltérően 2026. augusztus 30-ig nem állapodtak meg, úgy az államháztartáson kívüli alapítót a 25/G. § (3) bekezdése alapján megillető kiadásáról az elszámolási biztos által előkészített javaslat alapján a Kormány nyilvános határozatban dönt legkésőbb 2027. január 31. napjáig.
+
+(2) A Kormány (1) bekezdés szerinti döntése alapján – az állam nevében – a Magyar Nemzeti Vagyonkezelő Zrt. gondoskodik az (1) bekezdés szerinti vagyon államháztartáson kívüli alapító tulajdonába és birtokába adásáról, továbbá – az érintett közhiteles vagy közérdekvédelmi célból vezetett nyilvántartásra vonatkozó szabályoktól eltérően – egyoldalú nyilatkozattal kezdeményezi az államháztartáson kívüli alapító tulajdonjogának, illetve egyéb jogának bejegyzését, az adott nyilvántartásra vonatkozó jogszabály által megkövetelt egyéb feltétel meglétére nincs szükség.
+
+(3) Az (1) bekezdés szerinti vagyon körébe tartozó pénzvagyon tekintetében a 25/H. § (1) bekezdése szerinti átvevő költségvetési szerv intézkedik a megállapított összeg államháztartáson kívüli alapító részére történő kifizetéséről.
+
+(4) Az (1) bekezdés szerinti vagyon körébe tartozó pénzügyi eszközök, valamint a pénzügyi eszközök helyébe lépő vagyon, illetve a pénzügyi eszköz hozama tekintetében a Magyar Nemzeti Vagyonkezelő Zrt. gondoskodik az érintett pénzügyi eszközök államháztartáson kívüli alapító részére történő átadása vagy értékpapírszámlán történő átvezetése iránt, illetve a pénzügyi eszközök helyébe lépő vagyon, illetve a pénzügyi eszköz hozama államháztartáson kívüli alapító részére történő kifizetéséről.
+
+(5) Ha az államháztartáson kívüli alapító a (2)–(4) bekezdés alkalmazása során tulajdonjogi sérelmet szenvedett az államháztartáson kívüli alapító igényének érvényesítése érdekében pert indíthat. Az (1) bekezdés szerinti kormányhatározat kiadásának napjától számított féléves, jogvesztő határidő után az államháztartáson kívüli alapító az igényérvényesítése iránt pert nem indíthat.
 
 32. § (1)
 

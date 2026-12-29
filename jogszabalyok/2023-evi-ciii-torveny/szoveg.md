@@ -35,7 +35,7 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 (3) A törvény hatálya kiterjed a digitális szolgáltatások megvalósítása érdekében
 
 - a) az e törvény szerinti támogató szolgáltatások nyújtóira,
-- b) a digitális keretalkalmazás, a digitális keretszolgáltatások és az életesemény-alapú szolgáltatások nyújtására a Kormány által kijelölt szervre, valamint a digitális állampolgárság szolgáltatóra.
+- b) a keretalkalmazás, a digitális keretszolgáltatások és az életesemény-alapú szolgáltatások nyújtására a Kormány által kijelölt szervre, valamint a digitális állampolgárság szolgáltatóra.
 
 (4) A digitális állampolgárság megvalósítása érdekében a (3) bekezdés b) pontja szerinti szolgáltató elsődleges feladata a hordozható eszközön történő szolgáltatás-igénybevétel lehetőségének biztosítása, ehhez támogató szolgáltatások nyújtása, valamint olyan adatkezelési műveletek végrehajtása, amely eleget tesz a 3. § (4) bekezdése, és 5. § (1) és (2) bekezdése szerinti követelményeknek.
 
@@ -49,6 +49,8 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 
 3. § (1) E törvény biztosítja a digitális szolgáltatások felhasználóbarát és ügyfélközpontú nyújtását és igénybevételét.
 
+(1a) E törvény szerinti digitális szolgáltatások nyújtásakor a felhasználóval folytatott kommunikáció során biztosítani kell a közérthetőséget és az egyszerűséget.
+
 (2) A digitális szolgáltatást biztosító szervezetek, a digitális állampolgárság szolgáltató, valamint a támogató szolgáltatás nyújtója köteles a digitális szolgáltatásokat, valamint az ehhez szükséges rendszerfolyamatokat elsősorban a felhasználó egyes életeseményeihez igazodóan kialakítani.
 
 (3) A digitális térben történő ügyintézéshez való egységes hozzáférés érdekében az állam az Alaptörvény XXVI. cikk (2) bekezdése szerint egyedi és tartós digitális állampolgár azonosítót biztosít.
@@ -57,7 +59,7 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 
 (5) A felhasználók számára a digitális állampolgárság szolgáltatások – különösen a keretalkalmazás és a keretszolgáltatások – törvény vagy kormányrendelet eltérő rendelkezése hiányában díjmentesek. A digitális szolgáltatás díjmentessége nem érinti a szolgáltatás igénybevételével intézhető ügyekre vonatkozó díjfizetési kötelezettséget.
 
-(6) A digitális szolgáltatások elsődlegesen a digitális állampolgárság keretalkalmazáson keresztül érhetők el.
+(6) A digitális szolgáltatások elsődlegesen a keretalkalmazáson keresztül érhetők el.
 
 (7) A nemzeti digitális irattárca olyan, mobilalkalmazásra fejlesztett szolgáltatás, amely alkalmas a személyazonosításra és egyéb adatok, attribútumok igazolására mind a digitális térben, mind a személyes interakciók során.
 
@@ -75,7 +77,7 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 
 (1b) A digitális állampolgárság szolgáltató, az életesemény-alapú szolgáltatás szolgáltatója, valamint a támogató szolgáltatás nyújtója a keretszolgáltatásokat és a támogató szolgáltatásokat az általa nyújtott szolgáltatások nyújtásához díjmentesen igénybe veheti.
 
-(1c) Az aggregátum szolgáltatás a belső piacon történő elektronikus tranzakciókhoz kapcsolódó elektronikus azonosításról és bizalmi szolgáltatásokról, valamint az 1999/93/EK irányelv hatályon kívül helyezéséről szóló, 2014. július 23-i 910/2014/EU európai parlamenti és tanácsi rendelet (a továbbiakban: eIDAS Rendelet) 3. cikk 47. pontja szerinti hiteles forrásnak minősül.
+(1c) Az aggregátum szolgáltatás a belső piacon történő elektronikus tranzakciókhoz kapcsolódó elektronikus azonosításról és bizalmi szolgáltatásokról, valamint az 1999/93/EK irányelv hatályon kívül helyezéséről szóló, 2014. július 23-i 910/2014/EU európai parlamenti és tanácsi rendelet (a továbbiakban: eIDAS Rendelet) 3. cikk 47. pontja szerinti hiteles forrásnak minősül, az aggregátum szolgáltatás útján megszerzett adatok közhiteles adatnak minősülnek.
 
 (1d) Ha jogszabály az egyes nyilvántartásokból történő adatigénylést, illetve adatbekérdezést ír elő, az az aggregátum szolgáltatás útján is elvégezhető.
 
@@ -189,7 +191,7 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 
 (4) A digitális szolgáltatás nyújtását önként vállaló jogalany meghatározott digitális szolgáltatások biztosítását a digitális szolgáltatások felügyeletének engedélyével önkéntesen vállalhatja. Az engedély kiadásának feltétele
 
-- a) a Magyarország kiberbiztonságáról szóló törvényben foglalt kiberbiztonsági követelményeknek való megfelelés biztosítása, valamint kiberbiztonsági audit lefolytatása,
+- a) a Magyarország kiberbiztonságáról szóló törvényben foglalt kiberbiztonsági követelményeknek való megfelelés és kiberbiztonsági audit lefolytatása megfelelt vagy auditált eredménnyel,
 - b) a digitális állampolgárság szolgáltató
   - ba) által történő regisztráció elektronikus kapcsolattartás útján
   - bb) által meghatározott szolgáltatási feltételek elfogadása,
@@ -273,7 +275,7 @@ szerepel, akkor a nyilvántartást vezető szerv a 43. § (2) bekezdése szerint
 - c) a felhasználó elektronikus levelezési címe és egyéb elérhetőségei,
 - d) a Kormány által kötelezően biztosítandó elektronikus azonosítási szolgáltatáshoz kapcsolódó, a 46. § (7) bekezdésben meghatározott adatok,
 - e) az ajánlott elektronikus kézbesítési szolgáltatáshoz kapcsolódó tárhely azonosításához szükséges adatok,
-- f) a digitális állampolgárság szolgáltató által a felhasználó részére biztosított keretalkalmazás működéséhez szükséges, valamint a keretalkalmazáson keresztül nyújtott keretszolgáltatásokkal összefüggő technikai adatok.
+- f) a digitális állampolgárság szolgáltató által a felhasználó részére biztosított keretalkalmazás működéséhez szükséges, valamint a keretalkalmazáson keresztül nyújtott keretszolgáltatásokkal összefüggő regisztrációs és technikai adatok.
 
 (2) A nyilvántartás az (1) bekezdés a) és d)–f) pontja szerinti adatok tekintetében közhiteles nyilvántartásnak minősül.
 
@@ -420,7 +422,7 @@ szerepel, akkor a nyilvántartást vezető szerv a 43. § (2) bekezdése szerint
 
 20. § A felhasználó az elektronikus ügyintézéshez szükséges nyilatkozatokat, eljárási cselekményeket és egyéb kötelezettségeket
 
-- a) elsősorban a digitális állampolgárság keretalkalmazás útján,
+- a) elsősorban a keretalkalmazás útján,
 - b) az egységes, személyre szabott ügyintézési felületén, vagy
 - c) a digitális szolgáltatást biztosító szervezet által közzétett tájékoztatásban foglaltaknak megfelelő elektronikus úton
 
@@ -517,6 +519,8 @@ teljesíti.
 
 (2) A digitális szolgáltatást biztosító szervezet a felhasználónak címzett nyilatkozatai megtétele során – ha jogszabály a kapcsolattartás módját nem határozza meg – a felhasználó hivatalos elérhetőségén tart kapcsolatot a felhasználóval.
 
+(3) A digitális állampolgárság szolgáltató és az életesemény-alapú szolgáltatás szolgáltatója a felhasználó hivatalos elérhetőségén is kapcsolatot tarthat a felhasználóval.
+
 30. § (1) Ha jogszabály valamely nyilatkozat tekintetében nem elektronikus ügyintézés esetében írásbeli nyilatkozatot követel meg, annak az elektronikus kapcsolattartás során alkalmazott jognyilatkozat megfelel, ha
 
 - a) a nyilatkozattevő elektronikus azonosítása a 34. § (2) bekezdésében foglaltak szerint történik, és
@@ -578,9 +582,9 @@ a digitális szolgáltatást biztosító szervezet az (1) bekezdés szerinti ren
 
 útján azonosítja magát, amely biztosítja, hogy a felhasználó neve a digitális szolgáltatást biztosító szervezet, az azonosításhoz szükséges további adatai pedig az elektronikus azonosítási szolgáltató rendelkezésére álljanak.
 
-(3) A felhasználó hozzájárulása esetén a 9. § (2) bekezdés a)–j) pontja szerinti szervek az elektronikus azonosítási szolgáltatás a 43. § (1) bekezdése szerinti ügyfél-regisztrációs nyilvántartását vagy egyéb, a (2) bekezdés szerinti elektronikus azonosítási eszközhöz vagy megoldáshoz kapcsolódóan a felhasználó adatait tároló nyilvántartást kezelő szervtől az ügy intézéséhez szükséges és a digitális szolgáltatást biztosító szervezet által kezelhető azonosító adatokat igényelhetnek.
+(3) A felhasználó hozzájárulása vagy elektronikus azonosításra irányuló szándéka esetén a 9. § (2) bekezdés a)–j) pontja szerinti szervek a 43. § (1) bekezdése szerinti ügyfél-regisztrációs nyilvántartást vezető szervtől vagy egyéb, a (2) bekezdés szerinti elektronikus azonosítási eszközhöz vagy megoldáshoz kapcsolódóan a felhasználó adatait tároló nyilvántartást kezelő szervtől az ügy intézéséhez szükséges és a digitális szolgáltatást biztosító szervezet által kezelhető azonosító adatokat igényelhetnek.
 
-(4) A digitális szolgáltatást biztosító szervezetet a (3) bekezdés szerinti adatigénylés és adatkezelés jogosultsága a felhasználó ügyintézési szándékának a digitális szolgáltatást biztosító szervezet tudomására jutásától megilleti.
+(4) A digitális szolgáltatást biztosító szervezetet a (3) bekezdés szerinti adatigénylés és adatkezelés jogosultsága a felhasználó hozzájárulásának megadásától vagy elektronikus azonosítására irányuló szándékának a digitális szolgáltatást biztosító szervezet tudomására jutásától megilleti.
 
 (5) Ha jogszabály eltérően nem rendelkezik, a digitális szolgáltatást biztosító szervezet maga állapítja meg, hogy a felhasználó elektronikus azonosítását igénylő elektronikus kapcsolattartás során milyen, az eIDAS Rendelet 8. cikk (2) bekezdése szerinti biztonsági szintű elektronikus azonosítást követel meg. Ha jogszabály vagy a digitális szolgáltatást biztosító szervezet másként nem rendelkezik, az elektronikus azonosításhoz elegendő az eIDAS Rendelet 8. cikk (2) bekezdés a) pontja szerinti alacsony biztonsági szint.
 
@@ -602,7 +606,7 @@ követően végezhet elektronikus azonosításhoz kötött eljárási cselekmén
 
 (5) Az (1) bekezdés b) pontja szerinti képviselő azonosításával egyenértékű, ha az elektronikus nyilatkozat benyújtása a gazdálkodó szervezet felhasználó által használt gépi interfészen keresztül történik és a képviselő azonosítása az adott ügyben szükségtelen, vagy az egyéb módon – így különösen a gazdálkodó szervezet felhasználó által megadott természetes személyazonosító adatok vagy a képviselő által használt bizalmi szolgáltatási tanúsítvány alapján – biztosított.
 
-(6) A gazdálkodó szervezet (1) bekezdés a) pontja szerinti azonosításával egyenértékű, ha a gazdálkodó szervezet felhasználóval az elektronikus kapcsolattartás a digitális szolgáltatás nyújtására köteles szerv által működtetett gépi interfészen keresztül történik, és a gazdálkodó szervezet felhasználó azonosítása korábban e célból végzett regisztráció alapján biztosított. A regisztráció a digitális szolgáltatás nyújtására köteles szerv által e célra kialakított elektronikus ügyintézési felületen a gazdálkodó szervezet felhasználó természetes személy törvényes képviselőjének a 34. § (2) bekezdése szerinti elektronikus azonosítását és képviseleti jogának vizsgálatát követően végezhető el. A gépi interfész szolgáltatás igénybevétele során vélelmezni kell, hogy annak használója az e szolgáltatás igénybevétele céljából előzetesen regisztrált gazdálkodó szervezet.
+(6) A gazdálkodó szervezet (1) bekezdés a) pontja szerinti azonosításával egyenértékű, ha a gazdálkodó szervezet felhasználóval az elektronikus kapcsolattartás a digitális szolgáltatás nyújtására köteles szerv által működtetett gépi interfészen keresztül történik, és a gazdálkodó szervezet felhasználó azonosítása korábban e célból végzett regisztráció alapján biztosított. A regisztráció a digitális szolgáltatás nyújtására köteles szerv által e célra kialakított elektronikus ügyintézési felületen a gazdálkodó szervezet felhasználó természetes személy törvényes képviselőjének, valamint az általános hatáskörű általános képviseleti joggal rendelkező cégvezetőjének a 34. § (2) bekezdése szerinti elektronikus azonosítását és képviseleti jogának vizsgálatát követően végezhető el. A gépi interfész szolgáltatás igénybevétele során vélelmezni kell, hogy annak használója az e szolgáltatás igénybevétele céljából előzetesen regisztrált gazdálkodó szervezet.
 
 #### 19. Azonosítók és adatok igazolásának kötelezettsége
 
@@ -717,7 +721,7 @@ tehető vagy módosítható.
 - a) elektronikusan regisztrálhat elektronikus aláírás, az eIDAS Rendelet 6. cikk (1) bekezdése szerinti feltételeknek megfelelő elektronikus azonosító eszköz vagy olyan más azonosítási szolgáltatás használatával, amelynek alapjául szolgáló regisztráció megfelel a jelen alcím szerinti követelményeknek, vagy
 - b) személyes megjelenéssel regisztrálhat a jelen alcím szerinti követelményeknek megfelelő eljárásban.
 
-42. § (1) A regisztrációt megelőzően a természetes személy felhasználónak (a jelen alcím alkalmazásában a továbbiakban: igénylő) személyesen meg kell jelennie az elektronikus azonosítási szolgáltató vagy az elektronikus azonosítási szolgáltató nevében a regisztrációt végző szervezet (a továbbiakban együtt: ügyfél-regisztrációs szerv) előtt. Az elektronikus azonosítási szolgáltató által meghatározott esetben a személyes megjelenéssel egyenértékű a regisztrációt végző szervezet külső helyszínen lefolytatott eljárása is, ha legalább azonos biztonsági körülmények között biztosítható az igénylő személyazonosságának a jelen alcímben meghatározott ellenőrzése.
+42. § (1) A regisztrációt megelőzően a természetes személy felhasználónak (a jelen alcím alkalmazásában a továbbiakban: igénylő) személyesen meg kell jelennie az elektronikus azonosítási szolgáltató vagy a regisztrációt végző szervezet (a továbbiakban együtt: ügyfél-regisztrációs szerv) előtt. Az elektronikus azonosítási szolgáltató által meghatározott esetben a személyes megjelenéssel egyenértékű a regisztrációt végző szervezet külső helyszínen lefolytatott eljárása is, ha legalább azonos biztonsági körülmények között biztosítható az igénylő személyazonosságának a jelen alcímben meghatározott ellenőrzése.
 
 (2) A természetes személyt személyes megjelenése esetén az ügyfél-regisztrációs szerv az általa bemutatott, a személyazonosság igazolására alkalmas hatósági igazolványban szereplő adatok alapján azonosítja. Az ügyfél-regisztrációs szerv a természetes személy hatósági igazolványban szereplő természetes személyazonosító adatait összeveti
 
@@ -913,7 +917,7 @@ olyan technológiai megoldást kell alkalmazni, ami garantálja, hogy a digitál
 
 (3) A digitális állampolgárság szolgáltató a felhasználó részére keretalkalmazást biztosít, mely egyenként vagy összesítetten biztosítja a digitális szolgáltatások elérését, illetve igénybevételét.
 
-(4) A digitális szolgáltatás nyújtását önként vállaló jogalany a digitális állampolgárság keretszolgáltatásait saját – a digitális szolgáltatások felügyeletének bejelentett és az általa engedélyezett – digitális szolgáltatásaihoz felhasználhatja, amelynek érdekében a digitális keretalkalmazáshoz, illetve keretszolgáltatásokhoz csatlakozhat. A csatlakozás műszaki, adminisztratív és elszámolási feltételeit kormányrendelet tartalmazza.
+(4) A digitális szolgáltatás nyújtását önként vállaló jogalany a digitális állampolgárság keretszolgáltatásait saját – a digitális szolgáltatások felügyeletének bejelentett és az általa engedélyezett – digitális szolgáltatásaihoz felhasználhatja, amelynek érdekében a keretalkalmazáshoz, illetve keretszolgáltatásokhoz csatlakozhat. A csatlakozás műszaki, adminisztratív és elszámolási feltételeit kormányrendelet tartalmazza.
 
 (5) A digitális keretszolgáltatás, valamint a (3) bekezdés szerinti keretalkalmazás nyújtására a szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény rendelkezései a jelen alcím szerinti, valamint a Kormány rendeletében meghatározott eltérésekkel megfelelően alkalmazandók.
 
@@ -1062,9 +1066,11 @@ kezdeményezhető.
 
 jogosult igényelni a nyilvántartások vezetőjétől.
 
-(14) A felhasználó személyazonosságának igazolását követően a digitális állampolgárság szolgáltató a (12) bekezdés szerinti szerv útján a felhasználó rendelkezésére bocsátja azt a mobileszköz kamerájával olvasható kódot, amely a sikeres előregisztráció megtörténtét igazoló információt (a továbbiakban: előregisztrációs adat) tartalmazza. Az előregisztrációs adatot a felhasználó a keretalkalmazás segítségével a mobileszközében eltárolja. A digitális állampolgárság szolgáltató az előregisztrációs adat visszafejthetetlen lenyomatát a regisztrációig, de legfeljebb 6 hónapig tárolja. A digitális állampolgárság szolgáltató a regisztráció sikeres befejezéséről értesíti a digitális állampolgárság nyilvántartást vezető szervet.
+(14) A felhasználó személyazonosságának igazolását követően a digitális állampolgárság szolgáltató a (12) bekezdés szerinti szerv útján a felhasználó rendelkezésére bocsátja azt a mobileszköz kamerájával olvasható kódot, amely a sikeres előregisztráció megtörténtét igazoló információt (a továbbiakban: előregisztrációs adat) tartalmazza. Az előregisztrációs adatot a felhasználó a keretalkalmazás segítségével a mobileszközében eltárolja. A digitális állampolgárság szolgáltató az előregisztrációs adat visszafejthetetlen lenyomatát a regisztrációig, de legfeljebb 6 hónapig tárolja. A digitális állampolgárság szolgáltató a – szükség szerint a (14b) bekezdésben foglaltak alkalmazásával történő – regisztráció sikeres befejezéséről értesíti a digitális állampolgárság nyilvántartást vezető szervet.
 
 (14a) A (14) bekezdés szerinti értesítést követően a digitális állampolgárság nyilvántartást vezető szerv a felhasználói profil aktiválásáról értesíti a digitális állampolgárság szolgáltatót. Az értesítés tartalmazza a felhasználó digitális állampolgár azonosítóját.
+
+(14b) A digitális állampolgárság szolgáltató a (14) bekezdés szerinti folyamat során a felhasználó személyazonosságát igazoló érvényes okmányáról vagy annak tárolóeleméből kiolvasott okmányazonosítót, érvényességi időt és a természetes személyazonosító adatokat összevetheti az okmányt nyilvántartó központi nyilvántartásban szereplő adatokkal. A digitális állampolgárság szolgáltató a (14) bekezdés szerinti regisztráció befejezése és a digitális állampolgárság nyilvántartást vezető szerv értesítése, valamint az e bekezdés szerinti összevetés céljából a személyazonosításra alkalmas hatósági igazolványt nyilvántartó központi nyilvántartásból megismerheti az érintett természetes személyazonosító adatait, az okmány érvényességére vonatkozó adatot, valamint az okmány azonosítóját.
 
 (15) Az előregisztrációs adatokat a digitális állampolgárság szolgáltató az eAláírást biztosító bizalmi szolgáltató rendelkezésére bocsáthatja, és az adatokat a bizalmi szolgáltató az eAláíráshoz kapcsolódó aláíró tanúsítvány kiállításához felhasználhatja.
 
@@ -1097,14 +1103,14 @@ kormányrendelet állapítja meg.
 
 65. § (1) Törvényben vagy kormányrendeletben meghatározott, a Kormány által biztosított
 
-- a) digitális keretszolgáltatás és támogató szolgáltatás a Kormány rendeletében meghatározott feltételek mellett a digitális szolgáltatást biztosító szervezetnek nem minősülő, közfeladatot ellátó szerv által közérdek teljesítése céljából igényelhető,
+- a) digitális keretszolgáltatás és támogató szolgáltatás a Kormány rendeletében meghatározott feltételek mellett a digitális szolgáltatást biztosító szervezetnek nem minősülő, közfeladatot ellátó szerv által közérdek teljesítése vagy a magyar állammal jogszabállyal kihirdetett szerződést kötött, Magyarországon közfeladattal egyenértékű tevékenységet folytató nemzetközi szerv vagy a nevében eljáró szervezet, e tevékenységének elősegítése céljából igényelhető,
 - b) digitális keretszolgáltatás, támogató szolgáltatás, valamint egyéb, informatikai, hálózati és infrastrukturális közszolgáltatás digitális szolgáltatást biztosító szervezetnek nem minősülő szervezet által a Kormány rendeletében meghatározott feltételekkel és az eredeti közszolgáltatáshoz képest a Kormány rendeletében meghatározott eltérésekkel és korlátozásaival piaci szereplők részére nyújtható központi állami szolgáltatásként igényelhető.
 
-(2) Az e törvény végrehajtására kiadott rendeletben meghatározott piaci szereplők által az (1) bekezdésben meghatározott, ellenszolgáltatás mellett igénybe vehető szolgáltatások esetén, a piaci szolgáltató más igénybevevők részére történő szolgáltatás nyújtása során az (1) bekezdésben meghatározott szolgáltatások továbbszolgáltatásáért ellenszolgáltatásra nem tarthat igényt.
+(2)
 
 (3) A Kormány által biztosított elektronikus azonosítási szolgáltatás vagy – a Kormány rendeletében meghatározott eltérésekkel – azzal azonos tartalmú piaci szereplők részére nyújtható központi állami szolgáltatás igénybevétele során, az azonosítás folyamata és eredményessége biztosítása érdekében a piaci szereplő kezeli azon személyes adatokat, amelyek a szolgáltatás igénybevételéhez elengedhetetlenül szükségesek.
 
-(4) A támogató szolgáltatás, valamint a piaci szereplők részére nyújtható központi állami szolgáltatás (e § alkalmazásában a továbbiakban együtt: Szolgáltatás) e fejezet szerinti igénybevétele feltételeinek, a Szolgáltatásra vonatkozó jogszabályokban előírt jogok és kötelezettségek teljesítését a digitális szolgáltatások felügyelete a 38. alcím szerint ellenőrzi azzal, hogy a felügyeleti vizsgálat tekintetében a Szolgáltatást szabályozott elektronikus ügyintézési szolgáltatásnak, a Szolgáltatás igénybevevőjét digitális szolgáltatást biztosító szervezetnek, a Szolgáltatás igénybevevőjével elektronikusan kapcsolatot tartó személyt vagy szervet felhasználónak kell tekinteni.
+(4) A digitális keretszolgáltatás és támogató szolgáltatás, valamint a piaci szereplők részére nyújtható központi állami szolgáltatás (e § alkalmazásában a továbbiakban együtt: Szolgáltatás) e fejezet szerinti igénybevétele feltételeinek, a Szolgáltatásra vonatkozó jogszabályokban előírt jogok és kötelezettségek teljesítését a digitális szolgáltatások felügyelete a 38. alcím szerint ellenőrzi azzal, hogy a felügyeleti vizsgálat tekintetében a Szolgáltatást szabályozott elektronikus ügyintézési szolgáltatásnak, a Szolgáltatás igénybevevőjét digitális szolgáltatást biztosító szervezetnek, a Szolgáltatás igénybevevőjével elektronikusan kapcsolatot tartó személyt vagy szervet felhasználónak kell tekinteni.
 
 (5) A Szolgáltatás szolgáltatója szakértői szolgáltatást biztosíthat díj ellenében az igénybe vevő számára a csatlakozás és a szolgáltatás igénybevétele során. A szakértői szolgáltatás és a díj megállapításának részletszabályait a Kormány rendeletben határozza meg.
 
@@ -1371,7 +1377,7 @@ gazdálkodó szervezet.
 - d) az elektronikus információs rendszerei tekintetében a kiberbiztonsági követelményeknek való megfelelés teljesítése, és
 - e) igazgatási szolgáltatási díj megfizetése a digitális állampolgárság szolgáltató részére.
 
-(2) A 80. § (1) bekezdés a)–h), valamint o) pontja szerinti szervezet az (1) bekezdés d) pontja szerinti feltételt a Magyarország kiberbiztonságáról szóló törvényben foglalt kiberbiztonsági követelményeknek való megfelelés biztosításával, valamint kiberbiztonsági audit lefolytatásával teljesíti.
+(2) A 80. § (1) bekezdés a)–h), valamint o) pontja szerinti szervezet az (1) bekezdés d) pontja szerinti feltételt a Magyarország kiberbiztonságáról szóló törvényben foglalt kiberbiztonsági követelményeknek való megfelelés biztosításával, valamint kiberbiztonsági audit lefolytatásával megfelelt vagy auditált eredménnyel teljesíti.
 
 (3) A 80. § (1) bekezdés i)–n) pontja szerinti szervezet esetében az (1) bekezdés d) pontja szerinti feltétel olyan informatikai rendszer felhasználásával teljesíthető, amely biztosítja a rendszerelemek zártságát, és megakadályozza az informatikai rendszerhez történő jogosulatlan hozzáférést, valamint annak észrevétlen módosítását. Az informatikai rendszernek meg kell felelnie az általános információbiztonsági zártsági követelményeknek is. Ennek érdekében a 80. § (1) bekezdés i)–n) pontja szerinti szervezetnek adminisztratív, fizikai és logikai intézkedésekkel biztosítania kell az általános információbiztonsági zártsági követelmények teljesülését.
 
@@ -1989,7 +1995,7 @@ kell biztosítani.
 
 (2) A 2024. augusztus 31-én hatályos E-ügyintézési törvény szerinti azonosításra visszavezetett dokumentumhitelesítés-szolgáltatás használatát a személyre szabott ügyintézési felületen 2024. december 31-ig kell biztosítani. Az azonosításra visszavezetett dokumentumhitelesítés-szolgáltatás 2025. január 1-től csak a digitális szolgáltatást biztosító szervezet részére, a nevében eljáró személy nyilatkozatának hitelesítésére, valamint 2025. október 31-ig a támogató szolgáltatással integráltan nyújtható.
 
-(3) A rendelkezési nyilvántartás 2026. december 31-ig kezeli és biztosítja a 2024. augusztus 31-én hatályos E-ügyintézési törvény alapján az ügyfél ügyintézési rendelkezésének nyilvántartásában tárolt és jogszabály alapján a lekérdező szervvel szemben hatályos – az elektronikus azonosítási mód megváltoztatására, az elektronikus dokumentumok titkosítására, valamint elektronikus ügyintézési cselekményekről időszaki értesítés igénylésére vonatkozó jognyilatkozat kivételével – azon rendelkezések elérését és megtételét, amelyeket e törvény alapján nem kezel és nem biztosít.
+(3) A rendelkezési nyilvántartás 2027. december 31-ig kezeli és biztosítja a 2024. augusztus 31-én hatályos E-ügyintézési törvény alapján az ügyfél ügyintézési rendelkezésének nyilvántartásában tárolt és jogszabály alapján a lekérdező szervvel szemben hatályos – az elektronikus azonosítási mód megváltoztatására, az elektronikus dokumentumok titkosítására, valamint elektronikus ügyintézési cselekményekről időszaki értesítés igénylésére vonatkozó jognyilatkozat kivételével – azon rendelkezések elérését és megtételét, amelyeket e törvény alapján nem kezel és nem biztosít.
 
 (4) A (3) bekezdés szerinti rendelkezés a digitális állampolgárság felhasználói profil 63. § szerinti első alkalommal történő aktiválásáig tehető meg. A (3) bekezdéstől eltérően az aktív felhasználó profillal rendelkező személy az elektronikus azonosítási mód megváltoztatására, az elektronikus dokumentumok titkosítására, valamint elektronikus ügyintézési cselekményekről időszaki értesítés igénylésére vonatkozó jognyilatkozatot nem tehet.
 
@@ -1999,9 +2005,9 @@ kell biztosítani.
 
 (7) A központi idegenrendészeti nyilvántartásban, vagy elektronikus ügyintézést igénybe vevő külföldiek nyilvántartásában szereplő természetes személy felhasználó 2025. január 14-ig az ügyfélkaput, 2025. január 15-től a 46. § (1) bekezdés b) pontja szerinti azonosítási szolgáltatást veheti igénybe.
 
-(8) 2024. szeptember 1-jétől az Nytv. szerinti állandó személyazonosító igazolvány tároló elemén az elektronikus aláírás létrehozásához szükséges adat nem helyezhető el.
+(8)
 
-(9) A Kormány 2026. december 31-ig a 2024. augusztus 31-én hatályos E-ügyintézési törvény szerinti, nemzeti szinten elismert, bizalmi szolgáltatásnak nem minősülő biztonságos kézbesítési szolgáltatást nyújtja a 45. § (1) bekezdés b) pontja szerint szabályozott elektronikus ügyintézési szolgáltatásként.
+(9) A Kormány 2027. december 31-ig a 2024. augusztus 31-én hatályos E-ügyintézési törvény szerinti, nemzeti szinten elismert, bizalmi szolgáltatásnak nem minősülő biztonságos kézbesítési szolgáltatást nyújtja a 45. § (1) bekezdés b) pontja szerint szabályozott elektronikus ügyintézési szolgáltatásként.
 
 (10) A rendelkezési nyilvántartás 2025. december 31-ig kizárólag a 45. § (1) bekezdés b) pontja szerinti, Kormány által nyújtott szabályozott elektronikus ügyintézési szolgáltatáshoz kapcsolódó, a 13. § (1) bekezdés e) pontja szerinti adatokat tartalmazza.
 

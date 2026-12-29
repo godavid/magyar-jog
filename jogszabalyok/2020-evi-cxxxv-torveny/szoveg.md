@@ -48,13 +48,13 @@ Az Országgyűlés a munkához jutás, a munkahelykeresés, a munkahely megtart�
 
 6. § (1) Foglalkoztatást elősegítő támogatás nyújtása esetén a támogatásban részesülővel hatósági szerződést kell kötni.
 
-(2) Foglalkoztatást elősegítő támogatás az Alapból vagy európai uniós forrásból nyújtható.
+(2) Foglalkoztatást elősegítő szolgáltatás alatti juttatás és foglalkoztatást elősegítő támogatás az Alapból vagy európai uniós forrásból nyújtható.
 
-(3) Ha az Alapból nyújtott támogatást vissza kell követelni, a támogatást a kötelezettségszegés napjától a visszakövetelésről rendelkező határozat meghozatala napjáig számított ügyleti kamattal növelt összegben kell visszafizetni. Amennyiben a kötelezett a visszafizetési kötelezettségének a visszakövetelő határozatban megállapított határidőig nem tesz eleget, e határidő elmulasztásának napjától az állami foglalkoztatási szerv a teljesítés napjáig késedelmi kamatot is felszámít, kivéve a késedelem azon időszakát, amikortól a végrehajtásra az állami adó- és vámhatóság megkeresése megtörtént. Az állami adó- és vámhatóság az előtte folyó végrehajtási eljárásban a követelés összege után késedelmi pótlékot számít fel.
+(3) Ha az Alapból nyújtott juttatást vagy támogatást vissza kell követelni, a juttatást vagy támogatást a kötelezettségszegés napjától a visszakövetelésről rendelkező határozat meghozatala napjáig számított ügyleti kamattal növelt összegben kell visszafizetni. Amennyiben a kötelezett a visszafizetési kötelezettségének a visszakövetelő határozatban megállapított határidőig nem tesz eleget, e határidő elmulasztásának napjától az állami foglalkoztatási szerv a teljesítés napjáig késedelmi kamatot is felszámít, kivéve a késedelem azon időszakát, amikortól a végrehajtásra az állami adó- és vámhatóság megkeresése megtörtént. Az állami adó- és vámhatóság az előtte folyó végrehajtási eljárásban a követelés összege után késedelmi pótlékot számít fel.
 
 (4) Az ügyleti kamat, valamint a késedelmi kamat mértékére a jogosulatlanul igénybe vett költségvetési támogatások esetén fizetendő ügyleti kamatra és késedelmi kamatra vonatkozó szabályokat kell alkalmazni. A kötelezett az állami adó- és vámhatóság végrehajtás foganatosítása érdekében történő megkeresését követően – az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló törvény szerinti – késedelmi pótlékot is köteles megfizetni. A késedelmesen megfizetett ügyleti kamat után nem számítható fel késedelmi kamat vagy késedelmi pótlék.
 
-(5) A támogatások tekintetében az állami foglalkoztatási szerv vezetője, erre irányuló kérelem esetén, különös méltánylást érdemlő esetben határozatában
+(5) A juttatások és támogatások tekintetében az állami foglalkoztatási szerv vezetője, erre irányuló kérelem esetén, különös méltánylást érdemlő esetben határozatában
 
 - a) eltekinthet az ügyleti kamat vagy a késedelmi kamat felszámításától,
 - b) dönthet
@@ -64,6 +64,8 @@ Az Országgyűlés a munkához jutás, a munkahelykeresés, a munkahely megtart�
 kivéve, ha a végrehajtásra az állami adó és vámhatóság megkeresése megtörtént.
 
 (6) Az (5) bekezdésben meghatározott méltányosság szempontjából természetes személy esetében figyelembe vehető különösen a kedvezőtlen szociális helyzete, valamint az, hogy a támogatás visszafizetése a kötelezett és a vele egy háztartásban élők megélhetését súlyosan veszélyeztetné, foglalkoztató esetében pedig figyelembe vehető különösen a foglalkoztató kedvezőtlen vagyoni helyzete, a hatósági eljárások során tanúsított együttműködő magatartása, valamint a visszakövetelés alapjául szolgáló körülmények.
+
+(7) Az állami foglalkoztatási szerv jogosult a foglalkoztatást elősegítő támogatás tekintetében a vállalt kötelezettségek teljesítésének ellenőrzésére.
 
 ### III. Fejezet — A FOGLALKOZTATÁS FELÜGYELETE
 
@@ -83,7 +85,7 @@ kivéve, ha a végrehajtásra az állami adó és vámhatóság megkeresése meg
   - bb) aki a tevékenységet a munkahelyen ténylegesen irányítja,
   - bc) akinek a területén a munkavégzés folyik,
 - c) az a) és b) pont alapján a foglalkoztatásra irányuló jogviszony meghatározott felek közötti fennállásának megállapítására,
-- d) a foglalkoztatást elősegítő támogatás tekintetében a vállalt kötelezettségek teljesítésének ellenőrzésére.
+- d)
 
 #### 4. A foglalkoztatás-felügyeleti hatósági ellenőrzés és eljárás
 
@@ -177,7 +179,7 @@ kivéve, ha a végrehajtásra az állami adó és vámhatóság megkeresése meg
 
 12. § Felhatalmazást kap a Kormány, hogy rendeletben szabályozza
 
-- a) a foglalkoztatást elősegítő szolgáltatások fajtáit, a foglalkoztatást elősegítő szolgáltatások nyilvántartásának szabályait, a szolgáltatások nyújtására vonatkozó feltételeket és a szolgáltatások igénybevételének részletes szabályait;
+- a) a foglalkoztatást elősegítő szolgáltatások fajtáit, a foglalkoztatást elősegítő szolgáltatások nyilvántartásának szabályait, a szolgáltatás ideje alatt nyújtható juttatás feltételeit, a szolgáltatások nyújtására vonatkozó feltételeket és a szolgáltatások igénybevételének részletes szabályait;
 - b) az állami foglalkoztatási szerv és más szervezetek által, az EURES tevékenységében történő részvétel keretében nyújtott munkaerő-piaci szolgáltatásokat, az állami foglalkoztatási szervnek az EURES keretében folytatott tevékenységével kapcsolatos feladatait, valamint az állami foglalkoztatási szervnek nem minősülő szervezeteknek az EURES tevékenységében történő részvétele feltételeit és módját;
 - c) a foglalkoztatást elősegítő támogatások fajtáit és e támogatások nyújtására vonatkozó feltételeket, azok odaítélésének és megszüntetésének részletes szabályait, valamint az állami foglalkoztatási szerv által nyújtható foglalkoztatást elősegítő támogatásokat;
 - d) az általános hatáskörű foglalkoztatás-felügyeleti hatóságot, a hatóság eljárására vonatkozó részletes szabályokat, és ennek keretében
@@ -185,8 +187,10 @@ kivéve, ha a végrehajtásra az állami adó és vámhatóság megkeresése meg
   - db) a közigazgatási szankciók és egyéb intézkedések részletes szabályait, a szankciók mértékét és alkalmazásának feltételeit,
   - dc) a hatósági nyilvántartás vezetésére és a nyilvántartásban szereplő adatok nyilvánosságra hozatalára, hozzáférésére, felhasználására, valamint a hatósági bizonyítvány kiadására vonatkozó részletes szabályokat,
   - dd) a foglalkoztatás-felügyeleti hatósági ellenőrzésre jogosító képzés és vizsga részletes szabályait,
-  - de) a foglalkoztatás elősegítő támogatás tekintetében a vállalt kötelezettségek ellenőrzésének szabályait;
+  - de)
 - e) a különös hatáskörű foglalkoztatás-felügyeleti hatóságot és e hatóság eljárására vonatkozó részletes szabályokat.
+- f) az állami foglalkoztatási szerv által a foglalkoztatást elősegítő támogatás tekintetében a vállalt kötelezettségek ellenőrzésére vonatkozó részletes szabályokat,
+- g) a közigazgatási bírság alkalmazásának részletes szabályait.
 
 #### 7. Hatályba léptető rendelkezés
 
@@ -200,7 +204,7 @@ kivéve, ha a végrehajtásra az állami adó és vámhatóság megkeresése meg
 
 15. § (1) Ez a törvény
 
-- a) az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló, 2013. december 18-i 1407/2013/EU bizottsági rendelet,
+- a) az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló, 2023. december 13-i (EU) 2023/2831 bizottsági rendelet,
 - b) az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a mezőgazdasági ágazatban nyújtott csekély összegű támogatásokra való alkalmazásáról szóló, 2013. december 18-i 1408/2013/EU bizottsági rendelet,
 - c) a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i, 651/2014/EU bizottsági rendelet,
 - d) a foglalkoztatási szolgálatok európai hálózatáról (EURES), a munkavállalók mobilitási szolgáltatásokhoz való hozzáféréséről és a munkaerőpiacok további integrációjáról, valamint a 492/2011/EU és az 1296/2013/EU rendeletek módosításáról szóló, 2016. április 13-i (EU) 2016/589 európai parlamenti és tanácsi rendelet

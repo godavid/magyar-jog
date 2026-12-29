@@ -2627,7 +2627,7 @@ A késedelem idejére a késedelembe esés időpontjától kezdve a késedelemme
 
 (3) Egyebekben az illetményből való levonásra a bírósági végrehajtási jogszabályok az irányadók.
 
-(4)
+(4) E §-t kell alkalmazni a szakszervezeti tagdíj vagy egyéb érdekképviseleti tagdíj levonására is.
 
 (5) Az illetménnyel szemben beszámításnak nincs helye.
 
@@ -3660,9 +3660,11 @@ kapcsolatos ügyekben.
 
 (4) Nem lehet jogosultságot vagy juttatást valamely szakszervezethez való tartozástól vagy az attól való távolmaradástól függővé tenni.
 
-#### 226. § [Szakszervezeti tagdíj]
+#### 226. § [Szakszervezeti tagdíj levonása]
 
-A munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvénytől eltérően a munkáltató a foglalkoztatott illetményéből szakszervezeti vagy egyéb érdekképviseleti tagdíjat nem vonhat le és nem utalhat tovább.
+(1) A foglalkoztatottak illetményéből a szakszervezeti vagy egyéb érdekképviseleti tagdíj (a továbbiakban: tagdíj) levonására a munkavállalói érdekképviseleti tagdíjfizetés önkéntességéről szóló 1991. évi XXIX. törvény megfelelően alkalmazandó.
+
+(2) A NAV a tagdíj levonásáért és a szakszervezet vagy egyéb érdekképviselet részére történő átutalásáért ellenértéket nem követelhet.
 
 #### 227. § [Központi érdekegyeztetés]
 

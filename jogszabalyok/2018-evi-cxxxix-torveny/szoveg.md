@@ -28,7 +28,7 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 
 (7) A Balatoni főépítész – a települések építészeti minőségének biztosítása és értékes településképének fennmaradása érdekében – a magyar építészetről szóló törvény szerinti feladatokat látja el.
 
-3. § (1) E törvény, valamint e törvény felhatalmazása alapján a területrendezési tervek készítésének és alkalmazásának kiegészítő szabályozása tárgyában elfogadott miniszteri rendelet rendelkezéseit alkalmazni kell a megyei területrendezési terv, a településfejlesztési terv és településrendezési terv készítése és módosítása, valamint a településképi rendelet módosítása során, továbbá az építésügyi hatósági eljárásokban.
+3. § (1) E törvény, valamint e törvény felhatalmazása alapján a területrendezési tervek készítésének és alkalmazásának kiegészítő szabályozása tárgyában elfogadott miniszteri rendelet rendelkezéseit alkalmazni kell a megyei területrendezési terv, a településfejlesztési terv és településrendezési terv készítése és módosítása, valamint a településképi rendelet módosítása során, továbbá a hatósági eljárásokban.
 
 (2) A megyei területrendezési terv, valamint a településrendezési terv e törvényben meghatározott előírásoknál szigorúbb követelményeket megállapíthat.
 
@@ -50,6 +50,7 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 - 3a. balatoni közstrand: az állam vagy a helyi önkormányzat tulajdonában álló, a Vízparti Tervben közhasználatú strandként vagy – fürdőzésre felhasználható partszakasszal vagy fürdőzésre felhasználható hellyel közvetlenül vagy közvetve érintett – zöldterületként jelölt terület, amelynek – ingyenes vagy szolgáltatás ellenértékeként térítés fejében történő – közcélú használata azonos feltételekkel bárki számára biztosított vagy biztosítandó, és amelyen a közhasználat fenntartása, illetve biztosítása országos érdekből hosszú távon szükséges;
 - 4. borszőlő termőhelyi kataszteri terület övezete: a BKÜTrT-ben egyedileg meghatározott és lehatárolt övezet, amelybe a szőlő termőhelyi kataszteri I. és II. osztályú területek tartoznak, ahol hosszú távú cél a minőségi szőlő- és bortermő területek védelme;
 - 5. csarnok: a helyi építészeti hagyományoktól eltérő tömegformálású, anyaghasználatú és építészeti kialakítású, a településképi követelményeknek nem megfelelően kialakított, több mint 30 napig fennálló, 600 m2-nél nagyobb bruttó alapterületű, legalább 4,5 m átlagos belmagasságú, jellemzően összefüggő légterű épület;
+- 5a. csónakkikötő: a csak csónakok fogadására alkalmas, legfeljebb 50 férőhelyes kikötő;
 - 6. elsőrendű árvízvédelmi fővédvonal: a vízfolyások mentén lévő vagy létesülő fővédelmi művé nyilvánított, három vagy több település árvízvédelmét szolgáló térségi árvízvédelmi létesítmény – töltés, fal, magaspart, árvízi tározó, árapasztó csatorna –, továbbá a folyó nyílt árterében fekvő település vagy településrész árvízmentesítését szolgáló töltés;
 - 7. erdőgazdálkodási térség: országos, kiemelt térségi és megyei területrendezési tervben megállapított területfelhasználási kategória, amelybe azok a – települési térségen, illetve a kiemelt térségi és megyei területrendezési tervek esetében a sajátos területfelhasználású térségen kívül eső – Országos Erdőállomány Adattárban szereplő erdő és erdőgazdálkodási célokat közvetlenül szolgáló földterületek, valamint erdőtelepítésre javasolt területek tartoznak, amelyek erdőgazdálkodásra hosszú távon és fenntartható módon alkalmasak, vagy amelyeken a jövőben az erdőtelepítés a termőhelyi adottságok és a környezetvédelmi szempontok alapján kedvező, illetve javasolt;
 - 8. erdők övezete: az OTrT-ben megállapított, kiemelt térségi és megyei területrendezési tervben alkalmazott övezet, amelybe az Országos Erdőállomány Adattárban szereplő erdők és az erdőgazdálkodási célokat közvetlenül szolgáló földterületek tartoznak;
@@ -105,6 +106,38 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 - 57a. Vízparti Terv: a Kormány rendeletében megállapított, területi tervnek minősülő, a Balaton vízparti területeinek területfelhasználását rögzítő terv;
 - 58. VTT-tározók: Vásárhelyi-terv továbbfejlesztése keretében megvalósuló vízkár-elhárítási célú szükségtározók;
 - 59. VTT-tározók övezete: a területrendezésért felelős miniszter rendeletében megállapított, kiemelt térségi és megyei területrendezési tervekben alkalmazott övezet, amelybe a VTT-tározók területei tartoznak.
+
+#### 3/A. Területrendezési feladatok megvalósulását biztosító sajátos jogintézmények
+
+4/A. § (1) Területrendezési feladatok megvalósulását biztosító sajátos jogintézményként a Kormány rendeletben pontosan körülhatárolt területre – a különös szabályozást igénylő területre készülő területrendezési terv készítésének időszakára – változtatási tilalmat, illetve telekalakítási és építési tilalmat állapíthat meg területrendezési feladatok megvalósítása vagy végrehajtása – így különösen a terület beépítetlenül történő megőrzése és a közhasználatúság biztosítása – céljából,
+
+- a) természeti vagy környezeti veszélyeztetettség megelőzése, a természet védelméről szóló törvényben és a környezet védelmének általános szabályairól szóló törvényben foglaltak érvényre juttatása, védett természeti területek, természetes élőhelyek, természetes vizek, természetes partszakaszok és természetes ökoszisztémák megőrzése, vagy
+- b) műemléki jelentőségű terület, műemléki környezet, történeti táj, világörökségi vagy világörökség várományos terület egységes, hagyományos struktúrájának, a történeti értéket hordozó táj- és területhasználat megőrzésének, az építészeti és régészeti örökség megóvásának
+
+érdekében.
+
+(2) Az (1) bekezdés szerinti változtatási tilalom idejére az érintett földrészletekre vonatkozóan településrendezési terv nem készíthető, nem módosítható, új településrendezési és építésügyi követelmény nem írható elő.
+
+(3) Az (1) bekezdés szerint elrendelt tilalom elrendelésére vagy ezek megszüntetésére a területrendezési hatósági hatáskörben eljáró állami főépítész haladéktalan felhívása alapján az ingatlanügyi hatóság a változtatási tilalmat, illetve a telekalakítási és építési tilalmat az érintett földrészletek vonatkozásában az ingatlan-nyilvántartásba bejegyzi. A területrendezési hatósági hatáskörben eljáró állami főépítész a tilalom hatálybalépésének napjától számított 30 napon belül tájékoztatja – állami vagy önkormányzati földrészlet esetén – a vagyonkezelőt, az érintett települési önkormányzatot és a területileg illetékes építésügyi, valamint az (1) bekezdés a) pontja alapján elrendelt tilalom esetén a környezetvédelmi és természetvédelmi, az (1) bekezdés b) pontja alapján elrendelt tilalom esetén az örökségvédelmi hatóságot.
+
+(4) A változtatási tilalom megszűnésekor a területrendezési hatósági hatáskörben eljáró állami főépítész haladéktalanul felhívja az ingatlanügyi hatóságot, hogy az érintett földrészletek vonatkozásában a változtatási tilalmat az ingatlan-nyilvántartásból törölje, továbbá a változtatási tilalom megszűnésének tényéről tájékoztatja a (3) bekezdésben hivatkozott szerveket.
+
+(5) A (2) bekezdésben foglaltakat az (1) bekezdés szerinti változtatási tilalom elrendelésekor folyamatban lévő településterv készítésére vagy módosítására irányuló eljárás során is alkalmazni kell a változtatási tilalommal érintett ingatlanok tekintetében.
+
+(6) Az (1) bekezdésben foglalt tilalmat a feltétlenül szükséges mértékre és időtartamra kell korlátozni. A Kormány az e törvény felhatalmazása alapján kiadott kormányrendeletben a tilalmat haladéktalanul megszünteti, ha az elrendelésének alapjául szolgáló okok már nem állnak fenn. A telekalakítási és építési tilalom felülvizsgálatát a különös szabályozást igénylő területre készülő területrendezési terv módosításával együtt el kell végezni.
+
+(7) A Kormány által elrendelt változtatási, illetve telekalakítási és építési tilalom időtartama legfeljebb három év. A változtatási, illetve telekalakítási és építési tilalmat elrendelő kormányrendeletben meg kell határozni a tilalom maximális időtartamát annak kezdő és záró napjának megjelölésével, amely időtartam eltelte után a változtatási tilalmat nem kell alkalmazni. A változtatási tilalom megszűnését vagy megszüntetését követő két éven belül a változtatási tilalommal érintett területre, építési telekre vagy telekre újabb változtatási, valamint telekalakítási és építési tilalom a Kormány által nem rendelhető el.
+
+(8) A Kormány által elrendelt változtatási tilalom, telekalakítási és építési tilalom tartalmára vonatkozóan a magyar építészetről szóló 2023. évi C. törvény (a továbbiakban: Méptv.) 85. § (4) bekezdésében, 86. § (4) bekezdésében és 87. § (3) bekezdésében foglaltakat kell alkalmazni, továbbá a meglévő építmények rendeltetése vagy használati módja nem változtatható meg. A Méptv. 85. § (4) bekezdés c) pontjában foglalt eset kivételével, tereprendezési munka – ide nem értve a kertészeti célú földmunkát – és a fás szárú növényzet tömeges eltávolítása sem végezhető.
+
+4/B. § (1) Nem jár kártalanítás
+
+- a) a Kormány által elrendelt változtatási tilalom esetén,
+- b) a Kormány által a természeti vagy környezeti veszélyeztetettségből eredő kár megelőzésére elrendelt telekalakítási és építési tilalom esetén,
+- c) a Kormány által az építészeti örökség védelmében, a védett építmény vagy terület vonatkozásában elrendelt telekalakítási és építési tilalom esetén,
+- d) – összhangban a Méptv. 15. §-ában foglalt rendelkezéssel – ha a helyi építési szabályzatban megállapított építési jog keletkezését követően nem történt a helyi építési szabályzatnak megfelelő telekalakítás vagy nem kezdődött meg építési tevékenység, és az építési jogot a területrendezési terv az építési jog keletkezésétől számított 7 év elteltével korlátozza vagy megszünteti; ebben az esetben a területrendezési terv kártalanítás nélkül módosíthatja a beépítési paramétereket és kártalanítás nélkül még a beépítésre szánt területet beépítésre nem szánt területbe is visszasorolhatja.
+
+(2) Az elmaradt haszon – így különösen a tervezett, de meg nem valósult beruházás jövőbeni értékesítéséből vagy bérbeadásából származó kalkulált profit, vagy az elmaradt üzleti bevételek kiesése – jogcímén kártalanítás nem követelhető.
 
 ## MÁSODIK RÉSZ — AZ ORSZÁGOS TERÜLETRENDEZÉSI TERV
 
@@ -184,8 +217,8 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 11. § A kiemelt térségi, illetve megyei területfelhasználási kategóriák területén belül a településrendezési tervben, a 90. § (2) bekezdése figyelembevételével
 
 - a) az erdőgazdálkodási térségben az erdőterület övezetet a térséget lefedő erdők övezetére vonatkozó szabályok szerint, valamint az erdőtelepítésre javasolt terület övezetére vonatkozó szabályok figyelembevételével kell, meglévő és tervezett erdő övezetként differenciáltan lehatárolni;
-- b) a mezőgazdasági térség területének legalább 75%-át a mezőgazdasági terület övezetébe kell sorolni, a fennmaradó részen nagyvárosias lakóterület és vegyes terület építési övezet nem jelölhető ki;
-- c) a vízgazdálkodási térség területét – e törvény hatálybalépését megelőzően már jogszerűen kijelölt beépítésre szánt területek kivételével – vízgazdálkodási terület, vízgazdálkodási célú erdőterület, vízgazdálkodási célú mezőgazdasági terület, természetközeli terület, zöldterület,, továbbá különleges beépítésre nem szánt honvédelmi, katonai és nemzetbiztonsági célú terület vagy honvédelmi célú erdőterület övezetbe kell sorolni, és a működési területével érintett vízügyi igazgatási szervvel egyeztetve kell pontosítani;
+- b) a mezőgazdasági térség területének legalább 75%-át a mezőgazdasági terület, erdőterület, természetközeli terület vagy a területrendezési tervben is szereplő, meglévő közlekedési infrastruktúra hálózattal való érintettség esetén közlekedési terület övezetébe kell sorolni, tervezett közlekedési infrastruktúra hálózattal való érintettség esetén közlekedési terület övezetébe lehet sorolni, a fennmaradó részen nagyvárosias lakóterület és vegyes terület építési övezet nem jelölhető ki;
+- c) a vízgazdálkodási térség területét – a 2019. március 15-ét megelőzően már jogszerűen kijelölt beépítésre szánt területek kivételével – vízgazdálkodási terület, vízgazdálkodási célú erdőterület, vízgazdálkodási célú mezőgazdasági terület, természetközeli terület, zöldterület,, továbbá különleges beépítésre nem szánt honvédelmi, katonai és nemzetbiztonsági célú terület vagy honvédelmi célú erdőterület övezetbe kell sorolni, és a működési területével érintett vízügyi igazgatási szervvel egyeztetve kell pontosítani;
 - d) a települési térség területén bármely építési övezet, övezet kijelölhető;
 - e) a sajátos területfelhasználású térség területét a terület tervezett felhasználásának megfelelően különleges – ideértve a beépítésre szánt vagy beépítésre nem szánt honvédelmi, katonai, nemzetbiztonsági célú területet –, közúti közlekedési, egyéb közlekedési, védelmi célú erdőterület, rekreációs célú erdőterület, egyéb erdőterület, kertes mezőgazdasági terület, általános mezőgazdasági terület, tájgazdálkodási mezőgazdasági terület, kereskedelmi szolgáltató gazdasági, ipari gazdasági, egyéb ipari gazdasági, általános gazdasági, intézményi vegyes területbe kell sorolni.
 
@@ -193,14 +226,16 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 
 12. § (1) Új beépítésre szánt terület a település közigazgatási határához 250 méternél közelebb nem jelölhető ki.
 
-(2) Ha az új beépítésre szánt terület kijelölése zöldterület vagy erdőterület átsorolásával jár, csereterületként a megszűnő zöldterület vagy erdőterület kiterjedésével megegyező kiterjedésű zöldterületet vagy erdőterületet kell kijelölni, továbbá az új beépítésre szánt területnövekmény legkevesebb 25%-ának megfelelő kiterjedésű további új zöldterületet vagy erdőterületet is ki kell jelölni. Csereterületként nem vonhatók be védett természeti területek, Natura 2000 területek és természetközeli területek.
+(2) Ha az új beépítésre szánt terület kijelölése zöldterület vagy erdőterület átsorolásával jár, csereterületként a megszűnő zöldterület vagy erdőterület kiterjedésével megegyező kiterjedésű és legalább a megszűnővel megegyező biológiai aktivitás értékű zöldterületet vagy erdőterületet kell kijelölni, továbbá – az (5) bekezdésben foglaltak alkalmazásával – az új beépítésre szánt terület legkevesebb 25%-ának megfelelő kiterjedésű további új zöldterületet vagy erdőterületet is ki kell jelölni. Csereterületként nem vonhatók be védett természeti területek, Natura 2000 területek és természetközeli területek.
 
 (3) A zöldterületen és az erdőterületen kívüli egyéb beépítésre nem szánt – jellemzően mezőgazdasági – területet csak abban az esetben lehet újonnan beépítésre szánt területbe sorolni, ha
 
-- a) az új beépítésre szánt terület kijelölésével egyidejűleg a korábban beépítésre szánt területként kijelölt, de még be nem épített területet csereterületként a településrendezési terv zöldterület, erdőterület, mezőgazdasági terület, vízgazdálkodási terület vagy természetközeli terület övezetbe sorolja vissza azzal, hogy a visszasorolt terület nagysága eléri vagy meghaladja az újonnan kijelölt terület kiterjedését, vagy
-- b) az a) pont szerinti csereterület nem áll rendelkezésre, de a településrendezési tervben az új beépítésre szánt terület kijelölésével egyidejűleg a területnövekmény legkevesebb 25%-ának megfelelő kiterjedésű, új zöldterületet vagy erdőterületet is egyidejűleg kijelölnek azzal, hogy gazdasági terület övezet kijelölése esetén ez a szabály nem alkalmazható.
+- a) az új beépítésre szánt terület kijelölésével egyidejűleg a korábban beépítésre szánt területként kijelölt, de még be nem épített területet csereterületként a településrendezési terv zöldterület, erdőterület, mezőgazdasági terület, vízgazdálkodási terület vagy természetközeli terület övezetbe sorolja vissza azzal, hogy a visszasorolt terület nagysága és biológiai aktivitás értéke eléri vagy meghaladja az újonnan kijelölt terület kiterjedését és biológiai aktivitás értékét, vagy
+- b) az a) pont szerinti csereterület nem áll rendelkezésre, de a településrendezési tervben az új beépítésre szánt terület kijelölésével egyidejűleg a területnövekmény legkevesebb 25%-ának megfelelő kiterjedésű, új zöldterületet vagy erdőterületet is egyidejűleg – az (5) bekezdésben foglaltak alkalmazásával – kijelölnek azzal, hogy gazdasági terület övezet kijelölése esetén ez a szabály kizárólag abban az esetben alkalmazható, ha az új beépítésre szánt terület kijelölése meglévő, működő gazdasági létesítmény esetében a helyi építési szabályzatban már kijelölt gazdasági terület bővítése céljából történik.
 
 (4) A (2) és (3) bekezdés szerinti, az új beépítésre szánt területtel egyidejűleg kijelölésre kerülő zöldterületnek a települési önkormányzat tulajdonában kell állnia, vagy a települési önkormányzati tulajdonba adásról az önkormányzat képviselő-testületének településrendezési szerződést kell kötnie azzal, hogy a településrendezési szerződésnek a településrendezési terv elfogadásával egy időben kell hatályba lépnie.
+
+(5) Nem minősül új beépítésre szánt terület kijelölésének a településrendezési tervben közlekedési területként szabályozott, de még ki nem alakított út vagy vasúti pálya nyomvonalának áthelyezése, módosítása, vagy ha a településtervek tartalmáról, elkészítésének és elfogadásának rendjéről, valamint az egyes településrendezési sajátos jogintézményekről szóló kormányrendeletben meghatározottak szerint a közút vagy a vasút elhelyezése céljára szolgáló terület szabályozási szélességének csökkentése miatt növekszik a beépítésre szánt terület nagysága. Az út vagy vasúti pálya nyomvonalának áthelyezésére csak a kedvezőbb településszerkezeti adottságok kialakítása érdekében, a szükségességet és arányosságot mérlegelő állami főépítészi hozzájárulás esetén kerülhet sor.
 
 13. § (1) Borvidéki település borszőlő termőhelyi katasztere I–II. osztályú területeihez tartozó földrészlet – a különleges mezőgazdasági üzemi terület kivételével – nem minősíthető beépítésre szánt területté.
 
@@ -301,7 +336,7 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 
 22. § A kiemelt térségi és megyei területrendezési tervek, valamint a településrendezési terv készítése során a térségi övezetek által érintett területeket az e törvény felhatalmazása alapján kiadott kormányrendelet szerint, az abban meghatározott illetékes téradatgazdák adatszolgáltatása alapján kell lehatárolni. A településrendezési terv készítése során azon területeken, ahol az illetékes téradatgazda adatszolgáltatása alapján lehatárolt térségi övezet területe az e törvényben és a megyei területrendezési tervben meghatározott szerkezeti terv szerinti települési térség területével átfedésben van, ott – kivéve, ha az jogszabályba ütközik – a térségi övezeti szabályozás alkalmazása a településrendezési terv kidolgozásáért felelős települési önkormányzat által mérlegelhető.
 
-23. § (1) A megyei területrendezési tervek készítésénél az OTrT. vagy a területrendezésért felelős miniszter 19. § (4) bekezdésében meghatározott rendelete szerinti térségi övezeteinek lehatárolásához képest a térségi övezetek – az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott – illetékes téradatgazdák egyetértése esetén változtathatók meg. Ha az illetékes téradatgazdának az országos övezet lehatárolására vonatkozó pontosított adatszolgáltatása eltér az OTrT-ben vagy a területrendezésért felelős miniszter 19. § (4) bekezdése szerinti rendeletében meghatározott övezeti lehatárolástól, a megyei területrendezési tervben a megyei önkormányzat számára kedvezőbb lehatárolás szerepeltethető, kivéve, ha az jogszabályba ütközik.
+23. § (1) A megyei területrendezési tervek készítésénél az OTrT. vagy a területrendezésért felelős miniszter 19. § (4) bekezdésében meghatározott rendelete szerinti térségi övezeteinek lehatárolásához képest a térségi övezetek – az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott – illetékes téradatgazdák kifejezett egyetértése esetén változtathatók meg. Ha az illetékes téradatgazdának az országos övezet lehatárolására vonatkozó pontosított adatszolgáltatása eltér az OTrT-ben vagy a területrendezésért felelős miniszter 19. § (4) bekezdése szerinti rendeletében meghatározott övezeti lehatárolástól, a megyei területrendezési tervben a megyei önkormányzat számára kedvezőbb lehatárolás szerepeltethető, kivéve, ha az jogszabályba ütközik.
 
 (2) A településrendezési terv készítésénél a kiemelt térségi és megyei területrendezési terv térségi övezeteinek lehatárolásához képest a térségi övezetek csak – az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott – illetékes téradatgazdák egyetértése esetén változtathatók meg. Ha az illetékes téradatgazdának a térségi övezet lehatárolására vonatkozó adatszolgáltatása eltér az OTrT-ben, a területrendezésért felelős miniszter 19. § (4) bekezdése szerinti rendeletében, illetve a kiemelt térségi és megyei területrendezési tervben meghatározott övezeti lehatárolástól, a településrendezési terv készítése során a települési önkormányzat számára kedvezőbb lehatárolás szerepeltethető, kivéve, ha az jogszabályba ütközik.
 
@@ -463,11 +498,13 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 
 (4) Új lakóterület, illetve vegyes terület csak a települési térséghez kapcsolódóan jelölhető ki.
 
-(5) A nagy kiterjedésű zöldterületi települési térségben – új építési övezetként vagy övezetként – csak zöldterület, továbbá – a beépítésre szánt és beépítésre nem szánt különleges területek köréből – sportolási célú terület, temetőterület vagy különleges beépítésre nem szánt, rekreációs célú terület építési övezet, övezet jelölhető ki.
+(5) A nagy kiterjedésű zöldterületi települési térségben – új építési övezetként vagy övezetként – csak zöldterület, erdőterület, természetközeli terület, vízgazdálkodási terület, továbbá – a beépítésre szánt és beépítésre nem szánt különleges területek köréből – sportolási célú terület, temetőterület vagy különleges beépítésre nem szánt, rekreációs célú terület építési övezet, övezet jelölhető ki.
 
 (6) 5 ha-t meghaladó kiterjedésű új lakóterület vagy vegyes terület ott jelölhető ki, ahol annak legtávolabbi pontjától a meglévő vagy kiépítendő közösségi közlekedés megállóhelyig a közforgalom számára szabályosan használható közúton mért távolság nem haladja meg az 5 km-t.
 
 (7) Az 5000 m2 nettó eladótérnél nagyobb kereskedelmi, szolgáltató rendeltetésű építmény ott helyezhető el, ahol az építmény a meglévő vagy a tervezett jelentős közösségi közlekedési csomóponti megállóhelytől számítva 300 méternél nem hosszabb gyalogos közlekedéssel is megközelíthető.
+
+(8) A Budapesti agglomeráció településein a településrendezési terv készítése, módosítása során a helyi építési szabályzat szabályozási tervi mellékletében a sajátos használatnak megfelelő általános vagy kertes mezőgazdasági területen tanyás terület övezete vagy tanya övezeti szabályozási elem új tanya létesítése érdekében nem jelölhető ki. Meglévő tanya településrendezési tervben történő feltüntetése abban az esetben lehetséges, ha azt a már kialakult állapot és az ingatlan-nyilvántartás szerinti tanya jogi jellege, művelési ága indokolja és megfelel a településrendezési és építési követelmények alapszabályzatáról szóló kormányrendelet meglévő tanyákra vonatkozó előírásainak.
 
 39. § (1) Az e törvénnyel való összhang megteremtése érdekében történt felülvizsgálat alapján elfogadott településrendezési tervben a természetközeli területként és erdőterületként kijelölt övezetek nagysága a település közigazgatási területére vonatkozóan összességében nem csökkenhet.
 
@@ -497,7 +534,7 @@ Az Országgyűlés – figyelemmel az ország általános és egyes térségeine
 
 (7)
 
-(8) Az (1) és (2) bekezdésben rögzített növekményen felül csak az állami főépítészi hatáskörében eljáró fővárosi és megyei kormányhivatalnak a területcserére vonatkozó térségi területfelhasználási engedélye alapján, és legfeljebb olyan mértékben növelhető a beépítésre szánt terület kiterjedése, amilyen mértékben a Budapesti Agglomeráció Szerkezeti Tervében rögzítetthez képest a település közigazgatási területén belül máshol csökken a települési térség kiterjedése. A területcsere során a települési térség területének nagysága nem nőhet. A területcserét táj- és természetvédelmi, termőföldvédelmi, erdővédelmi, valamint kulturális örökségvédelmi és árvízvédelmi szempontok figyelembevételével és úgy kell végrehajtani, hogy ne sértsen társadalmi érdekeket. A területcseréről az azt kezdeményező települési önkormányzat az érintetteket a helyben szokásos módon tájékoztatja.
+(8) Az (1) és (2) bekezdésben rögzített növekményen felül csak az állami főépítészi hatáskörében eljáró fővárosi és megyei kormányhivatalnak a területcserére vonatkozó térségi területfelhasználási engedélye alapján, és legfeljebb olyan mértékben növelhető a beépítésre szánt terület kiterjedése, amilyen mértékben a település közigazgatási területén belül máshol csökken a település beépítésre szánt területének kiterjedése. A területcserét táj- és természetvédelmi, termőföldvédelmi, erdővédelmi, valamint kulturális örökségvédelmi és árvízvédelmi szempontok figyelembevételével és úgy kell végrehajtani, hogy ne sértsen társadalmi érdekeket. A területcseréről az azt kezdeményező települési önkormányzat az érintetteket a helyben szokásos módon tájékoztatja.
 
 (9) A településrendezési terv készítésekor a 8. mellékletben foglalt területi mérleg szerinti települési térség és minden más térségi területfelhasználás térmértékének a meghatározása során figyelembe kell venni a 92. § (2) bekezdés szerinti beépítésre szánt területeket, valamint e törvényben meghatározott pontosítási lehetőségek által létrejött területfelhasználási területi változásokat.
 
@@ -619,16 +656,18 @@ tartalmazza.
 
 - a) az erdőgazdálkodási térség területét az erdők övezetére és az erdőtelepítésre javasolt terület övezetére, valamint a kiemelt üdülőkörzet területére, továbbá a parti és partközeli településekre vonatkozó előírások alapján kell erdőterület övezetként lehatárolni;
 - b) erdőterület övezetbe sorolt erdőterület a település közigazgatási területén összességében nem csökkenhet;
-- c) a mezőgazdasági térség területét elsődlegesen általános mezőgazdasági terület, tájgazdálkodási mezőgazdasági terület vagy természetközeli terület övezetbe kell sorolni, továbbá mezőgazdasági térség területén új nagyvárosias lakóterület és új üdülőterület nem jelölhető ki;
+- c) a mezőgazdasági térség területét elsődlegesen általános mezőgazdasági terület, tájgazdálkodási mezőgazdasági terület vagy természetközeli terület övezetbe kell sorolni azzal, hogy a területrendezési tervben is szereplő erdők övezetével vagy erdőtelepítésre javasolt terület övezetével való érintettsége esetén erdőterület övezete is kijelölhető, továbbá mezőgazdasági térség területén új nagyvárosias lakóterület és új üdülőterület nem jelölhető ki;
 - d) szőlő-, gyümölcs- és kertművelésű térség területét általános mezőgazdasági terület, tájgazdálkodási mezőgazdasági terület, kertes mezőgazdasági terület vagy természetközeli terület övezetbe kell sorolni az e törvény által lehatárolt kertes mezőgazdasági terület övezete és a területrendezésért felelős miniszter 19. § (4) bekezdése szerinti miniszteri rendeletében lehatárolt általános mezőgazdasági terület övezete, továbbá a valós területhasználat alapján, azzal, hogy a térség területén nagyvárosias lakóterület és üdülőterület nem jelölhető ki;
 - e) a vízgazdálkodási térség területét vízgazdálkodási terület, vízgazdálkodási célú erdőterület vagy természetközeli terület övezetbe kell sorolni, és a működési területével érintett vízügyi igazgatási szervvel egyeztetve kell pontosítani;
 - f) új beépítésre szánt terület a település közigazgatási határához 200 méternél közelebb csak az állami főépítészi hatáskörében eljáró fővárosi és megyei kormányhivatalnak a területrendezési hatósági eljárása során kiadott területfelhasználási engedélye alapján jelölhető ki;
 - g) új ipari terület építési övezet nem jelölhető ki az M7 gyorsforgalmi út, a 7. sz. főút, a 76. sz. főút, a 71. sz. főút és a 710. sz. főút, a 7119. sz. út (Balatonberény parti út) és a 71345. sz. út (Keszthely parti út) 1000 méteres környezetében, továbbá a köztük és a Balaton-part közötti területen;
 - h) az M7 gyorsforgalmi út, a 7. sz. főút, a 76. sz. főút, a 71. sz. főút és a 710. sz. főút, a 7119. sz. út (Balatonberény parti út) és a 71345. sz. út (Keszthely parti út) 1000 méteres környezetében, továbbá a köztük és a Balaton-part közötti területen csarnok egyetlen építési övezetben, övezetben sem helyezhető el;
-- i) a sajátos területfelhasználású térség területe – legfeljebb 5% eltéréssel – különleges beépítésre nem szánt, valamint közlekedési terület övezetbe sorolható;
+- i) a sajátos területfelhasználású térség területe – legfeljebb 5% eltéréssel – beépítésre nem szánt terület övezetbe sorolható;
 - j) a településrendezési tervben új ipari gazdasági terület nem jelölhető ki;
-- k) a település központi belterületén lévő vagy ahhoz közvetlenül kapcsolódó általános gazdasági terület és kereskedelmi szolgáltató gazdasági terület építési övezet legfeljebb 50%-os, valamint az egyéb ipari terület legfeljebb 40%-os beépítettségű lehet, továbbá az új telephelyek területén a meghatározható legkisebb zöldfelület aránya 30%, amelyet háromszintű növényzettel fedetten, a telekhatár mentén takarást biztosítva kell kialakítani;
-- l) a település központi belterületétől elkülönülő gazdasági terület építési övezet területén az új kereskedelmi, szolgáltató terület, valamint az egyéb ipari terület beépítettsége legfeljebb 30%-os lehet, továbbá az új telephelyek területén a meghatározható legkisebb zöldfelület aránya 50%, amelyet háromszintű növényzettel fedetten kell kialakítani.
+- k) a település központi belterületén lévő vagy ahhoz közvetlenül kapcsolódó általános gazdasági terület és kereskedelmi szolgáltató gazdasági terület építési övezet legfeljebb 50%-os, valamint az egyéb ipari terület legfeljebb 40%-os beépítettségű lehet, továbbá a meghatározható legkisebb zöldfelület aránya 30%, amelyet háromszintű növényzettel fedetten, a telekhatár mentén takarást biztosítva kell kialakítani;
+- l) a település központi belterületétől elkülönülő gazdasági terület építési övezet területén az új kereskedelmi, szolgáltató terület, valamint az egyéb ipari terület beépítettsége legfeljebb 30%-os lehet, továbbá a meghatározható legkisebb zöldfelület aránya 50%, amelyet háromszintű növényzettel fedetten kell kialakítani.
+
+(3) A Balaton kiemelt üdülőkörzet területén a településrendezési terv készítése, módosítása során a helyi építési szabályzat szabályozási tervi mellékletében a sajátos használatnak megfelelő általános vagy kertes mezőgazdasági tanyaterület övezet vagy tanya övezeti szabályozási elem nem jelölhető ki.
 
 #### 33. Zöldterület
 
@@ -651,7 +690,7 @@ tartalmazza.
 53. § (1) Az országos jelentőségű védett természeti területen nem építhető be
 
 - a) a beépítésre nem szánt területen 2700 m2-nél kisebb telek – ide nem értve a közműépítmények telkeit – és
-- b) az általános mezőgazdasági terület és a szántó művelési ágú terület.
+- b) a helyi építési szabályzatban általános mezőgazdasági területként jelölt terület és a szántó művelési ágú terület.
 
 (2) Az (1) bekezdés a) és b) pontja szerinti, de már jogszerűen beépült telken épület a terület rendeltetésszerű használatának megfelelő funkcióval megtartható, tájba illően és a helyi építési hagyományoknak megfelelően felújítható.
 
@@ -774,11 +813,11 @@ nem okoz.
 
 66. § (1) E § alkalmazásában zöldterület: a parti vagy partközeli települések Balaton vízparti területein kívül eső, a településrendezési tervben zöldterület övezetbe sorolt, nem önkormányzati vagy állami tulajdonban lévő területe.
 
-(2) Településrendezési terv készítése vagy módosítása során e § szerinti zöldterületen más építési övezet, övezet csak az átsorolni kívánt zöldterülettel legalább azonos alapterületű új zöldterület egyidejű kijelölésével, és az alábbi feltételek egyidejű teljesülése esetén jelölhető ki:
+(2) Településrendezési terv készítése vagy módosítása során az e § szerinti zöldterületen más építési övezet, övezet − a 12. § (2) bekezdésében foglalt követelmények teljesítésén túl − az alábbi feltételek egyidejű teljesülése esetén jelölhető ki:
 
 - a) az átsorolni kívánt zöldterület nem tartozik természetvédelmi oltalom alá – kivéve, ha a település teljes területe természetvédelmi oltalom alatt áll –;
-- b) az újonnan zöldterületbe sorolni kívánt terület településszerkezeti adottságainál fogva (ideértve az elhelyezkedését, egyéb építési övezetekkel, övezetekkel való kapcsolatát) az átsorolni kívánt zöldterülettel azonos vagy előnyösebb funkciót tud betölteni a település zöldfelületi rendszerében;
-- c) az újonnan kijelölt zöldterület létesítése a természetvédelem céljaival összhangban áll.
+- b) az újonnan zöldterületbe sorolni kívánt terület településszerkezeti adottságainál fogva – ideértve az elhelyezkedését, egyéb építési övezetekkel, övezetekkel való kapcsolatát – az átsorolni kívánt zöldterülettel azonos vagy előnyösebb funkciót tud betölteni a település zöldfelületi rendszerében;
+- c) természetvédelmi oltalom alatt álló, természetes élőhelyként funkcionáló, vagy természetközeli állapotú ingatlan új zöldterületként nem jelölhető ki.
 
 (3) Az újonnan kijelölt zöldterület szerinti ingatlan tulajdonjogát kizárólag a települési önkormányzat vagy az állam szerezheti meg közfeladat ellátása céljából.
 
@@ -845,7 +884,7 @@ lehatárolását, illetve kijelölését.
 
 70/A. § (1) A Balaton vízparti területein a magyar állam tulajdonában álló, országos jelentőségű védett természeti területnek nem minősülő, zöldterület, közlekedési terület vagy – parti sétány érintettsége esetén – vízgazdálkodási terület övezetbe sorolt földrészlet – ideértve az e törvény hatálybalépését követően telekalakítás eredményeként kialakult földrészletet – tulajdonjogát kizárólag a közigazgatási területével érintett települési önkormányzat szerezheti meg.
 
-(2) A part közcélú megközelíthetőségének biztosítása érdekében a Balaton vízparti területein zöldterület, beépítésre nem szánt különleges strandterület, közlekedési terület övezetekkel érintett, védett természeti területnek nem minősülő, tómeder övezetébe nem tartozó földrészletre – beleértve az e törvény hatályba lépését követően telekalakítás eredményeként kialakult földrészleteket is – a közigazgatási területével érintett települési önkormányzatnak elővásárlási joga áll fenn. Az elővásárlási joggal érintett földrészlet tekintetében – sorrendben a közigazgatási területével érintett települési önkormányzatot követően – a magyar államot is megilleti az elővásárlási jog. A települési önkormányzatot megillető elővásárlási jogot az önkormányzat kérésére, a magyar államot megillető elővásárlási jogot az elővásárlási jog gyakorlására törvényben meghatározott szerv felhívására az ingatlan-nyilvántartásba be kell jegyezni.
+(2) A part közcélú megközelíthetőségének biztosítása érdekében a Balaton vízparti területein elhelyezkedő, védett természeti területnek nem minősülő, tómeder övezetébe nem tartozó földrészletre – beleértve az e törvény hatálybalépését követően telekalakítás eredményeként kialakult földrészleteket is – a közigazgatási területével érintett települési önkormányzatnak elővásárlási joga áll fenn. Az elővásárlási joggal érintett földrészlet tekintetében – sorrendben a közigazgatási területével érintett települési önkormányzatot követően – a magyar államot is megilleti az elővásárlási jog. A települési önkormányzatot megillető elővásárlási jogot az önkormányzat felhívására, a magyar államot megillető elővásárlási jogot az elővásárlási jog gyakorlására törvényben meghatározott szerv felhívására az ingatlan-nyilvántartásba be kell jegyezni.
 
 (3) A tómeder övezetében lévő, a magyar állam vagy a közigazgatási területével érintett önkormányzat tulajdonában lévő földrészlet tulajdonjogát kizárólag a magyar állam szerezheti meg.
 
@@ -855,7 +894,7 @@ lehatárolását, illetve kijelölését.
 
 (6) Ha az ingatlan rendeltetését, használati módját a helyi építési szabályzat e törvénnyel, a Balaton vízparti településrendezési és építési követelményekkel és a Vízparti Tervvel való összhang megteremtése érdekében állapítja meg másként, vagy azt korlátozza, és ebből a tulajdonosnak, haszonélvezőnek kára származik, a tulajdonost, haszonélvezőt egyösszegű, az Méptv. 90. § (2) és (3) bekezdése szerinti kártalanítás illeti meg. A kártalanításra – a (8) bekezdésben meghatározott kivétellel – a magyar állam kötelezett.
 
-(7) Nem jár kártalanítás az Méptv. 90. § (5) és (6) bekezdésében rögzített esetekben.
+(7) Nem jár kártalanítás a 4/B. §-ban és a Méptv. 90. § (5) és (6) bekezdésében foglalt esetekben.
 
 (8) Kisajátítási kártalanításra, kártalanításra a települési önkormányzat kötelezett, ha e törvénytől, a Vízparti Terv településrendezési tervben történő alkalmazásának szabályaitól, a Balaton vízparti településrendezési és építési követelményektől vagy a Vízparti Tervtől függetlenül rendelkezik a helyi építési szabályzat az övezeti átsorolásról, állapítja meg másként vagy korlátozza az ingatlan rendeltetését, használati módját.
 
@@ -890,19 +929,23 @@ lehatárolását, illetve kijelölését.
 
 (3) A Balaton tómedrével közvetlenül kapcsolatban álló új vízfelület kizárólag fürdőzésre felhasználható partszakaszhoz kapcsolódó homokpart kialakítása céljából hozható létre.
 
-71/B. § (1) A Balaton vízparti területein a szabályozási partvonaltól számított legalább 30 méteres sávon belül (a továbbiakban: beépítetlenül megőrzendő parti területsáv) a településképi értékek, valamint a környezeti adottságok – különösen a vízminőség és a jellegzetes klimatikus viszonyok – megőrzése, továbbá az elöntés okozta károk csökkentése érdekében – a (2) bekezdésben foglalt kivételekkel – új épület, úszómedence és a helyi építési szabályzat által tiltott egyéb építmény nem építhető. Meglévő épület a beépítetlenül megőrzendő parti területsávon belül felújítható, valamint – ha jogszabály másképp nem rendelkezik – bruttó 100 m2 alapterületig bővíthető.
+71/B. § (1) A Balaton vízparti területein a szabályozási partvonaltól számított legalább 30 méteres sávon belül (a továbbiakban: beépítetlenül megőrzendő parti területsáv) a településképi értékek, valamint a környezeti adottságok – különösen a vízminőség és a jellegzetes klimatikus viszonyok – megőrzése, továbbá az elöntés okozta károk csökkentése érdekében – a (2) bekezdésben foglalt kivételekkel – új épület, medence és a helyi építési szabályzat által tiltott egyéb építmény nem építhető. Meglévő épület a beépítetlenül megőrzendő parti területsávon belül felújítható.
 
-(2) A beépítetlenül megőrzendő parti területsávon belül vagy annak érintésével – ha azon nem található a természetvédelmi hatóság határozatával megállapított minősített nádas vagy egyéb növényzet –
+(2) A Balatoni főépítész hozzájárulása esetén a beépítetlenül megőrzendő parti területsávon belül vagy annak érintésével, ha azon nem található a természetvédelmi hatóság határozatával megállapított minősített nádas vagy egyéb növényzet,
 
-- a) ha az érintett telek alakja, mérete nem teszi lehetővé épület beépítetlenül megőrzendő parti területsávon kívüli megépítését vagy bővítését, a kijelölt természetes fürdőhelyként működő különleges strandterületen, zöldterületen vagy különleges kempingterületen a fürdőhelyi engedély feltételeként meghatározott, közüzemi csatornahálózatra rákötött tisztálkodó helyiség, öltöző és illemhely rendeltetésű – szükség esetén jegypénztár rendeltetést is tartalmazó – épület építhető vagy bővíthető; vagy
-- b) a településképi értékek megőrzése, növelése vagy a településkép kedvező irányú megújulása céljából a közhasználatú területen lévő meglévő épület átalakítható, áthelyezéssel is újjáépíthető azzal, hogy az épület térfogata, több épület esetén az érintett telken lévő épületek térfogatának összessége, valamint az épületek legmagasabb pontja nem nőhet.
+- a) és ha az érintett telek alakja, mérete nem teszi lehetővé épület beépítetlenül megőrzendő parti területsávon kívüli megépítését vagy bővítését, a kijelölt természetes fürdőhelyként működő különleges strandterületen, zöldterületen vagy különleges kempingterületen a fürdőhelyi engedély feltételeként meghatározott, közüzemi csatornahálózatra rákötött tisztálkodó helyiség, öltöző és illemhely rendeltetésű – szükség esetén jegypénztár rendeltetést is tartalmazó – épület építhető vagy bővíthető;
+- b) a településképi értékek megőrzése, növelése vagy a településkép kedvező irányú megújulása céljából a közhasználatú területen lévő meglévő épület átalakítható, áthelyezéssel is újjáépíthető azzal, hogy az épület térfogata, több épület esetén az érintett telken lévő épületek térfogatának összessége, valamint az épületek legmagasabb pontja nem nőhet; vagy
+- c) ha az érintett telek alakja, mérete nem teszi lehetővé épület beépítetlenül megőrzendő parti területsávon kívüli megépítését vagy bővítését, a Vízparti Tervben összevont különleges terület vízparti területfelhasználási kategóriába sorolt, a településrendezési tervben különleges üzemi területként jelölt területen − a hajózási létesítési engedéllyel rendelkező, személyszállítási közszolgáltatást biztosító kikötőhöz kapcsolódó – szállás rendeltetést nem tartalmazó hajókarbantartási, hajójavítási rendeltetésű épület elhelyezhető.
 
-71/C. § (1) Településrendezési terv készítése vagy módosítása során a beépítésre szánt területnek a Balaton vízparti területeivel érintett területén – a 2019. március 15-én hatályos településrendezési tervben kijelölt építési övezetre vonatkozóan – a településrendezési tervben előírt megengedett legnagyobb beépítettség és beépítési magasság mértéke – a (2) bekezdésben foglaltak kivételével – az építési övezet változása esetén sem növelhető.
+71/C. § (1) A Balaton vízparti területein a településrendezési terv készítése vagy módosítása során a településrendezési tervben az építési övezetre, övezetre meghatározandó
+
+- a) megengedett legnagyobb beépítettség és beépítési magasság mértéke – a (2) bekezdésben foglaltak kivételével – az építési övezet, övezet változása esetén sem növelhető, építési övezet esetén a 2019. március 15-én hatályos, övezet esetén a 2026. december 31-én hatályos településrendezési tervben az építési övezetre, övezetre előírt mértékhez képest, és a
+- b) legkisebb zöldfelület mértéke nem csökkenthető, a 2026. december 31-én hatályos településrendezési tervben az építési övezetre, övezetre előírt mértékhez képest.
 
 (2) Amennyiben természetvédelmi vagy vízgazdálkodási érdeket nem sért, az (1) bekezdéstől eltérően
 
-- a) a Vízparti Tervben kikötő területfelhasználási kategóriaként jelölt, a településrendezési tervben különleges kikötőterület építési övezetbe sorolt építési telek megengedett legnagyobb beépítettsége legfeljebb 20%-ig növelhető, feltéve, hogy a megengedett legnagyobb beépítettség növelését megelőzően a telken belül egy, a Balaton elérhetőségét biztosító terület közhasználat céljára átadásra kerül;
-- b) a Vízparti Tervben kempingnek jelölt, a településrendezési tervben különleges kempingterület építési övezetbe sorolt építési telek megengedett legnagyobb beépítettsége legfeljebb 15% -ig növelhető;
+- a)
+- b)
 - c) ha településrendezési szerződés alapján a szabályozási partvonallal közvetlenül határos vagy csak partvédőmű telkével elválasztott építési teleknek a szabályozási partvonaltól mért legalább 20 méter széles, közkert, közpark, parti sétány kialakítására alkalmas, közterületről megközelíthető parti sávjában a településrendezési terv zöldterület övezetet és azon parti sétányt állapít meg, és az ennek megfelelő telekosztás eredményeképpen a közhasználatú terület az önkormányzat tulajdonába kerül, az e törvény hatálybalépésekor a településrendezési tervben az építési telekre meghatározott
   - ca) beépítési magasság értékéhez képest az átsorolással érintett telekre legfeljebb 3 méterrel megnövelt beépítési magasság állapítható meg, és
   - cb) a megengedett legnagyobb beépítettség az eredeti telek teljes területét figyelembe véve a zöldterülettel csökkentett építési telken alkalmazható.
@@ -977,6 +1020,8 @@ lehatárolását, illetve kijelölését.
 - a) a telekre meghatározandó megengedett legnagyobb beépítettség 10%,
 - b) a telekre meghatározandó megengedett legkisebb zöldfelület 70%, és
 - c) kizárólag vendéglátó épület, pihenést, testedzést, valamint az átöltözést és tisztálkodást szolgáló építmény helyezhető el, apartmanház, szállás jellegű, lakó- és üdülőépület nem építhető, lakás nem alakítható ki.
+
+(5) A balatoni közstrand művelés alól kivett megnevezést az ingatlan-nyilvántartásba be kell jegyezni. A területrendezési hatósági hatáskörben eljáró állami főépítész felhívja az ingatlanügyi hatóságot, hogy a Balaton vízparti területeire vonatkozóan e törvény felhatalmazása alapján kiadott kormányrendelet szerinti balatoni közstrandok balatoni közstrand művelés alól kivett megnevezését az ingatlan-nyilvántartásba jegyezze be.
 
 76. § A Vízparti Terv alapján a településrendezési tervben különleges strandterületként, különleges kempingterületként, zöldterületként, parttal érintkező közlekedési területként kijelölt építési övezet, övezet területének együttes nagysága és a tómederrel érintkező partszakaszának hossza összességében csak természetvédelmi vagy vízvédelmi okból csökkenthető.
 
@@ -1072,15 +1117,15 @@ lehatárolását, illetve kijelölését.
 
 #### 54. Tómeder övezete
 
-83. § (1) A tómeder övezetének határát a Vízparti Tervben ábrázolt szabályozási partvonal jelöli ki. A szabályozási partvonal által kijelölt tómeder övezete a fennálló tulajdonviszonyokat nem érinti.
+83. § (1) A tómeder övezetének határát a Vízparti Tervben ábrázolt szabályozási partvonal jelöli ki. A szabályozási partvonal által kijelölt tómeder övezete a fennálló tulajdonviszonyokat nem érinti. A szabályozási partvonal figyelembevételével a Balaton medréből szárazulatként kiszabályozásra került terület – feltöltés – tulajdonjogát kizárólag az állam vagy a települési önkormányzat szerezheti meg.
 
 (1a) A tómeder övezetén
 
 - a) a Balaton szabályozási partvonal által meghatározott tómedre a mindenkori vízjogi üzemeltetési engedélyre tekintettel nem csökkenthető,
-- b) a Balaton partvonalát – a szabályozási partvonaltól eltérően – megváltoztatni és az élővilágra, a vízminőségre káros befolyással bíró tevékenységet végezni tilos, valamint
+- b) ide nem értve a 71/A. § (3) bekezdésében foglaltakat, a Balaton partvonalát – a szabályozási partvonaltól eltérően – megváltoztatni és az élővilágra, a vízminőségre káros befolyással bíró tevékenységet végezni tilos, valamint
 - c) a településrendezési tervben kizárólag tómeder vízgazdálkodási terület övezet jelölhető ki.
 
-(2) A Balatoni főépítész, valamint a működési területével érintett vízügyi igazgatási szerv évente ellenőrzi ezen alcímben rögzített előírások betartását.
+(2) A Balatoni főépítész ellenőrizheti, a működési területével érintett vízügyi igazgatási szerv évente ellenőrzi az ezen alcímben foglalt előírások betartását.
 
 (3) A tómeder övezetén:
 
@@ -1092,7 +1137,7 @@ lehatárolását, illetve kijelölését.
 
 (4) A tómeder övezetén
 
-- a) az I–III. osztályú nádasban, illetve annak legalább 2 méteres vonzáskörzetében, vagy védett természeti területen található nádasban, illetve annak legalább 2 méteres vonzáskörzetében – a környezeti kárelhárítástól vagy az élet- és balesetvédelmi indokból szükséges beavatkozástól, a mederterület b) pont szerinti fenntartásától, az engedély nélkül létrehozott feltöltés, víziállás és építmény visszabontásától és a természetvédelmi kezelési tervben, vagy a Natura 2000 fenntartási tervben részletezett kezeléstől eltekintve – tilos minden olyan mechanikai beavatkozás (ideértve a kotrást, feltöltést, építést, víziállás és bejáró létesítését), amely a nádas állományát, annak minőségét károsítja, vagy a nádas pusztulását eredményezheti;
+- a) a nádasban, illetve annak legalább 2 méteres vonzáskörzetében, vagy védett természeti területen található nádasban, illetve annak legalább 2 méteres vonzáskörzetében – a környezeti kárelhárítástól vagy az élet- és balesetvédelmi indokból szükséges beavatkozástól, a mederterület b) pont szerinti fenntartásától, az engedély nélkül létrehozott feltöltés, víziállás és építmény visszabontásától és a természetvédelmi kezelési tervben, vagy a Natura 2000 fenntartási tervben részletezett kezeléstől eltekintve – tilos minden olyan mechanikai beavatkozás (ideértve a kotrást, feltöltést, építést, víziállás és bejáró létesítését), amely a nádas állományát, annak minőségét károsítja, vagy a nádas pusztulását eredményezheti;
 - b) a nádasban
   - ba) fürdőzés céljából a fürdőzésre felhasználható partszakaszként jelölt mederterület,
   - bb) a fürdőzésre felhasználható helyen a fürdőzési célt szolgáló szabad vízfelület, illetve annak megközelítését biztosító bejáró, valamint
@@ -1110,7 +1155,7 @@ mederkezelői hozzájárulással és természetvédelmi kezelői hozzájárulás
 
 (2) Kertes mezőgazdasági terület övezetén:
 
-- a) beépítésre szánt terület nem jelölhető ki, telek belterületbe nem vonható;
+- a) beépítésre szánt terület nem jelölhető ki, telek belterületbe nem vonható, termőföld más célú hasznosítása nem engedélyezhető;
 - b) a beépíthető telek legkisebb nagysága 2000 m2, országos jelentőségű védett természeti területen 2700 m2;
 - c) legfeljebb 3%-os beépítettséggel, legfeljebb 150 m2 bruttó alapterületű, a műveléssel összefüggő egyetlen gazdasági épület és legfeljebb egyetlen különálló, földdel borított pince építhető;
 - d) a beépítési magasság a 4 métert nem haladhatja meg;
@@ -1138,7 +1183,7 @@ mederkezelői hozzájárulással és természetvédelmi kezelői hozzájárulás
 87. § (1) A borszőlő termőhelyi kataszteri terület övezetén:
 
 - a) új beépítésre szánt terület nem jelölhető ki;
-- b) telek belterületbe nem vonható;
+- b) telek belterületbe nem vonható, termőföld más célú hasznosítása nem engedélyezhető;
 - c) épület – érintettség esetén a 84. § szerinti kertes mezőgazdasági terület övezetében vagy a 77. § (2) bekezdése szerinti miniszteri rendeletben meghatározott általános mezőgazdasági terület övezetében meghatározott szabályok alkalmazásával egyidejűleg –
   - ca) a beépíthető telek legkisebb nagyságára és beépítettségére, valamint a mezőgazdasági birtokközpontokra vonatkozó előírások figyelembevételével, és
   - cb) az I. osztályú borszőlő termőhelyi kataszteri területen a legalább 80%-ban szőlő művelési ágban nyilvántartott és ennek megfelelően művelt telken, kizárólag szőlőművelést, szőlőfeldolgozást, bortárolást vagy borturizmust szolgáló rendeltetéssel, összesen legfeljebb 3000 m2 nagyságú bruttó alapterülettel, a II. osztályú borszőlő termőhelyi kataszteri területen pedig a mezőgazdaságilag műveltnek minősülő telken, legfeljebb 3000 m2 nagyságú bruttó alapterülettel
@@ -1170,10 +1215,13 @@ mederkezelői hozzájárulással és természetvédelmi kezelői hozzájárulás
 - b) a szabályozási partvonalat, a Balaton vízparti területeit és azok területfelhasználását rögzítő Vízparti Tervet,
 - c) a Vízparti Terv településrendezési tervben történő alkalmazására vonatkozó szabályokat és a Balaton vízparti településrendezési és építési követelményeket,
 - d) a balatoni kikötők létesítésének terület- és településrendezési szempontú feltételeinek szabályait,
-- e) a csónakkikötőt érintő természetvédelmi hatósági hozzájárulás során mérlegelendő természet- és tájvédelmi követelményeket,
+- e) a csónakkikötőt és hajókikötőt érintő természetvédelmi hatósági hozzájárulás során mérlegelendő természet- és tájvédelmi követelményeket,
 - f) a hegybírók e törvény által meghatározott feladatainak részletes szabályait,
 - g) a Balatoni főépítész feladatait.
 - h) a beépítésre szánt terület növekményének mértékét érintő közhiteles nyilvántartás adatkörét.
+- i) a balatoni közstrandok ingatlan-nyilvántartásba történő bejegyzésére vonatkozó követelményeket,
+- j) a 4/A. § alapján a változtatási tilalom, a telekalakítási és építési tilalom elrendelését, a változtatási tilalommal, illetve a telekalakítási és építési tilalommal érintett ingatlanokat, a tilalom időtartamát, megszűnését, továbbá a változtatási tilalom elrendeléséről szóló tájékoztató tartalmát,
+- k) a Balaton parti és partközeli településeire vonatkozó területrendezési, településrendezési és építési követelményeket.
 
 (2) Felhatalmazást kap a területrendezésért felelős miniszter, hogy
 
@@ -1256,7 +1304,7 @@ területére esik.
 
 (1a) A településrendezési tervek (1) és (2) bekezdés szerinti elfogadásáig is – mint a kiemelt térségre országosan megállapított településrendezési követelményeket – az 51. § (3) bekezdésében, az 52–59. §-ban, a 60. § (2) bekezdésében, a 62. § (6) bekezdésében, a 65. § (6) bekezdésében, a 71/A. § (3) bekezdésében, a 71/B. §-ban, a 71/D. § (2) bekezdésében, a 73. § (4) bekezdésében, a 74. § (3), (5) és (6) bekezdésében, a 75. § (2) és (4) bekezdésében, valamint a 78–87. §-ban foglalt rendelkezéseket alkalmazni kell a hatósági engedélyezési eljárásokban azzal, hogy a térségi övezetek lehatárolását az e törvényben meghatározottak szerint kell figyelembe venni.
 
-(2) A Balaton Kiemelt Üdülőkörzet parti településeinek településrendezési eszközeit – a balatoni településrendezési és építési követelményekkel, valamint a Vízparti Tervvel összhangban – azok hatálybalépésétől számított egy éven belül kell felülvizsgálni és szükség esetén módosítani.
+(2) A Balaton Kiemelt Üdülőkörzet parti településeinek településrendezési eszközeit vagy településtervét – a balatoni településrendezési és építési követelményekkel, valamint a Vízparti Tervvel összhangban – 2029. június 30-ig kell felülvizsgálni és szükség esetén módosítani. A balatoni településrendezési és építési követelményekkel, valamint a Vízparti Tervvel való összhang megteremtésére irányuló felülvizsgálatot a település közigazgatási területének Vízparti Terv hatálya alá tartozó területére vonatkozóan egységesen kell végezni, a településrendezési eszközöket vagy településtervet a Vízparti Terv hatálya alá tartozó területre vonatkozóan egységes szerkezetben kell elfogadni.
 
 (2a) A Balaton Kiemelt Üdülőkörzet parti településein a (2) bekezdésben foglalt kormányrendelet hatálybalépését megelőzően
 
@@ -1269,21 +1317,23 @@ területére esik.
 - g) ahol e törvény hajók kikötésére felhasználható partszakaszt említ, ott a vízpart-rehabilitációs szabályozási követelményekkel érintett terület lehatárolásáról és a vízpart-rehabilitációs tanulmányterv elfogadásáról szóló miniszteri rendeletben kijelölt hajózási, sport és idegenforgalmi célú kikötők létesítésére felhasználható partszakaszt kell érteni ide nem értve a csónakkikötők elhelyezéséhez vizsgálat alá vonható helyet; továbbá
 - h) a 83. § (1) bekezdésének alkalmazásakor a tómeder övezetének lehatárolását a vízparti-rehabilitációs szabályozási követelményekkel érintett terület lehatárolásáról és a vízpart-rehabilitációs tanulmányterv elfogadásáról szóló miniszteri rendelet tómeder szabályozási eleme határozza meg.
 
-(3) A partvonal-szabályozási tervet szükség szerint, de legalább 10 évenként felül kell vizsgálni, és indokolt esetben módosítani kell.
+(3)
 
-(4) A Vízparti Tervet szükség szerint, de legalább 10 évenként – a (3) bekezdésben rögzített partvonal-szabályozási terv felülvizsgálatát követően – felül kell vizsgálni, és indokolt esetben módosítani kell.
+(4) A Vízparti Tervet szükség szerint, de legalább 10 évenként felül kell vizsgálni, és indokolt esetben módosítani kell.
 
 (5) A Balaton Kiemelt Üdülőkörzet tekintetében az olyan beépítésre szánt területet, amelyet a jogszerűen elfogadott településrendezési terv e törvény hatálybalépése előtt már beépítésre szánt területnek nyilvánított, továbbra is ilyen területnek kell tekinteni, kivéve, ha
 
 - a) a terület a 2. melléklet szerinti Ország Szerkezeti Tervében a 4/1–4/11. melléklet szerinti országos jelentőségű műszaki infrastruktúra-hálózatok vagy egyedi építmények területére esik,
 - b) a terület a 10. melléklet szerinti Balaton Kiemelt Üdülőkörzet Szerkezeti Tervében a 12/1–12/5. melléklet szerinti térségi műszaki infrastruktúra-hálózatok vagy egyedi építmények területére esik vagy
-- c) az e törvény felhatalmazása alapján kiadott, a Balaton vízparti területeinek közcélú területfelhasználását tartalmazó miniszteri rendelet eltérően rendelkezik.
+- c) az e törvény felhatalmazása alapján a Balaton vízparti területeinek területfelhasználási követelményeinek tárgyában kiadott kormányrendelet eltérően rendelkezik.
 
 (6) Ha a 2019. március 15-én fennálló állapot alapján az 51. § (1) bekezdése szerinti minimális zöldterületi arány a magántulajdonú ingatlan rendeltetésének, használati módjának korlátozásával valósítható meg, akkor a települési önkormányzat – a 67. § és a (7) bekezdésben foglaltak figyelembevételével – 5%-nál kisebb zöldterületet is kijelölhet a településrendezési tervben.
 
 (7) Amíg a partinak és partközelinek nem minősülő településen a településrendezési tervben kijelölt zöldterületek együttes területe nem éri el az 51. § (1) bekezdésében meghatározott arányt, addig e településnél az új beépítésre szánt terület kijelölésével egyidejűleg a területnövekmény legkevesebb 10%-ának megfelelő kiterjedésű zöldterületet – gazdasági vagy különleges terület kijelölése esetén zöldterületet vagy erdőterületet – kell kijelölni. Ha a zöldterület vagy erdőterület kijelölése az új beépítésre szánt terület rendeltetése miatt az adott területen nem valósítható meg, akkor a zöldterületet vagy erdőterületet a település arra alkalmas más területén kell kijelölni.
 
-94. § (1) A vízpart-rehabilitációs tanulmánytervben kempingként kijelölt, de a településrendezési eszközökben 2019. március 15-ig jogszerűen vegyes területfelhasználási egységbe átsorolt területek e területfelhasználási egységnek megfelelő építési övezetben, övezetben megtarthatóak, közvetlen Balaton-parti kapcsolat esetén legfeljebb 15%-os beépítettséggel, egyéb esetben legfeljebb 50% beépítettséggel.
+94. § (1) E törvénynek az egyes építésügyi tárgyú törvények módosításáról szóló 2026. évi CIX. törvénnyel (a továbbiakban: Módtv.) megállapított 4/A. §-ában, 12. § (5) bekezdésében, 38. § (8) bekezdésében, 50. § (3) bekezdésében, 71/B. § (2) bekezdés c) pontjában, a Módtv. által módosított 11. § a) és b) pontjában, 12. § (2) bekezdésében, 12. § (3) bekezdés a) és b) pontjában, 38. § (5) bekezdésében, 50. § (2) bekezdés c) és i) pontjában, 50. § (2) bekezdés k) és l) pontjában, 53. § (1) bekezdés b) pontjában, 66. § (2) bekezdésében, 71/B. § (1) bekezdésében, 83. § (1) bekezdésében, (4) bekezdés a) pontjában, valamint 93. § (2) bekezdésében, (5) bekezdés c) pontjában foglalt rendelkezéseket a Módtv. hatálybalépésekor folyamatban lévő közigazgatási hatósági ügyekben és a településrendezési eljárásban is alkalmazni kell.
+
+(1a) E törvénynek a Módtv.-vel hatályon kívül helyezett 71/C. § (2) bekezdés a) és b) pontjának rendelkezéseit a Módtv. hatálybalépésekor folyamatban lévő közigazgatási hatósági ügyekben és településrendezési eljárásban sem lehet alkalmazni.
 
 (2) A Balaton Kiemelt Üdülőkörzet területén szabálytalanul megépült építményre, építményrészre fennmaradási engedély csak akkor adható, ha az a magyar építészetről szóló 2023. évi C. törvény 177. § (1) bekezdésében foglaltakon túlmenően e törvény előírásainak is megfelel vagy szabályossá tehető.
 
