@@ -83,5 +83,13 @@
     "datum": "2025-01-01",
     "verzio": 21,
     "sha": "d407671544d22259c64660c60d0694e4de15bbe4"
+  },
+  {
+    "datum": "2026-12-29",
+    "verzio": 22,
+    "sha": "84f7bcb1b911966464335a6d91b04608afe3292e",
+    "modositok": [
+      "2026. évi CV. törvény"
+    ]
   }
 ]

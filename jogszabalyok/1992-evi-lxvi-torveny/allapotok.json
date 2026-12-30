@@ -593,5 +593,25 @@
     "datum": "2026-10-01",
     "verzio": 159,
     "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+  },
+  {
+    "datum": "2026-12-29",
+    "verzio": 161,
+    "sha": "84f7bcb1b911966464335a6d91b04608afe3292e",
+    "modositok": [
+      "2015. évi CXXX. törvény",
+      "2020. évi CXXI. törvény",
+      "2024. évi XVII. törvény",
+      "2026. évi CVII. törvény"
+    ]
+  },
+  {
+    "datum": "2026-12-30",
+    "verzio": 160,
+    "sha": "d20bf9168d552299a112e8a87a3ddfcf2979c428",
+    "modositok": [
+      "2015. évi XII. törvény",
+      "2026. évi CIII. törvény"
+    ]
   }
 ]

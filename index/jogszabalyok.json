@@ -30100,6 +30100,20 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-ciii-torveny",
+    "documentId": "2026-103-00-00",
+    "megjeloles": "2026. évi CIII. törvény",
+    "cim": "a világ erdeinek védelme érdekében egyes termékek hatósági felügyeletéről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-civ-torveny",
+    "documentId": "2026-104-00-00",
+    "megjeloles": "2026. évi CIV. törvény",
+    "cim": "az egyrészről az Európai Unió és annak tagállamai, másrészről a Mexikói Egyesült Államok közötti politikai, gazdasági és együttműködési stratégiai partnerségi megállapodás kihirdetéséről",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-cix-torveny",
     "documentId": "2026-109-00-00",
     "megjeloles": "2026. évi CIX. törvény",
@@ -30139,6 +30153,41 @@
     "documentId": "2026-112-00-00",
     "megjeloles": "2026. évi CXII. törvény",
     "cim": "az Országos Élőkörnyezet-felügyeleti Főhatóság létrehozásával, valamint a kormányzati munkamegosztással kapcsolatban egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxiv-torveny",
+    "documentId": "2026-114-00-00",
+    "megjeloles": "2026. évi CXIV. törvény",
+    "cim": "a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxvii-torveny",
+    "documentId": "2026-117-00-00",
+    "megjeloles": "2026. évi CXVII. törvény",
+    "cim": "egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxviii-torveny",
+    "documentId": "2026-118-00-00",
+    "megjeloles": "2026. évi CXVIII. törvény",
+    "cim": "egyes oktatási és gyermekügyi tárgyú törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxx-torveny",
+    "documentId": "2026-120-00-00",
+    "megjeloles": "2026. évi CXX. törvény",
+    "cim": "egyes társadalmi és kulturális tárgyú törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxxi-torveny",
+    "documentId": "2026-121-00-00",
+    "megjeloles": "2026. évi CXXI. törvény",
+    "cim": "az egyes kulturális intézmények működésével, valamint a könyvpiac szabályozásával és az állami vagyon védelmével összefüggő egyes törvények módosításáról",
     "rovidites": null
   },
   {

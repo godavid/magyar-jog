@@ -78,5 +78,18 @@
     "datum": "2026-10-01",
     "verzio": 17,
     "sha": "fb30b1def6f21d0d3fb3a6de1fc7321aa4ac4f63"
+  },
+  {
+    "datum": "2026-12-29",
+    "verzio": 18,
+    "sha": "84f7bcb1b911966464335a6d91b04608afe3292e",
+    "modositok": [
+      "2019. évi LXIV. törvény",
+      "2021. évi XXXIX. törvény",
+      "2021. évi CXLVI. törvény",
+      "2023. évi C. törvény",
+      "2026. évi XLIX. törvény",
+      "2026. évi CIX. törvény"
+    ]
   }
 ]
