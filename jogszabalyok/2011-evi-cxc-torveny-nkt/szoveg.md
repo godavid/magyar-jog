@@ -2145,6 +2145,8 @@ vizsgálja, amely során az a)–d) pont szerinti feltételeket egyenként és �
 
 81. § A középfokú iskola minden év október 31-éig értesíti az általános iskolát arról, hogy az ott végzett tanulók – a középfokú iskola első két évfolyamán – a tanítási év végén milyen tanulmányi eredményt értek el. A középfokú iskola megküldi az általános iskolának a tanuló nevét, oktatási azonosítóját, továbbá az elért tanulmányi eredményeket. Az általános iskola a megküldött adatokat feldolgozza, és személyazonosításra alkalmatlan módon az iskola honlapján, annak hiányában a helyben szokásos módon nyilvánosságra hozza.
 
+81/A. § A hivatal ellenőrzi a közösségi szolgálat szervezését, a közösségi szolgálatot szervező nevelési-oktatási intézmény irányába a közösségi szolgálat jogszerű és célszerű működtetésének érdekében figyelemfelhívással él, valamint működteti az ehhez kapcsolódó tanácsadó és információs rendszert.
+
 #### 47. Az országos köznevelési szakértői és vizsgaelnöki névjegyzék
 
 82. § (1) Ha e törvény vagy a felhatalmazása alapján kiadott jogszabály köznevelési szakértő igénybevételét írja elő, vagy szakértő igénybevételéhez jogkövetkezményt állapít meg, köznevelési szakértőként kizárólag az a személy vehető igénybe, valamint a jogszabályban meghatározott jogkövetkezmények csak annak a személynek az igénybevételéhez fűződnek, aki büntetlen előéletű, nem áll a köznevelési szakértői tevékenység folytatását kizáró foglalkozástól eltiltás hatálya alatt, és
@@ -2199,7 +2201,7 @@ vizsgálja, amely során az a)–d) pont szerinti feltételeket egyenként és �
 
 - a) e törvényben foglalt keretek között – a tankerületi központ, valamint az állami felsőoktatási intézmény által fenntartott köznevelési intézmény kivételével – dönt a köznevelési intézmény létesítéséről, nevének megállapításáról, gazdálkodási jogköréről, átszervezéséről, megszüntetéséről, alapfeladatának módosításáról, fenntartói jogának átadásáról,
 - b) dönt az óvodába történő jelentkezés módjáról, az óvodai általános felvételi időpontról, az óvoda heti és éves nyitvatartási idejének meghatározásáról,
-- c) meghatározza a köznevelési intézmény költségvetését, továbbá – tankerületi központ által fenntartott köznevelési intézmény kivételével – a kérhető térítési díj és tandíj megállapításának szabályait, a szociális alapon adható kedvezmények feltételeit,
+- c) meghatározza a köznevelési intézmény költségvetését, továbbá a kérhető térítési díj és tandíj megállapításának szabályait, a szociális alapon adható kedvezmények feltételeit,
 - d) meghatározza az adott nevelési évben indítható óvodai csoportok számát, az adott tanítási évben az iskolában indítható osztályok, a kollégiumban szervezhető csoportok számát,
 - e) ellenőrizheti a köznevelési intézmény gazdálkodását, működésének törvényességét, hatékonyságát, a szakmai munka eredményességét, nevelési-oktatási intézményben továbbá a gyermek- és ifjúságvédelmi tevékenységet, a tanuló- és gyermekbaleset megelőzése érdekében tett intézkedéseket; ha a fenntartó nem települési önkormányzat, a tanuló- és gyermekbalesetet jelenti a nevelési-oktatási intézmény székhelye szerint illetékes köznevelési feladatokat ellátó hatóságnak,
 - f)
@@ -2737,7 +2739,7 @@ rendeletben határozza meg.
 (4g) Felhatalmazást kap a Kormány, hogy
 
 - a) az óvodai foglalkozáson való részvétellel, valamint
-- b) a tankötelezettség teljesítésének megkezdésével
+- b)
 
 kapcsolatosan eljáró, felmentést engedélyező szervet rendeletben jelölje ki.
 
@@ -2948,7 +2950,7 @@ majd ezt követően minden tanévben felmenő rendszerben kell alkalmazni.
 
 99/N. § A 2024. december 31-én pedagógus továbbképzés szervezésére jogosult alapítási engedéllyel rendelkező személy vagy szervezet továbbképzési programja az engedélyben meghatározott időpontig a Kormány rendeletében meghatározottak szerint továbbképzésként megszervezhető.
 
-99/O. § A TB-kiskönyv megszüntetéséről, valamint a köznevelési, szociális, gyermekvédelmi és fogyatékosságügyi területet érintő egyes törvények módosításáról szóló 2025. évi XXXIV. törvénnyel megállapított 4. § 32a. pontját 2027. július 1-jétől kell alkalmazni. Ezen időpontig tanulmányi rendszer alatt a 2025. június 30. napján hatályos 4. § 32a. pontjában foglaltakat kell érteni.
+#### 99/O. §
 
 #### 55. Az Európai Unió jogának való megfelelés
 
