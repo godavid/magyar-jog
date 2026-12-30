@@ -1276,14 +1276,14 @@ az (1) bekezdésben foglaltaktól eltérően a miniszter helyett az országos pa
 
 (4) A hatáskört telepítő jogszabály hatálybalépésének napján a hivatásos állomány szülési szabadságon lévő vagy gyermekgondozás céljából igénybe vett illetmény nélküli szabadság miatt rendelkezési állományban lévő tagja esetében a gyermekgondozás céljából igénybe vett illetmény nélküli szabadság – vagy ha a szülési szabadság leteltét követően a hivatásos állomány tagja nem vesz igénybe illetmény nélküli szabadságot, akkor a szülési szabadság – megszűnését követő nappal kell a (2) vagy (3) bekezdés szerinti intézkedést meghozni, azzal, hogy hatósági vezénylés esetén
 
-- a) a hatósági vezénylés határideje 2026. december 31. napja,
+- a) a hatósági vezénylés határideje 2027. március 31. napja,
 - b) a kormányzati igazgatási szerv a 138. § esetében a hivatásos állomány tagját rész-szolgálatteljesítési időben foglalkoztatja.
 
 (5) A hivatásos állomány tagja részére a hatósági vezénylés időtartama alatt a kormányzati igazgatási szerv olyan szolgálatteljesítési helyet biztosít, amelynek eléréséhez szükséges idő a tartózkodási helytől – tömegközlekedés igénybevételével – nem haladja meg irányonként a másfél órát, a hivatásos állomány tíz éven aluli gyermeket nevelő tagja esetében az egy órát, kivéve, ha a hivatásos állomány tagja nyilatkozatával vállalja a hosszabb utazási időt.
 
 (6) Ha az (5) bekezdés szerinti szolgálatteljesítési hely nem biztosítható, és a hivatásos állomány tagja nem vállalja a hosszabb utazási időt, a hivatásos állomány tagjának szolgálati viszonya a törvény erejénél fogva megszűnik azzal, hogy részére az e törvény szerinti felmentési időre és végkielégítésre vonatkozó szabályokat alkalmazni kell.
 
-(7) A hatósági vezénylés 2026. december 31. napjáig szól.
+(7) A hatósági vezénylés 2027. március 31. napjáig szól.
 
 (8) A hivatásos állomány hatósági vezényléssel érintett tagja felett – a szolgálati viszony megszüntetése kivételével – a munkáltatói jogokat a kormányzati igazgatási szerv munkáltatói jogkört gyakorló vezetője gyakorolja.
 
@@ -4612,14 +4612,14 @@ létesíthető. A határozott idejű igazgatási jogviszony időtartamát naptá
 
 (16) A hatáskört telepítő jogszabály hatálybalépésének napján szülési szabadságon lévő vagy gyermekgondozás céljából igénybe vett illetmény nélküli szabadságon lévő rendvédelmi alkalmazott esetében az illetmény nélküli szabadság – vagy ha a szülési szabadság leteltét követően a rendvédelmi alkalmazott nem vesz igénybe illetmény nélküli szabadságot, akkor a szülési szabadság – megszűnését követő napon kell a (14) vagy (15) bekezdés alapján eljárni azzal, hogy hatósági kirendelés esetén
 
-- a) a hatósági kirendelés határideje 2026. december 31. napja,
+- a) a hatósági kirendelés határideje 2027. március 31. napja,
 - b) a kormányzati igazgatási szerv a 138. § esetében a rendvédelmi alkalmazottat részmunkaidőben foglalkoztatja.
 
 (17) A rendvédelmi alkalmazott részére a hatósági kirendelés időtartama alatt a kormányzati igazgatási szerv olyan munkavégzési helyet biztosít, amelynek eléréséhez szükséges idő a tartózkodási helytől – tömegközlekedés igénybevételével – nem haladja meg irányonként a másfél órát, a rendvédelmi alkalmazott tíz éven aluli gyermeket nevelő tagja esetében az egy órát, kivéve, ha a rendvédelmi alkalmazott nyilatkozatával vállalja a hosszabb utazási időt.
 
 (18) Ha a (17) bekezdés szerinti munkavégzési hely nem biztosítható, és a rendvédelmi alkalmazott nem vállalja a hosszabb utazási időt, a rendvédelmi alkalmazott igazgatási jogviszonya a törvény erejénél fogva megszűnik azzal, hogy részére az e törvény szerinti felmentési időre és végkielégítésre vonatkozó szabályokat alkalmazni kell.
 
-(19) A hatósági kirendelés 2026. december 31. napjáig szól.
+(19) A hatósági kirendelés 2027. március 31. napjáig szól.
 
 (20) A kirendelt a hatósági kirendelés időtartama alatt rendelkezési állományba kerül.
 
@@ -7350,7 +7350,12 @@ szolgálati beosztást kell felajánlani.
 
 (14) E § tekintetében rendszeres díjazásnak kell tekinteni az alapilletmény és a 168. § (2) bekezdése szerinti rendszeres illetménypótlék egy hónapra megállapított együttes összegét.
 
-#### 380. §
+380. § A 2026. december 30. napján hatósági vezénylés vagy hatósági kirendelés hatálya alatt álló személy
+
+- a) hatósági vezénylésének hatálya a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról szóló 2026. évi CXIV. törvénnyel módosított 79/A. § (4) és (7) bekezdése szerint, illetve
+- b) hatósági kirendelésének hatálya a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról szóló 2026. évi CXIV. törvénnyel módosított 288. § (16) és (19) bekezdése szerint
+
+2027. március 31-ig külön erre irányuló munkáltatói intézkedés nélkül, a törvény erejénél fogva meghosszabbodik. E tényről a rendvédelmi szerv írásban tájékoztatja a hatósági vezénylés vagy hatósági kirendelés hatálya alatt álló személyt.
 
 381. § Az egyes törvényeknek a rendészeti feladatellátás racionalizálásával összefüggő módosításáról szóló 2026. évi XLVI. törvény hatálybalépésének napján hatósági vezénylés vagy hatósági kirendelés hatálya alatt álló személy
 

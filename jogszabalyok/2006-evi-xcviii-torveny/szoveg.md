@@ -1151,7 +1151,7 @@ a befizetést követően haladéktalanul átutalja.
 
 (7) Az (1) bekezdés szerinti működési célú támogatást a közforgalmú gyógyszertárat működtető vállalkozás a személyi jogról történő lemondást követő, az 57. § (2) bekezdés szerinti hat hónapos időtartam azon részére is igényelheti, amelyben az egészségügyi államigazgatási szerv határozata alapján, a személyi jogról történő lemondást követően a közforgalmú gyógyszertár működtetését biztosítani köteles.
 
-42. § (1) Amennyiben a támogatott gyógyszerek tárgyévi forgalma után kifizetett társadalombiztosítási támogatás – a 38. § (1) bekezdése szerinti gyógyszerekre fordított összeget nem tartalmazó – összege meghaladja az E. Alap költségvetése Gyógyszertámogatás kiadásai jogcímének a tárgyév január első napján hatályos előirányzatának összegét, akkor e kiadási többlet finanszírozása – a (2)–(3) bekezdésben foglaltak szerint – az E. Alap kezelője és a forgalomba hozatali engedélyek jogosultjainak kötelezettsége.
+42. § (1) Amennyiben a támogatott gyógyszerek tárgyévi forgalma után kifizetett társadalombiztosítási támogatás – a 38. § (1) bekezdése szerinti gyógyszerekre fordított összeget nem tartalmazó – összege meghaladja az E. Alap költségvetése Gyógyszertámogatás kiadásai jogcímének a tárgyév január első napján hatályos előirányzatának, valamint a gyógyszertámogatási rendszer működését érintő, a tárgyév január 1-jén előre nem látható, rendkívüli körülmény következtében a tárgyév folyamán végrehajtott keretemelés összegét – amennyiben az nem a támogatott gyógyszerek forgalmának szokásos alakulásából ered –, akkor e kiadási többlet finanszírozása – a (2)–(3) bekezdésben foglaltak szerint – az E. Alap kezelője és a forgalomba hozatali engedélyek jogosultjainak kötelezettsége.
 
 (2) A kiadási többlet meghatározása során az (1) bekezdés szerint számított tárgyévi forgalom után kifizetett társadalombiztosítási támogatásból le kell vonni a „36. § (1)–(2) és (4)–(4a), illetve 40/A. § (1) bekezdésében meghatározott fizetési kötelezettség alapján adódó összeget, valamint a támogatásvolumen-szerződések alapján a tárgyévben teljesített összeget.
 
@@ -2017,7 +2017,7 @@ lép hatályba.
 
 86/A. § E törvénynek az egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosításáról szóló 2023. évi XIX. törvénnyel (a továbbiakban: Módtv.) megállapított 48. § (1) bekezdését, 50. § (2) bekezdését, 50/B. § (2) bekezdését, 53/B. § (2) bekezdését és 74. § (3) bekezdését a 2023. június 1-jén folyamatban lévő ügyekben is alkalmazni kell.
 
-#### 86/B. §
+86/B. § Az egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosításáról szóló 2026. évi CXVII. törvénnyel megállapított 42. § (1) bekezdésében foglaltakat a 2026. évi befizetési kötelezettség számításnál is alkalmazni kell.
 
 87. § (1) Az e törvény 22–35. §-ában foglalt rendelkezéseket az e törvény hatálybalépését követően indult eljárásokban kell alkalmazni.
 

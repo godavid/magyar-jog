@@ -2649,7 +2649,17 @@ televíziós, rádiós, valamint egyéb elektronikus-digitális technikákkal (p
 
 78/Z. § (1) E törvénynek a sportról szóló 2004. évi I. törvény és egyéb törvények sporttal kapcsolatos módosításáról szóló 2025. évi CXXXVI. törvénnyel (a továbbiakban: Módtv15.) megállapított 76/E. § (2) bekezdése szerinti kiemelt sportprogramban történő részvételre és válogatottságra vonatkozó, valamint a válogatott sportoló-edző és a kiemelt sportprogramban résztvevő sportoló-edző kapcsolatra vonatkozó adatszolgáltatási kötelezettségét a sportszövetség első alkalommal legkésőbb 2026. december 31. napjáig teljesíti.
 
-(2) A Módtv15.-tel megállapított 57/D. § (1) bekezdése szerinti elektronikus ügyintézési kötelezettség teljesítéséhez szükséges feltételek rendelkezésre állásáról a sportpolitikáért felelős miniszter, valamint a Nemzeti Sportfejlesztési és Módszertani Intézet 2026. július 1-jéig köteles gondoskodni. Az 57/D. § (1) bekezdése szerinti elektronikus támogatáskezelő rendszert legkésőbb a 2026. július 1-jét követően odaítélt támogatások tekintetében alkalmazni kell.
+(2) A Módtv15.-tel megállapított 57/D. § (1) bekezdése szerinti elektronikus ügyintézési kötelezettség teljesítéséhez szükséges feltételek rendelkezésre állásáról a sportpolitikáért felelős miniszter, valamint a Nemzeti Sportfejlesztési és Módszertani Intézet – az elektronikus aláírás funkció kivételével – 2026. december 31-ig, az elektronikus aláírás funkció tekintetében 2027. december 31-ig gondoskodik. Az elektronikus aláírás funkció integrálásáig a támogatási szerződés és a támogatói okirat papír alapon is érvényes.
+
+(2a) A Módtv15.-tel megállapított 57/D. § (1) bekezdése szerinti elektronikus támogatáskezelő rendszert 2027. január 1-től
+
+- a) a 2027. január 1-től – már elektronikusan – induló támogatási folyamatokban,
+- b) a 2027. január 1-én folyamatban lévő – papír alapon indult – olyan támogatási folyamatokban, amelyekben támogatói döntés még nem született, és
+- c) azon támogatás tekintetében, amely esetében a támogatott tevékenység kezdő időpontja 2026. január 1. vagy azt követő időpont és az elszámolást 2026. december 31-ig nem nyújtották be
+
+kell alkalmazni.
+
+(2b) A (2a) bekezdés b) és c) pontjában foglalt esetekben a támogatási eljárásban 2026. december 31-ig keletkezett papíralapú dokumentációt a támogató feltölti az elektronikus támogatáskezelő rendszerbe.
 
 (3) E törvénynek a Módtv15.-tel megállapított 57/E. §-át abban az esetben is alkalmazni kell, ha a Módtv15. 57/E. §-t megállapító rendelkezése hatálybalépésének napján jogszabály, támogatási szerződés vagy támogatói okirat alapján sportcélú fenntartási, üzemeltetési kötelezettség áll fenn, és annak időtartama rövidebb, mint az 57/E. § szerinti időtartam.
 

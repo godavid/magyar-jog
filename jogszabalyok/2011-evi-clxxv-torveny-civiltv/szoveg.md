@@ -783,7 +783,7 @@ vonatkozó szabályokat.
 
 51. § (1) A civil szervezetek működésének szakmai támogatása, fenntarthatóságuk erősítése, továbbá az államháztartás alrendszereiből nyújtott támogatások szabályszerű felhasználásának elősegítése érdekében a miniszter civil közösségi szolgáltató központokat működtet.
 
-(2) A civil közösségi szolgáltató központok nyilvános pályázat útján kiválasztott civil szervezetek.
+(2) A civil közösségi szolgáltató központok nyilvános pályázat útján kiválasztott civil szervezetek, tevékenységük országos szintű szakmai koordinációját nyilvános pályázat útján kiválasztott szervezet szakmai együttműködési megállapodás alapján látja el.
 
 52. § (1) A civil közösségi szolgáltató központok 51. § szerinti tevékenységük keretében az alábbi feladatokat látják el:
 
@@ -885,12 +885,12 @@ vonatkozó szabályokat.
 - i)
 - j) civil érdek-képviseleti tevékenység támogatása;
 - k) az Alap működtetésével kapcsolatos költségek fedezete;
-- l) civil közösségi szolgáltató központok támogatása.
+- l) civil közösségi szolgáltató központok és a tevékenységüket koordináló szervezet támogatása.
 
 (2) Az Alap rendelkezésére álló tárgyévi támogatási forrás
 
-- a) nyolcvan százalékára egységes elvek alapján meghatározott támogatási döntések útján az (1) bekezdés a)–c), h) és j) pontja szerinti,
-- b) húsz százalékára pedig a miniszter által jóváhagyott egyedi támogatási kérelmek alapján az (1) bekezdés b), c) és j) pontja szerinti
+- a) kilencven százalékára egységes elvek alapján meghatározott támogatási döntések útján az (1) bekezdés a)–c), h) és j) pontja szerinti,
+- b) tíz százalékára pedig a miniszter által jóváhagyott egyedi támogatási kérelmek alapján az (1) bekezdés b), c) és j) pontja szerinti
 
 költségvetési támogatásokra történhet kötelezettségvállalás.
 
@@ -1181,7 +1181,7 @@ rendeletben szabályozza.
 
 (16) A 32/A. § szerinti alapítvány közhasznú jogállását a nyilvántartó bíróság az e törvénynek az innovációs és tudományos eredmények gazdasági hasznosításának elősegítése érdekében szükséges egyes törvények módosításáról szóló 2023. évi XLI. törvénnyel megállapított 32/A. §-a hatálybalépését követő 60 napon belül benyújtott kérelemre jegyzi be a nyilvántartásba.
 
-(17)
+(17) Az 52/A. § (1) bekezdésében foglalt civil közösségi szolgáltató központ címet új nyilvános pályázat kiírásával egyidejűleg a miniszter 2027. június 30-i hatállyal visszavonja.
 
 (18)
 
@@ -1194,7 +1194,7 @@ rendeletben szabályozza.
 - a) a harmadik országok huzamos tartózkodási engedéllyel rendelkező állampolgárainak jogállásáról szóló, 2003. november 25-i 2003/109/EK tanácsi irányelv 11. cikk (1) bekezdés g) pontjának és 21. cikkének;
 - b) az Unió polgárainak és családtagjaiknak a tagállamok területén történő szabad mozgáshoz és tartózkodáshoz való jogáról, valamint az 1612/68/EGK rendelet módosításáról, továbbá a 64/221/EGK, a 68/360/EGK, a 72/194/EGK, a 73/148/EGK, a 75/34/EGK, a 75/35/EGK, a 90/364/EGK, a 90/365/EGK és a 93/96/EGK irányelv hatályon kívül helyezéséről szóló, 2004. április 29-i 2004/38/EK európai parlamenti és a tanácsi irányelv 24. cikkének;
 - c) a harmadik országbeli állampolgárok magas szintű képzettséget igénylő munkavállalás céljából való beutazásának és tartózkodásának feltételeiről és a 2009/50/EK tanácsi irányelv hatályon kívül helyezéséről szóló, 2021. október 20-i (EU) 2021/1883 európai parlamenti és tanácsi irányelv 16. cikk (1) bekezdés b) pontjának;
-- d) a harmadik országbeli állampolgárok valamely tagállam területén való tartózkodására és munkavállalására vonatkozó összevont engedélyre irányuló összevont kérelmezési eljárásról, valamint a harmadik országból származó, valamely tagállam területén jogszerűen tartózkodó munkavállalók közös jogairól szóló 2011. december 13-i 2011/98/EU európai parlamenti és a tanácsi irányelv 12. cikk (1) bekezdés b) pontjának
+- d) a harmadik országbeli állampolgárok valamely tagállam területén való tartózkodására és munkavállalására vonatkozó összevont engedélyre irányuló összevont kérelmezési eljárásról, valamint a harmadik országból származó, valamely tagállam területén jogszerűen tartózkodó munkavállalók közös jogairól szóló, 2024. április 24-i (EU) 2024/1233 európai parlamenti és tanácsi irányelv 12. cikk (1) bekezdés b) pontjának
 
 való megfelelést szolgálja.
 

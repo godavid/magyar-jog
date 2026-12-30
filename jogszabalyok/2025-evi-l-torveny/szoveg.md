@@ -53,7 +53,7 @@ tekintetében.
 
 8. § (1) Az e törvény hatálybalépésekor folyamatban lévő menedékjogi kérelmek elbírálására az e Fejezet rendelkezéseit alkalmazni kell.
 
-(2) Az e Fejezet szerinti rendelkezéseket 2026. december 31-ig kell alkalmazni.
+(2)
 
 9. § Felhatalmazást kap
 
@@ -229,7 +229,7 @@ tekintetében.
 
 ### IV. Fejezet — A MAGYARORSZÁGI SZÉKHELYŰ GAZDASÁGI TÁRSASÁGOK GAZDASÁGI CÉLÚ VÉDELMÉHEZ SZÜKSÉGES INTÉZKEDÉSEKRE VONATKOZÓ ÁTMENETI SZABÁLYOK
 
-36. § (1) E Fejezet rendelkezéseit 2026. december 31. napjáig kell alkalmazni.
+36. § (1) E Fejezet rendelkezéseit 2027. április 30. napjáig kell alkalmazni.
 
 (2) E Fejezet alkalmazásában
 

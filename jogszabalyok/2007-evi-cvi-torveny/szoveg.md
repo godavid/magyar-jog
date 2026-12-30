@@ -752,7 +752,7 @@ lehet végezni.
 
 (11) A (2) bekezdés a) és b) pontja, valamint a (10), (12), (13) és (15) bekezdés szerint átruházott állami tulajdonú ingóság tekintetében nem kell alkalmazni az Nvtv. 13. § (4) bekezdését.
 
-(12) Állami vagyonba tartozó ingóság reprezentációs célból, protokolláris ajándékként (a továbbiakban: protokolláris ajándék) ingyenesen átruházható. A protokolláris ajándék tulajdonjogának ingyenes átruházására az átadás során az állam protokolláris képviseletében eljáró személy e törvény erejénél fogva jogosult.
+(12) Állami vagyonba tartozó legfeljebb egymillió forint egyedi, könyv szerinti bruttó értékű ingóság – a védett kulturális javak kivételével – reprezentációs célból, protokolláris ajándékként (a továbbiakban: protokolláris ajándék) ingyenesen átruházható, ha forgalmi értéke sem haladja meg az egymillió forintot. A protokolláris ajándék tulajdonjogának ingyenes átruházására az átadás során az állam protokolláris képviseletében eljáró személy e törvény erejénél fogva jogosult.
 
 (13) A köztársasági elnök – ha az állam javára ajándékozó az ajándék továbbadását az ajándék adásakor nem korlátozta – nyilvános határozatával dönthet az ajándékozás vagy ajándékról való lemondás jogcímén állami tulajdonba és a Sándor-palota vagyonkezelésébe került ingóság:
 

@@ -439,150 +439,21 @@ személlyel létesíthető.
 
 (5) Ha az átadó munkáltató megszűnt, az átadó munkáltatót fenntartó felel a köznevelésben foglalkoztatott személynek az átszállást megelőzően esedékessé vált követeléséért.
 
-#### 8. A Nemzeti Pedagógus Kar
+#### 8.
 
-#### 30. § [A Nemzeti Pedagógus Kar feladat- és hatásköre]
+#### 30. §
 
-(1) A Nemzeti Pedagógus Kar (a továbbiakban: Kar) az állami és önkormányzati fenntartású köznevelési intézményekben köznevelési foglalkoztatotti jogviszonyban álló pedagógusok önkormányzattal rendelkező köztestülete.
+#### 31. §
 
-(2) A Kar kötelező tagsági jogviszony alapján működik. A köznevelési foglalkoztatotti jogviszonyban álló pedagógus a kinevezéssel válik a Kar tagjává, a tagsága a 46. §-ban meghatározott esetekben a 47. §-ban meghatározott időpontban megszűnik.
+#### 32. §
 
-(3) A Kar
+#### 33. §
 
-- a) az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározottak szerint ellenőrzi az Nkt. által meghatározott közösségi szolgálat szervezését, a közösségi szolgálatot szervező nevelési-oktatási intézmény irányába a közösségi szolgálat jogszerű és célszerű működtetésének érdekében figyelemfelhívással él, valamint működteti az ehhez kapcsolódó tanácsadó és információs rendszert,
-- b) – a Kistelepülések Bizottsága véleményét külön pontban feltüntetve – véleményezési jogot gyakorol a köznevelést és pedagógusképzést érintő végrehajtási jogszabályok megalkotása és módosítása során,
-- c) a feladat- és hatáskörét érintő kérdésekben az adott kérdésben hatáskörrel és illetékességgel rendelkező állami szerv vezetőjéhez fordulhat, és javaslatot tehet, intézkedés megtételét kezdeményezheti, valamint az állami szerv vezetője által irányított szerv működésével, az általa kibocsátott jogszabállyal, közjogi szervezetszabályozó eszközzel és egyéb döntésével kapcsolatban véleményt nyilváníthat, kezdeményezheti annak megváltoztatását vagy visszavonását,
-- d) a köznevelési intézmény részére a pályázati eljárás során – a pályázó kérésére – szakmai ajánlást adhat,
-- e) a feladat- és hatáskörét érintő bármely kérdésben javaslatot tehet a köznevelésért felelős miniszternek,
-- f) megalkotja Alapszabályát, valamint a Pedagógus Etikai Kódexet (a továbbiakban: Etikai Kódex),
-- g) az e törvényben, valamint az Alapszabályban és az Etikai Kódexben foglaltak szerint tagjával szemben etikai eljárást folytathat,
-- h) konferenciákat, szakmai napokat szervez az Alapszabályban meghatározott módon,
-- i) díjat alapíthat,
-- j) tagjai számára jóléti és egyéb, az Alapszabályban meghatározott kedvezményes szolgáltatásokat nyújthat.
+#### 34. §
 
-(4) A Kar szakmai érdek-képviseleti tevékenysége során a 144. §-ban meghatározott szakszervezetekkel együttműködik, és tiszteletben tartja a szakszervezeteknek e törvény által biztosított jogait.
+#### 35. §
 
-#### 31. § [A Kar tagsága]
-
-(1) A Karban betöltött tagság nem zár ki más kamarai jogviszonyt.
-
-(2) A Kar tagjának joga, hogy
-
-- a) közvetlenül, vagy az Alapszabály rendelkezései szerint küldöttek útján részt vegyen a Kar tisztségviselőinek, testületeinek megválasztásában,
-- b) jelölhető és választható legyen a Kar tisztségviselőjének vagy a Kar küldöttjének,
-- c) részt vegyen a Kar rendezvényein, valamint a tagozatok munkájában,
-- d) igénybe vegye a Kar e törvényben, illetve az Alapszabályban rögzített térítésmentes, illetve egyéb szolgáltatásait,
-- e) etikai eljárás lefolytatását kezdeményezze.
-
-(3) A Kar tagjának kötelessége, hogy megtartsa a Kar működésére vonatkozó, e törvényben, az Alapszabályban és az Etikai Kódexben rögzített szabályokat.
-
-#### 32. § [A Kar szervei]
-
-(1) A Kar szervezete felügyelő, képviseleti és ügyintéző testületekből, valamint tisztségviselőkből és ügyintéző szervből áll. A Kar képviseleti és ügyintéző testületeinek tagjai, valamint tisztségviselői és ügyintézői kizárólag a Kar tagjai lehetnek. A Kar tagjának az ügyintéző vagy képviseleti szervben való tevékenysége a tag számára nem eredményezhet a köznevelési foglalkoztatotti jogviszony tekintetében hátrányt.
-
-(2) A Kar legfőbb képviseleti szerve az Országos Küldöttgyűlés, amelyet a területi szervek küldöttei alkotnak. A területi szervek ezer pedagógusonként egy fő, de legfeljebb tizenöt fő küldöttet delegálhatnak.
-
-(3) Az Országos Küldöttgyűlést szükség szerint, de évente legalább egy alkalommal össze kell hívni. Az Országos Küldöttgyűlés kötelező összehívásának más eseteit, továbbá a működés rendjét az Alapszabály állapítja meg.
-
-(4) Az Országos Küldöttgyűlés kizárólagos hatásköre:
-
-- a) a tisztségviselők, az elnök, az alelnök, az Elnökség tagjainak, az Országos Etikai Bizottság, a Kistelepülések Bizottsága, valamint a Felügyelő Bizottság tagjainak és elnökének megválasztása és visszahívása,
-- b) az Alapszabály és az Etikai Kódex elfogadása és módosítása,
-- c) a Kar éves költségvetésének elfogadása és beszámolójának jóváhagyása,
-- d) az Elnökség, valamint a Felügyelő Bizottság éves beszámolójának elfogadása,
-- e) a tisztségviselőkkel szembeni összeférhetetlenség kimondása,
-- f) a közösségi szolgálattal kapcsolatos tanácsadási és ellenőrzési tevékenység szabályozása,
-- g) az Alapszabályban meghatározott egyéb kizárólagos feladatok gyakorlása.
-
-(5) Az Országos Küldöttgyűlés feladat- és hatásköreinek gyakorlását – ha e törvény vagy az Alapszabály másként nem rendelkezik – átruházhatja a Kar országos és területi szerveire, tisztségviselőire.
-
-(6) A Kar legfőbb ügyintéző testülete az Elnökség.
-
-(7) Az Elnökség tagjai:
-
-- a) az elnök,
-- b) az alelnök,
-- c) az Alapszabályban meghatározottak szerint további legalább hét, legfeljebb kilenc elnökségi tag.
-
-(8) A Kar működésének országos szintű megszervezése céljából területi szinten a Területi Küldöttgyűlés által megválasztott Területi Elnökséget és Területi Etikai Bizottságot kell alakítani. A Területi Elnökség elnökből, alelnökből és az Alapszabályban meghatározottak szerinti további elnökségi tagokból áll.
-
-(9) A Kar szervezetének összetételére, működésére vonatkozóan az e törvény felhatalmazása alapján kiadott kormányrendelet rendelkezik.
-
-(10) Az Országos és Területi Küldöttgyűlés ülésén tanácskozási joggal részt vesz az egyházi jogi személy és a vallási egyesület fenntartó által delegált foglalkoztatott.
-
-(11) A Kistelepülések Bizottsága a Karnak a háromezer fő alatti településén működő köznevelési intézmények foglalkoztatottjai érdekeit képviselő szerve. A Kistelepülések Bizottsága létszámát, tagjainak megválasztását a Kar az Alapszabályában határozza meg azzal, hogy a Kistelepülések Bizottságában csak a háromezer fő alatti településén működő köznevelési intézmények foglalkoztatottja választhat és választható, valamint annak működésében csak a háromezer fő alatti településén működő köznevelési intézmények foglalkoztatottjai vehetnek részt.
-
-(12) A Kistelepülések Bizottsága e törvényben nem szabályozott további feladatait a Kistelepülések Bizottságának javaslatára a Kar az Alapszabályában határozza meg, azzal, hogy az Alapszabály e rendelkezésének elfogadásához a Kistelepülések Bizottsága elnökének egyetértése szükséges.
-
-#### 33. § [A Kar működése]
-
-(1) A Kar a céljai megvalósulásának előmozdítása érdekében, kizárólag a tevékenységéhez, továbbá a tagjai által végzett szakmai tevékenységhez kapcsolódó, kiegészítő jellegű gazdasági tevékenységet végezhet. A Kar gazdasági társaságnak, egyesületnek nem lehet tagja, és ilyen társaságban nem szerezhet részesedést.
-
-(2) A Kar működését különösen az alábbi bevételek biztosítják:
-
-- a) a köznevelésért felelős miniszter által vezetett minisztérium költségvetési fejezetéből származó támogatás,
-- b) az alapítványi és egyéb támogatások,
-- c) a szolgáltatási, valamint a Kar célkitűzéseivel összhangban álló gazdasági-vállalkozási tevékenységből származó bevételek,
-- d) a pályázat útján elnyert bevételek,
-- e) a nemzetközi vagy hazai együttműködésből származó bevételek.
-
-#### 34. § [A Kar működésének felügyelete és ellenőrzése]
-
-(1) A Kar felett a köznevelésért felelős miniszter törvényességi ellenőrzést gyakorol. A törvényességi ellenőrzés nem terjed ki az olyan ügyekre, amelyekben munkaügyi vitának vagy egyébként bírósági vagy közigazgatási hatósági eljárásnak van helye.
-
-(2) A köznevelésért felelős miniszter ellenőrzi, hogy a Kar
-
-- a) Alapszabálya és más szabályzatai vagy azok módosításai megfelelnek-e e a jogszabályok előírásainak;
-- b) működése, határozatai nem sértik-e a jogszabályokat, az Alapszabályt vagy az egyéb szabályzatokat.
-
-(3) A köznevelésért felelős miniszter a Kar működésének törvényessége és az Alapszabálynak megfelelő működés biztosítása érdekében felhívja a Kart a törvényes működés helyreállítására vagy egyéb intézkedés megtételére. Ha a Kar a törvényességi felügyeleti jogkörben hozott miniszteri döntést sérelmesnek tartja, a közléstől számított harminc napos jogvesztő határidőn belül bírósághoz fordulhat, kérve annak megállapítását, hogy a döntés sérti a Kar e törvényben biztosított önállóságát. A bíróság egyszerűsített peres eljárásban, soron kívül határoz. A bíróság a köznevelésért felelős miniszter döntését megváltoztathatja. Az eljárásra a Fővárosi Törvényszék az illetékes.
-
-#### 35. § [Etikai Kódex]
-
-(1) A Kar Etikai Kódexe általános etikai alapelvekből, részletes etikai és eljárási szabályokból áll.
-
-(2) Aki az Etikai Kódex vagy az Alapszabály rendelkezéseit megszegi, etikai vétséget követ el. Etikai vétség gyanúja esetén a Kar tagja ellen a Kar eljárást folytat le az e törvény felhatalmazása alapján kiadott kormányrendeletben foglaltak szerint.
-
-(3) Az etikai vétséget elkövető taggal szemben a következő intézkedések hozhatók:
-
-- a) figyelmeztetés,
-- b) a Kar által biztosított kedvezmény, juttatás, jogosultság korlátozása, megvonása,
-- c) a Karban betöltött tisztségtől való megfosztás.
-
-(4) Ha az etikai vétség kapcsán munkajogi kötelezettségszegés gyanúja merül fel, akkor a Kar a munkáltatónak a fegyelmi eljárás lefolytatására tesz javaslatot, és ha a munkáltató a fegyelmi eljárást megindítja, a Kar fegyelmi eljárás idejére az etikai eljárást felfüggeszti.
-
-(5) Ha a fegyelmi eljárásban
-
-- a) fegyelmi vétség megállapítására került sor, a Kar az etikai eljárást megszünteti,
-- b) fegyelmi vétség megállapítására nem kerül sor, a Kar az etikai eljárást folytatja.
-
-#### 36. § [Adatvédelem a Kar működése során]
-
-(1) A Kar nyilvántartja a tagjai:
-
-- a) családi és utónevét (születési családi és utónevét), nemét,
-- b) születési helyét, idejét,
-- c) anyja születési családi és utónevét,
-- d) lakcímét, tartózkodási helyét,
-- e) munkahely megnevezését, OM-azonosítóját, a munkahely címét, telefonszámát, a jogviszony kezdetének és megszűnésének időpontját,
-- f) munkakörének megnevezését,
-- g) szakértői, szaktanácsadói vagy érettségi vizsgaelnöki jegyzéken való szereplés tényét,
-- h) pedagógus előmeneteli rendszerben elfoglalt „Gyakornok”, „Pedagógus I.”, „Pedagógus II”, „Mesterpedagógus” vagy „Kutatótanár” státuszát,
-- i) idegennyelv-ismeretét,
-- j) oktatási azonosító számát,
-- k) legmagasabb iskolai végzettségét (több végzettség esetén valamennyit), szakképzettségét, iskolarendszeren kívüli oktatás keretében szerzett szakképesítését,
-- l) határozott idejű jogviszony esetén a határozott idő lejártát,
-- m) a taggal szemben lefolytatott etikai eljárás eredményét.
-
-(2) A Kar a tagnyilvántartási adatok körében az e törvényben meghatározott feladatainak ellátása céljából kezeli a (1) bekezdésben foglalt, valamint a tagsági viszonyból eredő jogokkal és kötelezettségekkel összefüggésben keletkezett adatokat. A kezelt adatokat a tagsági viszony megszűnését követő öt év elteltével törölni kell.
-
-(3) Az állami és önkormányzati fenntartású köznevelési intézmény fenntartója a köznevelési foglalkoztatotti jogviszony keletkezésétől számított harminc napon belül köteles a kinevezés tényéről, a Kar adat-nyilvántartási körébe tartozó adatokról és azok változásáról értesítést küldeni a Karnak az intézmény székhelye szerint illetékes területi szervéhez.
-
-(4) Az Országos szakértői és vizsgaelnöki névjegyzék, valamint a köznevelési szaktanácsadói névjegyzék vezetéséért felelős szerv köteles a névjegyzékről és annak módosulásáról értesítést küldeni a Karnak.
-
-(5) A Kar tagja olyan tényt, információt, megoldást vagy adatot, amelyet a Kar érdekei, működése, valamint a közszolgálat érdekei, működése védelmében kifejezetten bizalmasan vagy minősített adatként való kezelésre történő utalással hozott a tudomására, semmilyen módon nem hozhatja nyilvánosságra, és azt az e törvényben meghatározott célok elérésén kívüli tevékenységében semmilyen módon nem használhatja fel.
-
-(6) A Kar tagja a tevékenysége során tudomására jutott információkat csak a Kar jogos érdekeinek, működésének, a közszolgálat érdekeinek, működésének veszélyeztetése, valamint a személyhez fűződő jogok megsértése nélkül hozhatja nyilvánosságra.
+#### 36. §
 
 #### 9. A köznevelési foglalkoztatotti jogviszony létesítése és módosítása
 
@@ -1185,7 +1056,7 @@ kell tekinteni.
 - 14. pontosan és aktívan részt vegyen a nevelőtestület értekezletein, a fogadóórákon, az intézményi ünnepségeken és az éves munkaterv szerinti rendezvényeken,
 - 15. határidőre megszerezze a kötelező minősítést,
 - 16. megőrizze a köznevelési foglalkoztatotti jogviszonya során tudomására jutó titkot,
-- 17. hivatásához méltó, az Etikai Kódex szerinti magatartást tanúsítson,
+- 17. hivatásához méltó magatartást tanúsítson,
 - 18. a gyermek, tanuló érdekében működjön együtt munkatársaival és más intézményekkel.
 - 19. a nevelő-oktató munka során az ismeretek átadását a tankönyvjegyzéken szereplő tankönyvek, továbbá az Alaptörvényben, valamint a Nemzeti Alaptantervben szereplő érvényes értékeknek megfelelő tansegédletek használatával közvetítse.
 
@@ -1195,7 +1066,7 @@ kell tekinteni.
 
 - a) a munkáltató által előírt helyen és időben munkára képes állapotban megjelenni,
 - b) munkaideje alatt – munkavégzés céljából, munkára képes állapotban – a munkáltató rendelkezésére állni,
-- c) munkáját személyesen, az általában elvárható szakértelemmel és gondossággal, a munkájára vonatkozó szabályok, előírások, utasítások és az Etikai Kódex szerint végezni,
+- c) munkáját személyesen, az általában elvárható szakértelemmel és gondossággal, a munkájára vonatkozó szabályok, előírások, utasítások szerint végezni,
 - d) a munkakörének ellátásához szükséges bizalomnak megfelelő magatartást tanúsítani,
 - e) munkatársaival együttműködni,
 - f) a gyermek, tanuló szüleivel, törvényes képviselőivel együttműködésre törekedni.
@@ -2863,7 +2734,7 @@ köznevelési foglalkoztatotti jogviszonyban álló vagy óraadó biztosíthatja
 - 16. a pedagógusigazolvány igénylésének, elkészítésének és nyilvántartásának szabályait, az illetményen kívüli juttatásokat,
 - 17. a leltárfelelősség mértékét és érvényesítésének rendjét,
 - 18. a munkakör-felajánlással kapcsolatos eljárást, a köznevelési foglalkoztatotti jogviszonynak a munkaidőkeret lejárta előtt történő megszűnése esetén a munkaidő és a havi illetmény elszámolásának rendjét, a csoportos létszámcsökkentéssel kapcsolatosan a köznevelésben foglalkoztatottak képviselőire vonatkozó szabályokat,
-- 19. a Kar közösségi szolgálattal, valamint etikai eljárás lefolytatásával kapcsolatos hatáskörét, a Kar szervezetére, összetételére vonatkozó rendelkezéseket, valamint az etikai eljárás részletes szabályaira vonatkozó rendelkezéseket,
+- 19.
 - 20. a kedvezményezett és felzárkózó települések körét,
 - 21. vendégtanár óraadókénti megbízási díjának legkisebb összegét,
 - 22. a fegyelmi eljárásra vonatkozó részletes eljárási szabályokat,
@@ -2887,70 +2758,7 @@ köznevelési foglalkoztatotti jogviszonyban álló vagy óraadó biztosíthatja
 
 #### 25. Átmeneti rendelkezések
 
-#### 157. § [Átmeneti rendelkezések a jogviszonyok átalakulásához kapcsolódó eljáráshoz]
-
-(1) Annak az állami vagy önkormányzati fenntartású köznevelési intézményben foglalkoztatott közalkalmazottnak vagy munkavállalónak, aki 2023. július 15. és augusztus 1. napja között a foglalkoztatásra irányuló jogviszonyát egyoldalú nyilatkozatával megszünteti, a lemondási (felmondási) ideje egy hónap azzal, hogy a munkavégzési kötelezettsége alól a lemondási (felmondási) idejére mentesül.
-
-(2) Az (1) bekezdésben meghatározott esetben a Kjt. lemondásra, Mt. felmondásra vonatkozó szabályai az (1) bekezdés szerinti eltérésekkel alkalmazhatóak.
-
-(3) Az Nkt.-ban meghatározott köznevelési intézmény, továbbá a tankerületi központ (a továbbiakban együtt: munkáltató) 2023. szeptember 15. napjáig tájékoztatja a közalkalmazottat és a munkavállalót (a továbbiakban együtt: érintett)
-
-- a) e törvény egyes rendelkezései hatálybalépésének időpontjáról és a rendelkezések lényeges tartalmáról,
-- b) a 2024. január 1. napján bekövetkező jogviszony átalakulásáról, és ennek keretében
-  - ba) kormányrendeletben meghatározottak szerinti várható munkaköréről,
-  - bb) várható munkaidejéről,
-  - bc) várható besorolásáról,
-  - bd) várható havi illetményéről, beleértve az esélyteremtési illetményrészt és rendszeres illetménypótlékairól, egyes feladatokért járó megbízási díjáról,
-  - be) munkavégzésének várható helyéről,
-  - bf) köznevelési foglalkoztatotti jogviszonya kezdetének várható napjáról,
-  - bg) arról, hogy a köznevelési foglalkoztatotti jogviszony határozatlan vagy határozott időre szól, utóbbi esetben a jogviszony megszűnésének időpontjáról, vagy más megszüntető feltételről,
-  - bh) a (6) bekezdés szerinti határidőről és annak jogkövetkezményeiről, valamint
-  - bi) más, a köznevelési jogviszonyt érintő, a felek által meghatározott körülményről,
-- c) – ha az érintett jogviszonya munkaviszonnyá alakul – a 2024. január 1. napján bekövetkező jogviszony átalakulásáról, és ennek keretében
-  - ca) a b) pont ba), bb), be) és bh) alpontjában foglaltakról,
-  - cb) várható munkabéréről és rendszeres juttatásairól,
-  - cc) munkaviszonya kezdetének várható napjáról,
-  - cd) arról, hogy munkaviszonya határozatlan vagy határozott időre szól, határozott időre szóló munkaviszony esetén a jogviszony megszűnésének időpontjáról, vagy más megszüntető feltételről,
-  - ce) más, a munkaviszonyát érintő, a felek által meghatározott körülményről.
-
-(4) Az (1) bekezdés szerinti tájékoztatásra az Mt. 15. § (1) bekezdését kell megfelelően alkalmazni azzal, hogy a tájékoztatás az érintettel való közléssel válik hatályossá.
-
-(5) A tájékoztatás közlésére az Mt. 24. §-ában, a határidőszámításra az Mt. 25. § és 26. §-ában meghatározott szabályokat kell alkalmazni.
-
-(6) Az érintett a munkáltató által közölt tájékoztatás alapján a jogviszonyváltás el nem fogadásáról 2023. szeptember 15. és 2023. szeptember 29. napja között nyilatkozhat. A nyilatkozatot írásba kell foglalni, a határidő elmulasztása jogvesztéssel jár.
-
-(7) Az érintett a jogviszonyváltás el nem fogadásáról szóló nyilatkozatát nem vonhatja vissza.
-
-(8) A tájékoztatásban a munkáltató rögzíti, hogy az érintett a jogviszonyváltás előtt elért fokozatnál nem kerülhet alacsonyabb besorolásba és a munkáltató nem állapíthat meg számára a (10) vagy a (13) bekezdés szerinti illetménynél alacsonyabb összegű illetményt.
-
-(9) Ha a munkáltató 2023. szeptember 16. és 2023. december 31. közötti időszakban létesít köznevelési intézményben foglalkoztatásra irányuló jogviszonyt, akkor a Kjt. szerinti kinevezéssel vagy az Mt. szerinti munkaszerződés megkötésével az érintett a 2024. január 1. napján bekövetkező jogviszonyváltást elfogadja. Az így létrejött jogviszony alapján a munkáltató a garantált illetmény (alapbér) megállapításakor a (10)–(15) bekezdéseket alkalmazza azzal, hogy az a jogviszony kezdetének időpontjától jár.
-
-(10) Az Nkt. 65. § (1) bekezdésében meghatározott garantált illetmény (pótlékok nélküli illetmény, munkavállalók esetén alapbér) és az ágazati szakmai pótlék együttes összege nem lehet kevesebb
-
-- a) Gyakornok esetén 400.000 forintnál,
-- b) Pedagógus I. esetén 410.000 forintnál,
-- c) Pedagógus II. esetén 430.000 forintnál,
-- d) Mesterpedagógus esetén 520.000 forintnál,
-- e) Kutatótanár esetén 640.000 forintnál.
-
-Az így megállapított illetmény összege meghaladhatja az Nkt. 65. §-a szerinti garantált illetmény összegét.
-
-(11) A (10) bekezdést 2023. november 1-jétől kell alkalmazni azzal, hogy a (10) bekezdés szerinti érintettel a kinevezési okmány módosítását vagy a munkaszerződés módosítását 2023. szeptember 15-ig közölni kell azzal, hogy a (10) bekezdésben meghatározott illetmény 2023. július 1-jéig visszamenőleg jár az érintettnek.
-
-(12) A (10) bekezdés szerint megállapított illetmény alapján a 2023. július 1. és 2023. november 1. napja közötti illetménykülönbözetet a munkáltató 2023. december 10-éig fizeti ki.
-
-(13) Ha a pedagógus, dajka, könyvtáros, pedagógiai asszisztens, gyógypedagógiai asszisztens, gyermek- és ifjúságvédelmi támogató, gyógytornász, intézményi titkár óvodában, iskolában, kollégiumban vagy pedagógiai szakszolgálati intézményben, ápoló, rendszergazda, laboráns munkakörben foglalkoztatott
-
-- a) a Kormány rendeletében meghatározott kedvezményezett településen vagy felzárkózó településen lévő köznevelési feladatellátási helyen dolgozik, vagy
-- b) az a) pont hatálya alá nem tartozó településen dolgozik, és a feladatellátási helyen a hátrányos helyzetű gyermekek, vagy a halmozottan hátrányos helyzetű gyermekek, tanulók külön vagy együttesen számított aránya eléri a tíz százalékot, és a pedagógus a nevelési-oktatási intézmények működéséről és a köznevelési intézmények névhasználatáról szóló miniszteri rendeletben meghatározott képességkibontakoztató, integrációs felkészítés vagy óvodai fejlesztő program keretébe tartozó feladatokat lát el,
-
-a Kjt., vagy az Mt. szerint járó – és a (10) bekezdés szerinti esetben az ott meghatározott összegig felemelt – illetményének (alapbérének) pótlék nélküli összege húsz százalékával (esélyteremtési illetményrésszel) emelt összegű illetmény illeti meg. Az így megállapított illetmény összege meghaladhatja az Nkt. 65. §-a szerinti garantált illetmény összegét. Ha a 158. § (1) bekezdés a) pontja szerinti érintett nehéz körülmények között végzett munkáért járó pótlékra is jogosult, akkor az esélyteremtési illetményrészt az illetményének (alapbérének) pótlék nélküli összege húsz százaléka és a nehéz körülmények között végzett munkáért járó pótlék különbözeteként kell megállapítani.
-
-(14) A (13) bekezdést 2023. november 1-jétől kell alkalmazni azzal, hogy a (13) bekezdés szerinti illetmény összegét, valamint a kinevezési okmány módosítását vagy a munkaszerződés módosítást 2023. szeptember 15-éig közölni kell az érintettel, azzal, hogy a (13) bekezdésben meghatározott illetmény 2023. július 1-jéig visszamenőleg jár az érintettnek.
-
-(15) A (13) bekezdés szerint megállapított illetmény alapján a 2023. július 1. és 2023. november 1. napja közötti illetménykülönbözetet a munkáltató 2023. december 10-éig fizeti ki.
-
-(16) A (10)–(12) bekezdést a Gyvt. hatálya alá tartozó intézményben pedagógus-munkakörben foglalkoztatottra is alkalmazni kell.
+#### 157. §
 
 #### 158. § [Átmeneti rendelkezés a jogviszonyok átalakulásához]
 
@@ -3073,6 +2881,24 @@ A 2025/2026. tanév, óvoda esetében az ugyanezen időszakra eső nevelési év
 #### 163/B. § [Átmeneti rendelkezés a határozott időre szóló köznevelési foglalkoztatotti jogviszonyhoz]
 
 E törvénynek a közneveléssel kapcsolatos egyes törvények módosításáról szóló 2026. évi XLVII. törvénnyel (a továbbiakban: Módtv.) módosított 40. § (3) és (4) bekezdését a Módtv. hatálybalépésekor fennálló határozott idejű köznevelési foglalkoztatotti jogviszonyokra is alkalmazni kell, továbbá a határozott időre szóló kinevezés öt éves időtartamába a Módtv. hatálybalépését megelőzően fennállt köznevelési foglalkoztatotti jogviszony idejét is be kell számítani.
+
+#### 163/C. § [A Kar megszűnéséhez kapcsolódó átmeneti rendelkezések]
+
+(1) A Kar 2026. december 31-én jogutód nélkül megszűnik. A Kar által ellátott közfeladatok 2026. december 31-én megszűnnek.
+
+(2) A Karnál 2026. december 31-én folyamatban lévő, közösségi szolgálattal kapcsolatos ügyeket 2027. január 1-jén az Oktatási Hivatal veszi át.
+
+(3) A Karral fennálló munkavégzésre irányuló jogviszony 2026. december 31-én megszűnik.
+
+(4) A Kar előtt folyamatban lévő etikai eljárások 2026. december 31-én megszűnnek.
+
+(5) A Kar a működésének támogatására 2026-ban kibocsátott támogatói okirat alapján fel nem használt támogatás visszafizetését 2026. december 31. értéknappal a támogató által megjelölt, fejezeti kezelésű pénzforgalmi-felhasználási keretszámla javára teljesíti, amellyel a támogatási jogviszonyból fakadó kötelezettségek teljesítettnek minősülnek. Az államháztartásról szóló 2011. évi CXCV. törvény az 53. §-a szerinti beszámolási kötelezettségével kapcsolatban az államháztartásról szóló törvény végrehajtásáról szóló 368/2011. (XII. 31.) Korm. rendelet 94. §-a szerinti írásbeli értesítés kiadására, illetve a támogatások teljesítésigazolására nem kerül sor. A támogató nem köteles helytállni a támogatási jogviszonyok megszűnése következtében a kedvezményezett által vállalt kötelezettségekért.
+
+(6) A Kar ingó vagyona, az (5) bekezdésben foglaltakon túl meglévő pénzeszközei, követelései, fennmaradó kötelezettségei 2027. január 1-jén az államra szállnak át. Az állami tulajdonba kerülő ingó vagyonelemek használati joga e törvény erejénél fogva ingyenesen az Oktatási Hivatalt illeti meg. A jogok és kötelezettségek tekintetében az állam képviseletében az Oktatási Hivatal jár el.
+
+(7) A Kar megszűnésének napján köteles a (6) bekezdés szerinti ingóságokat, pénzeszközöket, követeléseket és kötelezettségeket az általa felvett – a vagyonelemek mennyiségét, tényleges előfordulásának helyét és a 2026. december 31-ei fordulónap szerinti nyilvántartási értékét tartalmazó – tételes leltár alapján az Oktatási Hivatal részére átadni.
+
+(8) A Kar iratanyagával kapcsolatosan a köziratokról, a közlevéltárakról és a magánlevéltári anyag védelméről szóló törvényben előírt feladatok ellátásáról a köznevelésért felelős miniszter gondoskodik.
 
 #### 26. Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
 
