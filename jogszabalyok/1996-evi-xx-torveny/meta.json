@@ -314,6 +314,14 @@
     {
       "datum": "2026-10-01",
       "verzio": 106
+    },
+    {
+      "datum": "2026-12-30",
+      "verzio": 107,
+      "modositok": [
+        "2015. évi XII. törvény",
+        "2026. évi CIII. törvény"
+      ]
     }
   ]
 }

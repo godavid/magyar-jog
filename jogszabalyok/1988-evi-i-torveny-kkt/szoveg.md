@@ -877,15 +877,16 @@ vonatkozó rendelkezések megsértői bírság fizetésére kötelezhetők.
 - a) belföldi forgalomban közlekedő jármű esetén
   - aa) a közlekedési hatóság, a rendőrség, és a vámhatóság,
   - ab) az (1) bekezdés h) pontjában a megengedett legnagyobb össztömeget, tengelyterhelést és méretet meghaladó járművek közúti közlekedésének tekintetében a közlekedési hatósági jogkörben a Kormány rendeletében meghatározott közút kezelője is,
-  - ac)
+  - ac) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,
 - b) nemzetközi forgalomban közlekedő jármű esetén
   - ba) a közlekedési hatóság, a rendőrség és a vámhatóság,
-  - bb)
+  - bb) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,
   - bc) az (1) bekezdés a) pontja szerinti, a meghatározott engedélyhez és meghatározott okmány meglétéhez kötött nemzetközi közúti közlekedési szolgáltatás tekintetében és az (1) bekezdés h) pontja szerinti, a meghatározott össztömeget, tengelyterhelést és méretet meghaladó járművek közlekedésének tekintetében közlekedési hatósági jogkörben a Kormány rendeletében meghatározott közút kezelője is,
   - bd) az (1) bekezdés q) pontja tekintetében a közlekedési hatóság, a rendőrség, a vámhatóság,
 - c) az üzemben tartó telephelyén, a fel-, át- és lerakóhelyeken, illetve más, az árukezelés céljából üzemeltetett területen
   - ca) a közlekedési hatóság, a rendőrség, és a vámhatóság,
   - cb) az (1) bekezdés c) és d) pontja tekintetében külön jogszabály alapján a foglalkoztatás-felügyeleti hatóság is,
+  - cc) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,
 - d) az (1) bekezdés e) pontja tekintetében – a veszélyes áru szállítójának (fuvarozójának), feladójának, csomagolójának, be- és kirakójának, töltő- és ürítőjének, címzettjének telephelyén is – külön jogszabály alapján a vámhatóság is,
 - e) az (1) bekezdés k) pontja tekintetében a rendőrség
 - f) az (1) bekezdés kg) pontja tekintetében a közlekedési hatóság, valamint a közterület-felügyelet is,

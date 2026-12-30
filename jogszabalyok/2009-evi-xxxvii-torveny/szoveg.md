@@ -101,14 +101,14 @@ azaz az emberi élet fenntartásához és minőségének, biztonságának javít
   - a) hengeres vagy hasított faanyag,
   - b) tűzifa minden felkészítési formában, illetve
   - c) faapríték;
-- 32. faanyag kereskedelmi lánc: azon folyamatok és az abban szereplők összessége, amelyek közvetlen vagy közvetett hatással vannak az e törvény hatálya alá tartozó faanyagok, termékek előállítására, felhasználására, feldolgozására, tárolásárára, szállítására, kereskedelmére, vagy forgalomba hozatalára;
+- 32. faanyag kereskedelmi lánc: azon folyamatok és az abban szereplők összessége, amelyek közvetlen vagy közvetett hatással vannak az e törvény hatálya alá tartozó fatermékek előállítására, felhasználására, feldolgozására, tárolására, szállítására, kereskedelmére, vagy forgalomba hozatalára;
 - 33. faanyag kereskedelmi lánc szereplője: azon személy vagy szervezet, aki a faanyag kereskedelmi lánchoz tartozó tevékenységet végez;
 - 34. forgalomba hozatal: a 995/2010/EU európai parlamenti és tanácsi rendelet 2. cikk b) pontjában foglalt tevékenység;
 - 35. kellő gondosság elve: a 995/2010/EU európai parlamenti és tanácsi rendelet 6. cikkében meghatározott rendszer, valamint a fát és fatermékeket piaci forgalomba bocsátó piaci szereplők kötelezettségeinek meghatározásáról szóló 995/2010 európai parlamenti és tanácsi rendelet által előírt, a kellő gondosság elvén alapuló rendszerre, valamint az ellenőrző szervezetek felett végzendő ellenőrzések gyakoriságára és jellegére vonatkozó részletes szabályokról szóló, 2012. július 6-i 607/2012/EU bizottsági végrehajtási rendeletben meghatározott eljárási kötelezettségek összessége;
 - 36. származást igazoló dokumentum: a fa és a fatermék 995/2010/EU európai parlamenti és tanácsi rendelet melléklete szerinti beazonosítását biztosító megnevezését, mennyiségét, fafaját, eladójának és vásárlójának nevét és címét tartalmazó, továbbá a kitermelés helyét, valamint a jogszabályoknak való megfelelést igazoló dokumentumok;
 - 37. fatermék: a 995/2010/EU európai parlamenti és tanácsi rendelet 2. cikk a) pontjában meghatározott fa és fatermék;
 - 38. nyomon követhetőség: annak biztosítása, hogy az Európai Unió belső piacán forgalomba hozott fa vagy fatermék és annak származása beazonosítható, végigkísérhető legyen a faanyag kereskedelmi lánchoz tartozó tevékenység minden szakaszában;
-- 39. szállítmány: az egy szállítóeszközbe, egy felrakodási helyen felrakott és egy címzettnek azonos lerakodási hellyel feladott, azonos fuvarokmánnyal szállított áru;
+- 39. szállítmány: az egy szállítóeszközbe, egy felrakodási helyen felrakott és egy címzettnek azonos lerakodási hellyel feladott, azonos fuvarokmánnyal szállított fatermék;
 - 40. szállítmányt kísérő dokumentáció: számla vagy szállítólevél, amely tartalmazza az adott fatermék csomagolási egységein feltüntetett, az adott árutétel vagy a szállítmány nyomon követését szolgáló jelzést is;
 - 41. zárlat: az e törvény hatálya alá tartozó fatermék mozgatásának, szállításának, forgalomba helyezésének, további feldolgozásának, kereskedelmének korlátozása hatósági ellenőrzés, eljárás, vizsgálat lefolytatása vagy a faanyag-kereskedelmi láncra vonatkozó előírások teljesítése érdekében;
 - 42. erdészeti feltáróhálózat: az erdőgazdálkodási tevékenység folytatása érdekében az erdőgazdálkodó által kialakított és fenntartott, erdészeti magánutakból, épített közelítő nyomokból és közelítő nyomokból álló erdei úthálózat;
@@ -2228,7 +2228,7 @@ foglalt bejelentések esetében a bejelentett tevékenységet ellenőrzi, és ha
 - a) erdőterv-módosítási eljárás, az erdő igénybevételének elvi engedélyezésére vagy engedélyezésére irányuló eljárás, jogosulatlan igénybevétel fennmaradásának engedélyezésére irányuló, valamint az erdőgazdálkodói nyilvántartásba-vételi eljárás esetén – az egyszerűsített erdőgazdálkodói nyilvántartásba vétel kivételével – hatvan nap,
 - b) a körzeti erdőtervezési eljárás és a faanyag kereskedelmi lánc hatósági felügyelettel kapcsolatos eljárás esetén százhúsz nap.
 
-(5)
+(5) Amennyiben az erdészeti hatóság faanyag kereskedelmi lánc felügyeletére irányuló eljárásában elkobzott dolog a végrehajtási eljárás során bármely okból nem lelhető fel, a végrehajtást az elkobzott dolog elkobzáskori értékének megfelelő összeg behajtására kell folytatni.
 
 (6) Sommás eljárás nem alkalmazható
 
@@ -2566,7 +2566,7 @@ esetén.
 - i) határozza meg az erdészeti szakszemélyzet egyenruhájára, szolgálati igazolványára és szolgálati jelvényére vonatkozó szabályokat;
 - j) határozza meg az elektronikus úton az erdészeti hatóság felé teljesítendő kérelem, bejelentés, valamint adatszolgáltatási kötelezettség eseteit, az elektronikus ügyintézés, nyilvántartás és adatszolgáltatás részletes szabályait, az erdészeti hatósággal való elektronikus kapcsolattartás feltételeit, valamint az elektronikus kapcsolattartással kapcsolatos részletes szabályokat;
 - k) határozza meg az erdőgazdálkodás korlátozása esetén fizetendő kártalanítás megállapításának részletes szabályait.
-- l) határozza meg az erdészeti hatóság által alkalmazható közigazgatási szankciók alkalmazásának részletes szabályait.
+- l) határozza meg az erdészeti hatóság által alkalmazható jogkövetkezmények megállapításának, illetve közigazgatási szankciók alkalmazásának részletes szabályait.
 
 (2) Felhatalmazást kap a miniszter, hogy rendeletben határozza meg
 
@@ -2637,7 +2637,12 @@ esetén.
 
 (4) Az e törvény hatálybalépése előtt kiadott üzemtervek e törvény szerinti erdőtervnek minősülnek.
 
-(5)
+(5) A 90/A–90/N. §-t
+
+- a) a 2023. június 29. előtt előállított és 2029. december 30-ig forgalomba hozott vagy
+- b) a 2023. június 29-én vagy azt követően előállított és 2026. december 30-át megelőzően forgalomba hozott
+
+fatermékre kell alkalmazni.
 
 (6)
 

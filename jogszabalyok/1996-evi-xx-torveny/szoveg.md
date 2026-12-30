@@ -280,6 +280,7 @@ ha az adatszolgáltatás igénylésére az adatkezelő törvény felhatalmazása
 - q) a köznevelésért felelős miniszter köznevelési feladatkörébe tartozó egyes feladatainak ellátására a Kormány rendeletében kijelölt szerv, a szakképzési államigazgatási szerv és a felsőoktatási intézmények nyilvántartását vezető szerv (a továbbiakban együtt: oktatási hivatal) az oktatással kapcsolatos hatáskörei gyakorlásához, a nemzetgazdasági szintű tervezéshez, továbbá az oktatásban résztvevők jogainak gyakorlásához és kötelezettségeinek teljesítéséhez szükséges feladatainak ellátásával összefüggésben;
 - r) a Nemzeti Kutatási, Fejlesztési és Innovációs Hivatal az általa finanszírozott hazai közfinanszírozású támogatásban részesített projekttel összefüggésben.
 - s) a munkáshitel nyújtása során a hitelintézet a munkáshitelre való jogosultság megállapításával, illetve az ezen adatnak a kincstárnak való továbbításával kapcsolatos kötelezettségeivel összefüggésben.
+- t) az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság az erdőirtásmentes terméklánc szereplőinek nyilvántartásával, valamint az erdőirtásmentes terméklánc szereplőinek és az erdőirtásmentes terméklánchoz kapcsolódó egyéb szereplőknek ellenőrzésével összefüggésben.
 
 ### IV. Fejezet — A TAJ szám és annak használata
 
@@ -523,7 +524,12 @@ változásáról, valamint az érintett elhalálozása tényéről, idejéről.
 
 (1c) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – a támogató erre irányuló igénye esetén rendszeres adatátadást teljesít a Kedvezményezetti Nyilvántartási Rendszerben nyilvántartott polgár családi és utónevéről, névváltozásáról, születési nevéről, anyja nevéről, születési helyéről és idejéről, a lakóhelyének változásáról, valamint az érintett elhalálozásáról.
 
-(1d) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – rendszeres adatátadást teljesít az erdészeti hatóság részére az erdőgazdálkodói nyilvántartásban nyilvántartott polgár családi és utónevéről, névváltozásáról, születési nevéről, anyja nevéről, születési helyéről és idejéről, a lakóhelyének változásáról, külföldön történő letelepedéséről, valamint az érintett elhalálozásáról.
+(1d) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – rendszeres adatátadást teljesít
+
+- a) az erdészeti hatóság részére az erdőgazdálkodói nyilvántartásban nyilvántartott,
+- b) az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság részére az erdőirtásmentes terméklánc szereplő
+
+polgár családi és utónevéről, névváltozásáról, születési nevéről, anyja nevéről, születési helyéről és idejéről, a lakóhelyének és tartózkodási helyének változásáról, külföldön történő letelepedéséről, valamint az érintett elhalálozásáról.
 
 (1e) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – a kötvénynyilvántartó szerv részére rendszeres adatátadást teljesít a kötelező gépjármű-felelősségbiztosításról szóló 2009. évi LXII. törvény 50/C. § (1) bekezdése szerinti nyilvántartásban nyilvántartott polgár családi és utónevéről, születési nevéről, anyja nevéről, születési helyéről és idejéről, valamint az érintett elhalálozásáról.
 
