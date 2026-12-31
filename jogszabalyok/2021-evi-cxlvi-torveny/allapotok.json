@@ -73,5 +73,13 @@
     "datum": "2025-12-17",
     "verzio": 16,
     "sha": "b06dc9a42acc779be45640eba6fb7ba2da39ba48"
+  },
+  {
+    "datum": "2026-12-31",
+    "verzio": 17,
+    "sha": "e8ea494c93bdb1ec2dd6119ff57d6c2f5aada4c8",
+    "modositok": [
+      "2026. évi CVII. törvény"
+    ]
   }
 ]

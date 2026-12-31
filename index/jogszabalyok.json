@@ -30352,6 +30352,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-lxx-torveny",
+    "documentId": "2026-70-00-00",
+    "megjeloles": "2026. évi LXX. törvény",
+    "cim": "egyes magánjogi nyilvántartásokat érintő törvények módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-lxxi-torveny",
     "documentId": "2026-71-00-00",
     "megjeloles": "2026. évi LXXI. törvény",
@@ -30377,6 +30384,13 @@
     "documentId": "2026-74-00-00",
     "megjeloles": "2026. évi LXXIV. törvény",
     "cim": "a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lxxv-torveny",
+    "documentId": "2026-75-00-00",
+    "megjeloles": "2026. évi LXXV. törvény",
+    "cim": "a vagyonadóról",
     "rovidites": null
   },
   {

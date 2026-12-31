@@ -163,5 +163,20 @@
     "datum": "2025-12-17",
     "verzio": 34,
     "sha": "b06dc9a42acc779be45640eba6fb7ba2da39ba48"
+  },
+  {
+    "datum": "2026-12-31",
+    "verzio": 36,
+    "sha": "e8ea494c93bdb1ec2dd6119ff57d6c2f5aada4c8",
+    "modositok": [
+      "2019. évi LXVIII. törvény",
+      "2019. évi CXXIII. törvény",
+      "2021. évi LIII. törvény",
+      "2023. évi XLI. törvény",
+      "2023. évi LXXXV. törvény",
+      "2024. évi XIII. törvény",
+      "2024. évi XCI. törvény",
+      "2026. évi CVII. törvény"
+    ]
   }
 ]

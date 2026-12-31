@@ -8,5 +8,10 @@
     "datum": "2026-12-02",
     "verzio": 2,
     "sha": "187f5904449eb7ef31f7f45ca4781c3ddcc44e54"
+  },
+  {
+    "datum": "2026-12-31",
+    "verzio": 3,
+    "sha": "e8ea494c93bdb1ec2dd6119ff57d6c2f5aada4c8"
   }
 ]
