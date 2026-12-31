@@ -74,7 +74,9 @@ Magyarország 2027. évi központi költségvetésének megalapozásáról
 
 #### 8. A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény módosítása
 
-#### 22. §
+22. § A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény 79. § (9) bekezdése helyébe a következő rendelkezés lép:
+
+„(9) A nyugdíjfolyósító szerv a minimálbér nettó összegének változása miatt módosuló, a bírósági végrehajtásról szóló törvény szerinti levonási összeghatárt első alkalommal a minimálbér nettó összegének változását eredményező jogszabály hatálybalépését követő hónapban általa folyósított ellátásokból történő letiltás során alkalmazza azzal, hogy az ezt megelőző időszakra visszamenőlegesen elszámolt ellátásból levonható összeget a korábban hatályos minimálbér nettó összegének alapulvételével állapítja meg.”
 
 #### 23. §
 

@@ -210,7 +210,13 @@ lép.
 
 #### 67. §
 
-#### 68. §
+68. § Az Art. 6. § (1) bekezdése a következő g) ponttal egészül ki:
+
+(Magyarország területén)
+
+„g) adóköteles, az a)–f) pontok alá nem tartozó, a vagyonadóról szóló törvény szerinti vagyonkezelési adóalany”
+
+{[az a)–d) pont a továbbiakban együtt: személy] adózásának és költségvetési támogatásának rendjére e törvény rendelkezéseit kell alkalmazni.}
 
 #### 69. §
 
@@ -229,8 +235,8 @@ lép.
 - a)
 - b)
 - c)
-- d)
-- e)
+- d) 175. § (3a) bekezdés b) pont ba) alpontjában a „harmadik” szövegrész helyébe a „második” szöveg,
+- e) 175. § (3a) bekezdés c) pontjában a „harmadik” szövegrész helyébe a „második” szöveg,
 - f)
 - g)
 - h)
@@ -243,7 +249,7 @@ lép.
 - a)
 - b)
 - c)
-- d)
+- d) 175. § (3a) bekezdés b) pont bc) alpontjában a „második” szövegrész,
 - e)
 - f)
 - g)
@@ -267,9 +273,11 @@ lép.
 
 #### 14. Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi CLIII. törvény módosítása
 
-#### 83. §
+83. § Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi CLIII. törvény (a továbbiakban: Avt.) 19. § (5) bekezdésében a „c)” szövegrész helyébe a „b), c)” szöveg lép.
 
-#### 84. §
+84. § Az Avt. 60. alcíme a következő 131/K. §-sal egészül ki:
+
+„131/K. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 19. § (5) bekezdését a hatálybalépését követő naptól kell alkalmazni.”
 
 ### VII. Fejezet — VÁMIGAZGATÁS
 
@@ -279,7 +287,7 @@ lép.
 
 86. § A Vtv.
 
-- 1.
+- 1. 156. §-ában a „100 forintra” szövegrész helyébe az „a legközelebb eső egész számra” szöveg,
 - 2.
 - 3.
 - 4.
@@ -291,7 +299,7 @@ lép.
 
 87. § Hatályát veszti a Vtv.
 
-- 1.
+- 1. 157. § (4) bekezdése,
 - 2.
 - 3.
 - 4.
@@ -461,7 +469,7 @@ lép.
 
 #### 27. A vállalkozások adóterheit csökkentő intézkedésekről szóló 2025. évi LXXXIV. törvény módosítása
 
-#### 126. §
+126. § Nem lép hatályba a vállalkozások adóterheit csökkentő intézkedésekről szóló 2025. évi LXXXIV. törvény 3. § b) pontja.
 
 #### 28. A globális minimumadóval kapcsolatos információk cseréjéről szóló, illetékes hatóságok közötti többoldalú Megállapodás kihirdetéséről szóló 2025. évi XC. törvény módosítása
 

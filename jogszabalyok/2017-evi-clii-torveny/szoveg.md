@@ -2322,7 +2322,7 @@ amelyet követően a biztosíték felszabadítása felől haladéktalanul intéz
 
 #### 156. § [A behozatali vagy kiviteli vám összegének meghatározása]
 
-A Vámkódex 101. cikk (3) bekezdés harmadik albekezdése alkalmazásában a fizetendő behozatali vagy kiviteli vám összegét 100 forintra kerekítve kell megállapítani.
+A Vámkódex 101. cikk (3) bekezdés harmadik albekezdése alkalmazásában a fizetendő behozatali vagy kiviteli vám összegét a legközelebb eső egész számra kerekítve kell megállapítani.
 
 #### 156/A. §
 
@@ -2339,7 +2339,7 @@ A Vámkódex 101. cikk (3) bekezdés harmadik albekezdése alkalmazásában a fi
 - a) személy által felügyelt automatizált aláírással, vagy
 - b) a 66. § (2) bekezdés f) és g) pontjától eltérően a „Nemzeti Adó- és Vámhivatal” megjelölést tartalmazó minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus bélyegzővel és minősített elektronikus időbélyegzővel, elektronikus formában történik.
 
-(4) A vámhatóság az FJA 88. cikk (2) bekezdésében meghatározott esetben eltekint a vámtartozás közlésétől. Ebben az esetben a 2. § 6. pontjától eltérően nem keletkezik vámhiány.
+(4)
 
 #### 157/A. § [A természetes személy által kezdeményezett szabad forgalomba bocsátás eljárásban felmerült vám és általános forgalmi adó közlése]
 

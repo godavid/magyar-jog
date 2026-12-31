@@ -84,7 +84,9 @@ felsőoktatási, kulturális és kapcsolódó törvények módosításáról
 
 26. § (1)
 
-(2)
+(2) A felnőttképzésről szóló 2013. évi LXXVII. törvény 20/A. §-a a következő (5) bekezdéssel egészül ki:
+
+„(5) A felnőttképzés adatszolgáltatási rendszere a 2/A. § (2) bekezdés a) pontja szerinti képzésekhez kapcsolódó képzési és vizsgasikerességi mutatókat felnőttképzőnként a Kormány rendeletében meghatározott módon nyilvánosan közzéteszi.”
 
 #### 27. §
 
@@ -96,7 +98,9 @@ felsőoktatási, kulturális és kapcsolódó törvények módosításáról
 
 (2)
 
-(3)
+(3) A felnőttképzésről szóló 2013. évi LXXVII. törvény 33/C. §-a a következő (4) bekezdéssel egészül ki:
+
+„(4) A Módtv5.-tel módosított 20/A. § (5) bekezdését a 2020. szeptember 1-jét követően indított képzések vonatkozásában kell alkalmazni.”
 
 #### 31. §
 

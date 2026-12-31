@@ -128,7 +128,7 @@ a sportról szóló 2004. évi I. törvény és egyéb törvények sporttal kapc
 
 (3) Az 1., 4., és 5. alcím, a 10. §, a 20. § (2) bekezdése és a 22. § a)–c) pontja, a 7–9. alcím, az 1. melléklet 2. pontja, valamint a 3. és a 4. melléklet e törvény kihirdetését követő 61. napon lép hatályba.
 
-(4) A 13. alcím 2027. január 1-jén lép hatályba.
+(4) A 13. alcím 2029. január 1-jén lép hatályba.
 
 ### 1. melléklet a 2025. évi CXXXVI. törvényhez
 

@@ -430,6 +430,8 @@ megismerni.
 - e) a vizsga eredménye, valamint
 - f) a vizsga helyszíne.
 
+(5) A felnőttképzés adatszolgáltatási rendszere a 2/A. § (2) bekezdés a) pontja szerinti képzésekhez kapcsolódó képzési és vizsgasikerességi mutatókat felnőttképzőnként a Kormány rendeletében meghatározott módon nyilvánosan közzéteszi.
+
 #### 11. A felnőttképző adatkezelése
 
 21. § (1) A felnőttképző a képzés lebonyolítása és a képzési és vizsgasikerességi mutatók közzététele, valamint a bejelentési és adatszolgáltatási kötelezettség hatóság általi teljesítése esetén a hatóság az 1. § (2) és (2a) bekezdése szerinti kötelezettség teljesítése érdekében kezeli
@@ -643,6 +645,8 @@ vonatkozó részletes szabályokat.
 (2) A Módtv5.-tel módosított 12. § (1) bekezdés a) és h) pontját a 2026. március 31-ét követően indított képzések esetén kell alkalmazni.
 
 (3) A Módtv5.-tel módosított 20/A. § (4) bekezdését, valamint 21. § (1) bekezdés c) pontját a 2020. szeptember 1-jét követően indított képzések vonatkozásában kell alkalmazni.
+
+(4) A Módtv5.-tel módosított 20/A. § (5) bekezdését a 2020. szeptember 1-jét követően indított képzések vonatkozásában kell alkalmazni.
 
 #### 17. Az Európai Unió jogának való megfelelés
 

@@ -239,7 +239,7 @@ különös elszámolási szabályok alkalmazandóak.
 
 (4) Ha a tartozás végrehajtásához való jog elévült, a tartozást terhelő késedelmi pótlékot is elévültnek kell tekinteni.
 
-(5) Nyugszik a tartozás végrehajtásához való jog elévülése a végrehajtási eljárás felfüggesztésének, illetve a 16. § (1) bekezdés c), d) és e) pontja szerinti szünetelésének, az adós vagyonára a büntetőeljárásban elrendelt lefoglalásnak vagy zár alá vételnek, továbbá törvényben biztosított fizetési kedvezménynek vagy feltételhez kötött adómentességnek, valamint a szerkezetátalakítási eljárásban elrendelt moratórium, valamint a bíróság által jóváhagyott szerkezetátalakítási terv végrehajtásának időtartama alatt. Az 52. § (5) bekezdése szerinti jelzálogjog bejegyzése az elévülés nyugvása szempontjából a végrehajtási eljárás felfüggesztésével esik egy tekintet alá.
+(5) Nyugszik a tartozás végrehajtásához való jog elévülése a végrehajtási eljárás felfüggesztésének, illetve a 16. § (1) bekezdés b), c), d) és e) pontja szerinti szünetelésének, az adós vagyonára a büntetőeljárásban elrendelt lefoglalásnak vagy zár alá vételnek, továbbá törvényben biztosított fizetési kedvezménynek vagy feltételhez kötött adómentességnek, valamint a szerkezetátalakítási eljárásban elrendelt moratórium, valamint a bíróság által jóváhagyott szerkezetátalakítási terv végrehajtásának időtartama alatt. Az 52. § (5) bekezdése szerinti jelzálogjog bejegyzése az elévülés nyugvása szempontjából a végrehajtási eljárás felfüggesztésével esik egy tekintet alá.
 
 (6) Az adó végrehajtásához való jog elévülése az Art. szerint az adómegállapításhoz való jog elévülésének meghosszabbodását eredményező bűncselekmények miatt indult büntetőeljárás esetében a büntetőeljárás kezdő időpontjától a büntetőeljárásnak a bíróság jogerős ügydöntő határozatával vagy véglegessé vált nem ügydöntő végzésével történő befejezéséig, vagy az ügyészség, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (a továbbiakban: NVVH) vagy a nyomozó hatóság további jogorvoslattal nem támadható eljárást megszüntető határozata meghozataláig nyugszik.
 
@@ -1564,6 +1564,8 @@ az állami adó- és vámhatóság felhívja az MNV Zrt.-t a végrehajtási köl
 (8) E törvénynek a Módtv.7. által megállapított 21. §-t a hatálybalépését követően indult végrehajtási eljárásokban kell alkalmazni.
 
 131/J. § E törvénynek az egyes adótörvények módosításáról szóló 2024. évi LV. törvénnyel (a továbbiakban: Módtv.8.) megállapított 119. § (6) bekezdését és 125/H. § (5) bekezdését a 2025. január 1-jén fennálló és az azt követően esedékessé váló kötelezettségek tekintetében kell alkalmazni. Első alkalommal az állami adó- és vámhatóság 2025. április hónapban írja elő az új mértékkel a késedelmipótlék-kötelezettséget a 2025. január– március hónapok vonatkozásában.
+
+131/K. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 19. § (5) bekezdését a hatálybalépését követő naptól kell alkalmazni.
 
 #### 61. A törvény hivatalos rövid megjelölése
 

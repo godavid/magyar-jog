@@ -404,7 +404,7 @@ egyes agrártárgyú törvények módosításáról
 
 (7) A 6–8. § 2025. október 1-jén lép hatályba.
 
-(8) A 76. § c) pontja, a 92. § a) és b) pontja, valamint a 127. § a 2025. január 15-én és az azt követően indult ingatlan-nyilvántartási eljárásban az ötszázezredik végleges döntés meghozatalát követő 10. napon lép hatályba.
+(8) A 76. § c) pontja, a 92. § a) és b) pontja, valamint a 127. § a 2028. január 15-én és az azt követően indult ingatlan-nyilvántartási eljárásban az ötszázezredik végleges döntés meghozatalát követő 10. napon lép hatályba.
 
 (9) A 76. § c) pontja, a 92. § a) és b) pontja, valamint a 127. § hatálybalépésének naptári napját az ingatlan-nyilvántartásért felelős miniszter annak ismertté válását követően a Magyar Közlönyben haladéktalanul közzétett határozatával állapítja meg.
 

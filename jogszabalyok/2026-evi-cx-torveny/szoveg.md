@@ -155,25 +155,86 @@ lép.
 
 #### 29. §
 
-#### 23.
+#### 23. A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény módosítása
 
-#### 30. §
+30. § (1) A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 2. § 13a. pontja helyébe a következő rendelkezés lép:
 
-#### 31. §
+(E törvény alkalmazásában)
 
-#### 32. §
+„13a. kulturális diplomata: a külpolitikáért felelős miniszter által vezetett minisztériummal jogviszonyban álló olyan diplomata, aki a kulturális diplomáciával és a külföldi magyar kulturális intézetek működésével összefüggő feladatokat a 3. § (3) bekezdése szerinti intézetben végzi;”
 
-#### 33. §
+(2) A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 2. § 13c. pontja helyébe a következő rendelkezés lép:
 
-#### 34. §
+(E törvény alkalmazásában)
 
-#### 35. §
+„13c. kulturális intézeti titkársági referens: a külpolitikáért felelős miniszter által vezetett minisztériummal jogviszonyban álló olyan adminisztratív munkaköri osztályba kihelyezett, aki a kulturális intézet működéséhez kapcsolódó adminisztratív feladatokat a 3. § (3) bekezdése szerinti intézetben végzi;”
 
-#### 36. §
+31. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 15. § (1) bekezdése helyébe a következő rendelkezés lép:
 
-#### 37. §
+„(1) A külpolitikáért felelős miniszter által vezetett minisztérium kormánytisztviselője – ideértve az ágazati szakmai feladat ellátására e szervhez meghatározott időre áthelyezett vagy kirendelt kormánytisztviselőt is – a kihelyező vezető döntése szerint kihelyezhető tartós külszolgálatra.”
 
-#### 38. §
+32. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 23. § (8) bekezdése helyébe a következő rendelkezés lép:
+
+„(8) Az egyes állomáshelyek tekintetében a költségvetési évre vonatkozó USA-dollárban megállapított deviza-alapilletményt a külpolitikáért felelős miniszter a költségvetési törvény keretszámainak figyelembe vételével utasításban határozza meg, az ENSZ által közzétett szorzószámok figyelembevételével meghatározott szorzószámokkal.”
+
+33. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 24. § (2) bekezdése helyébe a következő rendelkezés lép:
+
+„(2) A külképviseleteket a külpolitikáért felelős miniszter utasításban a külpolitikai viszonyrendszerben elfoglalt helyük, valamint élhetőségük szempontjából kategóriákba sorolja.”
+
+34. § (1) A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 56/A. § (3) bekezdése helyébe a következő rendelkezés lép:
+
+„(3) A kulturális intézet szakmai irányítását a külpolitikáért felelős miniszter látja el.”
+
+(2) A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 56/A. § (5) bekezdése helyébe a következő rendelkezés lép:
+
+„(5) A kulturális intézet belső szervezeti tagolására és működési rendjére vonatkozó szabályokat az intézetigazgató javaslatára a külpolitikáért felelős miniszter állapítja meg.”
+
+35. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 56/C. § (1) bekezdése helyébe a következő rendelkezés lép:
+
+„(1) A 10. § (1) bekezdésétől eltérően a kulturális intézet tekintetében a kulturális diplomata, valamint a kulturális intézet működéséhez kapcsolódó feladatokat ellátó, adminisztratív vagy technikai munkakör betöltésére szóló külszolgálati munkakört pályázat útján a külpolitikáért felelős miniszter hirdeti meg a kihelyező szervben.”
+
+36. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 57/A. § (2) bekezdése helyébe a következő rendelkezés lép:
+
+„(2) Az (1) bekezdésben foglalt adatok megismerése iránti igény teljesíthetőségéről – a (2a) bekezdésben foglaltak sérelme nélkül –
+
+- a) az (1) bekezdés a) pontjában meghatározott adatok tekintetében – Magyarország külgazdasági érdekeit mérlegelve – a külgazdasági ügyekért felelős miniszter dönt,
+- b) az (1) bekezdés b)–d) pontjában meghatározott adatok tekintetében – Magyarország külpolitikai és biztonságpolitikai érdekeit mérlegelve – a külpolitikáért felelős miniszter dönt,
+- c) az (1) bekezdés e) pontjában meghatározott adatok tekintetében – Magyarország nemzetbiztonsági, külpolitikai és biztonságpolitikai érdekeit mérlegelve – a külpolitikáért felelős miniszter dönt azzal, hogy a nemzetbiztonsági érdek vélelmezett felmerülése esetében a döntés előtt a polgári hírszerzési tevékenység irányításáért felelős miniszter véleményét kikéri.”
+
+37. § A külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény
+
+- a) 56/A. § (2) bekezdésében a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért” szövegrészek helyébe a „külpolitikáért” szöveg,
+- b) 56/B. § (6) bekezdésében a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért” szövegrészek helyébe a „külpolitikáért” szöveg,
+- c) 56/B. § (14) bekezdésében a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért” szövegrész helyébe a „külpolitikáért” szöveg,
+- d) 56/B. § (16) bekezdésében a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter” szövegrész helyébe a „kihelyező vezető” szöveg,
+- e) 56/C. § (2) bekezdésében a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért” szövegrész helyébe a „külpolitikáért” szöveg,
+- f) 3. melléklet címében a „miniszter, az” szövegrész helyébe a „miniszter, valamint az” szöveg és a „ , valamint a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter által” szövegrész helyébe az „által” szöveg
+
+lép.
+
+38. § Hatályát veszti a külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény
+
+- 1. 2. § 4. pontjában az „ , a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter” szövegrész,
+- 2. 2. § 7. pontjában az „a kulturális diplomata, valamint a kulturális intézet működéséhez kapcsolódó feladatokat ellátó, adminisztratív vagy technikai külszolgálati munkakörbe kihelyezett kormánytisztviselő esetében – a külpolitikáért felelős miniszter mellett – a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter,” szövegrész,
+- 3. 2. § 18. pontjában az „ , a kulturális diplomata, valamint a kulturális intézet működéséhez kapcsolódó feladatokat ellátó, adminisztratív vagy technikai külszolgálati munkakörbe kihelyezett kormánytisztviselő esetében a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter – kihelyező vezető útján érvényesített –” szövegrész,
+- 4. 3. § (4) bekezdésében az „– a kulturális intézetek szakmai költségvetési keretének kivételével –” szövegrész,
+- 5. 11. § (1a) bekezdése,
+- 6. 12. § (3) bekezdésében a „ , kulturális diplomata esetében a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter” szövegrész,
+- 7. 22. § (4) bekezdése,
+- 8. 23. § (8a) bekezdése,
+- 9. 25. § (20) bekezdése,
+- 10. 26. § (3) bekezdése,
+- 11. 34. §-ában a „ , valamint a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter egyetértésével” szövegrész,
+- 12. 35/C. § (6) bekezdése,
+- 13. 56/B. § (3) bekezdés e) pontjában a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter, illetve” szövegrész,
+- 14. 56/B. § (3) bekezdés h) pontjában a „kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszternek, illetve amennyiben szükséges, a” szövegrész,
+- 15. 56/B. § (4) és (5) bekezdése,
+- 16. 56/B. § (8) bekezdésében az „a kulturális diplomáciáért és a külföldi magyar kulturális intézetekért felelős miniszter előzetes jóváhagyása alapján” szövegrész,
+- 17. 56/B. § (9)–(13) bekezdése,
+- 18. 56/C. § (4) bekezdése,
+- 19. 58/I. § (2)–(4) bekezdése,
+- 20. 59. § (1) bekezdés f) pontja,
+- 21. 59. § (7) bekezdése.
 
 #### 24.
 
@@ -229,9 +290,16 @@ lép.
 
 #### 59. §
 
-#### 30.
+#### 30. A Hungary Helps Programról szóló 2023. évi LXXXIX. törvény módosítása
 
-#### 60. §
+60. § A Hungary Helps Programról szóló 2023. évi LXXXIX. törvény 28. § (5) bekezdése helyébe a következő rendelkezés lép:
+
+„(5) Az adatok megismerése iránti igény teljesíthetőségéről
+
+- a) a (4) bekezdés a) pontja tekintetében a külpolitikáért felelős miniszter – a külgazdasági ügyekért felelős miniszter véleményének kikérését követően –,
+- b) a (4) bekezdés b) pontja tekintetében a külpolitikáért felelős miniszter – a honvédelemért felelős miniszter véleményének kikérését követően –
+
+dönt.”
 
 #### 31.
 

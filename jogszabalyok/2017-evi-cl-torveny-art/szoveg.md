@@ -51,6 +51,7 @@ Az 1. § és a 4. § szerinti esetekben az adóhatóság az adót az összes kö
 - d) közigazgatási hatósági vagy bírósági eljárásban részt vevő személy,
 - e) a bizalmi vagyonkezelőkről és tevékenységük szabályairól szóló törvény szerint nyilvántartásba vett bizalmi vagyonkezelő által kezelt vagyon
 - f) a vagyonkezelő alapítvány által tartós vagyonkezelés keretében kezelt vagyon
+- g) adóköteles, az a)–f) pontok alá nem tartozó, a vagyonadóról szóló törvény szerinti vagyonkezelési adóalany
 
 [az a)–d) pont a továbbiakban együtt: személy] adózásának és költségvetési támogatásának rendjére e törvény rendelkezéseit kell alkalmazni.
 
@@ -2565,13 +2566,13 @@ Az adó feltételes megállapítására irányuló eljárás során hozott hatá
 
 - a) a külföldi állam illetékes hatóságával folytatott, a szokásos piaci ár megállapítására vonatkozó megállapodásra irányuló egyeztetés azért eredménytelen, mert a kérelmező külföldi kapcsolt vállalkozása nem fogadja el az illetékes hatóságok között létrejött megállapodást;
 - b) a kérelem visszavonására
-  - ba) a harmadik hiánypótlási felhívást,
+  - ba) a második hiánypótlási felhívást,
   - bb) kétoldalú vagy többoldalú eljárásban az illetékes hatóságok közötti megállapodás létrejöttét, vagy
-  - bc) kétoldalú vagy többoldalú eljárásban az adópolitikáért felelős miniszter második tárgyalási álláspontjának a külföldi illetékes hatóság részére történő megküldését
+  - bc) kétoldalú vagy többoldalú eljárásban az adópolitikáért felelős miniszter tárgyalási álláspontjának a külföldi illetékes hatóság részére történő megküldését
 
 követően kerül sor;
 
-- c) az eljárás megszüntetésére a 178. § (2) bekezdés a) pontja alapján a harmadik hiánypótlási felhívást, illetve a b) pont bb) vagy bc) alpontja szerinti eljárási cselekményt követő hiánypótlási felhívást követően kerül sor;
+- c) az eljárás megszüntetésére a 178. § (2) bekezdés a) pontja alapján a második hiánypótlási felhívást, illetve a b) pont bb) vagy bc) alpontja szerinti eljárási cselekményt követő hiánypótlási felhívást követően kerül sor;
 - d) az eljárás megszüntetésére a 178. § (2) bekezdés c) pontja alapján kerül sor;
 - e) a kérelem elutasítására a 178. § (3) bekezdés a) vagy b) pontja alapján kerül sor.
 

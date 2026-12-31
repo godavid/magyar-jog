@@ -249,84 +249,20 @@ megkeresésre tájékoztatja az eljáró hatóságot az erdőirtásmentes termé
 
 végrehajtásához szükséges rendelkezéseket állapít meg.
 
-26. § (1) A közúti közlekedésről szóló 1988. évi I. törvény (a továbbiakban: Kkt.) 20. § (11) bekezdés a) pontja a következő ac) alponttal egészül ki:
+#### 26. §
 
-[Magyarország területén magyar vagy külföldi rendszámú közúti járművel végzett áru-, illetve személyszállítási tevékenységre az (1) bekezdés szerinti rendelkezések megtartását
+#### 27. §
 
-belföldi forgalomban közlekedő jármű esetén]
+#### 28. §
 
-  - „ac) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,”
+#### 29. §
 
-[jogosult együtt vagy önállóan ellenőrizni. A közúti forgalomban közlekedő járműnek az (1) bekezdés c), d) és q) pontjában meghatározott ellenőrzésébe a foglalkoztatás-felügyeleti hatóság is bevonható.]
-
-(2) A Kkt. 20. § (11) bekezdés b) pontja a következő bb) alponttal egészül ki:
-
-[Magyarország területén magyar vagy külföldi rendszámú közúti járművel végzett áru-, illetve személyszállítási tevékenységre az (1) bekezdés szerinti rendelkezések megtartását
-
-nemzetközi forgalomban közlekedő jármű esetén]
-
-  - „bb) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,”
-
-[jogosult együtt vagy önállóan ellenőrizni. A közúti forgalomban közlekedő járműnek az (1) bekezdés c), d) és q) pontjában meghatározott ellenőrzésébe a foglalkoztatás-felügyeleti hatóság is bevonható.]
-
-(3) A Kkt. 20. § (11) bekezdés c) pontja a következő cc) alponttal egészül ki:
-
-[Magyarország területén magyar vagy külföldi rendszámú közúti járművel végzett áru-, illetve személyszállítási tevékenységre az (1) bekezdés szerinti rendelkezések megtartását
-
-az üzemben tartó telephelyén, a fel-, át- és lerakóhelyeken, illetve más, az árukezelés céljából üzemeltetett területen]
-
-  - „cc) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,”
-
-[jogosult együtt vagy önállóan ellenőrizni. A közúti forgalomban közlekedő járműnek az (1) bekezdés c), d) és q) pontjában meghatározott ellenőrzésébe a foglalkoztatás-felügyeleti hatóság is bevonható.]
-
-27. § A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény 21. § v) pontja helyébe a következő rendelkezés lép:
-
-[E törvény felhatalmazása alapján a 17. § (2) bekezdésének b) pontja szerinti adatokat jogosultak igényelni:]
-
-„v) az állampolgárságra, a családi állapotra, a házasságkötés vagy a bejegyzett élettársi kapcsolat létesítésének helyére, a nemre, valamint a nyilvántartásból való – az elhalálozáson kívüli – kikerülés okára, helyére és idejére vonatkozó adatok kivételével
-
-va) az erdészeti hatóság az erdőgazdálkodói nyilvántartás működtetésével,
-
-vb) az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság a hatósági felügyelettel
-
-összefüggő feladatai ellátásához;”
-
-28. § A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító kódok használatáról szóló 1996. évi XX. törvény 20. § (2) bekezdése a következő t) ponttal egészül ki:
-
-(Az adóazonosító jel kezelésére törvényben meghatározott feladatkörében eljárva jogosult)
-
-„t) az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság az erdőirtásmentes terméklánc szereplőinek nyilvántartásával, valamint az erdőirtásmentes terméklánc szereplőinek és az erdőirtásmentes terméklánchoz kapcsolódó egyéb szereplőknek ellenőrzésével összefüggésben.”
-
-29. § A személyazonosító jel helyébe lépő azonosítási módokról és az azonosító kódok használatáról szóló 1996. évi XX. törvény 37. § (1d) bekezdése helyébe a következő rendelkezés lép:
-
-„(1d) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – rendszeres adatátadást teljesít
-
-- a) az erdészeti hatóság részére az erdőgazdálkodói nyilvántartásban nyilvántartott,
-- b) az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság részére az erdőirtásmentes terméklánc szereplő
-
-polgár családi és utónevéről, névváltozásáról, születési nevéről, anyja nevéről, születési helyéről és idejéről, a lakóhelyének és tartózkodási helyének változásáról, külföldön történő letelepedéséről, valamint az érintett elhalálozásáról.”
-
-30. § Az erdőről, az erdő védelméről és az erdőgazdálkodásról szóló 2009. évi XXXVII. törvény (a továbbiakban: Evt.) 105. §-a a következő (5) bekezdéssel egészül ki:
-
-„(5) Amennyiben az erdészeti hatóság faanyag kereskedelmi lánc felügyeletére irányuló eljárásában elkobzott dolog a végrehajtási eljárás során bármely okból nem lelhető fel, a végrehajtást az elkobzott dolog elkobzáskori értékének megfelelő összeg behajtására kell folytatni.”
+#### 30. §
 
 #### 31. §
 
-32. § Az Evt. 113. §-a a következő (5) bekezdéssel egészül ki:
+#### 32. §
 
-„(5) A 90/A–90/N. §-t
-
-- a) a 2023. június 29. előtt előállított és 2029. december 30-ig forgalomba hozott vagy
-- b) a 2023. június 29-én vagy azt követően előállított és 2026. december 30-át megelőzően forgalomba hozott
-
-fatermékre kell alkalmazni.”
-
-33. § Az Evt.
-
-- a) 5. § 32. pontjában a „faanyagok, termékek” szövegrész helyébe a „fatermékek” szöveg és a „tárolásárára” szövegrész helyébe a „tárolására” szöveg,
-- b) 5. § 39. pontjában az „áru” szövegrész helyébe a „fatermék” szöveg,
-- c) 112. § (1) bekezdés l) pontjában az „alkalmazható közigazgatási” szövegrész helyébe az „alkalmazható jogkövetkezmények megállapításának, illetve közigazgatási” szöveg
-
-lép.
+#### 33. §
 
 #### 34. §

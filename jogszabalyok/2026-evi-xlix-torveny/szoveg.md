@@ -736,7 +736,7 @@ a megye és a kormánymegbízott elnevezés alkalmazásával összefüggő egyes
 
 (2) Az 1–74. alcím, a 76–177. alcím és az 1–5. melléklet 2026. október 1-jén lép hatályba.
 
-(3) A 178. alcím 2027. január 1-jén lép hatályba.
+(3) A 178. alcím 2029. január 1-jén lép hatályba.
 
 186. § (1) A 18. § a)–g) pontja és a 23. alcím az Alaptörvény 46. cikk (6) bekezdése alapján sarkalatosnak minősül.
 

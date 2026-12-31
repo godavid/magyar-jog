@@ -42,6 +42,7 @@ végzése;
 - 15. honvédelmi célú térképellátás: a Magyar Honvédségnek, a Katonai Nemzetbiztonsági Szolgálatnak, a honvédelemért felelős miniszter fenntartói irányítása alá tartozó köznevelési intézménynek, a Nemzeti Közszolgálati Egyetem Hadtudományi és Honvédtisztképző Karának, a katonai légügyi hatósági feladatokat ellátó szervezetnek, továbbá különleges jogrendre való felkészülés érdekében a polgári nemzetbiztonsági szolgálatoknak, valamint a rendvédelmi és a védelmi igazgatási szerveknek, a honvédelmi felkészülés feladataiban részt vevő egyéb központi közigazgatási szerveknek és azok területi szerveinek az ország védelmi feladataihoz szükséges, a honvédelemért felelős miniszter felelősségi körébe tartozó állami alapadatok adatbázisaival, térképekkel, térképészeti információkkal, távérzékelési anyagokkal, geodéziai adatokkal történő ellátása.
 - 16. GNSS (Global Navigation Satellite Systems): a globális műholdas helymeghatározó rendszerek közös elnevezése.
 - 17. hivatali példány: a földmérési alaptérképek, valamit topográfiai térképek esetén az eredeti vagy archív pecséttel ellátott, analóg nyilvántartási példányai.
+- 18. földmérési és térképészeti műszaki irányelv: jogszabály, európai vagy nemzeti szabvány által nem vagy nem teljeskörűen szabályozott területen, az állami alapadatok készítése és felújítása érdekében végzett tevékenység során ismételt vagy folyamatos alkalmazás céljára, magyar nyelven kiadott, mindenki számára hozzáférhető polgári célú földmérési és térképészeti műszaki ajánlás.
 
 #### 1/A.
 
@@ -158,7 +159,7 @@ szolgáltat.
 
 (3) Igazgatási szolgáltatási díjat kell fizetni
 
-- a) a 3. § (1) bekezdésében foglalt adatbázisokból – ide nem értve az i) pontban foglalt adatbázist – történő hitelesített adatok szolgáltatásáért,
+- a) a 3. § (1) bekezdésében foglalt adatbázisokból – ide nem értve a h) és i) pontban foglalt adatbázisok digitális adatait – történő hitelesített adatok szolgáltatásáért,
 - b) az ingatlan-nyilvántartási célú földmérési munkarészek hatósági vizsgálatára és záradékolására irányuló eljárásért,
 - c) az ingatlanrendező földmérő minősítés kiadása iránti eljárásáért,
 - d) a földmérő igazolvány kiadása iránti eljárásért,
@@ -234,7 +235,7 @@ a honvédelem térképészeti támogatásáért felelős szervtől – a 32. § 
 
 (18c) A Nemzeti Földalap kezeléséért felelős szerv az ingatlan-nyilvántartásban az állam tulajdonában lévő területek vonatkozásában a vadászterületek nyilvántartása, azok határai változásának figyelemmel kísérése érdekében – díj-, költség- és térítésmentesen – évente egyszer a 3. § (1) bekezdés d)–f) pontjában foglalt a földmérési és térinformatikai államigazgatási szerv által kezelt adatokhoz közvetlenül hozzáférhet, a honvédelemért felelős miniszter felelősségi körébe tartozó adatokból évente egyszeri adatszolgáltatást kérhet.
 
-(19) A földmérési és térinformatikai államigazgatási szerv a kezelésében lévő és a 3. § (1) bekezdés i) pontjába tartozó adatbázis távérzékelési adatait, amennyiben azok digitálisan rendelkezésre állnak és a technikai feltételek adottak, hálózaton keresztül díjmentesen szolgáltatja.
+(19) A földmérési és térinformatikai államigazgatási szerv a kezelésében lévő és a 3. § (1) bekezdés e) pontjába tartozó adatbázis 10 évnél régebbi adatait, amennyiben azok digitálisan rendelkezésre állnak, díjmentesen szolgáltatja.
 
 (20) A költségvetési szerv jogszabályban meghatározott területrendezési, településrendezési, területfejlesztési és településfejlesztési feladatai ellátásához, továbbá a településterv, a települési arculati kézikönyv és a településképi rendelet véleményezéséhez a Magyar Építész Kamara, az érintett és közigazgatási határral szomszédos területi (megyei, fővárosi) önkormányzat és az érintett kiemelt térségi fejlesztési tanács díj-, költség- és térítésmentesen hozzáférhet a 3. § (1) bekezdés d)–f) pontjában foglalt adatbázisokhoz, valamint az ország 1:10000 digitális szintvonalrajzához és domborzatmodelljéhez (DDM-5).
 
@@ -288,13 +289,13 @@ díj-, költség- és térítésmentesen hozzáférhet.
 
 (38) A Magyar Nemzeti Vagyonkezelő Zrt. – a jogszabályban meghatározott állami vagyon nyilvántartása teljeskörű és naprakész rendelkezésre állásának biztosítása érdekében – önköltséggel megegyező összegű díj megfizetése ellenében hozzáférhet a 3. § (1) bekezdés d)–f) pontjában foglalt adatbázisokhoz.
 
-(39) Az általános rendőrségi feladatok ellátására létrehozott szerv az Alaptörvényben és a Rendőrségről szóló 1994. évi XXXIV. évi törvényben (a továbbiakban: Rtv.) meghatározott bűnmegelőzési, bűnüldözési, államigazgatási, rendészeti és határrendészeti feladatainak végrehajtásához díjmentesen igényelheti a 3. § (1) bekezdés a) és d) pontjában meghatározott adatbázisok adatait a földmérési és térinformatikai államigazgatási szervtől. Az átadott állami alapadatokat, vagy azok alapján készült termékeket az általános rendőrségi feladatok ellátására létrehozott szerv az Rtv.-ben meghatározottak szerint adhatja tovább.
+(39) Az általános rendőrségi feladatok ellátására létrehozott szerv az Alaptörvényben és a Rendőrségről szóló 1994. évi XXXIV. évi törvényben (a továbbiakban: Rtv.) meghatározott bűnmegelőzési, bűnüldözési, államigazgatási, rendészeti és határrendészeti feladatainak végrehajtásához díjmentesen igényelheti a 3. § (1) bekezdés a), d) és f) pontjában meghatározott adatbázisok adatait a földmérési és térinformatikai államigazgatási szervtől. Az átadott állami alapadatokat, vagy azok alapján készült termékeket az általános rendőrségi feladatok ellátására létrehozott szerv az Rtv.-ben meghatározottak szerint adhatja tovább.
 
 #### 5/A. Földmérési és térképészeti adatok felhasználása
 
 6/A. § (1) az állami alapadatok publikálásához vagy bármilyen formában történő nyilvános megjelenítéséhez, átadásához a 32. § (3) bekezdés szerinti továbbfelhasználási engedély szükséges.
 
-(2) A nyilvántartási és térinformatikai rendszer tulajdonosa, amennyiben a nyilvántartási és térinformatikai rendszer állami alapadatot tartalmaz, az állami alapadat-tartalom használatáért igazgatási szolgáltatási díjat köteles fizetni.
+(2) A nyilvántartási és térinformatikai rendszer tulajdonosa, amennyiben a nyilvántartási és térinformatikai rendszer 3. § (1) bekezdés a)–h) pontja szerinti állami alapadatot tartalmaz, az állami alapadat-tartalom használatáért igazgatási szolgáltatási díjat köteles fizetni.
 
 6/B. § (1) A (2) bekezdésben foglaltak kivételével a megjelenítés formájától függetlenül az állami alapadatok 6/A. § (1) bekezdésében meghatározott publikációjában vagy más formában történő megjelenítésében fel kell tüntetni a továbbfelhasználási engedély számát, továbbá a „Készült az állami alapadatok felhasználásával.” és a „Hatósági eljárásban nem használható.” szövegeket.
 
@@ -310,6 +311,8 @@ díj-, költség- és térítésmentesen hozzáférhet.
 - f) állami alapadatokat tartalmazó térképi adatbázis adatait az engedélyezett adatfelhasználási időt túllépve használja.
 
 (1a) Nem minősül állami alapadat jogosulatlan felhasználásának az állami ingatlan-nyilvántartási térképi adatbázisból az egyéb célú földmérési és térképészeti tevékenységgel összefüggő szakmagyakorlás részletes szabályairól szóló kormányrendeletben meghatározott földmérési tevékenységhez szolgáltatott adatoknak és ezen adatokból készített dokumentációnak a továbbadása az egyéb célú földmérési tevékenység céljával összefüggő tervezéshez, valamint további dokumentációkészítéshez. Az átadott dokumentáció személyes adatot nem tartalmazhat.
+
+(1b) Nem minősül állami alapadat jogosulatlan felhasználásának az állami ingatlan-nyilvántartási térképi adatbázisból földrészlethatár-kitűzéshez igényelt adatok továbbadása az azzal összefüggő tervezési alaptérkép készítéséhez.
 
 (2) A földmérési és térképészeti állami alapadat-adatbázisok jogosulatlan adatfelhasználásáért az adatot felhasználó az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott mértékű bírságot köteles fizetni.
 
@@ -640,7 +643,7 @@ amelyek az alapponthálózati pontok adatbázisait alkotják.
 
 (3) Az (1) bekezdésben foglalt digitális adatállományok mindenkori kezelhetőségét (adattárolás, olvashatóság, megjeleníthetőség, adatbiztonság) a technikai fejlődésnek megfelelően, folyamatosan biztosítani kell.
 
-(4) Az (1) bekezdésben meghatározott adatbázisban a 3. § (1) bekezdés a)–f) és h) pontjában nevesített, forgalomból kivont adatbázisokat vagy adatokat és az előállításuk során keletkezett munkarészeket, a tíz évnél régebbi távérzékelési adatokat, valamint a nem Egységes Országos Vetület (EOV) rendszerben készült nagyméretarányú topográfiai térképeket kell tárolni.
+(4) Az (1) bekezdésben meghatározott adatbázisban a 3. § (1) bekezdés c) és d) pontjában nevesített, analóg technológiával készült adatokat és az előállításuk során keletkezett munkarészeket, a 3. § (1) bekezdés f) pontjában nevesített, tíz évnél régebbi távérzékelési adatokat, valamint a 3. § (1) bekezdés e) pontjában nevesített nem Egységes Országos Vetület (EOV) rendszerben készült nagyméretarányú topográfiai térképeket kell tárolni.
 
 ### IV. Fejezet — INGATLAN-NYILVÁNTARTÁSI ÉS EGYÉB CÉLÚ FÖLDMÉRÉSI ÉS TÉRKÉPÉSZETI TEVÉKENYSÉG
 
@@ -757,9 +760,9 @@ amelyek az alapponthálózati pontok adatbázisait alkotják.
 
 (4) A földmérési jel megóvása az ingatlan mindenkori tulajdonosának, a tulajdonosi jogok gyakorlójának (vagyonkezelőjének), jogszerű használójának a kötelezettsége.
 
-(5) Az ingatlanügyi hatóság az elmozdított, megrongált vagy megsemmisült földmérési jel helyreállítását az igazolt károkozónak, ennek hiányában az ingatlan mindenkori jogszerű használójának, ennek hiányában tulajdonosának költségére rendeli el.
+(5) Az ingatlanügyi hatóság a rongált alapponthálózati pont helyreállítását, valamint az elpusztult alapponthálózati pont pótlását az igazolt károkozónak, ennek hiányában az ingatlan mindenkori jogszerű használójának, ennek hiányában tulajdonosának költségére rendeli el.
 
-(6) A földmérési jel elmozdítása, megrongálódása, megsemmisülése esetén az ingatlan tulajdonosa (jogszerű használója) mentesül a költségek megfizetése alól, ha bizonyítja, hogy magatartása nem volt felróható és úgy járt el, ahogy az adott helyzetben általában elvárható. A deliktuális felelősség alóli mentesülés esetében a költségek forrását a központi költségvetésből kell biztosítani.
+(6) Az ingatlan tulajdonosa (jogszerű használója) mentesül a költségek megfizetése alól, ha bizonyítja, hogy úgy járt el, ahogy az az adott helyzetben általában elvárható. A felelősség alóli mentesülés esetében a költségek forrását a központi költségvetésből kell biztosítani.
 
 ### VI. Fejezet — A FÖLDMÉRÉSI ÉS TÉRKÉPÉSZETI TEVÉKENYSÉG VÉGZÉSE
 
@@ -881,6 +884,14 @@ végzi.
 
 (9) Az (1) bekezdésben meghatározott szerv a Földmérő Minősítő Bizottság véleménye alapján – szakmai vagy etikai vétség esetén – a geodéziai tervezői, valamint a geodéziai szakértői minősítést visszavonja, vagy legfeljebb 2 évi időtartamra felfüggeszti. Visszavonás esetén a földmérő ismételt minősítést – a visszavonásról szóló határozat véglegessé válását követő – 3 év elteltével kaphat.
 
+29/C. § (1) A földmérési és térképészeti műszaki irányelv (a továbbiakban: műszaki irányelv) kidolgozásáért felelős bizottság gondoskodik jogszabály, szabvány által nem szabályozott, azokkal nem ellentétes, az állami alapadatok készítése és felújítása érdekében végzett tevékenység végzése során alkalmazásra ajánlott módszereket tartalmazó műszaki irányelvek kidolgozásáról és elfogadásáról.
+
+(2) Ha a műszaki irányelv által szabályozott területen jogszabály vagy szabvány kerül kiadásra, a műszaki irányelvet vagy a szabályozással érintett részét vissza kell vonni.
+
+(3) Műszaki tartalmú jogszabály hivatkozhat műszaki irányelvre, és annak kötelező alkalmazását előírhatja. Az adott jogszabály vonatkozó követelményei teljesülnek, ha a hivatkozott műszaki irányelvben meghatározottakkal azonos vagy kedvezőbb megoldások készülnek.
+
+(4) A kötelezően alkalmazandó műszaki irányelv közzététele tartalmazza az irányelv azonosítóját, verziószámát és közzétételének napját.
+
 #### 23. Légi távérzékelés feltételei
 
 30. § (1) Légi távérzékelés végrehajtásához – rendkívüli állapot, szükségállapot, katasztrófa és katasztrófaveszély esetén elrendelt légi távérzékelés kivételével –, felvétel vagy adat közzétételéhez, illetve kereskedelmi célú felhasználásához engedély szükséges.
@@ -967,7 +978,7 @@ végzi.
 
 (2) A földmérési és térképészeti állami alapmunkákat a földmérési és térinformatikai államigazgatási szerv által készített ütemterv szerint kell végezni.
 
-(3) Az e törvényben meghatározott állami alapadatok értékesítéséből származó igazgatási szolgáltatási díjak miniszteri rendeletben meghatározott összegét új állami alapadatok előállítására kell fordítani.
+(3) Az e törvényben meghatározott állami alapadatok szolgáltatásából, valamint az állami alapadat-tartalom használatából származó bevételeket miniszteri rendeletben meghatározott mértékben új állami alapadatok előállítására kell fordítani.
 
 (4) A (2) bekezdésben meghatározott ütemtervtől eltérően új állami alapadatok előállítása a megrendelő költségére is történhet.
 
@@ -1008,6 +1019,7 @@ végzi.
 - l) a felelősségi körébe tartozó állami alapadat-adatbázisok jogszerű felhasználásának feltételeit és a felhasználás ellenőrzésének rendjét,
 - m) az országos földügyi és távérzékelési levéltár létesítésének és működtetésének részletes szabályait,
 - n) az alapponthálózati pontok áthelyezésének és pótlásának műszaki feltételeit, az alapponthálózati pontok áthelyezésére és pótlására jogosultak nyilvántartásba vételének és a nyilvántartásból való törlésének részletes szabályait
+- o) a műszaki irányelvek kidolgozásáért felelős bizottság létrehozására, összetételére, feladatkörére és működésére vonatkozó részletes szabályokat
 
 rendeletben állapítsa meg.
 
@@ -1032,6 +1044,7 @@ rendeletben állapítsa meg.
 - i) a felelősségi körébe tartozó állami alapadat-adatbázisok jogszerű felhasználásának és a felhasználás ellenőrzésének rendjét,
 - j) a 6. § (13)–(15) bekezdésében meghatározott szervek részére történő adatszolgáltatás rendjét,
 - k) a 6. § (20) bekezdése alapján a honvédelem térképészeti támogatásáért felelős szerv által a Magyar Honvédség szervezetei részére hálózaton keresztül történő adatszolgáltatás rendjét
+- l) a légi távérzékelés során előállításra kerülő adatokban a honvédelmi célú tartalom meghatározására, módosítására és törlésére vonatkozó szabályozást
 
 rendeletben állapítsa meg.
 
@@ -1066,7 +1079,7 @@ rendeletben állapítsa meg.
 
 41. § A törvény hatálybalépését megelőzően indult eljárásokban az eljárás megindulásakor hatályos rendelkezéseket kell alkalmazni.
 
-41/A. § Az állami ingatlan-nyilvántartási térképi adatbázis tartalmazza mindazt az ingatlan-nyilvántartásba bejegyezhető, természetben vagy területi mértékben meghatározott jogot és tényt, amelynek az állami ingatlan-nyilvántartási térképi adatbázisban történő átvezetését 2024. március 25-től kezdeményezik.
+41/A. § Az állami ingatlan-nyilvántartási térképi adatbázis tartalmazza mindazt az ingatlan-nyilvántartásba bejegyezhető, természetben vagy területi mértékben meghatározott jogot és tényt, amelynek az állami ingatlan-nyilvántartási térképi adatbázisban előzetes nyilvántartásban történő átvezetését az ingatlan-nyilvántartás vezetését támogató informatikai rendszerben kezdeményezték.
 
 #### 33. Hatályon kívül helyező rendelkezés
 

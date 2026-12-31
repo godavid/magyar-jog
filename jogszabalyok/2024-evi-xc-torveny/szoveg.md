@@ -927,7 +927,7 @@ esetén.
 
 határozzon meg.
 
-(4) Felhatalmazást kap az államháztartásért felelős miniszter, hogy rendeletben tegye közzé a 2. melléklet 62. pontja szerinti önkormányzati szolidaritási hozzájárulás önkormányzatonkénti összegét.
+(4)
 
 (5) Felhatalmazást kapnak a nemzetiségpolitikáért megosztott hatáskörben felelős miniszterek, hogy az államháztartásért felelős miniszter egyetértésével rendeletben állapítsák meg a 9. melléklet szerint nyújtott nemzetiségi célú támogatások e törvényben és más jogszabályban nem szabályozott igénybevételének, felhasználásának és elszámolásának részletszabályait.
 
@@ -1120,7 +1120,7 @@ határozzon meg.
 - 1.3.2. A 2023. július 1-jén hatályos iparűzésiadó-rendelettel nem rendelkező önkormányzat esetében egy lakosra jutó iparűzési adóerő-képességként 26 000 forintot kell figyelembe venni, ezen érték és a lakosságszám szorzata az érintett önkormányzat iparűzési adóerő-képességét meghatározó adóalapja.
 - 1.3.3. Az iparűzési adóerő-képességet meghatározó adóalap a fővárosi és a kerületi önkormányzatok között a fővárosi önkormányzat és a kerületi önkormányzatok közötti forrásmegosztásról szóló 2006. évi CXXXIII. törvény tárgyévet megelőző év január 1-jén hatályos 3. §-a, illetve annak melléklete szerint kerül megosztásra. Budapest Főváros lakosságszámaként az egy lakosra jutó iparűzési adóerő-képesség számításakor a fővárosi kerületek együttes lakosságszámát kell figyelembe venni.
 - 1.4. A helyi önkormányzatokért felelős miniszter az általa üzemeltetett elektronikus rendszeren keresztül tárgyév január 15-éig az önkormányzatok számára elérhetővé teszi az e melléklet szerinti jogcímeken az önkormányzatokat megillető összegeket.
-- 1.5. Az e mellékletben szereplő jogcímek szerinti támogatások igénylési és döntési eljárására, valamint az önkormányzati szolidaritási hozzájárulás megállapítására és a nettó finanszírozás keretében történő levonására nem kell alkalmazni az általános közigazgatási rendtartásról szóló 2016. évi CL. törvény (a továbbiakban: Ákr.) szabályait.
+- 1.5. Az e mellékletben szereplő jogcímek szerinti támogatások igénylési és döntési eljárására nem kell alkalmazni az általános közigazgatási rendtartásról szóló 2016. évi CL. törvény (a továbbiakban: Ákr.) szabályait.
 - 1.6. Az e mellékletben szereplő jogcímek szerinti támogatások igénylése és év közbeni módosítása az államháztartásért felelős miniszter által az államháztartásról szóló törvény végrehajtásáról szóló 368/2011. (XII. 31.) Korm. rendelet (a továbbiakban: Ávr.) alapján kiadott tájékoztató és értesítő alapján történik.
 - 1.7. Társult feladatellátás esetén a társulási megállapodás szerinti székhely önkormányzat igényelhet támogatást.
 - 1.8. Amennyiben az önkormányzat az e melléklet szerinti támogatással érintett feladatot intézménye vagy társulás útján látja el, úgy a támogatás és az önkormányzati hozzájárulás összegét a 018030 Támogatási célú finanszírozási műveletek kormányzati funkción biztosítja az intézménye, társulása részére. A támogatással szemben elszámolható szakmai kormányzati funkciókon a ténylegesen a szakmai feladatok ellátásával összefüggő kiadások könyvelhetők.

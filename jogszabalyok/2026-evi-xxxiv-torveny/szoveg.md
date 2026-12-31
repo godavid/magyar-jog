@@ -651,7 +651,7 @@ terjedhet.
 
 (5) A 198. alcím 2026. október 1-jén lép hatályba.
 
-(6) A 196. alcím és a 197. alcím 2027. január 1-jén lép hatályba.
+(6) A 196. alcím és a 197. alcím 2029. január 1-jén lép hatályba.
 
 #### 17. Átmeneti rendelkezések
 

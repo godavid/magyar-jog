@@ -39,7 +39,7 @@ indult eljárást is érteni kell.
 
 (5) Belterületi és külterületi ingatlanból zártkerti ingatlan nem hozható létre.
 
-(6) Minden földrészlet és egyéb önálló ingatlan egyedi azonosítóval rendelkezik. Az egyedi azonosító a település nevét, a fekvést és azon belül a helyrajzi számot tartalmazza.
+(6) Minden földrészlet és egyéb önálló ingatlan egyedi azonosítóval rendelkezik. Az egyedi azonosító a település nevét – ha van, akkor a kerület megjelölésével –, a fekvést és azon belül a helyrajzi számot tartalmazza.
 
 (7) Az ingatlan-nyilvántartás tartalmazza az ingatlanok adatait, az ingatlanhoz kapcsolódó, az ingatlan-nyilvántartásba bejegyezhető jogokat, tényeket, valamint a jogosultként bejegyzett személyek azonosításához szükséges adatokat.
 
@@ -210,9 +210,9 @@ kell nyilvántartani.
 
 (3) Az ingatlanügyi hatóság az ingatlan-nyilvántartással kapcsolatos adatfeldolgozási feladatok ellátásával csak államigazgatási szervet vagy 100%-os állami tulajdonú gazdálkodó szervezetet bízhat meg.
 
-(4) A (3) bekezdésben foglaltaktól eltérően, az ingatlan-nyilvántartás vezetését támogató informatikai rendszer fejlesztése esetén az adatfeldolgozási feladatokat a rendszerfejlesztéshez szükséges mértékben az a nem állami tulajdonú gazdálkodó szervezet is elláthatja, amely a rendszerfejlesztést végzi.
+(4)
 
-(5) Az ingatlan-nyilvántartás vezetését támogató informatikai rendszer használata során az eljáró bíróság, ügyészség, az NVVH vagy hatóság alkalmazottai azonosításához szükséges természetes személyazonosító adatokat át kell adni az ingatlanügyi hatóság részére, amely azokat kizárólag az azonosítás céljából és az eljárás befejezéséig kezeli.
+(5) Az ingatlan-nyilvántartás vezetését támogató informatikai rendszer használata során az ingatlan-nyilvántartás vezetését támogató informatikai rendszer használatára jogszabály alapján jogosult természetes személy, továbbá a jogi személy vagy jogi személyiség nélküli szervezet képviseletében eljáró természetes személy természetes személyazonosító adatait az ingatlanügyi hatóság részére át kell adni. Az ingatlanügyi hatóság az adatokat kizárólag a természetes személy azonosítása és a rendszerben általa végzett műveletek visszakövethetőségének biztosítása céljából, a rendszerhasználat naplózására vonatkozó megőrzési idő időtartamáig kezeli.
 
 ## MÁSODIK RÉSZ — A VÁLTOZÁSOK VEZETÉSÉNEK SZABÁLYAI
 
@@ -228,7 +228,7 @@ kell nyilvántartani.
 
 (2) Az ingatlanügyi hatóság
 
-- a) a végrehajtási jog,
+- a) a végrehajtási jog, az árverés kitűzése,
 - b) a jelzálogjog, önálló zálogjog, átalakításos önálló zálogjog és alzálogjog, valamint
 - c) a jelzálogjog, önálló zálogjog, átalakításos önálló zálogjog és alzálogjog biztosítására szolgáló elidegenítési és terhelési tilalom
 
@@ -256,7 +256,9 @@ a széljegyzett beadványok rangsorára tekintet nélkül törli az ingatlan-nyi
 
 24. § (1) A széljegyzett beadványok intézésének sorrendje valamennyi érdekelt hozzájárulásával megváltoztatható.
 
-(2) A széljegyzett beadványok intézése sorrendjének megváltoztatásához a bejegyzések alapjául szolgáló okiratokban félként szereplő valamennyi érdekelt közokiratba, ügyvéd vagy kamarai jogtanácsos által ellenjegyzett magánokiratba vagy olyan magánokiratba foglalt hozzájárulása szükséges, amelyen az érdekeltek névaláírásának valódiságát bíró vagy közjegyző tanúsítja. A rangsorváltoztatásról az ingatlanügyi hatóság határozat meghozatalával dönt.
+(2) A széljegyzett beadványok intézése sorrendjének megváltoztatásához, ha e törvény másként nem rendelkezik, a bejegyzések alapjául szolgáló okiratokban félként szereplő valamennyi érdekelt közokiratba, ügyvéd vagy kamarai jogtanácsos által ellenjegyzett magánokiratba vagy olyan magánokiratba foglalt hozzájárulása szükséges, amelyen az érdekeltek névaláírásának valódiságát bíró vagy közjegyző tanúsítja. A rangsorváltoztatásról az ingatlanügyi hatóság határozat meghozatalával dönt.
+
+(3) Ha az ügyintézési sorrend megváltoztatásával érintett beadványok valamelyike jelzálogjog, önálló zálogjog vagy átalakításos önálló zálogjog, valamint az ezek biztosítására alapított elidegenítési és terhelési tilalom, elidegenítési tilalom vagy terhelési tilalom bejegyzésére vagy módosítására irányul, a hitelintézetnek az ügyintézési sorrend megváltoztatásához történő hozzájárulása olyan magánokiratba foglaltan is megadható, amelyet a nyilatkozattevő hitelintézet a nevének feltüntetésével szabályszerűen aláírt.
 
 25. § A jog és tény bejegyzésére irányuló kérelmeket az ingatlanügyi hatósághoz történő előterjesztésük időpontjában hatályos jogszabályok szerint kell elintézni.
 
@@ -357,25 +359,23 @@ kerülhet sor.
 - g) a bejegyzett jogosult bejegyzést, törlést engedő feltétlen és visszavonhatatlan nyilatkozatát;
 - h) az okiratban szereplő – a bejegyzéssel közvetlenül érintett – természetes személy állampolgárságra vonatkozó nyilatkozatát, vagy nyilatkozat hiányában – ha rendelkezésre áll – állampolgárságra vonatkozó adatát.
 
-(2) Magánokirat bejegyzés alapjául csak akkor szolgálhat, ha kitűnik belőle a keltezés helye és ideje, az okiratot magyar területi ügyvédi kamara ügyvéd vagy kamarai jogtanácsos tagja ellenjegyzéssel látta el, valamint az okiratban az ügyletkötő félnek, a fél képviselőjének személye nyilvánvalóan beazonosítható, és
+(2) Ha e törvény másként nem rendelkezik, magánokirat bejegyzés alapjául csak akkor szolgálhat, ha kitűnik belőle a keltezés helye és ideje, az okiratot magyar területi ügyvédi kamara ügyvéd vagy kamarai jogtanácsos tagja ellenjegyzéssel látta el, valamint az okiratban az ügyletkötő félnek, a fél képviselőjének személye nyilvánvalóan beazonosítható, és
 
-- a) a papíralapú okiratról készült – a jogi képviselő által az ügyvédi tevékenységről szóló törvény szerint elektronikus okirattá alakítással előállított – elektronikus másolat az ügyletkötő fél, a fél képviselője, valamint a készítő és ellenjegyző személy aláírásképét tartalmazza,
-- b) az elektronikus okiraton az aláíró a minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus aláírását vagy bélyegzőjét helyezte el, és azon időbélyegzőt helyez el, vagy
+- a) a papíralapú okiratról készült elektronikus okirattá alakítással előállított elektronikus másolat az aláíró személy aláírásképét tartalmazza,
+- b) az elektronikus okiraton az aláíró a minősített vagy minősített tanúsítványon alapuló fokozott biztonságú elektronikus aláírását helyezte el, és azon időbélyegzőt helyez el, vagy
 - c) olyan, törvényben vagy kormányrendeletben meghatározott szolgáltatás keretében jött létre, ahol a szolgáltató az okiratot a kiállító azonosításán keresztül a kiállító személyéhez rendeli és a személyhez rendelést a kiállító saját kezű aláírására egyértelműen visszavezethető adattal együtt vagy az alapján hitelesen igazolja; továbbá a szolgáltató az egyértelmű személyhez rendelésről kiállított igazolást elektronikus dokumentumba kapcsolt, elválaszthatatlan záradékba foglalja, és azt az okirattal együtt legalább fokozott biztonságú elektronikus bélyegzővel és legalább fokozott biztonságú időbélyegzővel látja el.
 
-(3) A papíralapú köz- és magánokirat kizárólag abban az esetben fogadható el az ingatlan-nyilvántartási bejegyzés alapjául, ha azt a szerkesztő ügyvéd, kamarai jogtanácsos vagy közjegyző elektronikus okirattá alakította.
+(3) Elektronikus úton történő benyújtás esetén a papíralapú köz- és magánokirat kizárólag abban az esetben fogadható el az ingatlan-nyilvántartási bejegyzés alapjául, ha azt az arra jogszabályban feljogosított személy elektronikus okirattá alakította.
 
 (4) Nem alkalmas bejegyzésre az olyan okirat, amelyen a készítő és ellenjegyző ügyvéd, kamarai jogtanácsos, illetve a közokiratba foglaló közjegyző szerződő félként van feltüntetve.
 
 (5) Ha az átalakításos önálló zálogjog bejegyzése iránti eljárásban benyújtott okirat nem tartalmazza a zálogkötelezett (1) bekezdés a) pont ab) alpontja szerinti személyi azonosítóját, akkor ezt az ingatlanügyi hatóság a személyiadat- és lakcímnyilvántartásból, hivatalból pótolja.
 
-36. § (1) Ha az okiratot a nyilatkozattevő helyett meghatalmazott írta alá, a meghatalmazást az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott tartalommal és módon, elektronikus űrlapon kell megszerkeszteni és hitelesíteni, ha
+(6) Jelzálogjogra, önálló zálogjogra vagy átalakításos önálló zálogjogra, valamint az ezek biztosítására alapított elidegenítési és terhelési tilalomra, elidegenítési tilalomra vagy terhelési tilalomra vonatkozó változás bejegyzése olyan – ügyvéd vagy kamarai jogtanácsos által nem ellenjegyezett – magánokirat alapján is teljesíthető, amelyet a nyilatkozattevő hitelintézet a nevének feltüntetésével szabályszerűen aláírt.
 
-- a) az ügyleti meghatalmazás korlátozást nem tartalmaz,
-- b) az ügyleti meghatalmazás az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott valamely korlátozást tartalmazza,
-- c) az ügyleti meghatalmazás a b) pont szerinti korlátozáson kívül egyéb korlátozást is tartalmaz.
+36. § (1) Ha az okiratot a nyilatkozattevő helyett meghatalmazott írta alá, az ügyleti meghatalmazást az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott tartalommal és módon, elektronikus űrlapon kell megszerkeszteni és hitelesíteni.
 
-(2) Ha az okiratot a nyilatkozattevő helyett meghatalmazott írta alá és az ügyleti meghatalmazás az (1) bekezdés c) pontja szerinti korlátozást is tartalmaz, a kérelem kizárólag sommás vagy teljes eljárás keretében bírálható el.
+(2) Ha az okiratot a nyilatkozattevő helyett meghatalmazott írta alá, a kérelem kizárólag sommás vagy teljes eljárás keretében bírálható el.
 
 (3) Írásra vagy olvasásra képtelen, illetve a magyar nyelvet nem értő személy jognyilatkozata alapján a jogügylet akkor kerülhet bejegyzésre, ha a jognyilatkozat megfelel a 35. § (2) bekezdésében, valamint a Ptk. 6:7. § (4) bekezdésében előírt feltételeknek.
 
@@ -428,9 +428,17 @@ kerülhet sor.
 
 #### 20. Általános szabályok
 
-42. § (1) A jogok és tények bejegyzésére irányuló, kérelemre induló eljárásokban a jogi képviselet kötelező. Jogi képviselőként az ingatlanügyi hatósági eljárásban ügyvédi kamarai nyilvántartásba bejegyzett eljárási jogosultsággal rendelkező ügyvéd vagy kamarai jogtanácsos, valamint a fél képviseletében a közjegyzőkről szóló 1991. évi XLI. törvény (a továbbiakban: Kjtv.) alapján eljáró közjegyző járhat el.
+42. § (1) A jogok és tények bejegyzésére irányuló, kérelemre induló eljárásokban, ha e törvény másként nem rendelkezik, a jogi képviselet kötelező. Jogi képviselőként az ingatlanügyi hatósági eljárásban ügyvédi kamarai nyilvántartásba bejegyzett eljárási jogosultsággal rendelkező ügyvéd vagy kamarai jogtanácsos, valamint a fél képviseletében a közjegyzőkről szóló 1991. évi XLI. törvény (a továbbiakban: Kjtv.) alapján eljáró közjegyző járhat el.
+
+(1a) A jogi képviselet nem kötelező, ha a jelzálogjog, önálló zálogjog vagy átalakításos önálló zálogjog, valamint az ezek biztosítására alapított elidegenítési és terhelési tilalom, elidegenítési tilalom vagy terhelési tilalom bejegyzését, módosítását vagy törlését hitelintézet kéri.
+
+(1b) A széljegyzett beadványok ügyintézési sorrendjének a megváltoztatása iránti kérelem esetén a jogi képviselet nem kötelező, ha az ügyintézési sorrend megváltoztatásával érintett beadványok valamelyike jelzálogjog, önálló zálogjog vagy átalakításos önálló zálogjog, valamint az ezek biztosítására alapított elidegenítési és terhelési tilalom, elidegenítési tilalom vagy terhelési tilalom bejegyzésére irányul, és az ügyintézési sorrend megváltoztatását valamennyi érintett képviseletében eljárva hitelintézet kéri.
+
+(1c) A jogi képviselet nem kötelező, ha a fővárosi vagy megyei kormányhivatal feladat- és hatáskörében eljárva terjeszt elő jog vagy tény változásának bejegyzésére irányuló kérelmet.
 
 (2) A beadványokat az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározott – az ingatlanügyi hatóság által biztosított – elektronikus űrlap alkalmazásával kell benyújtani.
+
+(3) Az (1a) és (1b) bekezdésben meghatározott ügyekben a beadványok elektronikus űrlapon történő benyújtását a hitelintézet képviseletében olyan személy, aki a hitelintézet képviseletére a Ptk. 3:30. § (3) bekezdése szerint jogosult, a hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII. törvény 141. § (2) bekezdésétől eltérően önállóan végezheti.
 
 43. § A kérelemhez csatolni kell a bejegyzés alapjául szolgáló okiratot, közjegyzői okirat esetén a közjegyzői okirat elektronikus hiteles kiadmányát, amelynek tartalmaznia kell jogszabályban meghatározott esetekben az okiratra vezetett záradékot. A kérelemhez csatolni kell továbbá a bejegyzéshez szükséges egyéb iratokat is.
 
@@ -444,18 +452,18 @@ kerülhet sor.
 
 (5) Ha az ingatlan tulajdoni lapján társasházi építményi jogra vonatkozó bejegyzés szerepel, a társasház alapítása iránti kérelem nem vonható vissza.
 
-45. § Amennyiben a bejegyzett jog törlése hivatalból elmaradt, nem kell okiratot csatolni a törlés iránti kérelemhez, ha a haszonélvezeti, a tartási, gondozási vagy az életjáradéki jog, továbbá a használat jogának a jogosult elhalálozása következtében történő megszűnése a személyiadat- és lakcímnyilvántartásban szereplő adatokból kétségtelenül megállapítható.
+#### 45. §
 
 #### 21. Az eljárás megindítása
 
 46. § (1) A beadványnak, ahhoz, hogy széljegyezhető legyen, legalább tartalmaznia kell:
 
 - a) az érintett nevét, valamint
-  - aa) a 8. § (1) bekezdés b) pontja szerinti további természetes személyazonosító adatait és magyarországi értesítési címét a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá nem tartozó természetes személy esetében,
+  - aa) a 8. § (1) bekezdés b) pontja szerinti további természetes személyazonosító adatait és – ha rendelkezésre áll – magyarországi értesítési címét a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá nem tartozó természetes személy esetében,
   - ab) további természetes személyazonosító adatait vagy a személyi azonosítóját a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény hatálya alá tartozó természetes személy esetében,
   - ac) székhelyét – székhely hiányában magyarországi értesítési címét – a cégjegyzékbe bejegyzett jogi személy kivételével a jogi személy és jogi személyiség nélküli szervezet esetében,
   - ad) cégjegyzékszámát a cégjegyzékbe bejegyzett jogi személy esetében;
-- b) az érintett település megnevezését;
+- b) az érintett település megnevezését – a fővárosban a kerület megjelölésével –;
 - c) az érintett ingatlan fekvését és helyrajzi számát; valamint
 - d) annak a jognak, ténynek vagy adatnak a megjelölését, amelynek bejegyzését, módosítását, törlését kérik.
 
@@ -503,12 +511,14 @@ széljegyzésre alkalmatlan, az ingatlanügyi hatóság elektronikus igazolást 
 
 (9) Az ingatlanügyi hatóság az 59. § (3) bekezdése szerinti intézkedésével egyidejűleg az ingatlan-nyilvántartási eljárást a hatósági felhívást kiadó hatóság válaszáig, de legfeljebb az ingatlanügyi hatóság tájékoztató levelének a hatósági felhívást kiadó hatóság általi átvételétől számított hatvanadik napig felfüggeszti.
 
+(10) Ha a tulajdonjog-fenntartáshoz kapcsolódó vevői jog vagy jövőbeli épületre vonatkozó vevői jog bejegyzését követően benyújtott beadvány alapján indult eljárást az ingatlanügyi hatóság az (1) bekezdés a) pontja alapján felfüggesztette, és a felfüggesztés időtartama alatt a beadványt visszavonják, az ingatlanügyi hatóság a beadvány alapján indult eljárást az (1) bekezdés a) pontja szerinti időpontot megelőzően megszünteti.
+
 #### 23. A kérelem elutasítása vagy visszautasítása
 
 49. § (1) Nem alkalmas hiánypótlásra a kérelem, és el kell utasítani, ha ahhoz, hogy a változás bejegyezhető legyen,
 
-- a) a bejegyzés alapjául szolgáló okirat tartalmát kellene módosítani, vagy az abban megjelölt jogcímet kellene pótolni,
-- b) a szerződő vagy jogosult, illetve kötelezett felek személyét kellene megváltoztatni,
+- a) a bejegyzés alapjául szolgáló okirat tartalmát kellene módosítani vagy az okiratban a jogcímet kellene pótolni, és az 51. § a) pontja alkalmazásának feltételei nem állnak fenn,
+- b) a bejegyzés alapjául szolgáló okiratban a szerződő vagy jogosult vagy a kötelezett felek személyét kellene megváltoztatni, és az 51. § a) pontja alkalmazásának feltételei nem állnak fenn,
 - c) a település megjelölését, az ingatlan fekvését vagy helyrajzi számát kellene megváltoztatni, illetve pótolni,
 - d) a szerződő, a jogosult, illetve kötelezett felek bármelyikének a nyilvánvalóan azonosítható aláírását kellene utólag pótolni,
 - e) az okirat ellenjegyezéséről, az aláírás közjegyzői hitelesítéséről, tanúk általi aláírásáról kellene gondoskodni,
@@ -680,7 +690,7 @@ az ingatlanügyi hatóság határozatában megállapítja, hogy a hatósági fel
 
 61. § (1) Az ingatlanok címadatát – a közterület ingatlanok kivételével – az ingatlan-nyilvántartás a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvényben (a továbbiakban: Dáptv.) meghatározott központi címregiszterből (a továbbiakban: KCR) történő automatikus adatátvétel útján származtatott adatként tartalmazza. Az ingatlan címadata a KCR-ből történő automatikus adatátvétel (a továbbiakban: címadatátvétel) útján válik az ingatlan-nyilvántartás részévé.
 
-(2) Az ingatlanügyi hatóság a központi címregiszterről és címkezelésről szóló kormányrendeletben meghatározott ingatlanokra vonatkozóan az alábbi változások bejegyzéséről rendelkező – szövetkezeti házi vagy társasházi ingatlan esetén az alapszabályban, illetve az alapító okiratban megjelölt, emeletet és ajtószámot tartalmazó – határozat, a címkoordinátákat és az ingatlan-nyilvántartási azonosító kódot is tartalmazó adatlap, valamint az ingatlanügyi hatóság által érvényes záradékkal ellátott változási vázrajz megküldésével tájékoztatja a címképző szervet:
+(2) Az ingatlanügyi hatóság a digitális szolgáltatások, a digitális állampolgárság szolgáltatások és támogató szolgáltatások részletes műszaki követelményeiről szóló kormányrendeletben meghatározott ingatlanokra vonatkozóan az alábbi változások bejegyzéséről rendelkező – szövetkezeti házi vagy társasházi ingatlan esetén az alapszabályban, illetve az alapító okiratban megjelölt, emeletet és ajtószámot tartalmazó – határozat, a címkoordinátákat és az ingatlan-nyilvántartási azonosító kódot is tartalmazó adatlap, valamint az ingatlanügyi hatóság által érvényes záradékkal ellátott változási vázrajz megküldésével tájékoztatja a címképző szervet:
 
 - a) telekalakítás (ideértve a kisajátítási eljárásban történt változást is),
 - b) épületek feltüntetése, módosítása és törlése,
@@ -958,6 +968,10 @@ kéri.
 
 (3) A (2) bekezdés szerinti jogszabálysértés megállapítása esetén a figyelmeztetés szankció alkalmazása kizárt.
 
+74/A. § (1) Az adatbázisban történt lekérdezésekről, a lekérdezések időpontjának, a lekérdezett tulajdonilap-tartalomnak, a digitális azonosító tulajdonosa nevének, rendszerben definiált azonosítójának – amely nem lehet azonos az adóazonosító jellel, a társadalombiztosítási azonosító jellel és a személyi azonosítóval – feltüntetésével az ingatlan-nyilvántartás vezetését támogató informatikai rendszer üzemeltetője – írásbeli kérelemre vagy megkeresésre – adatszolgáltatást teljesít a lekérdezéssel érintett ingatlanra a lekérdezés időpontjában bejegyzett jogosult vagy a 73. § (5) bekezdés a) és b) pontja szerinti szervezetek részére.
+
+(2) Az adatszolgáltatást a rendszer üzemeltetője írásban vagy elektronikus úton teljesíti.
+
 #### 42. Tulajdonilap-másolat szolgáltatása
 
 75. § (1) A tulajdonilap-másolat a tulajdoni lap e törvény felhatalmazása alapján kiadott kormányrendeletben megjelölt adatait tartalmazó hatósági bizonyítvány.
@@ -1009,9 +1023,10 @@ kéri.
 
 - a) a jogosult neve,
 - b) a jogosult lakcíme, székhelye,
-- c) a bejegyző, illetve a törlő határozat száma,
-- d) a jogosult javára bejegyzett tulajdoni hányad, illetve vagyonkezelői hányad,
-- e) az az utalás, amely jelzi, hogy a tulajdonilap-másolat III. részére bejegyzett jog vagy tény mely jogot érinti.
+- c) a bejegyző, valamint a törlő határozat száma,
+- d) a jog vagy tény tulajdonilap-másolaton feltüntetett tartalma,
+- e) a jogosult javára bejegyzett tulajdoni hányad, valamint vagyonkezelői hányad és
+- f) az az utalás, amely jelzi, hogy a tulajdonilap-másolat III. részére bejegyzett jog vagy tény mely jogot érinti.
 
 (5) Ha az igénylő ügyleti tulajdonilap-másolat vagy tulajdonosi földkönyv igénylésére is jogosult, akkor a (4) bekezdés szerinti adatok a jogosult valamennyi természetes személyazonosító adatával kiegészítve szolgáltathatók.
 
@@ -1039,6 +1054,14 @@ kéri.
 biztosítja.
 
 (2) A földmérési és térinformatikai államigazgatási szerv az (1) bekezdés a) és b) pontja szerinti határozatában állapítja meg a kérelmező által – a kérelemben megjelölt jogszabályok alapján – igénybe vehető díjmentességek körét.
+
+#### 45/A. Változásfigyelési szolgáltatás
+
+86/A. § (1) Az ingatlanügyi hatóság regisztrációs kérelem alapján változásfigyelést biztosít, amelynek keretében a szolgáltatást igénybe vevő személy értesítést kap a változásfigyelési szolgáltatás iránti regisztrációs kérelemben megjelölt ingatlan tulajdoni lapját érintő változásokról.
+
+(2) A változásfigyelési szolgáltatás részletes szabályait az e törvény végrehajtására kiadott kormányrendeletállapítja meg.
+
+(3) A változásfigyelési szolgáltatás nem minősül hatósági eljárásnak. A változásfigyelési szolgáltatás során a tulajdonilap-másolatról szolgáltatott információ az ingatlan-nyilvántartás tartalmáról tanúsító erővel nem rendelkezik.
 
 #### 46. Ingatlan-nyilvántartási térképi adatbázis
 
@@ -1076,7 +1099,12 @@ biztosítja.
 - 1. a kiskorú javára megállapított tartásdíj biztosítására szolgáló jelzálogjog bejegyzésére irányuló eljárás;
 - 2. a jogosult nevének és lakcímének (székhelyének, üzemi központjának) bejelentése;
 - 3. a lakáscélú állami támogatást biztosító jelzálogjog, valamint ezzel összefüggően a magyar állam mint a jelzálogjog jogosultja javára a jelzálogjog megszűnéséig fennálló elidegenítési és terhelési tilalom ingatlan-nyilvántartási bejegyzése, illetve törlése iránti eljárás;
-- 4. az olyan jog vagy tény törlésére irányuló kérelem, amelynek megszűnése az ingatlan-nyilvántartásból kétségtelenül megállapítható;
+- 4. az olyan jog vagy tény törlésére irányuló eljárás, amelynek megszűnése
+  - a) az ingatlan-nyilvántartásból vagy
+  - b) a személyiadat- és lakcímnyilvántartás és az ingatlan-nyilvántartás adataiból együtt
+
+kétségtelenül megállapítható;
+
 - 5. a lakástörvény alapján vételi, elővásárlási joggal rendelkező személy részére elidegenített önkormányzati vagy állami tulajdonban álló lakás tulajdonjogának, haszonélvezeti jogának, továbbá az ezzel összefüggő elidegenítési és terhelési tilalomnak, valamint jelzálogjognak az ingatlan-nyilvántartási bejegyzésével vagy törlésével kapcsolatos eljárás;
 - 6. a birtokösszevonási célú földcsere keretében létrejött megállapodáson alapuló tulajdonosváltozás ingatlan-nyilvántartási bejegyzése;
 - 7. a végrehajtási eljárásban az árverés, nyilvános pályázat kitűzése tényének és időpontjának bejegyzésére, valamint az árverés sikertelensége és a pályázat eredménytelensége esetén annak törlésére irányuló eljárás;
@@ -1121,6 +1149,8 @@ bejegyzésére, módosítására, törlésére irányul;
 - 22. a bányatelek jogi jelleg törlésére irányuló eljárás.
 - 23. az építmény feltüntetésére, valamint az elbontott építmény törlésére irányuló eljárás.
 - 24. a föld tulajdonjogának átruházására irányuló szerződés benyújtása tényének bejegyzésére és törlésére irányuló eljárás.
+- 25. a perbejegyzés bejegyzésére és törlésére irányuló eljárás a kapcsolódó eljárásfelfüggesztéssel együtt;
+- 26. a Nemzeti Adó- és Vámhivatal által folytatott végrehajtási eljárásban bejegyeztetett jelzálogjog és végrehajtási jog törlésére irányuló eljárás.
 
 89. § (1) A mentesség fennállásáról a kérelmező az eljárás megindításakor köteles nyilatkozni. A mentesség jogszerűségének fennállását az ingatlanügyi hatóság az ingatlan-nyilvántartási eljárás során vagy az eljárás lezárását követően, az igazgatási szolgáltatási díj mentességének utólagos ellenőrzésére irányuló, hivatalból indított eljárása során vizsgálja.
 

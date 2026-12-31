@@ -255,8 +255,8 @@ veszélyezteti, azok megismerése iránti igény teljesítését az e bekezdésb
 
 (5) Az adatok megismerése iránti igény teljesíthetőségéről
 
-- a) a (4) bekezdés a) pont tekintetében a külgazdasági ügyekért felelős miniszter,
-- b) a (4) bekezdés b) pontja tekintetében a külgazdasági ügyekért felelős miniszter, a honvédelmi miniszter véleményének kikérését követően
+- a) a (4) bekezdés a) pontja tekintetében a külpolitikáért felelős miniszter – a külgazdasági ügyekért felelős miniszter véleményének kikérését követően –,
+- b) a (4) bekezdés b) pontja tekintetében a külpolitikáért felelős miniszter – a honvédelemért felelős miniszter véleményének kikérését követően –
 
 dönt.
 

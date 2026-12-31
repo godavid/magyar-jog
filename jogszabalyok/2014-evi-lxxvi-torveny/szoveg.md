@@ -106,16 +106,16 @@ a következő törvényt alkotja:
 - f) tudomány- és gazdaságdiplomáciai eszközökkel elősegíti a Magyarországon létrehozott kutatás-fejlesztési és innovációs eredmények – hazai érdekekkel összhangban álló – külföldi hasznosítását,
 - g) programokat, intézkedéseket kezdeményez a kutatás-fejlesztés és innováció hazai infrastruktúrájának kiépítésére, a nyílt tudományos digitális adatállományok, adattárházak létrehozását szolgáló eszközök fejlesztésére, valamint a nemzetgazdasági jelentőségű kutatás-fejlesztési és innovációs feladatok megoldására, különös figyelemmel az ipar, a gazdaság és a társadalom digitális átalakulását célzó programok felkarolására, a mesterséges intelligencia kihívásainak és elterjesztésének támogatására,
 - h) gondoskodik a programok és projektek közfinanszírozású támogatására fordított források összehangolását, számbavételét, átláthatóságát teljeskörűen és egységes rendben biztosító, a nyilvánosság tájékoztatásához és az ország nemzetközi adatszolgáltatási kötelezettségei teljesítéséhez szükséges tervezési, felhasználási és elszámolási szabályok kialakításáról és alkalmazásáról,
-- i) a tudománypolitika koordinációjáért felelős miniszteren keresztül koordinálja a tudományos és technológiai diplomáciai tevékenységet,
+- i) a tudománypolitika koordinációjáért felelős miniszteren (a továbbiakban: miniszter) keresztül koordinálja a tudományos és technológiai diplomáciai tevékenységet,
 - j) közfinanszírozású támogatás útján támogatja az innovatív vállalkozásokat és az innovatív tevékenységet folytató gazdasági szereplőket,
 - k) a kutatás-fejlesztés és a technológiai innováció közfinanszírozású támogatásának eszközével ösztönzi a digitális ökoszisztéma fejlődését.
 - l) közfinanszírozású támogatás útján gondoskodik a nemzeti laboratóriumok hazai rendszerének kialakításáról és működésük támogatásáról.
 
-(2) A Kormány a kutatási-fejlesztés és az innováció közfinanszírozású támogatásával kapcsolatos feladatokat a tudománypolitika koordinációjáért felelős miniszter útján látja el.
+(2) A Kormány a kutatási-fejlesztés és az innováció közfinanszírozású támogatásával kapcsolatos feladatokat a miniszter útján látja el.
 
 (3) A Kormány a kutatás-fejlesztés és innováció közfinanszírozású támogatását elsődlegesen a Nemzeti Kutatási, Fejlesztési és Innovációs Alapból (a továbbiakban: NKFI Alap) biztosítja. A Kormány által az NKFI Alapból központilag biztosított személyi jellegű kutatói pályázatok nem foglalják magukban a felsőoktatási intézmények doktori iskoláiban doktori képzésben részt vevők állami ösztöndíját.
 
-5. § (1) A tudománypolitika koordinációjáért felelős miniszter koordinálásával a miniszterek, a Magyar Tudományos Akadémia (a továbbiakban: MTA) elnöke és a HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) elnöke feladatkörükben részt vesznek a kormányzati KFI stratégia és eszközrendszere kidolgozásában, valamint megvalósításában.
+5. § (1) A miniszter koordinálásával a miniszterek, a Magyar Tudományos Akadémia (a továbbiakban: MTA) elnöke és a HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) elnöke feladatkörükben részt vesznek a kormányzati KFI stratégia és eszközrendszere kidolgozásában, valamint megvalósításában.
 
 (2) A miniszterek, a Kormány által kijelölt szerv vezetője, az MTA elnöke feladatkörükben együttműködve
 
@@ -131,7 +131,7 @@ a következő törvényt alkotja:
 - b) elősegítik a kutatás-fejlesztési és innovációs eredmények hasznosítását, kutatás-fejlesztési célú szakmai együttműködések és innovációs hálózatok kialakítását, működését,
 - c) a szakterületükre irányuló támogatott kutatás-fejlesztési és innovációs programok tekintetében részt vesznek a tartalmi követelmények, a támogatási feltételek és az értékelési mutatók meghatározásában.
 
-(3) A miniszterek, az MTA elnöke és a HUN-REN elnöke feladatkörükben együttműködve a tudománypolitika koordinációjáért felelős miniszter véleményének kikérésével gondoskodnak a felelősségi körükbe tartozó kutatás-fejlesztési és innovációs feladatok ellátásához szükséges források tervezéséről, rendelkezésre bocsátásáról, kezeléséről és felhasználásáról, valamint annak ellenőrzéséről.
+(3) A miniszterek, az MTA elnöke és a HUN-REN elnöke feladatkörükben együttműködve a miniszter véleményének kikérésével gondoskodnak a felelősségi körükbe tartozó kutatás-fejlesztési és innovációs feladatok ellátásához szükséges források tervezéséről, rendelkezésre bocsátásáról, kezeléséről és felhasználásáról, valamint annak ellenőrzéséről.
 
 6. § (1) A Kormány – a Magyar Kreatívipari Tanács útján – elősegíti a hazai kreatívipari ágazat fejlesztését, valamint a kreatívipari alkotók, vállalkozások és gyártók helyzetének javítását. A Magyar Kreatívipari Tanácsot a Kormány által kijelölt szerv működteti.
 
@@ -153,40 +153,78 @@ a következő törvényt alkotja:
 
 #### 10. §
 
-### III/A. Fejezet — A NEMZETI TUDOMÁNYPOLITIKAI TANÁCS
+### III/A. Fejezet — A MAGYAR TUDOMÁNYPOLITIKAI TANÁCS
 
-#### 6/A. A Nemzeti Tudománypolitikai Tanács jogállása és feladatai
+#### 6/A. A Magyar Tudománypolitikai Tanács jogállása és feladatai
 
-10/A. § (1) A Nemzeti Tudománypolitikai Tanács (a továbbiakban: NTT) az NKFI Alap működésének szakmai felügyeletében közreműködő és a Kormány kutatás-fejlesztési és innovációs tevékenységét támogató véleményező testület.
+10/A. § (1) A Magyar Tudománypolitikai Tanács (a továbbiakban: MTT) az NKFI Alap működésének szakmai felügyeletében közreműködő és a Kormány kutatás-fejlesztési és innovációs tevékenységét támogató véleményező testület. Az MTT működésének részletes szabályai az MTT ügyrendjében kerülnek megállapításra, amelyet az MTT maga fogad el.
 
-(2) Az NTT 12 tagból áll. Az NTT elnöke a tudománypolitika koordinációjáért felelős miniszter. Az NTT társelnökét és további tagjait – az elnök javaslatára – a miniszterelnök kéri fel, nevezi ki és vonja vissza kinevezésüket. A kinevezés három évre szól és több alkalommal meghosszabbítható. A kinevezett tagokat a hazai állami, gazdasági és tudományos szféra meghatározó szereplői közül kell kiválasztani a következők szerint: három tagot a gazdasági szféra, négy tagot a tudományos szféra és három tagot az állami szféra szereplői közül, egy tagot pedig a HUN-REN tagjai közül kell kinevezni.
+(2) Az MTT 11 tagból áll. Az MTT tagjait – a miniszter javaslatára – a miniszterelnök kéri fel, nevezi ki és vonja vissza kinevezésüket. A tagok kinevezése három évre szól és több alkalommal meghosszabbítható. A tagokat a hazai állami, gazdasági és tudományos szféra meghatározó szereplői közül kell kiválasztani a következők szerint: három tagot a gazdasági szféra, négy tagot a tudományos szféra és három tagot az állami szféra szereplői közül, egy tagot pedig az MTA tagjai közül kell kinevezni. A tagok maguk közül elnököt választanak.
 
-10/B. § Az NTT
+10/B. § Az MTT
 
 - a) véleményt nyilvánít az NKFI Alap felhasználásainak elveiről, módjáról, valamint a Kormány által jóváhagyott szakpolitikai stratégiákkal összhangban javaslatot tesz a támogatandó kutatási főirányokra, tématerületekre,
 - b) véleményezi az NKFI Alap éves programstratégiáját, versenypályázati felhívásait és éves szakmai beszámolóját, figyelemmel kíséri az NKFI Alap felhasználását,
 - c) ajánlásokat fogalmaz meg és állást foglal a kutatás-fejlesztéssel és az innovációval összefüggő, stratégiai jelentőségű kérdésekről,
 - d) véleményezi az elé terjesztett szakpolitikai dokumentumokat,
 - e) véleményezi a kutatás-fejlesztéssel és az innovációval összefüggő jogszabályok, intézkedések tervezetét,
-- f) – a tudománypolitika koordinációjáért felelős miniszter útján – javaslatot tesz a Kormány részére a kutatás-fejlesztés és az innováció jogszabályi környezetének kialakítására és módosítására.
+- f) – a miniszter útján – javaslatot tesz a Kormány részére a kutatás-fejlesztés és az innováció jogszabályi környezetének kialakítására és módosítására.
 
-#### 6/B. A Nemzeti Tudománypolitikai Tanács működése
+#### 6/B. A Magyar Tudománypolitikai Tanács működése
 
-10/C. § Az NTT működésével kapcsolatos titkársági feladatokat a Kormány által kijelölt szerv látja el tudománypolitika koordinációjáért felelős miniszter szakmai felügyelete mellett.
+10/C. § Az MTT működésével kapcsolatos titkársági feladatokat a Kormány által kijelölt szerv látja el a miniszter szakmai felügyelete mellett.
 
 ### III/B. Fejezet — A KUTATÁSI KIVÁLÓSÁGI TANÁCS
 
 #### 6/C. A Kutatási Kiválósági Tanács jogállása, feladatai, működése
 
-10/D. § (1) A Kutatási Kiválósági Tanács (a továbbiakban: KKT) a kiválósági alapú, az NKFI Alap Kutatási Alaprészének terhére nyújtott támogatásokkal összefüggő feladatok ellátását végző döntés-előkészítő testület.
+10/D. § (1) A Kutatási Kiválósági Tanács (a továbbiakban: KKT) a kiválósági alapú, az NKFI Alap Kutatási Alaprészének terhére nyújtott támogatásokkal összefüggő feladatok ellátását végző döntés-előkészítő testület, amely e törvényben meghatározottak szerint részt vesz az NKFI Alap Kutatási Alaprészének felhasználásával kapcsolatos döntések meghozatalában.
 
-(1a) A KKT tesz javaslatot az NKFI Alap éves programstratégiájában a Kutatási Alaprész keretében meghirdetendő pályázatokra és azok keretösszegére a tudománypolitika koordinációjáért felelős miniszter által meghatározott pénzügyi keretek alapján.
+(1a) A KKT tesz javaslatot az NKFI Alap éves programstratégiájában a Kutatási Alaprész keretében meghirdetendő pályázatokra és azok keretösszegére a miniszter által meghatározott pénzügyi keretek alapján.
 
-(2) A KKT hét tagból áll. A KKT elnökére és tagjaira a tudománypolitika koordinációjáért felelős miniszter, a HUN-REN elnöke, valamint az MTA elnöke közös javaslatot tesz. A KKT elnökét és tagjait a tudománypolitika koordinációjáért felelős miniszter kéri fel, nevezi ki és vonja vissza a kinevezésüket. A kinevezés 6 évre szól és egy alkalommal meghosszabbítható. A KKT elnöke és tagjai tiszteletdíjra jogosultak, amelyet a tudománypolitika koordinációjáért felelős miniszter állapít meg.
+(2) A KKT 7 tagból áll. A KKT elnökét és tagjait a Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületének elnöke, az MTA elnöke, valamint a Magyar Rektori Konferencia elnöke közös javaslata alapján a miniszter kéri fel, nevezi ki a (2a) bekezdés szerinti feltételek fennállása esetén és vonja vissza kinevezésüket a (2e) bekezdésben meghatározott esetekben. Az elnök bármely tudományterületet képviselhet. A tagokat úgy kell kiválasztani, hogy az élettudományok, a természettudományok két-két képviselője, valamint a társadalom- és bölcsészettudományok egy-egy képviselője helyet kapjon. A tagok kinevezése három évre szól és egy alkalommal meghosszabbítható.
+
+(2a) A KKT tagjává az nevezhető ki, aki
+
+- a) a (2) bekezdésben meghatározott tudomány művelője,
+- b) büntetlen előéletű, és
+- c) vonatkozásában összeférhetetlenség nem áll fenn.
+
+(2b) A (2a) bekezdés b) pontjában meghatározott feltétel fennállását a kinevezésre jelölt személy a kinevezése előtt hatósági bizonyítvánnyal igazolja. A miniszter indokolt esetben a kinevezést követően felhívhatja a KKT tagját arra, hogy a (2a) bekezdés b) pontja szerinti feltétel fennállását – a miniszter által meghatározott, legfeljebb 30 napos határidőn belül – hatósági bizonyítvánnyal igazolja.
+
+(2c) A kinevezésre jelölt személy a kinevezése előtt írásban nyilatkozik arról, hogy a (2f) bekezdés szerinti összeférhetetlenség vele szemben nem áll fenn.
+
+(2d) A KKT elnöke és tagjai tiszteletdíjra jogosultak, amelyet a miniszter állapít meg. A tagok és az elnök tiszteletdíja nem lehet magasabb a mindenkori garantált bérminimum kétszeresénél.
+
+(2e) A KKT elnökének vagy tagjának kinevezése akkor vonható vissza, ha
+
+- a) megbízatásából eredő lényeges kötelezettségeit neki felróható okból, ismételt írásbeli felszólítás ellenére nem teljesíti,
+- b) a megbízatásából eredő kötelezettségeit 60 napot meghaladóan ellátni képtelen,
+- c) a vele szemben felmerült összeférhetetlenségi okot annak tudomásszerzésétől vagy az erre vonatkozó írásbeli felszólítás kézhezvételétől számított harminc napon belül nem szünteti meg, vagy
+- d) a tudományetikai követelmények súlyos megsértését az MTA illetékességgel rendelkező szervezeti egysége megállapította.
+
+(2f) A KKT elnöke és tagja nem lehet az, aki
+
+- a) a Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületének elnöke,
+- b) országgyűlési képviselő,
+- c) a kormányzati igazgatásról szóló 2018. évi CXXV. törvény (a továbbiakban: Kit.) szerinti politikai felsővezető,
+- d) a Kit. szerinti kormánybiztos vagy miniszterelnöki biztos,
+- e) a Kit. szerinti miniszteri biztos,
+- f) a Kit. szerinti szakmai felsővezető,
+- g) a Kit. szerinti szakmai vezető, vagy
+- h) a különleges jogállású szervekről és az általuk foglalkoztatottak jogállásáról szóló 2019. évi CVII. törvény szerinti szervnél foglalkoztatott köztisztviselő.
 
 (3) A KKT munkáját titkárság segíti. A KKT működési költségeit az NKFI Alap Kutatási Alaprész terhére szükséges biztosítani.
 
 (4) A KKT a munkájának segítése céljából testületeket hozhat létre.
+
+(5) Az NKFI Alap Kutatási Alaprésze terhére megvalósuló pályázati felhívásokra beérkező pályázatok ellenőrzése és elbírálása a 25. §-ban meghatározottak szerint történik azzal, hogy
+
+- a) a KKT által a tudományos szakmai értékelés eredményeként kialakított rangsortól való eltérésre kizárólag jogszabálysértés, összeférhetetlenség, a rendelkezésre álló forrás elégtelensége vagy törvényben meghatározott egyéb ok fennállása esetén kerül sor azzal, hogy az eltérésről részletes írásbeli indokolást a Kormány által kijelölt szerv a honlapján közzéteszi,
+- b) az értékelő testületek és szakértői csoportok vezetőit a Kormány által kijelölt szerv vezetőjének javaslata alapján a miniszter – a KKT egyetértésével – kéri fel,
+- c) a 25. § (4) bekezdése szerinti eljárásrendet a miniszter a KKT egyetértésével hagyja jóvá, azzal, hogy a KKT javaslatától jogszabálysértés esetén a miniszter eltérhet, de az eltérést részletesen indokolnia kell.
+
+(6) Az (5) bekezdés c) pontja szerinti eljárásrendben biztosítani kell, hogy az értékelő testületek és szakértői csoportok tudományterületi összetétele a benyújtott pályázatokhoz igazodjon, és az értékelési szempontok figyelembe vegyék az egyes tudományterületek sajátos publikációs kultúráját és kutatási eredményeit.
 
 #### 10/E. §
 
@@ -200,9 +238,9 @@ a következő törvényt alkotja:
 
 (2) Az NKFI Alap rendeltetése kiszámítható és biztos forrást biztosítani a kutatás-fejlesztés és a gazdaságban hasznosuló innováció ösztönzésére és támogatására, lehetővé tenni a gazdaságban és a társadalmi élet egyéb területein hasznosuló kutatás és fejlesztés erősítését, a kutatási eredmények hasznosítását, erősíteni a nemzetközi kutatás-fejlesztési és innovációs együttműködéseket, fejleszteni a kutatás-fejlesztési és innovációs infrastruktúrát és annak körébe tartozó szolgáltató tevékenységeket.
 
-(3) Az NKFI Alap kezeléséért a tudománypolitika koordinációjáért felelős miniszter felelős, az NKFI Alap kezelő szerve a Kormány által kijelölt szerv, amely szerv kezelő szervi feladatainak ellátásában a Kormány által kijelölt gazdasági társaság működhet közre (a továbbiakban együtt: NKFI Alap kezelését végző szervek).
+(3) Az NKFI Alap kezeléséért a miniszter felelős, az NKFI Alap kezelő szerve a Kormány által kijelölt szerv, amely szerv kezelő szervi feladatainak ellátásában a Kormány által kijelölt gazdasági társaság működhet közre (a továbbiakban együtt: NKFI Alap kezelését végző szervek).
 
-(4) A tudománypolitika koordinációjáért felelős miniszter az NKFI Alap éves programstratégiájában a 13. § (1) bekezdés a) pontja szerinti egyes felhívásokkal összefüggő feladatok ellátására az államháztartásról szóló 2011. évi CXCV. törvény 49. §-a szerinti lebonyolító szervet jelölhet ki.
+(4) A miniszter az NKFI Alap éves programstratégiájában a 13. § (1) bekezdés a) pontja szerinti egyes felhívásokkal összefüggő feladatok ellátására az államháztartásról szóló 2011. évi CXCV. törvény 49. §-a szerinti lebonyolító szervet jelölhet ki.
 
 (5) A (4) bekezdés szerinti lebonyolító szervvel a fejezetet irányító szerv nevében a Kormány által kijelölt szerv köti meg az államháztartásról szóló törvény végrehajtásáról szóló kormányrendelet szerinti megállapodást.
 
@@ -219,7 +257,9 @@ a következő törvényt alkotja:
 - e) nemzetközi szervezetektől, intézményektől származó támogatások,
 - f) egyéb bevételek.
 
-(2) Az NKFI Alap – a 10/D. § (1a) bekezdésében foglaltakra figyelemmel elkészített – éves programstratégiáját a tudománypolitika koordinációjáért felelős miniszter – az NTT elé. Az NKFI Alap éves programstratégiáját a tudománypolitika koordinációjáért felelős miniszter – az NTT véleményének kikérését követően – hagyja jóvá. A tudománypolitika koordinációjáért felelős miniszter a jóváhagyott programstratégiának megfelelően gondoskodik az NKFI Alap előirányzat-felhasználási tervének elkészítéséről és módosításáról.
+(2) Az NKFI Alap – a 10/D. § (1a) bekezdésében foglaltak alapján előkészített – éves programstratégiáját a miniszter – az MTT véleményének kikérését követően – hagyja jóvá. A miniszter a jóváhagyott programstratégiának megfelelően gondoskodik az NKFI Alap előirányzat-felhasználási tervének elkészítéséről és módosításáról.
+
+(2a) Ha az MTT tagjainak megbízatása az NKFI Alap éves programstratégiájának véleményezését megelőzően megszűnik, a Kormány rendeletében az NKFI Alap kezelésére kijelölt szerv vezetője a programstratégiát az MTT véleménye nélkül terjeszti fel a miniszter részére jóváhagyásra. A felterjesztést követő 30 napon belül gondoskodni kell az MTT új tagjainak kinevezéséről. Az újonnan kinevezett tagok a programstratégiát a kinevezésüket követően 30 napon belül utólagosan véleményezik, amely vélemény alapján a miniszter szükség esetén módosítja a programstratégiát.
 
 (3) Az NKFI Alap tárgyévi kiadási előirányzatának 15%-át meghaladó mértékű módosítása esetén a (2) bekezdésben meghatározottak szerint kell eljárni.
 
@@ -232,14 +272,9 @@ a következő törvényt alkotja:
 
 nyújtható.
 
-(2) A pályázatokat az e törvényben meghatározottak szerint kell értékelni. A pályázat támogatására – amennyiben e törvény másként nem rendelkezik – a Kormány által kijelölt szerv vezetője által összehívott – az egyes Alaprészek tekintetében 25. § (2) bekezdés, a 29. § (2) bekezdés, illetve a 29/B. § (2) bekezdés szerinti – testület tesz javaslatot. A támogatási döntést – a 12. § (2) bekezdése szerint jóváhagyott programstratégiában foglaltakra figyelemmel –
+(2) A pályázatokat az e törvényben meghatározottak szerint kell értékelni. A pályázat támogatására – amennyiben e törvény másként nem rendelkezik – a Kormány által kijelölt szerv vezetője által összehívott – az egyes Alaprészek tekintetében a 25. § (2) bekezdése, a 29. § (2) bekezdése, illetve a 29/B. § (2) bekezdése szerinti – testület tesz javaslatot. A támogatási döntést – a 12. § (2) bekezdése szerint jóváhagyott programstratégiában foglaltakra figyelemmel – a miniszter hozza meg. A támogatási döntés tartalmazza a testületi javaslattól való eltérés indokait. A Kutatási Alaprész tekintetében a KKT javaslatától eltérésre kizárólag a 10/D. § (5) bekezdés a) pontjában meghatározott okból kerülhet sor.
 
-- a) az Innovációs Alaprész és a Missziók Alaprész tekintetében a tudománypolitika koordinációjáért felelős miniszter, illetve
-- b) a Kutatási Alaprész tekintetében a Kormány által kijelölt szerv kormányrendeletben meghatározott tudományos vezetője
-
-hozza meg.
-
-(3) Az NKFI Alap terhére közfinanszírozású támogatás nyújtásáról egyedi támogatási kérelem alapján a tudománypolitika koordinációjáért felelős miniszter saját hatáskörben dönthet az NKFI Alap tárgyévi kiadási előirányzatának 3 %-át meg nem haladó mértékben.
+(3) Az NKFI Alap terhére közfinanszírozású támogatás nyújtásáról egyedi támogatási kérelem alapján a miniszter saját hatáskörben dönthet az NKFI Alap tárgyévi kiadási előirányzatának 3 %-át meg nem haladó mértékben.
 
 (4) Az NKFI Alap terhére biztosítható
 
@@ -256,11 +291,11 @@ hozza meg.
 
 14. § (1) Az NKFI Alap kezelése során felmerülő – így különösen elemzések, koncepciók, támogatási stratégiák, programok, projektek készítésével, pályázatok megismertetésével és elbírálásával, szerződések előkészítésével, megkötésével és lebonyolításával, nyilvántartásuk egyes tárgyi és személyi feltételeivel, az ellenőrzéssel és értékeléssel, a kutatás-fejlesztési és innovációs ökoszisztéma koordinálásával és az innovációs kultúra elterjesztésével kapcsolatos – költségeket az NKFI Alap biztosítja.
 
-(2) Az NKFI Alap kezelésével kapcsolatos költségek nem haladhatják meg az NKFI Alap tárgyévi eredeti kiadási előirányzatának 4,5%-át, amelynek az NKFI Alap kezelését végző szervek közötti tárgyévi megoszlásáról a tudománypolitika koordinációjáért felelős miniszter dönt. A tudománypolitika koordinációjáért felelős miniszter döntése alapján a megoszláshoz kapcsolódó egyéb kérdéseket az NKFI Alap kezelését végző szervek egymás között megállapodásban rögzítik.
+(2) Az NKFI Alap kezelésével kapcsolatos költségek nem haladhatják meg az NKFI Alap tárgyévi eredeti kiadási előirányzatának 5%-át, amelynek az NKFI Alap kezelését végző szervek közötti tárgyévi megoszlásáról a miniszter dönt. A miniszter döntése alapján a megoszláshoz kapcsolódó egyéb kérdéseket az NKFI Alap kezelését végző szervek egymás között megállapodásban rögzítik.
 
 (3) Az NKFI Alap kezelésével kapcsolatos költségek kiadási előirányzatának kezelése az előirányzaton belül elkülönítetten történik.
 
-(4) Az NKFI Alap terhére meghirdetett pályázati felhívásokra benyújtott pályázatok és azok megvalósításának értékelése során – az NKFI Alap kezelésével kapcsolatos költségeken felül – az adott pályázati felhívás keretösszegének legfeljebb 1%-a az értékelés költségeire fordítható.
+(4) Az NKFI Alap terhére meghirdetett kutatás-fejlesztési és innovációs programok, pályázati felhívások, az egyes felhívásokra benyújtott pályázatok, valamint a felhívások keretében finanszírozott egyes projektek megvalósításának értékelése során – az NKFI Alap kezelésével kapcsolatos költségeken felül – az NKFI Alap éves programstratégiája pályázati keretösszegének legfeljebb 1%-a az értékelés költségeire fordítható.
 
 #### 9. Az innovációs járulék
 
@@ -422,7 +457,7 @@ az 1. mellékletben meghatározott adatokat köteles szolgáltatni. Az adatszolg
 
 (5) Az NKFI Alap kezelését végző szervek a (4) bekezdés szerinti adatokat a kedvezményezett beszámolójának támogató általi jóváhagyásától számított tíz évig kezelik.
 
-(6) A tudománypolitika koordinációjáért felelős miniszter irányítási jogköre ellátásához szükséges mértékben – a projekttel kapcsolatos jogok és kötelezettségek teljesítésének biztosítása érdekében – jogosult megismerni a (4) bekezdés szerinti adatokat.
+(6) A miniszter irányítási jogköre ellátásához szükséges mértékben – a projekttel kapcsolatos jogok és kötelezettségek teljesítésének biztosítása érdekében – jogosult megismerni a (4) bekezdés szerinti adatokat.
 
 (7) A KKT az NKFI Alap Kutatási Alaprészének terhére nyújtott támogatásokkal összefüggésben jogosult a (4) bekezdés szerinti személyes adatok kezelésére.
 
@@ -448,7 +483,7 @@ az 1. mellékletben meghatározott adatokat köteles szolgáltatni. Az adatszolg
 
 (4)
 
-25. § (1) Az NKFI Alap Kutatási Alaprésze terhére finanszírozott pályázat kiírásáról KKT elnöke, mint Kormány által kijelölt szerv tudományos vezetője dönt a KKT javaslata szerint. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani.
+25. § (1) Az NKFI Alap Kutatási Alaprésze terhére finanszírozott pályázat kiírásáról a miniszter dönt a KKT javaslata figyelembevételével. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani. A pályázati kiírás tudományos szakmai tartalmát és értékelési szempontjait a KKT egyetértésével kell meghatározni.
 
 (2) A pályázatokat formailag a Kormány által kijelölt szerv ellenőrzi, tartalmilag a Kormány által kijelölt szerv által – a KKT javaslata alapján, annak egyetértésével – felkért értékelő testületek értékelik. Az értékelésben – a Kormány által kijelölt szerv vagy az értékelő testület felkérése alapján – közreműködhetnek anonim szakértők.
 
@@ -497,7 +532,7 @@ az 1. mellékletben meghatározott adatokat köteles szolgáltatni. Az adatszolg
 - m) innovatív vállalkozások tőkeági finanszírozását biztosító kockázati tőkealapok létrehozására, valamint
 - n) Tudományos és Innovációs Parkok fejlesztésére.
 
-29. § (1) Az NKFI Alap Innovációs Alaprésze terhére finanszírozott pályázat kiírásáról a tudománypolitika koordinációjáért felelős miniszter dönt. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani.
+29. § (1) Az NKFI Alap Innovációs Alaprésze terhére finanszírozott pályázat kiírásáról a miniszter dönt. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani.
 
 (2) A pályázatokat formailag a Kormány által kijelölt szerv ellenőrzi, tartalmilag a Kormány által kijelölt szerv által felkért értékelő testületek értékelik. Az értékelésben, valamint a támogatásban részesült projektek esetében a megvalósítás szakmai nyomon követésében – a Kormány által kijelölt szerv vagy az értékelő testület felkérése alapján – közreműködhetnek anonim szakértők.
 
@@ -535,11 +570,13 @@ az 1. mellékletben meghatározott adatokat köteles szolgáltatni. Az adatszolg
 - 20. külföldi kutatási infrastruktúra szolgáltatásainak igénybevételére,
 - 21. a Kormány döntése alapján nemzetközi együttműködés keretében kutatási infrastruktúra magyarországi létesítésére, valamint Magyarországon létrehozott kutatási infrastruktúra működtetésére, fejlesztésére.
 
-29/B. § (1) Az NKFI Alap Missziók Alaprésze terhére finanszírozott pályázat kiírásáról a tudománypolitika koordinációjáért felelős miniszter dönt. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani.
+29/B. § (1) Az NKFI Alap Missziók Alaprésze terhére finanszírozott pályázat kiírásáról a miniszter dönt. A pályázati kiírást a Kormány által kijelölt szerv teszi közzé, a pályázatokat a Kormány által kijelölt szervhez kell benyújtani.
 
 (2) A pályázatokat formailag a Kormány által kijelölt szerv ellenőrzi, tartalmilag a Kormány által kijelölt szerv által felkért értékelő testületek értékelik. Az értékelésben – a Kormány által kijelölt szerv vagy az értékelő testület felkérése alapján – közreműködhetnek anonim szakértők.
 
-(3) A pályázatok és a közfinanszírozású támogatásban részesült projektek tartalmi értékelésére és szakmai nyomon követésére a Kormány által kijelölt szerv a tudománypolitika koordinációjáért felelős miniszter által meghatározott programirányítási rendszert működtet. A programirányítási rendszer szerinti testületek elnökét és tagjait a tudománypolitika koordinációjáért felelős miniszter jelöli ki. Az értékelésben a programirányítási rendszer szerinti testületek mellett – a Kormány által kijelölt szerv vezetőjének felkérése alapján – anonim szakértők közreműködhetnek.
+(3) A pályázatok és a közfinanszírozású támogatásban részesült projektek tartalmi értékelésére és szakmai nyomon követésére a Kormány által kijelölt szerv a miniszter által meghatározott programirányítási rendszert működtethet. A programirányítási rendszer szerinti testületek elnökét és tagjait a Kormány által kijelölt szerv vezetője javaslata alapján a miniszter jelöli ki. Az értékelésben a programirányítási rendszer szerinti testületek mellett – a Kormány által kijelölt szerv vezetőjének felkérése alapján – anonim szakértők közreműködhetnek.
+
+(3a) A Missziók Alaprész terhére meghirdetett, technológiai fejlesztésre irányuló pályázati felhívások keretösszegének legalább 3%-át a támogatott fejlesztések jogi, etikai és társadalmi vonatkozásainak kutatására kell fordítani, vagy e kutatást a támogatott projektek kötelező elemeként kell előírni. A (3) bekezdés szerinti testületek összetételében ennek megfelelő tudományterületi szakértelmet biztosítani kell.
 
 (4) A pályázati felhívás rendelkezhet úgy, hogy a pályázatok a (2) bekezdésben meghatározott rendtől eltérően kerülnek értékelésre.
 
@@ -587,7 +624,7 @@ az 1. mellékletben meghatározott adatokat köteles szolgáltatni. Az adatszolg
 
 (2) Költségvetési kutatóhely által alapított vagy részesedésével működő hasznosító vállalkozásra a nemzeti felsőoktatásról szóló törvény szerinti intézményi társaságra vonatkozó szabályokat kell megfelelően alkalmazni.
 
-(3) A költségvetési kutatóhely – a (4) bekezdésben foglalt kivétellel –, valamint a felsőoktatási intézmény évente, a tárgyévet követő év március 31. napjáig beszámolót készít a tudománypolitika koordinációjáért felelős miniszter részére arról, hogy a szellemitulajdon-kezelési szabályzatában rögzítettekkel összhangban hogyan valósultak meg a kutatóhelyen létrehozott szellemi alkotásokra vonatkozó hasznosítási célok.
+(3) A költségvetési kutatóhely – a (4) bekezdésben foglalt kivétellel –, valamint a felsőoktatási intézmény évente, a tárgyévet követő év március 31. napjáig beszámolót készít a miniszter részére arról, hogy a szellemitulajdon-kezelési szabályzatában rögzítettekkel összhangban hogyan valósultak meg a kutatóhelyen létrehozott szellemi alkotásokra vonatkozó hasznosítási célok.
 
 (4)
 
@@ -721,7 +758,7 @@ a 3. § szerinti kutatás-fejlesztési tevékenységnek tekinthetők-e.
 
 (3) A Kormány által kijelölt szerv az (1) bekezdés szerinti bejelentésekről – az innovációs ökoszisztéma fejlesztése céljából – a (2) bekezdés szerinti adattartalommal nyilvántartást vezet.
 
-(4) A tudománypolitika koordinációjáért felelős miniszter irányítási jogköre ellátásához szükséges mértékben jogosult megismerni a (2) bekezdés szerinti adatokat.
+(4) A miniszter irányítási jogköre ellátásához szükséges mértékben jogosult megismerni a (2) bekezdés szerinti adatokat.
 
 (5) Az (1) bekezdés szerinti bejelentésekről vezetett nyilvántartás adatairól a Kormány által kijelölt szerv a pénzügyi közvetítőrendszer stabilitásának biztosítása céljából a Magyar Nemzeti Bank megkeresésére adatot szolgáltathat.
 
@@ -743,7 +780,7 @@ a 3. § szerinti kutatás-fejlesztési tevékenységnek tekinthetők-e.
 
 (2)
 
-(3) Felhatalmazást kap a tudománypolitika koordinációjáért felelős miniszter, hogy az adópolitikáért felelős miniszter egyetértésével rendeletben állapítsa meg a kutatás-fejlesztési tevékenység minősítéséért fizetendő díj mértékét és a megfizetés módjára vonatkozó részletes szabályokat.
+(3) Felhatalmazást kap a miniszter, hogy az adópolitikáért felelős miniszter egyetértésével rendeletben állapítsa meg a kutatás-fejlesztési tevékenység minősítéséért fizetendő díj mértékét és a megfizetés módjára vonatkozó részletes szabályokat.
 
 43/A. § Felhatalmazást kap a Kormány, hogy rendeletben jelölje ki az NKFI Alap kezelő szervét.
 
@@ -801,6 +838,10 @@ vonatkozó szabályait kell alkalmazni.
 
 47/E. § A HUN-REN Központ Irányító Testületének e rendelkezés hatálybalépését megelőzően kinevezett tagjainak megbízatása a HUN-REN Magyar Kutatási Hálózatról szóló 2024. évi XCI. törvény 28. § (3) bekezdésében meghatározott időpontban megszűnik.
 
+47/F. § (1) Az innovatív és digitális államot érintő egyes törvények módosításáról szóló 2026. évi CVII. törvény (a továbbiakban: Módtv1.) hatálybalépésével a Nemzeti Tudománypolitikai Tanács elnökének és tagjainak megbízatása megszűnik.
+
+(2) A Módtv1.-gyel módosított 10/A. § (1) bekezdése szerinti Magyar Tudománypolitikai Tanács tagjait a Módtv1. hatálybalépésétől számított 60 napon belül kell kinevezni.
+
 #### 17. Módosító rendelkezések
 
 #### 48. §
@@ -842,7 +883,7 @@ vonatkozó szabályait kell alkalmazni.
 - 7. a projekt kezdési és befejezési időpontja,
 - 8. a projekt megvalósítása során kitűzött fontosabb feladatok, elérendő eredmények,
 - 9. a projekt megvalósításában foglalkoztatott kutató-fejlesztők száma teljesidő-egyenértékre (FTE) átszámolva,
-- 10. a projekt teljes költségvetése, ebből a pénzügyi támogatások összege és a támogatások források szerinti megoszlása, a támogatásokból részesülő személyek 23. § (4) bekezdés a) pont aa)–ad) alpontjai szerinti adatai, a támogatásokból részesülő szervezetek megnevezése, valamint e személyeknek és szervezeteknek a támogatásokból való részesülésének mértéke,
+- 10. a projekt teljes költségvetése, ebből a pénzügyi támogatások összege és a támogatások források szerinti megoszlása, a támogatásokból részesülő kedvezményezettek megnevezése, valamint e kedvezményezetteknek a támogatásokból való részesülésének mértéke,
 - 11. a projekt lezárásakor az elért eredményekről készült, legfeljebb 800 leütésből álló tartalmi összefoglaló, ami a témavezető véleménye szerint nyilvánosságra hozható,
 - 12. a projekt eredményeként létrejött kutatási jelentés, hazai és külföldi közlemények, valamint hazai és külföldi szabadalmi bejelentések és megadott szabadalmak száma és elektronikus elérési lehetőségei,
 - 13. a projekt eredményének hasznosításáról a témavezető által készített 8–10 soros leírás,

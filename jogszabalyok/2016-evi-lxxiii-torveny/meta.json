@@ -122,6 +122,18 @@
     {
       "datum": "2026-01-06",
       "verzio": 29
+    },
+    {
+      "datum": "2026-12-31",
+      "verzio": 30,
+      "modositok": [
+        "2022. évi IV. törvény",
+        "2022. évi XXIV. törvény",
+        "2022. évi LXXIV. törvény",
+        "2024. évi XXIV. törvény",
+        "2024. évi LXXIV. törvény",
+        "2026. évi CX. törvény"
+      ]
     }
   ]
 }
