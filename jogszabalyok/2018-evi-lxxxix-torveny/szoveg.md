@@ -194,7 +194,7 @@ határozza meg.
 
 4/A. § Az érintett
 
-- a) a felsőoktatási információs rendszerben tárolt, 3. melléklet II. része és IV. rész 1–22. pontja szerinti személyes adatainak helyesbítését, az adatkezelés korlátozását, – a 4/B. § a) pontjában meghatározott kivétellel – az adatot szolgáltató felsőoktatási intézménytől, a Tempus Közalapítványtól vagy a Klebelsberg Központtól,
+- a) a felsőoktatási információs rendszerben tárolt, 3. melléklet II. része és IV. rész 1–22. pontja szerinti személyes adatainak helyesbítését, az adatkezelés korlátozását, – a 4/B. § a) pontjában meghatározott kivétellel – az adatot szolgáltató felsőoktatási intézménytől, a Tempus Közalapítványtól,
 - b) a felsőoktatási információs rendszerben tárolt, 3. melléklet IV. rész 23. pontja szerinti személyes adatainak helyesbítését, az adatkezelés korlátozását az adatot szolgáltató Diákhitel Központtól,
 - c) az Nftv. 48/A–48/S. §-a szerinti magyar állami ösztöndíjas kötelezettségei nyomon követéséhez a felsőoktatási információs rendszeren keresztül kapott, a 3. melléklet II. része és IV. rész 1–22. pontja szerinti személyes adatainak helyesbítését a felsőoktatási információs rendszerbe adatot szolgáltató felsőoktatási intézménytől,
 - d) az Nftv. 48/A–48/S. §-a szerinti magyar állami ösztöndíjas kötelezettségei nyomon követéséhez a 6. § (5) bekezdésében meghatározott hatóság által vezetett nyilvántartásból kapott személyes adatainak helyesbítését a 6. § (5) bekezdésében meghatározott hatóságtól
@@ -236,7 +236,7 @@ jogosult kérni.
 
 - a) a Diákhitel Központ szolgáltatja a 3. melléklet IV. rész 23. pontja szerinti adatot,
 - b) a Tempus Közalapítvány szolgáltatja az általa kezelt, a 3. melléklet IV. rész 8. és 21. pontja szerinti adatot,
-- c) a Klebelsberg Központ szolgáltatja az általa kezelt, a 3. melléklet IV. rész 21. pontja szerinti adatot.
+- c)
 
 (5) Az oktatási nyilvántartás működéséért felelős szerv a 4. § (1) bekezdés g) pontja szerinti, a magyar állami ösztöndíj feltételei teljesítésének nyilvántartása szakrendszer 5. melléklet szerinti adataiban történő változások követése, ellenőrzése céljából történő adatigényléshez az állami foglalkoztatási szervnek, a kincstárnak, a gyermekgondozást segítő ellátás, a csecsemőgondozási díj, az örökbefogadói díj és a gyermekgondozási díj nyilvántartásáért felelős szervnek, az anyakönyvi nyilvántartás központi nyilvántartó szervének, a családtámogatási ügyben eljáró hatóságnak, a megváltozott munkaképességű személyek ellátásaival kapcsolatos eljárások lefolytatásért felelős rehabilitációs hatóságnak és az adóhatóságnak megküldheti a nyilvántartott személyek adatait, ez alapján
 

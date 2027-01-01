@@ -488,7 +488,7 @@ látja el.
 - a) a közlekedési hatóságoknak, a közlekedési balesetben vagy egyéb közlekedési eseményben érintett szervezet vezetőjének és a közrehatása miatt érintett szakszemélyzetnek,
 - b) a biztonsági ajánlások címzettjének, és
 - c) a vizsgálatban részt vett állam, államok eseményvizsgáló szerveinek,
-- d) amennyiben a veszélyes áru jelenléte a baleset bekövetkeztében szerepet játszott, a hivatásos katasztrófavédelmi szervnek, amelyekre azok annak kézhezvételétől számított 60 napon belül észrevételt tehetnek.
+- d) amennyiben a veszélyes áru jelenléte a baleset bekövetkeztében szerepet játszott, a hivatásos tűzoltó és polgári védelmi szervnek, amelyekre azok annak kézhezvételétől számított 60 napon belül észrevételt tehetnek.
 
 (2a) A (2) bekezdésben meghatározott határidőt kell alkalmazni a légiközlekedési baleset, a súlyos repülőesemény, a repülőesemény és a légiközlekedési rendellenesség kapcsán megküldött zárójelentés-tervezet esetében is.
 

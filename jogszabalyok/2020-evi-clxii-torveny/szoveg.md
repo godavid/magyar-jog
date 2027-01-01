@@ -619,7 +619,7 @@ sarkalatosnak minősül.
 - 5.5. oklevél/bizonyítvány száma, kelte
 - 5.6. nyelvtudás (nyelvvizsga típusa, szintje, okirat száma, kelte)
 - 5.7. idegennyelv-tudási pótlékra jogosultság
-- 5.8. rendészeti vizsga (alapvizsga, szakvizsga, rendfokozati vizsga okirat száma, kelte)
+- 5.8. rendészeti vizsga (alapvizsga, szakvizsga, okirat száma, kelte)
 - 5.9. szakmai vizsga (típusa, okirat száma, kelte)
 - 5.10. továbbképzés (típusa, megnevezése, megszerzés ideje, értéke)
 - 6. Jogviszony
@@ -632,8 +632,8 @@ sarkalatosnak minősül.
 - 6.7. besorolási adatok (osztály, kategória, kezdete, vége)
 - 6.8. fizetési fokozatba lépés kezdete, vége
 - 6.9. vezetői fizetési fokozatba előresorolás kezdete, vége
-- 6.10. besorolás szerinti rendfokozat
-- 6.11. címzetes rendfokozat
+- 6.10. rendfokozat
+- 6.11.
 - 6.12. megszűnés (jogcím, időpont)
 - 6.13. felmentési időszak (kezdete, vége)
 - 6.14. végkielégítésre jogosultság (mértéke)
@@ -656,7 +656,7 @@ sarkalatosnak minősül.
 - 8.4. vezetői beosztás megnevezése
 - 8.5. vezetői kinevezés (kezdete, vége)
 - 8.6. megszűnés módja
-- 8.7. vezető kinevezési korlát ténye [Hszt. 58. § (5) bekezdése]
+- 8.7.
 - 9. Személyi juttatások
 - 9.1. fizetési számlaszám
 - 9.2. illetmény (összeg, érvényesség kezdete, vége, beleértve a teljesítményjuttatás adatait; tisztjelölt esetében az ösztöndíj mértéke)

@@ -43,7 +43,7 @@ a társadalombiztosítás pénzügyi alapjainak és a társadalombiztosítás sz
 
 (4) A törvényben vagy kormányrendeletben előírt, illetőleg a (2) bekezdésében említett megállapodás szerinti társadalombiztosítási feladatok elvégzéséért a kifizetőhely fenntartóját a biztosítási alapokból meghatározott mértékű költségtérítés illeti meg.
 
-(5) Az (1) bekezdés alapján a munkáltató akkor köteles kezdeményezni a kormányhivatalnál a kifizetőhelyként történő nyilvántartásba vételét, ha a pénzbeli egészségbiztosítási ellátásra jogosult foglalkoztatottak létszáma tartósan – legalább hat egymás követő hónapban – meghaladja a 100 főt.
+(5) Az (1) bekezdés alapján a munkáltató akkor köteles kezdeményezni a kormányhivatalnál a kifizetőhelyként történő nyilvántartásba vételét, ha a pénzbeli egészségbiztosítási ellátásra jogosult foglalkoztatottak létszáma tartósan – legalább hat egymás követő hónapban – eléri vagy meghaladja a 100 főt.
 
 (6) Ha a munkáltató az (5) bekezdés szerinti kötelezettségének nem tesz eleget, a kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény (a továbbiakban: Ebtv.) 80. § (6) bekezdése szerinti mulasztási bírság fizetésére kötelezhető.
 
@@ -60,7 +60,7 @@ foglalt adattartalommal adatszolgáltatást teljesít elektronikus úton a kincs
 
 - a) a foglalkoztató nevét,
 - b) a foglalkoztató adószámát,
-- c) annak a jelzését, hogy a foglalkoztató pénzbeli egészségbiztosítási ellátásra jogosult foglalkoztatottainak a létszáma meghaladta a 100 főt.
+- c) annak a jelzését, hogy a foglalkoztató pénzbeli egészségbiztosítási ellátásra jogosult foglalkoztatottainak a létszáma elérte vagy meghaladta a 100 főt.
 
 (9) A (7) bekezdés b) pontja szerinti adatszolgáltatás tartalmazza
 
@@ -97,7 +97,7 @@ foglalt adattartalommal adatszolgáltatást teljesít elektronikus úton a kincs
 - f) a foglalkoztatottak, illetve a pénzbeli egészségbiztosítási ellátásra jogosult személyek létszáma,
 - g) a foglalkoztató kifizetőhelyi nyilvántartásba történő vétele szempontjából jelentős egyéb körülmények.
 
-(13) Ha a kifizetőhelyet fenntartó foglalkoztató által foglalkoztatott, pénzbeli egészségbiztosítási ellátásra jogosult biztosítottak létszáma tartósan – legalább hat egymást követő hónapban – 100 fő alá csökken, valamint, ha a (2) bekezdés szerinti magánszemély, jogi személy, illetve jogi személyiséggel nem rendelkező szervezet az alap kezeléséért felelős társadalombiztosítási szervvel kötött megállapodását fel kívánja mondani, a kifizetőhely a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvényben foglaltak szerinti elektronikus úton kezdeményezi a kifizetőhely megszüntetését.
+(13) Ha a kifizetőhelyet fenntartó foglalkoztató által foglalkoztatott, pénzbeli egészségbiztosítási ellátásra jogosult biztosítottak létszáma tartósan – legalább hat egymást követő hónapban – 100 fő alá csökken, a foglalkoztató kikerül a központosított illetményszámfejtési körből, valamint, ha a (2) bekezdés szerinti magánszemély, jogi személy, illetve jogi személyiséggel nem rendelkező szervezet az alap kezeléséért felelős társadalombiztosítási szervvel kötött megállapodását fel kívánja mondani, a kifizetőhely a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvényben foglaltak szerinti elektronikus úton kezdeményezi a kifizetőhely megszüntetését.
 
 (14) Ha a kifizetőhely létrehozása és fenntartása az (1) bekezdés szerint kötelező, azonban a kormányhivatal megállapítja, hogy a kifizetőhely törvényben vagy kormányrendeletben meghatározott társadalombiztosítási és egyéb feladatai ellátására nem képes, a kifizetőhelyet határozattal megszünteti. Ilyen oknak minősül különösen, ha a kifizetőhely, illetve annak képviselője a foglalkoztató nyilvántartására kötelezett szervezet adatai szerinti, illetve a kormányhivatal részére bejelentett elérhetőségeken nem elérhető, illetve, ha a kifizetőhely gazdálkodási körülményeiből megalapozottan feltehető, hogy a társadalombiztosítási feladatok általa történő további ellátása a biztosítottak részére járó pénzbeli egészségbiztosítási ellátások és a baleseti táppénz kifizetését veszélyeztetné.
 

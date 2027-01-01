@@ -354,6 +354,17 @@
     {
       "datum": "2026-11-20",
       "verzio": 109
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 110,
+      "modositok": [
+        "2019. évi LXVII. törvény",
+        "2023. évi LIII. törvény",
+        "2024. évi LXIX. törvény",
+        "2026. évi CX. törvény",
+        "2026. évi CXIV. törvény"
+      ]
     }
   ]
 }

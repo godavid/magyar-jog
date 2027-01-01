@@ -807,6 +807,20 @@ is fel kell tüntetni a cégjegyzékben.
 
 (3) A (2) bekezdés szerinti változásbejegyzési eljárást fogalmazó vagy bírósági ügyintéző önállóan is lefolytathatja és a kérelmet elutasító végzés meghozatalára is önálló aláírási joggal jogosult.
 
+31/B. § (1) A cégjegyzék – a (2) bekezdésben foglalt kivételekkel – közhitelesen tartalmazza
+
+- a) a 24. § (1) bekezdés a)–h), j)–m) pontja szerinti adatokat,
+- b) a 25. § (1) bekezdés a)–i), l), n)–p), r), u)–zs) pontja szerinti adatokat, a 25. § (1b) bekezdése szerinti adatokat,
+- c) a 26. § (1) bekezdése szerinti adatokat,
+- d) a 27. § (1)–(3) bekezdése, a 27. § (4) bekezdés a), pontja, b) pontja, c) pont ca) és cb) alpontja, a 27. § (5) bekezdése, (6) bekezdése, (8) bekezdése, (8b)–(12) bekezdése szerinti adatokat,
+- e) a 28. § (1)–(3) bekezdése szerinti adatokat,
+- f) a 29. § (2) bekezdés a)–i), k)–m) pontja szerinti adatokat, a 29. § (3) bekezdésében meghatározott adatokat, valamint
+- g) a 30. § (3) bekezdésében meghatározott adatot.
+
+(2) A cégjegyzék nem közhitelesen tartalmazza az (1) bekezdésben megjelölt adatok közül a bejegyzett személy adóazonosító számát, a természetes személy nevét, lakóhelyét, születési idejét, anyja születési nevét, a cégnyilvántartáson kívüli belföldi jogi személy nevét, székhelyét, nyilvántartási számát.
+
+(3) A cégjegyzék közhitelesen tanúsítja, hogy a cég cégjegyzékébe bejegyzett személy milyen jogviszony, illetve jogállás alapján került bejegyzésre.
+
 ### IV. Fejezet — A CÉGBEJEGYZÉSI
 
 ÉS A VÁLTOZÁSBEJEGYZÉSI ELJÁRÁS
@@ -2280,6 +2294,8 @@ vonatkozó részletes szabályokat rendelettel állapítsa meg.
 (2) Azokat a cég által az állami adó- és vámhatósághoz bejelentett egyéb tevékenységeket azonosító TEÁOR-kódokat, amelyek a TEÁOR’08 és a Rendelettel bevezetett, a Központi Statisztikai Hivatal honlapján nyilvánosságra hozott új TEÁOR’25 közötti fordítókulcs szerint átkódolhatók az új TEÁOR’25 tevékenységi szakágazati kódra, az állami adó- és vámhatóság 2025. január 31. napjáig hivatalból módosítja a Rendeletnek megfelelően és intézkedik a változás cégjegyzékben való átvezetése iránt. Azon a cég által, 2024. december 31. napjáig az állami adó- és vámhatósághoz bejelentett egyéb tevékenységeket azonosító TEÁOR-kódokat, amelyek a Központi Statisztikai Hivatal honlapján nyilvánosságra hozott fordítókulcs alapján automatikusan nem sorolhatók át, a cégnek az új TEÁOR’25-kód alapján kell az állami adó- és vámhatósághoz bejelenteniük legkésőbb 2025. július 1. napjáig. 2025. augusztus 31. napjával az állami adó- és vámhatóság valamennyi TEÁOR’08-as (vagy korábbi) egyéb tevékenységet – 2024. december 31-ei hatállyal – hivatalból lezárhatja, függetlenül attól, hogy a cég jelentett-e be TEÁOR’25 kód szerinti egyéb tevékenységet.
 
 (3) A cégek 2024. december 31. napját követően, de legkésőbb a cégjegyzékben vezetett adataik – ide nem értve az (1) bekezdés szerint módosuló adatokat – 2025. július 1-jét követő első változásakor kötelesek a cégbíróságnak benyújtani a létesítő okiratuk Rendeletnek megfelelő módosítását. Ha a létesítő okirat módosítása kizárólag a Rendeletnek való megfelelést szolgálja, a változásbejegyzési kérelem illeték és közzétételi költség megfizetése nélkül terjeszthető elő.
+
+(4) A cégbíróság hivatalból automatikusan törli 2027. január 1. napján, 2027. január 1. napi hatállyal azon TEÁOR’08, vagy korábbi TEÁOR nómenklatúra szerinti, bejegyzett tevékenységi kört, amely az (1) és a (2) bekezdés szerinti intézkedések ellenére sem került törlésre a cégjegyzékből.
 
 131/A. § (1) A Módtv. 136. §-ának hatálybalépésekor folyamatban lévő kényszer-végelszámolásokban és a 2006. július 1-jén folyamatban lévő, be nem fejezett végelszámolásokban, – amennyiben a cégbíróság még nem kezdeményezett felszámolási eljárást – a végelszámoló 2013. január 1-jéig
 

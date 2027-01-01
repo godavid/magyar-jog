@@ -1870,7 +1870,7 @@ részére adható át.
 
 (4) Az e törvényben meghatározott hulladékgazdálkodási feladatok ellátása érdekében a 86. § (11) és (13) bekezdése szerinti szervezetek, valamint az utak és a vasutak vonatkozásában elhelyezett informatikai rendszerek adatgazdái kötelesek a hulladékgazdálkodási hatósággal szorosan együttműködni, és minden szükséges információt megadni a hulladékgazdálkodási hatóság hatékony tevékenységének elősegítése érdekében. E szervezetek a hulladékgazdálkodási hatóság megkeresésére a hulladékgazdálkodási hatóság rendelkezésére bocsátják a feladatkörükben tudomásra jutott, a hulladékgazdálkodás szempontjából jelentős áruforgalmi, rendészeti és határellenőrzési adatokat.
 
-(5) A miniszter szakmai irányító tevékenysége keretében a megyei kormányhivatalok – személyes adatok kivételével – adatgyűjtést végeznek, nyilvántartást vezetnek, valamint adatot küldenek a miniszternek az országos adatbázisok kialakítása és fenntartása érdekében.
+(5) A területi hulladékgazdálkodási hatóságok – a személyes adatok kivételével – adatgyűjtést végeznek, nyilvántartást vezetnek, valamint adatot küldenek a miniszternek az országos adatbázisok kialakítása és fenntartása érdekében.
 
 78/C. § (1) A hulladékgazdálkodási hatóság a közigazgatási hatósági feladataival összefüggésben nyilvántartást vezet.
 
@@ -2203,7 +2203,7 @@ jogsértés esetén nem mérsékelhető.
 - a) a Nemzeti Adó- és Vámhivatal,
 - b) a rendőr,
 - c) a jegyző,
-- d) a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője,
+- d) a hivatásos tűzoltó és polgári védelmi szerv erre felhatalmazott ügyintézője,
 - e) a közterület-felügyelő,
 - f) a természetvédelmi őr, az önkormányzati természetvédelmi őr,
 - g) a mezőőr, a hegyőr,

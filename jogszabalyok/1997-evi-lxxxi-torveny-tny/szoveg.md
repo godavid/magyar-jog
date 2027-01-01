@@ -52,7 +52,7 @@ E törvény célja, hogy a biztosítottak és hozzátartozóik részére nyújta
 - h) szolgálati idő: az az időszak, amely alatt a biztosított nyugdíjjárulék fizetésére kötelezett volt, illetve megállapodás alapján nyugdíjjárulékot fizetett. A nyugdíjjárulék-fizetési kötelezettség nélkül szolgálati időnek minősülő időszakokat e törvény külön határozza meg;
 - i) tartásra köteles és képes hozzátartozó: az az árvaellátást, illetve a szülői nyugdíjat igénylő tartására törvény alapján, – a tartási kötelezettség sorrendjében – az elhunyt jogszerzőt megelőzően köteles személy,
   - ia) akivel szemben bíróság elrendelte az árvaellátást igénylőt, illetve a szülői nyugdíjat igénylőt megillető tartás teljesítését, vagy
-  - ib) akinek – a szociális igazgatásról és szociális ellátásokról szóló 1993. évi III. törvény szerint – a családjában az egy főre jutó jövedelem meghaladja az öregségi teljes nyugdíj legkisebb összegének két és félszeresét, kivéve, ha a bíróság úgy döntött, hogy vele szemben nem rendeli el az árvaellátást igénylőt, illetve a szülői nyugdíjat igénylőt megillető tartás teljesítését,
+  - ib) akinek – a szociális igazgatásról és szociális ellátásokról szóló 1993. évi III. törvény szerint – a családjában az egy főre jutó jövedelem meghaladja az öregségi teljes nyugdíj legkisebb összegét, kivéve, ha a bíróság úgy döntött, hogy vele szemben nem rendeli el az árvaellátást igénylőt, illetve a szülői nyugdíjat igénylőt megillető tartás teljesítését,
 
 azzal, hogy az ismeretlen helyen tartózkodó személyt tartásra képtelennek kell tekinteni;
 
@@ -197,11 +197,11 @@ megállapításra kerülő öregségi nyugdíj esetében
 
 (2) Az öregségi nyugdíj összege az öregségi nyugdíj alapját képező havi átlagkereset összegének [22. § (10) bekezdése] a megszerzett szolgálati időhöz tartozó, a 2. mellékletben meghatározott százaléka.
 
-(3) Az öregségi teljes nyugdíj összege nem lehet kevesebb az öregségi nyugdíj külön jogszabályban meghatározott legkisebb összegénél. Ha az öregségi teljes nyugdíj alapját képező havi átlagkereset az öregségi nyugdíj külön jogszabályban meghatározott legkisebb összegét nem éri el, az öregségi teljes nyugdíj összege azonos az alapját képező havi átlagkereset összegével.
+(3) Az öregségi teljes nyugdíj megállapított összege nem lehet kevesebb az öregségi teljes nyugdíj legkisebb összegénél.
 
-(4) A (3) bekezdésben foglaltak nem alkalmazhatók, ha az öregségi nyugdíj kiszámítása során figyelembe vett szolgálati idő a 19. §-ban foglaltak vagy a 39. § szerinti arányos elismerés miatt nem éri el a húsz évet.
+(4) A 2027. évi kezdő időponttól megállapításra kerülő öregségi teljes nyugdíj legkisebb összege havi 120 000 forint. 2028. évtől kezdődően az öregségi teljes nyugdíj legkisebb összegét a Kormány évente, a 62. § (1) bekezdésében meghatározott szabályok szerint emelt összegben, rendeletben állapítja meg.
 
-21. § (1) Az öregségi nyugdíj összege – a (3) bekezdésben foglalt kivétellel – az annak alapját képező havi átlagkeresetnél több nem lehet.
+21. § (1) Az öregségi nyugdíj összege – a (3) bekezdésben és a 20. § (3) bekezdésében foglalt kivétellel – az annak alapját képező havi átlagkeresetnél több nem lehet.
 
 (2) Aki húsz év szolgálati idővel rendelkezik és a reá irányadó öregségi nyugdíjkorhatár betöltése után a nyugdíj megállapítása nélkül legalább 30 naptári napra szolgálati időt szerez, nyugdíjnövelésben részesül. A nyugdíjnövelés mértéke minden 30 nap után az öregségi nyugdíj 0,5 százaléka.
 
@@ -224,6 +224,7 @@ megállapításra kerülő öregségi nyugdíj esetében
 - i)
 - j) a főállású kisadózó társadalombiztosítási ellátásainak alapjául szolgáló, törvényben meghatározott összeget.
 - k) a kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerinti egyéni vállalkozó társadalombiztosítási ellátásainak alapjául szolgáló, törvényben meghatározott összeget.
+- l) a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerinti főfoglalkozású kisadózó társadalombiztosítási ellátásainak alapjául szolgáló, törvényben meghatározott összeget.
 
 (2) Az öregségi nyugdíj alapját képező havi átlagkereset meghatározásánál
 
@@ -348,9 +349,9 @@ megállapításra kerülő öregségi nyugdíj esetében
 
 ### Arányosan elismerhető szolgálati idő
 
-39. § (1) Ha a biztosítottnak a Tbj. 6. § (1) bekezdés a)–b), f) pontja és a (2) bekezdése szerinti biztosítási kötelezettséggel járó jogviszonya keretében – ide nem értve a munka törvénykönyvéről szóló 2012. évi I. törvény (a továbbiakban: Mt.) értelmében teljes munkaidőben, illetőleg az adott munkakörre irányadó, jogszabályban meghatározott munkaidőben, valamint a szakképzési munkaszerződés keretében foglalkoztatottakat – elért nyugdíjjárulék-alapot képező keresete, jövedelme a külön jogszabályban meghatározott minimálbérnél kevesebb, akkor a 20. §-ának alkalmazása során – az 1996. december 31-ét követő időszak tekintetében – a biztosítási időnek csak az arányos időtartama vehető szolgálati időként figyelembe. Ebben az esetben a szolgálati idő és a biztosítási idő aránya azonos a nyugdíjjárulék alapját képező kereset, jövedelem és a mindenkori érvényes minimálbér arányával.
+39. § (1) Ha a biztosítottnak a Tbj. 6. § (1) bekezdés a)–b), f) pontja és a (2) bekezdése szerinti biztosítási kötelezettséggel járó jogviszonya keretében – ide nem értve a munka törvénykönyvéről szóló 2012. évi I. törvény (a továbbiakban: Mt.) értelmében teljes munkaidőben, illetőleg az adott munkakörre irányadó, jogszabályban meghatározott munkaidőben, valamint a szakképzési munkaszerződés keretében foglalkoztatottakat – elért nyugdíjjárulék-alapot képező keresete, jövedelme a külön jogszabályban meghatározott minimálbérnél kevesebb, akkor a 20. § (2) bekezdésének alkalmazása során – az 1996. december 31-ét követő időszak tekintetében – a biztosítási időnek csak az arányos időtartama vehető szolgálati időként figyelembe. Ebben az esetben a szolgálati idő és a biztosítási idő aránya azonos a nyugdíjjárulék alapját képező kereset, jövedelem és a mindenkori érvényes minimálbér arányával.
 
-(2) Az (1) bekezdés rendelkezéseit a mezőgazdasági őstermelő 2007. december 31-ét követően szerzett biztosítási idejének, valamint a főállású kisadózó és a kisadózó vállalkozók tételes adójáról szóló törvény szerinti kisadózó biztosítási idejének szolgálati időként történő figyelembevétele során is alkalmazni kell.
+(2) Az (1) bekezdés rendelkezéseit a mezőgazdasági őstermelő 2007. december 31-ét követően szerzett biztosítási idejének, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény szerinti főállású kisadózó, a kisadózó vállalkozók tételes adójáról szóló törvény szerinti kisadózó, valamint a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó biztosítási idejének szolgálati időként történő figyelembevétele során is alkalmazni kell.
 
 40. § Szolgálati időként kell figyelembe venni azt az időt is, amely a Tbj. 6. § (1) bekezdés a) pontja szerinti jogviszony jogellenes megszűnésétől annak helyreállításáig, vagy az utóbbi mellőzése esetén a jogviszony jogellenes megszüntetésének jogerős megállapításáig telt el.
 
@@ -425,9 +426,9 @@ a felsőoktatási intézményben nappali képzésben folytatott – legfeljebb a
 - a) öregségi nyugdíjban nem részesült, valamint
 - b) szolgálati ideje nem éri el a huszonöt évet, a hozzátartozói nyugellátás számításának alapjául szolgáló öregséginyugdíj-összeget a 2. mellékletben foglaltak helyett – a 61. § szerinti kivétellel – kormányrendeletben meghatározottak szerint kell megállapítani azzal, hogy a kormányrendeletben a havi átlagkeresetnek az egyes szolgálati évekhez meghatározott százalékos mértékei nem lehetnek alacsonyabbak az azonos szolgálati évekhez a 2. mellékletben meghatározott százalékos mértékeknél.
 
-(2) A hozzátartozói nyugellátás számításának alapjául szolgáló öregséginyugdíj-összeg nem lehet kisebb az öregségi nyugdíj legkisebb összegénél. Ha a hozzátartozói nyugellátás számításának alapjául szolgáló öregséginyugdíj-összeg alapját képező átlagkereset az öregségi nyugdíj legkisebb összegét nem éri el, a hozzátartozói nyugellátás számításának alapjául szolgáló öregséginyugdíj-összeg azonos az alapját képező havi átlagkereset összegével.
+(2) Ha a hozzátartozói nyugellátást nem az elhunyt jogszerző saját jogú ellátásából számítják ki, a hozzátartozói nyugellátás számításának alapjául szolgáló öregséginyugdíj-összeg nem lehet kevesebb az öregségi teljes nyugdíj legkisebb összegénél.
 
-(3) A (2) bekezdésben foglaltak nem alkalmazhatók, ha a hozzátartozói nyugellátás kiszámítása során figyelembe vett szolgálati idő a 46. § (3) bekezdés a) pontjában foglaltak vagy a 39. § szerinti arányos elismerés miatt nem éri el a jogosultsághoz előírt szolgálati időt.
+(3)
 
 44/E. § (1) Aki egyidejűleg több hozzátartozói nyugellátásra jogosult, választhat az őt megillető hozzátartozói nyugellátások közül.
 
@@ -593,6 +594,10 @@ Az özvegyi nyugdíj feléledése során az özvegyre irányadó öregségi nyug
 
 (4) Az árvaellátás összegének kiszámítására az 50. § (4) és (4b) bekezdésében foglaltakat is alkalmazni kell azzal, hogy özvegyi nyugdíj alatt árvaellátást, feléledés alatt újbóli megállapítást kell érteni.
 
+(5) Az árvaellátás megállapított összege nem lehet kevesebb az árvaellátás legkisebb összegénél.
+
+(6) A 2027. évi kezdő időponttól megállapításra kerülő árvaellátás legkisebb összege havi 60 000 forint. 2028. évtől kezdődően az árvaellátás legkisebb összegét a Kormány évente, a 62. § (1) bekezdésében meghatározott szabályok szerint emelt összegben, rendeletben állapítja meg.
+
 #### 57. §
 
 ### 3. CÍM — A szülői nyugdíj
@@ -674,7 +679,7 @@ Az özvegyi nyugdíj feléledése során az özvegyre irányadó öregségi nyug
 
 (2) Az igényt visszamenőleg legfeljebb hat hónapra lehet érvényesíteni, az ellátást a jogosultsági feltételek fennállása esetén legkorábban az igénybejelentés időpontját megelőző hatodik hónap első napjától lehet megállapítani. Az igényt az ellátás megállapításának kezdő időpontjában hatályos jogszabályok alapján kell elbírálni.
 
-(3) Visszamenőlegesen történő igényérvényesítés esetén nem folyósítható az öregségi nyugdíj arra az időszakra, ami alatt az öregségi nyugdíjas a 83/C. § (1) bekezdésében meghatározott jogviszonyban állt.
+(3)
 
 (4) A nyugdíjbiztosítási igazgatási szerv hatáskörébe tartozó ellátások jogosultsági feltételei tekintetében az ügyfél nyilatkozatával nem pótolhatja a hiányzó bizonyítékot.
 
@@ -822,7 +827,7 @@ utólag kell folyósítani.
 
 (3) Abban az esetben, ha az (1)–(1b) bekezdés szerinti jogszabálysértésért a nyugdíjbiztosítási igazgatási szervet, a foglalkoztatót vagy egyéb szervet is felelősség terhel, a késedelmi kamatot közrehatásuk arányában kötelesek megfizetni. Ha a közrehatásuk aránya nem állapítható meg, a késedelmi kamat fizetési kötelezettség egyenlő arányban áll fenn.
 
-(4) A (2) és (3) bekezdés szerinti kötelezettet a késedelmi kamat megfizetésére a nyugdíjbiztosítási igazgatási szerv határozatban kötelezi, ha a késedelmi kamat összege meghaladja az 1000 forintot.
+(4) A (2) és (3) bekezdés szerinti kötelezettet a késedelmi kamat megfizetésére a nyugdíjbiztosítási igazgatási szerv határozatban kötelezi, ha a késedelmi kamat összege eléri a 30 000 forintot.
 
 (4a)
 
@@ -865,15 +870,7 @@ utólag kell folyósítani.
 
 #### 83/B. §
 
-83/C. § (1) A Kormány rendeletében – a közfeladat-ellátás biztosítása érdekében – meghatározott kivétellel az öregségi nyugdíj folyósítását – az öregségi nyugdíj kezdő időpontjától, öregségi nyugdíjasként létesített jogviszony esetén pedig a jogviszony létesítésének hónapját követő hónap első napjától a jogviszony megszűnése hónapjának utolsó napjáig – szüneteltetni kell, ha a nyugdíjas közalkalmazotti jogviszonyban, költségvetési intézménynél köznevelési foglalkoztatotti jogviszonyban, egészségügyi szolgálati jogviszonyban, rendvédelmi igazgatási szolgálati jogviszonyban, honvédelmi alkalmazotti jogviszonyban, nemzetbiztonsági alkalmazotti jogviszonyban, kormányzati szolgálati jogviszonyban, adó- és vámhatósági szolgálati jogviszonyban, politikai szolgálati jogviszonyban, biztosi jogviszonyban, köztisztviselőként vagy közszolgálati ügykezelőként közszolgálati jogviszonyban, bírói szolgálati viszonyban, igazságügyi alkalmazotti szolgálati viszonyban, ügyészségi szolgálati viszonyban, a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerinti hivatásos szolgálati jogviszonyban, nemzetbiztonsági szolgálati jogviszonyban vagy a Magyar Honvédséggel szerződéses vagy hivatásos szolgálati viszonyban áll.
-
-(2) A nyugdíjbiztosítási igazgatási szerv az öregségi nyugdíj folyósításának szüneteltetéséről és a jogalap nélkül felvett öregségi nyugdíj visszafizettetéséről – a nyugellátásban részesülő személynek a 97. § (5) bekezdése szerint tett bejelentése, illetve az állami adóhatóság által közölt adatok alapján – hivatalból dönt.
-
-(3) Az öregségi nyugdíj szüneteltetésének időtartama alatt az érintett nyugdíjasnak minősül.
-
-(4) Az öregségi nyugdíj a nyugdíjas kérelmére akkor folyósítható újból, ha a jogosult igazolja az (1) bekezdés szerinti jogviszony megszűnését.
-
-(5) Az öregségi nyugdíj újbóli folyósítása során a 83/A. § (3) bekezdésében foglaltakat kell alkalmazni.
+#### 83/C. §
 
 ### VIII. Fejezet — FELELŐSSÉGI SZABÁLYOK, JOGORVOSLAT
 
@@ -898,7 +895,7 @@ utólag kell folyósítani.
 
 (3) A közrehatás arányában megállapított megtérítési és visszafizetési kötelezettség nem módosítható amiatt, mert valamelyik kötelezettet terhelő rész nem hajtható be, vagy azt mérsékelték vagy elengedték.
 
-(4) Ha a jogalap nélkül felvett ellátás teljes összege nem éri el az öregségi nyugdíj legkisebb összegét, a visszafizetést és a megtérítést nem kell elrendelni.
+(4) Ha a jogalap nélkül felvett ellátás teljes összege nem éri el a 30 000 forintot, a visszafizetést és a megtérítést nem kell elrendelni.
 
 86/A. § (1) Aki a jogosult halála esetén a kiutalt nyugellátást jogalap nélkül vette fel, köteles azt visszafizetni.
 
@@ -991,7 +988,7 @@ kell megtéríteni.
 
 (4) A (3) bekezdés szerinti levonással meg nem térült, illetve a végrehajtandó összegre tekintettel tizenkét hónap alatt meg nem térülő követelés összegét – a központi nyugdíjbiztosítási szerv kezdeményezésére – a kötelezett keresetéből is le lehet vonni. A keresetből történő levonás érvényesítése során a kincstári számfejtési körbe tartozók esetében a Kincstárt munkáltatónak kell tekinteni. Ha ez nem vezet eredményre, a fennmaradó tartozás végrehajtását az általános közigazgatási rendtartásról szóló 2016. évi CL. törvény 134. § (1) bekezdésének megfelelően kell foganatosítani.
 
-(5) A nyugdíj-biztosítási igazgatási szerv a (3) bekezdésben meghatározott végrehajtást az öregségi nyugdíj legkisebb összegét elérő vagy azt meghaladó követelésre kezdeményezi.
+(5) A nyugdíj-biztosítási igazgatási szerv a (3) bekezdésben meghatározott végrehajtást a 30 000 forintot elérő összegű követelésre kezdeményezi.
 
 (6) A nyugdíj-biztosítási igazgatási szerv által a hatósági eljárás során kiszabott eljárási bírság jogcímen fennálló követelés érvényesítésére a (2)–(5) bekezdésben foglaltakat kell alkalmazni.
 
@@ -1220,8 +1217,8 @@ korlátozni kell. A korlátozást – az (1) bekezdésben meghatározott célbó
 - c) a nyugellátás megállapítására és folyósítására vonatkozó részletes szabályokat,
 - d) a nyugdíjprémium megállapítására és a végrehajtásra vonatkozó részletes szabályokat, valamint a (6) bekezdés a) pontja szerinti szorzószámot,
 - e) a nyugellátás összegének megállapításánál a személyi jövedelemadó képzett összegét,
-- f) a nyugellátások és – törvény vagy kormányrendelet alapján – a 62. §-ban foglaltak szerint emelendő más pénzbeli ellátások emelésének részletes szabályait, valamint évente az 1998. december 31-e utáni időponttól megállapításra kerülő öregségi teljes nyugdíj és árvaellátás évenkénti legkisebb összegeit, továbbá az 50. § (6) bekezdése szerinti együttfolyósítási összeghatárt,
-- g) az öregségi nyugdíj és a 6. § (4) bekezdése szerinti ellátások szüneteltetésének részletes szabályait, valamint a 83/C. § szerinti szüneteltetés alóli kivételeket és azok részletes szabályait,
+- f) a nyugellátások és a nyugdíjfolyósító szerv által folyósított, törvény vagy kormányrendelet alapján a 62. §-ban foglaltak szerint emelendő más pénzbeli ellátások emelésének mértékét és részletes szabályait, a 2027. december 31-ét követő kezdő időponttól megállapításra kerülő öregségi teljes nyugdíj és árvaellátás legkisebb összegeit, továbbá az 50. § (6) bekezdése szerinti együttfolyósítási összeghatárt,
+- g) az öregségi nyugdíj és a 6. § (4) bekezdése szerinti ellátások szüneteltetésének részletes szabályait,
 - h) az igény érvényesítésével, az igény elbírálásával, a megállapító és a folyósító szervek közötti adatszolgáltatással kapcsolatos eljárást, továbbá a rögzített öregségi nyugdíj megállapítására vonatkozó részletes szabályokat,
 - i) a visszafizetési és megtérítési kötelezettség teljesítésével, elmulasztásával, továbbá a követelés érvényesítésével, valamint a mérséklés, elengedés, fizetési halasztás, részletfizetés engedélyezésével kapcsolatos eljárási rendelkezéseket,
 - j) a nyugdíjbiztosításon belüli jogorvoslat rendjét,
@@ -1332,9 +1329,11 @@ szolgálati viszonya az öregségi nyugdíj megállapítását követően helyre
 
 #### 102/I. §
 
-102/J. § A 18. § (2) bekezdés c) pontja, (2a) bekezdés b) pontja, a 83/C. § és a 102/I. § a bírák jogállásáról és javadalmazásáról szóló törvény alapján rendelkezési állományba helyezett bíróra, valamint a legfőbb ügyész, az ügyészek és más ügyészségi alkalmazottak jogállásáról és az ügyészi életpályáról szóló törvény alapján rendelkezési állományba helyezett ügyészre nem alkalmazható az egyes igazságügyi jogviszonyokban alkalmazandó felső korhatárral kapcsolatos törvénymódosításokról szóló 2013. évi XX. törvény hatálybalépésétől 2022. december 31-ig.
+102/J. § (1) Azt a személyt, akinek az esetében a 2026. évben az öregségi nyugdíj folyósítása a 2026. december 31-én hatályos 83/C. § alapján szünetelt, úgy kell tekinteni, mint aki a 2026. év legalább egy napjára öregségi nyugdíjban részesült.
 
-102/K. § A tizennegyedik havi nyugdíj összege a 6/A. § (3) bekezdésében foglaltaktól eltérően a 2026. évben a 6/A. § (3) bekezdése szerinti összeg 25 százaléka.
+(2) Ha az öregségi nyugdíjat 2027. január 1-jét megelőző kezdő időponttól állapítják meg, nem folyósítható az öregségi nyugdíj arra az időszakra, amely alatt az öregségi nyugdíj folyósítását az akkor hatályos rendelkezések alapján szüneteltetni kellett volna.
+
+102/K. § A tizennegyedik havi nyugdíj összege a 6/A. § (3) bekezdésében foglaltaktól eltérően a 2026. és 2027. évben a 6/A. § (3) bekezdése szerinti összeg 25 százaléka.
 
 102/L. § (1) A Magyarország 2015. évi központi költségvetésének megalapozásáról szóló 2014. évi XCIX. törvénnyel megállapított 38. § (1) bekezdés k) pontját a 2015. január 1-jén folyamatban lévő ügyekben is alkalmazni kell.
 

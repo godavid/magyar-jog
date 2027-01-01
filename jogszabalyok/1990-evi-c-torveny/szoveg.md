@@ -14,7 +14,7 @@ Az Országgyűlés a helyi adóztatás kiemelkedő jelentőségét mérlegelve a
 
 ### I. Fejezet — Az adómegállapítás joga és az adókötelezettség
 
-1. § (1) E törvény felhatalmazása és rendelkezései szerint a települési (községi, városi, fővárosi és kerületi) önkormányzat képviselő-testülete (a továbbiakban együtt: önkormányzat) rendelettel az önkormányzat illetékességi területén helyi adókat (a továbbiakban: adót), valamint települési adókat vezethet be.
+1. § (1) E törvény felhatalmazása és rendelkezései szerint a települési (községi, városi, fővárosi és kerületi) önkormányzat képviselő-testülete (a továbbiakban együtt: önkormányzat) rendelettel az önkormányzat illetékességi területén helyi adókat (a továbbiakban: adót) vezethet be.
 
 (2) A főváros esetében az építményadót, a telekadót, a magánszemély kommunális adóját és az idegenforgalmi adót a (3) bekezdés kivételével a kerületi önkormányzat, a helyi iparűzési adót a fővárosi önkormányzat jogosult bevezetni.
 
@@ -24,15 +24,7 @@ Az Országgyűlés a helyi adóztatás kiemelkedő jelentőségét mérlegelve a
 
 (5)
 
-1/A. § (1) A települési önkormányzat az illetékességi területén rendelettel olyan települési adót, települési adókat vezethet be, amelyet vagy amelyeket törvény nem tilt. A települési önkormányzat települési adót – a termőföld és az erdő, a termőföld és az erdő tulajdonjoga, a termőföldre és az erdőre ingatlan-nyilvántartásba bejegyzett vagyoni értékű jog kivételével – bármely adótárgyra megállapíthat, feltéve, hogy arra nem terjed ki törvényben szabályozott közteher hatálya. A települési adónak nem lehet alanya állam, önkormányzat, szervezet, továbbá – e minőségére tekintettel – vállalkozó [52. § 26. pont].
-
-(2) Az e § alapján megállapított települési adóra kizárólag az 1. § (1) bekezdését, a 42/B. §-t és a 43. § (3) bekezdését kell alkalmazni.
-
-(3) A települési adóval kapcsolatos adóhatósági feladatokat az önkormányzati adóhatóság látja el.
-
-(4) A települési adóval kapcsolatos eljárási kérdésekben az adózás rendjéről szóló törvény rendelkezéseit azzal az eltéréssel kell alkalmazni, hogy az önkormányzat települési adót önadózással megállapítandó adóként is bevezethet.
-
-(5) A települési adóból származó bevétel az azt megállapító önkormányzat bevétele, amelyet fejlesztési célra és a települési önkormányzat képviselő-testületének hatáskörébe tartozó szociális ellátások finanszírozására használhat fel.
+#### 1/A. §
 
 2. § Az önkormányzat adómegállapítási joga az e törvényben meghatározott adóalanyokra és adótárgyakra terjed ki.
 
@@ -50,7 +42,7 @@ Az Országgyűlés a helyi adóztatás kiemelkedő jelentőségét mérlegelve a
 
 (4a) Mentes az állami tulajdont terhelő vagyoni értékű jog jogosítottjaként őt terhelő építményadó és telekadó alól az egyesület, az alapítvány, a sportfióktelep, és az állam tulajdonában álló, az érintett állami ingatlanon közfeladatot ellátó nonprofit gazdasági társaság.
 
-(5) E törvény hatálya – a 34. §-ban foglaltak kivételével – nem terjed ki az államra, a helyi önkormányzatra, a nemzetiségi önkormányzatra, a költségvetési szervre, az állam által alapított vagyonkezelő alapítvány fenntartásában álló közhasznú szervezetként működő felsőoktatási intézményre, a HUN-REN Magyar Kutatási Hálózatra, a Magyar Tudományos Akadémiára, az egyházi jogi személyre, a Magyar Nemzeti Vagyonkezelő Zrt.-re, a Nemzeti Eszközkezelő Programban részt vevő természetes személyek otthonteremtésének biztosításáról szóló 2018. évi CIII. törvény szerinti Lebonyolítóra, az Államadósság Kezelő Központ Zrt.-re, a büntetés-végrehajtásért felelős miniszter felügyelete alá tartozó büntetés-végrehajtási gazdálkodó szervezetre, az integrált vasútvállalatra, valamint a helyi iparűzési adó vonatkozásában a Magyar Nemzeti Bankra, az Országos Betétbiztosítási Alapra, a pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő intézményrendszer továbbfejlesztéséről szóló 2014. évi XXXVII. törvényben meghatározott Szanálási Alapra, a Befektető-védelmi Alapra és a tőkepiac stabilitásának erősítése érdekében tett egyes kárrendezési intézkedésekről szóló 2015. évi CCXIV. törvény szerinti Kárrendezési Alapra.
+(5) E törvény hatálya – a 34. §-ban foglaltak kivételével – nem terjed ki az államra, a helyi önkormányzatra, a nemzetiségi önkormányzatra, a költségvetési szervre, az állam által alapított vagyonkezelő alapítvány fenntartásában álló közhasznú szervezetként működő felsőoktatási intézményre, a Magyar Tudományos Akadémia Kutatóhálózatra, a Magyar Tudományos Akadémiára, az egyházi jogi személyre, a Magyar Nemzeti Vagyonkezelő Zrt.-re, a Nemzeti Eszközkezelő Programban részt vevő természetes személyek otthonteremtésének biztosításáról szóló 2018. évi CIII. törvény szerinti Lebonyolítóra, az Államadósság Kezelő Központ Zrt.-re, a büntetés-végrehajtásért felelős miniszter felügyelete alá tartozó büntetés-végrehajtási gazdálkodó szervezetre, az integrált vasútvállalatra, valamint a helyi iparűzési adó vonatkozásában a Magyar Nemzeti Bankra, az Országos Betétbiztosítási Alapra, a pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő intézményrendszer továbbfejlesztéséről szóló 2014. évi XXXVII. törvényben meghatározott Szanálási Alapra, a Befektető-védelmi Alapra és a tőkepiac stabilitásának erősítése érdekében tett egyes kárrendezési intézkedésekről szóló 2015. évi CCXIV. törvény szerinti Kárrendezési Alapra.
 
 (6) Ha e törvény az adóalanyiságot az év első napján fennálló állapothoz köti és az önkormányzat az adót év közben vezeti be, akkor a bevezetés évében az adó alanyának azt kell tekinteni, aki/amely az adót bevezető rendelet hatálybalépésének napján megfelel az adóalanyiság követelményeinek.
 
@@ -108,7 +100,7 @@ személyi állományába tartozó vagy alkalmazásában álló nem magyar állam
 
 ### Az önkormányzati adóügyben eljáró adóhatóság hatásköre és illetékessége
 
-9. § (1) Helyi adóügyben, települési adóügyben annak az önkormányzatnak az adóhatósága jár el első fokon, amelyik a helyi adót, települési adót bevezette.
+9. § (1) Helyi adóügyben annak az önkormányzatnak az adóhatósága jár el első fokon, amelyik a helyi adót bevezette.
 
 (2)
 
@@ -770,15 +762,15 @@ feltéve, ha az az IFRS-ek alkalmazásával az (1) bekezdés szerint bevételnek
 
 42/A. § Amennyiben az önkormányzati adóhatóság a helyi iparűzési adó utólagos megállapítása során a vállalkozó terhére a nettó árbevétel eltitkolását vagy a nettó árbevétel jogosulatlan csökkentését tárja fel, akkor a vállalkozó azonosító adatait (adószám, név, székhely, lakóhely), valamint adóévenkénti bontásban az eltitkolt nettó árbevétel összegére, illetve – nettó árbevétel-csökkentő tételenként – a nettó árbevételből jogosulatlanul levont összegre vonatkozó adatot az állami adóhatóságnak, valamint az adózó székhelye (lakóhelye), telephelyei szerinti – a helyi iparűzési adót működtető – önkormányzat adóhatóságához, az utólagos adómegállapításról szóló határozat jogerőre emelkedését vagy véglegessé válását követő 15 napon belül – az adóellenőrzés elősegítése céljából – megküldi. A megkapott adatokat az adóhatóság az adó utólagos megállapítására nyitvaálló határidő lejártát követően megsemmisíti.
 
-### Tájékoztatás a bevezetett helyi adók és települési adók szabályairól
+### Tájékoztatás a bevezetett helyi adók szabályairól
 
 42/B. § (1) A jegyző, főjegyző az önkormányzati adórendelet, valamint annak módosítása hatálybalépését megelőző hónap ötödik napjáig – a kincstár elektronikus rendszerén keresztül – adatot szolgáltat a kincstár számára:
 
-- a) a helyi adónem, a települési adónem bevezetésének napjáról,
+- a) a helyi adónem bevezetésének napjáról,
 - b) az önkormányzat által megállapított adóalap, adómérték, adókedvezmény, adómentesség szövegéről,
 - c) a b) pontban említett rendelkezések hatálybalépésének napjáról,
 - d) az önkormányzat honlapjának címéről, valamint legalább egy adóügyi információs telefonszámról, elektronikus levélcímről, hivatali kapu azonosítóról, és az adóhatóság levelezési címéről (a továbbiakban együtt: elérhetőségi információk),
-- e) a helyi adónem, a települési adónem pénzforgalmi jelzőszámáról,
+- e) a helyi adónem pénzforgalmi jelzőszámáról,
 - f) határozott időszakra megállapított adómérték, adómentesség, adókedvezmény esetén a határozott időszak lejártának időpontjáról.
 
 (2) A kincstár a hozzá beérkezett adatokat és elérhetőségi információkat feldolgozza és a honlapján – települések (a fővárosban a fővárosi, illetve kerületi önkormányzatok) szerinti bontásban – elektronikus úton feldolgozható és letölthető formátumban is közzéteszi. A kincstár a honlapján közzétett adatokat és elérhetőségi információkat az (1) bekezdés szerint beérkezett adatokkal havonta, a jegyző, főjegyző adatszolgáltatását követő hónap 5. napjáig módosítja.
@@ -1027,7 +1019,7 @@ elektronikus úton megküldi az állami adóhatóság részére.
   - e) a külföldi székhelyű vállalkozás magyarországi fióktelepénél, valamint a külföldi székhelyű európai részvénytársaság és európai szövetkezet magyarországi telephelyénél, továbbá egyéb más külföldi székhelyű vállalkozás magyarországi telephelyénél: a fióktelep (telephely) számviteli beszámolója (ha a telephelynek számviteli beszámoló-készítési kötelezettsége nincs, akkor nyilvántartásai, bizonylatai) alapján kimutatott, az a) alpont – illetve, ha a külföldi székhelyű vállalkozás a b), c) és d) alpontok valamelyikében említett szervezet, akkor az ott meghatározottak – szerinti nettó árbevétel, ideértve a légi személyszállítást végző vállalkozó esetében a Magyarországról induló repülőjáratain nyújtott légi személyszállítási szolgáltatás és az azzal együtt nyújtott szolgáltatás ellenértékét is,
   - f) lakásszövetkezet, társasház, köztestület, alapítvány, egyesület, sportfióktelep, önkéntes kölcsönös biztosító pénztár, iskolaszövetkezet, a büntetés-végrehajtásért felelős miniszter felügyelete alá tartozó, a fogvatartottak kötelező foglalkoztatására létrehozott gazdálkodó szervezetek, a kizárólag a fogvatartottak foglalkoztatása céljából közhasznú nonprofit gazdasági társaság, a TIG Tartalékgazdálkodási Nonprofit Kft., a KHVT Közhasznú Nonprofit Kft. esetében a vállalkozási tevékenységből származó, a) pont szerinti nettó árbevétel. Alapítvány, egyesület, sportfióktelep esetében a nettó árbevételbe tartozik továbbá az ingatlan használatának átengedésére tekintettel az alapcél szerinti (közhasznú) tevékenység bevételeként az adóévben elszámolt összeg is. Nem minősül vállalkozási tevékenységből származó nettó árbevételnek a társasház és a lakásszövetkezet belső szolgáltatásból származó árbevétele,
   - g) a személyi jövedelemadóról szóló törvény hatálya alá tartozó, a 26. pont a) és b) alpontja szerinti vállalkozónál: a tevékenységvégzéssel (termékértékesítés, szolgáltatásnyújtás) közvetlen összefüggésben kapott – általános forgalmi adó nélküli – ellenérték, növelve a kompenzációs felárral és csökkentve az adóhatósággal elszámolt regisztrációs adó összegével, feltéve, hogy azt bevételként elszámolta, továbbá azon bevétellel, amelyet a számvitelről szóló törvény alapján egyéb bevételként kellene elszámolni,
-  - h) a tételes adózó vállalkozó esetén a kisadózó vállalkozók tételes adójáról szóló törvény szerinti bevétel,
+  - h) a tételes adózó vállalkozó esetén a kisadózó vállalkozók tételes adójáról szóló törvény, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti bevétel,
   - i) sportvállalkozásnál: az a) alpont szerinti nettó árbevétel, csökkentve a sportrendezvényre szóló belépőjegy-, bérlet értékesítéséből, a reklámközzétételre irányuló szolgáltatásnyújtásból, játékjog használati jogának ideiglenes vagy végleges átadásából, a sportról szóló törvény szerinti szponzorálási szerződés alapján nyújtott szolgáltatásból, sportrendezvény televíziós, rádiós, valamint egyéb elektronikus-digitális módon való közvetítéséből, a sportról szóló törvény szerinti sportlétesítmény hasznosításából származó árbevétellel;
   - j) gyártó, forgalmazó esetén: az a) és e)–i) alpontok szerinti nettó árbevétel, csökkentve a hulladékról szóló törvény szerinti visszaváltási díj árbevételként elszámolt összegével;
   - k) a szerencsejáték szervezéséről szóló 1991. évi XXXIV. törvény szerinti szerencsejáték-szervezőnél: az értékesítés nettó árbevétele csökkentve az elszámolt nyereményráfordítással;

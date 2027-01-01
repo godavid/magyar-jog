@@ -723,7 +723,7 @@ munkakört, valamint az azt betöltő hadkötelest jelölheti ki.
 - m) a járvány- és közegészségügyi, továbbá a kegyeleti és a halaszthatatlan adminisztrációs feladatok ellátása,
 - n) az a)–m) pont szerinti feladatok végrehajtásához szükséges további kiegészítő tevékenységek, ideértve többek között a tájékoztatást, a tervezést és szervezést, valamint a készletek fenntartását és biztosítását.
 
-(2) A hivatásos katasztrófavédelmi szerveket, valamint a polgári védelmi szervezeteket ki kell képezni, illetve fel kell készíteni a fegyveres összeütközések időszakában végrehajtandó polgári védelmi feladatok ellátására.
+(2) A hivatásos tűzoltó és polgári védelmi szervet, valamint a polgári védelmi szervezeteket ki kell képezni, illetve fel kell készíteni a fegyveres összeütközések időszakában végrehajtandó polgári védelmi feladatok ellátására.
 
 ### IV. Fejezet — A HONVÉDELMI BÍRSÁG ÉS A HONVÉDELMI SZAKKÉRDÉST ÉRINTŐ ELJÁRÁSOK
 
@@ -845,6 +845,7 @@ illeti meg.
 - l) közreműködés a Vbö. szerinti védelmi és válságkezelési feladatokban, különösen a közrendet és a közbiztonságot jelentős mértékben veszélyeztető fenyegetések kezelése és az összehangolt védelmi tevékenység során,
 - m) közreműködés a Kormány döntése alapján a veszélyhelyzettel, valamint az egészségügyről szóló törvény szerinti egészségügyi válsághelyzettel (a továbbiakban: egészségügyi válsághelyzet) kapcsolatos feladatokban,
 - n) a 6/B. § (2) és (4) bekezdése szerinti feladat végrehajtása a hatályos nemzetközi normák betartásával.
+- o) közreműködés a Kormány döntése alapján a rendőrség Rtv. szerinti létesítménybiztosítási feladatainak ellátásában.
 
 (2) A Honvédség a következő feladatokat fegyverhasználati jog nélkül látja el:
 
@@ -885,6 +886,11 @@ illeti meg.
 
 (6) Az 59. § (1) bekezdés m) pontja szerinti közreműködés során a honvéd a veszélyhelyzettel, az egészségügyi válsághelyzettel, illetve a befogadással érintett területen az e törvényben meghatározottak szerint segítheti a veszélyhelyzet és az egészségügyi válsághelyzet felszámolásához szükséges feladatok ellátását.
 
+(7) Az 59. § (1) bekezdés o) pontja szerinti közreműködői feladat ellátása során
+
+- a) a Honvédség a rendőrség feladat- és hatáskörét nem vonhatja el, továbbá
+- b) a honvéd a Kormány rendeletében meghatározott esetben – az e törvényben és a Kormány rendeletében meghatározottak szerint – vesz részt a rendőrség Rtv. szerinti létesítménybiztosítási feladatainak ellátásában.
+
 61. § (1) A Honvédség szállítóeszközei és műszaki munkagépei – a rendszeresített harcjárművek és a fegyverzet kivételével – kérelemre, a Honvéd Vezérkar főnöke engedélyével, megállapodás alapján, térítés ellenében vagy közfeladat ellátása érdekében ingyenesen ideiglenesen átengedhetők.
 
 (2) A Honvédség szállítóeszközei, műszaki munkagépei, rendszeresített harc- és légijárművei, valamint fegyverzetének és más technikai eszközparkjának egyes elemei a honvédelemért felelős miniszter engedélyével, a Honvéd Vezérkar főnöke és a KNBSZ főigazgatója által meghatározottak szerint kerülnek biztosításra a KNBSZ számára
@@ -901,7 +907,7 @@ esetén.
 
 62. § (1) Az 59. § (1) bekezdés szerinti közreműködői feladatra vezényelt honvéd – e törvény rendelkezéseitől eltérően –
 
-- a) az Rtv. 29–33. §-ában, 35–35/B. §-ában, 37. § a), c) és e) pontjában, továbbá 42. és 43. §-ában meghatározottak szerint jogosult intézkedni, illetve kényszerítő eszközt alkalmazni, valamint
+- a) az Rtv. 29–33. §-ában, 35–35/B. §-ában, 37. § (1) bekezdés a), c) és e) pontjában, 42. és 43. §-ában, továbbá 46. § (4) bekezdésében meghatározottak szerint jogosult intézkedni, illetve kényszerítő eszközt alkalmazni, valamint
 - b) a jogszabályban meghatározott feladatának ellátása során a közúti forgalmat irányíthatja, korlátozhatja, illetve szüneteltetheti.
 
 (2) A honvéd intézkedésének a jogszerűségét az e törvényben meghatározottak szerint kell vizsgálni. A honvéd az (1) bekezdés szerinti intézkedéseket a szükségesség és arányosság követelménye betartásával alkalmazhatja.
@@ -1626,7 +1632,7 @@ rendelhető el.
 - 11. a tűzszerészeti mentesítési feladatok ellátásával összefüggő szabályokat,
 - 12. a szövetségi és honi védelmi infrastruktúra működésének biztosítása, fejlesztése érdekében a honvédelmi és katonai célú építmények, ingatlanok működési és védőterületei kijelölésének eljárási szabályait és az eljáró hatóságot,
 - 13. a csapatmozgások engedélyezésére vonatkozó kormányzati feladatokat, a Kormány, valamint a honvédelemért felelős miniszter hatáskörébe tartozó csapatmozgások engedélyezésével kapcsolatos részletes eljárási szabályokat, valamint a közjogi engedélyt nem igénylő csapatmozgásokat,
-- 14.
+- 14. az 59. § (1) bekezdés o) pontja szerinti közreműködői feladat ellátásának a részletes szabályait,
 - 15.
 - 16. a fegyveres összeütközések időszakában végrehajtandó polgári védelmi feladatokra történő felkészítés követelményeit,
 - 17. az e törvényben meghatározott kibertér műveleti feladatok további szabályait,

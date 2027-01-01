@@ -16,7 +16,7 @@ a következő törvényt alkotja:
 
 - a) támogatások nyújtása
   - aa) a határon túli magyarságnak a szülőföldjén való – egyéni és közösségi – boldogulása, anyagi és szellemi gyarapodása, nyelvének és kultúrájának megőrzése és továbbfejlesztése, az anyaországgal való és egymás közötti sokoldalú kapcsolatának fenntartása és erősítése érdekében,
-  - ab) Magyarország határain belül és kívül élő magyar közösségek kölcsönös megismerése, valamint a nemzeti teljesítmény legfontosabb példáinak bemutatása céljából, a magyarságismereti és nemzetpolitikai kutatások elősegítése érdekében létrehozott Magyarság Háza program működéséhez,
+  - ab) Magyarország határain belül és kívül élő magyar közösségek kölcsönös megismerése, valamint a nemzeti teljesítmény legfontosabb példáinak bemutatása céljából, a magyarságismereti és magyarságpolitikai kutatások elősegítése érdekében létrehozott Magyarság Háza program működéséhez,
   - ac) a magyar–magyar kapcsolatok építését célzó Határtalanul! program lebonyolításával összefüggésben, valamint
 - b) a határon túli magyarságot érintő gazdaságfejlesztési és vállalkozásösztönzési programok lebonyolítása és a támogatásközvetítési feladatok ellátásának összehangolása.
 
@@ -58,7 +58,7 @@ a következő törvényt alkotja:
 
 #### 3. Az Alap pénzügyi forrásai
 
-4. § (1) Az Alappal – az e törvényben foglaltak figyelembevételével – négytagú bizottság (a továbbiakban: Bizottság) rendelkezik. A Bizottság tagja a nemzetpolitikáért felelős miniszter, a társadalmi és civil kapcsolatok fejlesztéséért felelős miniszter által kijelölt személy, az államháztartásért felelős miniszter által kijelölt személy, valamint a nemzetpolitikáért felelős államtitkár. A Bizottság tagjai – a nemzetpolitikáért felelős miniszter kivételével – havonta tiszteletdíjra jogosultak, amelyet a nemzetpolitikáért felelős miniszter állapít meg.
+4. § (1) Az Alappal – az e törvényben foglaltak figyelembevételével – négytagú bizottság (a továbbiakban: Bizottság) rendelkezik. A Bizottság tagja a magyarságpolitikáért felelős miniszter, a társadalmi és civil kapcsolatok fejlesztéséért felelős miniszter által kijelölt személy, az államháztartásért felelős miniszter által kijelölt személy, valamint a társadalmi kapcsolatokért felelős államtitkár. A Bizottság tagjai – a magyarságpolitikáért felelős miniszter kivételével – havonta tiszteletdíjra jogosultak, amelyet a magyarságpolitikáért felelős miniszter állapít meg.
 
 (2) Az Alap bevételei:
 
@@ -133,7 +133,7 @@ illeti meg az Alapot.
 
 (1a) Ha az Alapból nyújtott támogatás kedvezményezettje az Alapkezelő, a támogatás felhasználásának ellenőrzésével kapcsolatos feladatokat a Bizottság látja el.
 
-(2) Az Alapkezelő felett a tulajdonosi jogokat a nemzetpolitikáért felelős miniszter gyakorolja. Az Alapkezelő ügyvezetői feladatait a vezérigazgató látja el. A vezérigazgatót a Bizottság javaslatára a nemzetpolitikáért felelős miniszter nevezi ki és menti fel. Az Alapkezelő egyéb foglalkoztatottjai felett a munkáltatói jogokat a vezérigazgató gyakorolja.
+(2) Az Alapkezelő felett a tulajdonosi jogokat a magyarságpolitikáért felelős miniszter gyakorolja. Az Alapkezelő ügyvezetői feladatait a vezérigazgató látja el. A vezérigazgatót a Bizottság javaslatára a magyarságpolitikáért felelős miniszter nevezi ki és menti fel. Az Alapkezelő egyéb foglalkoztatottjai felett a munkáltatói jogokat a vezérigazgató gyakorolja.
 
 (3) Az Alapkezelő – feladatainak hatékony ellátása céljából – az alapkezelői feladatok vagy azok egy részének ellátása érdekében más jogi személyt létrehozhat, abban alapítói jogokat, részesedést szerezhet, vagy közreműködő szervezetet megbízhat.
 
@@ -156,7 +156,7 @@ illeti meg az Alapot.
 
 9/C. § Az Alapkezelő ellátja a jogszabályban meghatározott elkülönített állami pénzalap és a jogszabályban meghatározott fejezeti kezelésű előirányzat, központi kezelésű előirányzat kezelésével és az azokból nyújtott támogatások lebonyolításával kapcsolatos egyes feladatokat.
 
-9/D. § Az Alapkezelő a Kormány rendeletében vagy nyilvános határozatában meghatározott nemzetpolitikai céllal összefüggésben jogosult ingatlan tulajdonjogát megszerezni, azt fenntartani, üzemeltetni, valamint az állam tulajdonában álló ingatlan tekintetében vagyonkezelői vagy használati jogot gyakorolni.
+9/D. § Az Alapkezelő a Kormány rendeletében vagy nyilvános határozatában meghatározott magyarságpolitikai céllal összefüggésben jogosult ingatlan tulajdonjogát megszerezni, azt fenntartani, üzemeltetni, valamint az állam tulajdonában álló ingatlan tekintetében vagyonkezelői vagy használati jogot gyakorolni.
 
 #### 5. Az Alap működése
 
@@ -168,7 +168,7 @@ illeti meg az Alapot.
 
 (4) Az Alap 1. § (1) bekezdésében meghatározott céljainak elérése, továbbá a támogatási rendszer egészének koordinálása és szabályszerű működése érdekében az Alapkezelő az Alapból támogatásban részesülő kedvezményezettekről, a támogatás iránt benyújtott pályázatokról és egyedi kérelmekről, a bevételekről és kiadásokról, valamint a Bizottság Alappal kapcsolatos döntéseiről nyilvántartást vezet, és azt a személyes adatok védelmére vonatkozó jogszabályok és európai uniós jogi aktusok szerint kezeli.
 
-(5) A nemzetpolitikáért felelős miniszter szükség szerint, de legalább évente egyszer, május 31-ig tájékoztatja a Kormányt, a Kormány ezt követően beszámol az Országgyűlésnek az Alap előző évi tevékenységéről és működéséről, valamint e törvény alkalmazásának tapasztalatairól. A beszámolót az Alap honlapján nyilvánosságra kell hozni.
+(5) A magyarságpolitikáért felelős miniszter szükség szerint, de legalább évente egyszer, május 31-ig tájékoztatja a Kormányt, a Kormány ezt követően beszámol az Országgyűlésnek az Alap előző évi tevékenységéről és működéséről, valamint e törvény alkalmazásának tapasztalatairól. A beszámolót az Alap honlapján nyilvánosságra kell hozni.
 
 11. § (1) A Kollégium ülései nyilvánosak, de a Kollégium zárt ülés tartását is elhatározhatja. A zárt ülésről készült jegyzőkönyvet is nyilvánosságra kell hozni.
 

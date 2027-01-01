@@ -76,7 +76,7 @@ Az Országgyűlés az Alaptörvény végrehajtására, az Alaptörvény 12. cikk
 
 6/D. § (1) A Sándor-palota működési költségeit a központi költségvetés Köztársasági Elnökség fejezete biztosítja.
 
-(2) A Sándor-palota központi költségvetési törvény szerinti személyi juttatások kiemelt előirányzata összegét úgy kell megállapítani, hogy az nem lehet kevesebb, mint a tárgyévet megelőző évre vonatkozó, központi költségvetésről szóló törvény szerinti előirányzatnak a Központi Statisztikai Hivatal által a Hivatalos Értesítőben közzétett, az azt megelőző naptári évre vonatkozó, a bruttó átlagkereset éves növekedését kimutató kereseti indexszel korrigált összege. A tárgyévre meghatározott személyi juttatások kiemelt előirányzata összegét év közben az e bekezdés szerinti index kilenc tizenketted részével korrigálni kell. A korrekció összegét a tárgyév március 31. napjáig kell a Sándor-palota rendelkezésére bocsátani. Ezt a rendelkezést kell alkalmazni az egyéb működési kiadások előirányzatán belül a munkaadókat terhelő járulékok és szociális hozzájárulási adó előirányzata összegének meghatározása esetében is.
+(2)
 
 6/E. § (1) A köztársasági elnök – hivatalos és magánprogramokra, bel- és külföldi utazására is kiterjedően – állandó személyvédelemben részesül, amelynek biztosításáról a Kormány köteles gondoskodni.
 

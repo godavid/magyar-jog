@@ -103,7 +103,7 @@ azzal, hogy a külföldi pénznemben keletkezett bevételét a Magyar Nemzeti Ba
 
 #### 4. Az adó mértéke és megfizetése
 
-7. § (1) A tételes adó mértéke havonta 50 ezer forint.
+7. § (1) A tételes adó mértéke havonta 75 ezer forint.
 
 (2) Az (1) bekezdés szerinti tételes adó teljes összegét az adóalanyiság fennállásának minden megkezdett naptári hónapjára meg kell fizetni.
 
@@ -149,7 +149,7 @@ kivéve ha az e törvény szerinti adóalanyiságába tartozó tevékenységet v
 
 #### 6. A kisadózót megillető ellátások és a kisadózó jövedelme
 
-9. § (1) A kisadózó e jogállásának időtartama alatt biztosítottnak minősül, a Tbj-ben és a foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991. évi IV. törvényben meghatározott valamennyi ellátásra jogosultságot szerez. Ezen ellátások számításának alapja havonta 108 ezer forint. Az állami adó- és vámhatóság a 3. § és a 7. § (10) bekezdése szerinti bejelentés adattartalma alapján adatot szolgáltat az egészség- és nyugdíjbiztosítási szervek felé a kisadózó biztosítotti jogállásának időtartamáról és az ellátások alapjáról.
+9. § (1) A kisadózó e jogállásának időtartama alatt biztosítottnak minősül, a Tbj-ben és a foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991. évi IV. törvényben meghatározott valamennyi ellátásra jogosultságot szerez. Ezen ellátások számításának alapja havonta 161 ezer forint. Az állami adó- és vámhatóság a 3. § és a 7. § (10) bekezdése szerinti bejelentés adattartalma alapján adatot szolgáltat az egészség- és nyugdíjbiztosítási szervek felé a kisadózó biztosítotti jogállásának időtartamáról és az ellátások alapjáról.
 
 (2) Szünetel a kisadózó biztosítása abban a hónapban, amelyben a tételes adót a 7. § (8) bekezdés d) pontja alapján nem kell megfizetni, kivéve, ha a kisadózó az adott hónapban kisadózóként folytatott tevékenységébe tartozó tevékenységet végez (ideértve különösen, ha az említett időszakban bevételt szerez), és erre tekintettel megfizeti a 7. § (1) bekezdése szerinti tételes adót.
 

@@ -6,9 +6,9 @@ Az Országgyűlés a tudományos kutatás Alaptörvényben rögzített autonómi
 
 ### I. Fejezet — ÁLTALÁNOS RENDELKEZÉSEK
 
-#### 1. A HUN-REN Magyar Kutatási Hálózat közfeladatai, jogállása
+#### 1. A Magyar Tudományos Akadémia Kutatóhálózat közfeladatai, jogállása
 
-1. § (1) A HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) küldetése, hogy az általa végzett tudományos kutatásokkal és innovációs tevékenységekkel hozzájáruljon
+1. § (1) A Magyar Tudományos Akadémia Kutatóhálózat (a továbbiakban: MTA KH) küldetése, hogy az általa végzett tudományos kutatásokkal és innovációs tevékenységekkel hozzájáruljon
 
 - a) új tudományos és innovációs eredmények létrehozásához,
 - b) a nemzeti kultúra őrzéséhez és ápolásához, valamint
@@ -16,364 +16,464 @@ Az Országgyűlés a tudományos kutatás Alaptörvényben rögzített autonómi
 
 ezáltal a magyar gazdaság és az egész magyar nemzet előtt álló társadalmi, gazdasági és környezeti kihívások megoldásához.
 
-(2) Az (1) bekezdésben meghatározott célok elérése érdekében a HUN-REN a következő közfeladatokat látja el:
+(2) Az Országgyűlés kijelölése alapján az MTA KH alapítói jogait – figyelemmel a 11. § (1) bekezdés 1. pontjában foglaltakra – a Magyar Tudományos Akadémia (a továbbiakban: MTA) gyakorolja. Az MTA nevében az alapítói jogok gyakorlójaként – ha e törvény eltérően nem rendelkezik – az MTA elnöke jár el. Ahol e törvény másként nem rendelkezik, az MTA-ra vonatkozó jogszabály és az MTA belső szabályozása állapítja meg az alapítói joggyakorlás eljárásrendjét.
 
-- a) kutatási intézményein keresztül tudományos kutatásokat végez, ennek érdekében fenntartja, működteti, folyamatosan fejleszti az ehhez szükséges infrastruktúrát,
-- b) intézkedéseket tesz a tudományos kutatások eredményeinek hasznosítása érdekében,
-- c) megállapodásokat köt és kapcsolatokat tart fenn hazai, külföldi és nemzetközi tudományos intézményekkel és szervezetekkel, az Európai Unió tudományos szervezeteivel,
-- d) felsőoktatási intézményekkel és közgyűjteményekkel kötött megállapodás alapján ezen intézményekben tudományos kutatócsoportokat tarthat fenn, valamint közreműködhet az oktatásban és a felsőoktatási intézményekben folyó doktori (PhD) képzésben,
-- e) gondoskodik a kutatói utánpótlási rendszer működtetéséről,
-- f) az állami, önkormányzati szervek megkeresése alapján kutatást végez, állást foglal tudományos kérdésekben,
-- g) kutatási tevékenységével összefüggő közcélú szolgáltatásokat nyújt,
-- h) az Alaptörvény X. cikk (2) bekezdését nem sértve véleményt nyilvánít a hazai tudomány és a társadalom koncepcionális kérdéseiről,
-- i) üzemelteti a Budapesti Kutatóreaktort, valamint
-- j) ellátja mindazon közfeladatokat, amelyeket törvény a feladat- és hatáskörébe utal.
+(3) Az alapítói jogokat gyakorló e törvény alapján
 
-(3) Az állam a HUN-REN (2) bekezdésben foglalt közfeladatainak érvényre juttatása érdekében védi a HUN-REN, mint sajátos magánjogi jogalany jogintézményét és magánjogi autonómiáját, ideértve annak szervezeti, vagyoni és működési függetlenségét és biztosítja a működéséhez szükséges jogszabályi környezetet.
+- a) a Vezetőtestület döntése alapján kiadja az MTA KH és jogi személy szervezeti egységei alapító okiratát és annak módosítását,
+- b) gondoskodik a Vezetőtestület felállításáról, és az MTA Elnöksége útján tagokat delegál a Vezetőtestületbe és a felügyelőbizottságba,
+- c) a tudománypolitika koordinációjáért felelős miniszterrel (a továbbiakban: miniszter) egyetértésben javaslatot tesz a Vezetőtestület elnökének személyére,
+- d) gyakorolja a munkáltatói jogokat a Vezetőtestület elnöke felett, és megállapítja a vezető tisztségviselők és a felügyelőbizottság tagjainak díjazását,
+- e) megállapítja az összeférhetetlenséget a felügyelőbizottság elnöke és tagjai vonatkozásában a 9. § (5) bekezdése alapján,
+- f) előzetes egyetértési jogot gyakorol a 16. § (1) bekezdése szerinti kutatási intézmények (a továbbiakban: kutatási intézmény) mint jogi személy szervezeti egységek létrehozása, átszervezése és megszüntetése, valamint az MTA KH és jogi személy szervezeti egységei alapító okiratainak elfogadása és módosítása tekintetében,
+- g) az MTA Elnöksége útján jóváhagyja az MTA KH éves üzleti tervét és éves számviteli beszámolóját,
+- h) összehívja a Vezetőtestületet vagy a felügyelőbizottságot, ha azok vezetői ezen kötelezettségüknek határidőben nem tesznek eleget,
+- i) a Vezetőtestületnek a 8. § (7) bekezdésében meghatározott létszám alá csökkenése miatti határozatképtelensége esetén – de legfeljebb 30 napig – meghozza a halaszthatatlan döntéseket,
+- j) vagyonhasználati szerződést köt az MTA KH jogi személy szervezeti egységeivel, valamint
+- k) szerződő félként részt vesz a 20. § szerinti keretmegállapodás és közfeladat-finanszírozási szerződés megkötésében.
 
-(4) Magyarország mindenkori költségvetésének tervezésekor előresorolt tényező a HUN-REN közfeladat ellátásához közvetlenül szükséges finanszírozási feltételeinek a biztosítása.
+(4) Az (1) bekezdésben meghatározott célok elérése érdekében az MTA KH a következő közfeladatokat látja el:
 
-(5) A HUN-REN feladatkörében véleményt nyilvánít a közfeladatához kapcsolódó kormányzati stratégiai tervdokumentumokról és véleményezési jogot gyakorol a közfeladatát, tevékenységét érintő jogszabályok megalkotása és módosítása során.
+- a) kutatási intézményein keresztül tudományos kutatásokat végez, hozzájárul a nemzeti kultúra megőrzéséhez, ennek érdekében fenntartja, működteti, folyamatosan fejleszti az ehhez szükséges infrastruktúrát,
+- b) intézkedéseket tesz a tudományos kutatások eredményeinek terjesztése és hasznosítása, valamint a gazdasági és ágazati szereplők felé irányuló tudás- és technológiatranszfer érdekében,
+- c) szakmai támogatást nyújt a jogi személy szervezeti egységeként működő kutatási intézmények tevékenységéhez kapcsolódó vagy azok eredményeit hasznosító vállalkozások indításához, fejlesztéséhez,
+- d) megállapodásokat köt és kapcsolatokat tart fenn hazai, külföldi és nemzetközi tudományos intézményekkel és szervezetekkel, az Európai Unió tudományos szervezeteivel, valamint részt vesz az európai kutatási és innovációs partnerségekben, ideértve azok társfinanszírozását is,
+- e) felsőoktatási intézményekkel és közgyűjteményekkel kötött megállapodás alapján ezen intézményekben tudományos kutatócsoportokat tarthat fenn, valamint közreműködhet az oktatásban és a felsőoktatási intézményekben folyó doktori (PhD) képzésben,
+- f) gondoskodik a kutatói utánpótlási rendszer működtetéséről,
+- g) a kutatási intézményei útján – azok saját tudományterületeinek tudományos kérdéseiben – állást foglalhat, valamint a Kormány tagjainak megkeresésére a feladatkörükbe tartozó szakpolitikai döntések tudományos megalapozásához szakvéleményt ad,
+- h) a kutatási intézményei útján – azok kutatási tevékenységével összefüggő – közcélú szolgáltatásokat nyújt,
+- i) véleményt nyilvánít a hazai tudomány és a társadalom koncepcionális kérdéseiről,
+- j) üzemelteti a Budapesti Kutatóreaktort és a Nemzeti Botanikus Kertet, valamint
+- k) ellátja mindazon közfeladatokat, amelyeket törvény a feladat- és hatáskörébe utal.
 
-2. § (1) A HUN-REN az 1. § (2) bekezdésében meghatározott közfeladatainak ellátása érdekében működő sajátos jogállású jogi személy.
+(5) A (4) bekezdés szerinti közfeladat ellátásához szükséges működés feltételeit az MTA KH, valamint eltérő megállapodás hiányában – a Magyar Tudományos Akadémiáról szóló 1994. évi XL. törvény (a továbbiakban: MTA tv.) és e törvény rendelkezései alapján – az MTA biztosítja. A vagyonelem, ingatlan használója azt rendeltetésének megfelelően köteles használni, üzemeltetni, karbantartani, gondoskodni az állagmegóvásról, a közterheket, költségeket, díjakat viselni, valamint gondoskodni a vagyonvédelemről.
 
-(2) A HUN-REN-re a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) jogi személyekre vonatkozó általános szabályait az e törvényben foglalt eltérésekkel kell alkalmazni. Ahol jogszabály egyéb jogi személyt vagy egyéb szervezetet említ, azon a HUN-REN-t is érteni kell, hacsak a jogszabály céljából vagy e törvényből más nem következik.
+(6) Az állam tiszteletben tartja az MTA KH és kutatási intézményei tudományos, szervezeti és gazdálkodási önállóságát. Az MTA KH tudományos tevékenységét állami szerv nem irányíthatja, kutatási témák meghatározására és kutatási eredmények közzétételének korlátozására nem utasíthatja. Az állam biztosítja az MTA KH mint sajátos jogállású jogi személy működéséhez szükséges jogszabályi környezetet.
 
-(3) A HUN-REN e törvény rendelkezése alapján egyúttal közhasznú jogállásúnak is minősül, ha ezt kérelmezi, ebben az esetben e jogállást a nyilvántartásban is fel kell tüntetni.
+(7) Az állam az MTA KH e törvényben meghatározott közfeladatainak ellátásához szükséges pénzügyi forrásokat az MTA költségvetési fejezetében, külön alcímen e célra biztosított fejezeti kezelésű előirányzatból, a 20. § szerinti finanszírozási rendben nyújtja. Az MTA KH költségvetését tartalmazó alcímet érintő átcsoportosításhoz az MTA KH Vezetőtestületének előzetes véleményét ki kell kérni.
 
-(4) A HUN-REN
+(8) Az MTA KH feladatkörében véleményt nyilvánít a közfeladatához kapcsolódó kormányzati stratégiai tervdokumentumokról és véleményezési jogot gyakorol a közfeladatát, tevékenységét érintő jogszabályok megalkotása és módosítása során.
+
+2. § (1) Az MTA KH az 1. § (4) bekezdésében meghatározott közfeladatainak ellátása érdekében működő, sajátos jogállású jogi személy.
+
+(2) Az MTA KH-ra a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) jogi személyekre vonatkozó általános szabályait az e törvényben foglalt eltérésekkel kell alkalmazni. Ahol jogszabály egyéb jogi személyt vagy egyéb szervezetet említ, azon az MTA KH-t is érteni kell, ha a jogszabály céljából vagy e törvényből más nem következik. Ahol jogszabály az MTA KH-t említi, azon – ha a jogszabály céljából más nem következik – az MTA KH jogi személy szervezeti egységeit is érteni kell.
+
+(3) Az MTA KH e törvény rendelkezése alapján egyúttal közhasznú jogállásúnak is minősül, ha ezt kérelmezi, ebben az esetben e jogállást a nyilvántartásban is fel kell tüntetni.
+
+(4) Az MTA KH
 
 - a) más jogi személlyé nem alakulhat át,
 - b) más jogi személlyel nem olvadhat össze,
 - c) más jogi személybe nem olvadhat be, valamint
-- d) nem válhat külön.
+- d) nem válhat szét.
 
-(5) A HUN-REN esetében az 1. §-ban foglalt céljait és közfeladatait érintően – a Ptk. 3:45. § (1a) bekezdése szerinti leválás kivételével – a kiválás kizárt.
+(5)
 
-(6) A HUN-REN a Ptk.-ban foglaltaknak megfelelően rendelkezhet egyes szervezeti egységeinek jogi személlyé nyilvánításáról.
+(6) Az MTA KH a Ptk.-ban foglaltaknak megfelelően rendelkezhet egyes szervezeti egységeinek jogi személlyé nyilvánításáról. Az MTA KH tudományos kutatási és innovációs szervezeti egységet csak jogi személy szervezeti egység formában hozhat létre.
 
-### II. Fejezet — A HUN-REN ALAPÍTÁSA
+### II. Fejezet — AZ MTA KH LÉTESÍTŐ OKIRATA ÉS NYILVÁNTARTÁSA
 
-#### 2. A HUN-REN nyilvántartásba vétele
+#### 2. Az MTA KH nyilvántartásba vétele
 
-3. § (1) Az Országgyűlés felhívja a Kormányt, hogy az állam nevében tegye meg a szükséges intézkedéseket a HUN-REN létrehozására.
+3. § (1)
 
-(2) A HUN-REN alapítása során az állam képviseletében a tudománypolitika koordinációjáért felelős miniszter (a továbbiakban: miniszter) jár el.
+(2)
 
-(3) A HUN-REN határozatlan időre jön létre.
+(3) Az MTA KH határozatlan időre jön létre.
 
-4. § (1) A Ptk. szerinti, a jogi személy létesítő okiratának általános kötelező tartalmi elemein kívül a HUN-REN alapító okiratának tartalmaznia kell
+4. § (1) A Ptk. szerinti, a jogi személy létesítő okiratának általános kötelező tartalmi elemein kívül az MTA KH alapító okiratának tartalmaznia kell
 
 - a) az arra való utalást, hogy e törvény szerinti közfeladatot lát el,
-- b) a HUN-REN vagyona kezelésének és felhasználásának e törvényben foglaltakkal összhangban álló részletszabályait,
-- c) az Irányító Testület elnökének nevét, aki kizárólag a tudomány művelője lehet,
-- d) az Irányító Testület további tagjainak nevét, valamint megbízatásuk időtartamát, ha az a 8. § (3) bekezdésében meghatározottnál rövidebb,
-- e) a vezérigazgató és a felügyelőbizottság tagjainak nevét és megbízatásuk időtartamát,
-- f) az Irányító Testület kijelölését az alapítói jogok teljes körének gyakorlására,
-- g) az Irányító Testületi, valamint a felügyelőbizottsági tagság keletkezésére és megszűnésére vonatkozó szabályokat, továbbá az Irányító Testület, valamint a felügyelőbizottság tagjaira vonatkozó, e törvényben nem szabályozott kizáró és összeférhetetlenségi szabályokat, és
-- h) az Irányító Testületi, valamint a felügyelőbizottsági tagsági díjazás megállapításának szabályait.
+- b) az MTA KH vagyona kezelésének és felhasználásának e törvényben foglaltakkal összhangban álló részletszabályait,
+- c) a Vezetőtestület elnökének nevét, díjazásának szabályait,
+- d) a Vezetőtestület és az alapítói jogok gyakorlójának jogkörét,
+- e) a vezetőtestületi, valamint a felügyelőbizottsági tagság keletkezésére és megszűnésére vonatkozó szabályokat, továbbá a Vezetőtestület, valamint a felügyelőbizottság tagjaira vonatkozó, e törvényben nem szabályozott kizáró és összeférhetetlenségi szabályokat,
+- f) a Vezetőtestület tagjai, valamint a felügyelőbizottság tagjai díjazásának szabályait, és
+- g) az MTA KH e törvény szerinti testületeinek megnevezését és feladatait.
 
-(2) A HUN-REN alapításakor az alapító okiratában az Irányító Testület elnökének és (1) bekezdés d) pont szerinti tagjainak a miniszterelnök által megjelölt személyt kell kijelölni. Az Irányító Testület elnökére és (1) bekezdés d) pont szerinti tagjaira a miniszter és a Magyar Tudományos Akadémia elnöke konszenzusos módon tesz a miniszterelnöknek javaslatot.
+(2)
 
-(3) A HUN-REN alapítása során az (1) bekezdés e) pontja szerinti személyeket a miniszter jelöli.
+(3)
 
-(4) A HUN-REN alapító okiratát közokiratba vagy ügyvéd által ellenjegyzett magánokiratba kell foglalni.
+(4) Az MTA KH alapító okiratát és annak módosítását közokiratba vagy ügyvéd vagy kamarai jogtanácsos által ellenjegyzett magánokiratba kell foglalni.
 
-5. § (1) A HUN-REN létesítéséhez annak javára a Ptk. 3:9. §-ában foglaltakra tekintettel legalább egymilliárd forintnak megfelelő hozzájárulást kell rendelni.
+5. § (1) Az MTA KH létesítéséhez annak javára a Ptk. 3:9. §-ában foglaltakra tekintettel legalább egymilliárd forintnak megfelelő hozzájárulást kell rendelni.
 
-(2) A HUN-REN javára rendelt hozzájárulást az alapító okiratban vagyontárgyanként, vagyonelemenként, az azonosításukhoz szükséges részletességgel kell megjelölni.
+(2) Az MTA KH javára rendelt hozzájárulást az alapító okiratban vagyontárgyanként, vagyonelemenként, az azonosításukhoz szükséges részletességgel kell megjelölni.
 
-(3) A HUN-REN nyilvántartásba vétele iránti kérelem benyújtását megelőzően az (1) bekezdés szerinti hozzájárulást a HUN-REN rendelkezésére kell bocsátani.
+(3)
 
-(4) Az alapító okiratban foglaltaknak megfelelően a magyar állam a HUN-REN részére – az alapításkor vállalt és annak megfelelően teljesített vagyonrendelésen felül – további vagyon rendelkezésre bocsátását is vállalhatja egyoldalú írásbeli jognyilatkozattal azzal a céllal, hogy e vagyonjuttatással a HUN-REN alapításkor rendelt vagyonát növelje. E vagyonnövelés – ideértve az annak felhasználása körében harmadik személy javára teljesített kifizetést és juttatást is – nem minősül külön törvény szerinti támogatásnak és arra alkalmazni kell a (2) bekezdést azzal, hogy az alapító okiratot az Irányító Testület módosítja.
+(4) Az állam egyoldalú jognyilatkozattal az MTA KH részére – az alapításkor vállalt és annak megfelelően teljesített vagyonrendelésen felül – vagyonjuttatást tehet, amely nem minősül törvény szerinti támogatásnak, és arra alkalmazni kell a (2) bekezdést azzal, hogy az alapító okiratot az alapítói jogok gyakorlója módosítja.
 
-6. § A HUN-REN nyilvántartásba vételi eljárására a civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvény (a továbbiakban: Cnytv.) rendelkezéseit kell alkalmazni azzal, hogy kérelmezőnek a miniszter minősül, és a bíróság a HUN-REN-t az 1. § (1) bekezdésében meghatározott névvel, egyéb szervezetként veszi nyilvántartásba, azzal, hogy a HUN-REN típusa a 2024. évi XCI. törvény hatálya alá tartozó jogi személy.
+6. § (1) Az MTA KH változásbejegyzési eljárására a civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvény (a továbbiakban: Cnytv.) rendelkezéseit kell alkalmazni. A bíróság az MTA KH-t az 1. § (1) bekezdésében meghatározott névvel, egyéb szervezetként tartja nyilván azzal, hogy az MTA KH típusa e törvény hatálya alá tartozó jogi személy. Az MTA KH változásbejegyzési eljárásában kérelmezőnek az MTA elnöke minősül.
 
-### III. Fejezet — A HUN-REN SZERVEZETE
+(2) Az MTA KH és a jogi személy szervezeti egységei alapító okiratának mindenkori módosítását és az egységes szerkezetű alapító okiratát a Vezetőtestület e törvény szerinti döntése alapján az MTA elnöke adja ki, akit e jogkörében – akadályoztatása esetén – az MTA tv. rendelkezése szerint a főtitkár helyettesít.
 
-#### 3. A HUN-REN főbb szervezeti egységei és tisztségviselői
+### III. Fejezet — AZ MTA KH SZERVEZETE
 
-7. § A HUN-REN
+#### 3. Az MTA KH főbb szervezeti egységei és tisztségviselői
 
-- a) ügyvezető és döntéshozó szerve az Irányító Testület,
-- b) képviselője és az Irányító Testület vezetője az elnök,
-- c) operatív vezetője a vezérigazgató,
-- d) tevékenységének gazdasági ellenőrzésre jogosult szervezete a felügyelőbizottság,
-- e) kutatási intézményei tudományos és innovációs tevékenységének koordinálói a tudományterületi alelnökök, valamint
+7. § Az MTA KH
+
+- a) döntéshozó és ügyvezető szerve a Vezetőtestület,
+- b) képviselője a Vezetőtestület elnöke,
+- c) Vezetőtestületének munkáját Tudományos Tanácsadó Testület segíti,
+- d) áttekinthető, hatékony és ellenőrizhető gazdálkodásának biztosítása céljából a Vezetőtestület tevékenységét felügyelőbizottság ellenőrzi,
+- e) kutatási intézményei tudományos és innovációs tevékenységének összehangolását végző, egyeztető testület az Intézményvezetői Kollégium,
 - f) tudományos kutatást végző kutatási intézményeinek vezetői a kutatási intézményvezetők.
 
-8. § (1) A HUN-REN irányító testületi és felügyelőbizottsági tagjainak kijelöléséről – e tisztségek megüresedése esetén – az Irányító Testület a felügyelőbizottsággal együttesen határoz akként, hogy a döntéshez a megüresedő tisztség által érintett testületi szerv tagjai többségének szavazata is szükséges. Az alapító okirat e kérdésben való döntéshozatalhoz további minősített többséget is előírhat.
+7/A. § Az MTA KH vezető tisztségviselője a Vezetőtestület elnöke és tagjai.
 
-(2) Az Irányító Testület és felügyelőbizottság tagjainak, valamint elnökének visszahívásáról a kijelölésükkel azonos módon hozható döntés.
+8. § (1) A Vezetőtestület tagjait az MTA elnöke bízza meg az (1a) bekezdés a) pontja szerint választott, valamint b)–e) pontja szerint delegált tagok megbízólevelének átadásával.
 
-(3) Az elnök, a vezérigazgató, valamint az Irányító Testület és a felügyelőbizottság tagjainak megbízatása legfeljebb hat évre szól. Az elnök, valamint az Irányító Testület tagja egy alkalommal, legfeljebb hat évre újraválasztható, a vezérigazgató megbízatása egy alkalommal, legfeljebb hat évvel meghosszabbítható.
+(1a) A tizenegy főből álló Vezetőtestület szavazati joggal rendelkező tagja
 
-(4) Az elnök és a vezérigazgató a tevékenységéért az Irányító Testületnek felel.
+- a) a Vezetőtestület elnöke,
+- b) az MTA Elnöksége által delegált három fő, akik közül egy fő az élettelen természettudományokat, egy fő az élő természettudományokat, valamint egy fő a bölcsészet- és társadalomtudományokat képviseli,
+- c) a miniszter által delegált három fő, akik közül legalább egy fő innovációs és gazdasági tapasztalattal rendelkező személy,
+- d) az Intézményvezetői Kollégium által delegált három fő, akik közül egy fő az élettelen természettudományokat, egy fő az élő természettudományokat, valamint egy fő a bölcsészet- és társadalomtudományokat művelő és képviselő MTA KH kutatási intézmény kutatója,
+- e) az MTA KH központi szervezeti egységeiben és kutatási intézményeiben foglalkoztatott munkavállalókat legnagyobb arányban képviselő szakszervezet vagy jogutódja által delegált egy fő.
 
-(5) Az Irányító Testület és a felügyelőbizottság tagjai csak a jogszabályokban és az alapító okiratban foglaltaknak vannak alárendelve, tevékenységük körében nem utasíthatóak.
+(1b) A Vezetőtestület szavazati joggal rendelkező tagjaként csak olyan személy választható és delegálható, aki doktori (PhD) vagy azzal egyenértékű tudományos fokozattal rendelkezik, kivéve az (1a) bekezdés c) pontja szerinti, innovációs és gazdasági területen legalább tíz év szakmai tapasztalattal rendelkező személyt, továbbá az (1a) bekezdés e) pontja szerinti, munkavállalói érdekképviseleti szakmai tevékenység során legalább öt év szakmai tapasztalattal rendelkező személyt. A Vezetőtestület összetételének kialakítása során biztosítani kell a kutatási intézmények kiegyensúlyozott képviseletét azzal, hogy ugyanabból a kutatási intézményből legfeljebb egy fő delegálható. A delegálás során törekedni kell a nemek kiegyensúlyozott képviseletére.
 
-9. § (1) Az Irányító Testületnek – ideértve a vezérigazgatót is – vagy felügyelőbizottságának nem lehet tagja
+(1c) A Vezetőtestület valamennyi ülésének tanácskozási jogú meghívottja
+
+- a) az MTA elnöke, akit e jogkörében helyettesíthet az MTA főhivatású választott vezető tisztségviselője,
+- b) a Fiatal Kutatók Akadémiája által a tagjai közül delegált egy fő, valamint
+- c) az üzemi tanácsok által delegált egy fő.
+
+(1d) A Vezetőtestület elnökét – nyilvános pályázat alapján, az MTA elnöke és a miniszter együttes javaslatára – a Vezetőtestület választja meg a tudomány elismert művelői közül. A Vezetőtestület elnökének a megválasztásához a Vezetőtestület tíz delegált tagjából legalább hét tag támogató szavazata szükséges. A pályázati felhívás feltételeit az MTA elnöke és a miniszter együttesen határozza meg. A pályázati felhívást az MTA elnöke teszi közzé.
+
+(1e) A Vezetőtestület tagjának és a felügyelőbizottság tagjának megbízatása megszűnik
+
+- a) a megbízatás idejének lejártával,
+- b) visszahívással,
+- c) lemondással,
+- d) a tag halálával,
+- e) a tag cselekvőképességének a tevékenysége ellátásához szükséges körben történő korlátozásával,
+- f) a taggal szembeni kizáró ok bekövetkeztével, vagy
+- g) felmentéssel.
+
+(1f) Az (1a) bekezdés b)–e) pontja szerinti tag visszahívásáról a delegálásra jogosult személy vagy szerv a delegálás szabályai szerint dönthet. A visszahívás az új tag megbízatásának kezdetével, de legkésőbb a visszahívástól számított harmincadik napon válik hatályossá.
+
+(1g) Az (1a) bekezdés szerinti tag a vele szemben felmerült összeférhetetlenségi okot a tudomásszerzéstől vagy az erre vonatkozó írásbeli felszólítás kézhezvételétől számított harminc napon belül köteles megszüntetni; az összeférhetetlenség fennállása alatt a tag a szavazati jogát nem gyakorolhatja.
+
+(1h) Az (1a) bekezdés szerinti tagot írásbeli indokolással fel kell menteni az összeférhetetlenségi ok megszüntetésének elmulasztása, a tisztség betöltéséhez szükséges feltétel megszűnése, a feladatellátás tartós ellehetetlenülése vagy súlyos kötelezettségszegés esetén. A felmentésről a Vezetőtestület elnöke esetében a Vezetőtestület a miniszter és az MTA elnöke előzetes véleményének kikérésével, az (1a) bekezdés b)–e) pontja szerinti tag esetében – a Vezetőtestület kezdeményezésére – a delegálásra jogosult személy vagy szerv dönt.
+
+(1i) Az (1a) bekezdés szerinti tag megbízatásának megszűnése esetén – az új tag megválasztásáig, illetve delegálásáig – a Vezetőtestület határozatképességének megállapítása során a szavazásra jogosultak számát a betöltetlen tagsági helyek számával csökkenteni kell, a (7) bekezdésben meghatározott korlát figyelembevételével. A megbízatás megszűnéséről való tudomásszerzést követő hatvan napon belül az (1a) bekezdés a) pontja szerinti esetben a Vezetőtestület új elnököt választ, az (1a) bekezdés b)–e) pontja szerinti esetben a delegálásra jogosult személy vagy szerv új tagot delegál.
+
+(2) A felügyelőbizottság három főből áll, egy tagját az MTA Elnöksége, egy tagját a miniszter, valamint egy tagját az Intézményvezetői Kollégium delegálja. A felügyelőbizottság tagjait az MTA elnöke kéri fel a feladat ellátására. A felügyelőbizottság tagjának felmentésére az (1g) és az (1h) bekezdésben foglaltakat kell alkalmazni azzal, hogy a felmentésről a delegáló dönt, és a tag megbízatásának megszűnéséről való tudomásszerzést követő harminc napon belül új tagot delegál a felügyelőbizottságba.
+
+(3) A felügyelőbizottság tagjának visszahívásáról a delegáló személy vagy testület a delegálás szabályai szerint dönthet. A visszahívás az új tag megbízatásának kezdetével, de legkésőbb a visszahívástól számított harmincadik napon válik hatályossá.
+
+(4) A Vezetőtestület tagjainak, valamint a felügyelőbizottság tagjainak megbízatása három évre szól. A Vezetőtestület elnöke újraválasztható, a Vezetőtestület tagjai, valamint a felügyelőbizottság tagjai újra delegálhatók azzal, hogy ugyanazon személy megbízatásának időtartama összesen a hat évet nem haladhatja meg.
+
+(5) A Vezetőtestület elnöke a tevékenységéért a Vezetőtestületnek felel.
+
+(7) A Vezetőtestület akkor határozatképes, ha a döntéshozatalban a testület teljes létszámához viszonyítva legalább hat szavazati joggal rendelkező tag személyesen vagy elektronikus hírközlő eszköz útján részt vesz. A Vezetőtestület nem határozatképes, ha a betöltött tagsági helyek száma hat fő alá csökken. A Vezetőtestület határozatképességének helyreállításáig – de legfeljebb harminc napig – az MTA elnöke hozza meg az MTA KH működésének folytonossága érdekében feltétlenül szükséges és halaszthatatlan döntéseket, e döntésekről a Vezetőtestületet és a felügyelőbizottságot haladéktalanul írásban tájékoztatja.
+
+(8) Ha e törvény, az alapító okirat vagy a szervezeti és működési szabályzat eltérően nem rendelkezik, a testületek döntéseiket egyszerű szótöbbséggel hozzák. Személyi kérdésekben a Vezetőtestület titkos szavazást tart.
+
+9. § (1) A Vezetőtestületnek vagy a felügyelőbizottságnak nem lehet tagja
 
 - a) országgyűlési képviselő,
-- b) a kormányzati igazgatásról szóló 2018. évi CXXV. törvény (a továbbiakban: Kit.) szerinti politikai felsővezető,
+- b) a kormányzati igazgatásról szóló 2018. évi CXXV. törvény (a továbbiakban: Kit.) szerinti politikai felsővezető, politikai vezető,
 - c) a Kit. szerinti kormánybiztos,
-- d) a Kit. szerinti miniszteri biztos,
-- e) a Kit. szerinti szakmai felsővezető,
-- f) a Kit. szerinti szakmai vezető,
-- g) a különleges jogállású szervekről és az általuk foglalkoztatottak jogállásáról szóló 2019. évi CVII. törvény (a továbbiakban: Küt.) szerinti szervnél foglalkoztatott köztisztviselő,
+- d) a Kit. szerinti miniszterelnöki biztos,
+- e) a Kit. szerinti miniszteri biztos,
 
-vagy aki irányító testületi, vezérigazgatói vagy felügyelőbizottsági megbízatásának kezdetét megelőző egy évben az a)–g) pont szerinti tisztséget töltött be.
+vagy aki vezetőtestületi vagy felügyelőbizottsági megbízatásának kezdetét megelőző egy évben az a)–e) pont szerinti tisztséget töltött be.
 
-(2) A HUN-REN által létesített vagy fenntartott, a Ptk. alapján létrehozott jogi személy ügyvezetője nem lehet
+(2) Az MTA KH által létesített vagy fenntartott, a Ptk. alapján létrehozott jogi személy vezető tisztségviselője nem lehet
 
 - a) országgyűlési képviselő,
-- b) a Kit. szerinti politikai felsővezető,
+- b) a Kit. szerinti politikai felsővezető, politikai vezető,
 - c) a Kit. szerinti kormánybiztos,
-- d) a Kit. szerinti miniszteri biztos,
-- e) a Kit. szerinti szakmai felsővezető,
-- f) a Kit. szerinti szakmai vezető,
-- g) a Küt. szerinti szervnél foglalkoztatott köztisztviselő,
+- d) a Kit. szerinti miniszterelnöki biztos,
+- e) a Kit. szerinti miniszteri biztos,
+- f) a Kit. szerinti szakmai felsővezető,
+- g) a Kit. szerinti szakmai vezető,
 
-vagy aki ügyvezetői megbízatásának kezdetét megelőző egy évben az a)–d) pont szerinti tisztséget töltött be.
+vagy aki vezető tisztségviselői megbízatásának kezdetét megelőző egy évben az a)–e) pont szerinti tisztséget töltött be.
 
-(3) A HUN-REN Irányító Testületének vagy felügyelőbizottságának tagja (a továbbiakban együtt: tisztviselő) nem lehet a közfeladatot ellátó közérdekű vagyonkezelő alapítványokról szóló törvény szerinti támogatott alapítvány vagy támogatott jogi személy (a továbbiakban együtt: támogatott szerv) kuratóriumának, felügyelőbizottságának tagja vagy vezető tisztségviselője, amennyiben ezen tisztségek egyidejű betöltése miatt a feladatai pártatlan, tárgyilagos és elfogulatlan ellátására nem, vagy csak korlátozottan képes.
+(3)
 
-(3a) Tisztviselő lehet a tudományos kutatásról, fejlesztésről és innovációról szóló 2014. évi LXXVI. törvény (a továbbiakban: KFItv.) szerinti Kutatási Kiválósági Tanács elnöke, mint a Kormány által kijelölt szerv tudományos vezetője.
+(3a)
 
-(4) Tisztviselő csak olyan személy lehet, aki rendelkezik a tisztség betöltéséhez szükséges függetlenséggel, feddhetetlenséggel, pártatlansággal és integritással.
+(4) A Vezetőtestület, valamint a felügyelőbizottság tagja csak olyan személy lehet, aki rendelkezik a tisztség betöltéséhez szükséges feddhetetlenséggel és integritással.
 
-(5) Az e § szerinti összeférhetetlenségi szabályoknak való megfelelést az Állami Számvevőszék álláspontja figyelembevételével az Irányító Testület állapítja meg.
+(5) Az e § szerinti összeférhetetlenségi szabályoknak való megfelelést – az érintett nyilatkozata vagy az összeférhetetlenség megállapítására jogosult kezdeményezése alapján, az Állami Számvevőszék álláspontjának figyelembevételével – a Vezetőtestület tagja tekintetében a Vezetőtestület, a felügyelőbizottság tagja tekintetében az alapítói jogok gyakorlója állapítja meg. A Vezetőtestület összeférhetetlenséggel érintett tagja a Vezetőtestület e tárgyú határozathozatala során szavazati jogát nem gyakorolhatja.
 
-(6) Az Állami Számvevőszék vizsgálatát – a tisztviselő megbízatásának megkezdését megelőzően – a HUN-REN tisztviselője kezdeményezheti. Az Állami Számvevőszék állásfoglalását a kezdeményezés kézhezvételétől számított 30 napon belül hozza meg.
+(6) Az Állami Számvevőszék vizsgálatát – a vezető tisztségviselő vagy a felügyelőbizottság tagja megbízatásának megkezdését megelőzően – az MTA KH vezető tisztségviselője kezdeményezheti. Az Állami Számvevőszék állásfoglalását a kezdeményezés kézhezvételétől számított harminc napon belül adja meg.
 
-(7) A 4. § (1) bekezdés c)–e) pontjaiban foglalt személyek összeférhetetlenségi szabályoknak való megfelelését az Állami Számvevőszék a HUN-REN létrejöttét követő 3 hónapon belül ellenőrzi.
+(7)
 
-10. § (1) A tisztviselő a tisztsége betöltésének napjától számított harminc napon belül, valamint a megbízatásának megszűnését követő harminc napon belül vagyonnyilatkozatot tesz az Országgyűlésről szóló 2012. évi XXXVI. törvény 1. melléklete szerinti tartalommal és formában.
+10. § (1) A vezető tisztségviselő és a felügyelőbizottság tagja a tisztsége betöltésének napjától számított harminc napon belül, valamint a megbízatásának megszűnését követő harminc napon belül vagyonnyilatkozatot tesz az Országgyűlésről szóló 2012. évi XXXVI. törvény 1. melléklete szerinti tartalommal és formában.
 
-(2) Az (1) bekezdés szerinti vagyonnyilatkozatot a HUN-REN felügyelőbizottsága őrzi.
+(2) Az (1) bekezdés szerinti vagyonnyilatkozatot az MTA KH központi szervezetének humánpolitikai feladatok ellátásáért felelős vezetője őrzi.
 
-(3) A vagyonnyilatkozat-tétel elmulasztása esetén – a vagyonnyilatkozat benyújtásáig – a tisztviselő tisztségéből eredő jogait nem gyakorolhatja, díjazásban nem részesülhet.
+(3) A vagyonnyilatkozat-tétel elmulasztása esetén – a vagyonnyilatkozat benyújtásáig – a vezető tisztségviselő és a felügyelőbizottság tagja az e tisztségéből eredő jogait nem gyakorolhatja, és díjazásban nem részesülhet.
 
-(4) A tisztviselő által tett, (1) bekezdés szerinti vagyonnyilatkozatát az Integritás Hatóság az európai uniós költségvetési források felhasználásának ellenőrzéséről szóló 2022. évi XXVII. törvény szerint ellenőrzi.
+(4) Az (1) bekezdés szerinti vagyonnyilatkozatot az Integritás Hatóság az európai uniós költségvetési források felhasználásának ellenőrzéséről szóló 2022. évi XXVII. törvény szerint ellenőrzi.
 
-#### 4. Az Irányító Testület, az elnök és a vezérigazgató feladat- és hatásköre
+#### 4. A Vezetőtestület és az elnök feladat- és hatásköre
 
-11. § (1) A HUN-REN ügyvezető és döntéshozó szerve a hétfős Irányító Testület, amely tagjainak többsége a tudomány művelői közül kerül kiválasztásra. Az Irányító Testület ülésein – tanácskozási joggal – részt vehet a kutatási intézményvezetők által delegált legfeljebb három személy.
+11. § (1) A Vezetőtestület:
 
-(2) Az Irányító Testület:
+- 1. gyakorolja mindazon alapítói jogokat, amelyek az 1. § (3) bekezdése alapján nem tartoznak az alapítói jogok gyakorlójának a hatáskörébe;
+- 2. elfogadja az MTA KH stratégiáját, és ennek keretében a kutatási intézmények céljait;
+- 3. megválasztja a Vezetőtestület elnökét, és javaslatot tesz az MTA elnökének a vezető tisztségviselők díjazására és egyéb juttatásaira;
+- 4. megválasztja a Tudományos Tanácsadó Testület tagjait a 16/B. § (2) bekezdése szerint;
+- 5. az MTA elnökének egyetértésével dönt a kutatási intézmények létrehozásáról, átszervezéséről és megszüntetéséről, továbbá dönt az MTA KH és annak jogi személy szervezeti egységei, valamint további intézményei alapító okiratának elfogadásáról és azok módosításáról;
+- 6. előzetes egyetértési jogot gyakorol a nyilvános pályázat útján kiválasztott kutatási intézményvezetők kinevezése és felmentése tekintetében;
+- 7. dönt az MTA KH szervezeti és működési szabályzatáról;
+- 8. elfogadja és az MTA Elnöksége elé terjeszti jóváhagyásra az MTA KH
+  - a) intézményi bontásban elkészített éves üzleti tervét,
+  - b) intézményi bontásban elkészített számviteli (éves) beszámolóját;
+- 9. elfogadja az MTA KH vagyongazdálkodásával kapcsolatos szabályokat;
+- 10. elfogadja az Intézményvezetői Kollégium által előterjesztett és a Tudományos Tanácsadó Testület által véleményezett MTA KH teljesítménymérési- és értékelési rendszerét, amelynek összhangban kell állnia a 20. § (3) bekezdés a) pontja szerinti indikátorrendszerrel;
+- 11. dönt a 20. § szerinti keretmegállapodás és közfeladat-finanszírozási szerződés megkötéséről és módosításáról;
+- 12. előzetes véleményezési jogot gyakorol az MTA költségvetési fejezetén belül történő, az MTA KH költségvetését érintő fejezeti kezelésű előirányzat-átcsoportosítás tekintetében;
+- 13. előzetesen véleményezi a Tudományos Tanácsadó Testület tagjainak díjazására vonatkozó javaslatot;
+- 14. dönt a Vezetőtestület elnökének felmentéséről, valamint kezdeményezi a 8. § (1a) bekezdés b)–e) pontjában meghatározott tag felmentését a delegálásra jogosult személynél vagy szervnél.
 
-- 1. gyakorolja az alapítói jogokat az e törvényben foglaltak szerint;
-- 2. elfogadja a HUN-REN stratégiáját, és ennek keretében a kutatási intézmények céljait;
-- 3. megválasztja az elnököt;
-- 4. az elnök javaslatára dönt a tudományterületi alelnökök vonatkozásában jogviszony létesítéséről és annak megszüntetéséről, felkéri a tudományterületi alelnököket segítő tudományterületi kutatási tanácsok tagjait;
-- 5. dönt a kutatási intézmények létrehozásáról, átszervezéséről, megszüntetéséről;
-- 6. véleményt nyilvánít a kutatási intézményvezetők kinevezéséről;
-- 7. dönt a HUN-REN szervezeti és működési szabályairól;
-- 8. elfogadja a HUN-REN
-  - a) üzleti tervét,
-  - b) általános költségvetését,
-  - c) kutatási intézményekre vonatkozó költségvetését, valamint
-  - d) a vagyongazdálkodásával kapcsolatos szabályokat;
-- 9. meghatározza a HUN REN teljesítménymérésének és -értékelésének rendszerét.
+(2) A Vezetőtestület (1) bekezdésben meghatározott jogkörei kizárólagos jogkörök, azokat nem ruházhatja át.
 
-(3) Az Irányító Testület a (2) bekezdés 1–6. és 8. pontjában szereplő jogkörei kizárólagos jogkörök, azokat nem ruházhatja át.
+(3) A Vezetőtestület (1) bekezdés 2., 3., 5., 7., 8., 10–12. és 14. pontjában foglalt döntéseihez a Vezetőtestület összes tagja legalább kétharmadának támogató szavazata szükséges.
 
-(4) Az Irányító Testület (2) bekezdés 2., 5., valamint 8. pont c) alpontjában foglalt döntéseihez az Irányító Testület tudomány művelői közül kinevezett tagjai többségének támogató szavazata szükséges.
+(4) A Vezetőtestület munkáját a javaslattételi és véleményezési jogkörrel rendelkező Tudományos Tanácsadó Testület támogatja.
 
-(5) Az Irányító Testület munkáját a tudomány művelőiből álló, javaslattételi, véleményezési jogkörrel rendelkező nemzetközi tudományos tanácsadó testület támogatja. A testület tagjait az Irányító Testület elnöke kéri fel a közreműködésre.
+(5) A Vezetőtestület tagja nem vehet részt az (1) bekezdés 6. pontja szerinti döntésben, ha az az általa vezetett kutatási intézmény vezetőjének kinevezésére vagy felmentésére vonatkozik, vagy ha a döntés érintettje vele azonos pályázati eljárásban vett részt.
 
-(6) Az Irányító Testület munkáját a mindenkori kutatási intézményvezetőkből álló, konzultatív jogkörrel rendelkező Intézményvezetői Kollégium segíti, amelyet az Irányító Testület évente legalább két alkalommal hív össze.
+(6) A Vezetőtestület üléseinek napirendjét és határozatait – a közérdekből nyilvános személyes adatok körébe nem tartozó személyes adatok kivételével – az MTA KH a honlapján közzéteszi.
 
-12. § (1) Az Irányító Testület és a HUN-REN vezetője az elnök, akit – az alapításkori 4. § (1) bekezdés c) pontja és (2) bekezdése szerinti kijelölés kivételével – az Irányító Testület tagjai maguk közül választanak. Elnöknek csak a tudomány művelője választható.
+(7) A Vezetőtestület ülésén tanácskozási joggal részt vehet az a személy, akit a Vezetőtestület elnöke saját döntése alapján, illetve a felügyelőbizottság elnökének vagy az MTA elnökének javaslatára az ülésre meghív.
 
-(2) A HUN-REN tevékenységét – a szervezeti és működési szabályzatban foglaltak szerint – az elnök irányítja.
+12. § (1)
 
-(3) Az elnök
+(2) Az MTA KH tevékenységét – az alapító okiratban és a szervezeti és működési szabályzatban foglaltak szerint – a Vezetőtestület elnöke irányítja. A Vezetőtestület elnöke kizárólag a tudomány művelője lehet.
 
-- 1. képviseli a HUN-REN-t;
-- 2. a vezérigazgató és a tudományterületi alelnökök útján gondoskodik az Irányító Testület döntéseinek végrehajtásáról;
-- 3. a tudományterületi alelnökök és az Irányító Testület véleményének kikérésével kinevezi a kutatási intézmények vezetőit;
-- 4. a HUN-REN vagyona tekintetében gyakorolja a tulajdonosi jogokat;
-- 5. munkáltatói jogot gyakorol
-  - a) a vezérigazgató,
-  - b) – a kinevezés, a felmondás és a módosítás jogának kivételével – a tudományterületi alelnökök,
-  - c) a kutatási intézményvezetők, valamint
-  - d) a HUN-REN szervezeti és működési szabályzatban meghatározott munkavállalói felett,
-- 6. ellátja az alapító okirat által hatáskörébe utalt további feladatokat.
+(3) A Vezetőtestület elnöke
 
-(4) Az elnököt – akadályoztatása esetén – tudományos ügyekben a tudományterületi alelnökök, operatív és szervezeti ügyekben a vezérigazgató helyettesíti, egyebekben az elnök a (3) bekezdés 4. és 6. pontjában foglalt jogköreit vagy azok meghatározott részét a vezérigazgatóra ruházhatja, aki e jogát nem ruházhatja át.
+- 1. képviseli az MTA KH-t;
+- 2. gondoskodik a Vezetőtestület döntései, valamint az alapító okiratban és a szervezeti és működési szabályzatban foglalt feladatok végrehajtásáról;
+- 3. a Vezetőtestület egyetértésével kinevezi és felmenti a kutatási intézmények vezetőit;
+- 4. az MTA KH tulajdonában álló vagyon tekintetében gyakorolja a tulajdonosi jogokat, valamint figyelemmel kíséri az MTA KH használatában álló állami és MTA tulajdonú vagyonelemek jogszerű használatát;
+- 5. az MTA KH mint munkáltató nevében munkáltatói jogot gyakorol
+  - a) a kutatási intézményvezetők és
+  - b) az MTA KH szervezeti és működési szabályzatában meghatározott, nem a jogi személy szervezeti egységnél foglalkoztatott munkavállalók felett;
+- 6. összehívja a Vezetőtestület ülését szükség szerint, de legalább negyedévente;
+- 7. az MTA tv.-ben rögzítettek szerint tanácskozási jogú meghívottként részt vesz az MTA Elnökségének ülésein, ahol képviseli az MTA KH érdekeit, továbbá évente beszámol az MTA illetékes testületének az MTA tv. 18. §-ában meghatározott tevékenységekről;
+- 8. tájékoztatja a Tudományos Tanácsadó Testületet és az Intézményvezetői Kollégiumot a Vezetőtestület döntéseiről;
+- 9. ellátja az e törvényben, az alapító okiratban és a szervezeti és működési szabályzatban hatáskörébe utalt további feladatokat.
 
-13. § A vezérigazgató a HUN-REN operatív vezetője, ennek keretében
+(3a) A Vezetőtestület elnöke felett – a 8. § (1h) bekezdése szerinti felmentés kivételével – az MTA elnöke gyakorolja a munkáltatói jogokat. A Vezetőtestület elnökének díjazását az MTA elnöke állapítja meg azzal, hogy a díjazás havi összege nem haladhatja meg a tárgyév első napján irányadó garantált bérminimum tízszeresét.
 
-- a) ellátja a HUN-REN adminisztratív irányítását,
-- b) ellátja az alapító okiratban, a szervezeti és működési szabályzatban foglalt feladatokat és
-- c) eljár azokban az ügyekben, amelyekben átruházott jogkört gyakorol.
+(4) A Vezetőtestület elnökét akadályoztatása esetén – főszabály szerint – a Vezetőtestület által tagjai közül választott elnökhelyettes helyettesíti, kivéve a szervezeti és működési szabályzatban meghatározott azon eseteket, amikor operatív és szervezeti ügyekben a Vezetőtestület elnökét az ott kijelölt adminisztratív vezető vagy az Intézményvezetői Kollégium kijelölt tagja helyettesíti. A helyettesítésre kijelölt személy e jogát nem ruházhatja át.
+
+(5) Ha a Vezetőtestület elnöke vagy a felügyelőbizottság elnöke a testület összehívására vonatkozó kötelezettségét elmulasztja, és e kötelezettségének az MTA elnökének felhívására sem tesz eleget, a testület ülését az MTA elnöke hívja össze.
+
+#### 13. §
 
 #### 5. A felügyelőbizottság
 
-14. § (1) A HUN-REN működése során felügyelőbizottság létrehozása kötelező. A felügyelőbizottság három tagból áll. A felügyelőbizottság elnökét a tagok maguk közül választják.
+14. § (1) Az MTA KH működése során felügyelőbizottság létrehozása kötelező a 8. § (2) bekezdésében foglaltak szerint. A felügyelőbizottság elnökét a tagok maguk közül választják. A felügyelőbizottság üléseit annak elnöke hívja össze a napirend meghatározásával. A napirendre a felügyelőbizottság bármely tagja javaslatot tehet, amelyet az elnök csak írásbeli indokolással utasíthat el.
 
 (2) Az alapító okirat a felügyelőbizottság elnökére, valamint tagjaira vonatkozóan képesítési, végzettségi és egyéb szakmai követelményeket állapíthat meg.
 
-#### 6. A tudományterületi alelnökök és a kutatási intézmények feladat- és hatásköre
+#### 6. A kutatási intézmények, az Intézményvezetői Kollégium és a Tudományos Tanácsadó Testület feladatai
 
-15. § (1) A kutatási intézmények tudományos tevékenységének koordinálására tudományterületi alelnökök nevezhetők ki. Tudományterületi alelnöknek kizárólag a tudomány művelője nevezhető ki. A tudományterületi alelnök ellátja az alapító okiratban, valamint a szervezeti és működési szabályzatban számára meghatározott feladatokat.
+15. § Az MTA KH központi szervezetében biztosítani kell a kutatóhálózat működéséhez szükséges adminisztratív, ellenőrző és kutatástámogató funkciókat a szervezeti és működési szabályzatban rögzített feladatkörrel.
 
-(2) A tudományterületi alelnök munkáját a javaslattételi, véleményezési jogkörrel rendelkező kutatási tanács segíti.
+16. § (1) Az MTA KH az 1. § (4) bekezdésében foglalt közfeladatai ellátására jogi személy szervezeti egység kutatási intézményeket hoz létre és működtet. Az MTA KH a tudomány szabadsága elvének érvényre juttatásával kutatási intézményekben végzi a tudományos kutatási és innovációs tevékenységét.
 
-16. § (1) A HUN-REN 1. § (2) bekezdésében foglalt közfeladatai ellátására HUN-REN kutatási intézményeket (a továbbiakban: kutatási intézmény) hoz létre. A HUN-REN a tudomány szabadsága elvének érvényre juttatásával kutatási intézményekben végzi a tudományos kutatási és innovációs tevékenységét.
+(1a) Az MTA KH egységes arculatának kialakításáról a Vezetőtestület dönt. A kutatási intézmények a tudományterületükre utaló elnevezésükben feltüntetik az MTA-ra utaló „MTA” előtagot, és a kommunikációjukban jogosultak megjeleníteni az MTA védjegyoltalom alatt álló emblémáját.
 
 (2) A kutatási intézmények szakmai programjuk alapján a szakterületükön
 
-- a) tudományos kutatás végeznek,
+- a) tudományos kutatást végeznek,
 - b) állást foglalnak tudományos kérdésekben,
-- c) gondoskodnak kutatóik szakmai fejlődéséről és a szakmai utánpótlás biztosításáról, továbbá
-- d) felsőoktatási intézménnyel kötött megállapodás alapján közreműködnek az oktatásban, kutatásban és doktori képzésekben.
+- c) gondoskodnak kutatóik szakmai fejlődéséről és a szakmai utánpótlás biztosításáról,
+- d) felsőoktatási intézménnyel kötött megállapodás alapján közreműködnek az oktatásban, kutatásban és doktori képzésekben,
+- e) gondoskodnak a használatukban lévő kulturális javak értékmegőrzéséről,
+- f) innovációs tevékenységet végeznek önállóan vagy más tudományos vagy gazdasági szereplőkkel együttműködésben,
+- g) fenntartják és fejlesztik a tartamkísérleteket, a biológiai és genetikai gyűjteményeket – ideértve a növényi génbanki gyűjteményeket –, a kísérleti telepeket és a kutatási adatbázisokat, valamint közreműködnek a kutatási eredmények gyakorlati bemutatásában és a tudásátadásban, és
+- h) gondoskodnak a használatukban lévő kutatási infrastruktúra fenntartásáról és fejlesztéséről, valamint felelősek az MTA KH közcélú szolgáltatásainak folyamatos és maradéktalan biztosításáért.
 
-(3) Kutatási intézményvezetővé kizárólag a tudomány művelője nevezhető ki.
+(3) Kutatási intézmény vezetőjévé kizárólag tudományos fokozattal rendelkező személy, a tudomány művelője nevezhető ki.
 
-### IV. Fejezet — A HUN-REN GAZDÁLKODÁSA ÉS FINANSZÍROZÁSA
+(4) A kutatási intézmény vezetőjét nyilvános pályázati eljárás alapján, határozott időre, legfeljebb öt évre kell kinevezni. A pályázatok értékelése során ki kell kérni az érintett kutatási intézmény munkavállalóinak és tudományos tanácsának véleményét. A pályázók szakmai programját – a személyes adatok kivételével – az érintett kutatási intézmény munkavállalói számára hozzáférhetővé kell tenni. A pályázati eljárás részletes szabályait az MTA KH foglalkoztatási szabályzata határozza meg.
 
-#### 7. A HUN-REN gazdálkodása
+(5) A kutatási intézmény vezetője megbízatásának lejártát követően újabb pályázati eljárás alapján – legfeljebb egy alkalommal – ismét kinevezhető.
 
-17. § (1) A HUN-REN a vagyonát kizárólag az 1. § (2) bekezdésében meghatározott közfeladatával összefüggő tevékenység végzésére fordíthatja. Ennek során a HUN-REN a piaci magánbefektető elvével összhangban gazdálkodási tevékenységet végezhet, ami nem veszélyeztetheti a közfeladat-ellátást. E gazdasági tevékenységek költségeit és bevételeit számvitelileg elkülönítetten tartja nyilván.
+(6) A kutatási intézménynél alkalmazásban álló személyek jogviszonya munkaviszony, amely a kutatási intézménnyel jön létre, a munkáltatói jogokat a kutatási intézmény vezetője gyakorolja.
 
-(2) A HUN-REN gazdasági tevékenységként a javára rendelt, valamint az általa az 5. § alapján, valamint egyéb forrásból származó vagyona kezelését az 1. § (2) bekezdésében meghatározott közfeladataihoz kapcsolódó céljaként végzi, és azzal a felelős gazdálkodás követelménye sérelme nélkül szabadon gazdálkodhat.
+16/A. § (1) A kutatási intézmények tudományos tevékenységének koordinálására Intézményvezetői Kollégium működik, amelynek tagjai a kutatási intézmények vezetői.
 
-(3) A HUN-REN vagyona nem csökkenhet az 5. § (1) bekezdésben meghatározott hozzájárulás mértéke alá.
+(2) Az intézményvezetők akadályoztatása esetén a vezetők kinevezett helyettesei vesznek részt az Intézményvezetői Kollégium munkájában. Az Intézményvezetői Kollégium döntéshozatala során biztosítani kell az élettelen természettudományok, az élő természettudományok, valamint a bölcsészet- és társadalomtudományok kiegyensúlyozott képviseletét. A döntéshozatal részletes szabályait, a konszenzussal eldönthető ügyek körét az MTA KH szervezeti és működési szabályzata határozza meg.
 
-18. § (1) Ha a HUN-REN részére alapításkor vagy annak induló vagyonát növelő vagyonjuttatásként vagyonelem kerül átadásra, akkor a tulajdonjog átruházását a HUN-REN alapító okiratában fel kell tüntetni.
+(3) Az Intézményvezetői Kollégium a Vezetőtestület munkáját javaslattételi, véleményezési jogkörrel segíti, ennek keretében
 
-(2) Az e § szerinti vagyonjuttatásra nem kell alkalmazni a nemzeti vagyonról szóló 2011. évi CXCVI. törvény (a továbbiakban: Nvtv.) 6. § (1) bekezdésében és 13. § (4), (5), (7) és (8) bekezdésében foglaltakat.
+- a) három tagot delegál a Vezetőtestületbe az élettelen természettudományok, az élő természettudományok, valamint a bölcsészet- és társadalomtudományok képviseletére,
+- b) az MTA KH központi szervezete bevonásával kidolgozza a kutatási intézmények tudományterületenként differenciált, a mennyiségi mutatók mellett kvalitatív, szakértői értékelést is tartalmazó teljesítménymérési és -értékelési rendszerére vonatkozó javaslatot, amelyet a Tudományos Tanácsadó Testület véleményével együtt a Vezetőtestület elé terjeszt,
+- c) véleményezi a kutatási források elosztásának módszertanát, figyelembe véve a 16/B. § (4) bekezdés b) pontja szerinti értékelés eredményét,
+- d) véleményezi a 20. § szerinti keretmegállapodás és a közfeladat-finanszírozási szerződés tervezetét, valamint azok módosítását,
+- e) javaslatot tehet a Vezetőtestület ülésének napirendjére, továbbá a Vezetőtestület üléseinek összehívására, amely javaslatot a Vezetőtestület elnöke csak írásbeli indokolással utasíthat el,
+- f) véleményezi az MTA KH stratégiáját,
+- g) véleményezi az MTA KH és jogi személy szervezeti egységei alapító okiratának módosítását és egységes szerkezetű alapító okiratát, és
+- h) véleményezi az MTA KH és jogi személy szervezeti egységei szervezeti és működési szabályzatát és annak módosítását.
 
-(3) Az állam által ingyenesen juttatott vagyonelemekkel a HUN-REN vagyongazdálkodási tevékenysége keretében szabadon gazdálkodhat, azzal a felelős gazdálkodás követelménye sérelme nélkül szabadon rendelkezhet. Az állam az ingyenes vagyonjuttatáskor rendelkezhet akként is, hogy egyes vagyonelemek tekintetében a szabad gazdálkodást oly módon korlátozza, hogy a vagyonelem tekintetében az alapító okiratban államot megillető elővásárlási jogot alapít.
+(4) A Vezetőtestület az Intézményvezetői Kollégium véleményétől eltérő döntését írásban indokolja. Az Intézményvezetői Kollégium üléseire az MTA KH központi szervezeti egységeiben és kutatási intézményeiben foglalkoztatott munkavállalókat legnagyobb arányban képviselő szakszervezet képviselőjét meg kell hívni, a szakszervezet képviselője az ülésen tanácskozási joggal vehet részt.
 
-(4) Az állam által juttatott társasági részesedés esetén az államot az alapító okiratban rögzített feltételekkel elővásárlási jog, valamint nyilvánosan működő részvénytársaság esetén vételi jog illeti meg. Amennyiben az állam nem él elővásárlási jogával vagy vételi jogával, akkor az elővásárlási jog vagy vételi jog a társasági részesedéssel érintett gazdasági társaságot illeti meg.
+16/B. § (1) A Vezetőtestület munkáját a tudomány hazai és külföldi művelőiből álló, javaslattételi és véleményezési jogkörrel rendelkező Tudományos Tanácsadó Testület támogatja.
 
-(5) Ha az elővásárlási jog, vagy a vételi jog jogosultja az elővásárlási jogával, vagy vételi jogával a felhívást követő 90 napon belül nem él, akkor az elővásárlási jog, illetve vételi jog megszűnik.
+(2) A Tudományos Tanácsadó Testület tagjai a nemzetközi tudományos élet kiemelkedő tudományos szereplői. A Tudományos Tanácsadó Testület tagjaira az Intézményvezetői Kollégium, az MTA Elnöksége, valamint a Vezetőtestület tagjai tehetnek javaslatot. A Vezetőtestület a javaslatok alapján tudományterületenként négy-négy tagot – az élettelen természettudományok, az élő természettudományok, valamint a bölcsészet- és társadalomtudományok képviseletére – három évre választ meg. A tagok újraválaszthatók azzal, hogy ugyanaz a személy az adott testületben összesen legfeljebb hat évig lehet tag.
 
-(6) Az ingyenes vagyonjuttatáskor a (3) bekezdéstől eltérően az állam rendelkezhet akként is, hogy egyes vagyonelemeket közvetlenül HUN-REN céljai szerinti közfeladat, közérdekű tevékenység megvalósítására rendeli. Ez esetben kiköthető olyan feltétel, hogy a meghatározott közfeladat HUN-REN általi ellátása vagy a cél megszűnése, valamint megvalósulása esetén az ekként juttatott, közfeladattal terhelt vagyon az államra visszaszáll, amit elidegenítési és terhelési tilalom biztosít. E jogot ingatlan esetén az ingatlan-nyilvántartásba be kell jegyezni.
+(3) A Tudományos Tanácsadó Testület tagjainak legfeljebb egyharmada lehet a kutatási intézmény foglalkoztatottja. A testület tagjait a Vezetőtestület döntése alapján a Vezetőtestület elnöke kéri fel. A Tudományos Tanácsadó Testület feladatainak ellátását tudományterületenkénti bizottságokban is előkészítheti. A Tudományos Tanácsadó Testület tagjainak díjazásáról – a Vezetőtestület véleményének kikérése alapján – a Vezetőtestület elnöke dönt.
 
-(7) Ha az állam a HUN-REN részére közvetlenül a közfeladat megvalósítására állami vagyon tulajdonjogát – törvény felhatalmazásán alapuló jognyilatkozattal, szerződéssel vagy jogi személy létesítő okiratával (a továbbiakban együtt: alapokirat) – ingyenesen átruházza, akkor az ezt magában foglaló alapokiratot kizárólag az abban erre feljogosított személyek módosíthatják. E közfeladathoz kapcsolódóan közép- vagy hosszú távú, költségvetési éven túli év kiadási előirányzat terhére kötelezettség törvényi felhatalmazás alapján vállalható.
+(4) A Tudományos Tanácsadó Testület feladatai keretében különösen
 
-(8) Az Nvtv. 13. § (3) bekezdésében és az állami vagyonról szóló 2007. évi CVI. törvény (a továbbiakban: Vtv.) 36. § (1) bekezdésében foglaltak alapján – a HUN-REN vagyongazdálkodási tevékenységének, továbbá közfeladatának ellátása és közérdekű céljának megvalósítása érdekében – az állam által a HUN-REN részére ingyenesen juttatott vagyonelemeket nyilvántartási értéken történő átvezetéssel – a Vtv. 36. § (2) bekezdése szerinti rendelkezéstől eltérően – a HUN-REN tulajdonába kell adni.
+- a) véleményezi az MTA KH stratégiáját,
+- b) háromévente tudományterület-specifikus nemzetközi összehasonlító teljesítmény-mércék alapján értékeli az MTA KH és kutatási intézményei tudományos teljesítményét, és javaslatokat fogalmaz meg annak fejlesztésére, az értékelést a Vezetőtestület nyilvánosságra hozza, és
+- c) véleményezi a kutatóhálózat-teljesítménymérési- és értékelési rendszerét.
 
-(9) Vagyonjuttatás úgy is adható, hogy az állam a HUN-REN vagy a fenntartásában álló jogi személy tulajdonában álló ingatlanon közvetlenül központi költségvetési forrásból célzott beruházást finanszíroz.
+### IV. Fejezet — AZ MTA KH GAZDÁLKODÁSA ÉS FINANSZÍROZÁSA
+
+#### 7. Az MTA KH gazdálkodása
+
+17. § (1) Az MTA KH és jogi személy szervezeti egysége a vagyonát kizárólag közfeladatával összefüggő tevékenység végzésére fordíthatja. Ennek során az MTA KH és jogi személy szervezeti egysége gazdálkodási tevékenységet végezhet, amely nem veszélyeztetheti a közfeladat-ellátást. E gazdasági tevékenységek költségeit és bevételeit számvitelileg elkülönítetten kell nyilvántartani.
+
+(2) Az MTA KH vagyona nem csökkenhet a létesítéskor meghatározott legalább egymilliárd forintnak megfelelő hozzájárulás mértéke alá.
+
+(3)
+
+18. § (1) Ha az MTA KH részére alapításkor vagy annak induló vagyonát növelő vagyonjuttatásként vagyonelem kerül átadásra, akkor a tulajdonjog átruházását az MTA KH alapító okiratában fel kell tüntetni.
+
+(2)
+
+(3) Az állam által ingyenesen juttatott vagyonelemekkel az MTA KH vagyongazdálkodási tevékenysége keretében szabadon gazdálkodhat, azzal a felelős gazdálkodás követelménye sérelme nélkül szabadon rendelkezhet.
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9) Vagyonjuttatás úgy is adható, hogy az állam az MTA KH vagy a fenntartásában álló jogi személy tulajdonában álló ingatlanon közvetlenül központi költségvetési forrásból célzott beruházást finanszíroz.
 
 (10) Az e § alapján történő vagyonjuttatást úgy kell tekinteni, hogy az az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 17. § (1) bekezdésben meghatározott feltételek szerinti juttatással esik egy tekintet alá.
 
-(11) A vagyonjuttatás részletes kérdései e törvény keretein belül az állam és a HUN-REN közötti polgári jogi megállapodásban is rendezhetőek.
+(11) A vagyonjuttatás részletes kérdései e törvény keretein belül az állam és az MTA KH közötti polgári jogi megállapodásban is rendezhetőek.
 
-(12) Ha a HUN-REN az 1. § (2) bekezdésében meghatározott közfeladatát a tulajdonában álló vagy általa fenntartott jogi személy bevonásával látja el, úgy e jogi személy részére biztosított vagyonjuttatásra is e § rendelkezéseit kell alkalmazni.
+(12) Ha az MTA KH az 1. § (4) bekezdésében meghatározott közfeladatát a tulajdonában álló vagy általa fenntartott jogi személy bevonásával látja el, úgy e jogi személy részére biztosított vagyonjuttatásra is e § rendelkezéseit kell alkalmazni.
 
-(13) Jelen alcím szabályait alkalmazni kell arra az esetre, ha nem az állam juttat a HUN-REN részére vagyont. A vagyonjuttatás részletes kérdései a vagyont juttató és a HUN-REN közötti polgári jogi megállapodásban is rendezhetőek.
+(13) Jelen alcím szabályait alkalmazni kell arra az esetre, ha nem az állam juttat az MTA KH részére vagyont. A vagyonjuttatás részletes kérdései a vagyont juttató és az MTA KH közötti polgári jogi megállapodásban is rendezhetőek.
 
-#### 8. A HUN-REN finanszírozására vonatkozó rendelkezések
+#### 8. Az MTA KH finanszírozására vonatkozó rendelkezések
 
-19. § (1) A HUN-REN e törvény szerinti tevékenységeit az állam
+19. § (1) Az MTA KH e törvény szerinti tevékenységeit az állam
 
-- a) közfeladat-finanszírozási szerződéssel,
-- b) támogatással,
-- c) az 5. § és a 21. § szerinti vagyonjuttatással, illetve
-- d) adománnyal
+- a) az MTA költségvetési fejezetében e célra biztosított fejezeti kezelésű előirányzat terhére, közfeladat-finanszírozási szerződés alapján,
+- b) az a) pont szerinti közfeladat-finanszírozási szerződésen kívül, jogszabály szerint nyújtható költségvetési támogatással, illetve
+- c) egyéb, az a) és a b) pont alá nem tartozó vagyonjuttatással
 
 biztosítja.
 
-(2) A HUN-REN céljai megvalósításához az államon kívüli más személy is támogatást adhat vagy adományt nyújthat. A HUN-REN részére pénzbeli és nem pénzbeli vagyoni juttatás, adomány egyaránt adható.
+(2) Az MTA KH céljai megvalósításához az államon kívüli más személy is támogatást adhat vagy adományt nyújthat. Az MTA KH, annak jogi személy szervezeti egysége vagy további intézménye részére pénzbeli és nem pénzbeli vagyoni juttatás, adomány egyaránt adható.
 
-(3) A HUN-REN az alapító okiratában meghatározott célok elérése érdekében pályázati eljárásban részt vehet, és pályázati támogatásban részesülhet.
+(3) Az MTA KH és annak jogi személy szervezeti egysége vagy további intézménye az alapító okiratában meghatározott célok elérése érdekében pályázati eljárásban részt vehet, és pályázati támogatásban részesülhet.
 
-20. § (1) A HUN-REN közfeladatának ellátása elsődlegesen közfeladat-finanszírozási szerződéssel történik.
+20. § (1) Az MTA KH közfeladatának ellátása érdekében kötött közfeladat-finanszírozási szerződéssel történő támogatás elszámolása a szerződésben rögzítettek szerint történik. A támogatás nem tartozik az általános forgalmi adóról szóló 2007. évi CXXVII. törvény hatálya alá, és egyéb bevételként, azon belül a kapott támogatások soron történik az elszámolása.
 
-(2) Az érintett közfeladat hosszú távon történő biztosítása érdekében a HUN-REN mint szolgáltató finanszírozásának alapvető elveit és biztosítékait, valamint az állam mint megrendelő együttműködésének rendjét az állam és a HUN-REN hosszú távú, huszonöt év időtartamra szóló keretmegállapodásban rögzítik.
+(2) Az érintett közfeladat hosszú távon történő biztosítása érdekében az MTA KH finanszírozásának alapvető elveit és biztosítékait, valamint az állam együttműködésének rendjét az állam, az MTA és az MTA KH hosszú távú, huszonöt év időtartamra szóló keretmegállapodásban rögzítik.
 
-(3) A (2) bekezdésben foglalt keretmegállapodás hatálya alatt az állam és a HUN-REN kötelesek hat év időtartamra szóló részletes közfeladat-finanszírozási megállapodásban megállapítani
+(3) A (2) bekezdésben foglalt keretmegállapodás hatálya alatt az állam, az MTA és az MTA KH kötelesek három év időtartamra szóló részletes közfeladat-finanszírozási szerződésben megállapítani
 
-- a) a megállapodással érintett tevékenység vállalt volumenét, indikátorrendszerét,
-- b) a támogatás a) ponthoz igazodó mértékét és a támogatás értékkövetésének szabályrendszerét,
-- c) a szabad témaválasztás alapján végzendő felfedező kutatások lehetőségét, valamint a tématerületi prioritások alapján meghatározott kutatási témák körét, valamint
-- d) a közfeladat-ellátás időszakos közös értékelését, felülvizsgálatát és a szükséges részletszabályokat.
+- a) a szerződéssel érintett tevékenység vállalt volumenét, indikátorrendszerét, ideértve a kutatási eredmények hasznosítását és a tudástranszfert mérő mutatókat, amelyet a tudományterületi különbségek figyelembevételével, az Intézményvezetői Kollégium és a Tudományos Tanácsadó Testület véleményének kikérésével kell kialakítani,
+- b) a támogatás a) ponthoz igazodó mértékét és a támogatás – a személyi juttatások tekintetében legalább a Központi Statisztikai Hivatal által közzétett éves fogyasztóiár-index mértékét elérő – értékkövetésének szabályrendszerét,
+- c) a szabad témaválasztás alapján végzendő felfedező kutatások lehetőségét, valamint – a tudomány szabadságának tiszteletben tartásával – az állami tudománypolitikai tématerületi prioritásokhoz, továbbá az érintett ágazati miniszterekkel egyeztetett, nemzeti stratégiákban rögzített kutatási igényekhez kapcsolódó kutatási programok finanszírozásának kereteit,
+- d) a közfeladat-ellátás időszakos közös pénzügyi értékelését és felülvizsgálatát azzal, hogy a tudományos teljesítmény értékelése kizárólag a 16/B. § szerinti Tudományos Tanácsadó Testület értékelésén alapulhat, valamint a szükséges részletszabályokat,
+- e) az 1. § (4) bekezdés e) pontja alapján az MTA KH által fenntartott, felsőoktatási intézményekben és közgyűjteményekben működő kutatócsoportok finanszírozásának, értékelésének és a kutatóhálózat szolgáltatásaihoz, belső pályázataihoz és infrastruktúrájához való hozzáférésének kereteit,
+- f) az államot megillető ellenőrzés szabályait, amelynek keretében az állam rendszeres vagy eseti célvizsgálatokat folytathat az MTA KH gazdálkodásának célszerűségi, hatékonysági és szabályszerűségi kérdéseiben, ideértve különösen, de nem kizárólagosan a belső ellenőrzés működtetését, az időszakos üzleti jelentések megtételét, valamint a közpénzügyi és átláthatósági kötelezettségek rögzítését, valamint
+- g) a szerződésben vállalt kötelezettségek és indikátorok nem vagy nem megfelelő teljesítésének pénzügyi jogkövetkezményeire – ideértve a támogatás arányos csökkentését és visszafizetését –, valamint a szerződés módosítására és felmondására vonatkozó szabályokat.
 
-(4) A (3) bekezdés szerinti feladatfinanszírozási megállapodás megkötésekor és módosításakor az állam nevében eljáró miniszter a megállapodás időtartamára vállalhat éven túli kötelezettséget.
+(4) A (3) bekezdés szerinti közfeladat-finanszírozási szerződés megkötésekor és módosításakor az állam nevében eljáró miniszter a központi költségvetési forrás biztosítása tekintetében, míg az MTA elnöke mint az MTA fejezetét irányító szerv vezetője, az előirányzat terhére történő kötelezettségvállalás tekintetében vállalhat éven túli kötelezettséget. A közfeladat-finanszírozási szerződésben meghatározott feladatok teljesítésének értékelése az előzetesen meghatározott, a szerződésben rögzített szakmai és pénzügyi szempontok alapján történik.
 
-(5) A (3) bekezdés szerinti közfeladat-finanszírozási szerződés évenként rögzített összege nem haladhatja meg a HUN-REN előző évi központi költségvetésből származó támogatásának legfeljebb kétszázötven százalékát.
+(4a) A közfeladat-finanszírozási szerződés alapján nyújtott támogatás az adott évben fel nem használt része a szerződés időtartamán belül a következő évekre átvihető, és a szerződésben meghatározott célokra – ideértve a nagyobb értékű beruházásokat és eszközbeszerzéseket, valamint a személyi jellegű ráfordításokat – felhasználható.
+
+(5) A (3) bekezdés szerinti közfeladat-finanszírozási szerződés évenként rögzített összege nem lehet alacsonyabb az előző évre rögzített összegénél.
 
 (6) Amennyiben valamelyik fél a közfeladat-finanszírozási szerződésben foglaltakat nem teljesíti, a másik fél jogosult a polgári perrendtartásról szóló 2016. évi CXXX. törvény szabályai szerint bírósághoz fordulni. A bíróság az ügyben soron kívül jár el, és bírósághoz fordulás esetén köteles ideiglenes intézkedést hozni a közfeladat-ellátás folyamatos biztosítása érdekében.
 
-21. § (1) A HUN-REN részére annak működése során az állam által az 1. § (2) bekezdése szerinti közfeladatok, valamint a HUN-REN alapító okiratában meghatározott célok megvalósításának elősegítése érdekében pénzbeli és nem pénzbeli vagyoni juttatás teljesíthető. A HUN-REN számára teljesített vagyoni juttatás – ideértve az annak felhasználása körében harmadik személy javára teljesített kifizetést és juttatást is – nem minősül külön törvény szerinti támogatásnak.
+(7) A Vezetőtestület elnöke a közfeladat-finanszírozási szerződés alapján nyújtott támogatás felhasználásáról évente, a szerződésben meghatározott tartalommal beszámol a miniszternek és az alapítói jogok gyakorlójának. A keretmegállapodást, a közfeladat-finanszírozási szerződést és az éves beszámolót az MTA KH a honlapján közzéteszi.
 
-(2) A pénzbeli vagyoni juttatás teljes körű felhasználásáig a HUN-REN a számvitelről szóló törvény szerinti éves beszámolójában mutatja be annak felhasználását.
+(8) Az MTA KH nevében a keretmegállapodást és a közfeladat-finanszírozási szerződést a Vezetőtestület elnöke írja alá.
 
-(3) Az (1) bekezdés szerinti, a HUN-REN-nek teljesített vagyoni juttatás az 5. § (4) bekezdése szerinti vagyonnövelésnek minősül.
+21. § (1)
 
-22. § (1) A HUN-REN egyoldalú nyilatkozattal csatlakozhat bármely egységes állami beszerzési rendszerhez, és onnan egyoldalú nyilatkozattal távozhat.
+(2) A pénzbeli vagyoni juttatás teljes körű felhasználásáig az MTA KH, annak jogi személy szervezeti egységei és más jogi személy intézményei a számvitelről szóló törvény szerinti éves beszámolóikban mutatják be a pénzbeli vagyoni juttatás felhasználását.
 
-(2) Az állam által nyújtott 19. § (1) bekezdés a) és c) pontja szerinti juttatásra nem kell alkalmazni az államháztartási szabályokat.
+(3) Az MTA KH-nak teljesített vagyoni juttatás az 5. § (4) bekezdése szerinti vagyonnövelésnek minősül.
+
+22. § (1) Az MTA KH vagy annak jogi személy szervezeti egysége önállóan, egyoldalú nyilatkozattal csatlakozhat bármely egységes állami beszerzési rendszerhez, és onnan egyoldalú nyilatkozattal távozhat.
+
+(2) A 19. § (1) bekezdés a) és c) pontja szerinti juttatásokra nem kell alkalmazni az államháztartásról szóló törvény és végrehajtási rendelete szabályait.
 
 #### 9. Vagyonkezelés
 
-23. § (1) A HUN-REN javára vagyontárgy vagyonkezelésbe a közfeladatához rendelten adható, ebben az esetben a HUN-REN-t közfeladathoz rendelt vagyonkezelői jog illeti meg, amelyet ezzel a megjelöléssel ingatlan esetén az ingatlan-nyilvántartásba, ingó esetén a vagyontárgy tulajdonjogát, valamint a vagyontárgyra vonatkozó jog fennállását tanúsító közhiteles nyilvántartásba is be kell jegyezni.
+23. § (1) Az MTA KH vagy jogi személy szervezeti egysége javára állami tulajdonú vagyontárgy vagyonkezelésbe adható, ebben az esetben az MTA KH-t vagy jogi személy szervezeti egységét vagyonkezelői jog illeti meg, amelyet ezzel a megjelöléssel ingatlan esetén az ingatlan-nyilvántartásba, ingó esetén a vagyontárgy tulajdonjogát, valamint a vagyontárgyra vonatkozó jog fennállását tanúsító közhiteles nyilvántartásba is be kell jegyezni.
 
-(2) A közfeladathoz rendelt vagyonkezelői jog az állam, valamint kizárólag a (9) bekezdés szerinti közfeladathoz rendelt vagyonkezelői jog alapítása során a Nemzeti Földalap kezeléséért felelős szerv által a HUN-REN javára az alapító okiratba foglalt vagyonrendeléssel vagy a HUN-REN induló vagyonát növelő vagyonjuttatással az alapító okiratba vagy vagyonjuttatást tartalmazó okiratba foglalt jogügylettel alapítható.
+(2) A vagyonkezelői jog az állam, a (9) bekezdés szerinti vagyonelemek tekintetében pedig a Nemzeti Földalap kezeléséért felelős szerv által, az MTA KH vagy jogi személy szervezeti egysége javára történő vagyonrendeléssel alapítható. A vagyonrendelést az alapító okiratban vagy a vagyonjuttatásról rendelkező okiratban kell rögzíteni.
 
-(3) A közfeladathoz rendelt vagyonkezelői jog megszűnik, ha
+(3) A vagyonkezelői jog megszűnik, ha
 
 - a) megszűnik az a közfeladat, amelyhez a vagyontárgyat rendelték, vagy elpusztul, megsemmisül az a vagyontárgy, amelyet a közfeladat ellátásához rendeltek,
-- b) a Cnytv. szerinti törvényességi felügyeleti eljárás során a bíróság megállapítja, hogy a HUN-REN nem látja el azt a közfeladatot, amelynek ellátásához javára közfeladathoz rendelt vagyonkezelői jogot alapítottak.
+- b) a Cnytv. szerinti törvényességi felügyeleti eljárás során a bíróság megállapítja, hogy az MTA KH vagy jogi személy szervezeti egysége nem látja el azt a közfeladatot, amelynek ellátásához a vagyonkezelői jogot alapították, vagy
+- c) a vagyonelem az alapítói jogok gyakorlójának a tulajdonába kerül.
 
 (4) A közfeladathoz rendelt vagyonkezelői jog a (3) bekezdésben foglalt eseteken kívül nem szűnhet meg.
 
-(5) A közfeladathoz rendelt vagyonkezelői jogot a HUN-REN nem idegenítheti el és nem terhelheti meg, és azzal egyéb módon sem rendelkezhet.
+(5)
 
-(6) A HUN-REN a közfeladathoz rendelt vagyonkezelői joga alapján az e jogával terhelt vagyontárgy felett a tulajdonost megillető jogokat és a tulajdonost terhelő kötelezettségeket azzal gyakorolja, hogy a vagyontárgyat
+(6) A jogosult a vagyonkezelői joga alapján az e jogával terhelt vagyontárgy felett a tulajdonost megillető jogokat gyakorolja és a tulajdonost terhelő kötelezettségeket teljesíti azzal, hogy a vagyontárgyat
 
-- a) nem idegenítheti el és nem terhelheti meg,
-- b) harmadik személy részére – sem visszterhesen, sem ingyenesen – használatba nem adhatja, hasznosítás céljára nem engedheti át
-  - ba) a kizárólagos tulajdonában álló gazdasági társaság vagy az általa létesített, valamint fenntartott intézménye vagy ezek kizárólagos tulajdonában álló gazdasági társaság kivételével vagy
-  - bb) lakás célú, elektronikus hírközlési építmény létesítése vagy fenntartása, valamint közszolgáltatások biztosítása céljából történő használat és hasznosítás kivételével.
+- a) nem idegenítheti el és nem terhelheti meg, és azzal egyéb módon sem rendelkezhet,
+- b) harmadik személy részére – sem visszterhesen, sem ingyenesen – használatba nem adhatja, hasznosítás céljára nem engedheti át, kivéve
+  - ba) az MTA KH jogi személy szervezeti egysége, az MTA KH kizárólagos tulajdonában álló gazdasági társaság vagy az ezek bármelyike által létesített, valamint fenntartott intézmény, vagy az ezek kizárólagos tulajdonában álló gazdasági társaság számára történő átengedést,
+  - bb) a lakás célú, elektronikus hírközlési építmény létesítése vagy fenntartása, valamint közszolgáltatások biztosítása céljából történő használatot és hasznosítást, vagy
+  - bc) a vagyonelem szabad kapacitásának a közfeladat ellátását nem veszélyeztető módon, a felelős vagyongazdálkodás követelményeinek megfelelően történő használatot és hasznosítást.
 
 (7) A közfeladathoz rendelt vagyonkezelői jog és az e joggal terhelt vagyontárgy nem része a csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény 4. § (1) és (2) bekezdése szerinti, a csődeljárás és felszámolási eljárás körébe tartozó vagyonnak.
 
-(8) A közfeladathoz rendelt vagyonkezelői joggal terhelt állami tulajdonban álló vagyontárgy tekintetében annak tulajdonosi joggyakorlóját a tulajdonost megillető jogosítványok közül csak az elidegenítés és a terhelés joga illeti meg, de e jogát is csak a HUN-REN hozzájárulásával gyakorolhatja.
+(8) A vagyonkezelői joggal terhelt állami tulajdonban álló vagyontárgy tekintetében annak tulajdonosi joggyakorlóját a tulajdonost megillető jogosítványok közül csak az elidegenítés és a terhelés joga illeti meg, de e jogát is csak a vagyonkezelésre jogosult előzetes hozzájárulásával gyakorolhatja, akkor, ha a tulajdonosi joggyakorlás a közfeladat ellátását nem veszélyezteti.
 
-(9) A HUN-REN részére – közérdekű céljainak megvalósítása és közfeladatának ellátása érdekében – a Nemzeti Földalapba tartozó földrészlet határozatlan időre, ingyenesen, közfeladata ellátásához szükséges vagyonként közfeladathoz rendelt vagyonkezelői jog biztosításával is vagyonkezelésbe adható. A földek vonatkozásában az Nvtv., a Vtv., valamint a Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény (a továbbiakban: NFA tv.) rendelkezéseit az e törvényben meghatározott eltérésekkel kell alkalmazni. A földrészleteken a HUN-REN javára fennálló közfeladathoz rendelt vagyonkezelői jog esetében a magyar államot megillető tulajdonosi jogokat és kötelezettségeket a (6) bekezdés alapján és a (8) bekezdés szerinti kivétellel – az NFA tv. 3. § (1) bekezdésétől eltérően – a HUN-REN gyakorolja, és a (8) bekezdés szerinti kivétellel jogosult a földrészleteket illetően a tulajdonos képviseletére is.
+(9) Az MTA KH vagy jogi személy szervezeti egysége részére – közérdekű céljainak megvalósítása és közfeladatának ellátása érdekében – a Nemzeti Földalapba tartozó földrészlet határozatlan időre, ingyenesen, közfeladata ellátásához szükséges vagyonként vagyonkezelői jog biztosításával is vagyonkezelésbe adható. A földek vonatkozásában a nemzeti vagyonról szóló 2011. évi CXCVI. törvény, az állami vagyonról szóló 2007. évi CVI. törvény, valamint a Nemzeti Földalapról szóló 2010. évi LXXXVII. törvény (a továbbiakban: NFA tv.) rendelkezéseit az e törvényben meghatározott eltérésekkel kell alkalmazni. A földrészleteken az MTA KH vagy jogi személy szervezeti egysége javára fennálló vagyonkezelői jog esetében az államot megillető tulajdonosi jogokat és kötelezettségeket a (6) bekezdés alapján és a (8) bekezdés szerinti kivétellel – az NFA tv. 3. § (1) bekezdésétől eltérően – az MTA KH, illetve jogi személy szervezeti egysége gyakorolja, és a (8) bekezdés szerinti kivétellel jogosult a földrészleteket illetően a tulajdonos képviseletére is.
 
-(10) A HUN-REN a közfeladatának ellátása érdekében jogosult a közfeladathoz rendelt vagyonkezelői jogával terhelt föld birtoklására, használatára és hasznai szedésére, továbbá a használat, valamint a hasznosítás jogának – (6) bekezdés b) pontja szerinti kivétel alapján történő – átengedésére, köteles továbbá a föld értékét megőrizni, állagának megóvásáról, jó karbantartásáról gondoskodni. A használati jogosultság átengedése esetében a mező- és erdőgazdasági földek forgalmáról szóló törvényben meghatározott birtokmaximumot nem kell alkalmazni.
+(10) Az MTA KH vagy jogi személy szervezeti egysége a közfeladatának ellátása érdekében jogosult a közfeladathoz rendelt vagyonkezelői jogával terhelt föld birtoklására, használatára és hasznai szedésére, továbbá a használat, valamint a hasznosítás jogának – a (6) bekezdés b) pontja szerinti kivétel alapján történő – átengedésére, köteles továbbá a föld értékét megőrizni, állagának megóvásáról, jó karbantartásáról gondoskodni. A használati jogosultság átengedése esetében a mező- és erdőgazdasági földek forgalmáról szóló törvényben meghatározott birtokmaximumot nem kell alkalmazni. A használat, illetve a hasznosítás joga kizárólag kutatási, kísérleti, bemutató vagy oktatási célú, illetve az ezekhez közvetlenül kapcsolódó mezőgazdasági termelés céljára engedhető át. Az MTA KH a földrészletek hasznosításáról évente tájékoztatja a Nemzeti Földalap kezeléséért felelős szervet és az agrárpolitikáért felelős minisztert.
 
-(11) A közfeladathoz rendelt vagyonkezelői jogot az ingatlanügyi hatóság a HUN-REN erre irányuló kérelme alapján jegyzi be az ingatlan-nyilvántartásba.
+(11) A vagyonkezelői jogot az ingatlanügyi hatóság az MTA KH, illetve jogi személy szervezeti egysége erre irányuló kérelme alapján jegyzi be az ingatlan-nyilvántartásba.
 
-#### 10. A HUN-REN részére történő vagyonjuttatás
+#### 10. Az MTA KH részére történő vagyonjuttatás
 
-24. § (1) Az Nvtv. 13. § (3) bekezdése, a Vtv. 36. § (1) bekezdése és a 18. § alapján – a HUN-REN közfeladatainak ellátása érdekében – az 1. melléklet szerinti állami tulajdonban álló ingatlanokat (a továbbiakban: ingatlanok) ingyenesen, nyilvántartási értéken történő átvezetéssel alapítói vagyoni juttatásként a HUN-REN tulajdonába kell adni.
+24. § Az 1. mellékletben meghatározott, állami tulajdonban álló ingatlan az MTA KH közfeladatainak ellátása érdekében ingyenesen, határozatlan időre az MTA KH vagyonkezelésébe kerül.
 
-(2) Az ingatlanok tekintetében a HUN-REN nyilvántartásba vételének hatályával a miniszter gyakorolja az államot megillető tulajdonosi jogokat és teljesíti a kötelezettségeket.
+25. § (1)
 
-(3) Az ingatlanok tulajdonjogát a HUN-REN a fennálló terhekkel együtt szerzi meg.
+(2) Ha az MTA KH a tulajdonába adott üzletrészt elidegeníti, az elidegenítésből származó bevételnek az elidegenítés költségeinek kiegyenlítését követően fennmaradó részét az MTA KH az e törvény szerinti közérdekű céljainak megvalósítására, közfeladata ellátására köteles fordítani.
 
-(4) Az ingatlanok elidegenítéséből származó bevételnek az elidegenítés költségeinek kiegyenlítést követően fennmaradó részét a 17. § (1) bekezdésére tekintettel a HUN-REN az 1. § (2) bekezdése szerinti közfeladatainak ellátására, valamint közérdekű céljainak megvalósítására köteles fordítani.
+#### 26. §
 
-(5) Az (1) bekezdés szerinti ingatlanjuttatással egyidejűleg az 1. § (2) bekezdésében meghatározott közfeladatok ellátására rendelkezésre álló, a jogelőd költségvetési szerv tulajdonában lévő, valamint a jogelőd költségvetési szerv vagyonkezelésében lévő, állami tulajdonban lévő ingó vagyontárgyak (e § alkalmazásában a továbbiakban: ingóságok) e törvény erejénél fogva
+#### 11. Az MTA KH megszűnése
 
-- a) a KFItv. alapján alapított Magyar Kutatási Hálózat HUN-REN Központja (a továbbiakban: MKH Központ) esetében a HUN-REN,
-- b) az MKH kutatóközpontjai és kutatóintézetei (a továbbiakban együtt: MKH kutatóintézetek) esetében a 29. § (2) bekezdése szerinti jogi személyiséggel rendelkező szervezeti egység
+27. § (1) Az MTA KH megszűnésének rendjére az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló 2011. évi CLXXV. törvényt – 2/D. alcíme kivételével – alkalmazni kell.
 
-tulajdonába kerülnek.
+(2) Az MTA KH jogutód nélküli megszűnése esetén a hitelezők kielégítése után megmaradó vagyon az államot illeti meg abban az esetben is, ha a vagyon az alapítói juttatás mértékét meghaladja.
 
-(6) Az (5) bekezdés szerint átszálló ingóságokról jegyzőkönyvet kell felvenni, amelyet az átadó és az átvevő képviseletére jogosult személy ír alá. Az átszálló ingóságok bekerülési értéke megegyezik az adott vagyonelemre vonatkozó, átadó szervezet könyveiben szereplő nyilvántartási értékkel.
-
-25. § (1) Az Nvtv. 13. § (3) bekezdése, a Vtv. 36. § (1) bekezdése és a 18. § alapján – a HUN-REN közérdekű céljainak megvalósítása és közfeladata ellátása érdekében – az állam tulajdonában álló, a 2. melléklet szerinti üzletrészeket ingyenesen, nyilvántartási értéken történő átvezetéssel a HUN-REN tulajdonába kell adni.
-
-(2) Ha a HUN-REN a tulajdonába adott üzletrészt elidegeníti, az elidegenítésből származó bevételnek az elidegenítés költségeinek kiegyenlítését követően fennmaradó részét a HUN-REN az e törvény szerinti közérdekű céljainak megvalósítására, közfeladata ellátására köteles fordítani.
-
-26. § A HUN-REN részére az alapításra tekintettel juttatandó egyéb ingóságokat és vagyoni értékű jogokat az állam az alapító okiratban határozza meg.
-
-#### 11. A HUN-REN megszűnése
-
-27. § (1) A HUN-REN megszűnésének rendjére az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló 2011. évi CLXXV. törvényt – 2/D. alcíme kivételével – alkalmazni kell.
-
-(2) A HUN-REN jogutód nélküli megszűnése esetén a hitelezők kielégítése után megmaradó vagyon az államot illeti meg abban az esetben is, ha a vagyon az alapítói juttatás mértékét meghaladja.
-
-(3) A HUN-REN jogutód nélküli megszűnése esetén a hitelezők kielégítését követően az állam által juttatott ingatlan és társasági részesedés az államra száll vissza.
+(3) Az MTA KH jogutód nélküli megszűnése esetén a hitelezők kielégítését követően az állam által juttatott ingatlan és társasági részesedés az államra száll vissza.
 
 ### V. Fejezet — ZÁRÓ RENDELKEZÉSEK
 
@@ -381,7 +481,7 @@ tulajdonába kerülnek.
 
 28. § (1) Ez a törvény – a (2) és (3) bekezdésben foglalt kivétellel – 2025. január 1-jén lép hatályba.
 
-(2) A 30. §, a 39. §, a 77. § 17., 18. és 23. pontja a Magyar Tudományos Akadémia és a Magyar Nemzeti Vagyonkezelő Zrt. által megkötött szerződés alapján, az MKH kutatóintézetei által használt vagyonelemek állami tulajdonba kerülését követő napon lép hatályba.
+(2)
 
 (3) A 29. §, a 31. §, a 32. §, a 15–17. alcím, a 20. alcím, a 43. §, a 44. § (2) bekezdése, a 45. §, a 46. §, a 22–34. alcím, a 64. §, a 75. §, a 76. § 1. pontja, a 77. § 1., 13–16. és 19–22. pontja és a 36–46. alcím a HUN-REN bírósági nyilvántartásba vételéről szóló határozat jogerőre emelkedését követő napon, de legkorábban 2025. április 1-jén lép hatályba.
 
@@ -391,39 +491,77 @@ tulajdonába kerülnek.
 
 #### 13. Átmeneti rendelkezések
 
-29. § (1) Az MKH Központ megszűnik. A HUN-REN az MKH Központ általános jogutódja valamennyi jog és kötelezettség tekintetében.
+29. § (1) A Magyar Kutatási Hálózat Központ 2025. október 28-án megszűnt, általános jogutódja a HUN-REN Magyar Kutatási Hálózat. A HUN-REN Magyar Kutatási Hálózat jogi személyiségének és jogalanyiságának folytonossága mellett, a névváltozás bírósági nyilvántartásba vételének napjától Magyar Tudományos Akadémia Kutatóhálózat elnevezéssel működik tovább.
 
-(2) Az MKH Központ által működtetett MKH kutatóintézetek mint költségvetési szervek jogutódlással megszűnnek, azzal, hogy tevékenységüket jogi személyiséggel rendelkező szervezeti egység formában (a 16. § szerinti kutatási intézményként) folytatják, amely szervezeti egység a 31. § (1) bekezdésében foglaltak kivételével az adott MKH kutatóintézet általános jogutódja valamennyi jog és kötelezettség tekintetében. Az állam a HUN-REN megalapításakor a Ptk. szabályai szerint köteles e jogi személyiséggel rendelkező szervezeti egységek létrehozására. A szervezeti egység vezetője tekintetében az elnök, további munkavállalói tekintetében a szervezeti egység vezetője gyakorolja a munkáltatói jogokat.
+(2) A Magyar Kutatási Hálózat Központ által működtetett kutatóhelyek mint költségvetési szervek e törvény 2025. október 28-án hatályos 29. § (2) bekezdése alapján 2025. október 28-án jogutódlással megszűntek. Tevékenységüket 2025. október 29-től a HUN-REN Magyar Kutatási Hálózat – a névváltozás bírósági nyilvántartásba vételét követően az MTA KH – jogi személy szervezeti egységeiként, a 16. § szerinti kutatási intézményként folytatják. E szervezeti egységek az adott, korábban költségvetési szervként működő kutatóintézet általános jogutódjai valamennyi jog és kötelezettség tekintetében.
 
-(3) Az (1) és (2) bekezdés szerinti jogutódlás a fennálló követeléseket nem teszi lejárttá, és arra való hivatkozással szerződésszegési igényt vagy biztosíték nyújtására vonatkozó igényt nem lehet érvényesíteni.
+(3) A (2) és (6) bekezdés szerinti jogutódlás a fennálló követeléseket nem teszi lejárttá, és arra hivatkozással szerződésszegési igény vagy biztosíték nyújtására vonatkozó igény nem érvényesíthető.
 
-(4) A jogutódlással érintett MKH Központ és MKH kutatóintézet a jogutódlás napját megelőző fordulónappal az államháztartási számviteli szabályok szerinti záró beszámolót készít, azzal, hogy a záró beszámolót megalapozó könyvviteli zárlat során az aktív és a passzív időbeli elhatárolásokat nem kell kivezetni. Az általános és kizárólagos jogutód HUN-REN a jogutódlás napján nyitó mérleget köteles készíteni, amelybe az MKH Központ és MKH kutatóintézetek záró beszámolója mérlegében kimutatott vagyoni elemeket azok jellegének, és a záró beszámoló mérlegében bemutatott könyv szerinti értékének megfelelően veszi fel azzal, hogy a saját tőkén belül a nemzeti vagyon induláskori értéke jegyzett tőkeként, a nemzeti vagyon változásai és az egyéb eszközök induláskori értéke és változásai tőketartalékként, a mérleg szerinti eredmény és a felhalmozott eredmény eredménytartalékként veendő fel a nyitómérlegbe.
+(4)
 
-(5) Az ingatlanok vonatkozásában a 24. § szerinti tulajdonátadás napjáig a HUN-REN-t az 1. § (2) bekezdésében meghatározott közfeladatok ellátása érdekében ingyenes használati jog illeti meg
+(5) Az ingatlanok vonatkozásában a 24. § szerinti vagyonkezelői jog bejegyzésének napjáig az MTA KH-t és a jogi személy szervezeti egységeit az 1. § (4) bekezdésében meghatározott közfeladatok ellátása érdekében ingyenes használati jog illeti meg.
+
+(6) Az Eötvös Loránd Tudományegyetem (a továbbiakban: ELTE) Szenátusának határozata alapján, legkorábban 2027. február 1. napjával, a költségvetési szervek gazdálkodására vonatkozó szabályokat alkalmazó egyéb jogi személyeként működő, elkülönült gazdálkodást folytató ELTE Humán Tudományok Kutatóközpontja, ELTE Közgazdaság- és Regionális Tudományi Kutatóközpont, ELTE Nyelvtudományi Kutatóközpont és ELTE Társadalomtudományi Kutatóközpont (a továbbiakban: jogutódlással érintett ELTE-kutatóközpontok) mint jogi személy szervezeti egységek átalakulással kiválnak az ELTE szervezetéből és beolvadnak az MTA KH-ba. A jogutódlással érintett ELTE-kutatóközpontok általános jogutódja az MTA KH-n belül azonos kutatási feladatot ellátó, az MTA KH alapító okiratában rögzített MTA Bölcsészettudományi Kutatóközpont, MTA Közgazdaság- és Regionális Tudományi Kutatóközpont, MTA Nyelvtudományi Kutatóközpont és MTA Társadalomtudományi Kutatóközpont mint jogi személy szervezeti egységek. Az e bekezdés szerinti függő hatály nem érinti a jogutódlással érintett ELTE-kutatóközpontok e törvény szerinti, a tudományos kutatóhálózattal kapcsolatos egyes törvények módosításáról szóló CI. törvénnyel (a továbbiakban: Módtv.) megállapított 8. §-ban és 16/A. §-ban – még a jogutódlás előtt – biztosított delegálási jogait.
+
+(7) A jogutódlás kiterjed az átadott feladatokhoz kapcsolódó valamennyi jogra és kötelezettségre, ideértve a munkaviszonyokat, a kutatási támogatásokat és a folyamatban lévő szerződéseket is. A (6) bekezdés szerinti jogutódlás a fennálló követeléseket nem teszi lejárttá, és arra való hivatkozással szerződésszegési igényt vagy biztosíték nyújtására vonatkozó igényt nem lehet érvényesíteni.
+
+(8) A HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) elnöke és az MTA elnöke a jogutódlás napját megelőzően gondoskodik az MTA KH alapító okirata és a négy jogutód kutatási intézmény alapító okirata módosításához szükséges intézkedések megtételéről.
+
+(9) Az ELTE és az MTA KH a jogutódlás napját megelőzően megállapodást köt az átadás-átvétel részletszabályairól, valamint a folyamatban lévő – különösen európai uniós – támogatási szerződésekben a kedvezményezett személyének változásával kapcsolatos teendőkről, és a jogutódlás napján tételes átadás-átvételi jegyzőkönyvet vesz fel, amely kiterjed a jogutódlással érintett vagyonra, követelésekre, kötelezettségekre, szerződésekre, támogatásokra, folyamatban lévő kutatási projektekre és a munkavállalók adataira. A jogutód kutatási intézmények működését a közfeladat-finanszírozási szerződés módosításáig az ELTE részére e célra biztosított előirányzat átcsoportosításával kell finanszírozni.
+
+(10) A jogutódlással érintett jogi személy szervezeti egységek kiválásával az ELTE a kiválás napját megelőző fordulónappal az államháztartási számviteli szabályok szerinti záró beszámolót készít azzal, hogy a záró beszámolót megalapozó könyvviteli zárlat során az aktív és a passzív időbeli elhatárolásokat nem kell kivezetni. Az általános és kizárólagos jogutód MTA KH jogi személy szervezeti egység a jogutódlás napján nyitó mérleget köteles készíteni.
+
+(11) A 2025. október 29. és a Módtv. hatálybalépése között a HUN-REN Magyar Kutatási Hálózat által megszerzett szellemi alkotásokhoz fűződő vagyoni jogokat az MTA KH és az érintett jogi személy szervezeti egység legkésőbb 2027. július 31-ig kötelesek külön megállapodásban rendezni.
+
+(12) Az MTA tulajdonában álló, a Módtv. hatálybalépésekor a kutatási intézmények használatában lévő ingó vagyonelemek használatát – az MTA eltérő döntéséig – a Magyar Tudományos Akadémiáról szóló törvény szerinti vagyonhasználati szerződés rendezi.
+
+(13) A HUN-REN Magyar Kutatási Hálózattal munkaviszonyban álló, a kutatási intézményekben foglalkoztatott munkavállalók munkaviszonya 2027. január 1-jén – a 12. § (3) bekezdés 5. pont a) alpontja szerinti kutatási intézményvezetők kivételével – a munkavégzés helye szerinti kutatási intézménnyel fennálló munkaviszonnyá alakul át. A munkáltató személyében bekövetkező változásra a munka törvénykönyvéről szóló 2012. évi I. törvény 36–40. §-át kell alkalmazni azzal, hogy a munkabér összege nem lehet kevesebb a változást megelőző munkabérnél.
+
+(14) A jogutódlással érintett ELTE kutatóközpontok munkavállalóinak jogviszonya a (6) bekezdésben foglalt ELTE Szenátusi döntés hatálybalépésének napjával – a 12. § (3) bekezdés 5. pont a) alpontja szerinti kutatási intézményvezetők kivételével – a kutatási intézménnyel létesített jogviszonnyá alakul át azzal, hogy a munkabér összege nem lehet kevesebb a jogutódlás napját megelőző napon a jogutódlással érintett ELTE kutatóközpontoknál meglévő munkaviszony szerinti munkabérnél. A kutatási intézménynél foglalkoztatottak jogviszonyára a munka törvénykönyvéről szóló 2012. évi I. törvény rendelkezéseit kell alkalmazni.
 
 #### 30. §
 
-31. § (1) Az MKH Központ, valamint az MKH kutatóintézetek munkavállalóinak jogviszonya a 28. § (3) bekezdés szerinti dátummal – a 29. § (2) bekezdésében foglaltaktól eltérően – a HUN-REN-nel megkötött munkaviszonnyá alakul át azzal, hogy a munkabér összege megegyezik az e törvény hatálybalépésekor az MKH Központtal, valamint az MKH kutatóintézettel meglévő munkaviszony szerinti munkabérrel, továbbá az MKH kutatóintézetek munkavállalóinak esetében a munkaszerződésben rögzíteni kell 29. § (2) bekezdése szerinti jogutód szervezeti egységet.
+#### 31. §
 
-(2) Ha az (1) bekezdésben foglalt munkajogviszony-átalakulással érintett munkavállaló munkajogviszonya a KFItv. 47/A. § (1) bekezdése alapján jött létre, akkor a munkavállalóra vonatkozóan a közalkalmazottak jogállásáról szóló 1992. évi XXXIII. törvény jubileumi jutalomra vonatkozó szabályait 2025. december 31-ig alkalmazni kell.
+#### 32. §
 
-32. § A Kormány egyedi határozatával a Magyarország 2025. évi központi költségvetéséről szóló 2024. évi XC. törvény 1. melléklet XXXVI. MAGYAR KUTATÁSI HÁLÓZAT fejezet kiadási előirányzatait a HUN-REN 1. § (2) bekezdés szerinti közfeladatai végrehajtásának támogatása érdekében átcsoportosíthatja, azok címrendi besorolását módosíthatja.
+32/A. §
 
-32/A. § A HUN-REN – az 1. § (2) bekezdésében meghatározott közfeladatai ellátásának sérelme nélkül – a 16. § és a 29. § (2) bekezdése szerinti kutatási intézménye útján, szolgáltatási szerződés alapján, kizárólagosan jogosult a Magyar Államvasutak Zártkörűen Működő Részvénytársaság és teljes körűen konszolidált gazdasági társaságai részére adatközponti kapacitások biztosítására, üzemeltetési és működtetési szolgáltatások nyújtására, valamint ezek megfelelő védelmi szintjének biztosítására.
+32/B. § (1) A HUN-REN Irányító Testülete tagjainak – az elnök kivételével –, valamint vezérigazgatójának megbízatása és – ha fennáll – e tisztséghez kapcsolódó munkaviszonya vagy munkavégzésre irányuló jogviszonya az MTA KH Vezetőtestületének megalakulásáig, de legfeljebb a Módtv. hatálybalépésétől számított hatvan napig fennmarad. A HUN-REN Irányító Testülete ezen átmeneti időszakban kizárólag a Vezetőtestületnek a 11. § 1. 5. 7. pontja és 8. pont a) alpontja szerinti feladat- és hatásköröket gyakorolhatja.
+
+(2) A HUN-REN felügyelőbizottsága tagjainak megbízatása az MTA KH új felügyelőbizottságának megalakulásáig, de legfeljebb a Módtv. hatálybalépésétől számított hatvan napig fennmarad. A HUN-REN felügyelőbizottsága ezen átmeneti időszakban a felügyelőbizottság e törvény szerinti feladat- és hatáskörében eljárva működik.
+
+(3) A HUN-REN elnöke az MTA KH Vezetőtestülete elnökének megválasztásáig, de legfeljebb a Módtv. hatálybalépésétől számított kilencven napig ellátja az MTA KH Vezetőtestülete elnökének e törvényben meghatározott feladatait, az ezt követő napon e tisztséghez kapcsolódó foglalkoztatási jogviszonya megszűnik.
+
+(4) A Vezetőtestület 8. § (1a) bekezdés b)–e) pontja szerinti tagjait a Módtv. hatálybalépésétől számított hatvan napon belül kell delegálni, a Vezetőtestület elnökének a kiválasztására irányuló pályázati felhívást a Módtv. hatálybalépését követő tizenöt napon belül közzé kell tenni, a Vezetőtestület elnökét legkésőbb a Módtv. hatálybalépését követő kilencven napon belül kell megválasztani.
+
+(5) A felügyelőbizottság tagjait a Módtv. hatálybalépésétől számított hatvan napon belül kell delegálni. A felügyelőbizottság delegált tagjait az MTA elnöke a delegálásukat követő nyolc napon belül kéri fel tisztségük ellátására.
+
+(6) A Módtv. hatálybalépésekor a civil és egyéb, cégnek nem minősülő szervezetek nyilvántartásába bejegyzett HUN-REN Magyar Kutatási Hálózat alapító okiratának a Módtv. rendelkezéseinek megfelelő módosítását az MTA elnöke változásbejegyzési kérelemmel jelenti be a bíróságnak.
+
+(7) A Módtv. hatálybalépésekor felsőoktatási intézményben vagy közgyűjteményben működő, a HUN-REN által támogatott kutatócsoportok támogatására, befogadására és foglalkoztatására létrejött jogviszonyok a Módtv. hatálybalépését követően is fennmaradnak. E jogviszonyok módosítására vagy megszüntetésére a jogviszony alapjául szolgáló megállapodás vagy jogszabály szerint kerülhet sor.
+
+(8) A HUN-REN Magyar Kutatási Hálózattal kötött keretmegállapodás – az MTA félként történő belépésével és a névváltozás átvezetésével – változatlan tartalommal hatályban marad.
+
+(9) A Módtv. hatálybalépésekor hatályos közfeladat-finanszírozási szerződést a miniszter, az MTA, valamint az MTA KH felülvizsgálja és legkésőbb 2027. június 30-ig módosítja.
+
+(10) A 8. § (1a) bekezdés e) pontja szerinti tagot az MTA KH központi szervezeti egységeiben és kutatási intézményeiben foglalkoztatott munkavállalókat legnagyobb arányban képviselő szakszervezet a tagjai közül választja meg a Módtv. hatálybalépésétől számított hatvan napon belül.
+
+(11) A Vezetőtestület és a felügyelőbizottság tagjainak az összeférhetetlenségi szabályoknak való megfelelését az Állami Számvevőszék a Vezetőtestület és a felügyelőbizottság létrehozását követő három hónapon belül ellenőrzi.
 
 #### 14. Sarkalatos rendelkezések
 
-33. § (1) A 18. § (2), (3), (6)–(8) bekezdése, a 23. § (1), (3), (8) és (9) bekezdése, 24. § (1), (4), (5) bekezdése, 25. §, 26. §, a 60. § és a 87. §, az 1. és 2. melléklet az Alaptörvény 38. cikk (1) és (2) bekezdése alapján sarkalatosnak minősül.
+33. § (1) A 18. § (3) bekezdése, a 23. § (1), (3), (8) és (9) bekezdése, a 24. §-a, a 25. §-a, valamint az 1. melléklete az Alaptörvény 38. cikk (1) és (2) bekezdése alapján sarkalatosnak minősül.
 
-(2) A 23. § (2) bekezdése, a 28. alcím az Alaptörvény 38. cikk (1) bekezdése alapján sarkalatosnak minősül.
+(2) A 23. § (2) bekezdése az Alaptörvény 38. cikk (1) bekezdése alapján sarkalatosnak minősül.
 
 (3) A 23. § (10) bekezdése az Alaptörvény 38. cikk (1) és (2) bekezdése és a P) cikk (2) bekezdése alapján sarkalatosnak minősül.
 
-(4) A 63. § az Alaptörvény P) cikk (2) bekezdése alapján sarkalatosnak minősül.
+(4)
 
-(5) Az 56. § a) pontja az Alaptörvény 31. cikk (3) bekezdése alapján sarkalatosnak minősül.
+(5)
 
-(6) Az 56. § b) pontja az Alaptörvény 31. cikk (3) bekezdése és 38. cikk (1) bekezdése alapján sarkalatosnak minősül.
+(6)
 
 ### VI. Fejezet — MÓDOSÍTÓ RENDELKEZÉSEK
 
@@ -627,7 +765,7 @@ tulajdonába kerülnek.
 
 ### 1. melléklet a 2024. évi XCI. törvényhez
 
-#### A HUN-REN részére átadásra kerülő állami tulajdonú ingatlanok
+#### A Magyar Tudományos Akadémia Kutatóhálózat részére vagyonkezelésbe kerülő állami tulajdonú ingatlanok
 
 |  | A | B | C | D |
 | --- | --- | --- | --- | --- |
@@ -636,10 +774,3 @@ tulajdonába kerülnek.
 | 3 | Budapest | belterület 3823/6 | 8060/50305 | kivett üzem |
 
 ### 2. melléklet a 2024. évi XCI. törvényhez
-
-#### A HUN-REN részére történő vagyonjuttatás
-
-|  | A | B |
-| --- | --- | --- |
-| 1 | Gazdasági társaság megnevezése | Átadandó állami tulajdonban álló részesedés/üzletrész megjelölése |
-| 2 | Bay Zoltán Alkalmazott Kutatási Közhasznú Nonprofit Kft. | 100% |

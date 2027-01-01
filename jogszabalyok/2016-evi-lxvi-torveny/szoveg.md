@@ -809,7 +809,7 @@ az e célra rendszeresített elektronikus nyomtatványon, az állami adó- és v
 
 (8) A hozzájárulással kapcsolatos hatósági feladatokat az állami adó- és vámhatóság látja el. Az e §-ban nem szabályozott eljárási kérdésekben az adózás rendjéről szóló törvény rendelkezéseit kell alkalmazni.
 
-(9) A hozzájárulásból származó bevétel a központi költségvetés bevétele, amelynek megfelelő összeget a külön jogszabályban meghatározott turizmus fejlesztési feladatokra kell fordítani a központi költségvetés turisztikai célelőirányzata útján.”
+(9) A hozzájárulásból származó bevétel a központi költségvetés bevétele, amelynek megfelelő összeget a külön jogszabályban meghatározott turizmus fejlesztési feladatokra kell fordítani.
 
 (10) A (4a) bekezdés szerinti kedvezmény csekély összegű (de minimis) támogatásnak minősül, amely az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló, 2023. december 13-i (EU) 2023/2831 bizottsági rendelet szabályaival összhangban nyújtható.
 

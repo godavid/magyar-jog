@@ -20,7 +20,7 @@ a következő törvényt alkotja:
 
 #### 1. § [A törvény hatálya]
 
-(1) E törvény hatálya kizárólag – ide nem értve a munkavállalói résztulajdont – az állami és az önkormányzati fenntartású egészségügyi szolgáltatóra, annak fenntartójára, az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertár működtetőjére, valamint az állami vagy önkormányzati fenntartású egészségügyi szolgáltatónál egészségügyi szolgálati jogviszonyban álló személy (a továbbiakban: egészségügyi szolgálati jogviszonyban álló személy) jogállására terjed ki.
+(1) E törvény hatálya kizárólag – ide nem értve a munkavállalói résztulajdont – az állami és az önkormányzati fenntartású egészségügyi szolgáltatóra, annak fenntartójára, valamint az állami vagy önkormányzati fenntartású egészségügyi szolgáltatónál egészségügyi szolgálati jogviszonyban álló személy (a továbbiakban: egészségügyi szolgálati jogviszonyban álló személy) jogállására terjed ki.
 
 (2) Ha jogszabály rendelkezése folytán valamely egészségügyi szolgáltató az e törvény hatálya alá tartozó egészségügyi szolgáltatóvá alakul át, az egészségügyi szolgáltatóra és annak foglalkoztatottjára – törvény vagy kormányrendelet eltérő rendelkezése hiányában – e törvény rendelkezéseit az egészségügyi szolgáltató átalakulását követő harmadik hónap első napjától kell alkalmazni.
 
@@ -150,7 +150,7 @@ a következő törvényt alkotja:
 
 (11) A (10) bekezdés szerinti tevékenységet, az ott meghatározott feltételekkel az intézményvezető más állami fenntartású egészségügyi szolgáltatónál is végezheti, ha az általa vezetett intézmény az adott szakmában gyógyító-megelőző tevékenységet nem végez.
 
-(12) A (6) bekezdés a) pontjában meghatározott összeférhetetlenség alól ellátási érdekből az Eütv. 3/A. § e) pontja szerinti alapvető munkáltatói jogkör gyakorlója felmentést adhat.
+(12) A (6) bekezdés a) pontjában meghatározott összeférhetetlenség alól ellátási érdekből az Eütv. 3/A. § e) pontja szerinti alapvető munkáltatói jogkör gyakorlója az érintett kérelmére, az egészségügyért felelős miniszter előzetes jóváhagyásával, az összeférhetetlenséggel érintett egészségügyi intézmény vezetőjének – az intézményvezető érintettsége esetén a fenntartó – támogatása esetén felmentést adhat.
 
 #### 5. § [Munkaidő]
 
@@ -167,8 +167,14 @@ alapszabadság illeti meg.
 
 (2) Az (1) bekezdés hatálya alá nem tartozó, az 1/A. melléklet szerinti
 
-- a) I–II. fizetési osztályba sorolt egészségügyi dolgozó évi húsz munkanap,
-- b) III–V. fizetési osztályba sorolt egészségügyi dolgozó évi huszonegy munkanap alapszabadságra és az egészségügyi szolgálati jogviszonyban töltött idejének megfelelő Eütev. 2. melléklet szerinti fizetési fokozatnak megfelelő számú munkanap pótszabadságra jogosult. Az 1. melléklet szerinti illetmény- vagy bértáblákhoz tartozó 1. fizetési fokozatban az egészségügyi szolgálati jogviszonyban álló személyt e címen pótszabadság nem illeti meg.
+- a) I–III. fizetési osztályba sorolt egészségügyi dolgozó évi húsz munkanap,
+- b) IV–VI. fizetési osztályba sorolt egészségügyi dolgozó évi huszonegy munkanap
+
+alapszabadságra jogosult.
+
+(2a) A (2) bekezdés szerinti egészségügyi dolgozó az egészségügyi szolgálati jogviszonyban töltött idejének megfelelő, 1/A. melléklet szerinti fizetési fokozatnak megfelelő számú munkanap pótszabadságra jogosult azzal, hogy a 15. fizetési fokozatot követően az egészségügyi dolgozót 3 évenként további egy nap pótszabadság illeti meg.
+
+(2b) Az 1. melléklet szerinti illetmény- vagy bértáblákhoz tartozó 1. fizetési fokozatban az egészségügyi szolgálati jogviszonyban álló személyt a (2a) bekezdés szerinti címen pótszabadság nem illeti meg.
 
 (3) Az (1) és (2) bekezdés alá nem tartozó egészségügyi szolgálati jogviszonyban álló személy az Mt.-ben meghatározott szabadságra jogosult.
 
@@ -205,9 +211,9 @@ pótszabadság illeti meg.
 
 (2) A 8. § (3) és (6) bekezdése szerinti egészségügyi szolgálati jogviszonyban álló személy minősítését a munkáltató évente legalább egyszer elvégzi.
 
-(3) A (2) bekezdés szerinti minősítés alapján, az adott fizetési fokozathoz tartozó összeghez képest a 8. § (3) és (6) bekezdése szerinti egészségügyi szolgálati jogviszonyban álló személy illetménye 40%-kal növelhető.
+(3)
 
-(3a) A (2) bekezdés szerinti minősítés alapján a 8. § (3) és (6) bekezdése szerinti egészségügyi szolgálati jogviszonyban álló személy illetménye – a 8. § (2) és (3) bekezdésétől és az Eütev. 11/A. § (4)–(6b) bekezdésétől eltérően – az adott fizetési fokozathoz tartozó összeghez képest legfeljebb 20%-kal csökkenthető.
+(3a)
 
 (4) A 8. § (3) bekezdése szerinti egészségügyi szolgálati jogviszonyban álló személy minősítésének részletes szabályait a Kormány rendeletben határozza meg.
 
@@ -232,7 +238,7 @@ megfelelő összeget.
 
 (3b) Az országos gyógyintézet és az állami fenntartású megyei fekvőbeteg-szakellátást nyújtó egészségügyi intézmény intézményvezetőjének vezetői juttatását a miniszter határozza meg.
 
-(3c) Az ápolási igazgatói feladatokat ellátó magasabb vezető illetménye el kell, hogy érje az 1/A. melléklet szerinti legmagasabb fizetési osztály felső határában meghatározott összeget és nem haladhatja meg a Kormány rendeletében meghatározott összeget, ennek hiányában az 1/A. melléklet szerinti legmagasabb fizetési osztály felső határában meghatározott összeg százhúsz százalékát.
+(3c) Az ápolási igazgatói feladatokat ellátó magasabb vezető illetménye el kell, hogy érje az 1/A. melléklet szerinti legmagasabb fizetési osztály legmagasabb fizetési fokozatában meghatározott összeget és annak 15%-át, továbbá nem haladhatja meg a Kormány rendeletében meghatározott összeget, ennek hiányában az 1/A. melléklet szerinti legmagasabb fizetési osztály legmagasabb fizetési fokozatában meghatározott összeg 15%-kal emelt összegének százhúsz százalékát.
 
 (3d) A magasabb vezető vezetői juttatásának mértéke egyoldalú munkáltatói intézkedéssel módosítható.
 
@@ -249,7 +255,7 @@ megfelelő összeget.
 (8) Az egészségügyi szolgálati jogviszonyban álló,
 
 - a) (3) bekezdés szerinti egészségügyi dolgozó fizetési fokozatát az egészségügyi szolgálati jogviszonyban töltött ideje alapján,
-- b) (6) bekezdés szerinti egészségügyi dolgozó besorolását a munkakör betöltéséhez szükséges iskolai végzettsége, szakképzettsége, az általa ellátott szakmai tevékenysége, valamint a Kormány rendeletében meghatározottak szerint
+- b) (6) bekezdés szerinti egészségügyi dolgozó besorolását a munkakör betöltéséhez szükséges iskolai végzettsége, szakképzettsége, az általa ellátott szakmai tevékenység és az egészségügyi szolgálati jogviszonyban töltött ideje alapján
 
 kell megállapítani.
 
@@ -286,22 +292,21 @@ töltött időt.
 
 ha ezen időtartamok korábban nem kerültek beszámításra a közalkalmazotti jogviszonyba.
 
-(10) Az egészségügyi szolgálati jogviszonyban álló,
-
-- a) (3) bekezdés szerinti egészségügyi dolgozó a várakozási idő elteltét követő hónap első napjától az egészségügyi szolgálati jogviszonyban töltött idő alapján az 1. melléklet szerint eggyel magasabb fizetési fokozatba lép,
-- b) (6) bekezdés szerinti egészségügyi dolgozót a törvényben és a Kormány rendeletében meghatározottak alapján kell besorolni.
+(10) Az egészségügyi szolgálati jogviszonyban álló egészségügyi dolgozó a várakozási idő elteltét követő hónap első napjától az egészségügyi szolgálati jogviszonyban töltött idő alapján az 1. és 1/A. melléklet szerint eggyel magasabb fizetési fokozatba lép.
 
 (10a) A fizetési fokozatok közötti várakozási időbe nem számítható be a fizetés nélküli szabadság időtartama, kivéve a hozzátartozó, valamint a tizennégy éven aluli gyermek gondozása, ápolása céljából, továbbá a tizenkét éven aluli gyermek betegsége esetén az otthoni ápolás érdekében igénybe vett fizetés nélküli szabadság időtartamát.
 
 (11) Az egészségügyi szolgálati jogviszonyban álló személy fizetési fokozatának (10) bekezdés szerinti változása az egészségügyi szolgálati munkaszerződés módosításának minősül, amiről a munkáltató a Kormány rendeletében foglaltak szerint értesíti az egészségügyi szolgálati jogviszonyban álló személyt.
 
-(12) Az egészségügyi szolgálati jogviszonyban álló személy fizetési fokozatán belül illetményére a munkáltató az egészségügyi szolgálati jogviszonyban álló személy minősítésének eredménye alapján tesz javaslatot. Ha a javaslatot az egészségügyi szolgálati jogviszonyban álló személy nem fogadja el, a munkáltató az egészségügyi szolgálati szerződést felmondja.
+(12)
 
 (13) A (3) bekezdés alá tartozó egészségügyi szolgálati jogviszonyban álló személy az önként vállalt többletmunkáért – ideértve az önként vállalt ügyeletet és készenlétet is – díjazásra jogosult, melynek mértékét a munkáltató és az egészségügyi szolgálati jogviszonyban álló személy – a Kormány rendeletében meghatározott szempontok figyelembevételével és a Kormány rendeletében meghatározott kereten belül – az egészségügyi szolgálati munkaszerződésben állapítja meg. A (3) bekezdés alá tartozó egészségügyi szolgálati jogviszonyban álló személy önként vállalt többletmunkájának díjazására az Eütev. nem alkalmazható.
 
 (14) Ha az egészségügyi szolgálati jogviszonyban álló személy – az 1. § (3) bekezdés b) pontja szerinti egészségügyben dolgozó személyek kivételével – a munkaköre ellátása mellett a munkáltató rendelkezése alapján átmenetileg más munkakörébe tartozó feladatokat is ellát és ezáltal jelentős többletmunkát végez, illetményén felül a végzett munkával arányos külön díjazás (helyettesítési díj) is megilleti. A helyettesítési díj mértékét a Kormány rendeletben állapítja meg.
 
 (15) Ha az egészségügyi szolgálati jogviszonyának általa kezdeményezett megszüntetését követően az érintett személy 12 hónapon belül újabb egészségügyi szolgálati jogviszonyt létesít, akkor az új egészségügyi szolgálati jogviszonyban megállapított illetménye egy évig nem haladhatja meg a korábbi jogviszony megszűnésekor irányadó illetményét. Ebben az esetben az 1. és 1/A. melléklet szerint irányadó illetménytől eltérő összegű illetmény is megállapítható.
+
+(16) A nem a külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C. törvény 28. §-a szerinti tagállamban kiállított, illetve nem tagállami állampolgár által megszerzett, illetve a nem valamely tagállam arra feljogosított intézménye által kiállított egészségügyi képesítést tanúsító oklevelek elismerésére irányuló eljárásban meghozott határozat alapján felügyelet melletti tevékenységvégzést egészségügyi szolgálati jogviszonyban folytató személy a feltételt előíró határozatban megnevezett szakképesítésnek megfelelően – figyelemmel a (2) bekezdésben foglaltakra is – a (3) vagy (6) bekezdése szerinti illetményre jogosult, azzal, hogy az alkalmazandó fizetési fokozatot, fizetési osztályt, vagy ezek helyett az elérhető illetmény legmagasabb mértékét a Kormány rendeletben állapítja meg.
 
 #### 9. § [Szolgálati elismerés]
 
@@ -366,9 +371,9 @@ alapilletményének megfelelő összeg.
 
 (3) Az áthelyezett egészségügyi szolgálati jogviszonyban álló személy az áthelyezést megelőző egészségügyi szolgálati jogviszonyát úgy kell tekinteni, mintha az új munkáltatójánál töltötte volna el.
 
-(4) Az e törvény szerinti egészségügyi szolgáltató fenntartója – törvény eltérő rendelkezése hiányában – az általa fenntartott, e törvény hatálya alá tartozó egészségügyi szolgáltatók között kezdeményezheti az egészségügyi szolgálati jogviszonyban álló személy határozatlan időre szóló áthelyezését. Erre rendkívül indokolt esetben, így különösen akkor kerülhet sor, ha annak az egészségügyi szolgáltatónak, ahová az áthelyezés irányul, a közfeladat ellátása – különösen a munka- és pihenőidő, illetve a rendes szabadság kiadása szabályaira tekintettel – más, így különösen munkaszervezési eszköz alkalmazásával sem teljesíthető.
+(4)
 
-(5) A (4) bekezdés szerinti áthelyezésre alkalmazni kell a 11. § (4) és (5) bekezdését, valamint az Mt. 53. § (3)–(4) bekezdését.
+(5)
 
 (6) Az egészségügyi szolgálati jogviszonyt felmondással meg kell szüntetni, ha a társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény 18. § (2a) bekezdésében foglalt feltételt legkésőbb a felmondási idő leteltekor teljesítő egészségügyi szolgálati jogviszonyban álló személy kérelmezi.
 
@@ -451,13 +456,7 @@ alapilletményének megfelelő összeg.
 
 (12)
 
-#### 15/A. § [Az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertár főgyógyszerészének, szakgyógyszerészének és gyógyszerészének, szakdolgozójának egészségügyi szolgálati jogviszonya]
-
-(1) Az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertárat vezető főgyógyszerész (a továbbiakban: főgyógyszerész) egészségügyi szolgálati jogviszonya, valamint az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertár szakgyógyszerészének, gyógyszerészének, szakdolgozójának egészségügyi szolgálati jogviszonya tekintetében a munkáltatói jogkört az állami fenntartású fekvőbeteg-ellátást végző intézmény munkáltatói jogkör gyakorlója (a továbbiakban: állami munkáltatói jogkör gyakorló) és az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertárat működtető jogi személy vezetője (a továbbiakban: szerződéses munkáltató jogkör gyakorló) az e §-ban foglaltak szerint gyakorolja.
-
-(2) Az egységes intézeti gyógyszertári szolgáltatás keretében történő működtetés tekintetében, az ezen feladatokhoz kapcsolódó munkáltatói utasítási jogokat az állami munkáltatói jogkör gyakorlója és a szerződéses munkáltatói jogkör gyakorlója – a Kormány rendeletében meghatározottak szerint – együttesen gyakorolja.
-
-(3) A (2) bekezdésben foglaltakon túlmenően a munkáltatói jogkört az állami munkáltatói jogkört gyakorló gyakorolja.
+#### 15/A. §
 
 #### 16. § [Értelmező rendelkezések]
 
@@ -466,7 +465,7 @@ E törvény alkalmazásában
 - a) egészségügyi tevékenység: az Eütv. 3. § y) pontjában meghatározott tevékenység;
 - b) magasabb vezető: az egészségügyi szolgáltató vezetője és helyettese, valamint az egészségügyi szolgáltató működése szempontjából meghatározó jelentőségű feladatot ellátó vezető;
 - c) munkáltató: az állami fenntartású egészségügyi szolgáltató esetén a törvényben vagy a Kormány rendeletében kijelölt szerv, a nem állami fenntartású egészségügyi szolgáltató esetén az egészségügyi szolgáltató vezetője.
-- d) egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertár: a biztonságos és gazdaságos gyógyszer- és gyógyászatisegédeszköz-ellátás, valamint a gyógyszerforgalmazás általános szabályairól szóló 2006. évi XCVIII. törvény szerinti egységes intézeti gyógyszertári szolgáltatás nyújtására a közbeszerzésekről szóló 2015. évi CXLIII. törvény szerint lefolytatott eljárás nyertesével megkötött szerződés alapján működtetett intézeti gyógyszertár.
+- d)
 
 #### 17. § [Felhatalmazó rendelkezések]
 
@@ -474,7 +473,7 @@ E törvény alkalmazásában
 
 - a) az egészségügyi szolgálati jogviszony létesítésének e törvényben foglaltakon túli további feltételeit,
 - b) az egészségügyi szolgálati munkaszerződés tartalmi elemeit,
-- c) az egészségügyi szolgálati jogviszonyban álló személy minősítésének szabályait, és a minősítés alapján alkalmazható illetménycsökkentés részletes feltételeit,
+- c) az egészségügyi szolgálati jogviszonyban álló személy minősítésének szabályait,
 - d) az egyes fizetési fokozatokhoz tartozó illetmény felső összegét és az egészségügyi szolgáltató vezetője illetményének felső összegét,
 - e) a fizetési fokozatok közötti előrelépéshez kapcsolódó várakozási idővel összefüggő szabályokat,
 - f) az önként vállalt többletmunkáért járó díjazás megállapítása során figyelembe veendő szempontokat és az önként vállalt többletmunkáért járó díjazás lehetséges mértékét,
@@ -494,7 +493,8 @@ E törvény alkalmazásában
 - m) a munkáltató tájékoztatási és értesítési kötelezettségére vonatkozó szabályokat,
 - n) a helyettesítési díj mértékét,
 - o) az egészségügyi szakdolgozók körét.
-- p) az egységes intézeti gyógyszertári szolgáltatás keretében működtetett gyógyszertár főgyógyszerészének, szakgyógyszerészének, gyógyszerészének és szakdolgozójának egészségügyi szolgálati jogviszonya tekintetében az együttes munkáltatói jogkörgyakorlás eseteit és részletes szabályait.
+- p)
+- q) a 8. § (16) bekezdése szerinti esetben alkalmazandó fizetési fokozatot, fizetési osztályt, vagy ezek helyett az elérhető illetmény legmagasabb mértékét.
 
 (2) Felhatalmazást kap a Kormány arra, hogy rendeletben jelölje ki
 
@@ -592,6 +592,20 @@ gyógyító-megelőző tevékenységet végezhet.
 
 (2) E törvénynek a közbiztonság megerősítése és a migráció elleni küzdelem érdekében szükséges törvények módosításáról szóló 2023. évi XCI. törvénnyel megállapított 4. § (7a) és (7b) bekezdése alapján fennálló összeférhetetlenséget az országos gyógyintézet, a vármegyei és városi fekvőbeteg-szakellátást nyújtó egészségügyi intézmény, valamint az irányító vármegyei intézményi feladatokat ellátó klinikai központ intézményvezetője 2024. február 15. napjáig köteles megszüntetni. Ha az intézményvezető e kötelezettségének nem tesz eleget, a vezetői megbízását vissza kell vonni.
 
+20/C. § (1) A 2027. január 1-jét megelőzően hatályos 7. § (3) vagy (3a) bekezdése alapján megállapított illetménynövelés vagy illetménycsökkentés
+
+- a) amennyiben annak megállapítása határozott időre történt, a határozott idő lejártáig, de legfeljebb 2027. június 30-áig,
+- b) amennyiben annak megállapítása határozatlan időre történt, 2027. június 30-áig
+
+marad hatályban.
+
+(2) A munkáltatói jogkör gyakorlója az (1) bekezdés szerinti időtartam lejártát követő naptól az egészségügyi szolgálati jogviszonyban álló személyt az e napon hatályos illetménytábla szerint újra besorolja.
+
+(3) A 2027. január 1-jét megelőzően a 12. § (4) bekezdése alapján történt határozatlan idejű áthelyezést a fenntartó a 2027. január 1-jét követő 30 napon belül felülvizsgálja, és
+
+- a) az áthelyezést az erről szóló döntést követő hónap 1. napjától – az egészségügyi szolgálati jogviszonyban álló személy azon foglalkoztatójához való visszahelyezéssel, amelytől áthelyezték – megszünteti, vagy
+- b) az egészségügyi szolgálati jogviszonyban álló személyt – beleegyezésével – az áthelyezés szerinti egészségügyi szolgáltató állományába véglegesen áthelyezi.
+
 21. § E törvény
 
 - a) a munkaidő-szervezés egyes szempontjairól szóló, 2003. november 4-i 2003/88/EK európai parlamenti és tanácsi irányelvnek,
@@ -679,15 +693,26 @@ Az orvos, szakorvos, fogorvos, szakfogorvos, gyógyszerész, szakgyógyszerész,
 
 ### 1/A. melléklet a 2020. évi C. törvényhez
 
-#### Egészségügyi szakdolgozók, valamint egyes egészségügyben dolgozók bértáblája (Ft/hó, bruttó)
+#### Egészségügyi szakdolgozók, valamint egyes egészségügyben dolgozók bértáblája(Ft/hó, bruttó) 2027. január 1-től
 
-2024. március 1-től
-
-|  | A | B | C | D | E | F | G | H | I | J |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | I. fizetési osztály |  | II. fizetési osztály |  | III. fizetési osztály |  | IV. fizetési osztály |  | V. fizetési osztály |  |
-| 2 | alap | kiemelt | alap | kiemelt | alap | kiemelt | alap | kiemelt | alap | kiemelt |
-| 3 | 304 000– 469 000 | 377 000– 529 000 | 381 600– 561 000 | 465 000– 644 000 | 410 000– 684 000 | 498 000– 770 000 | 506 000– 930 000 | 610 000– 1 100 000 | 530 000– 1 142 000 | 635 000– 1 400 000 |
+|  | A | B | C | D | E | F | G | H |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Fizetési fokozat | Évek | I. fizetési osztály | II. fizetési osztály | III. fizetési osztály | IV. fizetési osztály | V. fizetési osztály | VI. fizetési osztály |
+| 2 | 1. | 0–3 | 400 000 | 440 000 | 480 000 | 575 000 | 625 000 | 675 000 |
+| 3 | 2. | 4–6 | 414 100 | 455 500 | 496 200 | 593 800 | 660 100 | 724 100 |
+| 4 | 3. | 7–9 | 426 700 | 469 400 | 510 800 | 610 800 | 691 800 | 768 500 |
+| 5 | 4. | 10–12 | 438 500 | 482 300 | 524 400 | 626 600 | 721 100 | 809 600 |
+| 6 | 5. | 13–15 | 449 600 | 494 500 | 537 100 | 641 400 | 748 800 | 848 300 |
+| 7 | 6. | 16–18 | 460 200 | 506 200 | 549 400 | 655 600 | 775 300 | 885 400 |
+| 8 | 7. | 19–21 | 470 500 | 517 500 | 561 300 | 669 400 | 801 100 | 921 500 |
+| 9 | 8. | 22–24 | 480 600 | 528 600 | 572 900 | 683 000 | 826 400 | 956 900 |
+| 10 | 9. | 25–27 | 490 600 | 539 600 | 584 500 | 696 400 | 851 400 | 992 000 |
+| 11 | 10. | 28–30 | 500 500 | 550 600 | 595 900 | 709 700 | 876 300 | 1 026 800 |
+| 12 | 11. | 31–33 | 510 500 | 561 500 | 607 400 | 723 000 | 901 100 | 1 061 500 |
+| 13 | 12. | 34–36 | 520 400 | 572 400 | 618 800 | 736 300 | 925 800 | 1 096 100 |
+| 14 | 13. | 37–39 | 530 300 | 583 300 | 630 200 | 749 500 | 950 600 | 1 130 800 |
+| 15 | 14. | 40–42 | 540 200 | 594 200 | 641 600 | 762 800 | 975 300 | 1 165 400 |
+| 16 | 15. | 43– | 550 000 | 605 000 | 653 000 | 776 000 | 1 000 000 | 1 200 000 |
 
 ### 2. melléklet a 2020. évi C. törvényhez
 

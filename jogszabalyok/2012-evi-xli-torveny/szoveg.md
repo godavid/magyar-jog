@@ -372,7 +372,7 @@ elektronikus biztonságtechnikai rendszeren keresztül, a (6)–(15) bekezdésbe
 
 is felhasználható.
 
-(3) A szolgáltató a 8. § (5) és (5a) bekezdésében foglaltak szerint rögzített felvételt a (2) bekezdésben meghatározott célból erre irányuló megkeresés esetén a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos katasztrófavédelmi szerv részére továbbítani köteles.
+(3) A szolgáltató a 8. § (5) és (5a) bekezdésében foglaltak szerint rögzített felvételt a (2) bekezdésben meghatározott célból erre irányuló megkeresés esetén a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos tűzoltó és polgári védelmi szerv részére továbbítani köteles.
 
 ### II. Fejezet — A SZEMÉLYSZÁLLÍTÁSI SZOLGÁLTATÁSSAL KAPCSOLATOS HATÓSÁGI TEVÉKENYSÉG
 

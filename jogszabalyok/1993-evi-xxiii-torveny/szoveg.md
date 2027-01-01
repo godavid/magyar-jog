@@ -6,29 +6,19 @@ a Nemzeti Kulturális Alapról
 
 (2) Az Alap elnöke a miniszter. Az Alap elnöki tisztsége nem ruházható át.
 
-(3) Az Alap alelnökét a miniszter – a Magyar Művészeti Akadémia elnöke (a továbbiakban: az MMA elnöke) véleményének kikérésével – nevezi ki legfeljebb négyévi időtartamra.
+(3) Az Alap alelnökét a miniszter nevezi ki legfeljebb négyévi időtartamra.
 
-2. § (1) Az Alap céljainak megvalósulása érdekében a miniszter elvi, irányító és koordináló döntések meghozatalára Nemzeti Kulturális Alap Bizottságot (a továbbiakban: Bizottság) létesít. A Bizottság az Alap elnökéből, az Alap alelnökéből és tagokból áll. A Bizottság tagjainak egyharmadát a miniszter saját hatáskörében, egyharmadát a Magyar Művészeti Akadémia (a továbbiakban: MMA), további egyharmadát pedig az érintett szakmai szervezetek javaslata alapján nevezi ki.
+2. § (1) Az Alap céljainak megvalósulása érdekében a miniszter elvi, irányító és koordináló döntések meghozatalára Nemzeti Kulturális Alap Bizottságot (a továbbiakban: Bizottság) létesít. A Bizottság az Alap elnökéből, az Alap alelnökéből és tagokból áll. A Bizottság tagjainak felét a miniszter saját hatáskörében, másik felét pedig az érintett szakmai szervezetek javaslata alapján bízza meg.
 
-(2) A Bizottság a miniszter és az MMA elnöke által jóváhagyott éves munkaterv alapján látja el feladatát.
+(2) A Bizottság a miniszter által jóváhagyott éves munkaterv alapján látja el feladatát.
 
-(3) A miniszter az Alap forrásainak felhasználására állandó szakmai kollégiumokat hoz létre és kinevezi azok tagjait és vezetőit. A
+(3) A miniszter az Alap forrásainak felhasználására állandó szakmai kollégiumokat hoz létre és kinevezi azok tagjait és vezetőit. Az állandó szakmai kollégiumok hatáskörébe nem tartozó igények elbírálására a miniszter ideiglenes szakmai kollégiumot is létrehozhat.
 
-- a) könyvkiadás és szépirodalom főtematikájú Anyanyelvi Kultúra Kollégiumot,
-- b) színház-, tánc-, zene (zeneművészet, könnyűzene, jazz-, világ- és népzene) főtematikájú Előadó-művészetek Kollégiumát,
-- c) építőművészet és örökségvédelem főtematikájú Épített Örökség Kollégiumot,
-- d) ismeretterjesztés, környezetkultúra, közművelődés és népművészet főtematikájú Hagyomány- és Ismeretátadás Kollégiumát,
-- e) könyvtár, levéltár és múzeum főtematikájú Közgyűjtemények Kollégiumát,
-- f) a Közösségi Programok és Fesztiválok Kollégiumát, valamint
-- g) a film-, fotó-, ipar-, képző- és tervezőművészet főtematikájú Vizuális Művészetek Kollégiumát
+(4) A miniszter az előadó-művészeti, ismeretterjesztési, könyvkiadási és szépirodalmi főtematikájú, valamint a vizuális művészetekkel foglalkozó állandó szakmai kollégiumok tagjainak negyedét saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, negyedét az érintett jogkezelők, felét pedig az érintett szakmai szervezetek delegálják.
 
-mint állandó szakmai kollégiumot [a továbbiakban az a)–g) pontok együtt: művészeti főtematikájú állandó szakmai kollégium] a miniszter – az MMA elnöke véleményének kikérése után – rendelettel hozza létre, és az MMA elnökének egyetértésével nevezi ki azok vezetőit. Az állandó szakmai kollégiumok hatáskörébe nem tartozó igények elbírálására a miniszter ideiglenes szakmai kollégiumot is létrehozhat.
+(4a) A (4) bekezdésben meghatározott állandó szakmai kollégiumokon túl a további állandó szakmai kollégiumok tagjainak felét a miniszter saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, másik felét pedig az érintett szakmai szervezetek delegálják. Az ideiglenes szakmai kollégium tagjainak kinevezésénél a miniszter – Nemzeti Kulturális Alapról szóló 1993. évi XXIII. törvény végrehajtásáról szóló miniszteri rendeletben meghatározottak szerint – ezektől a feltételektől eltérhet.
 
-(4) A miniszter a művészeti főtematikájú állandó szakmai kollégiumok tagjainak egyharmadát saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, egyharmadát az MMA, további egyharmadát pedig az érintett szakmai szervezetek delegálják.
-
-(4a) A (4) bekezdésben meghatározott állandó szakmai kollégiumokon túli további állandó szakmai kollégiumok összetételének meghatározása során az MMA részvételét biztosítani kell. A miniszter ezen állandó szakmai kollégiumok tagjainak felét saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, másik felét pedig az érintett szakmai szervezetek delegálják.
-
-(4b) Az ideiglenes szakmai kollégium tagjainak és vezetőinek kinevezésénél a miniszter a Nemzeti Kulturális Alapról szóló 1993. évi XXIII. törvény végrehajtásáról szóló miniszteri rendelet alapján jár el.
+(4b) A (4) bekezdésben meghatározott jogkezelőkön a szerzői jogok és a szerzői joghoz kapcsolódó jogok közös kezeléséről szóló 2016. évi XCIII. törvény szerinti közös jogkezelő szervezetet, továbbá független jogkezelő szervezetet kell érteni.
 
 (5) Az állandó és az ideiglenes szakmai kollégium (a továbbiakban együtt: kollégium) – a miniszteri keret kivételével – a Bizottság által meghatározott támogatási célok alapján, az Alap alelnökének egyetértésével dönt a pályázatok kiírásáról. Az Alap alelnökének egyetértése hiányában a pályázat kiírásáról a Bizottság dönt.
 
@@ -128,7 +118,7 @@ mint állandó szakmai kollégiumot [a továbbiakban az a)–g) pontok együtt: 
 
 (2) A támogatások nyílt vagy meghívásos pályázatok útján, illetve – a miniszteri keret felhasználása során vagy kivételesen indokolt esetben – egyedi pályázatok elbírálása alapján – gazdálkodási formától függetlenül – adhatók.
 
-(3) Az (1) és (2) bekezdések szerinti megosztás, valamint a 2. § (4) és (4a) bekezdése szerinti kollégiumok támogatási arányairól a Bizottság az MMA elnöke és a miniszter egyetértésével dönt. A támogatás összegének a művészeti főtematikájú állandó szakmai kollégiumok közötti felosztásáról a Bizottság a miniszter és az MMA elnöke egyetértésével dönt.
+(3) Az (1) és (2) bekezdés szerinti megosztás arányairól, valamint a támogatás összegének a kollégiumok közötti felosztásáról a Bizottság a miniszter egyetértésével dönt.
 
 (4) Az Alapból támogatás kizárólag az Alap kezelőjénél rendszeresített pályázati adatlap kitöltésével igényelhető.
 
@@ -140,7 +130,7 @@ mint állandó szakmai kollégiumot [a továbbiakban az a)–g) pontok együtt: 
 
 (8) Az Alap kezelője gondoskodik az Alap terhére juttatott támogatásokra vonatkozó döntések folyamatos nyilvánosságra hozataláról.
 
-9/A. § Az MMA elnökének e törvény szerinti jogai és kötelezettségei nem ruházhatók át és nem delegálhatók tovább.
+#### 9/A. §
 
 10. § (1) Ez a törvény 1993. április 1-jén lép hatályba.
 

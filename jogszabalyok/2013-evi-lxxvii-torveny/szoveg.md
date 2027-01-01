@@ -237,7 +237,7 @@ kell folytatnia,
 - f) a képzés tananyagegységeit, azok célját, tartalmát, a tananyagegységekhez óraszámot és a tananyagegység megvalósítása során alkalmazott képzési módszereket és munkaformákat, valamint a kontaktórától eltérő munkaforma alkalmazása esetén, ha az a képzés óraszámába beszámítható, a beszámítható óraszámot is,
 - g) – a zárt rendszerű elektronikus távoktatás kivételével – a maximális csoportlétszámot,
 - h) a képzésben részt vevő teljesítményét értékelő rendszernek leírását, ha a képzés számonkérést tartalmaz, akkor a számonkérés módját, pótlás lehetőségét és annak módját, valamint a képzés befejezésének feltételét,
-- i) a képzésről, a képzés egyes tananyagegységeinek elvégzéséről szóló igazolás kiadásának feltételeit, valamint amennyiben a képzéshez mikrotanúsítvány kerül kiállításra, úgy a mikrotanúsítvány alapjául szolgáló szakképzési tankönyv megnevezését és nyilvántartásba vételi számát
+- i) a képzésről, a képzés egyes tananyagegységeinek elvégzéséről szóló igazolás kiadásának feltételeit, valamint amennyiben a képzéshez mikrotanúsítvány kerül kiállításra, úgy a mikrotanúsítvány alapjául szolgáló képzés vagy a képzési programban meghatározott önálló képzési egység megnevezését
 - j) a képzési program végrehajtásához szükséges személyi és tárgyi feltételeket, valamint a képzéshez kapcsolódó egyéb speciális feltételeket és ezek biztosításának módját.
 
 (2)
@@ -294,12 +294,12 @@ kell folytatnia,
 
 - a) az oktatás, képzés megnevezésére, jellegére, helyére, óraszámára, első képzési napjára és – a zárt rendszerű elektronikus távoktatás keretében megvalósuló képzés kivételével – befejezésének tervezett időpontjára,
 - b) a képzésben részt vevő személyek természetes személyazonosító adataira, elektronikus levelezési címére, valamint legmagasabb iskolai végzettségére,
-- c) a képzési díjra és annak költségviselőjére
+- c) a képzési díjra és annak költségviselőjére,
 - d) a zárt rendszerű elektronikus távoktatás keretében megvalósuló, a belső képzés, valamint a jogszabály alapján szervezett képzés kivételével az oktatás, képzés képzési csoport szerinti haladásának napokra, időpontokra és helyszínekre bontott, óraszám szerinti ütemezésére azon oktatás, képzés esetében
   - da) amely részben vagy egészben az államháztartás terhére nyújtott költségvetési támogatásból vagy európai uniós forrásból valósul meg, vagy
-  - db) amelynek esetében a képzési hitelt nyújtó szerv legalább egy képzésben résztvevővel szerződést kötött
+  - db) amelynek esetében a képzési hitelt nyújtó szerv legalább egy képzésben részt vevővel szerződést kötött
 
-vonatkozó adatot szolgáltat a felnőttképzési államigazgatási szerv részére a felnőttképzés adatszolgáltatási rendszerében. Az adatszolgáltatási kötelezettségnek legkésőbb a képzés megkezdését, valamint az adatokban bekövetkezett változás esetén legkésőbb az adatváltozás keletkezését követő harmadik munkanapig, belső képzés esetén annak a negyedévnek az utolsó napjáig kell eleget tenni, amelyikbe a belső képzés befejezésének időpontja esik.
+vonatkozó adatot szolgáltat a felnőttképzési államigazgatási szerv részére a felnőttképzés adatszolgáltatási rendszerében. Az adatszolgáltatási kötelezettségnek a képzés megkezdéséről, valamint az adatokban bekövetkezett változásokról negyedévente, az adott negyedévet követő hónap nyolcadik napjáig kell eleget tenni.
 
 (1a) Az (1) bekezdés szerinti adatszolgáltatás nem terjed ki a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerinti rendvédelmi feladatokat ellátó szerv – azon szakképesítésre felkészítő szakmai képzések kivételével, amelyek megkezdése a személyi és tárgyi feltételek meglétének ellenőrzésével kapcsolatban kiállított igazoláshoz, valamint annak FAR-ba történő feltöltéséhez kötött –, a Nemzeti Adó- és Vámhivatal, a Magyar Honvédség, illetve a nemzetbiztonsági szolgálatok által vagy azok állománya számára szervezett oktatásra, képzésre és ahhoz kapcsolódóan a képzésben részt vevő személyre, ha annak eltérő kezelése e szervek tevékenységével összefüggésben Magyarország rendvédelmi, honvédelmi vagy nemzetbiztonsági érdekeinek érvényesítése céljából szükséges.
 
@@ -375,14 +375,14 @@ térítésmentesen és elektronikus úton a felnőttképzés adatszolgáltatási
   - ba) megtiltja a felnőttképzési tevékenység végzését és
   - bb) vele szemben a Kormány rendeletében meghatározott mértékű közigazgatási bírságot szab ki.
 
-(4)
+(4) A felnőttképző tevékenysége nem minősül jogszabálysértőnek, ha a dokumentumok vezetése, vagy az adatszolgáltatási kötelezettségének teljesítése során olyan elírást vagy számítási hibát – így különösen név, szám elírása, helyesírási hiba – követ el, amelyet a felnőttképző tudomásszerzését követően a minőségirányítási rendszerében leírtak szerint, a felnőttképzési államigazgatási szerv ellenőrzésének elrendelését megelőzően, dokumentált módon kijavított, és amellyel a képzésben részt vevőnek hátrányt nem okozott.
 
 (5) Ha a felnőttképző
 
 - a) részben vagy egészben az államháztartás terhére nyújtott költségvetési támogatásból vagy európai uniós forrásból megvalósuló oktatást vagy képzést szervez, illetve a vele felnőttképzési jogviszonyban álló képzésben részt vevő személy részére a képzési hitelrendszert működtető állami tulajdonú gazdasági társaság (a továbbiakban: Diákhitel szervezet) képzési hitelt folyósít, és az ellenőrzés során nem tudja hitelt érdemlően igazolni, hogy a 15. § (1) bekezdése szerinti adatszolgáltatással érintett képzést a támogatással – ideértve a képzési hitelt is – érintett képzésben részt vevő személyek vonatkozásában ténylegesen és a 15. § (1) bekezdése szerinti adatszolgáltatásnak megfelelő tartalommal lefolytatta, vagy
 - b) a feltárt jogszabálysértést a felnőttképzési államigazgatási szerv határozata alapján nem szünteti meg vagy ismételten jogszabálysértést követ el,
 
-a felnőttképzési tevékenységtől a felnőttképzési államigazgatási szerv egy hónap és egy év közötti – a Kormány rendeletében meghatározott súlyosabban minősülő jogszabálysértés esetén vagy az a) pont szerinti esetben hat hónap és két év közötti – időtartamra eltiltja és vele szemben a Kormány rendeletében meghatározott mértékű közigazgatási bírságot szab ki.
+a felnőttképzési tevékenységtől a felnőttképzési államigazgatási szerv a Kormány rendeletében meghatározott súlyosabban minősülő jogszabálysértés esetén vagy az a) pont szerinti esetben legfeljebb két év időtartamra eltilthatja és vele szemben a Kormány rendeletében meghatározott mértékű közigazgatási bírságot szab ki.
 
 (5a) Ha a felnőttképző a felnőttképzési tevékenységet az eltiltás és kiszabott közigazgatási bírság ellenére tovább folytatja, a felnőttképzési államigazgatási szerv a felnőttképző adószámának törlése iránt intézkedik.
 

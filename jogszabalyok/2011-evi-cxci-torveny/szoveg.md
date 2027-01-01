@@ -42,7 +42,9 @@ biztosított volt, és
 
 (2) Az (1) bekezdés a) pontjában foglaltaktól eltérően biztosításának tartamára tekintet nélkül jár a megváltozott munkaképességű személyek ellátása annak,
 
-- a) aki 35. életévének betöltése előtt megváltozott munkaképességűvé vált, és 35. életévének betöltését megelőzően megkezdett iskolai tanulmányai alatt vagy e tanulmányai megszűnését követő 180 napon belül biztosítottá vált, vagy
+- a) aki 30. életévének betöltését megelőzően megkezdett
+  - aa) iskolai tanulmányai alatt biztosítottá vált, és legkésőbb ezen iskolai tanulmányainak befejezésétől számított öt éven belül megváltozott munkaképességűvé vált, vagy
+  - ab) iskolai tanulmányának megszűnését követő 180 napon belül biztosítottá vált, és legkésőbb e biztosítási jogviszonyának kezdetétől számított öt éven belül megváltozott munkaképességűvé vált, vagy
 - b) aki 2011. december 31-én rokkantsági nyugdíjban, baleseti rokkantsági nyugdíjban, rehabilitációs járadékban vagy az egészségkárosodott személyek szociális járadékaiban részesült, vagy az ellátásra jogosultságát megállapították, de annak folyósítása 2011. december 31-én szünetelt.
 
 (3) Az (1) bekezdés a) pontja szerinti biztosítási időbe be kell számítani
@@ -139,9 +141,9 @@ jogosult.
 - a) akinek foglalkoztathatósága rehabilitációval helyreállítható, az alapösszeg 30 százaléka,
 - b) aki tartós foglalkozási rehabilitációt igényel, az alapösszeg 40 százaléka.
 
-(3) Az alapösszeg 2016. évben 94 500 Ft. Az alapösszeg a Tny. 62. § (1) bekezdésében meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelkedik.
+(3) Az alapösszeg a 2027. évi kezdő időponttól megállapításra kerülő rehabilitációs pénzbeli ellátás esetén 162 000 forint. 2028. évtől kezdődően az alapösszeget a Kormány évente, a Tny. 62. § (1) bekezdésében meghatározott szabályok szerint emelt összegben, rendeletben állapítja meg.
 
-(4) A rehabilitációs pénzbeli ellátást a Tny. 62. §-ában meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelni kell.
+(4) A rehabilitációs pénzbeli ellátást a Tny. 62. §-ában meghatározott szabályok szerint, a nyugdíjemeléssel megegyező mértékben emelni kell. A Kormány az államháztartás egyenlegcéljára figyelemmel további kiegészítő intézkedéseket tehet.
 
 10. § (1) A rehabilitációs ellátás
 
@@ -189,12 +191,15 @@ megszűnik.
 - c) a 3. § (2) bekezdés b) pont bc) alpontja szerinti esetben az alapösszeg 50 százaléka,
 - d) a 3. § (2) bekezdés b) pont bd) alpontja szerinti esetben az alapösszeg 55 százaléka.
 
-(3) A rokkantsági ellátást a Tny. 62. §-ában meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelni kell.
+(3) Az öregségi nyugdíjkorhatárt betöltött személynek járó rokkantsági ellátás havi összege nem lehet kevesebb az öregségi teljes nyugdíj jogszabályban meghatározott legkisebb összegénél.
+
+(4) A 9. § (3) és (4) bekezdésében foglaltakat a rokkantsági ellátásra is alkalmazni kell.
 
 13. § (1) A rokkantsági ellátás megszűnik
 
 - a) az ellátott halála esetén a halál bekövetkezését követő hónap első napjától,
 - b) az öregségi nyugdíj megállapításának kezdő napját megelőző nappal.
+- c) a korhatár előtti ellátás, a szolgálati járandóság, az átmeneti bányászjáradék vagy a táncművészeti életjáradék megállapításának kezdő napját megelőző nappal.
 
 (2) A rokkantsági ellátást meg kell szüntetni, ha az ellátásban részesülő
 
@@ -242,7 +247,7 @@ meghatározott összeg 65 százaléka.
 
 (7)
 
-(8) A kivételes rokkantsági ellátásra – ha e § eltérően nem rendelkezik – a rokkantsági ellátásra vonatkozó rendelkezéseket kell alkalmazni.
+(8) A kivételes rokkantsági ellátásra – a 12. § (3) bekezdésében foglaltak kivételével, vagy ha e § eltérően nem rendelkezik – a rokkantsági ellátásra vonatkozó rendelkezéseket kell alkalmazni.
 
 #### 5. A megváltozott munkaképességű személyek ellátásaival kapcsolatos eljárási szabályok
 
@@ -581,6 +586,13 @@ minősült.
 
 rehabilitációs mentort lehet figyelembe venni.
 
+(3) A 23. § (1) bekezdésének alkalmazása során a munkaadó által foglalkoztatott,
+
+- a) a 22. § d) pontja szerinti személyt, és
+- b) az (1) bekezdés szerinti feltételeknek megfelelő, – a gyermekek védelméről és a gyámügyi igazgatásról szóló törvény szerinti – otthont nyújtó ellátásban vagy utógondozói ellátásban részesült személyt
+
+kétszeresen kell a munkaadó által foglalkoztatott megváltozott munkaképességű személyek számának meghatározása során figyelembe venni.
+
 23. § (1) A munkaadó a megváltozott munkaképességű személyek foglalkozási rehabilitációjának elősegítése érdekében rehabilitációs hozzájárulás fizetésére köteles, ha az általa foglalkoztatottak létszáma a 25 főt meghaladja, és az általa foglalkoztatott megváltozott munkaképességű személyek száma nem éri el a létszám 5 százalékát (a továbbiakban: kötelező foglalkoztatási szint).
 
 (1a) Az (1) bekezdésben foglaltak alkalmazásakor a több munkáltató által létesített munkaviszonnyal érintett
@@ -601,11 +613,16 @@ kell figyelembe venni.
 
 (3) A rehabilitációs hozzájárulás éves összege a kötelező foglalkoztatási szintből hiányzó létszám, valamint a rehabilitációs hozzájárulás szorzata.
 
-(4) Az (1)–(3) bekezdés alkalmazásában létszámon a Központi Statisztikai Hivatal munkaügy-statisztikai adatszolgáltatáshoz kiadott útmutatójában foglaltak szerinti tárgyévi átlagos statisztikai állományi létszámot kell érteni a (2) bekezdésben meghatározott személyek figyelmen kívül hagyásával. A statisztikai állományi létszámot egy tizedes jegyre kerekítve a kerekítés általános szabályai szerint kell meghatározni.
+(4) Az (1)–(3) és (5) bekezdés alkalmazásában létszámon a Központi Statisztikai Hivatal munkaügy-statisztikai adatszolgáltatáshoz kiadott útmutatójában foglaltak szerinti tárgyévi átlagos statisztikai állományi létszámot kell érteni a (2) bekezdésben meghatározott személyek figyelmen kívül hagyásával. A statisztikai állományi létszámot egy tizedes jegyre kerekítve a kerekítés általános szabályai szerint kell meghatározni.
 
 (4a) Munkaerő-kölcsönzés esetén a (4) bekezdésben foglaltakat azzal az eltéréssel kell alkalmazni, hogy a kölcsönzött munkavállalót a kikölcsönzés tartama alatt a kölcsönvevőnél, – a kölcsönbeadónak a kölcsönvevő felé tett erre irányuló nyilatkozata esetén a kölcsönbeadónál – kell a rehabilitációs hozzájárulás alapjául szolgáló statisztikai létszám számítása során figyelembe venni.
 
-(5) A rehabilitációs hozzájárulás mértéke a tárgyév első napján a teljes munkaidőben foglalkoztatott munkavállaló részére megállapított alapbér kötelező legkisebb összegének kilencszerese/fő/év.
+(5) A rehabilitációs hozzájárulás mértéke a tárgyév első napján a teljes munkaidőben foglalkoztatott munkavállaló részére megállapított alapbér kötelező legkisebb összegének
+
+- a) kilencszerese/fő/év, ha a munkaadó által foglalkoztatottak létszáma nem éri el a 250 főt,
+- b) tizenegyszerese/fő/év, ha a munkaadó által foglalkoztatottak létszáma legalább 250 fő, de nem éri el az 500 főt,
+- c) tizenháromszorosa/fő/év, ha a munkaadó által foglalkoztatottak létszáma legalább 500 fő, de nem éri el az 1000 főt,
+- d) tizenötszöröse/fő/év, ha a munkaadó által foglalkoztatottak létszáma legalább 1000 fő.
 
 (6) Az (1) bekezdéstől eltérően mentesül a rehabilitációs hozzájárulás fizetésének kötelezettsége alól különösen
 
@@ -701,7 +718,7 @@ ha a munkáltató a rehabilitációs hatóság komplex minősítése szerinti me
 - c) a rehabilitációs szolgáltatásokra, azok támogatására, a rehabilitációval kapcsolatos eljárási szabályokra, a rehabilitációs ellátásban részesülő, valamint a nyilvántartásba vételét önként kérő megváltozott munkaképességű személyek együttműködésére, továbbá a rehabilitációs tervre vonatkozó szabályokat,
 - d) a megváltozott munkaképességű személyeket foglalkoztató munkaadók akkreditációjának és ellenőrzésének szabályait,
 - e) a megváltozott munkaképességű személyek foglalkoztatásához nyújtható bér-, többletköltség- és képzési támogatás feltételeit, mértékét, a támogatás megállapításával, folyósításával, nyilvántartásával, megszüntetésével, visszakövetelésével és ellenőrzésével kapcsolatos szabályokat, valamint az európai uniós források felhasználásával nyújtható foglalkoztatást elősegítő támogatások szabályait,
-- f) az alapösszeg évenkénti mértékét,
+- f) a 2027. december 31-ét követő kezdő időponttól megállapításra kerülő megváltozott munkaképességű személyek ellátásai esetén az alapösszeget,
 - g) a foglalkozási rehabilitációs szolgáltatást nyújtó szervezetek akkreditációjának és ellenőrzésének szabályait,
 - h) a foglalkozási rehabilitációs szolgáltatások igénybevétele érdekében a munkaadó számára nyújtható szolgáltatásokat,
 - i) a megváltozott munkaképességű személyek foglalkoztatását elősegítő képzéshez nyújtható támogatásra vonatkozó szabályokat,

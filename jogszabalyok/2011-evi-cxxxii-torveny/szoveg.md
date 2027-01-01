@@ -540,36 +540,9 @@ kezeli.
 
 39. § A minősített adatot tartalmazó tananyaghordozók, dokumentációk, könyvtári segédletek minősítése és megismerése a minősített adat védelmére vonatkozó jogszabályok alapján az Egyetem minősített adat védelmére vonatkozó szabályzatában meghatározottak szerint történhet.
 
-### VII/A. Fejezet — A TANÁRKÉPZÉSRE VONATKOZÓ KÜLÖNÖS SZABÁLYOK
+### VII/A. Fejezet
 
-39/A. § (1) Az Egyetemen oktatói, tanári vagy kutatói munkakörben foglalkoztatottak, valamint az Egyetemen munkakört be nem töltő, de az Egyetem felsőoktatási tevékenységében bármely jogviszony keretében részt vevő személyek – az Egyetem foglalkoztatási követelményrendszerében meghatározottak szerint – az Egyetem által fenntartott vagy az Egyetemmel erre is kiterjedő megállapodást kötött köznevelési intézményekben köznevelési alapfeladattal, illetve azt közvetlenül segítő feladattal összefüggő feladatot is végezhetnek, amelynek díjazását a munkáltató az ellátandó feladatokra tekintettel és minőségi elvek szerint határozza meg. Az Egyetem e bekezdés szerinti foglalkoztatottjai oktatási akkreditáció szempontjából teljes értékű alkalmazottnak minősülnek.
-
-(2) Az Egyetem által folytatott tanárképzés tekintetében kormányrendelet
-
-- a) az Egyetem (1) bekezdés szerinti azon foglalkoztatottjai vonatkozásában, akik a köznevelés területén köznevelési alapfeladattal, illetve azt közvetlenül segítő feladattal összefüggő feladatot is végeznek, az Nftv. tanításra fordított időre vonatkozó, valamint
-- b) az Nftv. tanárképzés szervezésére vonatkozó
-
-szabályaitól eltérő szabályokat határozhat meg.
-
-(3) Az Egyetem által fenntartott köznevelési intézményben köznevelési foglalkoztatotti jogviszonyban foglalkoztatottak az Egyetemmel további feladatok ellátására munkaviszonyt vagy közalkalmazotti jogviszonyt is létesíthetnek. A Kjt. 43. § (1) bekezdésétől és 44. § (1) bekezdésétől eltérően az Egyetemmel közalkalmazotti jogviszonyban álló személy nem köteles a munkáltató engedélyét kérni vagy bejelentést tenni, ha az Egyetem által fenntartott köznevelési intézményben köznevelési foglalkoztatotti jogviszonyt létesít.
-
-(3a) Az Egyetem által fenntartott, gyakorló köznevelési intézményben a köznevelési foglalkoztatotti jogviszonyban foglalkoztatottak kötött munkaidejének beosztása során a munkáltató a gyakorló nevelési-oktatási intézményben (óvoda és kollégium kivételével) vezetőpedagógus munkakörben foglalkoztatottakra irányadó neveléssel-oktatással lekötött munkaidőn felül az Egyetem pedagógusképzésével, valamint az 1/D. § (1) bekezdésében meghatározott továbbképzéssel összefüggő feladatokat is elrendelhet. A munkaidő e beosztása kizárólag az Egyetem pedagógusképzésével, valamint az 1/D. § (1) bekezdés szerinti továbbképzéssel összefüggő feladatokat is ellátó köznevelési foglalkoztatotti jogviszonyban foglalkoztatott esetében alkalmazható.
-
-(3b) A pedagógusképzés, valamint az 1/D. § (1) bekezdés szerinti továbbképzés során ellátott feladatok elvégzéséért az Egyetem a pedagógus részére a havi illetményen kívül további díjazást állapíthat meg.
-
-(4) A pedagógusképzés képzési területhez tartozó alap-, osztatlan vagy mesterképzések tekintetében az Egyetem – a fokozottan gyakorlatorientált képzési program érdekében – az általa indított tanárképzésekre vonatkozóan eltérő képzési és kimeneti követelményeket, valamint a tanári felkészítés közös követelményeiről és az egyes tanárszakok képzési és kimeneti követelményeiről szóló miniszteri rendeletben és a tanárképzés rendszeréről, a szakosodás rendjéről és a tanárszakok jegyzékéről szóló kormányrendeletben foglaltaktól eltérő szabályokat határozhat meg (a továbbiakban együtt: eltérő követelmények).
-
-(5) A hallgató az Egyetem által indított osztatlan tanárképzésben a mesterfokozat és a tanári szakképzettség megszerzésével a tanárképzés szakterülete szerinti alapfokozatot és szakképzettséget is megszerzi a (7) és (8) bekezdésekben foglaltak szerint.
-
-(6) Az Egyetem a tanárképzés, óvodapedagógus alapképzés, tanító alapképzés, továbbá a bölcsészettudomány, társadalomtudomány és természettudomány képzési területekhez tartozó alap- és mesterképzés indítását az oktatási hivatalnál a képzés indításának évét megelőző év október 30. napjáig kezdeményezi a képzés megnevezésének a bejelentésével (a továbbiakban: kérelem). A kérelemhez mellékelni kell a képzés indításáról – a (4) bekezdés szerinti eltérő követelmények alkalmazása esetén továbbá az eltérő követelményekről – hozott szenátusi döntésnek az Egyetem rektora vagy az általa megbízott személy által aláírt kivonatát és a fenntartó egyetértő nyilatkozatát. A kérelemhez nem kell mellékelni az Nftv. egyes rendelkezéseinek végrehajtásáról szóló kormányrendeletben a képzés indítására irányuló kérelemhez mellékletként meghatározott, e bekezdésben nem szereplő további dokumentumokat. Az oktatási hivatal – az esetlegesen eltérő követelményeket is tartalmazó – képzés indítását a Magyar Felsőoktatási Akkreditációs Bizottság szakvéleményének beszerzése nélkül, az Egyetem kérelmében foglaltak szerint nyilvántartásba veszi. Az Egyetem a képzés nyilvántartásba vételét követő 3 éven belül köteles beszerezni a Magyar Felsőoktatási Akkreditációs Bizottság vagy az Nftv. 67. § (4b) bekezdése szerinti szervezet szakvéleményét. Az Egyetem a képzés eltérő követelményeit a képzés nyilvántartásba vételét követően honlapján közzéteszi.
-
-(7) A hallgató és az Egyetem további képzési jogviszonyt létesíthet a központi felvételi eljáráson kívül az osztatlan tanárszakkal párhuzamosan felvett, a tanárszak szakterülete szerinti alapképzési szakra.
-
-(8) A (7) bekezdésben meghatározott esetben
-
-- a) az osztatlan tanárszak tanulmányi követelményeinek és az Egyetem által meghatározott további tanulmányi követelmények teljesítése együttesen egyénértékűnek minősül a tanárképzés szakterülete szerinti alapképzési szak valamennyi tanulmányi követelményének teljesítésével, ezért e tekintetben kreditelismerési eljárást nem kell lefolytatni,
-- b) nem kell alkalmazni az Nftv. 49. § (7) bekezdésében meghatározott, a képzés kreditértéke legalább harmadának az adott intézmény adott képzésén történő megszerzésére vonatkozó előírást, és
-- c) a támogatási idő számításakor nem kell figyelembe venni az alapképzési szakon a tanárképzéssel párhuzamosan igénybe vett félévet.
+#### 39/A. §
 
 ### VIII. Fejezet — A FELSŐOKTATÁS FELÜGYELETE
 
@@ -578,7 +551,7 @@ szabályaitól eltérő szabályokat határozhat meg.
 - a) az államtudományi és közigazgatási felsőoktatás tekintetében az igazságügyért felelős miniszter és a közigazgatás-fejlesztésért felelős miniszter együttesen,
 - b) a rendészeti felsőoktatás tekintetében a rendészetért felelős miniszter,
 - c) a katonai felsőoktatás tekintetében a honvédelemért felelős miniszter,
-- d) a nemzetbiztonsági felsőoktatás tekintetében a polgári nemzetbiztonsági szolgálatok irányításáért felelős miniszter, a rendészetért felelős miniszter és a honvédelemért felelős miniszter,
+- d) a nemzetbiztonsági felsőoktatás tekintetében a polgári nemzetbiztonsági szolgálatok irányításáért felelős miniszter, a polgári hírszerzési tevékenység irányításáért felelős miniszter, a rendészetért felelős miniszter és a honvédelemért felelős miniszter,
 - e) a nemzetközi és európai közszolgálati felsőoktatás tekintetében a közigazgatás-fejlesztésért felelős miniszter és az igazságügyért felelős miniszter együttesen.
 
 (2) A felügyelet a miniszterek részére a VII. Fejezetben és az e Fejezetben meghatározott jogokat foglalja magában.
@@ -607,7 +580,7 @@ szabályaitól eltérő szabályokat határozhat meg.
 - d) az államtudományi képzési terület alap-, osztatlan és mesterképzései vonatkozásában a szaklétesítés és a szakindítás sajátos szabályait
 - e) az államtudományi képzési terület vonatkozásában az alap-, osztatlan és mesterképzési szakokat, az oklevéllel tanúsított végzettséget, szakképzettséget és annak a Magyar Képesítési Keretrendszer és az Európai Képesítési Keretrendszer szerinti besorolását, az államtudományi képzési terület, valamint annak részterületei közös szakmai kompetenciáit, továbbá a szakok képzési és kimeneti követelményeit,
 
-(2) Felhatalmazást kap a közigazgatás-fejlesztésért felelős miniszter, hogy – az igazságügyért felelős miniszter, a honvédelemért felelős miniszter és a rendészetért felelős miniszter egyetértésével – rendeletben határozza meg
+(2) Felhatalmazást kap a közigazgatás-fejlesztésért felelős miniszter, hogy – az igazságügyért felelős miniszter, a honvédelemért felelős miniszter, a rendészetért felelős miniszter, a polgári nemzetbiztonsági szolgálatok irányításáért felelős miniszter és a polgári hírszerzési tevékenység irányításáért felelős miniszter egyetértésével – rendeletben határozza meg
 
 - a) az államtudományi képzési terület alap-, osztatlan és mesterképzései vonatkozásában az évenként felvehető hallgatói létszám megállapításával és elosztásával kapcsolatos eljárás részletes szabályait,
 - b) az Egyetemre történő felvétel különös feltételeit, valamint
@@ -696,6 +669,32 @@ képzésekre.
 57. § A Módtv.4.-gyel megállapított 16/J. § (2) bekezdésének hatálybelépésekor közalkalmazotti jogviszonyban állók a 16/J. § (2) bekezdésében foglalt kötelezettségüket a Módtv.4. hatálybalépését követő 15 napon belül kötelesek teljesíteni.
 
 57/A. § A közszolgálati tárgyú törvények módosításáról szóló 2025. évi CXXI. törvénnyel megállapított 1/C. § (2) és (3) bekezdését e rendelkezések hatálybalépésekor már megkötött keretmegállapodásokra és egyéb szerződésekre is alkalmazni kell.
+
+57/B. § (1) A 39/A. §-ban meghatározott pedagógusképzés, valamint bölcsészettudomány képzési területi képzési és kimeneti követelmények alapján folytatott képzések (a továbbiakban e § alkalmazásában: képzések) 2027. január 1-jétől nem indíthatók. A folyamatban lévő képzések az Egyetemen a 2026/2027. tanév végéig folytathatók, ezt követően a képzések 2027. július 31. napjával megszűnnek, a megkezdett képzések az Egyetem, a (6) bekezdés szerinti állami egyetem (a továbbiakban: átvevő egyetem) és az Egyetem, illetve az átvevő egyetem fenntartói közötti megállapodás alapján az átvevő egyetemen folytathatók.
+
+(2) Az oktatási hivatal 2027. augusztus 1. napjával hivatalból törli a képzéseket.
+
+(3) A (2) bekezdés alapján törölt képzések hallgatóinak hallgatói jogviszonya 2027. július 31. napjával megszűnik, és megkezdett tanulmányaikat az átvevő egyetemen 2027. augusztus 1. napján e törvény erejénél fogva létrejövő hallgatói jogviszony keretében az Egyetemen közszolgálati ösztöndíjjal támogatott képzésben folytatott tanulmányok esetén azonos szakon, illetve szakpárban, továbbá azonos képzési helyen, illetve a hallgató választása szerint az egyetem valamely más képzési helyén, továbbá azonos nyelven, valamint azonos munkarendben folytatják azzal, hogy tanulmányaikat folyamatosnak kell tekinteni.
+
+(4) Az Egyetem (2) bekezdés szerint törölt szakjainak volt hallgatói tanulmányaikat az Nftv. 15. § (1) bekezdésétől eltérően a pedagógusképzés, vagy a bölcsészettudomány képzési területhez tartozó szakjuknak az arra irányadó miniszteri rendeletnek vagy közleménynek a hallgatói jogviszonyuk létesítésekor hatályos képzési és kimeneti követelményeinek és az átvevő egyetem tantervének megfelelően folytatják.
+
+(5) A (4) bekezdéstől eltérően az Egyetem természettudomány–környezettan tanár szakos hallgatói részére az átvevő egyetem mintatantervet készít.
+
+(6) Az Egyetem, az átvevő egyetem és fenntartóik megállapodást kötnek. A megállapodásban rendezni kell különösen a hallgatókra, a vagyoni, pénzügyi viszonyokra, a volt hallgatói jogviszonyt érintő egyéb kérdésekre, a hallgatók kollégiumi, diákotthoni vagy egyéb szálláshelyi megállapodáson alapuló elhelyezésére, a (8) bekezdés szerinti újabb képzési jogviszony létesítésére és a kreditelismerésre vonatkozó szabályokat. Az átvevő egyetem biztosítja, hogy érdemi támogatást nyújt azon hallgatóknak, akik számára a (7) bekezdés szerinti ösztöndíj megszűnése az új hallgatói jogviszonyuk fenntartását veszélyezteti. Az átvevő egyetem az Egyetemen megszerzett krediteket belső szabályai szerint ismeri el, kivéve, ha a megállapodás a hallgatók számára a kreditelismerés tekintetében – a tanulmányok folyamatosságának biztosítása érdekében – az átvevő egyetem belső szabályzataiban foglalt rendelkezéseknél kedvezőbb szabályokat állapít meg.
+
+(7) Az Egyetem osztatlan tanárképzésében, óvodapedagógus alapképzésében vagy tanító alapképzésében részt vevő közszolgálati ösztöndíjas hallgató részére az érintett szakokon az e törvény alapján biztosított feltételek, így különösen a 39/A. § (5) bekezdése szerinti lehetőség, továbbá a Nemeskürty-ösztöndíj 2027. július 31-ig biztosíthatók.
+
+(8) A (2) bekezdés szerint törlendő osztatlan tanárszakok volt hallgatói az átvevő egyetemmel további képzési jogviszonyt létesítését kérhetik a központi felvételi eljáráson kívül az osztatlan tanárszakkal párhuzamosan felvett, a tanárszak szakterülete szerinti alapképzési szakra. Az újabb képzési jogviszony létesítéséről a megszerzett kreditek figyelembevételével az átvevő egyetem dönt. Ez a rendelkezés a hallgatónak az Egyetemmel korábban létrejött, a tanárszak szakterülete szerinti alapképzési szakos képzési jogviszonyát nem érinti, a képzést a hallgató az átvevő egyetemen a (4) bekezdés szerinti módon folytatja, az Nftv. 49. § (7) bekezdését azonban nem kell alkalmazni.
+
+(9) Az Egyetem volt hallgatói képzésüket állami ösztöndíjas képzésben folytatják, e tanulmányok idejét, de legfeljebb annyi félévet nem kell a támogatási idő számításakor az Nftv. 47. § (6) bekezdése szerinti módon figyelembe venni, ahány féléve a hallgatónak a közszolgálati ösztöndíjjal támogatott időből még rendelkezésére állt az Egyetemmel fennálló hallgatói jogviszonya megszűnésekor. Ez a rendelkezés az Nftv. 48. § (2) bekezdése szerinti önköltséges képzésre történő átsorolás lehetőségét nem érinti.
+
+(10) Az Egyetem volt közszolgálati ösztöndíjas hallgatói mentesülnek a közszolgálati ösztöndíjas szerződésben vállalt kötelezettségeik alól.
+
+(11) Ha a hallgató az átvevő egyetemtől eltérő felsőoktatási intézményben kívánja folytatni tanulmányait és ez a felsőoktatási intézmény átvételi szándékáról 2027. február 28. napjáig nyilatkozik, akkor hallgatói jogviszonya 2027. augusztus 1-jével az átvevő egyetemtől eltérő felsőoktatási intézménnyel jön létre, tanulmányaira a (4) és a (9) bekezdés rendelkezéseit kell alkalmazni.
+
+(12) E § rendelkezései nem érintik a képzések hallgatóinak az Egyetemmel fennálló további képzési jogviszonyát.
+
+57/C. § E törvénynek az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvény 3. §-ával hatályon kívül helyezett VII/A. Fejezetét a 2027. január 1-jén folyamatban lévő képzésekre és eljárásokra a hatályvesztését követően is alkalmazni kell.
 
 #### 6. Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
 

@@ -155,7 +155,7 @@ jár el;
 - 11. lakcím: a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvény szerinti lakcím;
 - 12. médiatartalom-szolgáltató: a sajtószabadságról és a médiatartalmak alapvető szabályairól szóló törvény szerinti médiatartalom-szolgáltató;
 - 13. nem természetes személy: a polgári perrendtartásról szóló törvényben meghatározott nem természetes személy;
-- 14. rendfokozat: a honvéd esetében a viselt rendfokozat, a rendőrség, a büntetés-végrehajtási szervezet, a hivatásos katasztrófavédelmi szerv és a polgári nemzetbiztonsági szolgálatok hivatásos állományának tagja esetében a betöltött szolgálati beosztás besorolása és fizetési fokozata alapján meghatározott rendfokozat;
+- 14.
 - 15. tényleges tartózkodási hely: az az ingatlan, ahol a büntetőeljárásban részt vevő személy ténylegesen tartózkodik, ideértve a fogva tartás helyét, illetve a nem magyar állampolgár szálláshelyét is.
 
 (2) Ahol e törvény a jogkövetkezményeket a törvényben meghatározott büntetéshez fűzi, ezen a Btk. Különös Részében meghatározott büntetési tételkeret felső határát kell érteni.
@@ -480,7 +480,7 @@ merült fel.
 
 30. § Ha e törvény eltérően nem rendelkezik, kizárólag az ügyészség végzi a nyomozást a következő bűncselekmények miatt:
 
-- a) a rendőrség, a büntetés-végrehajtási szervezet, a hivatásos katasztrófavédelmi szerv és a polgári nemzetbiztonsági szolgálatok hivatásos állományú tagja által elkövetett, nem katonai büntetőeljárásra tartozó bűncselekmény,
+- a) a rendőrség, a büntetés-végrehajtási szervezet, a hivatásos tűzoltó és polgári védelmi szerv és a polgári nemzetbiztonsági szolgálatok hivatásos állományú tagja által elkövetett, nem katonai büntetőeljárásra tartozó bűncselekmény,
 - b) a Nemzeti Adó- és Vámhivatal pénzügyőri munkakört betöltő foglalkoztatottja által elkövetett bűncselekmény,
 - c) a bíró, az ügyész, a bírósági titkár, az alügyész, a bírósági és ügyészségi fogalmazó, a bírósági ügyintéző és az ügyészségi megbízott, a rendőrség hivatásos állományú tagja, a Nemzeti Adó- és Vámhivatal pénzügyőri munkakört betöltő foglalkoztatottja és a külföldi hivatalos személy ellen elkövetett, a Btk. 160. § (2) bekezdés e) pontja szerinti emberölés, a Btk. 190. § (2) bekezdés e) pontja szerinti emberrablás, hivatalos személy elleni erőszak, a Btk. 365. § (3) bekezdés f) pontja, illetve (4) bekezdés c) pontja szerinti rablás,
 - d) a bíró, az ügyész, a bírósági titkár, az alügyész, a bírósági és ügyészségi fogalmazó, a bírósági ügyintéző és az ügyészségi megbízott által elkövetett bűncselekmény, valamint az ülnöknek az igazságszolgáltatással összefüggésben elkövetett bűncselekménye,
@@ -2839,7 +2839,7 @@ az eljáró bíróságnál, ügyészségnél, illetve nyomozó hatóságnál ren
 - e) az egészségi állapotát,
 - f) a jövedelmi viszonyait,
 - g) a vagyoni körülményeit,
-- h) a katonai rendfokozatát, a címzetes rendfokozatát és a kitüntetéseit.
+- h) a katonai rendfokozatát és a kitüntetéseit.
 
 (2) A terheltnek módot kell adni arra, hogy a vallomását összefüggően előadhassa, ezután kérdések intézhetők hozzá. Ha a terhelt vallomása a korábbi vallomásától eltér, ennek okát tisztázni kell.
 
@@ -9885,7 +9885,7 @@ eléri, kivéve az ügydöntő határozat kihirdetése után elrendelt vagy fenn
 696. § (1) Katonai büntetőeljárásnak van helye
 
 - a) a honvéd által elkövetett bármely bűncselekmény,
-- b) a rendőrség, a büntetés-végrehajtási szervezet, a hivatásos katasztrófavédelmi szerv és a polgári nemzetbiztonsági szolgálatok hivatásos állományú tagja által a tényleges szolgálati viszonyának tartama alatt elkövetett katonai bűncselekmény, valamint a szolgálati helyen, illetve a szolgálattal összefüggésben elkövetett más bűncselekmény,
+- b) a rendőrség, a büntetés-végrehajtási szervezet, a hivatásos tűzoltó és polgári védelmi szerv és a polgári nemzetbiztonsági szolgálatok hivatásos állományú tagja által a tényleges szolgálati viszonyának tartama alatt elkövetett katonai bűncselekmény, valamint a szolgálati helyen, illetve a szolgálattal összefüggésben elkövetett más bűncselekmény,
 - c) törvénnyel kihirdetett nemzetközi szerződés eltérő rendelkezésének hiányában, a szövetséges fegyveres erő tagja által belföldön, valamint e személynek a Magyarország határain kívül tartózkodó magyar felségjelű úszólétesítményen vagy magyar felségjelű légi járművön elkövetett, magyar büntető joghatóság alá tartozó bűncselekménye
 
 esetén.
@@ -9948,7 +9948,7 @@ esetén.
   - aa) katonai bűntett miatt,
   - ab) katonai vétség miatt, ha azzal kapcsolatban más bűncselekményt is elkövetett, vagy ha több terhelt esetén az elkülönítés nem lehetséges,
   - ac) nem katonai bűncselekmény miatt,
-- b) a Honvéd Vezérkar főnöke és helyettese, a Katonai Nemzetbiztonsági Szolgálat főigazgatója és helyettesei, az országos rendőrfőkapitány és helyettesei, a Nemzeti Védelmi Szolgálat főigazgatója és helyettesei, a büntetés-végrehajtás országos parancsnoka és helyettesei, az Országos Katasztrófavédelmi Főigazgatóság főigazgatója és helyettesei, a polgári nemzetbiztonsági szolgálatok főigazgatói és helyettesei, a más szervnél szolgálatot teljesítő katona – a 696. § (1) bekezdés b) pontjában felsorolt szerveken kívüli más szervek között vezényelt vagy átrendelt katona kivételével –, valamint a rendészeti felsőoktatási intézmény ösztöndíjas és kettős jogállású hallgatója által elkövetett katonai vétség miatt,
+- b) a Honvéd Vezérkar főnöke és helyettese, a Katonai Nemzetbiztonsági Szolgálat főigazgatója és helyettesei, az országos rendőrfőkapitány és helyettesei, a Nemzeti Védelmi Szolgálat főigazgatója és helyettesei, a büntetés-végrehajtás országos parancsnoka és helyettesei, az Országos Tűzoltó és Polgári Védelmi Parancsnokság országos parancsnoka és helyettesei, a polgári nemzetbiztonsági szolgálatok főigazgatói és helyettesei, a más szervnél szolgálatot teljesítő katona – a 696. § (1) bekezdés b) pontjában felsorolt szerveken kívüli más szervek között vezényelt vagy átrendelt katona kivételével –, valamint a rendészeti felsőoktatási intézmény ösztöndíjas és kettős jogállású hallgatója által elkövetett katonai vétség miatt,
 - c) a szövetséges fegyveres erő tagja által belföldön, valamint az e személynek a Magyarország határain kívül tartózkodó magyar felségjelű úszólétesítményen vagy magyar felségjelű légi járművön elkövetett, magyar büntető joghatóság alá tartozó bűncselekménye miatt,
 - d) ha a parancsnok tekintetében kizáró ok áll fenn,
 - e) ha a katona szolgálati viszonya időközben megszűnt.
@@ -11469,7 +11469,7 @@ a bíróság a tárgyalást a jogi képviselő költségére elhalasztja, illetv
   - aa) a vesztegetés egyes enyhébben minősülő eseteit [Btk. 290. § (1) és (6) bekezdés],
   - ab) a vesztegetés elfogadása enyhébben minősülő esetét [Btk. 291. § (1) bekezdés];
 - b) a hivatali visszaélés (Btk. 305. §);
-- c) a vagyon elleni bűncselekmények közül a nemzeti vagyonra, a HUN-REN Magyar Kutatási Hálózat vagy a közfeladatot ellátó közérdekű vagyonkezelő alapítványok által kezelt vagyonra elkövetett vagy ilyen vagyonban kárt okozó
+- c) a vagyon elleni bűncselekmények közül a nemzeti vagyonra, a Magyar Tudományos Akadémia Kutatóhálózat vagy jogi személy szervezeti egysége, vagy a közfeladatot ellátó közérdekű vagyonkezelő alapítványok által kezelt vagyonra elkövetett vagy ilyen vagyonban kárt okozó
   - ca) sikkasztás súlyosabban minősülő esetei [Btk. 372. § (4)–(6) bekezdés],
   - cb) csalás súlyosabban minősülő esetei [Btk. 373. § (4)–(6) bekezdés],
   - cc) gazdasági csalás súlyosabban minősülő esetei [Btk. 374. § (4)–(6) bekezdés],

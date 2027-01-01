@@ -793,7 +793,7 @@ nincs helye.
 
 (2) A 37. § szerinti közzétételi listákon meghatározott adatait saját honlapján – ha törvény másként nem rendelkezik – közzéteszi
 
-- a) a Sándor-palota, az Országgyűlés Hivatala, az Alkotmánybíróság Hivatala, az Alapvető Jogok Biztosának Hivatala, az Állami Számvevőszék, a Magyar Tudományos Akadémia, a Magyar Művészeti Akadémia, az Országos Bírósági Hivatal, a Legfőbb Ügyészség, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal,
+- a) a Sándor-palota, az Országgyűlés Hivatala, az Alkotmánybíróság Hivatala, az Alapvető Jogok Biztosának Hivatala, az Állami Számvevőszék, a Magyar Tudományos Akadémia, a Magyar Tudományos Akadémia Kutatóhálózat, a Magyar Művészeti Akadémia, az Országos Bírósági Hivatal, a Legfőbb Ügyészség, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal,
 - b)
 - c) a központi államigazgatási szerv a kormánybizottság kivételével, továbbá az országos kamara, valamint
 - d) a fővárosi és megyei kormányhivatal.
@@ -859,7 +859,7 @@ nincs helye.
 - c) a közfeladatot ellátó közérdekű vagyonkezelő alapítványok, valamint az általuk létesített vagy fenntartott jogi személyek,
 - d) az állam által törvény rendelkezése alapján alapított közérdekű vagyonkezelő alapítványok,
 - e) az a) és b) pontban meghatározott szervek által létrehozott alapítványok, valamint
-- f) a HUN-REN Magyar Kutatási Hálózat
+- f) a Magyar Tudományos Akadémia Kutatóhálózat
 
 (a továbbiakban együtt: a felületen közzétételre kötelezettek) – a köztulajdonban álló gazdasági társaságok takarékosabb működéséről szóló 2009. évi CXXII. törvény 2. § (5) bekezdésében, valamint 7/I. §-ában meghatározott adatok kivételével – a (2) bekezdésben meghatározott adatokat a Kormány rendeletében kijelölt szerv által üzemeltetett és a 33. § (1) bekezdésében foglalt követelményeknek megfelelően bárki számára hozzáférhető – a gépi olvashatóságot, a csoportos letöltést, az adatok csoportosítását, kereshetőségét, kivonatolását és összehasonlíthatóságát is lehetővé tevő – Központi Információs Közadat-nyilvántartás felületén (a továbbiakban: felület) legkésőbb minden páros számú hónap 28. napjáig, kéthavi rendszerességgel, a közzétételt követő legalább tíz évig elérhető módon, a (3) bekezdés szerinti bontásban közzéteszik. A közzétételre kötelezettek a kéthavi rendszerességgel megtett adatszolgáltatások alkalmával a soron következő adatszolgáltatás határnapját megelőző 30. napig keletkezett adatokat teszik közzé.
 

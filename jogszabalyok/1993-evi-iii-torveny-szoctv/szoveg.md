@@ -12,17 +12,7 @@ A szociális ellátás feltételeinek biztosítása, a nemzetközi egyezményekb
 
 (2) A helyi önkormányzatok az e törvényben szabályozott ellátásokon túl saját költségvetésük terhére egyéb ellátásokat is megállapíthatnak.
 
-2. § (1) Mindenki felelős önmagáért.
-
-(2) Ha az egyén önmagáról gondoskodni nem képes, őt – a képességeik és lehetőségeik szerint, a Polgári Törvénykönyvről szóló 2013. évi V. törvény (a továbbiakban: Ptk.) rokontartásra vonatkozó szabályai szerinti sorrendben – a hozzátartozók segítik.
-
-(3) Ha az egyén önmagáról gondoskodni nem képes és a hozzátartozók (2) bekezdés szerinti gondoskodásra vonatkozó kötelességüket nem teljesítik, az egyén lakóhelye szerinti települési önkormányzat jogszabályban meghatározott feltételek szerinti gondoskodási kötelezettsége áll fenn.
-
-(4) Ha az egyén önmagáról gondoskodni nem képes, és a hozzátartozók a (2) bekezdés szerinti, a települési önkormányzat pedig a (3) bekezdés szerinti gondoskodásra vonatkozó kötelességet nem teljesítik, az államnak jogszabályban meghatározott feltételek szerinti kötelezettsége áll fenn.
-
-(5) Az állam és a települési önkormányzat a szociális gondoskodás feltételeinek biztosításával összefüggő feladatainak ellátása során együttműködik az egyházi és civil szervezetekkel.
-
-(6) A szociális intézmények és intézkedések rendszerének kialakítása és működési kereteinek biztosítása az állam és a települési önkormányzat feladata e törvényben meghatározott módon.
+2. § A szociális ellátás feltételeinek biztosítása – az egyének önmagukért és családjukért, valamint a helyi közösségeknek a tagjaikért viselt felelősségén túl – az állam és a helyi önkormányzatok feladata.
 
 ### II. CÍM — A törvény hatálya
 
@@ -70,8 +60,9 @@ amennyiben az ellátás igénylésének időpontjában az Szmtv.-ben meghatároz
 - f) a foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991. évi IV. törvény (a továbbiakban: Flt.),
 - g) a 18/B. § alapján vezetett országos nyilvántartás vezetésével összefüggő rendelkezések kivételével a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény (a továbbiakban: Gyvt.), és
 - h) a megváltozott munkaképességű személyek ellátásairól és egyes törvények módosításáról szóló 2011. évi CXCI. törvény
+- i) a foglalkoztatást elősegítő szolgáltatásokról és támogatásokról, valamint a foglalkoztatás felügyeletéről szóló 2020. évi CXXXV. törvény (a továbbiakban: Fftv.)
 
-hatálya alá tartozó ellátásokra.
+hatálya alá tartozó ellátásokra, támogatásokra, juttatásokra.
 
 (7) A hadigondozottaknak, a hadkötelezettség alapján katonai vagy polgári szolgálatot teljesítőknek és hozzátartozóiknak járó különleges pénzbeli ellátásokról, a nemzeti gondozásról, valamint a foglalkozási rehabilitáció keretében nyújtott ellátásokról külön törvény rendelkezik.
 
@@ -92,7 +83,7 @@ a szolgáltatás nyújtására szolgáló ingatlanon tulajdonjoga, haszonélveze
 
 - a) jövedelem: – az (1a) bekezdésben foglalt kivétellel, valamint figyelemmel az (1b) és (1c) bekezdésben foglaltakra – az elismert költségekkel és a befizetési kötelezettséggel csökkentett
   - aa) a személyi jövedelemadóról szóló 1995. évi CXVII. törvény (a továbbiakban: Szjatv.) szerint meghatározott, belföldről vagy külföldről származó – megszerzett – vagyoni érték (bevétel), ideértve a Szjatv. 1. számú melléklete szerinti adómentes bevételt, és
-  - ab) azon bevétel, amely után az egyszerűsített vállalkozói adóról szóló törvény, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, a kisadózó vállalkozók tételes adójáról szóló törvény vagy az egyszerűsített közteherviselési hozzájárulásról szóló törvény szerint adót, illetve hozzájárulást kell fizetni;
+  - ab) azon bevétel, amely után a kisadózó vállalkozók tételes adójáról szóló törvény, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény vagy az egyszerűsített közteherviselési hozzájárulásról szóló törvény szerint adót, illetve hozzájárulást kell fizetni;
 - b) vagyon: ha e törvény másként nem rendelkezik, az a hasznosítható ingatlan, jármű, vagyoni értékű jog, továbbá pénzforgalmi szolgáltatónál kezelt – jövedelemként figyelembe nem vett – összeg, amelynek
   - ba) külön-külön számított forgalmi értéke, illetve összege a szociális vetítési alap összegének a harmincszorosát, vagy
   - bb) együttes forgalmi értéke, illetve összege a szociális vetítési alap összegének a nyolcvanszorosát
@@ -107,9 +98,9 @@ meghaladja, azzal, hogy a szociális rászorultságtól függő pénzbeli és te
   - dd) a 18. életévét be nem töltött gyermek vonatkozásában a vér szerinti és az örökbe fogadó szülő, a szülő házastársa vagy élettársa, valamint a db) vagy dc) alpontban meghatározott feltételeknek megfelelő testvér;
 - e) egyedülélő: az a személy, aki egyszemélyes háztartásban lakik;
 - f) háztartás: az egy lakásban együtt lakó, ott bejelentett lakóhellyel vagy tartózkodási hellyel rendelkező személyek közössége;
-- g) szociális szolgáltató: az a személy vagy szervezet, amely kizárólag a 60–65/E. §-ban meghatározott szociális alapszolgáltatásokat nyújtja. Ha jogszabály másként nem rendelkezik, a szociális szolgáltatókra a szociális intézményekre vonatkozó szabályokat kell megfelelően alkalmazni;
+- g) szociális szolgáltató: az a személy vagy szervezet, amely kizárólag a 60–65/E. §-ban és a 65/G. §-ban meghatározott szociális alapszolgáltatásokat nyújtja. Ha jogszabály másként nem rendelkezik, a szociális szolgáltatókra a szociális intézményekre vonatkozó szabályokat kell megfelelően alkalmazni;
 - h) szociális intézmény: az e törvényben meghatározott nappali, illetve bentlakásos ellátást vagy támogatott lakhatást nyújtó szervezet;
-- i) rendszeres pénzellátás: a táppénz, a csecsemőgondozási díj, az örökbefogadói díj, a gyermekgondozási díj, az öregségi nyugdíj, a korhatár előtti ellátás, a szolgálati járandóság, a táncművészeti életjáradék, az átmeneti bányászjáradék, a megváltozott munkaképességű személyek ellátásai, az öregségi járadék, a munkaképtelenségi járadék, az özvegyi járadék, a növelt összegű öregségi, munkaképtelenségi és özvegyi járadék, az özvegyi nyugdíj – kivéve az ideiglenes özvegyi nyugdíjat, továbbá a házastársa jogán árvaellátásra jogosult fogyatékossággal élő, illetve tartósan beteg vagy legalább két árvaellátásra jogosult gyermek eltartásáról gondoskodó személy özvegyi nyugdíját –, a baleseti táppénz, a hozzátartozói baleseti nyugellátás, az Flt. alapján folyósított pénzbeli ellátás, a bányászok egészségkárosodási járadéka, a rokkantsági járadék, a hadigondozottak és nemzeti gondozottak pénzbeli ellátásai, a gyermekgondozást segítő ellátás, a gyermekgondozási segély, a gyermeknevelési támogatás, az időskorúak járadéka, a foglalkoztatást helyettesítő támogatás, az egészségkárosodási és gyermekfelügyeleti támogatás, a gyermekek otthongondozási díja, az ápolási díj, a tartós ápolást végzők időskori támogatása, a nemzeti helytállásért elnevezésű pótlék, a közszolgálati járadék, valamint az uniós rendeletek alapján külföldi szerv által folyósított egyéb azonos típusú ellátás;
+- i) rendszeres pénzellátás: a táppénz, a csecsemőgondozási díj, az örökbefogadói díj, a gyermekgondozási díj, az öregségi nyugdíj, a korhatár előtti ellátás, a szolgálati járandóság, a táncművészeti életjáradék, az átmeneti bányászjáradék, a megváltozott munkaképességű személyek ellátásai, az öregségi járadék, a munkaképtelenségi járadék, az özvegyi járadék, a növelt összegű öregségi, munkaképtelenségi és özvegyi járadék, az özvegyi nyugdíj – kivéve az ideiglenes özvegyi nyugdíjat, továbbá a házastársa jogán árvaellátásra jogosult fogyatékossággal élő, illetve tartósan beteg vagy legalább két árvaellátásra jogosult gyermek eltartásáról gondoskodó személy özvegyi nyugdíját –, a baleseti táppénz, a hozzátartozói baleseti nyugellátás, az Flt. alapján folyósított pénzbeli ellátás, az Fftv. alapján a foglalkoztatást elősegítő támogatások körében a munkaerőpiaci képzésben résztvevő álláskeresőnek nyújtott támogatás (a továbbiakban: az Fftv. alapján folyósított képzési támogatás), a bányászok egészségkárosodási járadéka, a rokkantsági járadék, a hadigondozottak és nemzeti gondozottak pénzbeli ellátásai, a gyermekgondozást segítő ellátás, a gyermekgondozási segély, a gyermeknevelési támogatás, az időskorúak járadéka, a foglalkoztatást helyettesítő támogatás, az egészségkárosodási és gyermekfelügyeleti támogatás, a gyermekek otthongondozási díja, az ápolási díj, a tartós ápolást végzők időskori támogatása, a nemzeti helytállásért elnevezésű pótlék, a közszolgálati járadék, valamint az uniós rendeletek alapján külföldi szerv által folyósított egyéb azonos típusú ellátás;
 - j) keresőtevékenység: ha e törvény másként nem rendelkezik, minden olyan munkavégzéssel járó tevékenység, amelyért ellenérték jár, kivéve a tiszteletdíj alapján végzett tevékenységet, ha a havi tiszteletdíj mértéke a kötelező legkisebb munkabér 30 százalékát nem haladja meg, valamint a mezőgazdasági őstermelői igazolvánnyal folytatott tevékenységet, ha az abból származó bevételt a személyi jövedelemadóról szóló szabályok szerint a jövedelem kiszámításánál nem kell figyelembe venni; nem minősül ellenértéknek a fogadó szervezet által az önkéntesnek külön törvény alapján biztosított juttatás, a szociális szövetkezet tagja, a kisgyermekkel otthon lévők szövetkezetének csecsemőgondozási díjban, gyermekek otthongondozási díjában, gyermeknevelési támogatásban, örökbefogadói díjban, nem nagyszülőként gyermekgondozási díjban vagy gyermekgondozást segítő ellátásban részesülő tagja, valamint a közérdekű nyugdíjas szövetkezet öregségi nyugdíjban vagy átmeneti bányászjáradékban részesülő tagja által a szövetkezetben végzett tevékenység ellenértékeként megszerzett, a személyi jövedelemadóról szóló törvény alapján adómentes bevétel;
 - k) aktív korú: a 18. életévét betöltött, de a rá irányadó nyugdíjkorhatárt be nem töltött személy;
 - l) egyedülálló: az a személy, aki hajadon, nőtlen, özvegy, elvált vagy házastársától külön él, kivéve, ha élettársa van;
@@ -143,7 +134,7 @@ ha az e törvényben és más jogszabályokban meghatározott feltételek szerin
 - 13. az Szjatv. 7. § (1) bekezdés b)–z) pontja szerinti bevétel.
 - 14. az iskolakezdési támogatásról szóló kormányrendelet szerinti iskolakezdési támogatás.
 
-(1b) Az (1) bekezdés a) pontjának alkalmazásában elismert költségnek minősül a személyi jövedelemadóról szóló törvényben elismert költség, valamint a fizetett tartásdíj. Ha a magánszemély az egyszerűsített vállalkozói adó vagy egyszerűsített közteherviselési hozzájárulás alapjául szolgáló bevételt szerez, a bevétel csökkenthető a személyi jövedelemadóról szóló törvény szerint elismert költségnek minősülő igazolt kiadásokkal, ennek hiányában a bevétel 40%-ával. Ha a mezőgazdasági őstermelő adóévi őstermelésből származó bevétele nem több a kistermelés értékhatáránál (illetve ha részére támogatást folyósítottak, annak a folyósított támogatással növelt összegénél), akkor a bevétel csökkenthető az igazolt költségekkel, továbbá a bevétel 40%-ának megfelelő összeggel, vagy a bevétel 85%-ának, illetőleg állattenyésztés esetén 94%-ának megfelelő összeggel.
+(1b) Az (1) bekezdés a) pontjának alkalmazásában elismert költségnek minősül a személyi jövedelemadóról szóló törvényben elismert költség, valamint a fizetett tartásdíj. Ha a magánszemély az egyszerűsített közteherviselési hozzájárulás, a kisadózó vállalkozók tételes adója vagy a kisadózó egyéni vállalkozók tételes adója alapjául szolgáló bevételt szerez, a bevétel csökkenthető a személyi jövedelemadóról szóló törvény szerint elismert költségnek minősülő igazolt kiadásokkal, ennek hiányában a bevétel 45 százalékával. Ha a mezőgazdasági őstermelő átalányadózó, akkor az adóévi őstermelésből származó bevétele csökkenthető a bevétel 90 százalékának megfelelő összeggel.
 
 (1c) Az (1) bekezdés a) pontjának alkalmazásában befizetési kötelezettségnek minősül a személyi jövedelemadó, a magánszemélyt terhelő egyszerűsített közteherviselési hozzájárulás, a társadalombiztosítási járulék, a nyugdíjjárulék és az egészségügyi szolgáltatási járulék.
 
@@ -151,7 +142,7 @@ ha az e törvényben és más jogszabályokban meghatározott feltételek szerin
 
 (3) E törvény 7. §-a, 20. § (10) bekezdése, 84. §-a és 89. §-ainak alkalmazásában hajléktalan az, aki éjszakáit közterületen vagy nem lakás céljára szolgáló helyiségben tölti.
 
-(4)
+(4) A 92. § (4) bekezdése és a 92/K. § (5) bekezdés b) pontja alkalmazásában téli krízisidőszak a november 1-je és április 30-a közötti időszak.
 
 (5) Ahol e törvény jövedelmet említ, a családi pótlékot, az árvaellátást és a tartásdíj címén kapott összeget annak a személynek a jövedelmeként kell figyelembe venni, akire tekintettel azt folyósítják.
 
@@ -442,7 +433,7 @@ meghatározott adatkörben közvetlen hozzáférést biztosít a szociális hat�
 
 (5) Nem kell vezetni
 
-- a) a (2) és (4) bekezdés szerinti adattartalmú nyilvántartást falugondnoki és tanyagondnoki szolgáltatás, népkonyha, szenvedélybetegek alacsonyküszöbű ellátása, utcai szociális munka esetén,
+- a) a (2) és (4) bekezdés szerinti adattartalmú nyilvántartást falugondnoki és tanyagondnoki szolgáltatás, népkonyha, szenvedélybetegek alacsonyküszöbű ellátása, utcai szociális munka, a Biztos Pont Ambulancia esetén,
 - b) családsegítés esetén a (2) bekezdés g) pontja szerinti adatokat,
 - c)
 
@@ -458,6 +449,8 @@ meghatározott adatkörben közvetlen hozzáférést biztosít a szociális hat�
 (9) A (2) bekezdés szerinti adattartalmú nyilvántartásból törölni kell az adatokat, ha az ellátásra vonatkozó igény a teljesítését megelőzően megszűnik.
 
 (10) Az utcai szociális munkát nyújtó szolgáltató a hajléktalan személy életét vagy testi épségét veszélyeztető helyzet megszüntetése, a hajléktalansággal járó ártalmak csökkentése, illetve ehhez kapcsolódóan a szociális és egészségügyi szolgáltatások és ellátások igénybevételének segítése és szervezése, valamint a hajléktalan személynek intézménybe vagy más szálláshelyre juttatása céljából, az e célok megvalósításához szükséges mértékben és időtartamig, de legfeljebb az utcai szociális munkát nyújtó szolgáltatóval fennálló intézményi jogviszony megszűnéséig kezeli a hajléktalan személy nevére, születési helyére és idejére, anyja nevére, Társadalombiztosítási Azonosító Jelére, 4. § (3) bekezdése szerinti tartózkodási helyére, cselekvőképességére, családi körülményeire, jövedelmi viszonyaira, iskolai végzettségére és munkavállalását befolyásoló egyéb tényezőkre, valamint egészségi állapotára vonatkozó adatokat.
+
+(11) A szociális szolgáltató, intézmény fenntartója a szociális szolgáltatások biztosítása során az e törvényben meghatározott fenntartói feladatok ellátása és az ellátotti jogok érvényesülésének elősegítése céljából, az e célból szükséges mértékben és időtartamig kezeli a (2), (4) és (10) bekezdésben foglalt adatokat.
 
 #### 20/A. §
 
@@ -479,7 +472,7 @@ meghatározott adatkörben közvetlen hozzáférést biztosít a szociális hat�
 - i) pszichiátriai betegek és szenvedélybetegek közösségi ellátása, nappali és bentlakásos ellátása esetén az igénybe vevő diagnóziskódját vagy szenvedélybetegségének típusát,
 - j) azt, hogy az igénybe vevő ellátása külső férőhelyen történik-e.
 
-(2) Nem kell az (1) bekezdés szerinti nyilvántartásba venni az adatokat falugondnoki és tanyagondnoki szolgáltatás, szenvedélybetegek alacsonyküszöbű ellátása és utcai szociális munka esetén.
+(2) Nem kell az (1) bekezdés szerinti nyilvántartásba venni az adatokat falugondnoki és tanyagondnoki szolgáltatás, szenvedélybetegek alacsonyküszöbű ellátása, utcai szociális munka és Biztos Pont Ambulancia esetén.
 
 (3) Az (1) bekezdés a) pontja szerinti adatok közül csak a 20. § (2) bekezdés a) pontja szerinti adatokat kell nyilvántartásba venni
 
@@ -521,7 +514,7 @@ számított öt év elteltével törölni kell az adott személyre vonatkozó ad
 
 (2) A szociálpolitikai feladatok ellátására a Kormány rendeletében kijelölt szerv a szociális, gyermekjóléti és gyermekvédelmi ellátásokkal kapcsolatos adatok gyűjtése, rendszerezése és közzététele, valamint a széles körű tájékoztatás érdekében – Szociális Ágazati Portál elnevezéssel – honlapot működtet.
 
-24/B. § A Szociális és Gyermekvédelmi Főigazgatóságról szóló kormányrendeletben meghatározott, az Európai Unió pénzügyi alapjaiból, illetve hazai társfinanszírozásból megvalósuló segélycsomagosztási és ahhoz kapcsolódó feladatokat célzó program végrehajtása céljából, adatigénylés alapján a kincstár az általa vezetett, a 18/B. §, a 20/C. § és a Gyvt. 139. § (2) bekezdése szerinti nyilvántartásból, továbbá a nyugdíjfolyósító szerv a megváltozott munkaképességű személyek ellátásairól és egyes törvények módosításáról szóló 2011. évi CXCI. törvény 21. § (1) bekezdése szerinti, valamint a Tny. 96. § (1) bekezdése szerinti nyilvántartásból a jogosultság megállapításához szükséges mértékben, zárt, naplózott elektronikus csatornán keresztül megvalósuló adattovábbítás útján átadja az állam fenntartói feladatainak ellátására a Kormány rendeletében kijelölt szervnek, valamint a család- és gyermekjóléti szolgálatnak a 64. § (7) bekezdésében meghatározott feladatai ellátásához, továbbá az Európai Unió pénzügyi alapjaiból támogatott programot végrehajtó, az európai uniós források felhasználásáért felelős miniszter által vezetett minisztériumnak a támogatás igénylése, felhasználása, elszámolása jogszerűségének megállapítása, az Európai Unióval történő elszámolása céljából
+24/B. § A Kormány rendeletében meghatározott, az Európai Unió pénzügyi alapjaiból, illetve hazai társfinanszírozásból megvalósuló segélycsomagosztási és ahhoz kapcsolódó feladatokat célzó program végrehajtása céljából, adatigénylés alapján a kincstár az általa vezetett, a 18/B. §, a 20/C. § és a Gyvt. 139. § (2) bekezdése szerinti nyilvántartásból, továbbá a nyugdíjfolyósító szerv a megváltozott munkaképességű személyek ellátásairól és egyes törvények módosításáról szóló 2011. évi CXCI. törvény 21. § (1) bekezdése szerinti, valamint a Tny. 96. § (1) bekezdése szerinti nyilvántartásból a jogosultság megállapításához szükséges mértékben, zárt, naplózott elektronikus csatornán keresztül megvalósuló adattovábbítás útján átadja az állam fenntartói feladatainak ellátására a Kormány rendeletében kijelölt szervnek, valamint a család- és gyermekjóléti szolgálatnak a 64. § (7) bekezdésében meghatározott feladatai ellátásához, továbbá az Európai Unió pénzügyi alapjaiból támogatott programot végrehajtó, az európai uniós források felhasználásáért felelős miniszter által vezetett minisztériumnak a támogatás igénylése, felhasználása, elszámolása jogszerűségének megállapítása, az Európai Unióval történő elszámolása céljából
 
 - a) a program jogosultja, a jogosult törvényes képviselője és a jogosulttal közös háztartásban élő, aktív korúak ellátására jogosult személy
   - aa) természetes személyazonosító adatait,
@@ -530,28 +523,50 @@ számított öt év elteltével törölni kell az adott személyre vonatkozó ad
 - b) a program jogosultja ellátásának típusára és a jogosultság fennállásának időtartamára vonatkozó adatot, valamint
 - c) a jogosulttal közös háztartásban élő személynek megállapított aktív korúak ellátására való jogosultság kezdő időpontjára vonatkozó adatot.
 
-24/C. § (1) A Kormány által, a Magyarország Helyreállítási és Ellenállóképességi Tervében megvalósuló, az önellátásra korlátozottan képes emberek biztonságát és életvédelmét szolgáló digitalizációs program (e § alkalmazásában a továbbiakban: Gondosóra program) megvalósítására kijelölt jogi személy a Gondosóra program megvalósításához kapcsolódó szakmatámogatási feladatának elősegítése, a Gondosóra program igénybevételére jogosult célcsoport tagjainak felkeresése, a programba történő bevonása, a kapcsolattartás elősegítése és a Gondosóra programban biztosított szolgáltatás nyújtásának érdekében, a Gondosóra program megvalósítási és fenntartási ideje alatt kezeli
+24/C. § (1) A Kormány által az önellátásra korlátozottan képes emberek biztonságát és életvédelmét szolgáló digitalizációs program (a továbbiakban: Gondosóra program) végrehajtására kijelölt jogi személy (a továbbiakban: kijelölt jogi személy) a Gondosóra program végrehajtásával összefüggő feladatait közfeladatként látja el.
 
-- a) a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény 24/L. §-a szerinti személy (a továbbiakban: Gondosóra programban részt vevő személy) természetes személyazonosító és lakcímadatait, elhalálozás esetén az elhalálozás és holttá nyilvánítás tényére és idejére vonatkozó adatokat, külföldön történő letelepedés esetén az e tényre vonatkozó adatokat,
-- b) a Gondosóra programban részt vevő személy elektronikus levelezési címét és telefonos elérhetőségi adatait (a továbbiakban: kapcsolattartási adatok),
-- c) a Gondosóra programban részt vevő személy által megjelölt, a Gondosóra programban való részvételt vállaló kontaktszemélynek a természetes személyazonosító, lakcímadatait és kapcsolattartási adatait,
-- d) a Gondosóra programban részt vevő személy jóváhagyásával a Gondosóra programban való részvételhez szükséges igényt előterjesztő természetes személynek vagy jogi személy természetes személy kapcsolattartójának (a továbbiakban: Igénylő) a természetes személyazonosító, lakcímadatait és kapcsolattartási adatait,
-- e) a Gondosóra programban részt vevő személy által megjelölt, a jelzőeszköz átvételét vállaló kézbesítési címzettnek a természetes személyazonosító, lakcímadatait és kapcsolattartási adatait, valamint
-- f) a Gondosóra programban nyújtott szolgáltatások során a Gondosóra programban részt vevő személy egészségi állapotának megfelelő szolgáltatás nyújtása, segítségnyújtás megalapozottsága érdekében a Gondosóra programban részt vevő személy által megadott egészségügyi adatokat, továbbá Gondosóra programban részt vevő személy létfontosságú érdekeinek védelme, valamint a segélyhívások indítása során a segélyhívásokat fogadó szerv részére történő átadás érdekében a Gondosóra programban részt vevő személy egészségügyi adatait.
+(2) A kijelölt jogi személy e közfeladata ellátása keretében a Gondosóra program célcsoportjába tartozó személyek felkeresése és a programba történő bevonása, a részvételi jogosultság ellenőrzése, a programban való részvétel biztosítása, a kapcsolattartás, a közfeladat ellátásához szükséges tájékoztatás, a jelzőeszköz biztosítása és működtetése, a jelzések fogadása és kezelése, a segítségnyújtás kezdeményezése, a szolgáltatás minőségének biztosítása, a Gondosóra program működésének ellenőrzése, valamint a Gondosóra program keretében nyújtott szolgáltatások fejlesztése céljából adatkezelőként kezeli
 
-(2) Az (1) bekezdés szerinti időtartam elteltével a Gondosóra program megvalósítására kijelölt jogi személy haladéktalanul gondoskodik az (1) bekezdés a)–f) pontjában foglalt adatok törléséről.
+- a) a Gondosóra program célcsoportjába tartozó, valamint a programban részt vevő személy természetes személyazonosító adatait és lakcímadatait – ideértve a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény (a továbbiakban: Nytv.) 24/L. §-a alapján részére átadott adatokat –, továbbá az érintett elhalálozásának és holttá nyilvánításának tényére és idejére, valamint külföldön történő letelepedésére vonatkozó adatot,
+- b) a Gondosóra programban részt vevő személy elektronikus levelezési címét és telefonos elérhetőségi adatait, valamint – ha az a lakcímétől eltér – a szolgáltatás nyújtásának helyére vonatkozó adatot,
+- c) a Gondosóra programban részt vevő személy által megjelölt kontaktszemély természetes személyazonosító adatait, lakcímadatait és kapcsolattartási adatait, valamint a Gondosóra programban részt vevő személyhez fűződő kapcsolatának jellegére vonatkozó adatot,
+- d) a Gondosóra programban részt vevő személy jóváhagyásával a Gondosóra programban való részvételhez szükséges igényt előterjesztő természetes személy vagy jogi személy természetes személy kapcsolattartójának természetes személyazonosító adatait, lakcímadatait és kapcsolattartási adatait,
+- e) a Gondosóra programban részt vevő személy által megjelölt, a jelzőeszköz átvételét vállaló kézbesítési címzett természetes személyazonosító adatait, lakcímadatait és kapcsolattartási adatait,
+- f) a Gondosóra programban való részvétellel, az igénybejelentéssel és a szolgáltatás igénybevételével kapcsolatos adatokat, nyilatkozatokat,
+- g) a Gondosóra programban részt vevő személyhez rendelt jelzőeszköz azonosító adatait, valamint a jelzőeszköz hozzárendelésére, aktiválására és működési állapotára vonatkozó adatokat,
+- h) a Gondosóra program igénybevétele során, a jelzőeszköz működtetéséhez, a jelzés kezeléséhez és a programban részt vevő személy életeseményével összefüggő segítségnyújtás (a továbbiakban: segítségnyújtás) elősegítéséhez szükséges helymeghatározási adatokat, a helymeghatározással összefüggő, az érintett által meghatározott beállításokat, továbbá a jelzőeszköz által továbbított, a szolgáltatás működéséhez és a segítségnyújtáshoz szükséges jelzési és működési adatokat,
+- i) a Gondosóra program keretében tett jelzés tartalmára, fogadására, értékelésére és kezelésére, a jelzés alapján kezdeményezett vagy megtett intézkedésre, a programmal és a szolgáltatással összefüggő ügyfélszolgálati ügyintézésre, valamint a telefonos kapcsolattartás hangfelvételére vonatkozó, az ügyintézés dokumentálásához, a jelzés kezeléséhez, az intézkedések dokumentálásához, a szolgáltatás minőségének ellenőrzéséhez, a panasz kivizsgálásához vagy jogi igény érvényesítéséhez, illetve az azzal szembeni védekezéshez szükséges adatokat,
+- j) a jelzést tevő, illetve a Gondosóra programban részt vevő személy érdekében a kijelölt jogi személlyel vagy a diszpécserszolgálattal kapcsolatba lépő más személy nevét és kapcsolattartási adatait,
+- k) a Gondosóra programban nyújtott szolgáltatások során a Gondosóra programban részt vevő személy egészségi állapotának megfelelő szolgáltatás nyújtása, a segítségnyújtás szükségességének és módjának megítélése, a Gondosóra programban részt vevő személy létfontosságú érdekeinek védelme, valamint a segítségnyújtásra jogosult szerv intézkedésének kezdeményezése érdekében feltétlenül szükséges, az érintett egészségi állapotára vonatkozó adatokat,
+- l) a segítségnyújtás elősegítése érdekében a Gondosóra programban részt vevő személy vagy a kontaktszemély által megadott, az érintett lakókörnyezetére, életkörülményeire és a segítségnyújtás módjára közvetlenül kiható, feltétlenül szükséges adatot, valamint
+- m) a Gondosóra program informatikai rendszereinek használatához, biztonságos működtetéséhez, az informatikai biztonsági események észleléséhez, kivizsgálásához és dokumentálásához, a személyes adatokhoz való hozzáférések és az azokon végzett adatkezelési műveletek ellenőrzéséhez, valamint a jogosulatlan hozzáférések megelőzéséhez szükséges naplóadatokat.
 
-(3) Ha a Gondosóra program keretében nyújtott szolgáltatást a Gondosóra programban részt vevő személy nem kívánja igénybe venni vagy az általa megjelölt kontaktszemély a kapcsolattartáshoz a továbbiakban nem járul hozzá, a Gondosóra programban való részvételének törléséről a Gondosóra program megvalósítására kijelölt jogi személy haladéktalanul gondoskodik.
+(3) A (2) bekezdés k) pontja szerinti egészségügyi adat kezelése az érintett életének, testi épségének és egészségének védelmét szolgáló jelentős közérdekből, kizárólag a (2) bekezdésben meghatározott célokból és azok megvalósításához szükséges mértékben történhet. Az egészségügyi adathoz kizárólag az a személy férhet hozzá, akinek az adat megismerése a Gondosóra program végrehajtásával összefüggő feladata ellátásához szükséges. A hozzáférési jogosultságot feladatkörönként kell meghatározni, dokumentálni és rendszeresen felülvizsgálni. Az egészségügyi adat kizárólag a hozzáférés alapjául szolgáló feladat ellátása érdekében használható fel, és más személy vagy szervezet részére kizárólag akkor tehető hozzáférhetővé vagy továbbítható, ha az a (2) bekezdésben meghatározott cél megvalósításához szükséges, és az adattovábbítás jogalapja fennáll. A hozzáféréseket és az egészségügyi adatokon végzett adatkezelési műveleteket naplózni és ellenőrizni kell. Az egészségügyi adatot a cél megvalósulásához szükséges ideig lehet kezelni, figyelemmel a (4) bekezdésben meghatározott megőrzési szabályokra.
 
-(4) Amennyiben a Gondosóra program megvalósítására kijelölt jogi személy a Gondosóra program keretében nyújtott szolgáltatások biztosítására Szolgáltatót vesz igénybe, úgy gondoskodik az (1) bekezdés a)–f) pontjában meghatározott adatok továbbításáról a Szolgáltató részére.
+(4) A kijelölt jogi személy a (2) bekezdés szerinti személyes adatot az adatkezelés céljának megvalósulásához szükséges ideig, de legfeljebb
 
-(5) Az (1) bekezdésben meghatározott feladatok teljesítése érdekében, a Gondosóra program megvalósítására kijelölt jogi személy hatékony és gyors ügyintézésének biztosítása céljából, a Gondosóra program megvalósítására kijelölt jogi személy által használt elektronikus rendszeren keresztül jogosult továbbítani a Szolgáltató vagy a segítségnyújtó hivatalos szervek mint csatlakozott szerv felé az adatokat, valamint jogosult fogadni a Szolgáltató mint csatlakozott szerv által visszaküldött adatokat, információkat.
+- a) a (2) bekezdés a) pontja szerinti, az Nytv. 24/L. §-a alapján átadott, de a Gondosóra programban részt nem vevő személy adatait a következő, az Nytv. 24/L. §-a szerinti adatátadásig,
+- b) a (2) bekezdés a), b), f), g), k) és l) pontja szerinti, a Gondosóra programban részt vevő személyre vonatkozó adatot, valamint a (2) bekezdés h) pontja szerinti, az érintett által meghatározott helymeghatározási beállításokat a Gondosóra programban való részvétel megszűnésétől számított egy évig,
+- c) a (2) bekezdés c)–e) pontja szerinti adatot az érintett adott minőségben történő közreműködésének megszűnésétől számított egy évig,
+- d) a (2) bekezdés h)–j) pontja szerinti, a b) pont hatálya alá nem tartozó adatot – ideértve a telefonos kapcsolattartás hangfelvételét is – a keletkezésétől, illetve a jelzés vagy intézkedés lezárásától számított harminc napig,
+- e) a (2) bekezdés m) pontja szerinti naplóadatot a rá irányadó jogszabályban meghatározott ideig, ennek hiányában a keletkezésétől számított egy évig,
+- f) az a)–e) pontban foglaltaktól eltérően a panasz kivizsgálásához, jogi igény érvényesítéséhez vagy azzal szembeni védekezéshez és hatósági vagy bírósági eljáráshoz szükséges adatot az e cél fennállásáig, illetve az arra irányadó jogszabályban meghatározott ideig
 
-(6) A Gondosóra program megvalósítására kijelölt jogi személy az elhalálozás és holttá nyilvánítás tényének bejegyzését követően, az erről történő hivatalos tudomásszerzést követően az elhunyt személy Gondosóra programban való részvételének törléséről haladéktalanul gondoskodik.
+kezelheti.
 
-(7) A Gondosóra program megvalósítására kijelölt jogi személy – a külföldön történő letelepedésről való hivatalos tudomásszerzést követően – a külföldön letelepedett személy Gondosóra programban való részvételének törléséről haladéktalanul gondoskodik.
+(5) A határidő elteltével az adatot törölni kell, ha törvény eltérően nem rendelkezik. A (4) bekezdés f) pontja szerinti eltérő megőrzés esetén dokumentálni kell az adatmegőrzés célját, jogalapját, a megőrzött adatok körét és a megőrzés szükségességének felülvizsgálatát.
 
-(8) A Gondosóra program megvalósítására kijelölt jogi személy a Gondosóra programban részt vevő személyekről és az általuk tett jelzésekről – személyazonosításra alkalmatlan módon – statisztikai adatokat szolgáltat az informatikáért felelős miniszter és a szociálpolitikáért felelős miniszter részére.
+(6) A Gondosóra programban való részvétel, illetve a kontaktszemély kapcsolattartásban való részvételének megszűnése esetén a kijelölt jogi személy az érintett személyes adatainak a további szolgáltatásnyújtás céljából történő kezelését megszünteti. Az adatokat a (4) bekezdésben meghatározott megőrzési időn belül kizárólagaz ott meghatározott célból kezelheti.
+
+(7) A kijelölt jogi személy az elhalálozás vagy holttá nyilvánítás tényéről, illetve a külföldön történő letelepedésről való hivatalos tudomásszerzést követően a Gondosóra programban való részvétel megszüntetéséről és a további szolgáltatásnyújtás céljából végzett adatkezelés lezárásáról haladéktalanul gondoskodik. A kapcsolódó személyes adatokat ezt követően a (4) bekezdésben meghatározott megőrzési szabályok szerint kell kezelni. A részvétel megszüntetése nem érinti a jogszabály alapján, illetve a (4) bekezdésben meghatározott célból szükséges adatmegőrzést.
+
+(8) A kijelölt jogi személy a (2) bekezdés szerinti feladatai ellátásához adatfeldolgozót vehet igénybe. A Gondosóra program végrehajtásában közreműködő szervezet a kijelölt jogi személy nevében végzett személyes adatkezelési műveletek tekintetében – ha törvény eltérően nem rendelkezik – adatfeldolgozóként jár el. A közreműködő szervezet a személyes adatokat kizárólag a kijelölt jogi személy utasításai alapján, a számára meghatározott feladat ellátásához szükséges mértékben kezelheti, és azokat saját céljára nem használhatja fel.
+
+(9) A kijelölt jogi személy a Gondosóra program végrehajtásában közreműködő szervezet részére a (2) bekezdés szerinti személyes adatokat kizárólag a közreműködő szervezet jogszabályban vagy a kijelölt jogi személlyel kötött szerződésben meghatározott feladatának ellátásához szükséges mértékben teheti hozzáférhetővé. A közreműködő szervezet kizárólag a részére meghatározott hozzáférési jogosultság keretei között kezelheti a személyes adatokat.
+
+(10) Ha a Gondosóra program keretében tett jelzés vagy más körülmény alapján segítségnyújtás szükséges, a kijelölt jogi személy az ehhez szükséges személyes adatot a segítségnyújtásra jogszabály alapján jogosult szerv vagy személy részére továbbíthatja. Az adattovábbítás kizárólag a segítségnyújtás szükségességének megítéléséhez, kezdeményezéséhez, megszervezéséhez vagy teljesítéséhez szükséges személyes adatokra terjedhet ki.
+
+(11) A kijelölt jogi személy a Gondosóra programban részt vevő személyekről és az általuk tett jelzésekről személyazonosításra alkalmatlan módon statisztikai adatokat szolgáltat az egészségügyért felelős miniszter, az informatikáért felelős miniszter és a szociálpolitikáért felelős miniszter részére.
 
 ### II. Fejezet — PÉNZBELI ELLÁTÁSOK
 
@@ -579,14 +594,24 @@ számított öt év elteltével törölni kell az adott személyre vonatkozó ad
 
 felülvizsgálja, és ha a felülvizsgálat során megállapítást nyer, hogy a feltételek továbbra is fennállnak, az ellátást a felülvizsgálatnak megfelelő összegben tovább folyósítja.
 
-(5) Ha a szociális vetítési alap összege változik, a havi rendszeres szociális ellátás összegét, valamint a foglalkoztatást helyettesítő támogatásra való jogosultságot a változás időpontjától számított három hónapon belül felül kell vizsgálni. A felülvizsgálat során az emelt összegű rendszeres pénzellátást, a családi pótlékot és az árvaellátást kell figyelembe venni. Ha az ellátás összege a felülvizsgálat eredményeként
+(4a) A jogosultságot megállapító szerv a havi rendszeres szociális ellátásra, valamint a foglalkoztatást helyettesítő támogatásra való jogosultság feltételeit és a havi rendszeres szociális ellátás összegét – a (4) bekezdésben foglaltakon túl – az ügyfél 9. § szerinti bejelentése vagy a felülvizsgálat szükségességéről történő hivatalos tudomásszerzés esetén is felülvizsgálja.
 
-- a) emelkedett, akkor az új összeget a szociális vetítési alap összege emelkedésének időpontjára visszamenőlegesen,
-- b) csökkent, akkor az új összeget a szociális vetítési alap összege emelkedésének időpontját követő harmadik hónap első napjától
+(5) Ha
+
+- a) a szociális vetítési alap,
+- b) a pénzbeli szociális ellátás,
+- c) a jövedelemszámításnál vagy az ellátás összegének megállapításánál figyelembe vett rendszeres pénzellátás,
+- d) a jövedelemszámításnál vagy az ellátás összegének megállapításánál figyelembe vett, rendszeres pénzellátásnak nem minősülő egyéb ellátás vagy
+- e) a közfoglalkoztatási bér
+
+összege változik, a havi rendszeres szociális ellátásra való jogosultságot és annak összegét, valamint a foglalkoztatást helyettesítő támogatásra való jogosultságot a változás időpontjától számított három hónapon belül felül kell vizsgálni azzal, hogy a felülvizsgálat során az új összeget kell figyelembe venni.
+
+(5a) Ha a havi rendszeres szociális ellátás összege az (5) bekezdés szerinti felülvizsgálat eredményeként
+
+- a) emelkedett, akkor a magasabb összeget az (5) bekezdés szerinti ellátás összege változásának időpontjára visszamenőlegesen,
+- b) csökkent, akkor az alacsonyabb összeget az (5) bekezdés szerinti ellátás összege változásának időpontját követő harmadik hónap első napjától
 
 kell folyósítani.
-
-(5a) Az (5) bekezdésben foglaltakat a gyermekek otthongondozási díja havi összegének, az ápolási díj alapösszegének, az időskorúak járadéka havi összegeinek, valamint a foglalkoztatást helyettesítő támogatás törvényben meghatározott összegének változása esetén megfelelően alkalmazni kell.
 
 (6) Az időskorúak járadékának és az egészségkárosodási és gyermekfelügyeleti ellátásnak az összegét, valamint a foglalkoztatást helyettesítő támogatásra való jogosultság jövedelmi feltételének fennállását felül kell vizsgálni, ha az ellátás megállapításának alapjául szolgáló jövedelemben tartós változás történt, vagy az ellátás megállapításánál figyelembe vett, egy háztartásban élő családtagok létszáma megváltozott.
 
@@ -613,7 +638,7 @@ figyelemmel kell elvégezni.
 
 kell folyósítani.
 
-(9a) A (9) bekezdésben foglaltakat kell alkalmazni a gyermekek otthongondozási díja vagy az ápolási díj összegének változása esetén, kivéve, ha arra az ápolási díj jogcímének 43/E. §-ban foglaltak szerinti változására tekintettel került sor.
+(9a) A (9) bekezdésben foglaltakat kell alkalmazni a gyermekek otthongondozási díja vagy az ápolási díj összegének – újonnan megállapított vagy megszüntetett rendszeres pénzellátásra tekintettel bekövetkező – változása esetén.
 
 (10) Ha e törvény eltérően nem rendelkezik, a szociális rászorultságtól függő pénzbeli ellátásra való jogosultság megszűnik, ha a jogosultság megállapításának alapjául szolgáló feltételek már nem állnak fenn.
 
@@ -672,11 +697,11 @@ kell előterjeszteni.
 
 32/B. § (1) Az időskorúak járadéka a megélhetést biztosító jövedelemmel nem rendelkező időskorú személyek részére nyújtott támogatás. A járási hivatal időskorúak járadékában részesíti azt
 
-- a) a reá irányadó nyugdíjkorhatárt betöltött személyt, akinek saját és vele együtt lakó házastársa, élettársa jövedelme alapján számított egy főre jutó havi jövedelme nem haladja meg az öregségi nyugdíj mindenkori legkisebb összegének 85%-át,
-- b) az egyedülálló, a reá irányadó nyugdíjkorhatárt betöltött, de 75 évesnél fiatalabb személyt, akinek havi jövedelme nem haladja meg az öregségi nyugdíj mindenkori legkisebb összegének 100%-át,
-- c) az egyedülálló, 75. életévét betöltött személyt, akinek havi jövedelme nem haladja meg az öregségi nyugdíj mindenkori legkisebb összegének 135%-át.
+- a) az öregségi nyugdíjkorhatárt betöltött személyt, akinek saját és vele együtt lakó házastársa, élettársa jövedelme alapján számított egy főre jutó havi jövedelme nem haladja meg 2027. évben a 75 000 forintot,
+- b) az egyedülálló, az öregségi nyugdíjkorhatárt betöltött, de 75 évesnél fiatalabb személyt, akinek havi jövedelme nem haladja meg 2027. évben a 88 000 forintot, és
+- c) az egyedülálló, 75. életévét betöltött személyt, akinek havi jövedelme nem haladja meg 2027. évben a 118 000 forintot.
 
-(1a) 2018. évtől az időskorúak járadékának (1) bekezdés szerinti jövedelmi jogosultsági határai Tny. 62. § (1) bekezdésében meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelkednek. Az időskorúak járadéka jövedelmi jogosultsági határainak forintban kifejezett összegét a Kormány évente rendeletben meghatározza.
+(1a) 2028. évtől az időskorúak járadékának (1) bekezdés szerinti jövedelmi jogosultsági határai Tny. 62. § (1) bekezdésében meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelkednek. Az időskorúak járadéka jövedelmi jogosultsági határainak forintban kifejezett összegét a Kormány évente rendeletben meghatározza.
 
 (2) Az aktív korúak ellátására való jogosultságnak a nyugdíjkorhatár betöltésére tekintettel történő megszüntetése esetén a járási hivatal a döntés véglegessé válását követően haladéktalanul, hivatalból eljárást indít az időskorúak járadékára való jogosultság megállapítása iránt. A jogosultság megállapítása esetén annak kezdő napja az aktív korúak ellátására való jogosultság megszűnését követő nap.
 
@@ -694,12 +719,12 @@ kell előterjeszteni.
 32/C. § (1) Az időskorúak járadékának havi összege
 
 - a) jövedelemmel nem rendelkező
-  - aa) 32/B. § (1) bekezdés a) pontja szerinti jogosult esetén az öregségi nyugdíj mindenkori legkisebb összegének 85%-a,
-  - ab) 32/B. § (1) bekezdés b) pontja szerinti jogosult esetén az öregségi nyugdíj mindenkori legkisebb összegének 100%-a,
-  - ac) 32/B. § (1) bekezdés c) pontja szerinti jogosult esetén az öregségi nyugdíj mindenkori legkisebb összegének 135%-a;
+  - aa) 32/B. § (1) bekezdés a) pontja szerinti jogosult esetén 2027. évben 75 000 forint,
+  - ab) 32/B. § (1) bekezdés b) pontja szerinti jogosult esetén 2027. évben 88 000 forint,
+  - ac) 32/B. § (1) bekezdés c) pontja szerinti jogosult esetén 2027. évben 118 000 forint,
 - b) jövedelemmel rendelkező jogosult esetén az a) pont szerinti összegnek és a jogosult havi jövedelmének a különbözete.
 
-(1a) A 2018. évtől az időskorúak járadékának (1) bekezdés szerinti havi összegei a Tny. 62. § (1) bekezdésében meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelkednek. Az időskorúak járadékának forintban kifejezett havi összegeit a Kormány évente rendeletben meghatározza.
+(1a) A 2028. évtől az időskorúak járadékának (1) bekezdés szerinti havi összegei a Tny. 62. § (1) bekezdésében meghatározott szabályok szerint, a nyugdíjemeléssel megegyező arányban emelkednek. Az időskorúak járadékának forintban kifejezett havi összegeit a Kormány évente rendeletben meghatározza.
 
 (2) Ha az ellátásnak az (1) bekezdés b) pontja alapján az (1a) bekezdésben foglaltak figyelembevételével kiszámított különbözeti összege az ezer forintot nem éri el, a jogosult részére akkor is legalább ezer forint összegű járadékot kell megállapítani.
 
@@ -767,7 +792,7 @@ számított tizenkettő hónapon belül benyújtott kérelem alapján állapíth
 - e) az Flt. szerint az álláskeresési ellátásban részesül,
 - f) katonai szolgálatot teljesít,
 - g) köznevelési, szakképző vagy felsőoktatási intézményben nappali oktatás munkarendje szerint tanulmányokat folytat, vagy
-- h) az Flt. szerint képzési támogatásként keresetpótló juttatásban részesül,
+- h) az Fftv. alapján folyósított képzési támogatásban részesül,
 - i) a megváltozott munkaképességű személyek ellátásában részesül,
 - j) az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló törvény szerint felzárkózást elősegítő megélhetési támogatásban részesül.
 
@@ -795,7 +820,7 @@ számított tizenkettő hónapon belül benyújtott kérelem alapján állapíth
 - a) közfoglalkoztatásban vett részt,
 - b) keresőtevékenységet – ideértve az egyszerűsített foglalkoztatásról szóló törvény szerint létesített munkaviszony keretében végzett, valamint a háztartási munkát is – folytatott,
 - c) munkaerőpiaci programban vett részt,
-- d) az Flt. szerinti, legalább hat hónap időtartamra meghirdetett képzésben vett részt vagy ilyen képzésben való részvétele folyamatban van, vagy
+- d) az állami foglalkoztatási szerv által támogatott, legalább egy hónap időtartamú munkaerőpiaci képzésben vett részt, vagy ilyen képzésben való részvétele folyamatban van, vagy
 - e) a szociális szövetkezeti tagsági jogviszonya keretében a szociális szövetkezet közös termelésében közvetlenül közreműködött.
 
 (8) Ha az ellátásra korábban fennállt jogosultság megszüntetéséről rendelkező döntés véglegessé válását követő egy éven belül aktív korúak ellátására való jogosultság ismételt megállapítására benyújtott kérelem alapján a kérelmező részére a 37. § (1) bekezdése alapján egészségkárosodási és gyermekfelügyeleti támogatásra való jogosultság állapítható meg, a (7) bekezdésben foglaltakat nem kell alkalmazni.
@@ -814,7 +839,7 @@ számított tizenkettő hónapon belül benyújtott kérelem alapján állapíth
 
 - a) keresőtevékenységet – ide nem értve az egyszerűsített foglalkoztatásról szóló törvény szerint létesített munkaviszony keretében végzett, valamint a háztartási munkát – végez, az azt megalapozó jogviszony fennállásának első 120 napjában,
 - b) közfoglalkoztatásban vesz részt, a közfoglalkoztatásban való részvétel időtartama alatt, vagy
-- c) olyan képzésben vesz részt, amelynek keretében felzárkózást elősegítő megélhetési támogatásban vagy képzési támogatásként keresetpótló juttatásban részesül, a felzárkózást elősegítő megélhetési támogatás vagy a keresetpótló juttatás folyósításának időtartama alatt
+- c) olyan képzésben vesz részt, amelynek keretében felzárkózást elősegítő megélhetési támogatásban vagy az Fftv. alapján folyósított képzési támogatásban részesül, a felzárkózást elősegítő megélhetési támogatás vagy a képzési támogatás folyósításának időtartama alatt
 
 a foglalkoztatást helyettesítő támogatás folyósítása szünetel.
 
@@ -841,7 +866,7 @@ kell ismét folyósítani.
   - ea) közfoglalkoztatásban nem vett részt,
   - eb) keresőtevékenységet – ideértve az egyszerűsített foglalkoztatásról szóló törvény szerint létesített munkaviszony keretében végzett, valamint a háztartási munkát is – nem folytatott,
   - ec) munkaerőpiaci programban nem vett részt,
-  - ed) az Flt. szerinti, legalább hat hónap időtartamra meghirdetett képzésben nem vett részt vagy ilyen képzésben való részvétele nincs folyamatban, vagy
+  - ed) az állami foglalkoztatási szerv által támogatott, legalább egy hónap időtartamú munkaerőpiaci képzésben nem vett részt vagy ilyen képzésben való részvétele nincs folyamatban, vagy
   - ee) a szociális szövetkezeti tagsági jogviszonya keretében a szociális szövetkezet közös termelésében közvetlenül nem működött közre.
 
 (2a) Ha a foglalkoztatást helyettesítő támogatásra jogosult személy a (2) bekezdés e) pontjában meghatározott kötelezettséget nem teljesíti és a felülvizsgálattal érintett időszakban legalább 30 napig igazoltan keresőképtelen volt, a járási hivatal a kötelezettség teljesítésére 60 napos határidőt ad.
@@ -1305,7 +1330,7 @@ a járási hivatal a kérelmet visszautasítja.
 
 (5) Az egészségbiztosítási szerv a tárolt adatokat a közgyógyellátásra való jogosultság megszűnését követő ötödik év elteltével törli a nyilvántartásból.
 
-50/D. § Az egészségbiztosítási szerv ellenőrzi a háziorvos, illetve a szakorvos közgyógyellátással kapcsolatos tevékenységét. Ha az egészségbiztosítási szerv az ellenőrzés alapján indokoltnak tartja a közgyógyellátásra jogosult személy egyéni gyógyszerkeretének felülvizsgálatát, azt a járási hivatalnál kezdeményezi.
+50/D. § Az egészségbiztosítási szerv ellenőrzi a háziorvos, a szakorvos, a gyógyszerész és az okleveles kiterjesztett hatáskörű ápoló közgyógyellátással kapcsolatos tevékenységét. Ha az egészségbiztosítási szerv az ellenőrzés alapján indokoltnak tartja a közgyógyellátásra jogosult személy egyéni gyógyszerkeretének felülvizsgálatát, azt a járási hivatalnál kezdeményezi.
 
 50/E. § (1) Az egészségbiztosítási szerv az elszámolási-nyilvántartási rendszerében az egyéni gyógyszerkeretet három havonta, egyenlő részletekben – első alkalommal a jogosultság kezdő időpontjával – nyitja meg. Az egyéni gyógyszerkeret év közbeni felülvizsgálata esetén az egészségbiztosítási szerv a módosított egyéni gyógyszerkeretnek az időarányos, a jogosultság időtartamából hátra levő időtartamra eső részét nyitja meg három havonta.
 
@@ -1367,7 +1392,7 @@ nem haladja meg, és családjának vagyona nincs.
 57. § (1) Szociális alapszolgáltatások
 
 - a) a falugondnoki és tanyagondnoki szolgáltatás,
-- b)
+- b) a Biztos Pont Ambulancia,
 - c) az étkeztetés,
 - d) a házi segítségnyújtás,
 - e) a családsegítés,
@@ -1394,7 +1419,7 @@ nyújtja.
 
 #### 57/A. §
 
-58. § (1) A jogszabályban meghatározott szakmai, módszertani feladatokat – a (2)–(7) bekezdésben foglalt kivétellel – a szociálpolitikai feladatok ellátására a Kormány rendeletében kijelölt szerv látja el.
+58. § (1) A jogszabályban meghatározott szakmai, módszertani feladatokat – a (2)–(7a) bekezdésben foglalt kivétellel – a szociálpolitikai feladatok ellátására a Kormány rendeletében kijelölt szerv látja el.
 
 (2) Az egyházi, valamint a nemzetközi szerződés alapján egyházi kiegészítő támogatásban részesülő nem állami fenntartó által fenntartott intézmények vonatkozásában a szociálpolitikáért felelős miniszter az egyház legfőbb szerve vagy a nem állami fenntartó képviselőjének javaslatára egyházi módszertani intézményt jelöl ki (a továbbiakban: kijelölt egyházi módszertani intézmény) ötéves időtartamra, amelynek elteltét követően az intézmény ismételten kijelölhető.
 
@@ -1425,6 +1450,8 @@ nyújtja.
 
 (7) A módszertani feladatok ellátására a szociálpolitikáért felelős miniszter egyedi támogatást nyújt.
 
+(7a) A Biztos Pont Ambulancia tevékenységével összefüggő szakmai, módszertani feladatokat a családpolitikáért felelős miniszter által a hozzátartozók közötti erőszak elleni fellépéssel összefüggésben kijelölt szervezet látja el.
+
 (8) A szociálpolitikai feladatok ellátására a Kormány rendeletében kijelölt központi költségvetési szerv alkalmazottainak jogviszonyára a munka törvénykönyvéről szóló törvény rendelkezéseit kell alkalmazni.
 
 58/A. § (1) A központi költségvetésről szóló törvényben biztosított támogatásra jogosult a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett szociális szolgáltató, szociális intézmény útján szociális szolgáltatást biztosító, közfeladatot ellátó egyházi fenntartó és – a központi költségvetésről szóló törvényben meghatározott – nem állami fenntartó.
@@ -1451,12 +1478,12 @@ a szociális szolgáltatások területi lefedettségét figyelembe vevő, jogsza
 - c) fejlesztő foglalkoztatás esetén,
 - d)
 - e) támogatott lakhatás esetén,
-- f) az államháztartásról szóló 2011. évi CXCV. törvény 14. § (3) bekezdése szerinti fejezetből finanszírozott szociális szolgáltató, intézmény (székhely, telephely) és az általa nyújtott szociális szolgáltatás, valamint az ehhez tartozó ellátotti létszám, férőhelyszám vagy feladatmutató esetén.
+- f) az államháztartásról szóló 2011. évi CXCV. törvény 14. § (3) bekezdése szerinti fejezetből finanszírozott, valamint a szolgáltatói nyilvántartásba 2026. december 1-jén bejegyzett, helyi önkormányzat vagy önkormányzati társulás által létrehozott, annak száz százalékos tulajdonában vagy alapítói joggyakorlása alatt álló nem állami fenntartó által nyújtott szociális szolgáltatás, ellátotti létszám, férőhelyszám vagy feladatmutató esetén.
 
 (2c) A rendelkezésre álló kapacitástól függetlenül be kell fogadni
 
-- a) a népkonyha, valamint a szenvedélybetegek és a pszichiátriai betegek részére nyújtott nappali ellátás kivételével azt a szociális szolgáltatást, ellátotti létszámot, férőhelyszámot, feladatmutatót, amelynek ellátására az egyházi fenntartó a települési önkormányzattal vagy társulással ellátási szerződést kötött, az ellátási szerződésben szereplő szolgáltatás, ellátotti létszám, férőhelyszám, feladatmutató erejéig,
-- b) azt a szociális szolgáltatót, intézményt (székhelyt, telephelyet), szociális szolgáltatást, ellátotti létszámot, férőhelyszámot, amelynek létrehozására vagy fejlesztésére a fenntartó, vagy a szociális szolgáltató, intézmény az Európai Uniótól, a Svájci Alapból, az EGT Alapból, a Norvég Alapból vagy a központi költségvetésből – a szociálpolitikáért felelős miniszter által közzétett közleményben meghatározott – pályázaton elnyert támogatásban részesül,
+- a) az étkeztetés, valamint a szenvedélybetegek és a pszichiátriai betegek részére nyújtott nappali ellátás kivételével azt a szociális szolgáltatást, ellátotti létszámot, férőhelyszámot, feladatmutatót, amelynek ellátására az egyházi fenntartó a települési önkormányzattal vagy társulással ellátási szerződést kötött – ide nem értve a fenntartóváltozáshoz, fenntartók közötti szolgáltatás, ellátotti létszám, férőhelyszám vagy feladatmutató átadásához kötődő ellátási szerződést –, az ellátási szerződésben szereplő szolgáltatás, ellátotti létszám, férőhelyszám, feladatmutató erejéig,
+- b) azt a szociális szolgáltatót, intézményt (székhelyt, telephelyet), szociális szolgáltatást, ellátotti létszámot, férőhelyszámot, amelynek létrehozására vagy fejlesztésére a fenntartó, vagy a szociális szolgáltató, intézmény az Európai Uniótól, a Svájci Alapból, az EGT Alapból, a Norvég Alapból, a központi költségvetésből vagy a fővárosi önkormányzat által kiírt – a szociálpolitikáért felelős miniszter által közzétett közleményben meghatározott – pályázaton elnyert támogatásban részesül,
 - c) azt a szolgáltatói nyilvántartásba a kérelem benyújtását megelőzően is bejegyzett szociális szolgáltatót, intézményt, szociális szolgáltatást, ellátotti létszámot, férőhelyszámot, amely esetében szolgáltatói nyilvántartásba bejegyzett adatok módosítása költségvetési többletkiadást nem eredményez, és a módosítást kizárólag
   - ca) a fenntartó szociális szolgáltatói, intézményei közötti szétválás vagy egyesítés teszi szükségessé,
   - cb) ellátotti létszámnak vagy férőhelyszámnak a fenntartó szociális szolgáltatói, intézményei (székhelyei, telephelyei) közötti, illetve újonnan létesített szociális szolgáltatója, intézménye (székhelye, telephelye) javára történő átcsoportosítása teszi szükségessé, vagy
@@ -1468,9 +1495,9 @@ a szociális szolgáltatások területi lefedettségét figyelembe vevő, jogsza
 
 (2e) A (2c) bekezdés c) pontja szerinti esetben szétváláson, egyesítésen és átcsoportosításon az egyik intézményben, telephelyen történő ellátotti létszám-, férőhelyszám-csökkenéssel egyidejű, másik intézményben, telephelyen, újonnan létesített intézményben, telephelyen történő azonos mértékű ellátotti létszám-, férőhelyszám-növelést kell érteni.
 
-(2f) A szociálpolitikáért felelős miniszter az államháztartásért felelős miniszter egyetértésével indokolt esetben – évente két alkalommal – dönthet a szolgáltató, intézmény, ellátotti létszám, férőhelyszám, illetve feladatmutató befogadásának szükségességéről a (2c) és a (2d) bekezdésben foglaltakra tekintet nélkül, a költségvetési források, a területi lefedettség, a szükségletek és a szolgáltatói nyilvántartásból törölt kapacitások figyelembevételével. Indokolt eset különösen a megszűnt intézmény ellátottairól való gondoskodás, a területileg hiányzó szolgáltatás pótlása, valamint a máshol nem ellátható személyek ellátásának biztosítása. A kérelem benyújtásának naptári napként meghatározott határidejét a szociálpolitikáért felelős miniszter közleményben teszi közzé, és döntését – az államháztartásért felelős miniszter attól számított 30 napon belül közölt álláspontja alapján – attól számított 60 napon belül hozza meg. A szociálpolitikáért felelős miniszter az államháztartásért felelős miniszter egyetértése és a közzétett évi két időpontra tekintet nélkül 30 napon belül dönt, ha a befogadást költségvetési többletkiadással nem járó fenntartóváltozásra, fenntartók közötti szolgáltatás, ellátotti létszám, férőhelyszám vagy feladatmutató átadásra – ide nem értve a (2c) bekezdés c) pont ce) alpontját – tekintettel kérik.
+(2f) A szociálpolitikáért felelős miniszter az államháztartásért felelős miniszter egyetértésével indokolt esetben – évente két alkalommal – dönthet a szolgáltató, intézmény, ellátotti létszám, férőhelyszám, illetve feladatmutató befogadásának szükségességéről a (2c) és a (2d) bekezdésben foglaltakra tekintet nélkül, a költségvetési források, a területi lefedettség, a szükségletek és a szolgáltatói nyilvántartásból törölt kapacitások figyelembevételével. Indokolt eset különösen a megszűnt intézmény ellátottairól való gondoskodás, a területileg hiányzó szolgáltatás pótlása, valamint a máshol nem ellátható személyek ellátásának biztosítása. A kérelem benyújtásának naptári napként meghatározott határidejét a szociálpolitikáért felelős miniszter közleményben teszi közzé, és döntését – az államháztartásért felelős miniszter attól számított 30 napon belül közölt álláspontja alapján – attól számított 60 napon belül hozza meg. A szociálpolitikáért felelős miniszter az államháztartásért felelős miniszter egyetértése és a közzétett évi két időpontra tekintet nélkül 30 napon belül dönt, ha a befogadást költségvetési többletkiadással nem járó, a szolgáltatói nyilvántartásban történő adatmódosításra, különösen fenntartóváltozásra, fenntartók közötti szolgáltatás, ellátotti létszám, férőhelyszám vagy feladatmutató átadásra – ide nem értve a (2c) bekezdés c) pont ce) alpontját – tekintettel kérik.
 
-(2g)
+(2g) A (2c) bekezdés b) pontjában meghatározott esetben a fővárosi önkormányzat a pályázati felhívását a közzétételét megelőzően egyezteti a szociálpolitikáért felelős miniszterrel, ha az szociális szolgáltatás fejlesztésére irányul.
 
 (2h) A szociálpolitikáért felelős miniszter szociális alapszolgáltatás esetén a befogadást kormányrendeletben foglaltak szerint visszavonhatja, ha
 
@@ -1510,11 +1537,11 @@ ellátott személyek száma, teljesített feladatmutató, illetve betöltött f�
 
 (9) A kincstár az egyházi fenntartók és a nem állami fenntartók – a központi költségvetésről szóló törvényben biztosított – támogatásával kapcsolatos eljárását felfüggesztheti, ha az ügy érdemi eldöntése olyan kérdés előzetes elbírálásától függ, amelyben
 
-- a) a kincstár más – az egyházi fenntartónak, nem állami fenntartónak a központi költségvetésről szóló törvényben biztosított támogatásának elszámolásával és ellenőrzésével kapcsolatos – eljárása,
-- b) a működést engedélyező szerv eljárása, vagy
+- a) a kincstár más – az egyházi fenntartónak, nem állami fenntartónak a központi költségvetésről szóló törvényben biztosított támogatásával kapcsolatos – eljárása, vagy azzal kapcsolatos közigazgatási per,
+- b) a működést engedélyező szerv eljárása, vagy azzal kapcsolatos közigazgatási per, vagy
 - c) a fenntartó tevékenységével vagy a szociális szolgáltató, szociális intézmény működésével összefüggő büntetőeljárás
 
-van folyamatban. A kincstár az eljárását legfeljebb az a)–c) pont szerinti eljárás befejezéséig – ideértve a jogorvoslati eljárást és a megismételt eljárást is – függesztheti fel.
+van folyamatban. A kincstár az eljárását legfeljebb az e bekezdés szerinti eljárás befejezéséig – ideértve a másodfokú eljárást, a közigazgatási pert és a megismételt eljárást is – függesztheti fel.
 
 58/B. § (1)
 
@@ -1528,14 +1555,15 @@ van folyamatban. A kincstár az eljárását legfeljebb az a)–c) pont szerinti
 
 59. § (1) Az alapszolgáltatások megszervezésével az állam és a települési önkormányzat segítséget nyújt a szociálisan rászorulók részére saját otthonukban és lakókörnyezetükben önálló életvitelük fenntartásában, valamint egészségi állapotukból, mentális állapotukból vagy más okból származó problémáik megoldásában.
 
-(2) A szociális szolgáltató, illetve intézmény együttműködik az ellátási területén működő szociális, gyermekjóléti-gyermekvédelmi, egészségügyi, oktatási és munkaügyi szolgáltatókkal, intézményekkel, így különösen
+(2) A szociális szolgáltató, illetve intézmény együttműködik az ellátási területén működő szociális, gyermekjóléti-gyermekvédelmi, áldozatsegítő, egészségügyi, oktatási és munkaügyi szolgáltatókkal, intézményekkel, így különösen
 
 - a) az otthonápolási szolgálattal,
 - b) a pártfogó felügyelői szolgálattal, valamint a büntetés-végrehajtási szervezetnél működő pártfogó felügyelőkkel,
-- c) fogyatékos személy ellátása esetén a gyógypedagógiai, nevelési szakszolgálatokkal és a fogyatékos személyek segítő, érdekvédelmi szervezeteivel,
-- d) pszichiátriai beteg és szenvedélybeteg esetén a háziorvossal és a kezelőorvossal.
+- c) fogyatékos személy ellátása esetén a pedagógiai szakszolgálatokkal és a fogyatékos személyek segítő, érdekvédelmi szervezeteivel,
+- d) pszichiátriai beteg és szenvedélybeteg esetén a háziorvossal és a kezelőorvossal,
+- e) a bűncselekmények áldozatainak segítéséről és az állami kárenyhítésről szóló törvény szerinti érdekérvényesítés elősegítésével összefüggő feladatokat ellátó áldozatsegítő szolgálattal.
 
-(3)
+(3) A Biztos Pont Ambulancia – a (2) bekezdéstől eltérően – a Gyvt. 17. § (1) bekezdése szerinti intézményekkel és személyekkel működik együtt.
 
 (4) A szociális alapszolgáltatást nyújtó személy – külön jogszabályban meghatározott esetekben – gondozási tervet készít az egyes ellátottak részére nyújtott szolgáltatások formáiról, rendszerességéről, időtartamáról.
 
@@ -1638,7 +1666,7 @@ miatt.
 
 64. § (1) A családsegítés a szociális vagy mentálhigiénés problémák, illetve egyéb krízishelyzet miatt segítségre szoruló személyek, családok számára az ilyen helyzethez vezető okok megelőzése, a krízishelyzet megszüntetése, valamint az életvezetési képesség megőrzése céljából nyújtott szolgáltatás.
 
-(2) A családok segítése érdekében veszélyeztetettséget és krízishelyzetet észlelő jelzőrendszer működik. A jegyző, a járási hivatal, továbbá a szociális, egészségügyi szolgáltató, intézmény, valamint a pártfogói felügyelői és a jogi segítségnyújtói szolgálat jelzi, az egyesületek, az alapítványok, a vallási közösségek és a magánszemélyek jelezhetik a családsegítést nyújtó szolgáltatónak, intézménynek, ha segítségre szoruló családról, személyről szereznek tudomást.
+(2) A családok segítése érdekében veszélyeztetettséget és krízishelyzetet észlelő jelzőrendszer működik. A jegyző, a járási hivatal, továbbá a szociális, egészségügyi szolgáltató, intézmény, valamint a pártfogói felügyelői, az áldozatsegítő és a jogi segítségnyújtói szolgálat jelzi, az egyesületek, az alapítványok, a vallási közösségek és a magánszemélyek jelezhetik a családsegítést nyújtó szolgáltatónak, intézménynek, ha segítségre szoruló családról, személyről szereznek tudomást.
 
 (3) A (2) bekezdés szerint kapott jelzés alapján a családsegítést nyújtó szolgáltató, intézmény feltérképezi az ellátási területen élő szociális és mentálhigiénés problémákkal küzdő családok, személyek körét, és személyesen felkeresve tájékoztatja őket a családsegítés (4) bekezdésben megjelölt céljáról, tartalmáról.
 
@@ -1758,7 +1786,7 @@ együttműködik.
 
 (2) A szociálpolitikáért felelős miniszter regionális illetékességgel diszpécserközpontokat jelöl ki az utcai szociális munkát végző, jogszabályban meghatározott feltételeknek megfelelő szervezetek közül. A kijelölés visszavonásig szól.
 
-(3) A szociálpolitikáért felelős miniszter a –10 °C vagy annál alacsonyabb hőmérséklet, tartósan 27 °C feletti napi középhőmérséklet vagy egyéb időjárási körülmények esetén a meteorológiai szolgálat második szintű veszélyjelzése esetén a regionális diszpécserközpontokon keresztül vörös kód figyelmeztetést ad ki, amelynek ideje alatt a bentlakásos intézmények – a diszpécserközpont előzetes jelzése alapján – a szolgáltatói nyilvántartásba bejegyzett ellátási formájuktól, ellátási területüktől és férőhelyszámuktól függetlenül kötelesek az intézménybe érkező hajléktalan személynek élete és testi épsége megóvásához szükséges mértékben a pihenés, télen a melegedés lehetőségét biztosítani. Az ellátás ideje alatt intézményi jogviszony nem jön létre. A szociálpolitikáért felelős miniszter a Szociális Ágazati Portálon a vörös kód ideje alatt alkalmazandó eljárásrendet tesz közzé.
+(3) 0A szociálpolitikáért felelős miniszter a –10°C vagy annál alacsonyabb hőmérséklet, az egészségügyi államigazgatási szerv harmadfokú hőségriasztása vagy egyéb rendkívüli időjárási körülmények esetén a meteorológiai szolgálat második szintű veszélyjelzését figyelembe véve a regionális diszpécserközpontokon keresztül vörös kód figyelmeztetést ad ki, amelynek ideje alatt a bentlakásos intézmények – a diszpécserközpont előzetes jelzése alapján – a szolgáltatói nyilvántartásba bejegyzett ellátási formájuktól, ellátási területüktől és férőhelyszámuktól függetlenül kötelesek az intézménybe érkező hajléktalan személynek élete és testi épsége megóvásához szükséges mértékben a pihenés, télen a melegedés lehetőségét biztosítani. Az ellátás ideje alatt intézményi jogviszony nem jön létre. A szociálpolitikáért felelős miniszter a Szociális Ágazati Portálon a vörös kód ideje alatt alkalmazandó eljárásrendet tesz közzé.
 
 ### Nappali ellátás
 
@@ -1775,6 +1803,21 @@ részére biztosít lehetőséget a napközbeni tartózkodásra, társas kapcsol
 (3) A fenntartó a 92/B. § (1) bekezdésének c) pontja szerinti szakmai programban meghatározhatja, hogy az intézmény az (1) bekezdésben meghatározottak közül melyik ellátotti csoportokat látja el. Ez a rendelkezés nem érinti a 86. § (2) bekezdésének b)–d) pontja szerinti önkormányzatok ellátási kötelezettségét.
 
 (4) A gyermekek napközbeni ellátása keretében biztosított, Gyvt. szerinti gyermekétkeztetés szabályait kell alkalmazni a nappali intézményben ellátott fogyatékos gyermekek ellátása során nyújtott étkeztetésre.
+
+### Biztos Pont Ambulancia
+
+65/G. § (1) A Biztos Pont Ambulancia feladatellátásának célja a hozzátartozók közötti erőszak miatt alkalmazható távoltartásról szóló törvény szerint bántalmazottnak minősülő nagykorú személynek nyújtott traumatudatos szemléletű szolgáltatás, valamint az áldozattá válás megelőzése érdekében végzett támogató tevékenység biztosítása.
+
+(2) A Biztos Pont Ambulancia szociális segítségnyújtást, pszichológiai és jogi tanácsadást biztosít
+
+- a) a bántalmazás megszüntetéséhez,
+- b) a hozzátartozók közötti erőszak miatt kialakult krízishelyzetek kezeléséhez, azok megelőzéséhez,
+- c) a trauma feldolgozásához, és
+- d) a reintegrációs törekvések megvalósításához.
+
+(3) A Biztos Pont Ambulancia hozzátartozók közötti erőszak miatt kialakult krízishelyzet esetén segítséget nyújt a bántalmazottnak minősülő nagykorú személy és a vele egy háztartásban élő hozzátartozója lakhatási problémáinak megoldása érdekében a lakhatási lehetőségek felkutatásában és a lakhatás átmeneti megoldásában.
+
+(4) A Biztos Pont Ambulancia a hozzátartozók közötti erőszak megelőzése érdekében prevenciós és társadalmi szemléletformáló tevékenységet végez, amelynek keretében tájékoztatást nyújt a hozzátartozók közötti erőszak jeleinek felismeréséről és a segítségnyújtási lehetőségekről.
 
 ### III. CÍM — Szakosított ellátási formák
 
@@ -1947,7 +1990,7 @@ rehabilitációs intézménye.
 - a) a (3) bekezdés szerinti szociális szolgáltatást nyújtó szolgáltatóval, intézménnyel a szolgáltatási elem nyújtására kötött megállapodás útján,
 - b) a támogatott lakhatás részeként, a szakmai létszám és tárgyi feltételek teljesítésével,
 - c) a szintén saját fenntartásában álló, (3) bekezdés szerinti szociális szolgáltatások útján, vagy
-- d) az (1) bekezdés d) pontja szerinti szolgáltatási elemekre kiterjedő tevékenységi köre szerinti működési feltételeknek megfelelő szervezet útján, az intézményi szolgáltatások intézményen kívüli szervezet által történő ellátásának szabályai szerint
+- d) az (1) bekezdés d) pontja szerinti szolgáltatási elemekre azonosítható módon kiterjedő tevékenységi köre szerinti működési feltételeknek megfelelő szervezet útján, az intézményi szolgáltatások intézményen kívüli szervezet által történő ellátásának szabályai szerint
 
 biztosíthatja.
 
@@ -1965,7 +2008,7 @@ biztosíthatja.
 
 nyújtására a szolgáltatói nyilvántartásba bejegyzés alapján jogosult szervezet útján lehet biztosítani.
 
-(4) A (2) bekezdés d) pontja szerinti esetben a szolgáltatási elemek olyan, a tevékenységi köre szerinti, a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett szervezet útján láthatóak el, amelynek szolgáltatói nyilvántartásba bejegyzett adatai között azonosíthatóan szerepel az (1) bekezdés d) pontja szerinti tevékenység megnevezése.
+(4)
 
 (5) A lakhatási szolgáltatás
 
@@ -2103,7 +2146,7 @@ biztosítható.
 - a) a harmincezer főnél nagyobb állandó lakosságszámú településeken a fogyatékos személyek gondozóháza, a pszichiátriai betegek és szenvedélybetegek átmeneti otthona megszervezéséről és fenntartásáról,
 - b) a fővárosban a pszichiátriai betegek, a szenvedélybetegek, fogyatékos személyek szakosított ellátásának a megszervezéséről és fenntartásáról,
 - c) a megye területén a szakosított ellátások megszervezéséről és fenntartásáról, azzal, hogy a megyei jogú város területére is kiterjedően köteles gondoskodni azokról az ellátásokról, amelyek megszervezésére a megyei jogú város a 90. § (2) bekezdése alapján nem köteles,
-- d) a megye területén a támogatott lakhatás megszervezéséről és fenntartásáról,
+- d) a főváros és a megye területén a támogatott lakhatás megszervezéséről és fenntartásáról,
 - e) a fejlesztő foglalkoztatásról.
 
 (2) A fővárosi önkormányzat köteles gondoskodni
@@ -2115,7 +2158,7 @@ biztosítható.
 
 #### 88/A. §
 
-89. § (1) A települési önkormányzatok ellátási kötelezettsége a település lakosságára, valamint a településen életvitelszerűen tartózkodó hajléktalanokra terjed ki, kivéve, ha az intézményt társulás keretében más önkormányzattal közösen tartják fenn, vagy az intézménnyel nem rendelkező önkormányzattal kötött szerződésben a fenntartó az ellátást más önkormányzat lakosaira kiterjedően is vállalta.
+89. § (1) A települési önkormányzatok ellátási kötelezettsége a település lakosságára, valamint – a hajléktalan személy lakóhelyének vagy tartózkodási helyének vizsgálata nélkül – a településen tartózkodó hajléktalanokra terjed ki, kivéve, ha az intézményt társulás keretében más önkormányzattal közösen tartják fenn, vagy az intézménnyel nem rendelkező önkormányzattal kötött szerződésben a fenntartó az ellátást más önkormányzat lakosaira kiterjedően is vállalta.
 
 (2) Ha az (1) bekezdésben foglaltak szerint az intézmény ellátási területe a fenntartó önkormányzat illetékességi területét meghaladja, az intézmény keretében nyújtott szolgáltatásokat — eltérő megállapodás hiányában — valamennyi beutalt részére azonos feltételekkel kell biztosítani.
 
@@ -2179,7 +2222,12 @@ rendeletet alkot.
 
 (3) A legalább kétezer lakosú települési önkormányzat a településen, fővárosban élő szociálisan rászorult személyek részére biztosítandó szolgáltatási feladatok meghatározása érdekében – jogszabályban meghatározottak szerint – szolgáltatástervezési koncepciót készít. Amennyiben a települések egyes szociális feladataikat társulás keretében látják el, e szolgáltatások tekintetében a szolgáltatástervezési koncepciót a társulás készíti el.
 
-(4)
+(4) A települési önkormányzat a család- és gyermekjóléti szolgálat bevonásával, a közfeladat-ellátásával összefüggésben rendelkezésére álló adatokat is figyelembe véve, a területén – bejelentett lakó- vagy tartózkodási hellyel vagy ezek hiányában – élő,
+
+- a) a hajléktalanná válás veszélyével fenyegető, vagy
+- b) a téli krízisidőszakban az életet, testi épséget veszélyeztető
+
+krízishelyzetbe került – különös tekintettel a család- és gyermekjóléti szolgálat, központ látókörében lévő – személyek helyzetét nyomon követi, és évente október 15-éig intézkedési tervet készít a hajléktalanná válásuk megelőzésével és a téli krízisidőszak krízishelyzeteinek kezelésével kapcsolatos feladatokról. A család- és gyermekjóléti szolgálat a krízishelyzetben lévő személyek, családok élethelyzetének feltárása érdekében – hozzájárulásuk esetén – környezettanulmányt készít.
 
 (5)
 
@@ -2339,7 +2387,7 @@ kell törölni.
 
 (4a) A szolgáltatói nyilvántartás adatai a Gyvt.-ben meghatározott adatok kivételével nyilvánosak, és a történeti állományba tartozó adatok kivételével a Szociális Ágazati Portálon hozzáférhetők.
 
-(4b)
+(4b) A szociálpolitikáért felelős miniszter a rendszerszintű problémák és hiányosságok feltárása, illetve az ágazati irányítói feladatköre ellátása céljából jogszabályban meghatározottak szerint átfogó vizsgálatot folytathat a szociális szolgáltatónál, szociális intézményben, ha felmerül, hogy a szociális szolgáltatás nyújtása súlyosan sérti az igénybevevők jogait, érdekeit. A szociálpolitikáért felelős miniszter a vizsgálat lefolytatása érdekében, az ahhoz szükséges mértékben és időtartamig az igénybevevők személyes adatait megismerheti és kezelheti.
 
 (4c) A szociális szolgáltatót, szociális intézményt (székhelyet, telephelyet) a jogszabályokban és a szolgáltatói nyilvántartásban foglaltaknak megfelelően kell működtetni, amelyet a működést engedélyező szerv ellenőriz. Ha a szociális szolgáltató, szociális intézmény (székhely, telephely) működése nem felel meg a jogszabályokban vagy a szolgáltatói nyilvántartásban foglaltaknak, a működést engedélyező szerv
 
@@ -2359,7 +2407,9 @@ kell törölni.
 (5) Az intézményben ellátottak száma egyetlen napon sem haladhatja meg
 
 - a) nappali intézmény esetén – a nappali melegedő kivételével – a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett férőhelyszám száztíz százalékát,
-- b) bentlakásos intézmény esetén a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett férőhelyszám százöt százalékát, éves átlagban pedig a férőhelyszám száz százalékát. Ha az intézményben egymást követő hatvan napot meghaladóan a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett férőhelyszámnál több személyt látnak el, a fenntartó köteles kérelmezni a szolgáltatói nyilvántartásba bejegyzett adatok módosítását.
+- b) bentlakásos intézmény esetén – az éjjeli menedékhely esetében a téli krízisidőszak kivételével – a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett férőhelyszám százöt százalékát,
+
+éves átlagban pedig a férőhelyszám száz százalékát. Ha az intézményben egymást követő hatvan napot meghaladóan a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett férőhelyszámnál több személyt látnak el, a fenntartó köteles kérelmezni a szolgáltatói nyilvántartásba bejegyzett adatok módosítását.
 
 (6) Házi segítségnyújtás és a szociális étkeztetés esetében az ellátottak száma éves átlagban nem haladhatja meg a szolgáltatói nyilvántartásba véglegessé vált döntéssel bejegyzett ellátotti létszám száz százalékát.
 
@@ -2524,6 +2574,7 @@ dönt.
 - f) hajléktalanok nappali melegedője,
 - g) hajléktalanok éjjeli menedékhelye,
 - h) ha az ellátás időtartama a 30 napot nem haladja meg, hajléktalanok átmeneti szállása
+- i) a Biztos Pont Ambulancia szolgáltatása
 
 esetén.
 
@@ -2629,7 +2680,7 @@ való jogra.
 - h) amennyiben az ellátottak meghatározott körét érintő jogsértés fennállását észleli, intézkedés megtételét kezdeményezheti a hatáskörrel és illetékességgel rendelkező hatóságok felé,
 - i) a korlátozó intézkedésekre, eljárásokra vonatkozó dokumentációt megvizsgálhatja.
 
-(3) Az ellátottjogi képviselőt a szociálpolitikáért felelős miniszter által vezetett minisztérium foglalkoztatja.
+(3) Az ellátottjogi képviselőt a Kormány rendeletében kijelölt szerv foglalkoztatja.
 
 (4) A személyes gondoskodást nyújtó szociális intézmény vezetője az ellátottakat tájékoztatja az ellátottjogi képviselő által nyújtható segítségadás lehetőségéről, az ellátottjogi képviselő elérhetőségéről.
 
@@ -2655,34 +2706,30 @@ való jogra.
 (11) Azt a tényt, hogy a (10) bekezdés szerinti kizáró ok nem áll fenn,
 
 - a) az ellátottjogi képviselői munkakör betöltésére pályázatot benyújtó személy a pályázat benyújtásával egyidejűleg,
-- b) az ellátottjogi képviselő – tevékenysége gyakorlásának időtartama alatt – az ellátottjogi képviselet céljára létrehozott szervezet vezetőjének írásbeli felhívására, a felhívástól számított tizenöt munkanapon belül, ha e határidőn belül az ellátottjogi képviselőn kívül álló ok miatt nem lehetséges, az ok megszűnését követően haladéktalanul hatósági bizonyítvánnyal igazolja.
+- b) az ellátottjogi képviselő – tevékenysége gyakorlásának időtartama alatt – az ellátottjogi képviselőt foglalkoztató szerv vezetőjének írásbeli felhívására, a felhívástól számított tizenöt munkanapon belül, ha e határidőn belül az ellátottjogi képviselőn kívül álló ok miatt nem lehetséges, az ok megszűnését követően haladéktalanul hatósági bizonyítvánnyal igazolja.
 
-(12) Az ellátottjogi képviselet céljára létrehozott szervezet vezetője az ellátottjogi képviselő tevékenysége gyakorlásának időtartama alatt írásban, a mulasztás jogkövetkezményeinek ismertetésével felhívhatja az ellátottjogi képviselőt annak igazolására, hogy vele szemben a (10) bekezdés szerinti kizáró ok nem áll fenn. Ha az ellátottjogi képviselő igazolja, hogy vele szemben nem áll fenn a (10) bekezdés szerinti kizáró ok, az ellátottjogi képviselet céljára létrehozott szervezet az igazolás céljából a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány kiadása iránti eljárásért megfizetett igazgatási szolgáltatási díjat az ellátottjogi képviselő részére megtéríti.
+(12) Az ellátottjogi képviselőt foglalkoztató szerv vezetője az ellátottjogi képviselő tevékenysége gyakorlásának időtartama alatt írásban, a mulasztás jogkövetkezményeinek ismertetésével felhívhatja az ellátottjogi képviselőt annak igazolására, hogy vele szemben a (10) bekezdés szerinti kizáró ok nem áll fenn. Ha az ellátottjogi képviselő igazolja, hogy vele szemben nem áll fenn a (10) bekezdés szerinti kizáró ok, az ellátottjogi képviselőt foglalkoztató szerv az igazolás céljából a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány kiadása iránti eljárásért megfizetett igazgatási szolgáltatási díjat az ellátottjogi képviselő részére megtéríti.
 
-(13) Az ellátottjogi képviselő megbízatását az ellátottjogi képviselet céljára létrehozott szervezet vezetője megszünteti, ha
+(13) Az ellátottjogi képviselő megbízatását az ellátottjogi képviselőt foglalkoztató szerv vezetője megszünteti, ha
 
 - a) az ellátottjogi képviselő a (11) bekezdés b) pontjában foglalt kötelezettségének az ismételt szabályszerű felhívástól számított tizenöt munkanapon belül sem tesz eleget, és nem bizonyítja, hogy a kötelezettség elmulasztása rajta kívül álló ok következménye, az ismételt felhívástól számított tizenötödik munkanapon,
-- b) ha a (10) bekezdésben meghatározott kizáró ok fennállását az ellátottjogi képviselet céljára létrehozott szervezet vezetője az igazolás céljából a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány tartalma alapján megállapítja, e megállapításnak az ellátottjogi képviselő részére történő kézbesítése napján.
+- b) ha a (10) bekezdésben meghatározott kizáró ok fennállását az ellátottjogi képviselőt foglalkoztató szerv vezetője az igazolás céljából a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány tartalma alapján megállapítja, e megállapításnak az ellátottjogi képviselő részére történő kézbesítése napján.
 
-(14) A (11) bekezdés alapján megismert személyes adatokat az ellátottjogi képviselet céljára létrehozott szervezet vezetője
+(14) A (11) bekezdés alapján megismert személyes adatokat az ellátottjogi képviselőt foglalkoztató szerv vezetője
 
 - a) az ellátottjogi képviselői munkakör betöltésére benyújtott pályázat elbírálásáig,
 - b) az ellátottjogi képviselő megbízatása megszűnéséig kezeli.
+
+(15) Az ellátottjogi képviselőt foglalkoztató szerv – az ellátottjogi képviselő foglalkoztatásával és a jogvédelmi tevékenység végzésére jogosult személyekkel kapcsolatos feladatok ellátása céljából – nyilvántartást vezet az ellátottjogi képviselőkről. A nyilvántartás tartalmazza az ellátottjogi képviselő családi és utónevét, születési nevét, születési helyét és idejét, az anyja születési családi és utónevét, működési területét és a képesítésére vonatkozó adatot. A nyilvántartásban külön kell feltüntetni azokat az ellátottjogi képviselőket, akik e tevékenységet végzik és azokat, akik jogszabályban meghatározott ellátottjogi tanfolyamot elvégezték, de a tevékenységet nem végzik. Az adatok nyilvántartásának szükségességét a bejegyzéstől számítva ötévente felül kell vizsgálni.
 
 ### A szociális szolgáltatást végzők jogai
 
 94/L. § (1) A szociális ágazatban foglalkoztatottak, vagy munkaviszonyban álló személyek esetében biztosítani kell, hogy a munkavégzéshez kapcsolódó megbecsülést megkapják, tiszteletben tartsák emberi méltóságukat és személyiségi jogaikat, munkájukat elismerjék, valamint a munkáltató megfelelő munkavégzési körülményeket biztosítson számukra.
 
-(2) Közfeladatot ellátó személynek minősül az alábbi munkaköröket betöltő személy:
+(2) Közfeladatot ellátó személynek minősül
 
-- a) a házi segítségnyújtást végző gondozó, ápoló;
-- b) a családsegítést és gyermekjóléti szolgáltatást végző munkatárs;
-- c) a támogató szolgálatot, a pszichiátriai betegek közösségi ellátását, a szenvedélybetegek ellátását végző segítő, gondozó, terápiás munkatárs, szociális munkatárs;
-- d) a hajléktalan személyek ellátását végző segítő és szociális munkatárs;
-- e) az előgondozással megbízott személy;
-- f) az intézményi ellátásban foglalkoztatott ápoló, vezető ápoló, szakápoló, vezető szakápoló, gondozó, szociális munkatárs, terápiás munkatárs, segítő, fejlesztő pedagógus;
-- g) a falu- és a tanyagondnok;
-- h) a támogatott lakhatásban foglalkoztatott esetfelelős munkatárs.
+- a) a szociális szolgáltatónál, intézményben szakmai vagy funkcionális munkakörben foglalkoztatott személy,
+- b) az ellátottjogi képviselő a feladatainak ellátásával összefüggő tevékenységével kapcsolatban.
 
 (3) A bentlakásos intézménynek rendelkeznie kell – a szolgáltatásban foglalkoztatottak védelme érdekében – az ellátást igénybevevők részéről esetlegesen felmerülő veszélyhelyzet kezelésére vonatkozó belső utasítással.
 
@@ -3094,6 +3141,7 @@ köteles megfizetni [az a)–e) pont alattiak a továbbiakban együtt: köteleze
 - f) hajléktalan személyek részére a nappali ellátást,
 - g) az éjjeli menedékhelyen biztosított ellátást,
 - h) a 84. § (3) bekezdésében meghatározott ellátást.
+- i) a Biztos Pont Ambulancia szolgáltatását.
 
 (2) Az (1) bekezdés szerinti szolgáltatások esetén intézményi térítési díjat nem kell megállapítani.
 
@@ -3442,7 +3490,7 @@ járul hozzá.
 
 ### A szakápolás átadásáról szóló megállapodás
 
-131/G. § (1) A feladatátadás és jogutódlás feltételeit, az átadás-átvétel időpontját, és az átvett vagyon körét az átadó és átvevő fenntartó, az átadó és befogadó intézmény, valamint a Nemzeti Egészségbiztosítási Alapkezelő területi szerve megállapodásban rögzítik.
+131/G. § (1) A feladatátadás és jogutódlás feltételeit, az átadás-átvétel időpontját, és az átvett vagyon körét az átadó és átvevő fenntartó, az átadó és befogadó intézmény, valamint az egészségbiztosító megállapodásban rögzítik.
 
 (2) Az (1) bekezdés szerinti megállapodást az átadás-átvétel időpontját megelőzően legalább 45 nappal kell megkötni.
 
@@ -3502,13 +3550,13 @@ járul hozzá.
 - k) a 3. § (3) és (4) bekezdésében meghatározott személyekre vonatkozó ellátások igénylésével, megállapításával, folyósításával, valamint az igényelbíráló szervek adatkezelésével kapcsolatos részletes szabályokat;
 - l) a rehabilitációs intézményekben elhelyezettek utógondozási feladatainak részletes szabályait;
 - m) a tartós ápolást végzők időskori támogatásának igénylésére, megállapítására és folyósítására vonatkozó szabályokat;
-- n) a szociális hatóság, a 24/C. § szerinti jogi személy és a szociális szakértői szerv kijelölését;
+- n) a szociális hatóság, a 24/C. § szerinti Gondosóra program végrehajtására kijelölt jogi személy és a szociális szakértői szerv kijelölését, továbbá a Gondosóra program célcsoportját, a program keretében nyújtott szolgáltatások körét, igénybevételük feltételeit és rendjét, a Gondosóra program végrehajtásának részletes szabályait, a Gondosóra program végrehajtására kijelölt jogi személy feladatait, valamint a Gondosóra program végrehajtásában közreműködő állami szervek és állami tulajdonban álló gazdasági társaságok kijelölését, továbbá a program végrehajtásában közreműködő szervezetek és szolgáltatók feladatait, együttműködésük, adatszolgáltatásuk, a személyes adatokhoz való hozzáférés és az adatfeldolgozói közreműködés részletes eljárási szabályait;
 - o) a szociális alapszolgáltatást és a szociális szakosított ellátást nyújtó intézménynél, szolgáltatónál foglalkoztatott személyek tekintetében a Kjt. illetményrendszerétől való eltérés és ennek végrehajtásának szabályait;
 - p) a fejlesztő foglalkoztatás finanszírozásának rendjére vonatkozó részletes szabályokat;
 - q) a személyes gondoskodás igénybevételével kapcsolatos eljárásokban közreműködő szakértőkre, szakértői szervekre vonatkozó részletes szabályokat;
 - r) a szociális intézményekben ellátott személyek állapotának felülvizsgálatára, a rehabilitációs alkalmassági vizsgálatra, a fogyatékos személyek alapvizsgálatára, valamint a komplex szükségletfelmérésre vonatkozó szabályokat;
 - s) a bírság megállapításának és megfizetésének részletes eljárási szabályait;
-- t)
+- t) az ellátottjogi képviselőt foglalkoztató szerv kijelölését, a foglalkoztató szerv feladat- és hatáskörét, az ellátottjogi képviselő foglalkoztatására vonatkozó szabályokat, az ellátottjogi képviselő jogállását és eljárását, a jogviszonyára, a képzettségére, a tevékenysége végzésének feltételeire, az összeférhetetlenségére vonatkozó szabályokat, a foglalkoztató szervre vonatkozó részletes szabályokat, az ellátottjogi képviselői nyilvántartás vezetésének szabályait, továbbá az ellátottjogi képviselők képzésére, továbbképzésére vonatkozó szabályokat;
 - u) az egyházi kiegészítő támogatás megtérítésének részletes szabályait;
 - v) a szükség-, veszély- vagy katasztrófahelyzetből eredő kár esetén közcélú munkavégzés keretében ellátható helyreállítási feladatok körét, az e feladatokra fordítható költségvetési forrás összegét, valamint e forrás igénybevételének eljárásrendjét;
 - w) az új szolgáltatóknak, intézményeknek, szolgáltatásoknak, feladatmutatóknak, ellátotti létszámnak – ezen belül a személyi gondozásban ellátható személyek legmagasabb számának –, illetve férőhelyszámnak a szolgáltatások területi lefedettségét figyelembe vevő finanszírozási rendszerbe történő befogadására és annak visszavonására vonatkozó részletes szabályokat;
@@ -3655,6 +3703,8 @@ járul hozzá.
 
 (2) A Módtv2.-vel módosított 39. § (1) bekezdése hatálybalépését megelőző napon hatályos 39. § (1) bekezdése alapján gyermekek otthongondozási díjában részesülő hozzátartozó jogosultsága az e törvény szerinti – 39. § (1a) bekezdésén kívüli – jogosultsági feltételek fennállásáig nem szüntethető meg.
 
+134/M. § Az innovatív és digitális államot érintő egyes törvények módosításáról szóló 2026. évi CVII. törvénnyel megállapított 24/C. §-t 2027. január 1-jétől a Gondosóra programban 2027. január 1-jét megelőzően már részt vevő személyekre, valamint a velük összefüggésben 2027. január 1-jétől végzett adatkezelésre is alkalmazni kell.
+
 135. § E törvénynek a területi államigazgatási szervezetrendszer átalakításával összefüggő egyes törvények módosításáról szóló 2015. évi VIII. törvénnyel megállapított 45. § (2a) bekezdését a 2015. február 28-án hatályos 43/B. § alapján 2015. március 1-jét megelőző kezdő időponttal megállapított és 2015. március 1-jétől települési támogatásként nyújtott méltányossági ápolási díjra is alkalmazni kell.
 
 135/A. § A 2020. július 1-jét megelőző időszakra szerzett jövedelem figyelembevétele során a 2020. június 30-án hatályos 4. § (1c) bekezdését kell alkalmazni.
@@ -3769,7 +3819,13 @@ kell elvégezni.
 
 140/J. § A 2012. január 1-jét megelőző időponttól megállapított foglalkoztatást helyettesítő támogatás esetében első alkalommal a 2012. január hónapra járó, február hónapban folyósított ellátást kell a Magyarország 2012. évi költségvetését megalapozó egyes törvények módosításáról szóló 2011. évi CLXVI. törvénnyel megállapított 35. § (4) bekezdés szerinti összegben folyósítani.
 
-#### 140/K. §
+140/K. § A 2027. január 1-jén az e törvény szerint fennálló időskorúak járadékára, aktív korúak ellátására, közgyógyellátásra, valamint egészségügyi szolgáltatásra való jogosultság felülvizsgálata során, és az egészségügyi szolgáltatásra, valamint normatív közgyógyellátásra való jogosultság lejárta miatt benyújtott új kérelem elbírálása során 2027. december 31-éig a jövedelemvizsgálatot úgy kell lefolytatni, hogy
+
+- a) az egyes törvényeknek az alacsony összegű nyugellátások és egyes más ellátások emelésével összefüggő módosításáról szóló törvény vagy az alacsony összegű nyugellátások és egyes más ellátások emeléséről, valamint egyes kapcsolódó kormányrendeletek módosításáról szóló kormányrendelet alapján megemelt ellátások esetén a 2026 decemberére járó havi ellátási összeget,
+- b) a Magyarország 2027. évi központi költségvetéséről szóló 2026. évi XC. törvény alapján megemelt ápolási díj esetén a 2026 decemberére járó havi ellátási összeget,
+- c) az egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról szóló 2026. évi LXXVII. törvény alapján megemelt családi pótlék esetén a 2026 novemberére járó havi ellátási összeget
+
+kell figyelembe venni.
 
 140/L. § (1) A megváltozott munkaképességű személyek ellátásairól és egyes törvények módosításáról szóló 2011. évi CXCI. törvénnyel megállapított 25. § (3) bekezdés a) pont ad) alpontjában és 38. § (1) bekezdésében foglaltakat a 2012. január 1-jét követően benyújtott kérelmek esetében kell alkalmazni.
 

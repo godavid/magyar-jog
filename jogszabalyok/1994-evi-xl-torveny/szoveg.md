@@ -16,9 +16,9 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 
 (3) Az Akadémia akadémikus tagjai köztestületi jogaikat közvetlen részvétel útján, a nem akadémikus köztestületi tagok pedig – a jelen törvényben és az Akadémia Alapszabályában (a továbbiakban: Alapszabály) meghatározott módon – képviselet útján gyakorolják.
 
-(4) Az Akadémia mint köztestület közfeladatainak ellátását érintő jogszabályok, állami programok és intézkedések előkészítésekor az Akadémia véleményét ki kell kérni.
+(4) Az Akadémia mint köztestület, valamint az akadémiai kutatóhálózat működésének feltételeit és közfeladataik ellátását közvetlenül érintő jogszabályok, stratégiai programok és intézkedések előkészítésekor az Akadémia véleményét ki kell kérni.
 
-2. § (1) Az Akadémia az e törvényben meghatározott feladatainak ellátása céljából közfinanszírozású intézményeket létesít és működtet, amelyek felett irányítási jogot gyakorol, valamint – a 23. § (6) bekezdésében foglaltak szerint – gazdasági társaságokat létesíthet, amelyek tulajdonosi jogát gyakorolja. Az Akadémia a tudományért, művészetért tevékenykedő más szervezeteket is támogathat.
+2. § (1) Az Akadémia az e törvényben meghatározott feladatainak ellátása céljából közfinanszírozású intézményeket létesít és működtet, amelyek felett irányítási jogot gyakorol, alapítói jogot gyakorol a közfinanszírozású akadémiai kutatóhálózat felett a Magyar Tudományos Akadémia Kutatóhálózatát szabályozó törvényben meghatározott feltételek szerint, valamint – a 23. § (6) bekezdésében foglaltak szerint – gazdasági társaságokat létesíthet, amelyek felett tulajdonosi jogokat gyakorol. Az Akadémia a tudományért, művészetért tevékenykedő más szervezeteket is támogathat.
 
 (2) Az Akadémia a központi költségvetésben önálló fejezetet alkot.
 
@@ -31,7 +31,7 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 3. § (1) Az Akadémia közfeladatai a következők:
 
 - a) támogatja a tudományok művelését és a tudományos kutatások végzését, támogatja a tudományos könyv- és folyóirat-kiadást;
-- b)
+- b) tudományos kutatások folytatása céljából alapítói jogokat gyakorol a közfinanszírozású akadémiai kutatóhálózat felett a Magyar Tudományos Akadémia Kutatóhálózatát szabályozó törvényben szabályozott módon,
 - c) tudományos minősítési rendszert működtet, melynek keretében a Magyar Tudományos Akadémia doktora (a továbbiakban: az MTA doktora) továbbá a Magyar Tudományos Akadémia levelező és rendes tagja címet adományoz, valamint felkérésre tudományos tevékenységet végző intézményt értékel. A címadományozás és értékelés szabályait az Akadémia szabályzatba foglalja;
 - d) a világban folyó és a hazai tudományos kutatások eredményeit és irányait rendszeresen értékeli, és ezzel kapcsolatosan javaslatokat fogalmaz meg;
 - e) az Országgyűlés vagy a Kormány kérésére a kompetenciájába tartozó kérdésekben – főleg a tudomány, az oktatás, a társadalom, a környezet és a gazdaság kérdéseiben – kinyilvánítja szakmai véleményét;
@@ -39,7 +39,7 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 - g) őrködik a tudományos közélet tisztaságán, a tudományos kutatás és a tudományos véleménynyilvánítás szabadságán;
 - h) megállapodásokat köt és kapcsolatokat tart fenn hazai, külföldi és nemzetközi tudományos intézményekkel és szervezetekkel, különösen akadémiákkal, felsőoktatási intézményekkel és az Európai Unió tudományos szervezeteivel;
 - i) kapcsolatot tart a külföldön élő magyar nyelvű és tárgyú tudományos kutatások művelőivel, támogatja a határon túli magyar tudományosságot;
-- j) tudományos programokat és konferenciákat szervez, pályázatokat ír ki;
+- j) tudományos programokat és konferenciákat szervez, pályázatokat ír ki, amely pályázatok bírálatát anonim szakértők végzik;
 - k) szorgalmazza és segíti a tudományos kutatások eredményeinek társadalmi és gazdasági hasznosítását;
 - l) felsőoktatási intézményekkel és közgyűjteményekkel kötött megállapodás alapján ezen intézményekben tudományos kutatócsoportokat tarthat fenn, valamint közreműködhet az oktatásban és a felsőoktatási intézményekben folyó doktori (PhD) képzésben;
 - m) a tudományos utánpótlást ösztöndíjrendszer fenntartásával segíti, amelynek fedezete az Akadémia költségvetésében elkülönítetten szerepel; kiemelkedő tudományos eredményeket elérő kutatók részére – saját forrásaiból vagy egyetemleges közérdekű kötelezettségvállalás alapján – határozott időre tudományos ösztöndíjat, díjakat alapíthat, díjkitűzést tehet, amelynek feltételeit és részletes rendjét az Akadémia szabályzatban állapítja meg;
@@ -48,7 +48,7 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 - p) elősegíti a fiatal kutatók tudományos életpályájának kialakítását;
 - q) közreműködik a kutatók és a társadalom közötti kapcsolat erősítésében.
 
-(1a) Az Akadémia feladata a tudományos kutatásról, fejlesztésről és innovációról szóló 2014. évi LXXVI. törvény (a továbbiakban: KFItv.) 42/B. § (5) bekezdésben, 46. § (1) bekezdésében és 2. mellékletében meghatározottak szerinti főhivatású kutatóhálózat elhelyezését, valamint a kutatóintézeti hálózat működtetését szolgáló, a Magyar Tudományos Akadémia tulajdonában és ezen kutatóhelyek használatában lévő vagyonelemek használati jogának a KFItv.-ben meghatározottak szerinti biztosítása.
+(1a)
 
 (2) Az Akadémia elnöke kétévenként beszámol az Országgyűlésnek az Akadémia munkájáról, és ennek érdekében rendszeresen felméri és értékeli az egyes tudományágak hazai eredményességét és nemzetközi megítélését.
 
@@ -159,11 +159,11 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 
 (4) A tudományos osztály ellátja az Akadémia közfeladataiból a tudományterületét érintő teendőket. Ezeket a feladatokat az Alapszabály rögzíti.
 
-(5)
+(5) A tudományos osztály kormányzati vagy akadémiai felkérésre részt vesz a tudományterületéhez tartozó közfinanszírozású akadémiai kutatóhálózat kutatási intézménye szakmai beszámolójának értékelésében.
 
 ### Az Akadémia Elnöksége és Vezetői Kollégiuma
 
-11. § (1) Az Akadémia Elnökségét (a továbbiakban: Elnökség) az elnök, az alelnökök, a tudományos osztályok elnökei, a hazai területi bizottságok elnökeinek egy – önmaguk közül választott – képviselője, a főtitkár, a főtitkárhelyettes, a Közgyűlés által választott három akadémikus és a Közgyűlés által választott három nem akadémikus közgyűlési képviselő alkotja. Elnöke az Akadémia elnöke. A három alelnök, a három választott akadémikus, a három választott nem akadémikus közgyűlési képviselő közül egy-egy képviseli a matematikát és a természettudományokat, az élettudományokat, valamint a társadalomtudományokat.
+11. § (1) Az Akadémia Elnökségét (a továbbiakban: Elnökség) az elnök, az alelnökök, a tudományos osztályok elnökei, a hazai területi bizottságok elnökeinek egy – önmaguk közül választott – képviselője, a főtitkár, a főtitkárhelyettes, a Közgyűlés által választott három akadémikus és a Közgyűlés által választott három nem akadémikus közgyűlési képviselő alkotja. Elnöke az Akadémia elnöke. A három alelnök, a három választott akadémikus és a három választott nem akadémikus közgyűlési képviselő közül egy-egy képviseli a matematikát és a természettudományokat, az élettudományokat, valamint a bölcsészet- és társadalomtudományokat. Az Akadémia Elnökségének tanácskozási jogú állandó meghívottja a Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületének elnöke.
 
 (2) Két Közgyűlés között az Elnökség az Akadémia döntéshozó testülete. Az Elnökség döntési jogkörét, működési rendjét és azt, hogy az Elnökség mely döntési jogköreit adhatja át a 12. §-ban meghatározott Vezetői Kollégiumnak, az Alapszabály tartalmazza. Az Elnökség a döntéseiért a Közgyűlésnek tartozik felelősséggel.
 
@@ -227,9 +227,9 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 
 ### Az Akadémia intézményei
 
-#### 17. §
+17. § Az Akadémia gyakorolja a Magyar Tudományos Akadémia Kutatóhálózat alapítói jogait. A joggyakorlás módját és feltételeit a Magyar Tudományos Akadémia Kutatóhálózatát szabályozó törvény, valamint az Akadémia belső szabályozása állapítja meg.
 
-#### 18. §
+18. § Az akadémiai kutatóhálózat szervezeti felépítését a Magyar Tudományos Akadémia Kutatóhálózatát szabályozó törvény határozza meg. Az akadémiai kutatóhálózat és annak jogi személy szervezeti egységei autonóm módon vesznek részt az Akadémia közfeladatainak megoldásában, önállóan is vállalnak közfeladatokat, továbbá egyéb tevékenységet is végeznek, amelyek nem veszélyeztethetik az e törvényben meghatározott közfeladataik ellátását. A Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületének elnöke a kutatóhálózat tudományos tevékenységéről évente beszámol az Akadémia évi rendes Közgyűlésének, gazdálkodásáról pedig az Akadémia Elnökségének.
 
 ### Az Akadémia egyéb intézményei
 
@@ -286,9 +286,13 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 
 (2) Az Akadémia költségvetésében a kiadási és a bevételi előirányzatok főösszegének évközi csökkentésére az Országgyűlés jogosult, kivéve az államháztartásról szóló 2011. évi CXCV. törvény 40. § (4) bekezdésében meghatározott intézkedéseket.
 
-(3)–(4)
+(3)
+
+(4)
 
 (5) Az Akadémia fejezet költségvetése külön előirányzatot tartalmaz a magyar tudományos közösségnek nemzetközi szervezetekkel szemben vállalt kötelezettségeire.
+
+(5a) Az Akadémiai fejezet költségvetése külön előirányzatot tartalmaz az akadémiai kutatóhálózat közfeladatainak finanszírozására, amelyet közfeladat-finanszírozási szerződés alapján vagy más módon, az államháztartási szabályok szerint bocsát az akadémiai kutatóhálózat, annak jogi személy szervezeti egységei rendelkezésére.
 
 (6) Az Akadémia fejezet irányítása alá tartozó akadémiai költségvetési szervek gazdálkodására az Áht.-ban és a kormányrendeletben foglalt, a központi költségvetési szervekre vonatkozó előírásokat kell alkalmazni az e törvényben foglalt eltérésekkel.
 
@@ -336,7 +340,7 @@ Ennek érdekében az Országgyűlés a következő törvényt alkotja:
 
 (2) Az Akadémia vagyonába tartozik az e törvény hatálybalépésével az Akadémiának átadott törzsvagyon és az állami vagyonról szóló 2007. évi CVI. törvény 69. § (1) bekezdése alapján az Akadémiának átadott vagyon (a továbbiakban: az Akadémia vagyona). Az Akadémia vagyonába tartoznak az ingatlanok, az immateriális javak (ideértve a szellemi tulajdont is), a tárgyi eszközök, a pénz, a befektetések és a részesedések is.
 
-(3) Az Akadémia az irányítása alá tartozó költségvetési szervekkel a vagyon használatba adásáról vagyonhasználati szerződést köt. A vagyonhasználati szerződés főbb tartalmi és formai elemeit az Alapszabály tartalmazza.
+(3) Az Akadémia az irányítása alá tartozó költségvetési szervekkel és más intézményekkel, valamint az alapítói joggyakorlásával működő jogi személlyel vagy annak jogi személy szervezeti egységeivel az általuk használt vagyonelem használatba adásáról vagyonhasználati szerződést köt. A vagyonhasználati szerződés főbb tartalmi és formai elemeit az Alapszabály tartalmazza. Az e bekezdés szerinti vagyonelemek rendelkezésre bocsátása nem minősül az általános forgalmi adóról szóló 2007. évi CXXVII. törvény szerinti szolgáltatásnyújtásnak.
 
 (4) Az akadémiai ingatlan vagyon értékesítéséhez – a Közgyűlés által elfogadott vagyongazdálkodási elvek figyelembevételével – az Elnökség, a gazdasági társaságokban lévő részesedés értékesítéséhez a Vezetői Kollégium tagjai több mint felének támogató szavazatával meghozott jóváhagyása szükséges. Az értékesítésről az Akadémia elnöke dönt.
 

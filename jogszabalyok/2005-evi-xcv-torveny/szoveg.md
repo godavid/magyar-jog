@@ -59,7 +59,7 @@ a következő törvényt alkotja:
 - 30. farmakovigilancia: a gyógyszerek biztonságossága érdekében a gyógyszer előny/kockázat viszonyát nyomon követő, a kockázat csökkentésére és az előnyök növelésére irányuló tevékenység,
 - 31. farmakovigilancia kockázatértékelési bizottság: az Európai Gyógyszerügynökség tudományos bizottsága,
 - 32. kockázatkezelési rendszer: azon farmakovigilancia-tevékenységek és -beavatkozások összessége, amelyek célja az adott gyógyszerrel kapcsolatos kockázatok azonosítása, jellemzése, megelőzése vagy csökkentése, beleértve az ilyen tevékenységek és beavatkozások hatékonyságának értékelését is,
-- 33. kockázatkezelési terv: a kockázatkezelési rendszer részletes leírása,
+- 33. kockázatkezelési terv: a kockázatkezelési rendszer részletes leírása, amely tartalmazza a gyógyszer biztonsági specifikációját, a farmakovigilancia-tervet, valamint a kockázatcsökkentő intézkedések – ideértve azok hatékonyságának értékelését is – leírását, a vonatkozó hatályos uniós iránymutatásoknak megfelelően,
 - 34. farmakovigilancia-rendszer: a farmakovigilanciai feladatok ellátásához alkalmazott rendszer, amely a forgalomba hozatali engedéllyel rendelkező gyógyszerek biztonságosságának figyelemmel kísérésére és előny/kockázat viszonyában bekövetkező változás felismerésére szolgál,
 - 35. farmakovigilanciarendszer-törzsdokumentáció: a forgalombahozatali engedély jogosultja által egy vagy több forgalomba hozatali engedéllyel rendelkező gyógyszer tekintetében alkalmazott farmakovigilancia-rendszer részletes leírása,
 - 36. koordinációs csoport: az emberi felhasználásra szánt gyógyszerek közösségi kódexéről szóló 2001/83/EK európai parlamenti és tanácsi irányelv 27. cikkében említett testület,
@@ -459,7 +459,7 @@ szerinti adatok tekintetében közhiteles hatósági nyilvántartásnak minősü
 
 (2g) A gyógyszerészeti államigazgatási szerv a honlapján közzéteszi a (2c) és (2e) bekezdés szerinti döntés kivonatát, valamint a (2f) bekezdés alapján a tényleges behozatal ténynek megtörténtét.
 
-(2h) Magyarországra forgalmazási céllal behozott gyógyszer külföldre történő értékesítése vagy kivitele esetén a gyógyszer-nagykereskedő 8 napon belül a gyógyszer mennyiségére vonatkozó adatszolgáltatást teljesít a gyógyszerészeti államigazgatási szerv részére.
+(2h) A magyarországi betegellátás céljára külföldről behozott vagy magyarországi betegellátás céljára Magyarországon gyártott gyógyszer külföldre történő értékesítése vagy kivitele esetén a gyógyszergyártó vagy a gyógyszer-nagykereskedő 8 napon belül a gyógyszer mennyiségére vonatkozó adatszolgáltatást teljesít a gyógyszerészeti államigazgatási szerv részére.
 
 (3) A gyógyszer-nagykereskedelmi engedély jogosultja köteles azon gyógyszereket beszerezni és forgalmazni, amelyek forgalmazására nagykereskedelmi tevékenységi engedélyt kapott.
 

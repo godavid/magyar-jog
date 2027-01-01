@@ -72,7 +72,7 @@ a következő törvényt alkotja:
 
 (4) A bevett egyház által ellátott alap- és egyéb közcélú tevékenység elősegítésére további központi költségvetési támogatás is adható, amelyet az Országgyűlés a bevett egyház által meghatározott célokra, a központi költségvetésről szóló törvényben állapít meg.
 
-(5) A (4) bekezdésben meghatározott támogatás jellegére és annak igénybevételére vonatkozó kérelmet a bevett egyház legfőbb szervének képviselője nyújtja be az egyházakkal való kapcsolattartás koordinációjáért felelős miniszterhez (a továbbiakban: miniszter).
+(5) A (4) bekezdésben meghatározott támogatás jellegére és annak igénybevételére vonatkozó kérelmet a bevett egyház legfőbb szervének képviselője nyújtja be a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszterhez (a továbbiakban: miniszter).
 
 8. § (1) A jogi személyiséggel rendelkező vallási közösségeket közcélú tevékenységük után megillető állami hozzájárulásokat a szakmai felügyeletet ellátó fejezetek költségvetésében kell megtervezni és a központi költségvetésről szóló törvény előírásai szerint a kincstár útján folyósítani. Az egyéb támogatásokat a központi költségvetésről szóló törvénynek a miniszter irányító szervi hatáskörébe tartozó fejezeti kezelésű előirányzatai között kell biztosítani.
 

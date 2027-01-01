@@ -123,6 +123,17 @@ E törvény célja a pénzügyi és egyéb szolgáltatók azonosítási feladat�
 
 (6) A nyilvántartó szerv a pénzmosás és a terrorizmus finanszírozása megelőzése és megakadályozása érdekében a nyilvántartott szervezetnek a tényleges tulajdonosi nyilvántartásban tárolt adatait a bizalmi vagyonkezelési jogviszony és a vagyonkezelő alapítványokról szóló törvény szerint létrejött tartós vagyonkezelési jogviszony megszűnésétől vagy az adatszolgáltató jogutód nélküli megszűnésétől számított 8 évig őrzi meg.
 
+7/A. § (1) A nyilvántartó szerv a 7. § (1) bekezdés szerinti adattovábbítással kapott adatokban ellenőrzi, hogy abban minden nyilvántartott szervezetre és a tényleges tulajdonosra vagy tényleges tulajdonosokra vonatkozóan szerepelnek a 4. § (1) bekezdés a)–g) pontja szerinti adatok.
+
+(2) A nyilvántartó szerv az adattovábbítást végző számlavezetőt az adattovábbítást követő 3 munkanapon belül
+
+- a) – amennyiben az adattovábbítás ellenőrzése során az (1) bekezdés szerinti adatok hiányát vagy nyilvánvaló adatlogikai hiba fennállását állapítja meg – felhívja az adatok pótlására vagy helyesbítésére, vagy
+- b) – pótlási és helyesbítési igény hiányában – tájékoztatja az adattovábbítás befogadásáról.
+
+(3) Az adathelyesbítésre felhívott számlavezető az adatok pótlását és helyesbítését soron kívül, de legkésőbb a felhívás kézhez vételét követő első adattovábbítás keretében elvégzi.
+
+(4) A nyilvántartó szerv a (2) bekezdés a) pontja szerinti felhívásokról minden harmadik hónap 15. napjáig összesített tájékoztatást küld a számlavezetők Pmt. szerinti felügyeleti hatóságának.
+
 #### 5. Hozzáférés a tényleges tulajdonosi nyilvántartásban tárolt adatokhoz
 
 8. § (1) Jogszabályban meghatározott feladatainak ellátása érdekében a hatóság, az ügyészség, az NVVH, a bíróság és a felügyeletet ellátó szerv az érintett adatszolgáltatók értesítése nélkül, haladéktalanul és ingyenesen, a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény (a továbbiakban: Dáptv.), illetve annak végrehajtási rendelete szerinti automatikus információátadásra vonatkozó követelményei alapján és a nyilvántartó szerv által meghatározott módon betekinthet a tényleges tulajdonosi nyilvántartásban tárolt valamennyi adatba, ideértve a 10–11. § szerinti jelzések alapján rögzített adatokat, a módosított korábbi adatokat, az adatbenyújtás és az adatváltoztatás időpontjára vonatkozó adatokat, valamint az adatbenyújtó és adatot változtató intézményre vonatkozó adatokat.
@@ -133,7 +144,13 @@ E törvény célja a pénzügyi és egyéb szolgáltatók azonosítási feladat�
 - b) a Bűnügyi Együttműködés Európai Uniós Ügynökségének (Europol) és az Európai Csalás Elleni Hivatalnak (OLAF), valamint
 - c) harmadik ország hatóságának, ügyészségének, bíróságának, felügyeletet ellátó szervének, ha az adatkezelés megfelel a harmadik országok részére történő adatátadásra vonatkozó szabályokban foglalt feltételeknek.
 
-(2a) Jogszabályban meghatározott feladatainak ellátása érdekében az európai uniós források felhasználásával kapcsolatos irányító hatósági, nemzeti hatósági, közreműködő szervezeti vagy audit hatósági feladatokat ellátó szerv, szervezet és az európai uniós források felhasználásáért felelős miniszter tevékenységének segítésére kijelölt minisztérium jogosult ingyenesen, a nyilvántartó szerv által meghatározott módon megismerni az általa a 4. § (1) bekezdés b) pontja szerinti adatokkal meghatározott nyilvántartott szervezet tényleges tulajdonosának 4. § (1) bekezdés g) pontja szerinti adatait, ideértve a módosított korábbi adatokat, ide nem értve a 10. § (2) bekezdése és 11. § (2) bekezdése szerint közölt adatokat és azok rögzítésének időpontját.
+(2a) Jogszabályban meghatározott feladatainak ellátása érdekében
+
+- a) az európai uniós források felhasználásával kapcsolatos irányító hatósági, nemzeti hatósági, közreműködő szervezeti vagy audit hatósági feladatokat ellátó szerv, szervezet,
+- b) az európai uniós források felhasználásában való közreműködésért felelős miniszter által vezetett minisztérium, és
+- c) a belső piaci médiaszolgáltatások közös keretének létrehozásáról és a 2010/13/EU irányelv módosításáról szóló, 2024. április 11-i 2024/1083 európai parlamenti és tanácsi rendeletben meghatározott nemzeti szabályozó hatóságot érintő feladatokat ellátó szerv
+
+jogosult ingyenesen, a nyilvántartó szerv által meghatározott módon megismerni az általa a 4. § (1) bekezdés b) vagy d) pontja szerinti adatokkal meghatározott nyilvántartott szervezet tényleges tulajdonosának 4. § (1) bekezdés g) pontja szerinti adatait, ideértve a módosított korábbi adatokat, ide nem értve a 10. § (2) bekezdése és 11. § (2) bekezdése szerint közölt adatokat és azok rögzítésének időpontját.
 
 (2b) Az európai uniós költségvetési források felhasználásának ellenőrzéséről szóló 2022. évi XXVII. törvényben (a továbbiakban: Eufetv.) meghatározott feladatainak ellátása érdekében az Integritás Hatóság jogosult ingyenesen, a 21/B. §-a szerinti regisztráció nélkül, közvetlen adatkapcsolat keretében átvenni az általa a 4. § (1) bekezdés b) vagy d) pontja szerinti adatokkal meghatározott, az Eufetv. IV. Fejezete hatálya alá tartozó adatszolgáltató tényleges tulajdonosának a tényleges tulajdonosi nyilvántartásban tárolt természetes személyazonosító adatait és lakcímadatát.
 
@@ -143,7 +160,7 @@ E törvény célja a pénzügyi és egyéb szolgáltatók azonosítási feladat�
 
 (5)
 
-(6) Harmadik személy – az adatszolgáltatáshoz kapcsolódó arányos díj fizetése ellenében – a nyilvántartó szerv által meghatározott módon egyedi adatszolgáltatás keretében – anélkül, hogy erről értesítenék az érintett jogi személyt vagy kapcsolódó jogviszonyban érdekelt személyeket – megismerheti az általa a 4. § (1) bekezdés b) pontja szerinti adatokkal meghatározott, az 1. § (1) és (2) bekezdése szerinti nyilvántartott szervezet tényleges tulajdonosának 4. § (1) bekezdés g) pontja szerinti adatait – ide nem értve a 10. § (2) bekezdése és 11. § (2) bekezdése szerint közölt adatokat, valamint a módosított korábbi adatokat, beleértve az azon jogi személyek vagy jogviszonyok tényleges tulajdonosaira vonatkozó adatokat is, amelyek az előző 8 évben felszámolásra kerültek vagy megszűntek, ha az adat felhasználásának célját és az adat megismeréséhez fűződő vagy a pénzmosás és terrorizmus finanszírozása elleni küzdelemhez kapcsolódó jogos érdekét igazolja.
+(6) Harmadik személy – az adatszolgáltatáshoz kapcsolódó arányos díj fizetése ellenében – a nyilvántartó szerv által meghatározott módon egyedi adatszolgáltatás keretében – anélkül, hogy erről értesítenék az érintett jogi személyt vagy kapcsolódó jogviszonyban érdekelt személyeket – megismerheti az általa a 4. § (1) bekezdés b) vagy d) pontja szerinti adatokkal meghatározott, az 1. § (1) és (2) bekezdése szerinti nyilvántartott szervezet tényleges tulajdonosának 4. § (1) bekezdés g) pontja szerinti adatait – ide nem értve a 10. § (2) bekezdése és 11. § (2) bekezdése szerint közölt adatokat, valamint a módosított korábbi adatokat, beleértve az azon jogi személyek vagy jogviszonyok tényleges tulajdonosaira vonatkozó adatokat is, amelyek az előző 8 évben felszámolásra kerültek vagy megszűntek, ha az adat felhasználásának célját és az adat megismeréséhez fűződő vagy a pénzmosás és terrorizmus finanszírozása elleni küzdelemhez kapcsolódó jogos érdekét igazolja.
 
 (6a) A (6) bekezdésben említett jogos érdek különösen igazoltnak tekintendő, ha az adatot igénylő harmadik személy és az adatigénylésben érintett nyilvántartott szervezet Pmt. szerinti valamely tényleges tulajdonosa
 

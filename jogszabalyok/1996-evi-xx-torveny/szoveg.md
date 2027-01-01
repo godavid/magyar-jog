@@ -24,7 +24,7 @@ Az Országgyűlés, kiindulva a személyes adatok védelméhez fűződő alkotm�
 - d) kapcsolati kód: a különböző célú adatkezelések közötti törvényes kapcsolat elősegítésére, megvalósítására képzett ideiglenes számjegysor;
 - e) társadalombiztosítási szerv: az egészségbiztosítási szerv, rehabilitációs hatóság, a nyugdíjbiztosítási igazgatási szerv, valamint a társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről szóló 2019. évi CXXII. törvény szerinti társadalombiztosítási feladatokat ellátó szervek;
 - f) egészségügyi ellátóhálózat szerve: az egészségügyi szolgáltatást nyújtó szerv vagy polgár, függetlenül attól, hogy tevékenységét milyen szervezeti vagy tulajdoni formában végzi;
-- g) szociális igazgatás szerve: a települési és a megyei (fővárosi) önkormányzat képviselő-testülete, a jegyző és főjegyző, a szociális hatóság, a szociális intézmény vezetője;
+- g) szociális igazgatás szerve: a települési és a megyei (fővárosi) önkormányzat képviselő-testülete, a jegyző és főjegyző, a szociális hatóság, a szociális intézmény vezetője és fenntartója;
 - h) munkaügyi igazgatás szerve: az állami foglalkoztatási szerv és a foglalkoztatás-felügyeleti hatóság;
 - i) összerendelési bejegyzés: a természetes személy összerendelési nyilvántartásba történő felvétele céljából az összerendelési nyilvántartás működtetője által képzett nyilvántartási elemi egység, amely biztosítja az összerendelési kapcsolati kódokat képező nyilvántartások egy személyhez tartozó adatelemeihez tartozó titkosított összerendelési kapcsolati kódokkal történő kiegészítését és tárolását.
 
@@ -512,7 +512,7 @@ ha az adatszolgáltatás igénylésére az adatkezelő törvény felhatalmazása
 
 változásáról, valamint az érintett elhalálozása tényéről, idejéről.
 
-- n) az Nytv. 24/L. §-a szerinti, a Magyarország Helyreállítási és Ellenállóképességi Tervében megvalósuló, az önellátásra korlátozottan képes emberek biztonságát és életvédelmét szolgáló digitalizációs program (a továbbiakban: Gondosóra program) megvalósítására a Kormány által kijelölt jogi személy részére az Nytv.-ben meghatározott polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és idejének, lakóhelyének és tartózkodási helyének változásáról, továbbá az érintett külföldön történő letelepedéséről, valamint elhalálozása, holttá nyilvánítása tényéről és idejéről.
+- n) az Nytv. 24/L. §-a szerinti Gondosóra program végrehajtására a Kormány által kijelölt jogi személy részére az Nytv.-ben meghatározott polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és idejének, lakóhelyének és tartózkodási helyének változásáról, továbbá az érintett külföldön történő letelepedéséről, valamint elhalálozása, holttá nyilvánítása tényéről és idejéről.
 - o) a közigazgatási szankciót kiszabó hatóságoknak a közigazgatási szabályszegések szankcióiról szóló 2017. évi CXXV. törvény 3. §-a szerinti nyilvántartásban nyilvántartott polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és időpontjának, továbbá állampolgárságának változásáról.
 - p) a digitális állampolgárság nyilvántartást vezető szervnek a kezelt adatok naprakészségének biztosítása és az elektronikus azonosításhoz szükséges adatellenőrzés érdekében a nyilvántartásában szereplő polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és időpontjának, állampolgárságának, nemének változásáról, az érintett nyilvántartásból való kikerülése okáról és idejéről.
 - q) a Magyar Országos Közjegyzői Kamarának a házassági és élettársi vagyonjogi szerződések országos nyilvántartásában szereplő polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és időpontjának változásáról, az érintett elhalálozása tényéről;
@@ -549,6 +549,8 @@ polgár családi és utónevéről, névváltozásáról, születési nevéről,
 
 (1m) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – a digitális állampolgárság nyilvántartást vezető szerv részére rendszeres adatátadást teljesít a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény 14/B. §-a szerinti nyilvántartásban nyilvántartott polgár családi és utónevéről, születési nevéről, anyja nevéről, születési helyéről és idejéről, valamint az érintett elhalálozásáról.
 
+(1n) A személyiadat- és lakcímnyilvántartás szerve – kapcsolati kód alkalmazásával – rendszeres adatátadást teljesít az Elektronikus Egészségügyi Szolgáltatási Tér működtetője részére az Elektronikus Egészségügyi Szolgáltatási Térben kezelt adatok naprakészségének biztosítása céljából a polgár családi és utónevének, születési nevének, anyja nevének, születési helyének és időpontjának, állampolgárságának, nemének, lakóhelyének, tartózkodási helyének változásáról, az érintett elhalálozása tényéről és idejéről.
+
 (2) A személyiadat- és lakcímnyilvántartás szerve – személyi azonosító alkalmazásával – rendszeres adatszolgáltatást teljesít:
 
 - a) a Magyar Honvédség központi nyilvántartó szervének és a területi katonai igazgatási szerveknek a hadköteles korba lépő polgárok, a magyar állampolgárságot megszerző, magyarországi lakóhellyel rendelkező polgárok, valamint a külföldről hazatérő magyar állampolgárok első alkalommal történő nyilvántartásba vételéhez a polgár természetes személyazonosító adatairól, lakóhelyéről, tartózkodási helyéről, családi állapotáról, személyi azonosítójáról, valamint a hadköteles nyilvántartásban lévő polgár családi és utónevének, anyja nevének, születési helyének és időpontjának, személyi azonosítójának, családi állapotának, lakóhelyének, tartózkodási helyének változásáról, az érintett elhalálozásáról vagy külföldön történő letelepedésről;
@@ -564,7 +566,7 @@ polgár családi és utónevéről, névváltozásáról, születési nevéről,
 (3) Az adatszolgáltatást az (1), (1a) és (2) bekezdés alapján igénybe vevő szervek –
 
 - a) az (1) bekezdés a) pontja szerinti állami adóhatóság,
-- b) az (1) bekezdés b) pontja szerinti egészségbiztosítási nyilvántartást vezető Nemzeti Egészségbiztosítási Alapkezelő,
+- b) az (1) bekezdés b) pontja szerinti egészségbiztosítási nyilvántartást vezető egészségbiztosító,
 - c) az (1) bekezdés d) pontja szerinti TAJ-nyilvántartást vezető kincstár,
 - d)
 - e) az (1) bekezdés j) pontja szerinti, az oktatási nyilvántartás működéséért felelős szerv,
@@ -574,7 +576,7 @@ polgár családi és utónevéről, névváltozásáról, születési nevéről,
 - i) az (1) bekezdés c) pontja szerinti nyugdíjbiztosítási nyilvántartást vezető társadalombiztosítási szerv,
 - j) az (1) bekezdés k) pontja szerinti kincstár,
 - k) az (1) bekezdés m) pontja szerinti adatváltozás-kezelési szolgáltató,
-- l) az (1) bekezdés n) pontja szerinti, a Kormány által a Gondosóra program megvalósítására kijelölt jogi személy,
+- l) az (1) bekezdés n) pontja szerinti, a Kormány által a Gondosóra program végrehajtására kijelölt jogi személy,
 - m) az (1) bekezdés i) pontja szerinti bírósági peres és nemperes eljárásokra adott általános meghatalmazások közhiteles nyilvántartásokról szóló törvény szerinti nyilvántartását vezető szerv,
 - n) a (2) bekezdés f) pontja szerinti gondnokoltak és az előzetes jognyilatkozatok nyilvántartását vezető szerv
 - o) a (2) bekezdés h) pontja szerinti ingatlan-nyilvántartás és földhasználati nyilvántartás szervei

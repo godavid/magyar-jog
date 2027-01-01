@@ -338,7 +338,7 @@ törvény erejénél fogva vagy a fővárosi és megyei kormányhivatal döntés
 
 44. § (1) Ha a volt egyházi ingatlanok tulajdoni helyzetének rendezéséről szóló törvény másként nem rendelkezik, a törvény erejénél fogva, illetve a fővárosi és megyei kormányhivatal döntésével nem kerülhet önkormányzat tulajdonába az olyan ingatlan, amely 1948. január 1-je után egyháztól, vallásfelekezettől, vallási közösségtől, egyéb egyházi szervezettől (a továbbiakban együtt: egyház) került kártalanítás nélkül állami tulajdonba.
 
-(2) Az ingatlan (1) bekezdésben említett jellegéről a fővárosi és megyei kormányhivatal megkeresésére — szükség esetén az érintett egyház meghallgatása után — az egyházakkal való kapcsolattartás koordinációjáért felelős miniszter nyilatkozik.
+(2) Az ingatlan (1) bekezdésben említett jellegéről a fővárosi és megyei kormányhivatal megkeresésére — szükség esetén az érintett egyház meghallgatása után — a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter nyilatkozik.
 
 #### 45. §
 

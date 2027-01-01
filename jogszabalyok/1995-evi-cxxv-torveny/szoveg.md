@@ -36,7 +36,7 @@ szervezete és jogállása
 - f) – szükség esetén az Alkotmányvédelmi Hivatal bevonásával – ellátja a kormányzati tevékenység szempontjából fontos, külföldön lévő magyar szervek (intézmények) és létesítmények biztonsági védelmét;
 - g) ellátja a hatáskörébe tartozó személyek nemzetbiztonsági védelmének, valamint objektumai műveleti védelmének feladatait, illetve elvégzi személyi állománya, valamint a hatáskörébe tartozó más személyek nemzetbiztonsági ellenőrzésének feladatait.
 - h) végzi a minősített adatok védelmére használt rejtjelző eljárások, algoritmusok, valamint az országhatáron kívül rejtjelzésre használt eszközök kriptográfiai bevizsgálását és minősítését, továbbá rejtjelkulcsot állít elő;
-- i) saját állománya tekintetében ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat, továbbá a kifogástalan életvitel ellenőrzését;
+- i) saját állománya tekintetében ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat;
 - j) elvégezheti a saját minősített beszerzései tekintetében a védelmi és biztonsági célú beszerzésekről szóló törvény szerinti kiegészítő ellenőrzést.
 
 4/A. § (1) Az Információs Hivatal a törvényben meghatározott feladatai ellátása során megszerzett, a Nemzeti Információs Központ 8/A. §-ban meghatározott feladat- és hatáskör gyakorlásához szükséges információkat haladéktalanul biztosítja a Nemzeti Információs Központnak.
@@ -49,7 +49,7 @@ szervezete és jogállása
 - b) felderíti és elhárítja Magyarország törvényes rendjének törvénytelen eszközökkel történő megváltoztatására vagy megzavarására irányuló leplezett törekvéseket;
 - c)
 - d) felderíti és elhárítja a Magyarország gazdasági, tudományos-technikai, pénzügyi biztonságát veszélyeztető leplezett törekvéseket, valamint a jogellenes kábítószer- és fegyverkereskedelmet;
-- e) – szükség esetén az Információs Hivatal bevonásával – ellátja a központi államhatalmi és kormányzati tevékenység szempontjából fontos szervek (intézmények) és létesítmények biztonsági védelmét;
+- e) – szükség esetén az Információs Hivatal bevonásával – ellátja a központi államhatalmi és kormányzati tevékenység szempontjából fontos szervek (intézmények) és létesítmények biztonsági védelmét, valamint objektumai műveleti védelmét;
 - f) ellátja a hatáskörébe tartozó személyek nemzetbiztonsági védelmének feladatait, illetve elvégzi – a Katonai Nemzetbiztonsági Szolgálat, a Nemzetbiztonsági Szakszolgálat, valamint az Információs Hivatal hatáskörébe tartozó személyek kivételével – a nemzetbiztonsági ellenőrzés alá eső személyek nemzetbiztonsági ellenőrzésének és az egyszerűsített nemzetbiztonsági ellenőrzés alá eső személyek egyszerűsített nemzetbiztonsági ellenőrzésének feladatait;
 - g) végzi a huzamos tartózkodási jogosultságot igazoló okmányt kérelmező, továbbá a menekültkénti elismerését kérő, illetőleg a magyar állampolgárságért folyamodó, valamint – az állami függetlenség és a törvényes rend védelméhez kötődően – a vízumkérelmet benyújtott személyek ellenőrzését és az ezzel kapcsolatos feladatokat;
 - h) a nyomozás elrendeléséig végzi
@@ -72,10 +72,10 @@ bűncselekményekre vonatkozóan;
 - k) közreműködik a nemzetközileg ellenőrzött termékek és technológiák jogellenes forgalmának felderítésében, megelőzésében, megakadályozásában és legális forgalmának ellenőrzésében;
 - l) közreműködik a haditechnikai eszközök és szolgáltatások jogellenes forgalmának felderítésében, megelőzésében, megakadályozásában és legális forgalmának ellenőrzésében.
 - m) a Nemzeti Biztonsági Felügyelet megkeresésére elvégzi a hatáskörébe tartozó gazdálkodó szervezetek cégellenőrzését.
-- n) elvégzi a védelmi és biztonsági célú beszerzésekről szóló törvény szerinti előzetes minősítést, beszerzési eljáráshoz kötődő minősítést és jegyzéken tartással összefüggő ellenőrzést, valamint saját minősített beszerzései tekintetében elvégezheti a szükséges kiegészítő ellenőrzést, továbbá a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló törvény szerinti előzetes minősítést és jegyzéken tartással összefüggő ellenőrzést;
+- n) elvégzi a védelmi és biztonsági célú beszerzésekről szóló törvény szerinti előzetes minősítést, beszerzési eljáráshoz kötődő minősítést és jegyzéken tartással összefüggő ellenőrzést, felülvizsgálat során végzett ellenőrzést, újbóli cégellenőrzést, valamint saját minősített beszerzései tekintetében elvégezheti a szükséges kiegészítő ellenőrzést, továbbá a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló törvény szerinti előzetes minősítést és jegyzéken tartással összefüggő ellenőrzést;
 - o) végzi az egységes elektronikuskártya-kibocsátási keretrendszerről szóló törvény szerint kártyakibocsátás engedélyezését kérők ellenőrzését és az ezzel kapcsolatos feladatokat;
 - p) felderíti és elhárítja a Magyarországra jogellenesen belépő, itt tartózkodó, illetve ezt elősegítő, és ilyen módon az ország nemzetbiztonságát veszélyeztető személyek, csoportok leplezett tevékenységét;
-- q) saját állománya tekintetében ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat, továbbá a kifogástalan életvitel ellenőrzését.
+- q) saját állománya tekintetében ellátja a belső biztonsági célú ellenőrzési feladatokat.
 
 5/A. § (1) Az Alkotmányvédelmi Hivatal a törvényben meghatározott feladatai ellátása során megszerzett, a Nemzeti Információs Központ 8/A. §-ban meghatározott feladat- és hatásköre gyakorlásához szükséges információkat haladéktalanul biztosítja a Nemzeti Információs Központnak.
 
@@ -89,7 +89,7 @@ bűncselekményekre vonatkozóan;
 
 (4) Ha az Alkotmányvédelmi Hivatal olyan információt szerez meg, amely alapján a büntetőeljárásról szóló törvényben meghatározott előkészítő eljárás lefolytatásának lehet helye – a 44. § (2a) bekezdése szerinti kivétellel – előkészítő eljárást kezdeményezhet a hatáskörrel és illetékességgel rendelkező ügyészségnél, NVVH-nál, nyomozó hatóságnál, és átadja az általa összegyűjtött adatokat.
 
-5/C. § (1) Az Alkotmányvédelmi Hivatal elvégzi a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által vezetett minisztérium vagy munkaszervezet, a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által irányított vagy felügyelt költségvetési szervek, a honvédelmi szervezetek, valamint a területi kormányzati igazgatási szervek kivételével a központi kormányzati igazgatási szervek és központi kormányzati igazgatási szervek területi, helyi szervei foglalkoztatottjának a megbízhatósági vizsgálatát.
+5/C. § (1) Az Alkotmányvédelmi Hivatal elvégzi a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által vezetett minisztérium vagy munkaszervezet, a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által irányított vagy felügyelt költségvetési szervek, az egészségügyért felelős miniszter által irányított költségvetési szervek, a honvédelmi szervezetek, a területi kormányzati igazgatási szervek, valamint a Nemzeti Adó- és Vámhivatal kivételével a központi kormányzati igazgatási szervek és központi kormányzati igazgatási szervek területi, helyi szervei foglalkoztatottjának a megbízhatósági vizsgálatát.
 
 (2) Az (1) bekezdés alkalmazásában foglalkoztatott
 
@@ -98,9 +98,9 @@ bűncselekményekre vonatkozóan;
 - c) az igazságügyi szolgálati jogviszonyban,
 - d) a rendvédelmi feladatokat ellátó szervnél fennálló hivatásos szolgálati jogviszonyban,
 - e) a rendvédelmi igazgatási szolgálati jogviszonyban,
-- f) az adó- és vámhatósági szolgálati jogviszonyban,
-- g) a Nemzeti Adó- és Vámhivatalnál fennálló tisztjelölti jogviszonyban,
-- h) az egészségügyi szolgálati jogviszonyban és
+- f)
+- g)
+- h)
 - i) a munkaviszonyban
 
 foglalkoztatott.
@@ -112,7 +112,7 @@ foglalkoztatott.
 
 esetén.
 
-5/D. § Az Alkotmányvédelmi Hivatal ellátja a Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló törvényben meghatározott kifogástalan életvitel ellenőrzését.
+#### 5/D. §
 
 6. § A Katonai Nemzetbiztonsági Szolgálat
 
@@ -169,7 +169,7 @@ bűncselekményekre vonatkozóan, felderíti továbbá mindazon bűncselekménye
 - h) az ügyészség, az NVVH, a nyomozó hatóság, az előkészítő eljárást folytató szerv, a titkos információgyűjtés folytatására feljogosított szerv, valamint a nemzetbiztonsági szolgálatok megkeresése alapján közreműködik az adatkérő által jogszerűen kezelhető adat igénylésében,
 - i) jogszabály rendelkezései szerint ellátja az elektronikus információbiztonsággal kapcsolatos feladatokat,
 - j) jogszabály rendelkezései szerint ellátja a minősített adat védelmével kapcsolatos hatósági feladatokat, valamint a telephelyi iparbiztonsági hatósági feladatokat.
-- k) saját állománya tekintetében ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat, továbbá a kifogástalan életvitel ellenőrzését.
+- k) saját állománya tekintetében ellátja a belső biztonsági célú ellenőrzési feladatokat.
 
 (2) A Nemzetbiztonsági Szakszolgálat hírigényt az (1) bekezdés c)–g), i)–k) pontjában meghatározott feladatai ellátása során megszerzett információk tekintetében teljesíthet, kizárólag a Nemzetbiztonsági Szakszolgálatot irányító miniszter részére.
 
@@ -215,7 +215,7 @@ bűncselekményekre vonatkozóan, felderíti továbbá mindazon bűncselekménye
 
 (6) Az (1) bekezdés e) pontjában meghatározott esetben, ha a párhuzamos adatkezelést végző egyik szerv az ügyészség, az NVVH, a rendőrség belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerve, az Információs Hivatal vagy a Katonai Nemzetbiztonsági Szolgálat, akkor a Nemzeti Információs Központ a párhuzamos adatkezelésről csak a legfőbb ügyész, az NVVH törvény szerint kijelölt vezetője, illetve a rendőrség belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerve, az Információs Hivatal, vagy a Katonai Nemzetbiztonsági Szolgálat főigazgatójának hozzájárulásával tájékoztathatja a másik együttműködő szervet.
 
-(7) A Nemzeti Információs Központ ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat, továbbá a kifogástalan életvitel ellenőrzését
+(7) A Nemzeti Információs Központ ellátja a belső biztonsági és bűnmegelőzési célú ellenőrzési feladatokat
 
 - a) a saját állománya tekintetében,
 - b) a Nemzeti Információs Központba vezényelt állomány tekintetében, valamint
@@ -530,7 +530,7 @@ terheli.
 
 (4) A nemzetbiztonsági szolgálatok nemzetközi megállapodások és kötelezettségvállalások alapján együttműködhetnek külföldi titkosszolgálatokkal. A Nemzeti Információs Központ az előzőeken túlmenően – a polgári nemzetbiztonsági szolgálatok irányításáért felelős miniszter jóváhagyásával – közvetlenül kapcsolatot tarthat fenn nemzetközi szervezetekkel, külföldi állam rendőri, közigazgatási, bűnüldöző, nemzetbiztonsági, vagy e célok elősegítésére létrehozott szervével.
 
-(5) A nemzetbiztonsági szolgálatok a biztonsági követelmények érvényesítése érdekében a társadalombiztosítási, egészségügyi, adóelszámolási, költségvetési, pénzügyi, statisztikai adatszolgáltatással, a maradandó értékű irat védelme érdekében végzett levéltári ellenőrzéssel, valamint a speciális működési költségek körébe tartozó valutafelhasználással kapcsolatos eljárási szabályokat – a törvényi előírások keretei között – az illetékes szervezetekkel külön megállapodásban rögzítik.
+(5) A nemzetbiztonsági szolgálatok a biztonsági követelmények érvényesítése érdekében a társadalombiztosítási, egészségügyi, adóelszámolási, költségvetési, pénzügyi, statisztikai adatszolgáltatással, a maradandó értékű irat védelme érdekében végzett levéltári ellenőrzéssel, a személyi állományt érintő védelmi és biztonsági igazgatási feladatok ellátásával, valamint a speciális működési költségek körébe tartozó valutafelhasználással kapcsolatos eljárási szabályokat – a törvényi előírások keretei között – az illetékes szervezetekkel külön megállapodásban rögzítik.
 
 29. § (1) A Kormány tagjai feladatkörükben – e törvény keretei között – írásban kérhetik a Nemzeti Információs Központot irányító minisztertől információs igények megjelölését a nemzetbiztonsági szolgálatok részére. A kérést indokolni kell és jelezni, hogy az információt más forrásból nem lehet beszerezni.
 
@@ -559,7 +559,7 @@ terheli.
 - i) az állampolgársági ügyekben eljáró szerv,
 - j) a büntetés-végrehajtás központi szerve,
 - k) a bűnügyi nyilvántartó szerv,
-- l) a hivatásos katasztrófavédelmi szerv központi szerve,
+- l) a hivatásos tűzoltó és polgári védelmi szerv központi szerve,
 - m) a polgárok személyi adatainak és lakcímének nyilvántartását kezelő központi szerv.
 
 ### A nemzetbiztonsági szolgálatok által alkalmazható intézkedések
@@ -824,7 +824,7 @@ megőrzésre alkalmas módon, dokumentáltan – az intézkedés céljának és 
 - d) a nemzetbiztonsági ellenőrzési feladatok ellátása során keletkezett adatokat a nemzetbiztonsági ellenőrzés elrendelésétől számított 25 évig;
 - e) a közúti közlekedési nyilvántartásról szóló törvény szerinti járműnyilvántartásban kezelt járművek hatósági jelzésére vonatkozó és képi adatait 10 évig.
 - f) az egyszerűsített nemzetbiztonsági ellenőrzési feladatok ellátása során keletkezett adatokat az egyszerűsített nemzetbiztonsági ellenőrzés elrendelésétől számított 23 évig;
-- g) a személyiadat- és lakcímnyilvántartásban tárolt arcképmásokat, a központi idegenrendészeti nyilvántartásban tárolt arcképmásokat, a menekültügyi nyilvántartásban tárolt arcképmásokat, az útiokmány-nyilvántartásban tárolt arcképmásokat, valamint a bűnügyi nyilvántartási rendszer részét képező személyazonosító adatok és fényképek nyilvántartásában tárolt fényképek közül a szemből készített arcképmásokat 30 napig;
+- g) ismeretlen személyazonosságú személyek azonosítása céljából a személyiadat- és lakcímnyilvántartásban tárolt arcképmásokat, a központi idegenrendészeti nyilvántartásban tárolt arcképmásokat, a menekültügyi nyilvántartásban tárolt arcképmásokat, az útiokmány-nyilvántartásban tárolt arcképmásokat, valamint a bűnügyi nyilvántartási rendszer részét képező személyazonosító adatok és fényképek nyilvántartásában tárolt fényképek közül a szemből készített arcképmásokat 30 napig;
 - h) az a)–g) pontban fel nem sorolt feladatkörben gyűjtött személyes adatokat az adatgyűjtés megszüntetésétől számított 70 évig.
 
 (2) A nemzetbiztonsági szolgálatok által kezelt személyes adatot haladéktalanul törölni kell, ha
@@ -854,7 +854,7 @@ kezelheti.
 
 (3) Az Alkotmányvédelmi Hivatal kezeli azokat az adatokat, amelyek az 5/B. § és 5/C. § szerinti feladatai ellátásához – belső biztonsági és bűnmegelőzési célból – szükségesek.
 
-(4) Az Alkotmányvédelmi Hivatal hivatásos állományú tagja a kifogástalan életvitel ellenőrzése, valamint a megbízhatósági vizsgálat során – a feladatai ellátása, a vizsgálat lefolytatása céljából – betekinthet az Alkotmányvédelmi Hivatal hatáskörébe tartozó szerv személyügyi nyilvántartásának törvényben meghatározott adataiba. Az ellenőrzés, valamint a vizsgálat lefolytatását követően a keletkezett adatokat törölni kell.
+(4) Az Alkotmányvédelmi Hivatal hivatásos állományú tagja a megbízhatósági vizsgálat során – a feladatai ellátása, a vizsgálat lefolytatása céljából – betekinthet az Alkotmányvédelmi Hivatal hatáskörébe tartozó szerv személyügyi nyilvántartásának törvényben meghatározott adataiba. A vizsgálat lefolytatását követően a keletkezett adatokat törölni kell.
 
 (5) Az Alkotmányvédelmi Hivatal megbízhatósági vizsgálat során keletkezett adataiba betekinthet, felvilágosítást vagy értesítést kérhet a vizsgálattal érintett foglalkoztatását végző szerv vezetője a munkáltatói jogkörébe tartozó feladatai ellátása céljából.
 
@@ -1272,7 +1272,7 @@ Katonai Nemzetbiztonsági Szolgálat és – a 8. § (1) bekezdésének f) pontj
 (2) Az (1) bekezdésben foglaltaktól eltérően a nemzetbiztonsági ellenőrzés kezdeményezésére
 
 - a) a 74. § i) pont ih) és ii) alpontjában megjelölt személy esetében a köztársasági elnök,
-- b) a 74. § i) pont ig) és im) alpontjában megjelölt személy, a Nemzeti Emlékezet Bizottsága minősített adatot kezelő tagja és elnöke,
+- b) a 74. § i) pont ig) és im) alpontjában megjelölt személy, a Nemzeti Emlékezet Bizottsága minősített adatot kezelő tagja és elnöke esetében az Országgyűlés elnöke,
 - c) a 74. § i) pont ic) alpontjában megjelölt személy és – az f) pontban megjelölt kör kivételével – a 74. § i) pont if) alpontjában megjelölt személy esetében a miniszterelnök,
 - d) a 74. § i) pont ib), id), ie) és ij) alpontjában megjelölt személy esetében a tevékenység szerinti irányító miniszter,
 - e) a 74. § i) pont ik) és il) alpontjában foglalt esetben az állomány szerint illetékes főigazgató,
@@ -1800,11 +1800,7 @@ rendeletben előírhatja.
 
 (3) Az (1) bekezdés szerinti személyeket be kell számítani az egyszerűsített nemzetbiztonsági ellenőrzést végző nemzetbiztonsági szolgálatot irányító miniszter által megállapított keretszámba, új egyszerűsített nemzetbiztonsági ellenőrzés csak a fennmaradó keretszám terhére kezdeményezhető.
 
-76/J. § (1) A 69. § (4) és (6) bekezdésében foglalt eljárásrendtől eltérően – a nemzetbiztonsági ellenőrzést végző nemzetbiztonsági szolgálatot irányító miniszter egyedi döntése nélkül is – a terrorizmust elhárító szerv személyi állományának 2026. június 1. napjára vonatkoztatott létszáma az érintett feladatkörben foglalkoztatottak aránya szerint megállapított bontásban 2026. október 1. napján hozzáadásra kerül az általános rendőrségi feladatok ellátására létrehozott szervnek a terrorizmust elhárító szerv feladatait átvevő szervezeti egységeinek – mint e törvény szerinti foglalkoztató szervezeteknek – a 74. § i) pont ia) alpontja alapján nemzetbiztonsági ellenőrzés alá eső munkakörök szerinti keretszámához.
-
-(2) A 69. § (4) és (6) bekezdésében foglalt eljárásrendtől eltérően – a nemzetbiztonsági ellenőrzést végző nemzetbiztonsági szolgálatot irányító miniszter egyedi döntése nélkül is – az Országgyűlési Őrség részére 2026. szeptember 30-án megállapított, a 74. § i) pont ia) alpontja alapján nemzetbiztonsági ellenőrzés alá eső munkakörök keretszáma a megszüntető okiratban részletezett bontásban az általános rendőrségi feladatok ellátására létrehozott szervnek az Országgyűlési Őrség feladatait átvevő szervezeti egységeinek – mint e törvény szerinti foglalkoztató szervezeteknek – a 74. § i) pont ia) alpontja alapján nemzetbiztonsági ellenőrzés alá eső munkakörök szerinti keretszámához 2026. október 1. napján hozzáadásra kerül.
-
-(3) A 72/F. § (5) és (7) bekezdésében foglalt eljárásrendtől eltérően – az egyszerűsített nemzetbiztonsági ellenőrzést végző nemzetbiztonsági szolgálatot irányító miniszter egyedi döntése nélkül is – az Országgyűlési Őrség részére 2026. szeptember 30-án megállapított egyszerűsített nemzetbiztonsági ellenőrzés alá eső munkakörök keretszáma a megszüntető okiratban részletezett bontásban az általános rendőrségi feladatok ellátására létrehozott szervnek az Országgyűlési Őrség feladatait átvevő szervezeti egységeinek – mint e törvény szerinti foglalkoztató szervezeteknek – az egyszerűsített nemzetbiztonsági ellenőrzés alá eső munkakörök szerinti keretszámához 2026. október 1. napján hozzáadásra kerül.
+#### 76/J. §
 
 ### Felhatalmazó rendelkezések
 
@@ -1816,6 +1812,8 @@ rendeletben előírhatja.
 - d) a titkos információgyűjtés, illetve a leplezett eszközök alkalmazása feltételeinek biztosítása érdekében a titkos információgyűjtés folytatására, illetve a leplezett eszközök alkalmazására feljogosított szervek és az elektronikus kereskedelmi szolgáltatások, valamint az információs társadalommal összefüggő szolgáltatások egyes kérdéseiről szóló törvényben meghatározott alkalmazásszolgáltatók együttműködésének rendjét és szabályait.
 - e) a megbízhatósági vizsgálat, illetve a kifogástalan életvitel ellenőrzésének részletes szabályait,
 - f) az 5/C. § (3) bekezdése alapján a megbízhatósági vizsgálat alól mentesített szervet vagy foglalkoztatotti csoportot.
+
+(1a) Felhatalmazást kap a Kormány, hogy rendeletben megállapítsa az (EU) 2019/817 európai parlament és tanácsi rendelet szerinti esetekben az ETIAS nemzeti egység feladatai végrehajtásának, valamint az interoperabilitási keretek alkalmazásának részletes eljárási szabályait.
 
 (2) Felhatalmazást kap a Kormány, hogy határozatban megállapítsa:
 
@@ -1881,7 +1879,7 @@ rendeletben előírhatja.
 
 82. § E törvény a tagállamok külső határait átlépő harmadik országbeli állampolgárok belépésére és kilépésére, valamint beléptetésének megtagadására vonatkozó adatok rögzítésére szolgáló határregisztrációs rendszer (EES) létrehozásáról és az EES-hez való bűnüldözési célú hozzáférés feltételeinek meghatározásáról, valamint a Schengeni Megállapodás végrehajtásáról szóló egyezmény, a 767/2008/EK rendelet és az 1077/2011/EU rendelet módosításáról szóló, 2017. november 30-i (EU) 2017/2226 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
 
-#### 83. §
+83. § A 8/E. § és a 77. § (1a) bekezdése az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a határok és a vízumügy területén, továbbá a 767/2008/EK, az (EU) 2016/399, az (EU) 2017/2226, az (EU) 2018/1240, az (EU) 2018/1726 és az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, valamint a 2004/512/EK és a 2008/633/IB tanácsi határozat módosításáról szóló 2019. május 20-i (EU) 2019/817 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
 
 #### 84. §
 

@@ -133,16 +133,16 @@ Az Országgyűlés a gyermekeket vállaló és nevelő családok jólétéért �
 
 11. § (1) A családi pótlék havi összege
 
-- a) egygyermekes család esetén 12 200 forint,
-- b) egy gyermeket nevelő egyedülálló esetén 13 700 forint,
-- c) kétgyermekes család esetén gyermekenként 13 300 forint,
-- d) két gyermeket nevelő egyedülálló esetén gyermekenként 14 800 forint,
-- e) három- vagy többgyermekes család esetén gyermekenként 16 000 forint,
-- f) három vagy több gyermeket nevelő egyedülálló esetén gyermekenként 17 000 forint,
-- g) tartósan beteg, illetve súlyosan fogyatékos gyermeket nevelő család esetén, valamint a gyermekotthonban, javítóintézetben, büntetés-végrehajtási intézetben vagy szociális intézményben élő, a nevelőszülőnél elhelyezett, vagy a Gyvt. 72. § (1) bekezdése alapján ideiglenes hatállyal elhelyezett tartósan beteg, illetve súlyosan fogyatékos gyermek után, továbbá a gyámhatóság által a szülői ház elhagyását engedélyező határozatban megjelölt személy esetén tartósan beteg, illetve súlyosan fogyatékos gyermek után 23 300 forint,
-- h) tartósan beteg, illetve súlyosan fogyatékos gyermeket nevelő egyedülálló esetén a tartósan beteg, illetve súlyosan fogyatékos gyermek után 25 900 forint,
-- i) a 7. § (2) bekezdése szerinti személy esetén – a (2) bekezdésben foglaltak kivételével – 20 300 forint,
-- j) a gyermekotthonban, javítóintézetben, büntetés-végrehajtási intézetben vagy szociális intézményben élő, a nevelőszülőnél elhelyezett, vagy a Gyvt. 72. § (1) bekezdése alapján ideiglenes hatállyal elhelyezett, a g) vagy a h) pont alá nem tartozó gyermek esetén, a gyámhatóság által a szülői ház elhagyását engedélyező határozatban megjelölt személy esetén, ha a gyermek nem tartozik a g) vagy a h) pont alá, valamint a 8. § (3) bekezdése alá tartozó személy esetén 14 800 forint.
+- a) egygyermekes család esetén 24 400 forint,
+- b) egy gyermeket nevelő egyedülálló esetén 27 400 forint,
+- c) kétgyermekes család esetén gyermekenként 26 600 forint,
+- d) két gyermeket nevelő egyedülálló esetén gyermekenként 29 600 forint,
+- e) három- vagy többgyermekes család esetén gyermekenként 32 000 forint,
+- f) három vagy több gyermeket nevelő egyedülálló esetén gyermekenként 34 000 forint,
+- g) tartósan beteg, illetve súlyosan fogyatékos gyermeket nevelő család esetén, valamint a gyermekotthonban, javítóintézetben, büntetés-végrehajtási intézetben vagy szociális intézményben élő, a nevelőszülőnél elhelyezett, vagy a Gyvt. 72. § (1) bekezdése alapján ideiglenes hatállyal elhelyezett tartósan beteg, illetve súlyosan fogyatékos gyermek után, továbbá a gyámhatóság által a szülői ház elhagyását engedélyező határozatban megjelölt személy esetén tartósan beteg, illetve súlyosan fogyatékos gyermek után 46 600 forint,
+- h) tartósan beteg, illetve súlyosan fogyatékos gyermeket nevelő egyedülálló esetén a tartósan beteg, illetve súlyosan fogyatékos gyermek után 51 800 forint,
+- i) a 7. § (2) bekezdése szerinti személy esetén – a (2) bekezdésben foglaltak kivételével – 40 600 forint,
+- j) a gyermekotthonban, javítóintézetben, büntetés-végrehajtási intézetben vagy szociális intézményben élő, a nevelőszülőnél elhelyezett, vagy a Gyvt. 72. § (1) bekezdése alapján ideiglenes hatállyal elhelyezett, a g) vagy a h) pont alá nem tartozó gyermek esetén, a gyámhatóság által a szülői ház elhagyását engedélyező határozatban megjelölt személy esetén, ha a gyermek nem tartozik a g) vagy a h) pont alá, valamint a 8. § (3) bekezdése alá tartozó személy esetén 29 600 forint.
 
 (2) A köznevelési intézményben vagy a szakképző intézményben a tizennyolcadik életévének betöltését követően tanulmányokat folytató azon személyre tekintettel, aki után a tizennyolcadik életéve betöltéséig az (1) bekezdés g) vagy h) pontja szerinti összegben folyósítottak iskoláztatási támogatást, az iskoláztatási támogatást továbbra is a korábban folyósított összegnek megfelelő összegben kell folyósítani. Más jogszabály alkalmazásában magasabb összegű családi pótléknak minősül az (1) bekezdés g)–i) pontja szerinti, valamint az e bekezdés alapján folyósított ellátás.
 
@@ -640,6 +640,8 @@ közvetlen lekérdezéssel díjmentesen elérheti.
 - e) az Otthon Start program keretében biztosított FIX 3%-os lakáshitelről szóló kormányrendelet szerinti FIX 3%-os lakáshitel
 
 igénybevétele tekintetében a személyi jövedelemadóról szóló 1995. évi CXVII. törvény 53. § (1) bekezdés b)–d) pontja szerinti átalányban megállapított jövedelemmel rendelkező egyéni vállalkozó, mezőgazdasági őstermelő jövedelmeként a jövedelem megállapításánál figyelembe vett bevétele 50 százalékát kell figyelembe venni.
+
+50/G. § E törvénynek az egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról szóló 2026. évi LXXVII. törvénnyel módosított 11. § (1) bekezdését a 2026. december hónapra járó, 2027. január hónapban folyósítandó családi pótlékra is alkalmazni kell.
 
 51. § Felhatalmazást kap
 

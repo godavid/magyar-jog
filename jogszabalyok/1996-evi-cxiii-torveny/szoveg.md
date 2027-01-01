@@ -49,7 +49,7 @@ törvényt alkot a lakástakarékpénztárakról.
 
 (5) Lakástakarékpénztár legalább kétmilliárd forint induló tőkével alapítható.
 
-(6) A Magyar Nemzeti Bank (a továbbiakban: MNB) a működési engedély iránti kérelmet elutasítja, ha az állami támogatásra jogosult szerződéses módozatokra vonatkozó modellszámítások alapján az általános szerződési feltételek a szerződések teljesíthetőségét nem mutatják tartósan garantáltnak, vagy a szerződéses összegek kiutalását indokolatlanul elhalasztanák, méltánytalanul hosszú minimális megtakarítási időket határoznak meg, vagy a betételhelyezők egyéb érdekeit nem védik megfelelően. Állami támogatásra nem jogosult szerződéses módozatok esetén ezen feltételek teljesítését az MNB ellenőrzési eljárás keretében vizsgálja.
+(6) A Magyar Nemzeti Bank (a továbbiakban: MNB) a működési engedély iránti kérelmet elutasítja, ha az állami támogatásra jogosult szerződéses módozatokra vonatkozó modellszámítások alapján az általános szerződési feltételek a szerződések teljesíthetőségét nem mutatják tartósan garantáltnak, vagy a szerződéses összegek kiutalását indokolatlanul elhalasztanák, méltánytalanul hosszú minimális megtakarítási időket határoznak meg, vagy a betételhelyezők egyéb érdekeit nem védik megfelelően. Állami támogatásra nem jogosult és Wekerle Plusz szerződéses módozatok esetén ezen feltételek teljesítését az MNB ellenőrzési eljárás keretében vizsgálja.
 
 (7) A módozat tartalmi elemei:
 
@@ -83,15 +83,20 @@ törvényt alkot a lakástakarékpénztárakról.
 - b) gyám, eseti gondnok, alapítvány, természetes személy, egyesület, egyházi jogi személy és helyi önkormányzat, a gyermekvédelmi gondoskodásban élő gyermek, mint kedvezményezett javára, életkezdésének elősegítése céljából,
 - c) a lakásszövetkezet épületenként a tulajdonában, vagy a tagjainak közös tulajdonában álló épületrészek felújításához és korszerűsítéséhez szükséges pénzügyi források biztosítása céljából,
 - d) a társasház épületenként a közös tulajdonukban álló épületrészek felújításához és korszerűsítéséhez szükséges pénzügyi források biztosítása céljából,
-- e) alapítvány, egyesület, egyházi jogi személy és helyi önkormányzat a tulajdonába kerülő vagy tulajdonában álló ingatlanok vonatkozásában e törvényben meghatározott lakáscélok finanszírozása céljából a (2) bekezdés c) pontja szerinti kedvezményezett javára.
+- e)
 
-[Az a)–e) pontban foglaltak a továbbiakban együtt: lakáselőtakarékoskodók.]
+[Az a)–d) pontban foglaltak a továbbiakban együtt: lakáselőtakarékoskodók.]
+
+(1a) Wekerle Plusz lakás-előtakarékossági szerződést az (1) bekezdéstől eltérően
+
+- a) természetes személy köthet saját nevében, saját maga javára vagy teljesen, illetve korlátozottan cselekvőképes személy az általa megnevezett, a (2) bekezdés a) pontjában megjelölt természetes személy kedvezményezett javára,
+- b) gyám, eseti gondnok, alapítvány, természetes személy, egyesület, egyházi jogi személy és helyi önkormányzat köthet, a (2) bekezdés b) pontja szerinti gyermekvédelmi gondoskodásban élő gyermek mint kedvezményezett javára, életkezdésének elősegítése céljából.
 
 (2) Kedvezményezett lehet
 
 - a) a lakás-előtakarékoskodónak a Polgári Törvénykönyv szerinti közeli hozzátartozója (a továbbiakban: közeli hozzátartozó) az (1) bekezdés a) pontjában foglaltak alapján,
-- b) a Polgári Törvénykönyv szerinti gyámság alatt álló kiskorú az (1) bekezdés b) pontjában foglaltak alapján, akinek a javára a lakás-előtakarékoskodó a lakás-előtakarékossági szerződést megkötötte.
-- c) az (1) bekezdés e) pontjában foglalt lakás-előtakarékoskodóval munkaviszonyban, vagy munkavégzésre irányuló egyéb jogviszonyban álló természetes személy.
+- b) a Polgári Törvénykönyv szerinti gyámság alatt álló kiskorú az (1) bekezdés b) pontjában és az (1a) bekezdés b) pontjában foglaltak alapján, akinek a javára a lakás-előtakarékoskodó a lakás-előtakarékossági szerződést megkötötte.
+- c)
 
 7. § (1) A szerződés olyan betét- és hitelszerződés, amelyben a lakáselőtakarékoskodó arra kötelezi magát, hogy – a szerződés módozata szerint – a szerződéskötéskor egy összegben vagy a megtakarítási idő alatt előre meghatározott rendszerességgel egyenlő részletekben történő befizetésekkel meghatározott összeget a lakástakarékpénztárnál betétként leköt, illetve elhelyez, a lakástakarékpénztár pedig kötelezettséget vállal arra, hogy a szerződésben meghatározott feltételek teljesülése és a lakáselőtakarékoskodó, illetve a kedvezményezett hitelképessége esetén az üzletszabályzatban rögzített módszer szerint a szerződésben meghatározott módon kiszámított összegű lakáscélú kölcsönt (a továbbiakban: lakáskölcsön) nyújt a lakáselőtakarékoskodó, illetve a cselekvőképes kedvezményezett kérésére.
 
@@ -101,6 +106,10 @@ törvényt alkot a lakástakarékpénztárakról.
 
 (3) A szerződésben meghatározott betéti és hitelkamat mértékét, valamint a kezelési költség mértékét a szerződés időtartama alatt nem lehet módosítani.
 
+(3a) A Wekerle Plusz lakás-előtakarékossági szerződés esetén a betéti kamat éves mértéke legalább 3%, amely legfeljebb a megtakarítási idő első 10 évére és az állami támogatás maximális mértékéhez szükséges betételhelyezés erejéig illeti meg a lakás-előtakarékoskodót. Ezt követően, illetve ezen összeg felett a lakástakarékpénztár a hirdetményben közzétett betéti kamatot fizeti, amelynek mértéke változtatható.
+
+(3b) A Wekerle Plusz lakás-előtakarékossági szerződés esetén elveszti a lakás-előtakarékoskodó az őt megillető minimum 3%-os betéti kamatot, ha a megtakarítási ideje a betét felvételekor nem érte el az öt évet, vagy a támogatással és kamatokkal növelt betétjét nem Magyarország területén megvalósuló, a 8. § (3)–(5) bekezdésében meghatározott lakáscélra használja fel. Ezekben az esetekben a lakástakarékpénztár a hirdetményben közzétett betéti kamatot fizeti, amelynek mértéke változtatható.
+
 (4) A szerződés alapján lakástakarékpénztárnál elhelyezett betétből a lakáselőtakarékoskodó részösszeget nem vehet ki.
 
 (4a) Nem kell alkalmazni a (4) bekezdést olyan lakás-előtakarékossági szerződés esetén, amelyhez nem kapcsolódik állami támogatás. Ebben az esetben a betétből kivehető részösszeg mértékét a lakástakarékpénztár az általános szerződési feltételekben határozza meg.
@@ -108,6 +117,8 @@ törvényt alkot a lakástakarékpénztárakról.
 (5) Ha a lakástakarékpénztárnál elhelyezett betét egy részét a lakástakarékpénztár bírósági végrehajtási eljárás keretében a bírósági végrehajtó letéti számlájára utalta át, a lakástakarékpénztár megszünteti a szerződést oly módon, hogy a már jóváírt állami támogatást és kamatait átutalja a központi költségvetésnek, a fennmaradó megtakarítást pedig kamataival együtt visszafizeti a lakáselőtakarékoskodónak.
 
 (6) Lakáskölcsönt csak kiutalt szerződésre és akkor nyújthat a lakástakarékpénztár, ha a megtakarítási idő elérte a módozat szerinti minimális megtakarítási időt, de legalább a 4 évet és a szerződéses összeg lakáscélú felhasználásra kerül. A lakástakarékpénztár állami támogatásra nem jogosult szerződéses módozatok esetén négy évnél rövidebb minimális megtakarítási idő meghatározásával is nyújthat lakáskölcsönt.
+
+(6a) A Wekerle Plusz lakás-előtakarékossági szerződés esetén a lakáskölcsön igénybevételének feltétele a (6) bekezdéstől eltérően minimum 5 éves megtakarítási idő elérése és a szerződéses összeg 8. § (3)–(5) bekezdésében meghatározott lakáscélú felhasználása.
 
 (7) A lakástakarékpénztár az általános szerződési feltételekben meghatározott módszer szerint a szerződési feltételeket teljesített lakáselőtakarékoskodók között az adott kiutalási időszakhoz tartozó értékelési fordulónapon sorrendet határoz meg. A sorrend meghatározása az értékszám alapján történik. A lakástakarékpénztár e sorrend alapján határozza meg, hogy az adott kiutalási időpontban mely szerződések esetében kerülhet a szerződéses összeg kiutalásra. A lakáselőtakarékoskodónak, illetve a kedvezményezettnek, amennyiben igényli, a lakástakarékpénztár a szerződéses összeget a kiutalási időponttól, illetve attól az időponttól számított tizenöt napon belül folyósítja, amikor a lakáselőtakarékoskodó teljesítette az általa meghatározott lakáscélú felhasználás igazolására vonatkozó kötelezettségét és hitelfelvétel esetén a lakáskölcsön kifizetési feltételeit.
 
@@ -126,6 +137,37 @@ törvényt alkot a lakástakarékpénztárakról.
 - g) a nemzeti otthonteremtési közösségekről szóló törvény szerinti, a tag által a közösségbe teljesítendő befizetés.
 
 (2) Lakáscélú felhasználás szempontjából a lakásszövetkezeti állandó használati joggal rendelkező személyt úgy kell tekinteni, mintha tulajdonos lenne.
+
+(3) A Wekerle Plusz lakás-előtakarékossági szerződés esetén az (1) bekezdéstől eltérően lakáscélú felhasználásnak minősül a lakás-előtakarékoskodó, illetve ha a szerződésben kedvezményezettet neveznek meg, a kedvezményezett, továbbá ezen személyek közeli hozzátartozója
+
+- a) javára történő lakás, családi ház, vagy tanyai lakóingatlan vásárlása, építése,
+- b) tulajdonában lévő lakás, családi ház, vagy tanyai lakóingatlan energiahatékony korszerűsítése, felújítása,
+- c) tulajdonában lévő lakás, családi ház, vagy tanyai lakóingatlan akadálymentesítési célú felújítása, átalakítása, önálló életvitelt segítő eszközök beszerzése és beszerelése.
+
+(4) A (3) bekezdés b) pontjában meghatározott energiahatékony korszerűsítésnek, felújításnak a következő építési tevékenység minősül:
+
+- a) hőszigetelés,
+- b) nyílászáró csere,
+- c) használatimelegvíz-rendszer korszerűsítése,
+- d) fűtési hőleadó és szabályozó rendszerek korszerűsítése ideértve a napkollektort, vagy a hőszivattyú telepítését,
+- e) fűtési szekunder kör átalakítása, cseréje, vagy kialakítása,
+- f) világítás, árnyékolás épületen,
+- g) napelem és napenergia tárolásához kapcsolódó rendszerek kialakítása,
+- h) villamosenergia-felhasználás csökkentését szolgáló fejlesztések, okosotthon rendszerek kialakítása.
+
+(5) A (3) bekezdés c) pontjában meghatározott akadálymentesítési munka:
+
+- a) lépcsőt helyettesítő feljáró, rámpa kialakítása,
+- b) elektromosan távirányítható nyílászárók, nyitó berendezések, távnyitó szerkezetek beépítése,
+- c) kaputelefon beszerelése,
+- d) korlátok, kapaszkodók beépítése, felszerelése,
+- e) ajtó kiszélesítése, küszöbök megszüntetése, padlóburkolat csúszásmentesítése, járda kialakítása,
+- f) beépített bútorok áthelyezése, különleges elhelyezése, kialakítása,
+- g) különleges fürdőszobai és konyhai berendezések elhelyezése, átalakítása, áthelyezése, kialakítása, csaptelepek, szerelvények, eszközök felszerelése, kialakítása a fogyatékosság jellege által indokolt módon és mértékben,
+- h) higiéniai helyiségek kialakítása és átalakítása, méreteinek növelése, kádak, zuhanyzó tálcák kiegészítő berendezésekkel történő kiváltása,
+- i) felvonó, lépcsőjáró emelőszerkezet létesítése,
+- j) elektromos szerelvények, aljzatok, kapcsolók áthelyezése,
+- k) lakás komfortfokozatának növelése céljából gáz, illetve egyéb, szilárd tüzelőanyag mozgatását nem igénylő közmű bevezetése, illetve belső hálózatának kialakítása, központosított fűtés kialakítása vagy cseréje, beleértve a megújuló energiaforrások alkalmazását is.
 
 9. § (1) Ha a lakáselőtakarékoskodó kedvezményezettet nevez meg, az elhelyezett betét és kamata felett a megtakarítás időtartama alatt a lakáselőtakarékoskodó rendelkezik. A kiutalás elfogadásával a szerződéses összeg folyósításakor, illetve a betét lakáscélú felhasználása esetén a cselekvőképes kedvezményezett a betét, a támogatás, a jóváírt kamatok, valamint a lakáskölcsön feletti rendelkezési jogot megszerzi.
 
@@ -161,6 +203,8 @@ törvényt alkot a lakástakarékpénztárakról.
 
 (6) A lakástakarékpénztár az áthidaló kölcsön lakáscélú felhasználásának igazolásaként olyan számlát, lakáscélú kölcsön törlesztéséről szóló igazolást, illetve adásvételi szerződés vagy a tulajdonjog visszterhes átruházására irányuló egyéb okirat alapján a vételár kifizetéséről szóló okiratot fogadhat el, amely a hitelkérelem benyújtásának napján vagy azt követően keletkezett.
 
+(7) A Wekerle Plusz lakás-előtakarékossági szerződés alapján a lakástakarékpénztár áthidaló kölcsönt nem nyújthat.
+
 ### A lakástakarékpénztár biztonságos működése
 
 12. § (1) A lakás-takarékpénztár a 7. §-ban meghatározott szerződés szerinti betétgyűjtésen és hitelnyújtáson, valamint áthidaló kölcsön nyújtásán kívül üzletszerűen kizárólag a következő tevékenységeket végezheti:
@@ -177,6 +221,7 @@ törvényt alkot a lakástakarékpénztárakról.
 - g) bizalmi szolgáltatást,
 - h) likviditáskezelési céllal legfeljebb 6 hónapra szóló repó- és fordított repóügyletek megkötését.
 - i) kizárólag kockázatkezelési célból fedezeti célú származtatott (derivatív) ügyletek megkötése, amely ügyletek volumenét a kockázat csökkenése esetén csökkenteni kell, a kockázat megszűnése esetén pedig zárni kell.
+- j) a pénzügyi szolgáltatásból származó veszteség mérséklése, illetve elhárítása érdekében fedezet, illetve biztosíték hasznosítására vagy az értékesítésben való közreműködésre irányuló tevékenységet.
 
 (2) Az (1) bekezdés b) pontjában meghatározott hitelintézetben történő tulajdoni részesedés megszerzését az MNB akkor engedélyezi, ha a tulajdonszerzéssel érintett hitelintézet a rá vonatkozó jogszabályok szerint a lakáscélú betétgyűjtést és hitelnyújtást zárt rendszerben végzi, csak a betétet elhelyezők részére nyújt hitelt, és erről nyilatkozatot nyújt be az MNB részére.
 
@@ -236,7 +281,7 @@ törvényt alkot a lakástakarékpénztárakról.
 
 (2) A lakástakarékpénztár köteles általános szerződési feltételeit oly módon meghatározni, hogy azok hosszú távon biztosítsák a lakáselőtakarékoskodók és a lakástakarékpénztár által vállalt kötelezettségek összhangját.
 
-(3) Az általános szerződési feltételek módosításához az állami támogatás nélküli módozatokra vonatkozó általános szerződési feltételek kivételével az MNB engedélye szükséges.
+(3) Az általános szerződési feltételek módosításához az állami támogatás nélküli módozatokra és a Wekerle Plusz lakás-előtakarékossági szerződésekre vonatkozó általános szerződési feltételek kivételével az MNB engedélye szükséges.
 
 ### A lakástakarékpénztár felügyelete
 
@@ -268,6 +313,11 @@ törvényt alkot a lakástakarékpénztárakról.
 
 22. § (1) Az állami támogatás éves mértéke a lakás-előtakarékoskodó által az adott megtakarítási évben a lakástakarékpénztárnál az adott szerződés alapján betétként elhelyezett összeg harminc százaléka, legfeljebb azonban megtakarítási évenként hetvenkétezer forint. A támogatás mértékének és felső határának módosítása a már megkötött szerződéseket – a lakás-előtakarékossági szerződés megtakarítási idejének 29. § szerinti meghosszabbítását kivéve – nem érinti.
 
+(1a) Wekerle Plusz lakás-előtakarékossági szerződés esetén az (1) bekezdéstől eltérően az állami támogatás éves mértéke a lakás-előtakarékoskodó által az adott megtakarítási évben betétként elhelyezett összeg
+
+- a) 10%-a, legfeljebb azonban megtakarítási évenként százhúszezer forint – a 6. § (2) bekezdés b) pontja szerinti gyermekvédelmi gondoskodásban élő gyermek, mint kedvezményezett javára elhelyezett összeg esetén száznyolcvanezer forint – a megtakarítási idő első öt évében,
+- b) 20%-a, legfeljebb azonban megtakarítási évenként kétszáznegyvenezer forint a megtakarítási idő hatodik évétől.
+
 (2) Lakásszövetkezet, illetve a társasház által a közös tulajdonú részek felújítása céljából kötött szerződések esetében az állami támogatás éves mértéke épületenként az adott megtakarítási évben a lakás-takarékpénztárnál betétként elhelyezett összeg harminc százaléka, legfeljebb azonban
 
 - a) száznyolcezer forint 2–4 lakásos épület esetén,
@@ -290,9 +340,11 @@ törvényt alkot a lakástakarékpénztárakról.
 
 24. § (1) Az állami támogatásra való jogosultságot elveszti a lakás-előtakarékoskodó, ha a megtakarítási ideje a betét felvételekor nem érte el a négy évet, vagy a támogatással és kamatokkal növelt betétjét nem Magyarország területén megvalósuló lakáscélra (e § alkalmazásában a továbbiakban: lakáscél) használja fel. Amennyiben a betét felvételekor a megtakarítási idő még nem érte el a négy évet, a lakástakarékpénztár a lakás-előtakarékoskodó betétszámlájáról levonja a jóváírt összes állami támogatást az arra jóváírt betéti kamattal, és a levont összeget átutalja a központi költségvetésnek.
 
+(1a) Wekerle Plusz lakás-előtakarékossági szerződés esetén az (1) bekezdéstől eltérően az állami támogatásra való jogosultságot elveszti a lakás-előtakarékoskodó, ha a megtakarítási ideje a betét felvételekor nem érte el az öt évet vagy a támogatással és kamatokkal növelt betétjét nem Magyarország területén megvalósuló, a 8. § (3)–(5) bekezdésében meghatározott lakáscélra használja fel. Wekerle Plusz lakás-előtakarékossági szerződés esetén, amennyiben a betét felvételekor a megtakarítási idő még nem érte el az öt évet, a lakástakarékpénztár a lakás-előtakarékoskodó betétszámlájáról levonja a jóváírt összes állami támogatást az arra jóváírt betéti kamattal, és a levont összeget átutalja a központi költségvetésnek.
+
 (2) Ha a természetes személy lakáselőtakarékoskodó, illetőleg a kedvezményezett javára, vagy a nem természetes személy lakáselőtakarékoskodó által ugyanarra az épületre kötött szerződésre a szerződés(ek) módosításának, illetőleg átruházásának következtében ugyanazon naptári évben korábban több szerződés után jóváírták az állami támogatást, a lakáselőtakarékoskodót – saját választása alapján – csak az egyik szerződése után illeti meg az állami támogatás a 9. § (3) bekezdésében foglalt eltéréssel. A többi szerződés után jóváírt állami támogatást az arra jóváírt betéti kamattal együtt a lakástakarékpénztár a betétszámlá(k)ról levonja azokra az évekre vonatkozóan, amikor több szerződés után átutalták a támogatást, és a levont összeget átutalja a központi költségvetésnek.
 
-(3) Amennyiben a lakás-előtakarékoskodó, vagy kedvezményezett jelölése esetén a kedvezményezett a szerződése alapján felvett összeg részeként az állami támogatást is igénybe vette és a megtakarítási ideje elérte, vagy meghaladta a négy évet, a lakáselőtakarékosság állami támogatásáról szóló kormányrendeletben meghatározott időn belül igazolnia kell a felvett összeg lakáscélú felhasználását. Amennyiben a lakás-előtakarékoskodó, vagy kedvezményezett jelölése esetén a kedvezményezett az összegyűlt betétjének felvételekor úgy nyilatkozik, hogy nem lakáscélra kívánja felhasználni a betétösszeget, a lakástakarékpénztár a lakáselőtakarékoskodó betétszámlájáról levonja a jóváírt összes állami támogatást az arra jóváírt betéti kamattal és a levont összeget átutalja a központi költségvetésnek.
+(3) Amennyiben a lakás-előtakarékoskodó, vagy kedvezményezett jelölése esetén a kedvezményezett a szerződése alapján felvett összeg részeként az állami támogatást is igénybe vette és a megtakarítási ideje elérte, vagy meghaladta a négy évet, Wekerle Plusz lakás-előtakarékossági szerződés esetén öt évet, a lakáselőtakarékosság állami támogatásáról szóló kormányrendeletben meghatározott időn belül igazolnia kell a felvett összeg lakáscélú felhasználását. Amennyiben a lakás-előtakarékoskodó, vagy kedvezményezett jelölése esetén a kedvezményezett az összegyűlt betétjének felvételekor úgy nyilatkozik, hogy nem lakáscélra kívánja felhasználni a betétösszeget, a lakástakarékpénztár a lakáselőtakarékoskodó betétszámlájáról levonja a jóváírt összes állami támogatást az arra jóváírt betéti kamattal és a levont összeget átutalja a központi költségvetésnek.
 
 (4) Amennyiben a lakás-előtakarékoskodó, vagy kedvezményezett jelölése esetén a kedvezményezett az állami támogatást felvette, a lakástakarékpénztár utólag is ellenőrizheti a felvett összeg lakáscélú felhasználását.
 
@@ -314,13 +366,13 @@ törvényt alkot a lakástakarékpénztárakról.
 
 (8) A 2009. június 30-áig megkötött szerződések esetén a lakás-előtakarékoskodó jogosult a betétszámlájára jóváírt állami támogatás és az arra jóváírt betéti kamat igénybevételére nem lakáscélú felhasználás esetén is, ha a megtakarítási ideje elérte vagy meghaladta a nyolc évet.
 
-(9) A lakáselőtakarékoskodó, illetve a kedvezményezett a betét nem lakáscélú felhasználása esetén is jogosult az állami támogatás és annak jóváírt kamatai igénybevételére, amennyiben a megtakarítási ideje elérte a négy évet, és lakáskölcsön kérelmét a lakástakarékpénztár azért utasította el, mert
+(9) A lakáselőtakarékoskodó, illetve a kedvezményezett a betét nem lakáscélú felhasználása esetén is jogosult az állami támogatás és annak jóváírt kamatai igénybevételére, amennyiben a megtakarítási ideje elérte a négy évet, Wekerle Plusz lakás-előtakarékossági szerződés esetén öt évet, és lakáskölcsön kérelmét a lakástakarékpénztár azért utasította el, mert
 
 - a) a lakáselőtakarékoskodó, házastársa vagy a szerződés kedvezményezettje meghalt, vagy
 - b) a lakáselőtakarékoskodó, házastársa vagy a szerződés kedvezményezettje munkaképességét 67%-ban elvesztette, illetve legalább 50%-os mértékű egészségkárosodást szenvedett és ebben az állapotban javulás egy évig nem várható, vagy
 - c) a lakáselőtakarékoskodó a szerződés megkötését követően munkanélkülivé válik, és a munkanélkülisége megszakítás nélkül legalább egy éve fennáll.
 
-24/A. § A lakástakarékpénztárakról szóló 1996. évi CXIII. törvény módosításáról szóló 2018. évi LXIII. törvény hatálybalépését követően kötött lakás-előtakarékossági szerződés esetében a lakás-előtakarékoskodót a 21. § szerinti állami támogatás nem illeti meg.
+24/A. § A lakástakarékpénztárakról szóló 1996. évi CXIII. törvény módosításáról szóló 2018. évi LXIII. törvény hatálybalépését követően kötött lakás-előtakarékossági szerződés – ide nem értve a Wekerle Plusz lakás-előtakarékossági szerződést – esetében a lakás-előtakarékoskodót a 21. § szerinti állami támogatás nem illeti meg.
 
 ### Záró és átmeneti rendelkezések
 

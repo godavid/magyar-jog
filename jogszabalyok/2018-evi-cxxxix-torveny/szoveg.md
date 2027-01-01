@@ -1131,7 +1131,7 @@ lehatárolását, illetve kijelölését.
 
 - a) a parti móló, mederhasználati vízilétesítmény és közhasználatú fürdőházak eredeti formában történő újjáépítése kivételével a tómederbe állandó építmény, sziget nem építhető;
 - b) részben vagy egészében lakhatási vagy üdülési célú úszólétesítmény és hajózási létesítmény nem létesíthető és nem üzemeltethető;
-- c) a b) pont szerinti tilalom nem terjed ki a hajózási hatóságra, a vízirendészetre, a vámhatóságra, a hivatásos katasztrófavédelmi szervre és a vízügyi igazgatási szervre a kikötők vízterületére vonatkozóan;
+- c) a b) pont szerinti tilalom nem terjed ki a hajózási hatóságra, a vízirendészetre, a vámhatóságra, a hivatásos tűzoltó és polgári védelmi szervre és a vízügyi igazgatási szervre a kikötők vízterületére vonatkozóan;
 - d) mobil jellegű, vízre telepített mólóépítmény, vízi állás (ideértve a nem fedett horgász- és napozó stéget is) csak ideiglenesen április 1. és október 31. között helyezhető el, a nád gyökérzónáit nem sértő vagy károsító módon;
 - e) erőmű nem helyezhető el.
 

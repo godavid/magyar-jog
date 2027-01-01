@@ -1747,7 +1747,7 @@ eltelt.
 
 42/M. § (1) Az üzemeltető a jelentős változást annak bekövetkezésétől számított 24 órán belül köteles bejelenteni a bányafelügyeletnek.
 
-(2) Szivárgás vagy jelentős rendellenesség esetén az üzemeltető köteles haladéktalanul értesíteni a bányafelügyeletet, a környezetvédelmi hatóságot, a vízvédelmi hatóságot és a hivatásos katasztrófavédelmi szervet, valamint megtenni a korrekciós intézkedési tervben meghatározott intézkedéseket.
+(2) Szivárgás vagy jelentős rendellenesség esetén az üzemeltető köteles haladéktalanul értesíteni a bányafelügyeletet, a környezetvédelmi hatóságot, a vízvédelmi hatóságot és a hivatásos tűzoltó és polgári védelmi szervet, valamint megtenni a korrekciós intézkedési tervben meghatározott intézkedéseket.
 
 (3) Ha az üzemeltető a (2) bekezdésben foglalt intézkedéseket nem teszi meg, a bányafelügyelet kötelezi az üzemeltetőt azok megtételére. A bányafelügyelet az üzemeltetőt szivárgás vagy jelentős rendellenesség esetén – azok megszüntetése érdekében – a korrekciós intézkedési tervben foglaltaktól eltérő intézkedések megtételére is kötelezheti.
 
@@ -2377,7 +2377,7 @@ terjedhet.
 
 (2) Ha e törvény vagy a végrehajtására kiadott kormányrendelet másként nem rendelkezik, az átmeneti bányászjáradék szüneteltetésére, megszűnésére és fedezetére, a megszűnéssel kapcsolatos jogkövetkezményekre, valamint az átmeneti bányászjáradékban részesülő személyek öregségi nyugdíjára a korhatár előtti ellátásra vonatkozó szabályokat kell megfelelően alkalmazni azzal, hogy ahol a korhatár előtti ellátásra vonatkozó szabály korhatár előtti ellátást említ, azon átmeneti bányászjáradékot kell érteni.
 
-(3) Különös méltánylást érdemlő körülmények fennállása esetén a nyugdíjbiztosítási igazgatási szerv az átmeneti bányászjáradék folyósításának a korhatár előtti öregségi nyugdíjak megszüntetéséről, a korhatár előtti ellátásról és a szolgálati járandóságról szóló 2011. évi CLXVII. törvény 11. §-a alapján történő szüneteltetése alól kérelemre, méltányosságból mentesítést adhat.
+(3)
 
 49/D. § A szénjárandóságra jogosult nyugdíjas bányász kérheti szénjárandóságának pénzbeli megváltását.
 
@@ -2489,7 +2489,7 @@ terjedhet.
   - k)
   - l)
   - m) az Európai Bizottság számára megküldendő jelentés előkészítésére és benyújtására,
-- 22. az átmeneti bányászjáradék megállapításának, folyósításának, szüneteltetésének, szüneteltetés alóli mentesítésének és megszüntetésének eljárására,
+- 22. az átmeneti bányászjáradék megállapításának, folyósításának, szüneteltetésének és megszüntetésének eljárására,
 - 23.
 - 24.
 - 25.

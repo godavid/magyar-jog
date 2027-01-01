@@ -15,6 +15,7 @@ Az Országgyűlés a fogyasztási-forgalmi adók adórendszerben betöltött sze
   - c) a kisadózó vállalkozók tételes adójáról szóló törvény szerinti kisadózó esetén a kisadózó bevétele,
   - d) a személyi jövedelemadóról szóló törvény hatálya alá tartozó adóalany esetében a személyi jövedelemadóról szóló törvény szerinti általános forgalmi adó nélküli bevétel,
   - e) a 2. § (1) bekezdése szerinti tevékenységét nem fióktelep útján kifejtő külföldi illetőségű személy vagy szervezet esetén a belföldön és külföldön átadott áru értékesítéséből származó általános forgalmi adó nélküli ellenérték.
+  - f) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti kisadózó bevétele.
 - 3. platform: az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együttműködés egyes szabályairól szóló 2013. évi XXXVII. törvény 5. melléklet I/A/1. pontja szerinti platform;
 - 4. platformüzemeltető: az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együttműködés egyes szabályairól szóló 2013. évi XXXVII. törvény 5. melléklet I/A/2. pontja szerinti platformüzemeltető;
 - 5. adómértéket megállapító rendelkezés: a 6. § (1) bekezdése.
@@ -53,17 +54,17 @@ Az Országgyűlés a fogyasztási-forgalmi adók adórendszerben betöltött sze
 
 #### 6. Adómérték
 
-6. § (1) Az adó mértéke a 2025-ben és a 2026-ban kezdődő adóévben az (1a) bekezdésben foglalt kivétellel
+6. § (1) Az adó mértéke a 2027-ben kezdődő adóévben az (1a) bekezdésben foglalt kivétellel
 
 - a) az adóalap 1 milliárd forintot meg nem haladó része után 0 százalék,
-- b) az adóalap 1 milliárd forintot meghaladó, de 50 milliárd forintot meg nem haladó része után 0,15 százalék,
+- b) az adóalap 1 milliárd forintot meghaladó, de 50 milliárd forintot meg nem haladó része után 0,45 százalék,
 - c) az adóalap 50 milliárd forintot meghaladó, de 150 milliárd forintot meg nem haladó része után 1 százalék,
 - d) az adóalap 150 milliárd forintot meghaladó része után 4,5 százalék.
 
-(1a) A 2025. január 1-jén hatályos Gazdasági Tevékenységek Egységes Osztályozási Rendszere (TEÁOR’25) szerint 47.3 ágazatba sorolt kiskereskedelmi tevékenység – ide nem értve az üzemanyagtöltő állomáson történő szolgáltatás-értékesítést – (a továbbiakban: gépjármű-üzemanyag kiskereskedelem) esetében a 2025-ben és a 2026-ban kezdődő adóévben az adó mértéke
+(1a) A 2025. január 1-jén hatályos Gazdasági Tevékenységek Egységes Osztályozási Rendszere (TEÁOR’25) szerint 47.3 ágazatba sorolt kiskereskedelmi tevékenység – ide nem értve az üzemanyagtöltő állomáson történő szolgáltatás-értékesítést – (a továbbiakban: gépjármű-üzemanyag kiskereskedelem) esetében a 2027-ben kezdődő adóévben az adó mértéke
 
-- a) a gépjármű-üzemanyag kiskereskedelemből származó adóévi nettó árbevételből keletkezett adóalaprész 500 millió forintot meg nem haladó része után 0 százalék,
-- b) a gépjármű-üzemanyag kiskereskedelemből származó adóévi nettó árbevételből keletkezett adóalaprész 500 millió forintot meghaladó része után 3 százalék.
+- a) a gépjármű-üzemanyag kiskereskedelemből származó adóévi nettó árbevételből keletkezett adóalaprész 1 milliárd forintot meg nem haladó része után 0 százalék,
+- b) a gépjármű-üzemanyag kiskereskedelemből származó adóévi nettó árbevételből keletkezett adóalaprész 1 milliárd forintot meghaladó része után 3 százalék.
 
 (1b) Az (1a) bekezdés alkalmazásában, amennyiben a gépjármű-üzemanyag kiskereskedelmi értékesítése más termékkel együtt történik, akkor a gépjármű-üzemanyag kiskereskedelmi értékesítése után az (1a) bekezdés szerinti adómértékek, az egyéb termék kiskereskedelmi értékesítése után az (1) bekezdés szerinti adómértékek alkalmazásával, egymástól függetlenül, önállóan kell az adókötelezettséget megállapítani.
 
@@ -164,6 +165,8 @@ megállapított adóval.
 (2) Amennyiben az adózó 2025. évben kezdődő adóévére az adóév hetedik hónapjának 20. napjáig és tizedik hónapjának 20. napjáig esedékessé vált és megfizetett adóelőleg összege több, mint a 2025. adóévre várható, a vállalkozások adóterheit csökkentő intézkedésekről szóló 2025. évi LXXXIV. törvénnyel megállapított 6. § (1) bekezdése figyelembevételével meghatározott fizetendő adó összege, a különbözetet – a 7. § (4) bekezdés második mondatában foglaltaktól függetlenül – a vállalkozások adóterheit csökkentő intézkedésekről szóló 2025. évi LXXXIV. törvény hatályba lépését követően, de legkésőbb a 2025. évben kezdődő adóév utolsó napján, az állami adó- és vámhatóság által közzétett nyomtatvány elektronikus úton történő benyújtásával, az adózás rendjéről szóló törvény adóvisszatérítési szabályai alapján visszaigényelheti.
 
 11/B. § E törvénynek a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében szükséges adóintézkedésekről, valamint egyéb törvények módosításáról szóló 2026. évi XXXV. törvénnyel hatályon kívül helyezett 5. alcímét a 2026-ban kezdődő adóévre nem kell alkalmazni.
+
+11/C. § A 7. § (2) és (3) bekezdésében foglaltakra figyelemmel az adóalany a 2027-ben kezdődő adóévre vonatkozó adóelőleget úgy állapítja meg, hogy a 2027. január 1. napján hatályos adómértéket alkalmazza.
 
 12. § Ez a törvény
 

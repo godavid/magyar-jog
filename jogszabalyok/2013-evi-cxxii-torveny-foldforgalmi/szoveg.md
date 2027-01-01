@@ -243,9 +243,9 @@ javára engedi át;
 - b) társult erdőgazdálkodást folytat, az erdőnek minősülő földet erdőkezelésbe adja, vagy osztatlan közös tulajdonban álló erdőnek minősülő föld használati jogosultságát tulajdoni hányadot meghaladó mértékű többlethasználati megállapodással másik tulajdonostársnak engedi át;
 - c) vetőmagtermeléshez szükséges terület biztosítása céljából valamely érvényes jogcímen engedi át a használatot más személy részére;
 - d) gazdaságátadási szerződés keretében engedi át a használatot;
-- e) a gazdaságátadási szerződés keretében átengedett használat időtartamának lejártát követően, vagy a használati jogviszonynak a gazdaságátadási szerződésben rögzített időtartamot megelőző megszűnése esetén engedi át a használatot,
-- f) a rizstelephez tartozó föld használatát engedi át a rizstelep használója részére, vagy
-- g) haszonbérleti szerződés keretében engedi át a használatot.
+- e) a gazdaságátadási szerződés keretében átengedett használat időtartamának lejártát követően, vagy a használati jogviszonynak a gazdaságátadási szerződésben rögzített időtartamot megelőző megszűnése esetén engedi át a használatot, vagy
+- f) a rizstelephez tartozó föld használatát engedi át a rizstelep használója részére.
+- g)
 
 (2a) A (2) bekezdés c) pontjában foglalt esetben a földhasználati szerződésnek tartalmaznia kell, hogy a használat átengedésére vetőmagtermeléshez szükséges terület biztosítása céljából került sor. A földhasználónak – ideértve az előhaszonbérletre jogosultat is –
 
@@ -717,7 +717,7 @@ belül döntést hoz.
 
 - a) az agrárágazathoz tartozó szakképzési feladatot ellátó intézmény,
 - b) az agrárágazathoz tartozó felsőoktatási intézmény
-- c) a HUN-REN Magyar Kutatási Hálózat
+- c) a Magyar Tudományos Akadémia Kutatóhálózat vagy jogi személy szervezeti egysége
 
 az alapító okiratában vagy jogszabályban meghatározott, oktatási vagy tudományos kutatási alapfeladatát szolgáló föld használatát megszerezheti.
 
@@ -1252,6 +1252,17 @@ az érintett földterület vonatkozásában az eredeti vételáron, e törvény 
 82. § E törvénynek a Módtv.5.-tel megállapított 5. § 4. pontját, valamint 13. § (2a) és (2b) bekezdését a Módtv.5. hatálybalépésekor folyamatban lévő és a megismételt eljárásokban is alkalmazni kell.
 
 83. § E törvénynek a Módtv.5.-tel megállapított 27. § (2) bekezdés b) pont bc) alpontját és 53. § (1) bekezdés d) pont dd) alpontját a Módtv.5. hatálybalépését követően kiszabott földhasználati bírság tekintetében kell alkalmazni.
+
+83/A. § (1) A 13. § (2) bekezdés g) pontjának az egyes törvények földügyi tárgyú módosításáról szóló 2026. évi CII. törvénnyel történt hatályon kívül helyezése nem érinti – a 13. § (1) bekezdésének alkalmazása során a használat átengedése szempontjából – a 2025. december 24. és 2026. december 31. napja között megkötött haszonbérleti szerződést, ha
+
+- a) azt 2027. január 31. napjáig a mezőgazdasági igazgatási szerv részére jóváhagyás céljából benyújtják,
+- b) a jóváhagyás alól mentes szerződést 2027. január 31. napjáig a jegyző részére közzététel céljából megküldik, vagy
+- c) a szerződés mentes a hatósági jóváhagyás alól és előhaszonbérleti jog sem áll fenn, a szerződést 2027. január 31. napjáig nyilvántartásba vétel céljából az ingatlanügyi hatósághoz bejelentik.
+
+(2) Az (1) bekezdés szerinti időszakban megkötött haszonbérleti szerződés esetében az (1) bekezdés
+
+- a) a) pontjában foglalt határidőn túli benyújtás esetén a haszonbérleti szerződés hatósági jóváhagyását a mezőgazdasági igazgatási szerv megtagadja,
+- b) b) és c) pontjában foglalt határidő elmulasztása esetén az ingatlanügyi hatóság a földhasználat bejegyzését visszautasítja.
 
 84. § (1) E törvénynek az agrárminiszter feladatkörét érintő törvények módosításáról szóló 2025. évi XCVII. törvénnyel (a továbbiakban: Módtv.6.) megállapított 6/A. §-ában meghatározott átadási kötelezettséget a 100%-os állami tulajdonú gazdasági társaságok legkésőbb 2026. január 1. napjáig kötelesek végrehajtani.
 

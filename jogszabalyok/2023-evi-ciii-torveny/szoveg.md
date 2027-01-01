@@ -202,16 +202,16 @@ Az Országgyűlés – felismerve azt, hogy az információs és kommunikációs
 
 (4b) A digitális szolgáltatás nyújtását önként vállaló jogalany folyamatosan, a szolgáltatásnyújtás teljes időtartama alatt biztosítja a (4) bekezdés szerinti engedély követelményeinek teljesítését.
 
-(4c) A digitális szolgáltatás nyújtását önként vállaló jogalany a digitális szolgáltatások nyújtásához való felkészülés támogatására – a Szabályozott Tevékenységek Felügyeleti Hatósága (a továbbiakban: SZTFH) által vezetett nyilvántartásban szereplő – gazdálkodó szervezetet (a továbbiakban: integrátor) bízhat meg.
+(4c) A digitális szolgáltatás nyújtását önként vállaló jogalany a digitális szolgáltatások nyújtásához való felkészülés támogatására – a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter által vezetett nyilvántartásban szereplő – gazdálkodó szervezetet (a továbbiakban: integrátor) bízhat meg.
 
-(4d) Az SZTFH nyilvántartást vezet a feladat ellátásához szükséges, a Kormány rendeletében meghatározott szakértelemmel és infrastrukturális feltételekkel rendelkező integrátorokról az SZTFH elnöke rendeletében foglalt részletes szabályok szerint.
+(4d) A kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter nyilvántartást vezet a feladat ellátásához szükséges, a Kormány rendeletében meghatározott szakértelemmel és infrastrukturális feltételekkel rendelkező integrátorokról a Kormány rendeletében foglalt részletes szabályok szerint.
 
 (4e) A (4d) bekezdés szerinti nyilvántartás tartalmazza
 
 - a) az integrátor megnevezését és székhelyét, valamint annak kijelölt kapcsolattartója természetes személyazonosító adatait, telefonszámát, és elektronikus levelezési címét,
 - b) az integrátor – nyilvántartásba vételekor kapott – azonosító számát,
 - c) a Kormány rendeletében meghatározott követelmények teljesülését alátámasztó dokumentumokat,
-- d) az SZTFH elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
+- d) a Kormány rendeletében előírt további, személyes adatnak nem minősülő adatokat.
 
 (5) A (2) bekezdés szerinti szerv az e törvényben foglalt rendelkezéseket a funkcionális működésével összefüggő ügyekben is alkalmazni köteles.
 
@@ -710,7 +710,7 @@ tehető vagy módosítható.
 
 (4) Törvény vagy kormányrendelet szabályozott elektronikus ügyintézési szolgáltatás igénybevételét kötelezővé teheti.
 
-(5) A szabályozott elektronikus ügyintézési szolgáltatás nyújtásának feltétele az SZTFH elnökének rendeletében meghatározott kiberbiztonsági követelményeknek való megfelelés biztosítása.
+(5) A szabályozott elektronikus ügyintézési szolgáltatás nyújtásának feltétele a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter rendeletében meghatározott kiberbiztonsági követelményeknek való megfelelés biztosítása.
 
 #### 23. Elektronikus azonosítási szolgáltatás
 
@@ -1789,7 +1789,7 @@ kell biztosítani.
 
 (5) A központi tárhely használatára kötelezettek a (4) bekezdésben meghatározott kormányrendelet szerinti feltételekkel vehetik igénybe a központi tárhelyet.
 
-112/B. § (1) Ha a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos katasztrófavédelmi szerv, illetve büntetőeljárásban a bíróság, az ügyészség, az NVVH, a nyomozó hatóság és az előkészítő eljárást folytató szerv (a továbbiakban együtt: adatmegismerésre jogosult) törvényben meghatározottak szerint a központi tárhely használatára kötelezett által készített felvételt és adatot átveheti, az adattovábbítást a központi tárhely használatára kötelezett – ha a központi tárhelyet igénybe veszi – a tárhelyszolgáltató által működtetett informatikai alkalmazás segítségével biztosítja.
+112/B. § (1) Ha a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos tűzoltó és polgári védelmi szerv, illetve büntetőeljárásban a bíróság, az ügyészség, az NVVH, a nyomozó hatóság és az előkészítő eljárást folytató szerv (a továbbiakban együtt: adatmegismerésre jogosult) törvényben meghatározottak szerint a központi tárhely használatára kötelezett által készített felvételt és adatot átveheti, az adattovábbítást a központi tárhely használatára kötelezett – ha a központi tárhelyet igénybe veszi – a tárhelyszolgáltató által működtetett informatikai alkalmazás segítségével biztosítja.
 
 (2) A tárhelyszolgáltatótól a központi tárhely használatára kötelezett által készített felvétel vagy adat nem igényelhető, az adatok átadása az ágazati törvényben meghatározott adatátadási szabályok szerint történik.
 
@@ -1938,6 +1938,7 @@ kell biztosítani.
 - 8. a központi tárhely használatára kötelezett és a tárhelyszolgáltató együttműködésének a szabályait, illetve a központi tárhely igénybevételének a szabályait.
 - 9. az egyes támogató szolgáltatások, valamint a piaci szereplők részére nyújtható központi állami szolgáltatások harmadik fél szolgáltató csatlakozása és igénybevétele során nyújtható szakértői szolgáltatás és a díj megállapításának részletszabályait,
 - 10. a digitális szolgáltatás biztosítására kötelezett szervezetnek nyújtható szakértői szolgáltatás és a díj megállapításának részletszabályait.
+- 11. az integrátorok nyilvántartása vezetésére vonatkozó részletes eljárási szabályokat és a nyilvántartás személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat.
 
 115. § (1) Felhatalmazást kap az e-közigazgatásért felelős miniszter, hogy rendeletben állapítsa meg:
 
@@ -1948,10 +1949,7 @@ kell biztosítani.
 - 5. az adópolitikáért felelős miniszterrel egyetértésben a digitális szolgáltatás biztosítására kötelezett szervezet, a digitális szolgáltatás biztosítására kötelezett szervezetnek nem minősülő piaci szereplő és az önkéntesen csatlakozott szervezet számára az aktivált felhasználói profillal rendelkező felhasználó adatainak és adatváltozásainak az aggregátum szolgáltatás keretében történő rendelkezésre bocsátásáért fizetendő igazgatási szolgáltatási díj mértékét és megfizetésének módját.
 - 6. az adópolitikáért felelős miniszterrel egyetértésben a címadatoknak a digitális szolgáltatás nyújtására kötelezett szerv és a digitális szolgáltatás biztosítására kötelezett szervezet általi, központi címregiszterből történő megismeréséért fizetendő igazgatási szolgáltatási díj mértékét és megfizetésének részletes szabályait.
 
-(2) Felhatalmazást kap az SZTFH elnöke, hogy rendeletben állapítsa meg
-
-- a) a szabályozott elektronikus ügyintézési szolgáltatás kiberbiztonsági követelményeit, továbbá a követelményeknek való megfelelés igazolásának módját,
-- b) az integrátorok nyilvántartása vezetésére vonatkozó részletes eljárási szabályokat és a nyilvántartás személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat.
+(2) Felhatalmazást kap a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter, hogy rendeletben állapítsa meg a szabályozott elektronikus ügyintézési szolgáltatás kiberbiztonsági követelményeit, továbbá a követelményeknek való megfelelés igazolásának módját.
 
 #### 59. Hatályba léptető rendelkezések
 

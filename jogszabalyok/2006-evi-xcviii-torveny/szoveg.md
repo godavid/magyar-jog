@@ -56,7 +56,7 @@ az alábbi törvényt alkotja:
 - 15. referencia gyógyászati segédeszköz: az a meghatározott (fix) támogatási csoportba tartozó gyógyászati segédeszköz, amely a közfinanszírozás alapjául elfogadott ára, kölcsönzési díja, illetve forgalmi részesedése alapján az adott támogatási csoportra meghatározott, a külön jogszabály szerinti százalékos támogatásban részesül;
 - 16. közforgalmú gyógyszertár: teljes körű közvetlen lakossági gyógyszerellátást biztosító egészségügyi intézmény;
 - 17. fiókgyógyszertár: a közforgalmú gyógyszertár részeként működő, de azzal nem azonos telephelyű, vagy mozgó, illetve ideiglenesen telepített egységként működtetett, közvetlen lakossági gyógyszerellátást biztosító egészségügyi intézmény;
-- 18. intézeti gyógyszertár: a fekvőbeteg-ellátást végző intézmény részeként működő vagy az egységes intézeti gyógyszertári szolgáltatás keretében működtetett, a fekvőbeteg-ellátást végző intézmény teljes körű gyógyszerellátását végző egészségügyi intézmény, amely szaktevékenységként közvetlen lakossági gyógyszerellátási feladatokat is végezhet;
+- 18. intézeti gyógyszertár: a fekvőbetegellátást végző intézmény részeként működő, annak teljes körű gyógyszerellátását végző egészségügyi intézmény, amely szaktevékenységként közvetlen lakossági gyógyszerellátási feladatokat is végezhet;
 - 19. kézigyógyszertár: a háziorvos, házi gyermekorvos (a továbbiakban: háziorvos) gyógyító munkájához szükséges, a gyógyszerek meghatározott körét szolgáltató ellátási forma;
 - 20. személyes gyógyszertár működtetési jog: szakmai gyakorlattal rendelkező gyógyszerész részére, adott közforgalmú gyógyszertár vezetésére és működtetésére szóló engedély (a továbbiakban: személyi jog);
 - 21. közvetlen lakossági gyógyszerellátás: azon egészségügyi szolgáltatási tevékenységek összessége, amelyek során a gyógyszertár gyógyszerkészítési tevékenységet végez, a gyógyszert beszerzi, készletezi, kiszolgáltatja és az alkalmazásával összefüggő szakmai információt közvetlenül vagy házhoz szállítás útján közvetetten, a lakosság részére biztosítja, továbbá az interneten igényelt gyógyszerek kiszolgáltatása;
@@ -85,8 +85,8 @@ az alábbi törvényt alkotja:
 - 44. gyógyszertári ügyelet: a gyógyszertár által gyógyszerész jelenléte mellett a gyógyszertár nyitvatartási idején túl – ideértve a heti pihenőnapot vagy munkaszüneti napot is – nyújtott közvetlen lakossági gyógyszerellátás;
 - 45. gyógyszertári készenlét: a gyógyszertár nyitvatartási idején túl – ideértve a heti pihenőnapot vagy munkaszüneti napot is – nyújtott közvetlen lakossági gyógyszerellátás biztosítása olyan módon, hogy a készenlétet teljesítő gyógyszerész az ellátást telefonhívást követően 30 perces várakozási időn belül kezdi meg.
 - 46. tételes elszámolás alá eső hatóanyagot tartalmazó gyógyszer: az egészségbiztosítási szerv által közbeszerzés útján természetben vagy pénzügyi keret formájában biztosított, speciális támogatásban részesülő gyógyszer;
-- 47. egységes intézeti gyógyszertári szolgáltatás: az állami fenntartású fekvőbeteg-ellátást végző intézmények részére egységes rendszerben azonos szolgáltatásszínvonalú intézeti gyógyszertári szolgáltatás nyújtása Magyarország területén (ideértve az ennek ellátásához szükséges beszerzési, járulékos közbeszerzési szolgáltatási, koordinációs és logisztikai tevékenységet is);
-- 48. egyedi gyógyszeradagoló rendszer: betegszintű gyógyszerelési mód, amely során az intézeti gyógyszertár által a fekvőbeteg-ellátásban részesülők számára előírt gyógyszerek személyre szabott adagokban kerülnek kiszerelésre.
+- 47.
+- 48.
 
 ## I. RÉSZ — A BIZTONSÁGOS ÉS GAZDASÁGOS GYÓGYSZER- ÉS GYÓGYÁSZATISEGÉDESZKÖZ-ELLÁTÁS
 
@@ -124,7 +124,7 @@ az alábbi törvényt alkotja:
 
 (3a) Az egyedi méretvétel alapján készített gyógyászati segédeszközök kivételével gyógyászati segédeszköz javítása egészségügyi szolgáltatás nyújtására jogosító működési engedély nélkül is végezhető, amennyiben a javítást végző megfelel a gyógyászati segédeszközök forgalmazásának, javításának, kölcsönzésének szakmai követelményeiről szóló miniszteri rendeletben a szaküzleten kívüli javítás tekintetében meghatározott személyi és tárgyi feltételeknek.
 
-(4) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény szerinti szabad szolgáltatásnyújtás jogával rendelkező szolgáltató a határon átnyúló szolgáltatásnyújtás keretében történő gyógyászati segédeszköz forgalmazási, javítási és kölcsönözési tevékenységének folytatására irányuló szándékát köteles az egészségügyi államigazgatási szervnek bejelenteni. A külön törvény szerinti egészségbiztosító a szabad szolgáltatásnyújtás jogával rendelkező szolgáltatóval is köthet a kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény 30. § (2) bekezdése szerinti szerződést.
+(4) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvény szerinti szabad szolgáltatásnyújtás jogával rendelkező szolgáltató a határon átnyúló szolgáltatásnyújtás keretében történő gyógyászati segédeszköz forgalmazási, javítási és kölcsönözési tevékenységének folytatására irányuló szándékát köteles az egészségügyi államigazgatási szervnek bejelenteni.
 
 (5) Az egészségügyi államigazgatási szerv a (2) bekezdés szerinti engedéllyel rendelkezőkről, valamint a gyógyászati segédeszköz forgalmazási, javítási és kölcsönözési tevékenységre jogosult, a (4) bekezdés szerinti bejelentést tevőkről nyilvántartást vezet. A nyilvántartásból kizárólag a tevékenység végzésére való jogosultság igazolása céljából szolgáltatható adat.
 
@@ -596,6 +596,7 @@ közhiteles hatósági nyilvántartást vezet.
   - ae) az ügyintézési határidőbe nem számító időtartamok,
   - af) az iratokba való betekintés és a nyilatkozattétel lehetőségére irányuló tájékoztatást,
   - ag) a kérelmező ügyfél nevét, és
+  - ah) a kérelem mellékletét képező egészség-gazdaságtani elemzés üzleti titkot nem tartalmazó változatát, és
 - b) a kérelem elbírálását követő hónap 5. napjáig a kérelmezővel való közlésen túl – tájékoztató jelleggel – az ügyben hozott végleges határozat kivonatát, mely tartalmazza
   - ba) a közhírré tétel napját,
   - bb) az eljáró hatóság megnevezését,
@@ -759,7 +760,7 @@ esetén,
 - c) az E. Alap költségvetését az alkalmazásával elérhető egészségnyereséghez képest aránytalanul nagy mértékben terheli,
 - d)
 - e) költséghatékonysága nem bizonyítható,
-- f) az több mint hat hónapja – referenciakészítmény esetén egy hónapja – nincs forgalomban,
+- f) az több mint hat hónapja – referenciakészítmény esetén három hónapja – nincs forgalomban,
 - g) forgalomba hozatali engedélyét visszavonták,
 - h) a hatóanyag-alapú fix összegű támogatási csoportba tartozó gyógyszer esetén a gyógyszer napi terápiás költsége, illetve egységnyi hatóanyagra számított ára legalább 100%-kal meghaladja a referenciakészítmény napi terápiás költségét,
 - i) a terápiás fix elven működő támogatási csoportba tartozó gyógyszer esetén a gyógyszer napi terápiás költsége legalább 100%-kal meghaladja a csoportba tartozó gyógyszerek napi terápiás költsége egyszerű számtani átlagát,
@@ -970,7 +971,7 @@ esetén,
 
 (3) Amennyiben a (2) bekezdés szerinti jogszabály módosítására nem kerül sor, úgy az egészségbiztosítási szerv a 210 nap elteltével a hatályos jogszabályi rendelkezések alapján bírálja el a kérelmet.
 
-(4) Az egészségbiztosítási szerv kezdeményezi az egészségügyért felelős miniszternél új funkcionális csoport nyitását, ha egymást követő 12 hónapon belül több mint 50 beteg kérelme alapján kerül engedélyezésre társadalombiztosítási támogatással nem rendelhető gyógyászati segédeszköz méltányosságból történő támogatása – az Ebtv. 26. § (1) bekezdés c) pontja alapján – és az eszköz funkcionális csoportját még nem tartalmazza az egészségügyért felelős miniszter rendelete.
+(4)
 
 (5) A 32. § (4)–(5) bekezdései szerinti eljárásokban részt vevő intézményekkel munkaviszonyban vagy munkavégzésre irányuló egyéb jogviszonyban álló és az eljárásban közvetlenül feladatot ellátó személyeknek nyilatkozniuk kell arról, hogy nem állnak érdekeltségi, üzleti és egyéb kapcsolatban az eljárás tárgyát képező kérelmet benyújtó forgalomba hozóval vagy a kérelem tárgyát képező eszközzel azonos funkcionális csoportba tartozó eszköz forgalomba hozójával.
 
@@ -1143,7 +1144,7 @@ a befizetést követően haladéktalanul átutalja.
 
 (3) Az egészségügyi államigazgatási szerv a (2) bekezdés szerinti hatósági bizonyítványt a tárgynegyedévet követő harmadik hónap 21. napjától a tárgynegyedévet követő harmadik hónap 30. napjáig állítja ki hivatalbóli eljárás keretében.
 
-(4) Az egészségügyi államigazgatási szerv a (3) bekezdés szerinti hatósági bizonyítványt tíz napon belül kiállítja.
+(4)
 
 (5) A közforgalmú gyógyszertárat működtető vállalkozás az (1) bekezdés szerinti működési célú támogatást a tárgynegyedévet követő negyedik hónap első napjától igényelheti az illetékes elsőfokú állami adóhatóságtól.
 
@@ -1350,49 +1351,11 @@ az egészségügyi államigazgatási szerv – erre irányuló kérelem esetén 
 
 ### Intézeti gyógyszertár
 
-51. § (1) Intézeti gyógyszertárat – a (2)–(9) bekezdésben foglaltak figyelembevételével – fekvőbeteg-ellátást végző intézmény működtethet. Az erre vonatkozó engedélyt az egészségügyi államigazgatási szerv adja meg a fekvőbeteg-ellátást végző intézmény kérelmére, amennyiben a kérelmező megfelel az e törvényben és a közforgalmú, fiók- és kézigyógyszertárak, továbbá intézeti gyógyszertárak működési, szolgálati és nyilvántartási rendjéről szóló miniszteri rendeletben előírt feltételeknek. Az intézeti gyógyszertár fekvőbeteg-ellátást végző intézményben történő felhasználásra és közvetlen lakossági gyógyszerellátás céljából szolgáltathat ki gyógyszert.
+51. § (1) Intézeti gyógyszertárat fekvőbetegellátást végző intézmény működtethet. Az erre vonatkozó engedélyt az egészségügyi államigazgatási szerv adja meg a fekvőbetegellátást végző intézmény kérelmére, amennyiben a kérelmező megfelel az e törvényben és a közforgalmú, fiók- és kézigyógyszertárak, továbbá intézeti gyógyszertárak működési, szolgálati és nyilvántartási rendjéről szóló miniszteri rendeletben előírt feltételeknek. Az intézeti gyógyszertár fekvőbeteg-ellátást végző intézményben történő felhasználásra és közvetlen lakossági gyógyszerellátás céljából szolgáltathat ki gyógyszert.
 
-(2) A fekvőbeteg-ellátást végző intézmény – a Kormány rendeletében meghatározottak szerint – az intézeti gyógyszertári feladatok ellátásához közreműködőt vehet igénybe.
+(2) Az intézeti gyógyszertár köteles biztosítani az intézeti és a közvetlen lakossági gyógyszerellátási feladatok elkülönítését szolgáló feltételeket. Az intézeti gyógyszertár működésének részletes szakmai szabályait, személyi és tárgyi feltételeit, nyilvántartási kötelezettségeit az intézeti és közvetlen lakossági gyógyszerellátási feladatok elkülönítésével kapcsolatos feladatok részletes szabályait miniszteri rendelet állapítja meg.
 
-(3) Az állam az állami fenntartású és az önként csatlakozó más fenntartású fekvőbeteg-ellátást végző intézmények esetében a (2) bekezdés szerinti közreműködő igénybevételét egységes intézeti gyógyszertári közreműködői szolgáltatás útján biztosíthatja az intézeti gyógyszertár kormányrendeletben meghatározott tevékenységei tekintetében, azzal, hogy ebben az esetben a közreműködőre és annak igénybevételére vonatkozó szabályokat az e §-ban és az egységes intézeti gyógyszertári közreműködői szolgáltatást szabályozó kormányrendeletben meghatározott eltérésekkel kell alkalmazni.
-
-(4) Az állam az egységes intézeti gyógyszertári közreműködői szolgáltatásra a Kbt. szerint lefolytatott eljárás alapján az eljárás nyertesével a Kbt. szerint köt szerződést.
-
-(5) A Kbt. szerinti eljárás nyertese az egységes intézeti gyógyszertári közreműködői szolgáltatás nyújtására közreműködő szervezetként projekttársaságot köteles létrehozni.
-
-(6) A fekvőbeteg-ellátást végző intézmény és a projekttársaság együttműködik az egységes intézeti gyógyszertári közreműködői szolgáltatás működtetéséhez szükséges feltételek biztosítása során, melynek keretében a fekvőbeteg-ellátást végző intézménynél foglalkoztatott vezető főgyógyszerész, valamint az intézeti gyógyszertár szakgyógyszerészének, gyógyszerészének, egészségügyi dolgozójának tekintetében a munkáltató – az egészségügyről szóló 1997. évi CLIV. törvény 3/A. § e) pontja szerinti alapvető munkáltatói jogok kivételével – a fekvőbeteg-ellátást végző intézmény fenntartójának egyetértésével a közreműködői szolgáltatás folyamatos ellátásához szükséges munkáltatói jogok gyakorlását írásbeli nyilatkozatával a projekttársaság által meghatározott személyre átruházhatja.
-
-(7) Az (3) bekezdés szerinti esetben az egységes intézeti gyógyszertári közreműködői szolgáltatás nyújtó szolgáltató – a (4) bekezdés szerinti szerződésben foglaltak szerint – ellátja a Kormány rendeletében meghatározott, a betegek gyógyszerrel való ellátásához kapcsolódó nem intézeti gyógyszertári feladatokat is.
-
-(8) Az intézeti gyógyszertár köteles biztosítani az intézeti és a közvetlen lakossági gyógyszerellátási feladatok elkülönítését szolgáló feltételeket. Az intézeti gyógyszertár működésének részletes szakmai szabályait, személyi és tárgyi feltételeit, nyilvántartási kötelezettségeit az intézeti és közvetlen lakossági gyógyszerellátási feladatok elkülönítésével kapcsolatos feladatok részletes szabályait jogszabály állapítja meg.
-
-(9) A (2) bekezdés szerinti közreműködő igénybevételére, illetve a (3) bekezdés szerinti egységes intézeti gyógyszertári közreműködői szolgáltatásra, valamint ezek igénybevétele esetén az intézeti gyógyszertári tevékenység engedélyezésére, szakmai és tárgyi feltételeinek biztosítására, működésére, felügyeletére vonatkozó szabályokat a Kormány rendeletben állapítja meg.
-
-51/A. § (1) Az állam az állami fenntartású fekvőbeteg-ellátást végző intézmények részére az egységes intézeti gyógyszertári szolgáltatást hirdetménnyel induló, a Kbt. szerint lefolytatott eljárás alapján az eljárás nyertesével a Kbt. szerint megkötött szerződés útján is biztosíthatja.
-
-(2) Az állam nevében a Kbt. szerinti eljárás lefolytatására, az eljárás nyertesével a Kbt. szerinti szerződés megkötésére, valamint e szerződés módosítására és megszüntetésére az egyes beszerzési eljárások tekintetében kormányrendeletben kijelölt miniszter jogosult.
-
-(3) A Kbt. szerinti eljárás nyertese az egységes intézeti gyógyszertári szolgáltatás nyújtására projekttársaságot köteles létrehozni.
-
-(4) A (3) bekezdés szerinti projekttársaság az egységes intézeti gyógyszertári szolgáltatás nyújtásával kapcsolatos engedélyeket a Kbt. szerinti szerződés megkötésétől számított egy naptári éven belül köteles megszerezni, ennek hiányában a Kbt. szerinti szerződés a megkötésétől számított egy naptári év elteltét követő napon megszűnik.
-
-(5) A Kormány rendeletben határozza meg az egységes intézeti gyógyszertári szolgáltatás nyújtása engedélyezésének, végzésének és hatósági ellenőrzésének részletes szabályait.
-
-(6) Az egységes intézeti gyógyszertári szolgáltatás nyújtása során a (3) bekezdés szerinti projekttársaság a Kbt. szerinti szerződésben és a jogszabályokban meghatározott szolgáltatási színvonalat és ellátást folyamatosan köteles biztosítani (a továbbiakban: szolgáltatásbiztonság). A szolgáltatásbiztonság bármely okból bekövetkező sérelme esetén a Kbt. szerinti eljárás nyertese és a projekttársaság az állam részére az azonnali, teljes körű beavatkozás lehetőségét – ideértve az informatikai és beszerzési rendszerhez való közvetlen hozzáférést is – a Kbt. szerinti szerződés hatálya alatt folyamatosan köteles biztosítani.
-
-(7) A Kbt. szerinti szerződés időtartamának leteltét követően az üzembe helyezett egyedi gyógyszeradagoló rendszert a Kbt. szerinti eljárás nyertese ingyenesen átadja az állami fenntartású fekvőbeteg-ellátást végző intézmény részére visszavételi eljárás keretében.
-
-(8) A Kbt. szerinti szerződésben előírható, hogy ha a Kbt. szerinti szerződés megkötését követően e törvény rendelkezéseinek, valamint az ágazati szabályozás megváltozása következtében a Kbt. szerinti szerződés változatlan feltételek melletti teljesítése a Kbt. szerinti eljárás nyertesének gazdasági hátrányt vagy jogi érdeksérelmet okoz vagy okozna, és e törvény rendelkezéseinek, valamint az ágazati szabályozás megváltozásának lehetősége a Kbt. szerinti szerződés megkötésének időpontjában a Kbt. szerinti eljárás nyertese számára nem volt előrelátható, úgy a Kbt. szerinti eljárás nyertesének választása szerint
-
-- a) a Kbt. szerinti szerződést legalább három hónapos felmondási idő mellett felmondhatja,
-- b) a Kbt. szerinti szerződés bírósági módosítása útján az egységes intézeti gyógyszertári szolgáltatás nyújtója által az egységes intézeti gyógyszertári szolgáltatás nyújtásáért fizetendő díj arányos csökkentését kérheti, vagy
-- c) az elszenvedett gazdasági hátránnyal vagy jogi érdeksérelemmel arányos egyösszegű vagy részletekben teljesítendő pénzbeli kompenzációra tarthat igényt.
-
-(9) A (8) bekezdés alkalmazásában ágazati szabályozásnak minősül az állam és az Európai Unió által alkotott valamennyi jogszabály és jogi tartalmú szabályozás, így különösen az egységes intézeti gyógyszertári szolgáltatásra vonatkozó közterhekkel kapcsolatos és más jogi szabályozás, kötelezést tartalmazó szakmai előírás, szabvány, szabályzat és belső szabályozás, továbbá nemzetközi szerződés és megállapodás, amely az egységes intézeti gyógyszertári szolgáltatásra vonatkozik.
-
-(10) A (3) bekezdés szerinti projekttársaság az egységes intézeti gyógyszertári szolgáltatás nyújtása során együttműködik az állami fenntartású fekvőbeteg-ellátó intézménnyel a jogszabályban és a Kbt. szerinti szerződésben meghatározott egészségügyi ágazati kötelező informatikai és iratkezelési előírás, szabvány, szoftver, eljárásrend (a továbbiakban: kötelező egészségügyi informatikai előírás) alkalmazásában. A (3) bekezdés szerinti projekttársaság biztosítja az egységes intézeti gyógyszertári szolgáltatásnyújtás teljesítéséhez az általa használt tárgyi eszközök, berendezések, szoftverek, valamint az általa irányított vagy felügyelt munkafolyamatok és eljárásrendek folyamatos és teljes körű megfelelését a kötelező egészségügyi informatikai előírásoknak.
-
-(11) A nem állami fenntartású fekvőbeteg-ellátást végző intézmény intézeti gyógyszertára vonatkozásában önkéntesen, szerződéses úton csatlakozhat az egységes intézeti gyógyszertári szolgáltatás nyújtására a Kbt. és az (1)–(9) bekezdés szerint megkötött szerződéshez, a Kormány által rendeletben meghatározott részletes szabályok alapján.
+#### 51/A. §
 
 ### A kézigyógyszertár működtetése
 
@@ -1840,7 +1803,7 @@ a gyógyszertárat működtető vállalkozásban meghaladja az 50%-ot.
 
 (8) Ha a közforgalmú gyógyszertárat működtető gazdasági társaság jogutód nélküli megszűnésére arra tekintettel kerülne sor, hogy tagjainak száma egy főre csökken, és az ettől számított hat hónapos jogvesztő határidőn belül a gazdasági társaság nem jelenti be a nyilvántartó hatóságnál újabb tagnak a társaságba való belépését, a gazdasági társaságban egyedüli tagként maradt közforgalmú gyógyszertár működtetésére személyi joggal rendelkező gyógyszerész – a működési engedély módosításával – jogosult egyéni vállalkozóként a gyógyszertárat továbbműködtetni.
 
-74/A. § Magánszemély helyett és nevében eljárva, üzletszerűen végzett bevásárlói és kiszállítói szolgáltató tevékenység keretében gyógyszerkiszállítás nem végezhető.
+74/A. § Magánszemély helyett és nevében eljárva, üzletszerűen végzett bevásárlói és kiszállítói szolgáltató tevékenység keretében gyógyszer megőrzése, átadása és kiszállítása nem végezhető.
 
 #### 74/B. §
 
@@ -1866,17 +1829,17 @@ a gyógyszertárat működtető vállalkozásban meghaladja az 50%-ot.
 - j) a gyógyszer- és gyógyászatisegédeszköz-rendeléshez felhasználható számítógépes program minősítésének eljárási szabályait,
 - k) a gyógyászatisegédeszköz-szállítójegyzékre és a szállító-előminősítésre vonatkozó részletes eljárási szabályokat,
 - l) az egyedi méretvétel alapján készített gyógyászati segédeszközök támogatásával kapcsolatos eljárások szabályait
-- m) az egységes intézeti gyógyszertári szolgáltatás nyújtása engedélyezésének, végzésének és hatósági ellenőrzésének részletes szabályait,
-- n) az egységes intézeti gyógyszertári szolgáltatás nyújtásának engedélyezésére és hatósági ellenőrzésére jogosult szervet,
-- o) az 51/A. § (2) bekezdése szerinti miniszter kijelölését,
-- p) a nem állami fenntartású fekvőbeteg-ellátást végző intézménynek az egységes intézeti gyógyszertári szolgáltatás nyújtására a Kbt. és az 51/A. § (1)–(9) bekezdés szerint megkötött szerződéshez történő önkéntes csatlakozás részletes szabályait.
-- q) az intézeti gyógyszertári feladatok ellátásához történő közreműködő igénybevétel feltételeit és szabályait,
-- r) azokat az intézeti gyógyszertári és egyéb feladatokat, amelyekhez egységes intézeti gyógyszertári közreműködői szolgáltatást biztosíthat az állam,
-- s) az egységes intézeti gyógyszertári közreműködői szolgáltatás nyújtása engedélyezésének, végzésének és hatósági ellenőrzésének részletes szabályait,
-- t) az egységes intézeti gyógyszertári közreműködői szolgáltatás nyújtásának engedélyezésére és hatósági ellenőrzésére jogosult szervet,
-- u) az állam nevében az egységes intézeti gyógyszertári közreműködői szolgáltatás tárgyában a Kbt. szerinti eljárás lefolytatására, az eljárás nyertesével a Kbt. szerinti szerződés megkötésére, valamint e szerződés módosítására és megszüntetésére jogosult miniszter és a feladat ellátásában közreműködő szerv kijelölését,
-- v) az 51. § (2) bekezdése szerinti közreműködő, illetve az 51. § (3) bekezdés szerinti egységes intézeti gyógyszertári közreműködői szolgáltatás igénybevétele esetén az intézeti gyógyszertári tevékenység engedélyezésére, szakmai és tárgyi feltételeinek biztosítására, működésére, felügyeletére vonatkozó szabályokat,
-- w) a nem állami fenntartású fekvőbeteg-ellátást végző intézménynek az egységes intézeti gyógyszertári közreműködői szolgáltatás tárgyában a Kbt. szerint megkötött szerződéshez történő önkéntes csatlakozás részletes szabályait
+- m)
+- n)
+- o)
+- p)
+- q)
+- r)
+- s)
+- t)
+- u)
+- v)
+- w)
 
 rendeletben állapítsa meg.
 
@@ -1976,20 +1939,17 @@ lép hatályba.
 
 (6) A 74. § (1) bekezdésében és az (1) bekezdésben foglalt gyógyszerészi tulajdoni hányadba a Kormány által kijelölt tőkealap-kezelő (a továbbiakban: tőkealap-kezelő) által kezelt Tőkealapnak a közforgalmú gyógyszertárat működtető gazdasági társaságban szerzett tulajdonhányadát is bele kell számítani, ha a gyógyszerész a tőkealap-kezelő által kezelt Tőkealap tulajdonszerzésétől számított 7 éven belül a tulajdonhányad tekintetében vételi jogot érvényesíthet. A tőkealap-kezelő által kezelt Tőkealap e bekezdés szerinti tulajdonszerzése a magyarországi székhelyű kis- és középvállalkozások tevékenységét szolgáló tőkefinanszírozás céljából megvalósuló fejlesztési célú befektetésnek minősül. A tőkealap-kezelő által kezelt Tőkealap e bekezdés alapján történő tulajdonszerzése esetén a (7) bekezdés, a 74. § (3) bekezdése és a 75. § nem alkalmazandó. A tőkealap-kezelő által kezelt Tőkealap által e bekezdés alapján szerzett tulajdonhányadnak az e bekezdésben említett vételi jog jogosultja részére történő értékesítése esetében a (7) bekezdés nem alkalmazandó.
 
-(7) A közeli hozzátartozók közötti átruházás kivételével, közforgalmú gyógyszertárat működtető gazdasági társaság tulajdoni hányadának átruházása esetén – más jogszabályon alapuló elővásárlási jogot megelőzően – az érintett gazdasági társaságban tulajdoni hányaddal rendelkező gyógyszerészt, az érintett gazdasági társaság által működtetett közforgalmú gyógyszertárban munkavégzésre irányuló jogviszonnyal rendelkező gyógyszerészt, bármely más, az egészségügyi dolgozók működési nyilvántartásában szereplő gyógyszerészt, az államot – ebben a sorrendben – elővásárlási jog illeti meg. Az állam elővásárlási jogát, illetve tulajdonosi jogait gyakorló szervet a Kormány rendeletben jelöli ki. Az e bekezdés alapján történő állami tulajdonszerzés esetén a 74. § (3) bekezdése és a 75. § nem alkalmazandó. Ha az elővásárlási jog jogosultja az átruházási szándék és a vételár vele való közlésétől számított 30 napon belül nem nyilatkozik, úgy kell tekinteni, hogy nem kíván élni az elővásárlási jogával. Az állam mint elővásárlásra jogosult által így szerzett tulajdoni hányadot az (1) bekezdésben és a 74. § (1) bekezdésében foglalt feltételek teljesítése tekintetében be kell számítani.
+(7) A közeli hozzátartozók közötti átruházás kivételével, közforgalmú gyógyszertárat működtető gazdasági társaság tulajdoni hányadának átruházása esetén – más jogszabályon alapuló elővásárlási jogot megelőzően – az érintett gazdasági társaságban tulajdoni hányaddal rendelkező gyógyszerészt, az érintett gazdasági társaság által működtetett közforgalmú gyógyszertárban munkavégzésre irányuló jogviszonnyal rendelkező gyógyszerészt, bármely más, az egészségügyi dolgozók működési nyilvántartásában szereplő gyógyszerészt, – ebben a sorrendben – elővásárlási jog illeti meg. Ha az elővásárlási jog jogosultja az átruházási szándék és a vételár vele való közlésétől számított 30 napon belül nem nyilatkozik, úgy kell tekinteni, hogy nem kíván élni az elővásárlási jogával.
 
 (8) Ha a közforgalmú gyógyszertárat működtető gazdasági társaság tulajdoni hányadát a (7) bekezdésben meghatározott elővásárlásra jogosult javára ruházzák át, az elővásárlási jog csak a vevőt sorrendben megelőző jogosultakat illeti meg.
 
-(9) A gyógyszerészi tulajdoni hányad biztosítása érdekében az állam a (7) bekezdés szerint szerzett tulajdoni hányada értékesítésére a tulajdoni hányad megszerzésétől számított 3 éven belül pályázatot ír ki, azzal, hogy ha az adott közforgalmú gyógyszertárat működtető gazdasági társaságban tulajdonhányaddal rendelkező gyógyszerész vagy az adott közforgalmú gyógyszertárban munkavégzésre irányuló jogviszonnyal rendelkező gyógyszerész vételi szándékát jelzi, a pályázatot haladéktalanul ki kell írni.
+(9)
 
-(10) Az állam által a (7) bekezdés szerint szerzett tulajdoni hányad pályázat útján történő értékesítése esetén a (7) bekezdés szerinti, valamint a más jogszabályon vagy szerződésen alapuló elővásárlási jog nem alkalmazandó.
+(10)
 
-(11) Felhatalmazást kap a Kormány, hogy
+(11)
 
-- a) a (7) bekezdés szerinti elővásárlási jogok gyakorlására, valamint a (9) bekezdés szerinti pályázat kiírására és lebonyolítására vonatkozó részletes szabályokat rendeletben állapítsa meg,
-- b) az állam (7) bekezdés szerinti elővásárlási jogát, illetve tulajdonosi jogait gyakorló szervet rendeletben kijelölje.
-
-(12) Azon 2000 főt meghaladó lakosságú településeken, ahol az egyes egészségügyi és egészségbiztosítási tárgyú törvények módosításáról szóló 2013. évi CXXVII. törvény hatálybalépése napján csak egy közforgalmú gyógyszertár működik, és a közforgalmú gyógyszertárat működtető gazdasági társaság értékesítésre felkínált tulajdonhányadát az állam nem az elővásárlási jogának gyakorlása útján szerzi meg, az így megszerzett tulajdonhányadot is be kell számítani a 74. § (1) bekezdésében és az (1) bekezdésben foglalt gyógyszerészi tulajdoni hányadba. Az e bekezdés alapján történő állami tulajdonszerzés esetén a 74. § (3) bekezdése és a 75. § nem alkalmazandó.
+(12)
 
 (13) Amennyiben a Patika Hitelprogram keretében felvehető, kedvezményes kamatozású hitel vagy kölcsön keretében biztosítékul adott gyógyszerészi tulajdoni hányad a biztosíték érvényesítése miatt a hitelező pénzintézet tulajdonába kerül, úgy ezen tulajdoni hányadot a szerzéstől számított maximum egy éves időtartamig bele kell számítani a 74. § (1) bekezdésében és az (1) bekezdésben foglalt gyógyszerészi tulajdoni hányadba. Nem alkalmazandó a (7) bekezdés akkor, ha a hitelező pénzintézet által e bekezdés szerint megszerzett tulajdoni hányad – a biztosíték szerzésétől számított egy éven belül – a biztosítékot nyújtó gyógyszerész részére kerül átruházásra. A hitelező pénzintézet e bekezdés alapján történő tulajdonszerzése esetén a 74. § (3) bekezdése és a 75. § nem alkalmazandó.
 

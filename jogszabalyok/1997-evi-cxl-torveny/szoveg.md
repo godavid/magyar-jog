@@ -33,7 +33,7 @@ E célok megvalósítása érdekében az Országgyűlés a következő törvény
 
 2. § Az e törvényben meghatározott jogok érvényesítése során az egyenlő bánásmód követelményét meg kell tartani.
 
-3. § Az állami és a települési önkormányzati fenntartású muzeális intézmény, könyvtár, közművelődési intézmény és közösségi színtér elkötelezett az Alaptörvényben rögzített alapelvek mellett.
+3. § Az állami és a települési önkormányzati fenntartású muzeális intézmény, könyvtár, közművelődési intézmény és közösségi színtér nem lehet elkötelezett egyetlen vallás, világnézet vagy politikai irányzat mellett sem.
 
 3/A. § A kulturális alapellátás keretében a közgyűjtemények és a közművelődési intézmények a központi költségvetési források felhasználásával az érintett célcsoportok számára biztosítják a tárgyi és szellemi kulturális örökség hozzáférhetővé tételét, valamint olyan közszolgáltatásokat nyújtanak, amelyek hozzájárulnak a személyiség fejlődéséhez és kiteljesedéséhez, az aktív polgársághoz, a társadalmi beilleszkedéshez és a közösségfejlesztéshez, valamint a foglalkoztatáshoz szükséges egyéni kulcskompetenciák fejlesztéséhez.
 
@@ -195,7 +195,7 @@ E célok megvalósítása érdekében az Országgyűlés a következő törvény
 
 (5) A muzeális intézmény a kulturális javakhoz való hozzáférés feltételeit a működési engedélyében meghatározott szakmai besorolásnak megfelelő követelményszint szerint biztosítja.
 
-(6) A muzeális intézmények feladataik ellátásában – fenntartójuktól függetlenül – együttműködnek egymással, valamint a kulturális örökség más értékeit gondozó intézményekkel, így különösen a könyvtárakkal, a levéltárakkal és a közművelődés intézményeivel, továbbá a tudományos köztestületekkel, a HUN-REN Magyar Kutatási Hálózattal, a köznevelési intézményekkel, a szakképző intézményekkel és a felsőoktatási intézményekkel.
+(6) A muzeális intézmények feladataik ellátásában – fenntartójuktól függetlenül – együttműködnek egymással, valamint a kulturális örökség más értékeit gondozó intézményekkel, így különösen a könyvtárakkal, a levéltárakkal és a közművelődés intézményeivel, továbbá a tudományos köztestületekkel, a Magyar Tudományos Akadémia Kutatóhálózattal, a köznevelési intézményekkel, a szakképző intézményekkel és a felsőoktatási intézményekkel.
 
 (7) A muzeális intézmény szakmai besorolása szerint lehet:
 
@@ -572,7 +572,7 @@ esetében.
 
 #### 52. §
 
-## III. RÉSZ — A KÖNYVKULTÚRA ÉS A NYILVÁNOS KÖNYVTÁRI ELLÁTÁS
+## III. RÉSZ — A NYILVÁNOS KÖNYVTÁRI ELLÁTÁS
 
 ### I. Fejezet — A nyilvános könyvtári ellátással kapcsolatos
 
@@ -801,8 +801,10 @@ esetében.
 - m) a könyvtárakban őrzött kulturális javak digitalizálása az Országos Könyvtári Digitalizálási Stratégia szerint,
 - n) részt vesz a magyar kulturális örökség digitális megőrzésében és széleskörű hozzáférhetőségének megteremtésében,
 - o) a könyvtári intézet szakmailag önálló szervezeti egységként való működtetése,
-- p) a webtartalom begyűjtése és archiválása, valamint
+- p) a webtartalom begyűjtése és archiválása,
 - q) a webarchívum használatának biztosítása a könyvtárhasználók részére.
+- r) folyósítja a nyilvános haszonkölcsönzésért a szerzői jogról szóló törvény alapján járó díjazás összegét a közös jogkezelő szervezet részére, valamint
+- s) biztosítja a kulturális statisztikai adatszolgáltatás fogadására és feldolgozására szolgáló országos informatikai infrastruktúra fenntartását és működtetését.
 
 (5) A nemzeti könyvtárt nyilvános könyvárveréseken – a védett kulturális javak kivételével – elővásárlási jog illeti meg.
 
@@ -842,9 +844,9 @@ esetében.
 
 (7) A megyei hatókörű városi könyvtár vagyonkezelője a tevékenységét biztosító vagyonnak.
 
-(8) A miniszter rendeletében meghatározott legalább kettő, legfeljebb hat megyei hatókörű városi könyvtár a (6) bekezdésben foglalt feladatokon túlmenően regionális szinten koordinálja a megyei hatókörű városi könyvtárak együttműködését, valamint végzi a határon túli magyarság könyvtári szolgáltatásainak támogatását.
+(8)
 
-(9) A (8) bekezdés szerinti megyei hatókörű városi könyvtárak (8) bekezdés szerinti tevékenységét a miniszter által vezetett Regionális Könyvtári Kollégium koordinálja. A Regionális Könyvtári Kollégium tagjai a (8) bekezdés szerinti megyei hatókörű városi könyvtárak vezetői. A Regionális Könyvtári Kollégium meghatározza ügyrendjét és működési elveit.
+(9)
 
 65. § (1) A települési könyvtár a községi, városi, fővárosi könyvtár.
 
@@ -902,7 +904,7 @@ esetében.
 - c) ösztönzi a könyvtári szolgáltatások összehangolását,
 - d)
 - e) a szakfelügyelet keretében könyvtári szakértő bevonásával ellenőrzi e törvény, a könyvtári tevékenységre vonatkozó jogszabályok, a szakmai követelmények és normatívák betartását és a központi támogatások felhasználását,
-- f) szabályozza és szervezi a 64. § (8) bekezdése szerinti feladatok ellátását.
+- f)
 
 69/A. § A települési és megyei hatókörű városi könyvtárak átszervezésével és megszüntetésével kapcsolatos intézkedésekhez a miniszter véleményét előzetesen ki kell kérni. E § tekintetében átszervezésnek minősül minden olyan fenntartói döntés, amely az intézmény megnevezésének, fenntartójának, illetve alaptevékenységének módosulásával jár, kivéve a jogszabályváltozásból eredő kötelező módosítást.
 
@@ -917,7 +919,7 @@ esetében.
 - a) a nemzeti könyvtár, az államilag elismert felsőoktatási intézményi könyvtárak és az országos szakkönyvtárak esetében a fenntartó fejezeti költségvetésében, a Fővárosi Szabó Ervin Könyvtár esetében a helyi önkormányzatok költségvetési fejezetében,
 - b) a megyei hatókörű városi könyvtári és a fővárosi könyvtári feladatok támogatásához a helyi önkormányzatok költségvetési fejezetében,
 - c) a települési önkormányzatok által kötelező feladatként biztosított nyilvános könyvtári ellátás biztosításához a helyi önkormányzatok költségvetési fejezetében,
-- d) a kistelepülések által igénybe vehető megyei hatókörű városi könyvtári feladatok, valamint a 64. § (8) bekezdése szerinti feladatok támogatásához a helyi önkormányzatok költségvetési fejezetében,
+- d) a kistelepülések által igénybe vehető megyei hatókörű városi könyvtári feladatok támogatásához a helyi önkormányzatok költségvetési fejezetében,
 - e) a települési önkormányzatok által működtetett könyvtárak állománygyarapítási kereteinek érdekeltségnövelő támogatásához a helyi önkormányzatok költségvetési fejezetében.
 
 (3) A helyi önkormányzatok számára a települési és megyei hatókörű városi (fővárosi) könyvtárak állománygyarapítási keretei érdekeltségnövelő támogatása elosztásának szabályait a miniszter rendeletben határozza meg.
@@ -945,113 +947,21 @@ esetében.
 
 72. § A miniszter által vezetett minisztérium költségvetési fejezetében kell gondoskodni az országos dokumentumellátási rendszer létrehozásának és fenntartásának feltételeiről.
 
-### VIII/A. Fejezet — A KÖNYVEK ÁRKÖTÖTTSÉGÉRE VONATKOZÓ RENDELKEZÉSEK
+### VIII/A. Fejezet
 
-### Általános rendelkezések
+#### 72/A. §
 
-72/A. § (1) E fejezet hatálya kiterjed
+#### 72/B. §
 
-- a) a kiadókra,
-- b) az első magyarországi forgalomba hozókra, ideértve az importőröket, továbbá
-- c) mindazokra, akik Magyarországon fogyasztó részére könyvet értékesítenek.
+#### 72/C. §
 
-(2) E fejezet hatálya kiterjed
+#### 72/D. §
 
-- a) arra a kiadványra, amely
-  - aa) a három nyomdai ív terjedelmet meghaladó,
-  - ab) ISBN-számmal ellátott,
-  - ac) nem periodikusan megjelenő,
-  - ad) nyomdatechnikai eljárással sokszorosított,
-  - ae) papíralapú és
-  - af) szabad szemmel olvasható szöveget, illetve illusztrációt tartalmaz,
-- b) a kartográfiai termékekre,
-- c) a kottákra,
-- d) a hangoskönyvekre, valamint
-- e) az e-könyvekre
+#### 72/E. §
 
-[az a)–e) pontok a továbbiakban együtt: könyv].
+#### 72/F. §
 
-(3) Az e fejezetben foglaltakat alkalmazni kell a Magyarországon kiadott, külföldi forgalmazású könyvekre és az azok értékesítésére kötött szerződésekre is, ha azokat belföldön értékesítik.
-
-(4) Ha a szerző vagy a kiadó kereskedelmi tevékenységet is folytat, akkor ezen tevékenysége körében az árkötöttségre vonatkozó rendelkezéseket alkalmaznia kell.
-
-(5) E fejezet hatálya nem terjed ki a fogyasztó által megvásárolt egyedi műpéldány eseti jelleggel, használt könyvként történő továbbértékesítésére.
-
-(6) E fejezet hatálya nem terjed ki a nemzeti köznevelésről szóló 2011. évi CXC. törvény
-
-- a) 4. § 48. pontjában meghatározott tankönyvellátás keretében lebonyolított forgalmazásra, valamint
-- b) a 7. § (1) bekezdése szerinti köznevelési intézményekre és az általuk működtetett könyvtárakra.
-
-(7) E fejezet hatálya nem terjed ki a szakképzésről szóló 2019. évi LXXX. törvény 7. § 6a. pontja szerinti szakképzési tankönyvekre.
-
-(8) E fejezet hatálya nem terjed ki az 54. § (3) bekezdése szerinti nyilvános könyvtárra.
-
-(9) E fejezet hatálya nem terjed ki az Országgyűlés Hivatala által, közművelődési feladatának ellátása keretében kiadott könyvre.
-
-72/B. § E fejezet alkalmazásában
-
-- 1. e-könyv: a könyvvel analóg szöveg digitális formában megjelenített változata, amely hordozható eszközön jelenik meg és a kereskedelmi forgalomban egyedi termékként került értékesítésre, továbbá a könyv ilyen formában történő elérhetővé tétele;
-- 2. előfizetési ár: olyan előzetesen rögzített ár, amelyen a fogyasztó kötelezettséget vállalt arra, hogy a meghatározott egyedi könyveket, vagy a könyvsorozat egyes köteteit rendszeresen ismétlődően megvásárolja a megjelenést követő, kijelölt időszakban;
-- 3. fogyasztó: az a természetes vagy jogi személy, aki a könyvet nem viszonteladás céljából vásárolja meg;
-- 4. fogyasztói ár: a könyvön – jellemzően annak borítóján – a kiadó vagy importáló által meghatározott és feltüntetett ár, ideértve az előfizetési árat is a könyvsorozat egyes kötetei vonatkozásában;
-- 5. hangoskönyv: a könyv helyettesítésére szolgáló, hanghordozón rögzített olyan hanganyag, amely a könyv felolvasott szövegét változtatás nélkül tartalmazza, továbbá a könyv ilyen formában történő elérhetővé tétele.
-
-### Alkalmazási szabályok
-
-72/C. § (1) Aki Magyarországon fogyasztó részére könyvet értékesít, köteles az adott kiadónál adott címen megjelenő könyv első kiadásának megjelenési napjától számított 365 napon belül az értékesítés során a 72/E. § szerint meghatározott árat alkalmazni, ha
-
-- a) az adott könyv legalább 3 évvel ezen kiadást megelőzően Magyarországon még nem került kiadásra, vagy
-- b) kormányrendelet eltérően nem rendelkezik.
-
-(2) Az első kiadás megjelenési napjának az első kiadás nyomdai teljesítését követő 10. napot kell tekinteni.
-
-(3) A könyv első kiadásának megjelenési napját a kiadó köteles a megjelenéssel egyidejűleg a honlapján nyilvánosságra hozni, ott 365 napig hozzáférhetővé tenni, illetve a könyv forgalmazását végző szerződéses partnereivel írásban közölni.
-
-(4) A könyv fogyasztói árának megállapítása a könyvet megjelentető kiadó, vagy annak hiányában a Magyarországon elsőként forgalomba hozó importőr joga és kötelessége.
-
-72/D. § (1) A nem Magyarországon kiadott könyv esetén a 72/E. § szerint meghatározott árat akkor kell alkalmazni, ha a könyv összes értékesítendő példányának legalább 50%-át Magyarországon értékesítik.
-
-(2) A 72/E. § szerint meghatározott árat a nem magyarországi értékesítésre is alkalmazni kell, ha a Magyarországon kiadott könyvet a későbbi behozatal céljából exportálták.
-
-72/E. § (1) A Magyarországon forgalomba hozatalra kerülő könyv minden példányán fel kell tüntetni a fogyasztói árat.
-
-(2) A könyvet kiadó vagy importáló fogyasztói árat, valamint előfizetési árat állapíthat meg. A fogyasztói, valamint előfizetési árnak az általános forgalmi adót tartalmaznia kell.
-
-(3) Az előfizetési árra a fogyasztói árra vonatkozó szabályokat kell alkalmazni.
-
-72/F. § (1) A kiadó a 72/E. § szerint meghatározott árhoz képest kedvezményesebb áron értékesítheti az általa kiadott könyvet a szerző, valamint – a könyv megjelentetésétől számított 90 napon belül –
-
-- a) a kiadóval munkaviszonyban álló munkavállaló, vagy
-- b) a kiadásban egyéb megbízási vagy vállalkozási jogviszony alapján közreműködő személy
-
-részére, saját szükséglete céljából.
-
-(2) Nem minősül a 72/E. § szerint meghatározott ártól való eltérésnek, ha a könyv értékesítője vagy forgalmazója
-
-- a) átvállalja a csomagolási, kézbesítési és postaköltségeket a legalább 15 000 forint összegű könyvmegrendelés esetén,
-- b) a vásárolt könyv fogyasztói árához képest kis értékű, a könyv fogyasztói árának 10%-át meg nem haladó mértékű ajándékot ad,
-- c) a fogyasztói ár 10%-át meg nem haladó kedvezményt biztosít.
-
-(3) A (2) bekezdés b) pontja esetében az ajándék értékének az ajándékba adott könyv fogyasztói árát, az utalvány névértékét vagy más ajándéktárgy esetén annak szokásos piaci árát kell tekinteni.
-
-(4) Online könyvértékesítés esetén a (2) bekezdés c) pontja szerinti kedvezmény nem vonható össze a könyv értékesítője vagy forgalmazója által biztosított egyéb kedvezményekkel.
-
-(5) A (2) bekezdés szerinti kedvezmények mértéke együttesen sem haladhatja meg a 72/E. § szerint meghatározott ár 10%-át.
-
-### A jogsértés során alkalmazandó szabályok, a hatósági eljárás szabályai
-
-72/G. § (1) Az e fejezetben foglalt rendelkezések megsértése és jogsértő magatartás észlelése esetén a Gazdasági Versenyhivatal – a tisztességtelen piaci magatartás és versenykorlátozás tilalmáról szóló 1996. évi LVII. törvény (a továbbiakban: Tpvt.) 67. § (2) bekezdésében meghatározott feltételek fennállása esetén – a Tpvt. 67. § (1) bekezdése szerinti versenyfelügyeleti eljárást indíthat.
-
-(2) Az (1) bekezdés szerinti eljárásra a Tpvt. versenyfelügyeleti eljárásra vonatkozó szabályai azzal az eltéréssel alkalmazandók, hogy
-
-- a) vállalkozásnak nem minősülő természetes személy esetében a bírság legkisebb összege ötvenezer forint, legmagasabb összege ötszázezer forint,
-- b) vállalkozás vagy vállalkozások társulása esetében a bírság legkisebb összege kétszázezer, legmagasabb összege az eljárási bírságot kiszabó végzés meghozatalát megelőző üzleti évben elért nettó árbevétel egy százaléka, és
-- c) ha a Gazdasági Versenyhivatal jogsértést állapít meg, a versenyfelügyeleti eljárást lezáró határozatában
-  - ca) elrendelheti a jogsértő magatartás megszüntetését és megtiltja annak folytatását,
-  - cb) valamely kötelezettség teljesítését írhatja elő, illetve
-  - cc) bírságot szabhat ki.
-
-(3) Az e fejezetben foglalt jogsértő magatartás észlelése esetén a Tpvt. IX. Fejezete alkalmazandó.
+#### 72/G. §
 
 ## IV. RÉSZ — A KÖZMŰVELŐDÉSRŐL
 
@@ -1382,9 +1292,7 @@ hatásköre
 
 91/B. § A kulturális alapellátás kiterjesztésének az e törvény felhatalmazása alapján kiadott miniszteri rendeletben meghatározott prioritási rend és szempontrendszer mentén történő megvalósítása tárgyévi támogatási összegét a központi költségvetési törvény határozza meg.
 
-91/C. § (1) A törvény hatálya alá tartozó szervezetek az államháztartás alrendszerei terhére kizárólag akkor részesülhetnek támogatásban, ha a támogatás igénybevételét megelőző évben határidőre eleget tettek az Országos Statisztikai Adatfelvételi Program kötelező adatszolgáltatásairól szóló kormányrendeletben előírt statisztikai adatszolgáltatási kötelezettségüknek.
-
-(2) A támogatás során mentesül az a szervezet, amely a statisztikai adatszolgáltatással érintett évben még nem került nyilvántartásba, illetve a statisztikai adatszolgáltatással érintett évben átalakulás útján jött létre.
+#### 91/C. §
 
 92. § (1) A közművelődési és közgyűjteményi szakterületek feladatellátásához az állami, önkormányzati felelősségvállalás közérdekű jellegéből fakadóan e törvény és az Ltv. által előírt kötelezettségek teljesítéséhez a központi költségvetés hozzájárul.
 
@@ -1671,6 +1579,12 @@ a Magyar Nemzeti Múzeum Közgyűjteményi Központba (a továbbiakban: MNM KK) 
 
 (2) A Módtv. 3. hatálybalépésekor folyamatban lévő meghívásos eljárás alapján vezetői jogviszony nem létesíthető.
 
+99/H. § (1) A 72/G. § alapján 2026. december 31-én folyamatban lévő eljárásokra a Módtv. 3.-mal hatályon kívül helyezett VIII/A. Fejezet 2026. december 31-én hatályos rendelkezéseit kell alkalmazni.
+
+(2) A miniszter által az országos vagy a területi szintű közművelődési szakmai szolgáltatás biztosítására a 87/A. § (1) bekezdésének 2027. február 28-án hatályos rendelkezései alapján kötött közszolgáltatási szerződés 2027. február 28-án e törvény erejénél fogva megszűnik. A felek a szerződés megszűnésével összefüggésben a szerződés szerint elszámolnak. A közfeladatot ellátó szervezet a közfeladat ellátásához kapcsolódó, a szerződés alapján a megrendelőt megillető iratokat, elektronikus adatbázisokat, statisztikai rendszereket, valamint a folyamatban lévő szakmai és képzési dokumentációt 2027. március 31-ig jegyzőkönyv felvétele mellett átadja a Módtv. 3.-mal megállapított 87/A. § (1) bekezdése szerint kijelölt központi költségvetési szervnek.
+
+(3) A Módtv. 3.-mal hatályon kívül helyezett 91/C. §-t a 2026. december 31-én folyamatban lévő támogatási ügyekben nem kell alkalmazni.
+
 ### Felhatalmazások
 
 100. § (1) Felhatalmazást kap a Kormány, hogy a törvény végrehajtásaként rendeletben szabályozza
@@ -1682,7 +1596,7 @@ a Magyar Nemzeti Múzeum Közgyűjteményi Központba (a továbbiakban: MNM KK) 
 - e) a nyilvános könyvtárak jegyzéke vezetésének szabályait,
 - f) az országos dokumentumellátási rendszer működését,
 - g) a nyilvános könyvtári ellátás rendszerének központi szolgáltatásait és a könyvtáraknak nyújtott szakmai szolgáltatásokat,
-- h)
+- h) az országos és területi közművelődési szakmai szolgáltatási feladatokat ellátó központi költségvetési szerv kijelölését,
 - i) a közgyűjtemények finanszírozását és központi támogatását,
 - j) a bérpótlék mértékét és az arra jogosultak körét,
 - k) a kiadványok kötelespéldányainak szolgáltatására kötelezettek körét, a kötelespéldány-szolgáltatással összefüggő jelentés szabályait, az e törvényben előírt kötelespéldány-szám szolgáltatása alóli kivételeket, a kötelespéldány-szolgáltatás módját és határidejét, a kötelespéldányra jogosult szervezetek körét, a kötelespéldányok szétosztásának módját, a kötelespéldányok megőrzésének és használatának szabályait, valamint a kötelespéldány-szolgáltatás jogszabálynak nem megfelelő teljesítése esetén követendő eljárást,
@@ -1698,17 +1612,14 @@ a Magyar Nemzeti Múzeum Közgyűjteményi Központba (a továbbiakban: MNM KK) 
 - u) a közgyűjtemények és a közművelődési intézmények névviselésének és névhasználatának szabályait,
 - v) a webtartalom begyűjtésének eljárási szabályait, a begyűjtés módját és rendszerességét, a begyűjtés szempontjainak meghatározását, a webarchiválás alól kivételt képező webtartalmak körét, a tartalomszolgáltatók kötelezettségeit, az archivált webtartalom használatának feltételeit és lehetőségeit.
 
-(2) Felhatalmazást kap a Kormány, hogy rendeletben szabályozza
-
-- a) az árkötöttség alkalmazásán kívül eső kedvezményes időszakokra vonatkozó szabályokat, valamint
-- b) a hűségprogramokra vonatkozó szabályokat.
+(2)
 
 (3) Felhatalmazást kap a miniszter, hogy rendeletben szabályozza
 
 - a) a közművelődési intézmények, a közösségi színterek, a könyvtárak és könyvtári tevékenységet folytató szervezetek, a muzeális intézmények és a levéltárak minősítési eljárását, a szakmai minősítő testület létrehozását és működését, a minősítési eljárásban szakértőként való közreműködés feltételeit, a minősítési eljárás során kiadható minősítést és a minőségi díjat,
 - b) a múzeum, valamint az országos szakkönyvtár és a megyei hatókörű városi könyvtár éves munkatervéhez szükséges szakmai mutatókat,
 - c) a közművelődési alapszolgáltatások körében ellátható egyes szakmai feladatokat, a közművelődési alapszolgáltatások szakmai, személyi és infrastrukturális követelményeit, továbbá a közművelődési intézmények és közösségi színterek szakmai, működési, személyi és infrastrukturális követelményeit,
-- d) a 64. § (8) bekezdése szerinti megyei hatókörű városi könyvtárak körét, regionális illetékességi területüket, valamint regionális feladatellátásuk részletes szabályait,
+- d)
 - e) a kulturális alapellátás kiterjesztésének prioritási rendjét és szempontrendszerét,
 - f) a muzeális intézményekben őrzött kulturális javak papíralapú és elektronikus nyilvántartásának szabályait, valamint az elektronikus nyilvántartásra történő átállás feltételeit és eljárásrendjét,
 - g) a muzeális intézmények tevékenységével összefüggő szakmai követelményeket,
@@ -1745,13 +1656,7 @@ a Magyar Nemzeti Múzeum Közgyűjteményi Központba (a továbbiakban: MNM KK) 
 - a) a szakmai továbbképzési és szervezett képzési programokkal összefüggő és
 - b) a népművészeti és népi iparművészeti alkotások minősítésével összefüggő igazgatási szolgáltatási díjak körét, mértékét, befizetésének szabályait, a befolyt összeg kezelését, nyilvántartását, elszámolását, felhasználását.
 
-### Az Európai Unió jogának való megfelelés
-
-101. § (1) E törvény VIII/A. Fejezete a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja.
-
-(2) E törvény VIII/A. Fejezete tervezetének a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelv 15. cikk (7) bekezdése szerinti előzetes bejelentése megtörtént.
-
-(3) E törvény VIII/A. Fejezete tervezetének a műszaki szabályokkal és az információs társadalom szolgáltatásaira vonatkozó szabályokkal kapcsolatos információszolgáltatási eljárás megállapításáról szóló, 2015. szeptember 9-i (EU) 2015/1535 európai parlamenti és tanácsi irányelv 5–7. cikke szerinti előzetes bejelentése megtörtént.
+#### 101. §
 
 #### 102. §
 
@@ -1779,7 +1684,7 @@ a) Állami egyetemek könyvtárai: a nemzeti felsőoktatásról szóló törvén
 
 b) Archiválás: a könyvtár gyűjtőköri szabályzatában meghatározott könyvtári dokumentumoknak a könyvtár állományában való végleges megtartása érdekében a könyvtár által folytatott megőrző tevékenység, beleértve az elektronikus dokumentumok olyan módon történő megőrzését, ami kizárja az utólagos tartalmi módosítás lehetőségét, valamint védi az elektronikus dokumentumokat a törlés, a megsemmisítés, a véletlen megsemmisülés, sérülés és a jogosulatlan hozzáférés ellen, továbbá biztosítja, hogy az elektronikus dokumentumok értelmezhetősége, olvashatósága – a dokumentumok megjeleníthetőségét lehetővé tevő technikai megoldások alkalmazásával – megmaradjon.
 
-c) Elektronikus dokumentum: a csak számítógéppel olvasható dokumentum.
+c) Elektronikus dokumentum: a digitálisan kódolt, számítógéppel vagy egyéb arra alkalmas eszközzel olvasható, fizikai hordozón vagy elektronikus hálózaton elérhető dokumentum.
 
 cs) Stratégiai terv: A múzeumok stratégiai feladatait megalapozó írott dokumentum, amely az e törvényben meghatározott feladatok teljesítése érdekében – a múzeumi küldetésnyilatkozatban foglaltakhoz illeszkedve – elemzi a múzeum társadalmi és gazdasági környezetét, valamint három-éves időtávban meghatározza a gyűjteménygyarapítás és a kulturális javakhoz való hozzáférés terén elérni kívánt stratégiai célokat, rögzíti a stratégiai célokhoz kapcsolódó intézkedéseket és számszerűsítve is meghatározza az elérni kívánt célok tervezett célértékeit, valamint a megvalósítás személyi, tárgyi és költségvetési feltételrendszerét.
 
@@ -1795,7 +1700,7 @@ gy) Állományvédelmi terv: A múzeumok állományvédelmi tevékenységét meg
 
 h) Könyvtárhasználó: a könyvtár szolgáltatásait igénybe vevő személy vagy szervezet.
 
-i) Könyvtári dokumentum: a könyvtár által állományba vett, alap- és kiegészítő feladatai ellátásához szükséges könyv, időszaki kiadvány, egyéb kiadvány, valamint minden szöveg-, kép-, adat- és hangrögzítés – beleértve a könyvtár állományába vett elektronikus dokumentumot is –, kivéve az Ltv. hatálya alá tartozó, irattári jellegű levéltári anyagnak minősülő dokumentumot.
+i) Könyvtári dokumentum: a könyvtár által állományba vett könyv, időszaki kiadvány, egyéb kiadvány, valamint minden, a könyvtár gyűjtőkörébe tartozó dokumentum, kivéve az Ltv. hatálya alá tartozó, irattári jellegű levéltári anyagnak minősülő dokumentumot.
 
 j) Könyvtári dokumentum feltárása: az a folyamat, amelyben a könyvtári dokumentumokat a bennük lévő tartalmi és az őket jellemző formai jegyek alapján nyilvántartják, annak érdekében, hogy a könyvtárhasználó minél több szempont szerint tájékozódhasson a gyűjteményben.
 

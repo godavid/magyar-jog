@@ -58,7 +58,7 @@ az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi vé
 - 12.
 - 13.
 - 14.
-- 15.
+- 15. 30. § (6) bekezdés b) pontjában a „cégbíróságnál” szövegrész helyébe a „bíróságnál” szöveg,
 - 16.
 - 17.
 - 18.

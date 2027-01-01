@@ -23,7 +23,7 @@ Az Országgyűlés a Magyar Corvin-lánc mint a második legmagasabb rangú magy
 (2) A Corvin-lánc adományozására
 
 - a) a Kormánynak a köztársasági elnök által adományozható kitüntetésekkel kapcsolatos feladatok ellátásáért felelős tagja, vagy
-- b) – feladat- és hatáskörét érintően – a Kormány nemzetpolitikáért felelős tagja, kultúráért felelős tagja, kormányzati tudománypolitikáért felelős tagja, társadalompolitika összehangolásáért felelős tagja, valamint külpolitikáért felelős tagja
+- b) – feladat- és hatáskörét érintően – a Kormány magyarságpolitikáért felelős tagja, kultúráért felelős tagja, kormányzati tudománypolitikáért felelős tagja, társadalompolitika összehangolásáért felelős tagja, valamint külpolitikáért felelős tagja
 
 [az a) és a b) pontban foglaltak a továbbiakban együtt: javaslattevő] tehet javaslatot a miniszterelnöknek az előterjesztésre.
 
@@ -185,9 +185,9 @@ Az Országgyűlés a Magyar Corvin-lánc mint a második legmagasabb rangú magy
 
 (2) E törvény hatálybalépése a Corvin-lánc Iroda vezetőjének tisztségét e törvény hatálybalépésekor betöltő személy kinevezését nem érinti.
 
-#### 8. Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
+#### 8.
 
-20. § Az 1–3. §, a 6. §, a 22. §, a 23. §, a 25. §, valamint a 27. § az Alaptörvény I) cikk (4) bekezdése alapján sarkalatosnak minősül.
+#### 20. §
 
 #### 9. A Kossuth-díjról és a Széchenyi-díjról szóló 1990. évi XII. törvény módosítása
 

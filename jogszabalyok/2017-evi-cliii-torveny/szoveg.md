@@ -345,7 +345,7 @@ a megállapításáról szóló értesítés esetén a behajtást kérő megkere
 - 21. a büntetés-végrehajtási szervezetet a fogvatartottal – illetve a volt fogvatartottal – szemben megillető követelést tartalmazó megkeresés,
 - 22. a termékdíjátalány fizetésére jogosult mezőgazdasági termelő termékdíj kötelezettségét tartalmazó bejelentés, és
 - 23. a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló 2012. évi CXLVII. törvény 7. § (1) bekezdése szerinti bejelentés, a 7. § (5) bekezdése szerinti változás bejelentés és a 8. § (11) bekezdése szerinti bejelentés.
-- 24. a kisadózó vállalkozók tételes adójáról szóló törvény 7. § (11) bekezdés szerinti bejelentés.
+- 24. a kisadózó vállalkozók tételes adójáról szóló törvény 7. § (11) bekezdés szerinti bejelentés, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény 7. § (11) bekezdése alapján a tételesadó-fizetési kötelezettség nyilvántartásának alapjául szolgáló bejelentés,
 - 25. a csődeljárásról és a felszámolási eljárásról szóló törvény 33/A. §-a szerinti, az állami adó- és vámhatóság kérelmére meghozott, biztosíték nyújtásra kötelező jogerős határozat.
 - 26. a nemzetközi adóegyezmények alapján indított adókövetelések behajtására irányuló megkeresés, valamint a határon átnyúló hitelezői igénybejelentések esetén a magyar adóhatóság követelését tartalmazó hátraléki kimutatás.
 

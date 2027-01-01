@@ -63,7 +63,7 @@ alapul, amelyek előmozdításához és szervezéséhez szükséges alapvető fe
 - 5. közigazgatási szerv: a kormányzati igazgatásról szóló törvény szerinti közigazgatási szerv;
 - 6. NATO Válságreagálási Rendszer: a NATO szervezetének döntéshozatali és végrehajtási rendszere, amelyet a NATO a különböző válságkezelési és – szükség esetén – kollektív védelmi, valamint terrorizmus elleni feladatok előkészítése és végrehajtása érdekében alkalmaz;
 - 7. nemzeti ellenálló képesség: az 1999. évi I. törvénnyel kihirdetett Észak-atlanti Szerződés 3. cikkével összhangban, a nemzetet alkotó lakosság, gazdaság és állam képessége arra, hogy külső vagy belső, a közrendet és közbiztonságot, valamint az állam honvédelmi és nemzetbiztonsági érdekeit, továbbá stabilitását sértő vagy veszélyeztető törekvések, támadások, természeti vagy ipari katasztrófák, járványok hatékony előrejelzését, megelőzését, a kockázatok lehető legkisebbre csökkentését, illetve bekövetkezésük esetén azok kezelését és azt követően a mielőbbi és hatékony helyreállítást a polgári és katonai felkészültségen keresztül – a biztonságtudatosság fejlesztésével, a felkészültség fokozásával és a szükséges védelmi intézkedések foganatba vételével – megfelelően biztosítsa;
-- 8. rendvédelmi szerv: a rendőrség, a Nemzeti Adó- és Vámhivatal, a büntetés-végrehajtási szervezet, valamint a hivatásos katasztrófavédelmi szerv;
+- 8. rendvédelmi szerv: a rendőrség, a Nemzeti Adó- és Vámhivatal, a büntetés-végrehajtási szervezet, valamint a hivatásos tűzoltó és polgári védelmi szerv;
 - 9. rögzített védelmi ipari kapacitás: a nemzetgazdaság védelmi és biztonsági célú mozgósítási feladataira kijelölt szolgáltató olyan békeidőszakban nem, vagy csökkentett mértékben üzemelő, vagy békeidőszakon kívül más célokra használható kapacitását jelenti, amelyek a gazdaságmozgósítás esetén a védelmi célú ellátás érdekében aktiválhatók, és amelyeket a jogszabályban meghatározott szerv ilyen kapacitásként kijelölt;
 - 10. szövetségesi kötelezettség: a NATO és az EU, illetve más nemzetközi, az Országgyűlés által törvényben kihirdetett, kollektív védelmi együttműködés keretében teljesítendő – különösen honvédelmi, rendvédelmi és nemzetbiztonsági jellegű – tervezési, szervezési, felkészülési, felkészültségi, együttműködési és képesség alapú feladatok összessége;
 - 11. területi védelmi bizottság: a főváros és a megyék területére kiterjedő illetékességgel, e törvényben meghatározottak szerint létesített, a Kormány irányítása alatt álló, testületi szervként működő területi közigazgatási szerv;
@@ -340,7 +340,7 @@ bejelentésére is.
 - a) a készenléti segélyszolgálat,
 - b) a rendőrség,
 - c) a honvédelmi szervezet,
-- d) a hivatásos katasztrófavédelmi szerv,
+- d) a hivatásos tűzoltó és polgári védelmi szerv,
 - e) a területi kormányzati igazgatási szerv,
 - f) az önkormányzati tűzoltóság,
 - g) a polgármesteri hivatal vagy
@@ -895,7 +895,7 @@ vonatkozó rendelkezéseit kell alkalmazni.
 
 53. § (1) A területi védelmi bizottságok irányítását a Kormány – az ágazati védekezési és felkészülési feladatok irányítását ide nem értve – a védelmi és biztonsági igazgatás központi szerve útján látja el.
 
-(2) A területi védelmi bizottság elnöke a fővárosi, megyei kormánymegbízott, általános elnökhelyettese a fővárosi, megyei kormányhivatal főigazgatója. Szakmai elnökhelyettesek – a védelmi és biztonsági igazgatás központi szervének vezetője egyetértésével – a katasztrófák elleni védekezés tekintetében a hivatásos katasztrófavédelmi szerv területi szervének vezetője, honvédelmi feladatok tekintetében a honvédelemért felelős miniszter által kijelölt, a Honvédség tényleges állományának tiszti állománycsoportba tartozó tagja.
+(2) A területi védelmi bizottság elnöke a fővárosi, megyei kormánymegbízott, általános elnökhelyettese a fővárosi, megyei kormányhivatal főigazgatója. Szakmai elnökhelyettesek – a védelmi és biztonsági igazgatás központi szervének vezetője egyetértésével – a katasztrófák elleni védekezés tekintetében a hivatásos tűzoltó és polgári védelmi szerv területi szervének vezetője, honvédelmi feladatok tekintetében a honvédelemért felelős miniszter által kijelölt, a Honvédség tényleges állományának tiszti állománycsoportba tartozó tagja.
 
 (3) A területi védelmi bizottság tagja az elnökön és az elnökhelyetteseken kívül
 
@@ -925,7 +925,7 @@ vonatkozó rendelkezéseit kell alkalmazni.
 - d) biztosítja a védelmi és biztonsági igazgatási szervek működésének feltételeit, és irányítja a rendkívüli intézkedésekkel hatáskörébe utalt feladatok végrehajtását,
 - e) kezdeményezi Kormány vagy más szerv hatáskörébe tartozó védelmi és biztonsági intézkedések megtételét,
 - f) halasztást nem tűrő esetben a helyben szokásos módon, átmeneti jelleggel elrendelheti az élet és az anyagi javak védelméhez szükséges mértékben a veszélyeztetett területekről az állampolgárok kimenekítését, és erről haladéktalanul értesíti a Kormányt,
-- g) elrendeli az adott helyzetben védekezésért felelős miniszter intézkedése alapján – halasztást nem tűrő esetben annak utólagos tájékoztatásával – a polgári védelmi szervezetek alkalmazását, erről egyidejűleg tájékoztatja a hivatásos katasztrófavédelmi szerv központi szerve vezetőjét,
+- g) elrendeli az adott helyzetben védekezésért felelős miniszter intézkedése alapján – halasztást nem tűrő esetben annak utólagos tájékoztatásával – a polgári védelmi szervezetek alkalmazását, erről egyidejűleg tájékoztatja a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjét,
 - h) összehangolja a lakosság és az anyagi javak kitelepítését, kimenekítését, befogadását, ellátását, továbbá a helyi védekezés megszervezését,
 - i) illetékességi területén gondoskodik a védelmi és biztonsági célú vezetési infrastruktúráról, valamint a védelmi és biztonsági igazgatás infokommunikációs rendszerének folyamatos működőképességéről,
 - j) ideiglenesen magához vonhatja a védekezés irányítását, ha a saját vagy az érintett polgármester helyzetértékelése szerint a katasztrófa elleni védekezés a helyi védelmi bizottság lehetőségét meghaladja, erről haladéktalanul értesíti a Kormányt,
@@ -943,14 +943,14 @@ vonatkozó rendelkezéseit kell alkalmazni.
 - h) irányítja a hatáskörébe tartozó katasztrófavédelmi tervező tevékenységet,
 - i) a fővárosi, megyei védelmi bizottság ülésének napirendjére tűzi a védekezésben részt vevő szervek felkészültségéről szóló beszámolót,
 - j) az éves feladattervben meghatározza a polgármesterek felkészítésével kapcsolatos feladatokat,
-- k) egyetértési jogot gyakorol a területi polgári védelmi szervezetek felépítésére, létszámára vonatkozó – a területileg illetékes hivatásos katasztrófavédelmi szerv által tett – javaslatokkal kapcsolatosan,
+- k) egyetértési jogot gyakorol a területi polgári védelmi szervezetek felépítésére, létszámára vonatkozó – a területileg illetékes hivatásos tűzoltó és polgári védelmi szerv által tett – javaslatokkal kapcsolatosan,
 - l) a katasztrófák elleni védekezésért felelős miniszter részére felterjeszti az illetékességi területén lévő települések polgármestereinek a települések katasztrófavédelmi besorolására vonatkozó javaslatait.
 
-(4) A területi védelmi bizottság elnöke a területi veszélyelhárítási tervet a hivatásos katasztrófavédelmi szerv központi szerve vezetőjének egyetértésével hagyja jóvá.
+(4) A területi védelmi bizottság elnöke a területi veszélyelhárítási tervet a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjének egyetértésével hagyja jóvá.
 
 55. § (1) A helyi védelmi bizottság illetékességi területe a járásokhoz, a fővárosban a fővárosi kerületekhez igazodik.
 
-(2) A helyi védelmi bizottság elnöke a fővárosi, megyei kormányhivatal járási, fővárosi kerületi hivatalának vezetője, szakmai elnökhelyettese a honvédelmi feladatok tekintetében a Honvédség állományából vezényelt katona, a katasztrófák elleni védekezés tekintetében a hivatásos katasztrófavédelmi szerv területi szervének vezetője által kijelölt személy.
+(2) A helyi védelmi bizottság elnöke a fővárosi, megyei kormányhivatal járási, fővárosi kerületi hivatalának vezetője, szakmai elnökhelyettese a honvédelmi feladatok tekintetében a Honvédség állományából vezényelt katona, a katasztrófák elleni védekezés tekintetében a hivatásos tűzoltó és polgári védelmi szerv területi szervének vezetője által kijelölt személy.
 
 (3) A helyi védelmi bizottság tagja az elnökön és az elnökhelyetteseken kívül:
 
@@ -991,7 +991,7 @@ vonatkozó rendelkezéseit kell alkalmazni.
 - e) nyilvántartást vezet a jogszabályban meghatározott adatokról,
 - f) a gazdasági és anyagi szolgáltatási kötelezettséggel összefüggésben gazdasági és anyagi szolgáltatási nyilvántartást vezet, amelyben elősegíti a területi védelmi bizottság elnökének, valamint a helyi védelmi bizottság illetékességi területén a polgármesterek hatáskörébe tartozó igénybevételi jog gyakorlását, koordinálja az igénybevétel helyi szintű végrehajtását.
 
-(5) A helyi védelmi bizottság elnöke a települési veszélyelhárítási tervet a hivatásos katasztrófavédelmi szerv helyi szerve vezetőjének egyetértésével hagyja jóvá.
+(5) A helyi védelmi bizottság elnöke a települési veszélyelhárítási tervet a hivatásos tűzoltó és polgári védelmi szerv helyi szerve vezetőjének egyetértésével hagyja jóvá.
 
 57. § Ha a területi, illetve a helyi szintű védekezésben egyidejűleg a védelmi és biztonsági igazgatás több területi szervének együttműködése szükséges, a védekezés közvetlen irányításáért felelős vezetőt illetékességi területén a területi védelmi bizottság elnöke, több megye területét illetően a védelmi és biztonsági igazgatás központi szerve jelöli ki. A kijelölésig az események következményeinek felszámolásában elsődlegesen érintett szerv vezetője végzi a védekezés irányítását.
 
@@ -1010,14 +1010,14 @@ vonatkozó rendelkezéseit kell alkalmazni.
 - i) a polgári védelmi kötelezettség alatt álló állampolgárt a területi, települési, kerületi és munkahelyi polgári védelmi szervezetbe kiképzésre és gyakorlatra osztja be,
 - j) a gazdálkodó szervezetek részére elrendeli a polgári védelmi kötelezettségen alapuló települési és munkahelyi polgári védelmi szervezetek megalakítását és az alkalmazás feltételeinek biztosítását,
 - k) biztosítja a lakosság riasztására szolgáló és a közigazgatási területén lévő, rendelkezésre bocsátott technikai berendezések működtetését,
-- l) részt vesz a feladatainak ellátása érdekében, a hivatásos katasztrófavédelmi szerv által szervezett felkészítéseken.
+- l) részt vesz a feladatainak ellátása érdekében, a hivatásos tűzoltó és polgári védelmi szerv által szervezett felkészítéseken.
 
 (3) A főpolgármester és a megyei közgyűlés elnöke szervezi és irányítja a fővárosi és a megyei önkormányzat közfeladataihoz kapcsolódó védelmi és biztonsági tevékenységekkel kapcsolatos (2) bekezdés szerinti felkészülési feladatokat.
 
 59. § (1) A polgármester a települési szintű védelmi és biztonsági tevékenysége keretében:
 
 - a) hatáskörrel rendelkező szerv kiérkezéséig irányítja a települési szintű védelmi és biztonsági tevékenységet,
-- b) halasztást nem tűrő esetben átmeneti jelleggel elrendeli az élet és az anyagi javak védelméhez szükséges intézkedéseket, és erről haladéktalanul értesíti a település szerint illetékes hivatásos katasztrófavédelmi szerv területi szerve vezetőjét és a területi védelmi bizottság elnökét,
+- b) halasztást nem tűrő esetben átmeneti jelleggel elrendeli az élet és az anyagi javak védelméhez szükséges intézkedéseket, és erről haladéktalanul értesíti a település szerint illetékes hivatásos tűzoltó és polgári védelmi szerv területi szerve vezetőjét és a területi védelmi bizottság elnökét,
 - c) a polgári védelmi kötelezettség alatt álló állampolgárt polgári védelmi szolgálatra kötelezi,
 - d) szervezi és irányítja a lakosság védelmét, kitelepítését, kimenekítését, befogadását és visszatelepítését, az összehangolt védelmi tevékenységgel összefüggő, továbbá a különleges jogrenddel összefüggésben bevezetett intézkedésekből eredő települési feladatok végrehajtását,
 - e) a területi védelmi bizottság elnökének rendelkezése alapján – vagy halasztást nem tűrő esetben annak utólagos tájékoztatásával – elrendeli a települési polgári védelmi szervezetek alkalmazását,
@@ -1100,9 +1100,9 @@ vonatkozó rendelkezéseit kell alkalmazni.
 
 #### 27. A védelmi és biztonsági igazgatás területi és helyi igazgatási szerveinek gazdasági és anyagi szolgáltatással összefüggő adatnyilvántartása
 
-63. § (1) A gazdasági és anyagi szolgáltatási kötelezettséggel összefüggő területi, helyi és települési szintű feladatai teljesítése érdekében, a területi védelmi bizottság elnöke, a helyi védelmi bizottság elnöke és a polgármester hatáskörébe tartozó igénybevételi jog gyakorlásának segítése, a területi, a helyi és a települési szintű gazdasági és anyagi szolgáltatások és a gazdasági és anyagi szolgáltatásra kötelezettek körének megállapítása, valamint a gazdasági és anyagi szolgáltatás igénybevételének területi, helyi és települési szintű tervezése és végrehajtásának koordinálása céljából a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos katasztrófavédelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve a 3. melléklet szerinti, valamint kormányrendelet által előírt ingatlanra, szolgáltatásra, technikai eszközre vonatkozó műszaki, technikai adatokról nyilvántartást vezet.
+63. § (1) A gazdasági és anyagi szolgáltatási kötelezettséggel összefüggő területi, helyi és települési szintű feladatai teljesítése érdekében, a területi védelmi bizottság elnöke, a helyi védelmi bizottság elnöke és a polgármester hatáskörébe tartozó igénybevételi jog gyakorlásának segítése, a területi, a helyi és a települési szintű gazdasági és anyagi szolgáltatások és a gazdasági és anyagi szolgáltatásra kötelezettek körének megállapítása, valamint a gazdasági és anyagi szolgáltatás igénybevételének területi, helyi és települési szintű tervezése és végrehajtásának koordinálása céljából a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos tűzoltó és polgári védelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve a 3. melléklet szerinti, valamint kormányrendelet által előírt ingatlanra, szolgáltatásra, technikai eszközre vonatkozó műszaki, technikai adatokról nyilvántartást vezet.
 
-(1a) Az (1) bekezdésben meghatározott nyilvántartáshoz a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos katasztrófavédelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve az adatokat:
+(1a) Az (1) bekezdésben meghatározott nyilvántartáshoz a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos tűzoltó és polgári védelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve az adatokat:
 
 - a) a munkáltató, egyéni vállalkozó által teljesített adatszolgáltatásból,
 - b) a hadkiegészítő parancsnokság nyilvántartásából,
@@ -1110,7 +1110,7 @@ vonatkozó rendelkezéseit kell alkalmazni.
 
 gyűjti törvényben meghatározottak szerint.
 
-(1b) Az (1) bekezdésben meghatározott nyilvántartás adatainak ellenőrzése és frissítése céljából a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos katasztrófavédelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve a 3. melléklet 1–4. pontjai szerinti adatot a személyiadat- és lakcímnyilvántartást kezelő szervtől is igényelheti.
+(1b) Az (1) bekezdésben meghatározott nyilvántartás adatainak ellenőrzése és frissítése céljából a területi védelmi bizottság, a helyi védelmi bizottság, a polgármester, a hivatásos tűzoltó és polgári védelmi szerv és a Honvédség központi nyilvántartó szerve és a területi katonai igazgatási szerve a 3. melléklet 1–4. pontjai szerinti adatot a személyiadat- és lakcímnyilvántartást kezelő szervtől is igényelheti.
 
 (2) Az (1) bekezdés szerinti nyilvántartásban szereplő adatokat a védelmi és biztonsági tevékenységekkel kapcsolatos feladatok ellátása céljából megismerheti
 
@@ -1119,7 +1119,7 @@ gyűjti törvényben meghatározottak szerint.
 - c) a védelemgazdaság központi tervező szerve,
 - d) a Honvéd Vezérkar főnöke,
 - e) a Honvédség központi nyilvántartó szerve,
-- f) a hivatásos katasztrófavédelmi szerv központi szerve, valamint
+- f) a hivatásos tűzoltó és polgári védelmi szerv központi szerve, valamint
 - g) a védelmi és biztonsági igazgatás központi szerve.
 
 (3) Az (1) bekezdés szerint nyilvántartott adatok a gazdasági és anyagi szolgáltatási kötelezettség teljesítésére kötelezés időtartama alatt kezelhetők.

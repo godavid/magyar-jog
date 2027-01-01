@@ -138,7 +138,7 @@ lehet,
 - 30. tanév: az iskolában, kollégiumban szeptember 1-jétől a következő év augusztus 31-éig tartó időszak,
 - 31. tanítási év: ha e törvény, valamint e törvény felhatalmazása alapján a köznevelésért felelős miniszter rendelete másként nem rendelkezik, az iskolában minden év szeptemberének első munkanapjától számított, legalább száznyolcvan tanítási napig tartó szorgalmi időszak, az érettségi és a szakmai, képesítő vizsga évét kivéve,
 - 32. tanítási nap: az egyes osztályokban a tanítási órák, továbbá az iskola pedagógiai programjában rögzített, a tanítási órák keretében meg nem valósítható osztály- vagy csoportfoglalkozás, így különösen a tanulmányi kirándulás, környezeti nevelési program, a kulturális, sportrendezvény megtartására fordított nap, ha a foglalkozási órák száma eléri a hármat,
-- 32a. tanulmányi rendszer: a köznevelési intézmény rendeltetésszerű működéséhez, a szülői felelősséggel összefüggő döntési és felügyeleti jogok gyakorlásához, a nevelés-oktatás megszervezéséhez, a köznevelési intézmény iratkezelésének, továbbá pénzügyi, számviteli, bér- és humánügyviteli funkcióinak biztosításához vagy támogatásához, az elektronikus dokumentumok hiteles nyilvántartásához és változáskövetéséhez, a Digitális Kollaborációs Tér és e-ügyintézési funkcionalitások biztosításához, az intézmények – ide értve a pedagógusoknak és tanulóknak kiadott eszközöket is – leltáradatainak nyilvántartásához, a tanulók fizikai, egészségi állapotának és edzettségének mérésével kapcsolatos adatok nyilvántartásához, az EESZT-kapcsolattal rendelkező iskola-egészségügyi funkcionalitás biztosításához, a tanulmányi rendszer üzemeltetője, a miniszter, a hatóság és a fenntartó általi közvetlen intézményi, tanulói, szülői, pedagógusi kommunikáció biztosításához, a pedagógusi munka objektív véleményezésének személyazonosításra alkalmatlan módon történő biztosításához, a pedagógusi munka értékeléséhez tartozó indikátorok biztosításához, a munkáltatói jogok gyakorlásához, illetve a köznevelési intézmény által foglalkoztatottak jogainak gyakorlásához, kötelezettségeik teljesítéséhez és az ezekhez kapcsolódó igazolások kiállításához, a jogszabályban meghatározott nyilvántartások vezetéséhez, a jogszabályban, illetve a köznevelési intézmény szervezeti és működési szabályzatában biztosított kedvezményekre való jogosultság megállapításához, elbírálásához és igazolásához, a zárt rendszerű elektronikus távolléti oktatás biztosításához, a közlekedési alapismeretek elméleti vizsgájának és az elsősegélynyújtási vizsga letételéhez szükséges alapismeretek elsajátításának biztosításához, az intézményi fogadóórák és szülői értekezletek megszervezéséhez, a felsőoktatási tanulmányi rendszerekkel integrált pályaválasztási támogatás biztosításához, a szabályozott és központi elektronikus ügyintézési szolgáltatások díjmentes eléréséhez, a gyermekétkeztetési szolgáltatás eléréséhez, a kollégiumi funkcionalitások biztosításához, a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény 21/A. § (9) bekezdés a)–e) pontjához szükséges nyilatkozatok és az étkezéssel kapcsolatos funkciók eléréséhez, a szülő, a tanuló, a köznevelési intézmény hozzáférésének biztosításához, valamint az ezek és ezekkel kapcsolatos adatok, dokumentumok tárolásához, az alapfokú művészetoktatási intézményekre vonatkozó funkcionalitások biztosításához, az egységes gyógypedagógiai módszertani intézményekre vonatkozó funkcionalitások biztosításához, valamint a köznevelési információs rendszerrel elektronikus úton való kapcsolattartáshoz a köznevelési intézmény által használt intézményi alaprendszer a moduljaival és a kapcsolódó rendszerekkel együtt, amelyet az állam díjmentesen biztosít és azt úgy szükséges kialakítani, hogy valamennyi felhasználói felülete és funkcionalitása magyar nyelven biztosítsa az egyenlő hozzáférést webes és natív applikáción keresztül diákoknak, szülőknek és pedagógusoknak egyaránt,
+- 32a. tanulmányi rendszer: a köznevelési intézmény rendeltetésszerű működéséhez, a szülői felelősséggel összefüggő döntési és felügyeleti jogok gyakorlásához, a nevelés-oktatás megszervezéséhez, a köznevelési intézmény iratkezelésének, továbbá pénzügyi, számviteli, bér- és humánügyviteli funkcióinak biztosításához vagy támogatásához, az elektronikus dokumentumok hiteles nyilvántartásához és változáskövetéséhez, a Digitális Kollaborációs Tér és e-ügyintézési funkcionalitások biztosításához, az intézmények – ide értve a pedagógusoknak és tanulóknak kiadott eszközöket is – leltáradatainak nyilvántartásához, a tanulók fizikai, egészségi állapotának és edzettségének mérésével kapcsolatos adatok nyilvántartásához, az EESZT-kapcsolattal rendelkező iskola-egészségügyi funkcionalitás biztosításához, a tanulmányi rendszer üzemeltetője, a miniszter, a hatóság és a fenntartó általi közvetlen intézményi, tanulói, szülői, pedagógusi kommunikáció biztosításához, a pedagógusi munka objektív véleményezésének személyazonosításra alkalmatlan módon történő biztosításához, munkáltatói jogok gyakorlásához, illetve a köznevelési intézmény által foglalkoztatottak jogainak gyakorlásához, kötelezettségeik teljesítéséhez és az ezekhez kapcsolódó igazolások kiállításához, a jogszabályban meghatározott nyilvántartások vezetéséhez, a jogszabályban, illetve a köznevelési intézmény szervezeti és működési szabályzatában biztosított kedvezményekre való jogosultság megállapításához, elbírálásához és igazolásához, a zárt rendszerű elektronikus távolléti oktatás biztosításához, a közlekedési alapismeretek elméleti vizsgájának és az elsősegélynyújtási vizsga letételéhez szükséges alapismeretek elsajátításának biztosításához, az intézményi fogadóórák és szülői értekezletek megszervezéséhez, a felsőoktatási tanulmányi rendszerekkel integrált pályaválasztási támogatás biztosításához, a szabályozott és központi elektronikus ügyintézési szolgáltatások díjmentes eléréséhez, a gyermekétkeztetési szolgáltatás eléréséhez, a kollégiumi funkcionalitások biztosításához, a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény 21/A. § (9) bekezdés a)–e) pontjához szükséges nyilatkozatok és az étkezéssel kapcsolatos funkciók eléréséhez, a szülő, a tanuló, a köznevelési intézmény hozzáférésének biztosításához, valamint az ezek és ezekkel kapcsolatos adatok, dokumentumok tárolásához, az alapfokú művészetoktatási intézményekre vonatkozó funkcionalitások biztosításához, az egységes gyógypedagógiai módszertani intézményekre vonatkozó funkcionalitások biztosításához, valamint a köznevelési információs rendszerrel elektronikus úton való kapcsolattartáshoz a köznevelési intézmény által használt intézményi alaprendszer a moduljaival és a kapcsolódó rendszerekkel együtt, amelyet az állam díjmentesen biztosít és azt úgy szükséges kialakítani, hogy valamennyi felhasználói felülete és funkcionalitása magyar nyelven biztosítsa az egyenlő hozzáférést webes és natív applikáción keresztül diákoknak, szülőknek és pedagógusoknak egyaránt,
 - 32b. tanulmányi rendszer üzemeltetője: a tanulmányi rendszerrel kapcsolatos fejlesztéseket, funkcionális üzemeltetést, továbbá a jogszabályban vagy szerződésben meghatározott egyéb feladatokat ellátó szervezet vagy szervezetek;
 - 33. tanuló- és gyermekbaleset: minden olyan baleset, amely a gyermeket, a tanulót az alatt az idő alatt vagy tevékenység során éri, amikor a nevelési-oktatási intézmény felügyelete alatt áll,
 - 34. telephely: a székhelyen kívül működő feladatellátási hely,
@@ -183,7 +183,7 @@ tagozat,
 
 (5) A Nat-ban foglaltak érvényesülését a kerettantervek biztosítják.
 
-(6)
+(6) A Nat és a kerettantervek olyan módosítása, amely a tanulmányok időtartamát és az adott pedagógiai szakasz teljes tanítási időkeretét nem érinti, és kizárólag a kötelező tananyag vagy a tanuló számára előírt egyéb követelmények csökkentésére, a nevelés-oktatás megszervezésére, a tanítási idő felhasználására, a tanítási órák időtartamára, a tantárgyi vagy tantárgyközi blokkok, projektfoglalkozások, téma- vagy projektnapok alkalmazására, valamint az egyes tanítási formák időbeli elosztására vonatkozik, a jóváhagyást, illetve az elfogadást követő tanévtől valamennyi érintett évfolyamon bevezethető.
 
 (7) A szakgimnáziumban az iskolai nevelés-oktatásnak a szakképesítés megszerzésére felkészítő szakaszának tartalmi követelményeit az adott szakképesítés programkövetelménye és az annak alapján kiadott kerettanterv határozza meg, amelyet a köznevelésért felelős miniszter a 6. § (1a) bekezdésében meghatározott módon tesz közzé.
 
@@ -216,7 +216,7 @@ tagozat,
 - a) a felnőttoktatásban részt vevő tanulókat és
 - b) azon sajátos nevelési igényű tanulókat, akiket a szakértői bizottság javaslata alapján a közösségi szolgálat alól az igazgató határozatban mentesített.
 
-(4a) Új érettségi vizsgatárgyat, vagy az érettségi vizsgatárgy új vizsgaszintjének vizsgakövetelményeit felmenő rendszerben kell bevezetni, az érettségi vizsgatárgy vizsgakövetelményeinek érdemi megváltoztatására irányuló rendelkezést az érettségi vizsgára jelentkezés előtt legalább két évvel kell kiadni.
+(4a) Új érettségi vizsgatárgyat, vagy az érettségi vizsgatárgy új vizsgaszintjének vizsgakövetelményeit felmenő rendszerben kell bevezetni. Az érettségi vizsgatárgy vizsgakövetelményeinek érdemi megváltoztatására irányuló rendelkezést, ha a változás eredményeként a vizsgatárgy tartalmi követelménye a számonkérhető ismeretek körének szűkítésével és a megmaradó követelmények tartalmának bővítése és teljesítésük elvárt szintjének emelése nélkül csökken, az érettségi vizsgára jelentkezés előtt legalább egy évvel kell kiadni. Egyéb esetben az érettségi vizsgatárgy vizsgakövetelményeinek érdemi megváltoztatására irányuló rendelkezést az érettségi vizsgára jelentkezés előtt legalább két évvel kell kiadni.
 
 (5)
 
@@ -441,7 +441,7 @@ ellátja.
 
 (2) Az utazó gyógypedagógusi, utazó konduktori hálózat megszervezése és működtetése az illetékes tankerületi központ feladata.
 
-(3) Az illetékes tankerületi központ – az oktatási központ egyetértésével – az e §-ban meghatározott feladatokra, állami felsőoktatási intézmény, továbbá egyházi jogi személy, vallási egyesület, vagy más nem állami, nem önkormányzati köznevelési intézményfenntartó által fenntartott utazó gyógypedagógusi, utazó konduktori hálózatot is felkérhet.
+(3) Az illetékes tankerületi központ az e §-ban meghatározott feladatokra, állami felsőoktatási intézmény, továbbá egyházi jogi személy, vallási egyesület, vagy más nem állami, nem önkormányzati köznevelési intézményfenntartó által fenntartott utazó gyógypedagógusi, utazó konduktori hálózatot is felkérhet.
 
 #### 14. Az alapfokú művészeti iskola
 
@@ -754,7 +754,9 @@ kezeli.
 
 (4) A többcélú köznevelési intézmény egységes, valamennyi nevelési-oktatási feladatot átfogó pedagógiai programot, ennek keretein belül az egyes feladatok ellátásához óvodai pedagógiai programot, iskolai helyi tantervet, kollégiumi pedagógiai programot használ. Az általános művelődési központban működő nevelési-oktatási intézmények pedagógiai programja része a nem köznevelési feladatot ellátó intézményegység tevékenységét is meghatározó pedagógiai-művelődési programnak. A pedagógiai-művelődési program biztosítja a köznevelési és a nem köznevelési közfeladatok egységes elvek szerinti megvalósítását.
 
-(5) Az iskola pedagógiai programját vagy annak módosítását a jóváhagyást követő tanévtől felmenő rendszerben vezetheti be.
+(5) Az iskola pedagógiai programját vagy annak módosítását – az (5a) bekezdésben meghatározott kivétellel – a jóváhagyást követő tanévtől felmenő rendszerben vezetheti be.
+
+(5a) A pedagógiai program olyan módosítása, amely a tanulmányok időtartamát és az adott pedagógiai szakasz teljes tanítási időkeretét nem érinti, és kizárólag a kötelező tananyag vagy a tanuló számára előírt egyéb követelmények csökkentésére, a nevelés-oktatás megszervezésére, a tanítási idő felhasználására, a tanítási órák időtartamára, a tantárgyi vagy tantárgyközi blokkok, projektfoglalkozások, téma- vagy projektnapok alkalmazására, valamint az egyes tanítási formák időbeli elosztására vonatkozik, a jóváhagyást követő tanévtől valamennyi érintett évfolyamon bevezethető.
 
 (6) A köznevelésért felelős miniszter által kiadott és közzétett irányelvet és alapprogramot alkalmazni kell az óvoda és az iskola pedagógiai programja elkészítésekor és végrehajtásakor.
 
@@ -965,7 +967,7 @@ a pedagógusok új életpályájáról szóló 2023. évi LII. törvény 38. § 
 (3) A fenntartó jár el, és hoz másodfokú döntést
 
 - a) a jogszabálysértésre vagy az intézmény belső szabályzatának megsértésére hivatkozással benyújtott kérelem, továbbá
-- b) az óvodai felvétellel és az óvodából való kizárással, a tanulói jogviszony, valamint a kollégiumi tagsági viszony létesítésével, megszüntetésével, a tanulói fegyelmi ügyekkel kapcsolatban érdeksérelemre hivatkozással benyújtott kérelem
+- b) az óvodai felvétellel és az óvodából való kizárással, a tankötelezettség megkezdésével vagy megkezdésének elhalasztásával, a tanulói jogviszony, valamint a kollégiumi tagsági viszony létesítésével, megszüntetésével, a tanulói fegyelmi ügyekkel kapcsolatban érdeksérelemre hivatkozással benyújtott kérelem
 
 tekintetében.
 
@@ -982,6 +984,8 @@ tekintetében.
 - a) a kérelmet elutasítja,
 - b) a döntés elmulasztóját döntéshozatalra utasítja,
 - c) a hozott döntést megsemmisíti, és a döntéshozót új döntés meghozatalára utasítja.
+
+(2a) Ha a 37. § (3) bekezdés b) pontja szerinti eljárás a tankötelezettség megkezdésével vagy megkezdésének elhalasztásával kapcsolatos érdeksérelem miatt indult, a fenntartó a döntés meghozatala előtt beszerzi a pedagógiai szakszolgálat véleményét.
 
 (3) A jogorvoslati kérelem elbírálása során a tényállás tisztázására, a határidők számítására, az igazolásra, a határozat alakjára, tartalmára és közlésére, a döntés kérelemre vagy hivatalból történő kijavítására, kicserélésére, kiegészítésére, módosítására vagy visszavonására az általános közigazgatási rendtartásról szóló törvény rendelkezéseit kell megfelelően alkalmazni.
 
@@ -1145,13 +1149,32 @@ továbbítható.
 
 45. § (1) Magyarországon – az e törvényben meghatározottak szerint – minden gyermek köteles az intézményes nevelés-oktatásban részt venni, tankötelezettségét teljesíteni.
 
-(2) A gyermek abban az évben, amelynek augusztus 31. napjáig a hatodik életévét betölti, tankötelessé válik. A tankötelezettség teljesítése a tanév első tanítási napján kezdődik. A szülő kérelmére a felmentést engedélyező szerv döntése alapján a gyermek további egy nevelési évig óvodai nevelésben vehet részt. Szülői kérelem hiányában a gyermek tankötelezettsége megkezdésének halasztását a gyámhatóság is kezdeményezheti. A szülő, a gyámhatóság a kérelmét legkésőbb az iskolakezdés évének január 18-áig nyújthatja be a felmentést engedélyező szervhez. Az eljárás ügyintézési határideje ötven nap. A szülő kérelme alátámasztására kérelméhez csatolhatja a gyermek fejlettségét alátámasztó óvodai dokumentumokat is. Ha az eljárásban szakértőt kell meghallgatni, akkor csak szakértői bizottság rendelhető ki. Ha a szakértői bizottság a szülői kérelem benyújtására nyitva álló határidő előtt a gyermek további egy nevelési évig óvodai nevelésben történő részvételét javasolja, a szülői kérelem benyújtására nincs szükség. Ha a gyermek az iskolába lépéshez szükséges fejlettséget korábban eléri, a felmentést engedélyező szerv a szülő kérelmére engedélyezheti, hogy a gyermek hatéves kora előtt megkezdje tankötelezettségének teljesítését. A bíróság eljárására alkalmazni kell a (6b)–(6f) bekezdésében foglaltakat.
+(2) A gyermek abban az évben, amelynek augusztus 31. napjáig a hatodik életévét betölti, tankötelessé válik. A tankötelezettség teljesítése a tanév első tanítási napján kezdődik.
 
-(2a) Ha a felmentést engedélyező szerv azért engedélyezi a gyermek további egy nevelési évig óvodai nevelésben való részvételét, vagy a szakértői bizottság azért javasolja a tankötelezettség megkezdése alóli felmentésre irányuló kérelem benyújtására nyitva álló határidő előtt a gyermek további egy nevelési évig óvodai nevelésben való részvételét, mert a gyermek sajátos nevelési igényű, vagy beilleszkedési, tanulási, magatartási nehézséggel küzd, akkor a gyermek számára az óvoda a szakértői bizottság által javasolt fejlesztéseken túl, a tankötelezettség teljesítésének megkezdéséhez szükséges értelmi, testi, lelki és szociális érettség elérésére irányuló, az óvodai nevelés időkeretébe ágyazott célzott foglalkozásokat biztosít.
+(2a) Ha a gyermek iskolai tanulmányok megkezdéséhez szükséges fejlettsége ezt indokolja, a – (4) bekezdés a) pont ab) alpontjában szereplő eset kivételével – pedagógiai szakszolgálat szakértői bizottságának szakértői véleménye alapján a gyermek további egy nevelési évig óvodai nevelésben vesz részt.
 
-(3) A tankötelezettség annak a tanévnek a végéig tart, amelyben a tanuló a tizenhatodik életévét betölti. A sajátos nevelési igényű tanuló tankötelezettsége meghosszabbítható annak a tanítási évnek a végéig, amelyben a huszonharmadik életévét betölti. A tankötelezettség meghosszabbításáról a szakértői bizottság szakértői véleménye alapján az iskola igazgatója dönt.
+(2b) Ha a szakértői bizottság azért javasolja a gyermek további egy nevelési évig óvodai nevelésben való részvételét, mert a gyermek sajátos nevelési igényű, vagy beilleszkedési, tanulási, magatartási nehézséggel küzd, akkor a gyermek számára az óvoda a szakértői bizottság által javasolt fejlesztéseken túl, a tankötelezettség teljesítésének megkezdéséhez szükséges értelmi, testi, lelki és szociális érettség elérésére irányuló, az óvodai nevelés időkeretébe ágyazott célzott foglalkozásokat biztosít.
 
-(4)
+(2c) Ha a gyermek az iskolai tanulmányok megkezdéséhez szükséges fejlettséget korábban eléri, az óvodapedagógus és a szülő egyetértésével az óvoda igazgatója – ideértve a tagintézmény-igazgatót is –, engedélyezheti, hogy a gyermek hatéves kora előtt megkezdje tankötelezettségének teljesítését. Abban az esetben, ha a gyermek az adott naptári évet követően válik tankötelezetté, a pedagógiai szakszolgálat szakértői véleménye szükséges a tankötelezettség szeptember 1. napjával történő megkezdéséhez.
+
+(3) A tankötelezettség annak a tanévnek a végéig tart, amelyben a tanuló a tizenhatodik életévét betölti. A sajátos nevelési igényű tanuló tankötelezettsége meghosszabbítható annak a tanévnek a végéig, amelyben a huszonharmadik életévét betölti. A tankötelezettség meghosszabbításáról a szakértői bizottság szakértői véleménye alapján az iskola igazgatója dönt.
+
+(4) A tankötelezettség teljesítésének kezdetéről
+
+- a) az óvoda igazgatója, ideértve a tagintézmény-igazgatót is, dönt az óvodapedagógus és a szülő egyetértése mellett
+  - aa) a gyermek iskolaérettsége esetén, vagy
+  - ab) ha a gyermek esetében a tankötelezettség megkezdésének elhalasztása indokolt.
+- b) legkésőbb március 20. napjáig a szakértői bizottság dönt,
+  - ba) ha a gyermek nem járt óvodába, a szülő kérelmére lefolytatott iskolaérettségi vizsgálat alapján, vagy
+  - bb) az óvoda igazgatója, ideértve a tagintézmény-igazgatót is és a szülő együttes kezdeményezésére az óvodapedagógus és a szülő eltérő véleménye esetén, az óvodapedagógus és a szülő véleményének figyelembevételével, valamint, ha a szülő nem nyilatkozik, a szakértő véleménye alapján.
+
+(4a) A (4) bekezdés a) pont ab) alpontja szerinti esetben, amennyiben az óvodapedagógus és a szülő úgy ítéli meg, hogy a gyermek iskolába lépéséhez szükséges fejlettség elérését célzó fejlesztés szükséges, a szülő egyetértése mellett az óvoda igazgatója – ideértve a tagintézmény-igazgatót is – kezdeményezheti a gyermek szakértői bizottsági vizsgálat keretében indítható iskolaérettségi vizsgálatát – amelyhez továbbítja a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat –, vagy az iskolába lépéshez szükséges fejlettség eléréséhez szükséges nevelési tanácsadáson való részvételét.
+
+(4b) A (4) bekezdés b) pont ba) alpontja szerinti esetben a szülő, a b) pont bb) alpontja szerinti esetben a szakértői bizottság vizsgálatát az óvoda igazgatója, ideértve a tagintézmény-igazgatót is legkésőbb február 1. napjáig kezdeményezi. A (4) bekezdés b) pont bb) alpontja szerinti kezdeményezés keretében az óvoda igazgatója, ideértve a tagintézmény-igazgatót is – az iskolaérettség megállapítása céljából – továbbítja a szakértői bizottság részére a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat.
+
+(4c) A (4) bekezdés szerinti döntésről az óvoda legkésőbb március 31. napjáig, illetve – szakértői bizottsági döntés esetén – a szakértői vélemény kézhezvételét követő három munkanapon belül írásban értesíti a szülőt, valamint adatot szolgáltat a köznevelési információs rendszerben.
+
+(4d) A szakértői bizottság – a szülő vagy óvoda igazgatójának kezdeményezésére, ideértve a tagintézmény igazgatót is – soron kívüli szakértői vizsgálatot folytat le, ha a gyermek tankötelezettsége teljesítésének megkezdésével összefüggő szakértői vizsgálat rendes eljárásban történő lefolytatását igazolható akadály gátolta, vagy a tankötelezettség megkezdéséről való döntést érdemben befolyásoló új körülmény merül fel. Az óvoda igazgatója, ideértve a tagintézmény-igazgatót is, a vizsgálat kezdeményezésekor – vagy a szülő kezdeményezése esetén a szakértői bizottság megkeresésére – az iskolaérettség megállapítása céljából továbbítja a szakértői bizottság részére a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat. A szakértői bizottság a vizsgálatot az akadály megszűnését, illetve az új körülmény felmerülését követően haladéktalanul, de legkésőbb tanévkezdésig lefolytatja.
 
 (5) A tankötelezettség iskolába járással teljesíthető. Ha a tanuló egyéni adottsága, sajátos helyzete indokolja, és a tanuló fejlődése, tanulmányainak eredményes folytatása és befejezése szempontjából előnyös, a tankötelezettség teljesítése céljából határozott időre egyéni munkarend kérelmezhető. A szülő, nagykorú tanuló esetén a tanuló a kérelmet a tanévet megelőző június 15-éig nyújthatja be a felmentést engedélyező szervhez. Ezen időpontot követően csak abban az esetben nyújtható be kérelem, ha a tankötelezettség iskolába járással történő teljesítését megakadályozó körülmény merül fel. Jogszabályban meghatározott esetben az egyéni munkarendet biztosítani kell.
 
@@ -1173,7 +1196,7 @@ továbbítható.
 
 (7) A tankötelezettség általános iskolában, középfokú iskolában, valamint fejlesztő nevelés-oktatásban teljesíthető.
 
-(8) A hivatal gondoskodik az óvodai nevelésben részvételre kötelezettek és a tankötelesek nyilvántartásáról, a nyilvántartásból adatot közöl a területileg illetékes kötelező felvételt biztosító óvodák, iskolák fenntartói számára. A felmentést engedélyező szerv hivatalból, valamint a hivatal jelzése alapján elrendeli és felügyeli az óvodába járási kötelezettség és a tankötelezettség teljesítését.
+(8) A hivatal gondoskodik az óvodai nevelésben részvételre kötelezettek és a tankötelesek nyilvántartásáról, a nyilvántartásból adatot közöl a területileg illetékes kötelező felvételt biztosító óvodák, iskolák fenntartói számára, továbbá felügyeli az óvodába járási kötelezettség és a tankötelezettség teljesítését.
 
 (9)
 
@@ -1662,7 +1685,7 @@ fegyelmi büntetés szabható ki.
 
 (4a) Az Mt. 46. § (1) bekezdés j) pontja alkalmazásakor nem tartozik a munkáltató képzési politikája körébe a pedagógusok e törvény alapján kötelező továbbképzése.
 
-(5) A pedagógus számára a miniszter rendeletben, a pedagógus-továbbképzésen kívül további, a hivatal által nyilvántartásba vett képzés teljesítését rendelheti el (a továbbiakban: köznevelésért felelős miniszter által előírt képzés).
+(5)
 
 (6)
 
@@ -2015,9 +2038,9 @@ illeti meg.
 - h) jóváhagyja az iskolák által használt bizonyítványnyomtatványokat, és a kiállításuk alapjául szolgáló nyomtatványokat, engedélyezi előállításukat és forgalomba hozatalukat, továbbá jóváhagyja a kötelező tanügyi nyilvántartást felváltó, a tanulmányi rendszerben megvalósuló elektronikus adatnyilvántartást,
 - i) ellátja a területfejlesztéshez kapcsolódó oktatáspolitikai feladatokat,
 - j) az e törvényben biztosított tanulói jogok érvényesülésének elősegítésére megszervezi a középiskolai felvételi eljárást, kidolgoztatja a középiskolai felvételi eljárásban alkalmazott írásbeli felvételi vizsgafeladatokat,
-- k) dönt a tankerületi központ által fenntartott köznevelési intézmény létesítéséről, a 21. § (3) bekezdés c)–e) pontjaiban felsoroltak módosulásával járó átszervezéséről, megszüntetéséről, alapfeladatának módosításáról.
+- k) dönt a tankerületi központ által fenntartott köznevelési intézmény létesítéséről és nevéről, átszervezéséről, megszüntetéséről, alapfeladatának módosításáról.
 - l) nemzetközi megállapodás alapján működő köznevelési intézmény által folytatott nevelés-oktatás esetén megállapítja a nevelés-oktatás nemzetiségi irányelvnek való megfelelését.
-- m) megállapítja a köznevelésért felelős miniszter által előírt képzés nyilvántartásba vételének feltételeit és eljárási szabályait, a nyilvántartás rendjét, a képzés tartalmát, a képzésben részt vevők körét, valamint a képzés teljesítésének szabályait.
+- m)
 - n) egyetértési jogot gyakorol az állami felsőoktatási intézmény által fenntartott köznevelési intézmény létesítéséről, átszervezéséről, megszüntetéséről, alapfeladatának módosításáról szóló, a felsőoktatásért felelős miniszter által meghozott döntéshez.
 
 (3) A köznevelésért felelős miniszter az általa vezetett minisztérium költségvetésének a terhére országos és térségi szakmai ellenőrzést, pedagógiai-szakmai mérések, átvilágítások, elemzések készítését rendelheti el, továbbá felkérheti a fenntartót, hogy a fenntartásában lévő nevelési-oktatási intézményben végeztessen törvényességi, szakmai ellenőrzést, pedagógiai-szakmai mérést, átvilágítást, elemzést, és ennek eredményéről tájékoztassa. Ha a fenntartó a felkérésnek nem tesz eleget, a köznevelésért felelős miniszter intézkedésére a hivatal jár el.
@@ -2210,12 +2233,9 @@ vizsgálja, amely során az a)–d) pont szerinti feltételeket egyenként és �
 - i) ellenőrzi a házirendet.
 - j) dönt a nevelési-oktatási intézmény munkáját átfogó elemzések, értékelések, beszámolók elfogadásáról.
 
-(2a) Az állami és önkormányzati fenntartású köznevelési intézményekben a Kar által elfogadott Etikai Kódex alkalmazása kötelező. A magán köznevelési intézmény fenntartója a Kar által elfogadott Etikai Kódex általános etikai alapelveinek figyelembevételével megalkotja az általa fenntartott köznevelési intézményekben foglalkoztatott pedagógusokra vonatkozó intézményi etikai kódexet. Az egyházi köznevelési intézmény ajánlásként veszi figyelembe a Kar által elfogadott Etikai Kódex alapelveit.
+(2a)
 
-(2b) Az oktatási központ
-
-- a) dönt a tankerületi központ által fenntartott köznevelési intézmény 21. § (3) bekezdés f)–j) pontjaiban felsoroltak módosulásával járó átszervezésről,
-- b) meghatározza a tankerületi központ által fenntartott köznevelési intézményben kérhető térítési díj és tandíj megállapításának szabályait, a szociális alapon adható kedvezmények feltételeit.
+(2b)
 
 (3) A fenntartó
 
@@ -2281,7 +2301,7 @@ kapcsolatban.
 
 (8a) Az egyházi jogi személy, nemzetiségi önkormányzati és a magánfenntartó a (8) bekezdés szerinti kezdeményezés elfogadása, valamint az alapítói és tulajdonosi joggyakorlásban történő változásra vonatkozó megállapodás alapján március utolsó napjáig kérheti a köznevelésért felelős minisztertől a fenntartóváltás, valamint a fenntartó alapítói és tulajdonosi joggyakorlásában bekövetkező változtatás engedélyezését. A kérelemről a köznevelésért felelős miniszter április utolsó munkanapjáig dönt. A miniszteri engedély hiányában a változtatásra nem kerülhet sor.
 
-(8b) Az egyházi jogi személy vagy nemzetiségi önkormányzati fenntartót érintő kérelem esetén a köznevelésért felelős miniszter az egyházpolitikáért és nemzetiségpolitikáért felelős miniszter előzetes véleményének kikérésével és figyelembevételével hozza meg e döntését. A vélemény hiányában a döntés nem hozható meg.
+(8b) Az egyházi jogi személy vagy nemzetiségi önkormányzati fenntartót érintő kérelem esetén a köznevelésért felelős miniszter a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter és a nemzetiségpolitikáért felelős miniszter előzetes véleményének kikérésével és figyelembevételével hozza meg e döntését. A vélemény hiányában a döntés nem hozható meg.
 
 (8c) Belső egyházi jogi személy vallási közösségen belüli fenntartóváltására a (8a) bekezdésben foglaltakat nem kell alkalmazni.
 
@@ -2453,7 +2473,7 @@ a fenntartó helyett, közvetlenül az annak fenntartásában működő közneve
 
 (4) A köznevelési intézménynek a költségvetés tervezésével, az előirányzatok módosításának, átcsoportosításának és felhasználásának végrehajtásával, a finanszírozási, adatszolgáltatási, beszámolási és a pénzügyi, számviteli rend betartásával összefüggő feladatait a veszélyeztetettség fennállásának időtartama alatt a feladatellátási hely szerint illetékes tankerületi központ látja el.
 
-(5) A köznevelésért felelős miniszter az (1) bekezdés szerinti veszélyeztetettség fennállását folyamatosan vizsgálja. Ha az (1) bekezdés szerinti feltétel már nem áll fenn, a veszélyeztetettség fennállásának megszűnéséről a köznevelésért felelős miniszter haladéktalanul értesíti a fenntartót, a kincstárt, az oktatási központot és az illetékes tankerületi központot.
+(5) A köznevelésért felelős miniszter az (1) bekezdés szerinti veszélyeztetettség fennállását folyamatosan vizsgálja. Ha az (1) bekezdés szerinti feltétel már nem áll fenn, a veszélyeztetettség fennállásának megszűnéséről a köznevelésért felelős miniszter haladéktalanul értesíti a fenntartót, a kincstárt és az illetékes tankerületi központot.
 
 (6) A kincstár az (5) bekezdés szerinti értesítés kézbesítését követő tárgyhó 1. napjától megszünteti a finanszírozási eljárást, és a központi költségvetésről szóló törvény általános szabályai szerint folytatja az állami támogatások kifizetését. A veszélyeztetettség fennállásának megszűnéséről szóló értesítést követően a fenntartó gyakorolja az e törvényben meghatározott valamennyi fenntartói jogot és az Áht. szerinti irányítói jogokat.
 
@@ -2660,7 +2680,7 @@ legfeljebb kettő tankönyvet tartalmazhat.
 - q) a nyelvi előkészítő évfolyammal működő iskola nevelés-oktatás megszervezésére vonatkozó szabályokat
 - r) a tanév, ezen belül a tanítási év rendjét, a tanítási év meghosszabbítását,, a tanév szervezésével kapcsolatos feladatokat, így különösen a tanév kezdő és befejező napját, azt az időszakot, amelynek keretében az iskolai nevelés és oktatás folyik, a tanítási szünetek szervezésének időszakát és időtartamát, a felvételi kérelmek elbírálásának, az érettségi vizsga időszakát,
 - s) az országos tanulmányi verseny szabályzatát,
-- t) a pedagógus számára a köznevelésért felelős miniszter által előírt képzés nyilvántartásba vételének feltételeit és eljárási szabályait, a nyilvántartás rendjét, a képzés tartalmát, a képzésben részt vevők körét, valamint a képzés teljesítésének szabályait,
+- t)
 - u) a tankönyvvé nyilvánítási eljárás igazgatási szolgáltatási díját, az igazgatási szolgáltatási díj felhasználására, visszafizetésére, visszatérítésére, nyilvántartására és elszámolására vonatkozó részletes szabályokat,
 - v)
 
@@ -2789,7 +2809,13 @@ kapcsolatosan eljáró, felmentést engedélyező szervet rendeletben jelölje k
 
 (3d) A kincstár a támogatás folyósítását legfeljebb a jogellenes állapot megszüntetésére megadott határidőre felfüggeszti.
 
-(3e)
+(3e) A kincstár az egyházi fenntartók és a nem állami fenntartók – a központi költségvetésről szóló törvényben biztosított – támogatásával kapcsolatos eljárását felfüggesztheti, ha az ügy érdemi eldöntése olyan kérdés előzetes elbírálásától függ, amelyben
+
+- a) a kincstár más – az egyházi fenntartónak, nem állami fenntartónak a központi költségvetésről szóló törvényben biztosított támogatásával kapcsolatos – eljárása, vagy azzal kapcsolatos közigazgatási per,
+- b) a működést engedélyező szerv eljárása vagy azzal kapcsolatos közigazgatási per, vagy
+- c) a fenntartó tevékenységével vagy a köznevelési intézmény működésével összefüggő büntetőeljárás
+
+van folyamatban. A kincstár az eljárását legfeljebb az e bekezdés szerinti eljárás befejezéséig – ideértve a másodfokú eljárást, a közigazgatási pert és a megismételt eljárást is – függesztheti fel.
 
 (4) Köznevelési intézmény tekintetében felügyeleti és irányító szerven a fenntartót, felügyeleten és irányításon a fenntartói jogok és kötelességek gyakorlását, szakmai és gazdasági felügyeleten és irányításon a szakmai és gazdasági ellenőrzést, nevelési-oktatási intézménynél az illetékességi és működési körön a működési (felvételi) körzetet kell érteni.
 
@@ -2881,7 +2907,9 @@ alapozza meg, azon a gyermek, a tanuló következő felülvizsgálatáig, de leg
 
 (29)
 
-#### 98. §
+98. § (1) E törvénynek az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvénnyel megállapított 37. § (3) bekezdés b) pontját, 38. § (2a) és (2b) bekezdését, 45. § (2)–(2c), (4)–(4d), (6b) és (8) bekezdését első alkalommal a tankötelezettség 2027/2028. tanévben történő megkezdésének egy nevelési évvel történő elhalasztására irányuló döntésekre kell alkalmazni.
+
+(2) A 2026/2027. nevelési évben, az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvény hatálybalépését megelőzően kiadott, a gyermek további egy nevelési évig óvodai nevelésben való részvételére vonatkozó szakértői véleményt a 2027/2028. tanévben történő tankötelezettség megkezdésének elhalasztása szempontjából a 45. § (2a) bekezdése szerinti szakértői véleménynek kell tekinteni.
 
 #### 99. §
 
@@ -2921,7 +2949,7 @@ alapozza meg, azon a gyermek, a tanuló következő felülvizsgálatáig, de leg
 
 #### 99/H. §
 
-99/I. § Az oktatási központ, illetve a tankerületi központ, valamint az állami felsőoktatási intézmény jogi személyiséggel rendelkező szervezeti egységeit a közbeszerzés becsült értékének meghatározására vonatkozó szabályok alkalmazásakor gazdasági szervezettel és önálló működési költségvetéssel rendelkező szervezeti egységnek kell tekinteni.
+99/I. § A tankerületi központ, valamint az állami felsőoktatási intézmény jogi személyiséggel rendelkező szervezeti egységeit a közbeszerzés becsült értékének meghatározására vonatkozó szabályok alkalmazásakor gazdasági szervezettel és önálló működési költségvetéssel rendelkező szervezeti egységnek kell tekinteni.
 
 99/J. § E törvénynek a közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellátásáról szóló 2013. évi CCXXXII. törvény hatályon kívül helyezéséről szóló 2019. évi LXX. törvénnyel megállapított
 

@@ -193,7 +193,7 @@ alapján kell megállapítani.
 
 #### 3/B. A bevett egyház
 
-9/G. § (1) A bevett egyház az olyan bejegyzett egyház, amellyel az állam a közösségi célok érdekében történő együttműködésről átfogó megállapodást kötött. Az átfogó megállapodás megkötése, illetve annak módosítása során az állam nevében az egyházakkal való kapcsolattartás koordinációjáért felelős miniszter (a továbbiakban: miniszter) jár el.
+9/G. § (1) A bevett egyház az olyan bejegyzett egyház, amellyel az állam a közösségi célok érdekében történő együttműködésről átfogó megállapodást kötött. Az átfogó megállapodás megkötése, illetve annak módosítása során az állam nevében a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter (a továbbiakban: miniszter) jár el.
 
 (2) Átfogó megállapodás megkötése iránti kérelmet a bejegyzett egyház, vagy az ilyen megállapodással nem rendelkező bevett egyház terjeszthet elő a miniszterhez. Amennyiben a Módtv. hatálybalépésekor már bevett egyházzal az átfogó megállapodás létrejön, azt nem kötelező a (3) bekezdésben foglaltak szerint törvényben kihirdetni. Amennyiben az átfogó megállapodás nem jön létre, az a bevett egyház jogállását nem érinti.
 

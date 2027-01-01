@@ -585,11 +585,11 @@ kell érteni.
 
 (2) Az (1) bekezdés szerinti közvetlen adatkapcsolat útján történő adattovábbítást akadályozó körülmény fennállása esetén a kereskedelmi hatóság az adatok továbbítását az önkormányzati ASP rendszer ipar- és kereskedelmi szakrendszerének üzemeltetési és rendszertámogatási feladatait ellátó szerv közreműködésével is teljesítheti.
 
-11/H. § (1) Új magánszálláshely és új egyéb szálláshely 2026. december 31. napjáig a kereskedelmi hatóság által nem vehető nyilvántartásba Budapest főváros közigazgatási területén.
+11/H. § (1) Új magánszálláshely és új egyéb szálláshely 2027. március 31. napjáig a kereskedelmi hatóság által nem vehető nyilvántartásba Budapest főváros közigazgatási területén.
 
 (2) A (1) bekezdés rendelkezéseit nem kell alkalmazni, ha 2024. december 31. napjáig a szálláshely-minősítő szervezethez a szálláshely-minősítési eljárás iránti igény benyújtásra került. A szálláshely-minősítési eljárás iránti igény akkor minősül benyújtottnak, ha a szolgáltató a szálláshely-minősítő szervezet elektronikus felületén az önértékelését befejezte.
 
-(3) A 2024. december 31. napjáig nyilvántartásba vett magánszálláshely és egyéb szálláshely esetében a szálláshely-szolgáltató személyében bekövetkezett változás 2026. december 31. napjáig a kereskedelmi hatóság által nem vehető nyilvántartásba Budapest főváros közigazgatási területén.
+(3) A 2024. december 31. napjáig nyilvántartásba vett magánszálláshely és egyéb szálláshely esetében a szálláshely-szolgáltató személyében bekövetkezett változás 2027. március 31. napjáig a kereskedelmi hatóság által nem vehető nyilvántartásba Budapest főváros közigazgatási területén.
 
 11/I. § (1) A Magyarország 2026. évi központi költségvetésének megalapozásáról szóló 2025. évi LI. törvénnyel megállapított 9/A. § hatálybalépésekor befektetési arannyal folytatott kereskedelmi tevékenységet végző személy ezen tevékenységét az SZTFH engedélye nélkül 2026. március 31-ig végezheti.
 

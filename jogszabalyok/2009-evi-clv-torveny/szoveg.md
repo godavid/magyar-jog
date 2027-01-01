@@ -43,7 +43,7 @@ részes felek által képviselt államokkal Magyarországnak van-e a ba) alpontb
 - 10. titoktartási nyilatkozat: a minősített adatot felhasználó vagy megismerő személy nyilatkozata arról, hogy a minősített adat védelmére vonatkozó szabályokat megismerte, és az őt terhelő titoktartási kötelezettséget tudomásul vette;
 - 11. személyi biztonsági tanúsítvány: az a tanúsítvány, amely érvényességi idejének lejártáig meghatározza, hogy valamely természetes személy milyen legmagasabb minősítési szintű adatot használhat fel;
 - 12. elektronikus adatkezelő rendszer: minősített adat elektronikus, elektromagnetikus vagy optikai úton történő kezelésére alkalmas berendezés, módszer és eljárás együttese;
-- 13. rendvédelmi szerv: a rendőrség, a hivatásos katasztrófavédelmi szerv, a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet;
+- 13. rendvédelmi szerv: a rendőrség, a hivatásos tűzoltó és polgári védelmi szerv, a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet;
 - 14. Gazdálkodó szervezet: a polgári perrendtartásról szóló törvényben meghatározott gazdálkodó szervezet;
 - 15. telephely biztonsági tanúsítvány: a minősített adat védelmének fizikai, adminisztratív és elektronikus biztonsági feltételeinek megfelelő gazdálkodó szervezet részére kiadott olyan tanúsítvány, amely meghatározza, hogy a gazdálkodó szervezet milyen legmagasabb minősítési szintű minősített adat kezelésére alkalmas.
 - 16. ügyészség vezetője: a fellebbviteli főügyész, a főügyész, a fellebbviteli vezető ügyész, a vezető ügyész.
@@ -362,7 +362,7 @@ ad ki.
 
 ### Személyi biztonsági tanúsítvány kiadása
 
-17. § (1) A Nemzeti Biztonsági Felügyelet adja ki a 9. § (1) bekezdésében meghatározott külföldi minősített adat felhasználói, továbbá a minősített adatot kezelő gazdálkodó szervezetek felhasználói részére a személyi biztonsági tanúsítványt. A Nemzeti Biztonsági Felügyelet a szükséges biztonsági feltételek hiánya vagy megszűnése esetén, továbbá, ha a foglalkoztató a nemzetbiztonsági ellenőrzést végző nemzetbiztonsági szolgálatnál az Nbtv. 69. § (5) bekezdése szerinti keretszám terhére történő nyilvántartásba vételt nem igazolja, a személyi biztonsági tanúsítvány kiállítását megtagadja, illetve a már kiadott tanúsítványt visszavonja.
+17. § (1) A Nemzeti Biztonsági Felügyelet adja ki a 9. § (1) bekezdésében meghatározott külföldi minősített adat felhasználói, továbbá a minősített adatot kezelő gazdálkodó szervezetek felhasználói részére a személyi biztonsági tanúsítványt. A Nemzeti Biztonsági Felügyelet a szükséges biztonsági feltételek hiánya vagy megszűnése esetén a személyi biztonsági tanúsítvány kiállítását megtagadja, illetve a már kiadott tanúsítványt visszavonja.
 
 (2) A biztonsági vezető
 
@@ -372,7 +372,7 @@ ad ki.
 
 (3) A személyi biztonsági tanúsítvány kiadásához az érintett nemzetbiztonsági ellenőrzésének lefolytatása szükséges. A minősített adat felhasználásához szükséges személyi biztonsági tanúsítvány nem adható ki, illetve a már kiadott tanúsítványt vissza kell vonni, ha a nemzetbiztonsági ellenőrzés kockázati tényezőt tár fel.
 
-(3a) A személyi biztonsági tanúsítvány érvényes biztonsági szakvélemény birtokában, a (3) bekezdésben meghatározottakon túl is csak akkor adható ki az Nbtv. 74. § i) pont ia) alpontja alapján nemzetbiztonsági ellenőrzés alá eső személy részére, ha a foglalkoztató szerv vagy szervezet (a továbbiakban együtt: foglalkoztató) tájékoztatja a nemzetbiztonsági ellenőrzés lefolytatására jogosult nemzetbiztonsági szolgálatot, hogy az Nbtv. 74. § i) pont ia) alpontja alapján nemzetbiztonsági ellenőrzés alá eső személyt – az Nbtv. 69. § (5) bekezdése szerinti keretszám terhére – az Nbtv. 69. § (7) bekezdése szerinti nyilvántartásba vegye fel, és a nyilvántartásba vételről a nemzetbiztonsági szolgálat tájékoztatja a foglalkoztatót.
+(3a)
 
 (4) A személyi biztonsági tanúsítvány a nemzetbiztonsági ellenőrzésről készült biztonsági szakvélemény kiállításától számított 5 évig érvényes.
 

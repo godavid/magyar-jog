@@ -218,6 +218,8 @@ az e §-ban meghatározottak szerint belső kontrollrendszert működtet.
 - f) védje a tulajdonos(ok) és az ügyfelek érdekeit,
 - g) kezelje a köztulajdonban álló gazdasági társaság kockázatait, különös tekintettel az integritás kockázatokra.
 
+(3a) A köztulajdonban álló gazdasági társaság vezetője évente a Kormány rendeletében meghatározottak szerint nyilatkozatban értékeli a belső kontrollrendszer minőségét, valamint megállapítja az esetleges továbbfejlesztés irányait.
+
 (4) A köztulajdonban álló gazdasági társaság első számú vezetője gondoskodik a belső ellenőrzési funkció kialakításáról, megfelelő működtetéséről és függetlenségének biztosításáról. A belső ellenőrzést végző személy vagy szervezeti egység a tevékenységét a köztulajdonban álló gazdasági társaság első számú vezetőjének közvetlenül alárendelve végzi az (5) bekezdésben foglalt kivételekkel.
 
 (5) A felügyelőbizottság a belső ellenőrzést végző személy vagy szervezeti egység tevékenységére vonatkozóan
@@ -301,7 +303,7 @@ az e §-ban meghatározottak szerint belső kontrollrendszert működtet.
 
 számított 15 napon belül kell kezdeményezni.
 
-11. § (1) Felhatalmazást kap a Kormány arra, hogy rendeletben állapítsa meg a köztulajdonban álló gazdasági társaságok belső kontrollrendszerére vonatkozó részletszabályokat, valamint a köztulajdonban álló gazdasági társaságnál belső ellenőrzési tevékenység folytatására jogosult személyekről vezetett nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat.
+11. § (1) Felhatalmazást kap a Kormány arra, hogy rendeletben állapítsa meg a köztulajdonban álló gazdasági társaságok belső kontrollrendszerére, a 7/J. § (3a) bekezdése szerinti értékelésre, illetve nyilatkozatra vonatkozó részletszabályokat, valamint a köztulajdonban álló gazdasági társaságnál belső ellenőrzési tevékenység folytatására jogosult személyekről vezetett nyilvántartás vezetésére vonatkozó részletes eljárási szabályokat.
 
 (1a) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a 7/M. § szerinti elektronikus kapcsolattartásra kötelezett gazdasági társaságok körét, továbbá az elektronikus kapcsolattartás e gazdasági társaságokra vonatkozó részletes szabályait.
 

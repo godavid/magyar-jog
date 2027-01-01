@@ -137,6 +137,15 @@
         "2021. évi CXXVIII. törvény",
         "2026. évi CXII. törvény"
       ]
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 42,
+      "modositok": [
+        "2011. évi CLVIII. törvény",
+        "2020. évi CLXVIII. törvény",
+        "2026. évi XXXV. törvény"
+      ]
     }
   ]
 }

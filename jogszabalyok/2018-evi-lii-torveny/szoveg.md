@@ -61,7 +61,7 @@ Magyarországon adóztatható része után.
 
 szerinti esetben.
 
-(2) Az 1. § (5) bekezdés a)–e) pontja esetében az adót addig kell megfizetni, amíg a természetes személy 1. § (1)–(3) bekezdés és az 1. § (5) bekezdés a)–e) pontja szerinti jövedelme a tárgyévben eléri a minimálbér összegének huszonnégyszeresét (a továbbiakban: adófizetési felső határ).
+(2) Az 1. § (5) bekezdés a)–e) pontja esetében (ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelmet) az adót addig kell megfizetni, amíg a természetes személy 1. § (1)–(3) bekezdés és az 1. § (5) bekezdés a)–e) pontja szerinti jövedelme (ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelmet) a tárgyévben eléri a minimálbér összegének huszonnégyszeresét (a továbbiakban: adófizetési felső határ).
 
 (3) A fizetendő adó az adóalap után a kifizetéskor érvényes adómértékkel számított adó (számított adó), csökkentve az adó fizetésére kötelezettet e törvény rendelkezése alapján megillető adókedvezmények összegével.
 
@@ -77,7 +77,7 @@ szerinti esetben.
 
 (4) Az 1. § (4) bekezdés szerinti jövedelem esetében adófizetésre kötelezett személynek a kifizető minősül.
 
-(5) Az 1. § (5) bekezdés szerinti jövedelem esetében adófizetésre kötelezett személynek a jövedelmet szerző természetes személy minősül.
+(5) Az 1. § (5) bekezdés szerinti jövedelem esetében – ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelmet – adófizetésre kötelezett személynek a jövedelmet szerző természetes személy minősül. Az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelem esetében adófizetésre kötelezett személynek a kifizető minősül.
 
 (6) Kirendelés esetén az adófizetési kötelezettséget a kirendelést elrendelő (ideértve a külföldi kifizetőt is) teljesíti. A kirendelés alapján foglalkoztató személy teljesíti az adófizetési kötelezettséget, ha a kirendelést elrendelővel megállapodott arról, hogy a természetes személy foglalkoztatásához kapcsolódó munkabért és közterheket ő fizeti.
 
@@ -85,12 +85,7 @@ szerinti esetben.
 
 (8) Több munkáltatóval létesített munkaviszony [a munka törvénykönyvéről szóló 2012. évi I. törvény (a továbbiakban: Mt.) 195. §] esetén az adókötelezettséget az adózás rendjéről szóló törvény szerint meghatározott munkáltató teljesíti.
 
-(9) Adófizetésre kötelezett személynek az 5. § (1a) bekezdés
-
-- a) a) pontja szerinti adókötelezettség esetén a kifizető,
-- b) b) pontja szerinti adókötelezettség esetén az anyák kedvezményét érvényesítő Tbj. szerinti saját jogú nyugdíjas magánszemély
-
-minősül.
+(9)
 
 #### 4. Az adóra vonatkozó közös szabályok
 
@@ -121,12 +116,9 @@ alapján létrejött jogviszonyra tekintettel;
 - j) a Tbj. szerint saját jogú nyugdíjasnak minősülő adófizetésre kötelezett személynek az Szja tv. szerinti egyéb jövedelem kivételével.
 - k) a kisgyermekkel otthon lévők szövetkezetének a csecsemőgondozási díjban, gyermekek otthongondozási díjában, gyermeknevelési támogatásban, örökbefogadói díjban, nem nagyszülőként gyermekgondozási díjban vagy gyermekgondozást segítő ellátásban részesülő tagjával fennálló jogviszonyára tekintettel.
 
-(1a) Az (1) bekezdéstől eltérően adókötelezettség keletkezik az anyák kedvezményét érvényesítő Tbj. szerinti saját jogú nyugdíjas magánszemély
+(1a)
 
-- a) részére a tárgyévben ugyanazon kifizető által juttatott az anyák kedvezménye alapját képező olyan jövedelmei együttes összegének az éves átlagkereset négyszeresét meghaladó része után, amely jövedelmekből a kifizető az Szja tv. szabályai szerint egyébként adóelőleget lenne köteles levonni;
-- b) által megszerzett az anyák kedvezménye alapját képező olyan jövedelmei együttes összegének az éves átlagkereset négyszeresét meghaladó része után, amely jövedelmek nem kifizetőtől származnak vagy a jövedelmekből a kifizető az Szja tv. szabályai szerint egyébként adóelőleget nem lenne köteles levonni.
-
-(1b) Az (1a) bekezdés a) pontjának alkalmazása során egyazon kifizetőnek kell tekinteni a kifizetővel a társasági adóról és az osztalékadóról szóló törvény szerint kapcsolt vállalkozásnak minősülő más kifizetőt is.
+(1b)
 
 (2) Nem esik az 1. § (1)–(3) bekezdés szerinti adófizetési kötelezettség alá – e tevékenysége, jogállása alapján szerzett jövedelme tekintetében –
 
@@ -146,17 +138,18 @@ alapján létrejött jogviszonyra tekintettel;
 
 (3) Nem esik az 1. § (5) bekezdés c) pontja szerinti adófizetési kötelezettség alá az Európai Gazdasági Térség bármely tagállamában működő, a tőkepiacról szóló törvény szerint elismert (szabályozott) piacnak minősülő tőzsdére bevezetett értékpapírnak az adott tagállam joga szerint osztaléknak (osztalékelőlegnek) minősülő hozama.
 
-(4) A szociális biztonsági rendszerek koordinálásáról szóló rendeletek hatálya alá tartozó, másik tagállamban vagy az Európai Unió intézményei által biztosított személy jövedelme után nem kell adót fizetni, ide nem értve az olyan jövedelmet, ami az 1. § (9) bekezdésének figyelembevételével adóalapot képez. Az adófizetési kötelezettség alóli mentességet a természetes személy az illetékes külföldi hatóság által kiállított, a másik tagállamban vagy az Európai Unió intézményénél fennálló biztosítást tanúsító igazolással igazolja.
+(4) A szociális biztonsági rendszerek koordinálásáról szóló rendeletek hatálya alá tartozó, másik tagállamban vagy az Európai Unió intézményei által biztosított személy jövedelme után nem kell adót fizetni, ide nem értve az olyan jövedelmet, ami az 1. § (9) bekezdésének figyelembevételével adóalapot képez. Az adófizetési kötelezettség alóli mentességet a természetes személy az illetékes külföldi hatóság által kiállított, a másik tagállamban vagy az Európai Unió intézményénél fennálló biztosítást tanúsító igazolással igazolja. Nem vonatkozik e kötelezettség az Szja tv. 1/C. §-a szerint adóztatható jövedelmet szerző természetes személyre.
 
-(4a) A szociális biztonsági egyezmények hatálya alá tartozó, másik államban biztosított személy Szja tv. 1/B. § szerinti jövedelme után nem kell adót fizetni. Az adófizetési kötelezettség alóli mentességet a természetes személy az illetékes külföldi hatóság által kiállított másik államban fennálló biztosítást tanúsító igazolással igazolja.
+(4a) A szociális biztonsági egyezmények hatálya alá tartozó, másik államban biztosított személy Szja tv. 1/B. §-a és 1/C. §-a szerinti jövedelme után nem kell adót fizetni. Az adófizetési kötelezettség alóli mentességet a természetes személy az illetékes külföldi hatóság által kiállított másik államban fennálló biztosítást tanúsító igazolással igazolja. Nem vonatkozik e kötelezettség az Szja tv. 1/C. §-a szerint adóztatható jövedelmet szerző természetes személyre.
 
 (5) E § (2) bekezdés d) pontjában foglaltaktól eltérően, a Tbj. szerinti kiküldetés meghosszabbításának bejelentése esetén az adófizetési kötelezettség a kiküldetés kezdetét követő második év végétől áll fenn.
 
 (6) A Tbj. szerint külföldinek minősülő személy által megszerzett
 
-- a) az 1. § (5) bekezdés a)–d), f) és g) pontja szerinti jövedelmet,
-- b) az Szja tv. szerint egyéb jövedelemnek minősülő jövedelmet és
-- c) az 1. § (4) bekezdés c) pontja szerinti jövedelmet
+- a) az 1. § (5) bekezdés a)–d, f) és g) pontja szerinti jövedelmet,
+- b) az Szja tv. szerint egyéb jövedelemnek minősülő jövedelmet,
+- c) az 1. § (4) bekezdés c) pontja szerinti jövedelmet és
+- d) az Szja tv. 1/B. §-a és 1/C. §-a szerint adóztatható jövedelmet
 
 nem terheli adófizetési kötelezettség.
 
@@ -357,7 +350,7 @@ megváltozott munkaképességű személynek minősül e § alapján.
 
 16. § (1) Adófizetési kötelezettséget eredményező munkaviszonyban kutató-fejlesztő munkavállalót foglalkoztató – vállalkozásként működő saját tevékenységi körben alapkutatást, alkalmazott kutatást, kísérleti fejlesztést végző kutatóhelynek minősülő – kifizető, az őt e munkaviszonyra tekintettel terhelő adóból adókedvezményt vehet igénybe.
 
-(2) Az adókedvezmény összegét a kifizető havonta állapítja meg. A kedvezmény egyenlő a tárgyhónapban a kutatás-fejlesztési tevékenység közvetlen költségeként elszámolt bérköltség után a 2. § (1) bekezdés szerinti adómérték 50 százalékával megállapított összeggel.
+(2) Az adókedvezmény összegét a kifizető havonta állapítja meg. A kedvezmény egyenlő a tárgyhónapban a kutatás-fejlesztési tevékenység közvetlen költségeként elszámolt bérköltség után a 2. § (1) bekezdés szerinti adómérték 100 százalékával megállapított összeggel.
 
 (3) A kedvezmény igénybevétele esetén a kifizető a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény 7. § (1) bekezdés t) pontja alapján a saját tevékenységi körben végzett kutatás-fejlesztési tevékenység közvetlen költségeként nem vonhatja le a kutató-fejlesztő munkavállaló azon munkabérének a hozzá kapcsolódó szociális hozzájárulási adóval növelt összegét, amelyre e § szerinti kedvezményt érvényesít.
 
@@ -421,6 +414,8 @@ származó jövedelmet juttató, a 3. § szerint adófizetésre kötelezett kifi
 
 (2b) Az Szja tv. 69. § (5) bekezdés a) pontja szerinti esetben az adót a kifizető negyedévente állapítja meg és a negyedévet követő hónap 12-éig vallja be és fizeti meg.
 
+(2c) Az Szja tv. 68. § (6) és (6a) bekezdése szerinti esetben az adót a kifizető az Art. rendelkezései szerint havonta állapítja meg, és a tárgyhónapot követő hónap 12-éig vallja be és fizeti meg.
+
 (3) Amennyiben a jövedelem nem kifizetőtől, nem külföldi kifizetőtől származik vagy a juttatásból az adó, az adóelőleg levonása nem lehetséges, az adó megállapítására és megfizetésére a természetes személy kötelezett a 27. § rendelkezéseinek megfelelő alkalmazásával.
 
 (4) Nem minősül kifizetőnek:
@@ -442,9 +437,7 @@ esetén,
 
 (2) Az Szja tv. rendelkezései szerint átalányadózást alkalmazó egyéni vállalkozó a tárgynegyedév hónapjainak adóját – figyelemmel a 6. § (2) bekezdésének rendelkezésére – havonkénti bontásban a tárgynegyedévet követő hónap 12-éig vallja be és a tárgynegyedév adóját az említett időpontig fizeti meg.
 
-20. § (1) Az 5. § (1a) bekezdés a) pontja szerinti adót a kifizető a tárgyévet követő év január havi kötelezettségként vallja be és fizeti meg. Az 5. § (1b) bekezdése szerinti egyazon kifizetők esetén az adókötelezettséget a választásuk szerinti kifizető teljesíti. A kötelezettség teljesítéséért az egyazon kifizetőnek minősülő kifizetők egyetemlegesen felelnek.
-
-(2) Az 5. § (1a) bekezdés b) pontja szerinti adót az anyák kedvezményét érvényesítő Tbj. szerinti saját jogú nyugdíjas magánszemély a személyi jövedelemadó bevallásában vagy az állami adó- és vámhatóság által összeállított adóbevallási tervezet felhasználásával elkészített személyi jövedelemadó bevallásban a bevallásra előírt határidőig állapítja meg, vallja be, és a bevallás benyújtásának határidejéig fizeti meg. Az említett magánszemély nem köteles az anyák kedvezménye alapját képező jövedelmeit megállapítani és bevallani, ha az azok alapjául szolgáló tárgyévi bevételeinek együttes összege az éves átlagkereset négyszeresét nem haladja meg.
+#### 20. §
 
 21. § (1) A külföldi kifizető az adóval összefüggő adókötelezettséget az adóigazgatási rendtartásról szóló törvény (a továbbiakban: Air.) szerinti pénzügyi képviselő, valamint adózási ügyvivő útján, ennek hiányában közvetlenül teljesíti. A külföldi kifizető az adókötelezettségeit közvetlenül csak akkor teljesítheti, ha bejelentkezése alapján az állami adó- és vámhatóság Tbj. szerinti foglalkoztatóként nyilvántartásba vette.
 
@@ -476,15 +469,15 @@ esetén,
 
 28. § A Tbj. szerinti foglalkoztató az adófizetésre kötelezett természetes személytől a természetes személlyel tett egybehangzó nyilatkozata alapján átvállalhatja az 1. § (1)–(3) bekezdése szerinti adó megfizetését és bevallását (ideértve az adó utólagos megtérítését is), ha a természetes személy kifizetőnek nem minősülő külföldi személytől a foglalkoztatóval fennálló jogviszonyára tekintettel szerez jövedelmet. A fizetési és bevallási kötelezettség átvállalásának további feltétele a természetes személy nyilatkozata arról, hogy a kötelezettség teljesítéséhez szükséges adatokat a foglalkoztató rendelkezésére bocsátja. Az átvállalt kötelezettség teljesítéséért a foglalkoztató és a természetes személy egyetemlegesen felelnek.
 
-29. § (1) Az 1. § (5) bekezdés a)–d) pontja szerinti jövedelmek után a természetes személyt a naptári év folyamán mindaddig terheli az adófizetési kötelezettség, amíg a kifizetőnek nem nyilatkozik, hogy elérte az adófizetési felső határt.
+29. § (1) Az 1. § (5) bekezdés a)–d) pontja szerinti jövedelmek – ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelmet – után a természetes személyt a naptári év folyamán mindaddig terheli az adófizetési kötelezettség, amíg a kifizetőnek nem nyilatkozik, hogy elérte az adófizetési felső határt.
 
-(2) A természetes személy nyilatkozhat arról, hogy az 1. § (1)–(3) bekezdése és 1. § (5) bekezdés a)–d) pontja szerinti jövedelmeinek összege várhatóan eléri az adófizetési felső határt. Ha az adófizetési felső határt az előzőek szerinti jövedelmeinek összege mégsem éri el, a természetes személy az őt terhelő adót 6 százalékkal növelten, a tárgyévre vonatkozó személyi jövedelemadóról benyújtott adóbevallásában vallja be, és a bevallás benyújtására előírt határidőig fizeti meg.
+(2) A természetes személy nyilatkozhat arról, hogy az 1. § (1)–(3) bekezdése és 1. § (5) bekezdés a)–d) pontja szerinti jövedelmeinek (ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti jövedelmet) összege várhatóan eléri az adófizetési felső határt. Ha az adófizetési felső határt az előzőek szerinti jövedelmeinek összege mégsem éri el, a természetes személy az őt terhelő adót 6 százalékkal növelten, a tárgyévre vonatkozó személyi jövedelemadóról benyújtott adóbevallásában vallja be, és a bevallás benyújtására előírt határidőig fizeti meg.
 
 (3) Ha a természetes személy az adót a fizetési kötelezettségét meghaladóan fizette meg vagy a fizetendő adónál a kifizető többet vont le, a túlfizetést a természetes személy az adóévre benyújtott személyi jövedelemadóról benyújtott bevallásában visszaigényelheti. Ha az adóévben fizetendő adó meghaladja a kifizető által levont összeget, a különbözetet a természetes személy az adóévre vonatkozó személyi jövedelemadóról benyújtott bevallásában vallja be, és a bevallás benyújtására előírt határidő lejártáig fizeti meg.
 
 (3a) Ha az adó tekintetében a természetes személy nem köteles bevallás benyújtására, és igazolja, hogy a Tbj. szerint külföldinek minősül vagy a szociális biztonsági rendszerek koordinálásáról szóló rendeletek hatálya alá tartozó másik tagállamban vagy az Európai Unió intézményeiben biztosított, akkor a kifizető által a levont adóról kiállított igazolás benyújtásával az állami adó- és vámhatóságnál adóvisszatérítési kérelmet terjeszthet elő. Az adókülönbözetet az állami adó- és vámhatóság a természetes személy által megjelölt fizetési számlára utalja át.
 
-(4) Ha a természetes személy az 1. § (5) bekezdés a)–d), f) és g) pontjában foglaltak szerint adó fizetésére kötelezett, vagy a (3) bekezdés szerint visszaigénylési jogosultságát gyakorolja, az adóévről köteles személyi jövedelemadó bevallást benyújtani. Nem kell az adót a természetes személynek bevallania, ha a kifizető az adót levonta, és a természetes személy az Szja tv. alapján az adó alapjaként figyelembe vett jövedelmet nem köteles bevallani.
+(4) Ha a természetes személy az 1. § (5) bekezdés a)–d), f) és g) pontjában foglaltak szerint – ide nem értve az Szja tv. 68. § (6) és (6a) bekezdése szerinti esetet – adó fizetésére kötelezett, vagy a (3) bekezdés szerint visszaigénylési jogosultságát gyakorolja, az adóévről köteles személyi jövedelemadó bevallást benyújtani. Nem kell az adót a természetes személynek bevallania, ha a kifizető az adót levonta, és a természetes személy az Szja tv. alapján az adó alapjaként figyelembe vett jövedelmet nem köteles bevallani.
 
 30. § A külföldi pénznemben megszerzett jövedelem utáni adó megállapítására az Szja tv. külföldi pénznemről forintra történő átszámításra vonatkozó rendelkezéseit kell alkalmazni.
 
@@ -506,7 +499,7 @@ tanúsítja, az a) és b) pont szerinti esetben az igazolás vagy a diákigazolv
 
 33. § (1) Az adóval összefüggő adókötelezettségei teljesítése során az Art. rendelkezéseit e törvény rendelkezéseit figyelembe véve kell alkalmazni.
 
-(2) Az egyszerűsített közteherviselési hozzájárulásról, az egyszerűsített foglalkoztatásról, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, valamint a kisadózó vállalkozók tételes adójáról szóló törvény hatálya alá tartozó adózó az adóval összefüggő adókötelezettségeit az érintett törvény rendelkezései szerint teljesíti.
+(2) Az egyszerűsített közteherviselési hozzájárulásról, az egyszerűsített foglalkoztatásról, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, a kisadózó vállalkozók tételes adójáról szóló törvény, valamint a kisadózó egyéni vállalkozók tételes adójáról szóló törvény hatálya alá tartozó adózó az adóval összefüggő adókötelezettségeit az érintett törvény rendelkezései szerint teljesíti.
 
 (3) Az Európai Unió kötelező jogi aktusának vagy a nemzetközi szerződésnek a rendelkezését kell alkalmazni, amennyiben az adóra kiterjedő hatályú jogi aktus, nemzetközi szerződés e törvénytől eltérő rendelkezést tartalmaz.
 
@@ -525,7 +518,7 @@ tanúsítja, az a) és b) pont szerinti esetben az igazolás vagy a diákigazolv
 - 5. kiegészítő tevékenységet folytató egyéni, társas vállalkozó: aki vállalkozói tevékenységet saját jogú nyugdíjasként folytat és a Tbj. szerint kiegészítő tevékenységet folytató személynek minősül.
 - 6. kifizető: az Art. szerinti kifizető
 - 7. külföldi kifizető: a belföldön állandó lakóhellyel, szokásos tartózkodási hellyel, székhellyel nem rendelkező személy;
-- 8. éves átlagkereset: az Szja tv. szerinti éves átlagkereset.
+- 8.
 - 9. mezőgazdasági őstermelő: az Szja tv. szerint mezőgazdasági őstermelőnek minősülő természetes személy;
 - 10.
 - 11. minimálbér: az év első napján érvényes kötelező legkisebb munkabér havi összege, kivéve az e törvény egyéni és társas vállalkozókra vonatkozó rendelkezéseiben említett minimálbért, amely a tárgyhónap első napján, a teljes munkaidőre érvényes garantált bérminimum havi összege, ha az egyéni vállalkozó személyesen végzett főtevékenysége vagy a társas vállalkozó főtevékenysége legalább középfokú iskolai végzettséget vagy középfokú szakképzettséget igényel, ennek hiányában a tárgyhónap első napján érvényes kötelező legkisebb munkabér havi összege;
@@ -549,8 +542,8 @@ tanúsítja, az a) és b) pont szerinti esetben az igazolás vagy a diákigazolv
 - 13. nevelőszülői foglalkoztatási jogviszony: a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény szerinti nevelőszülői foglalkoztatási jogviszony, amely teljes munkaidős foglalkoztatási jogviszonynak minősül;
 - 14. saját jogú nyugdíjas: a Tbj. szerint saját jogú nyugdíjasnak minősülő természetes személy;
 - 15. társas vállalkozás: a közkereseti társaság, a betéti társaság, a korlátolt felelősségű társaság, a közös vállalat, az egyesülés, az európai gazdasági egyesülés, a szabadalmi ügyvivői iroda, a szabadalmi ügyvivői társaság, az ügyvédi iroda, a közjegyzői iroda, a végrehajtói iroda, az egyéni cég.
-- 16. anyák kedvezménye: az Szja tv. 29/D. § -a szerinti kedvezmény, a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény szerinti kedvezmény, a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény szerinti kedvezmény;
-- 17. anyák kedvezménye alapját képező jövedelem: az Szja tv. 29/D. § (2) bekezdése szerinti jövedelem, a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény 1. § (2) bekezdése szerinti jövedelem és a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény 1. § (2) bekezdése szerinti jövedelem együttes összege.
+- 16.
+- 17.
 
 ### V. Fejezet — ZÁRÓ RENDELKEZÉSEK
 
@@ -612,6 +605,10 @@ kell alkalmazni.
 (2) Az egyes adótörvények módosításáról szóló 2024. évi LV. törvénnyel megállapított 11. § (2), (3) és (6) bekezdése először a 2025. január 1-jétől létesített munkaviszony tekintetében alkalmazandó.
 
 (3) Az egyes adótörvények módosításáról szóló 2024. évi LV. törvénnyel megállapított 17/A. § (2) bekezdése először a 2024. december 31-ét követően induló képzések tekintetében alkalmazandó.
+
+36/J. § Az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 2. § (2) bekezdését, 3. § (5) bekezdését, 18. § (2c) bekezdését és 29. § (1), (2) és (4) bekezdését kizárólag a Munkavállalói Résztulajdonosi Programról szóló 1992. évi XLIV. törvény szerint a javadalmazási politika keretében megszerezhető pénzügyi eszközök kezelése érdekében 2026. december 31-ét követően indított Munkavállalói Résztulajdonosi Programok, valamint a 2026. december 31-ét követően indított Különleges Munkavállalói Résztulajdonosi Programok esetében kell alkalmazni.
+
+36/K. § E törvénynek az egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról szóló 2026. évi LXXVII. törvénnyel hatályon kívül helyezett, 2026. december 31-én hatályos rendelkezéseit a 2026. évi adókötelezettség megállapítása során még alkalmazni kell.
 
 #### 23. Módosító rendelkezések
 

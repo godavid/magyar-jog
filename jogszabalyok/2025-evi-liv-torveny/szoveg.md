@@ -10,7 +10,7 @@ egyes adókötelezettségekről és egyes adótörvények módosításáról
 
 #### 1. A hitelintézet és a pénzügyi vállalkozás különadó kötelezettsége
 
-1. § (1) A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII. törvény szerinti hitelintézet és pénzügyi vállalkozás a 2025-ben és a 2026-ban kezdődő adóévre a (2)–(21) bekezdésben foglaltak szerinti különadó önadózás útján történő megállapítására, bevallására és fizetésére kötelezett.
+1. § (1) A hitelintézetekről és a pénzügyi vállalkozásokról szóló 2013. évi CCXXXVII. törvény szerinti hitelintézet és pénzügyi vállalkozás a 2025-ben, a 2026-ban és a 2027-ben kezdődő adóévre a (2)–(21) bekezdésben foglaltak szerinti különadó önadózás útján történő megállapítására, bevallására és fizetésére kötelezett.
 
 (2) A 2025. adóévben az e § szerinti különadó alapja a 2023. adóévi éves beszámoló alapján meghatározott adózás előtti eredmény, azzal, hogy az adóalap megállapításakor
 
@@ -32,10 +32,21 @@ egyes adókötelezettségekről és egyes adótörvények módosításáról
   - bb) a Pti tv. szerinti pénzügyi tranzakciós illetéket,
   - bc) az e § szerinti különadót.
 
+(3a) A 2027. adóévben az e § szerinti különadó alapja a 2025. adóévi éves beszámoló alapján meghatározott adózás előtti eredmény, azzal, hogy az adóalap megállapításakor
+
+- a) csökkentő tételként kell figyelembe venni
+  - aa) a 2025. adóévben a számvitelről szóló törvény szerinti pénzügyi műveletek bevételei között osztalék jogcímen kimutatott vagy az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító adózónál az ennek megfeleltethető összeget, feltéve, hogy annak összegét az osztalékot megállapító társaság nem számolja el az adózás előtti eredmény terhére ráfordításként,
+  - ab) a 2025. adóévi éves beszámoló alapján meghatározott, a nem a szokásos tevékenység keretében keletkezett áruértékesítésből, szolgáltatásnyújtásból származó nyereséget;
+- b) növelő tételként kell figyelembe venni a 2025. adóévi adózás előtti eredmény terhére elszámolt
+  - ba) a Különadó tv. szerinti pénzügyi szervezetek különadóját,
+  - bb) a Pti tv. szerinti pénzügyi tranzakciós illetéket,
+  - bc) az e § szerinti különadót.
+
 (4) A különadó mértéke
 
 - a) a 2025-ben kezdődő adóévben a (2) bekezdés szerinti adóalap 20 milliárd forintot meg nem haladó része után 7 százalék, az e feletti összegre 18 százalék,
-- b) a 2026-ban kezdődő adóévben a (3) bekezdés szerinti adóalap 20 milliárd forintot meg nem haladó része után 10 százalék, az e feletti összegre 30 százalék.
+- b) a 2026-ban kezdődő adóévben a (3) bekezdés szerinti adóalap 20 milliárd forintot meg nem haladó része után 10 százalék, az e feletti összegre 30 százalék,
+- c) a 2027-ben kezdődő adóévben a (3a) bekezdés szerinti adóalap 20 milliárd forintot meg nem haladó része után 10 százalék, az e feletti összegre 30 százalék.
 
 (5) A hitelintézet, a pénzügyi vállalkozás a 2025. adóévre vonatkozó különadót 2025. június 10-ig külön nyomtatványon megállapítja, és az adókötelezettséget 2025. június 10-ig és 2025. december 10-ig két egyenlő részletben megfizeti.
 
@@ -64,6 +75,20 @@ egyes adókötelezettségekről és egyes adótörvények módosításáról
 (17) A (13) bekezdés alkalmazásának feltétele, hogy a hitelintézet, a pénzügyi vállalkozás a (13) bekezdés szerinti csökkentésről 2026. december 10-ig bevallást nyújtson be.
 
 (18) Amennyiben a hitelintézet, a pénzügyi vállalkozás a (13) bekezdés szerinti időszakokban egyesüléssel érintett, akkor a (13)–(17) bekezdést a jogelőd(ök) és jogutód(ok) adatainak figyelembevételével kell alkalmazni.
+
+(18a) A hitelintézet, a pénzügyi vállalkozás a 2027. adóévre vonatkozó különadót 2027. június 10-ig külön nyomtatványon megállapítja, és az adókötelezettséget 2027. június 10-ig és 2027. december 10-ig két egyenlő részletben megfizeti.
+
+(18b) Amennyiben a hitelintézet, a pénzügyi vállalkozás tulajdonában lévő (18c) bekezdés szerinti állampapíroknak a 2025. szeptember 1-je és 2025. november 30-a, továbbá a 2026. szeptember 1-je és 2026. november 30-a közötti időszakra vonatkozó napi átlagos állománya közül a magasabb értékhez viszonyítottan a 2027. január 1-je és 2027. november 30-a közötti időszakra vonatkozó napi átlagos állománya növekszik, akkor a hitelintézet, a pénzügyi vállalkozás a (18a) bekezdés alapján a 2027. december 10-ig teljesítendő különadó fizetési kötelezettségét a (18c)–(18g) bekezdésben foglaltak szerint csökkenti, azzal, hogy az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(18c) A (18b) bekezdés alkalmazásában állampapír alatt a 2031. január 1-jét követően lejáró Magyar Államkötvény elnevezésű, forintban denominált, aukció keretében forgalomba hozott állampapírokat kell érteni, azzal, hogy a Tpt. szerint meghatározott fordított repóügyletek, értékpapírkölcsön ügyletek és az (EU) 2015/2365 rendelet 3. cikk 8. pontjában meghatározott vétel-eladás (buy-sell back) ügyletek keretében megszerzett állampapírok nem tartoznak e rendelkezés hatálya alá.
+
+(18d) A (18b) bekezdés alapján alkalmazható csökkentés összege a (18c) bekezdés szerinti állampapír állomány névérték-növekményének 10 százaléka, de legfeljebb az e § szerinti különadó (18b) bekezdés alapján alkalmazható csökkentés figyelembevétele nélkül számított, adóévre fizetendő összegének 30 százaléka, figyelemmel a (18e) bekezdésre, azzal, hogy az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(18e) A (18b)–(18d) bekezdés alkalmazása során a (18c) bekezdés szerinti állampapír állomány névérték-növekménye legfeljebb azon összegben vehető figyelembe, amilyen összegben a hitelintézet, a pénzügyi vállalkozás a tulajdonában lévő valamennyi forintban denominált állampapírnak – ideértve a (18c) bekezdés szerinti állampapírt és a (18c) bekezdés szerinti állampapíron kívüli, magyar állam által nem a lakosság részére kibocsátott állampapírt, de ide nem értve a Tpt. szerint meghatározott fordított repóügyletek, értékpapírkölcsön ügyletek és az (EU) 2015/2365 rendelet 3. cikk 8. pontjában meghatározott vétel-eladás (buy-sell back) ügyletek keretében megszerzett állampapírt – a 2025. szeptember 1-je és 2025. november 30-a közötti, valamint a 2026. szeptember 1-je és 2026. november 30-a közötti időszakra vonatkozó napi átlagos állománya közül a legmagasabb értékhez viszonyítottan a 2027. január 1-je és 2027. november 30-a közötti időszakra vonatkozó napi átlagos állománya növekszik. Az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(18f) A (18b) bekezdés alkalmazásának feltétele, hogy a hitelintézet, a pénzügyi vállalkozás a (18b) bekezdés szerinti csökkentésről 2027. december 10-ig bevallást nyújtson be.
+
+(18g) Amennyiben a hitelintézet, a pénzügyi vállalkozás a (18b) bekezdés szerinti időszakokban egyesüléssel érintett, akkor a (18b)–(18f) bekezdést a jogelőd(ök) és jogutód(ok) adatainak figyelembevételével kell alkalmazni.
 
 (19) A megszűnő vagy a különadó hatálya alól bármely egyéb okból év közben kikerülő hitelintézet, pénzügyi vállalkozás az e § szerinti kötelezettségét a megszűnését vagy a különadó hatálya alól történő kikerülését követő 30. napig teljesíti, ha az annak teljesítésére előírt határidő korábban nem telt le.
 
@@ -106,7 +131,7 @@ egyes adókötelezettségekről és egyes adótörvények módosításáról
 
 (4) Amennyiben az (1) bekezdés szerinti adóalany a 2024–2026. adóévekben átalakulással, egyesüléssel vagy szétválással érintett, akkor a (2) bekezdés szerinti adóalapot a jogelőd(ök), illetve a jogutód(ok) adatainak figyelembevételével állapítja meg.
 
-(5) Az (1) bekezdés szerinti adózó a különadót a 2026-ban kezdődő adóév harmadik hónapjának utolsó napjáig külön nyomtatványon megállapítja és megfizeti.
+(5) Az (1) bekezdés szerinti adózó a különadót a 2026-ban kezdődő adóév harmadik hónapjának utolsó napjáig az állami adóhatóság által rendszeresített nyomtatványon megállapítja és megfizeti.
 
 (6) A megszűnő vagy a különadó hatálya alól bármely egyéb okból a 2026-ban kezdődő adóév harmadik hónapjának utolsó napjáig kikerülő, (1) bekezdés szerinti adóalany az e § szerinti kötelezettségét a megszűnését vagy a különadó hatálya alól történő kikerülését követő 30. napig teljesíti, ha az annak teljesítésére előírt határidő korábban nem telt le.
 

@@ -467,7 +467,7 @@ nyilatkozatára is alkalmazni kell.
 
 29. § (1) A beteg jogosult az egészségügyi ellátással kapcsolatban az egészségügyi szolgáltatónál, illetve fenntartójánál szóban, írásban panaszt tenni.
 
-(2) Az egészségügyi szolgáltató, illetve a fenntartó köteles a panaszt kivizsgálni, és ennek eredményéről a beteget a lehető legrövidebb időn belül, de legfeljebb harminc munkanapon belül írásban tájékoztatni. A panaszjog gyakorlása nem érinti a betegnek azon jogát, hogy a külön jogszabályokban meghatározottak szerint – a panasz kivizsgálása érdekében – a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szervhez és más szervekhez forduljon. Erre a körülményre a szolgáltató köteles a beteg figyelmét felhívni.
+(2) Az egészségügyi szolgáltató, illetve a fenntartó köteles a panaszt kivizsgálni, és ennek eredményéről a beteget a lehető legrövidebb időn belül, de legfeljebb harminc munkanapon belül írásban tájékoztatni. A panaszjog gyakorlása nem érinti a betegnek azon jogát, hogy a külön jogszabályokban meghatározottak szerint – a panasz kivizsgálása érdekében – a betegjogi képviselőt foglalkoztató szervhez és más szervekhez forduljon. Erre a körülményre a szolgáltató köteles a beteg figyelmét felhívni.
 
 (3) A panasz kivizsgálásának részletes szabályait az egészségügyi szolgáltató belső szabályzatban rögzíti.
 
@@ -475,11 +475,11 @@ nyilatkozatára is alkalmazni kell.
 
 #### 29/A. §
 
-### A betegjogi képviselő és a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv
+### A betegjogi képviselő és a betegjogi képviselőt foglalkoztató szerv
 
-30. § (1) A betegjogi képviselőt az egészségügyért felelős miniszter által vezetett minisztérium (a továbbiakban: a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv) foglalkoztatja.
+30. § (1) A betegjogi képviselőt az egészségügyért felelős miniszter által vezetett minisztérium (a továbbiakban: a betegjogi képviselőt foglalkoztató szerv) foglalkoztatja.
 
-(1a) A betegjogi képviselő csak olyan személy lehet, aki büntetlen előéletű, nem áll egészségügyi tevékenység gyakorlását kizáró foglalkozástól eltiltás hatálya alatt, felsőfokú végzettséggel rendelkezik, valamint megfelel a jogszabályban meghatározott képesítési és összeférhetetlenségi szabályoknak. A betegjogi képviselő a (2)–(5) bekezdésben foglaltaknak megfelelően ellátja a betegek e törvényben és a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szervről szóló jogszabályban meghatározott jogainak védelmét és segíti őket e jogaik megismerésében és érvényesítésében.
+(1a) A betegjogi képviselő csak olyan személy lehet, aki büntetlen előéletű, nem áll egészségügyi tevékenység gyakorlását kizáró foglalkozástól eltiltás hatálya alatt, felsőfokú végzettséggel rendelkezik, valamint megfelel a jogszabályban meghatározott képesítési és összeférhetetlenségi szabályoknak. A betegjogi képviselő a (2)–(5) bekezdésben foglaltaknak megfelelően ellátja a betegek e törvényben és a betegjogi képviselőt foglalkoztató szervről szóló jogszabályban meghatározott jogainak védelmét és segíti őket e jogaik megismerésében és érvényesítésében.
 
 (2) A betegjogi képviselő tevékenysége különösen az alábbiakat foglalja magában:
 
@@ -509,7 +509,7 @@ nyilatkozatára is alkalmazni kell.
 31/A. § (1) Azt a tényt, hogy büntetlen előéletű és nem áll egészségügyi tevékenység gyakorlását kizáró foglalkozástól eltiltás hatálya alatt
 
 - a) a betegjogi képviselői munkakör betöltésére pályázatot benyújtó személy a pályázat benyújtásával egyidejűleg,
-- b) a betegjogi képviselő – tevékenysége gyakorlásának időtartama alatt – a jogszabály szerint a betegjogi képviselő foglalkoztatását ellátó szerv (a továbbiakban: a betegjogi képviselőt foglalkoztató szerv) írásbeli felhívására, a felhívástól számított tizenöt munkanapon belül, ha e határidőn belül a betegjogi képviselőn kívül álló ok miatt nem lehetséges, az ok megszűnését követően haladéktalanul hatósági bizonyítvánnyal igazolja.
+- b) a betegjogi képviselő – tevékenysége gyakorlásának időtartama alatt – a jogszabály szerint a betegjogi képviselőt foglalkoztató szerv írásbeli felhívására, a felhívástól számított tizenöt munkanapon belül, ha e határidőn belül a betegjogi képviselőn kívül álló ok miatt nem lehetséges, az ok megszűnését követően haladéktalanul hatósági bizonyítvánnyal igazolja.
 
 (2) A betegjogi képviselőt foglalkoztató szerv a betegjogi képviselő tevékenysége gyakorlásának időtartama alatt írásban, a mulasztás jogkövetkezményeinek ismertetésével felhívhatja a betegjogi képviselőt annak igazolására, hogy büntetlen előéletű és nem áll egészségügyi tevékenység gyakorlását kizáró foglalkozástól eltiltás hatálya alatt. Ha a betegjogi képviselő igazolja, hogy büntetlen előéletű és nem áll egészségügyi tevékenység gyakorlását kizáró foglalkozástól eltiltás hatálya alatt, a betegjogi képviselőt foglalkoztató szerv az igazolás céljából kiállított hatósági bizonyítvány kiadása iránti eljárásért megfizetett igazgatási szolgáltatási díjat a betegjogi képviselő részére megtéríti.
 
@@ -527,17 +527,17 @@ nyilatkozatára is alkalmazni kell.
 
 (2) A betegjogi képviselő nem állhat azzal az egészségügyi szolgáltatóval munkavégzésre irányuló jogviszonyban, amely az általa képviselendő betegek részére egészségügyi szolgáltatást nyújt.
 
-33. § (1) Az egészségügyi szolgáltató és a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv biztosítja, hogy a betegek és hozzátartozóik a betegjogok képviseletét ellátó személy(ek) kilétét és elérésük módját megismerhessék.
+33. § (1) Az egészségügyi szolgáltató és a betegjogi képviselőt foglalkoztató szerv biztosítja, hogy a betegek és hozzátartozóik a betegjogok képviseletét ellátó személy(ek) kilétét és elérésük módját megismerhessék.
 
-(2) Az egészségügyi szolgáltató vezetője, illetve az egészségügyi szolgáltató fenntartója harminc munkanapon belül érdemben megvizsgálja a betegjogi képviselő észrevételeit és azzal kapcsolatos állásfoglalásáról a betegjogi képviselő útján tájékoztatja a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szervet.
+(2) Az egészségügyi szolgáltató vezetője, illetve az egészségügyi szolgáltató fenntartója harminc munkanapon belül érdemben megvizsgálja a betegjogi képviselő észrevételeit és azzal kapcsolatos állásfoglalásáról a betegjogi képviselő útján tájékoztatja a betegjogi képviselőt foglalkoztató szervet.
 
-33/A. § (1) Törvényben meghatározott betegjogi, ellátottjogi, gyermekjogi képviselői tevékenységet az végezhet, aki megfelel a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendeletben foglaltak szerinti feltételeknek és a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szervvel munkavégzésre irányuló jogviszonyban áll.
+33/A. § (1) Törvényben meghatározott betegjogi képviselői tevékenységet az végezhet, aki megfelel a betegjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendeletben foglaltak szerinti feltételeknek és a betegjogi képviselőt foglalkoztató szervvel munkavégzésre irányuló jogviszonyban áll.
 
-(2) A betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendeletben foglaltak szerint a Kormány által kijelölt szerv nyilvántartást vezet a betegjogi, ellátottjogi és gyermekjogi képviselőkről.
+(2) A betegjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendeletben foglaltak szerint a Kormány által kijelölt szerv nyilvántartást vezet a betegjogi képviselőkről.
 
-(3) A nyilvántartás tartalmazza a betegjogi, ellátottjogi és gyermekjogi képviselő családi és utónevét, születési nevét, születési helyét és idejét, az anyja születési családi és utónevét, lakóhelyét és tartózkodási helyét, állampolgárságát, a képesítésére vonatkozó adatot, valamint a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendelet szerinti további adatokat.
+(3) A nyilvántartás tartalmazza a betegjogi képviselő családi és utónevét, születési nevét, születési helyét és idejét, az anyja születési családi és utónevét, lakóhelyét és tartózkodási helyét, állampolgárságát, a képesítésére vonatkozó adatot, valamint a betegjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendelet szerinti további adatokat.
 
-(4) A nyilvántartásban külön kell feltüntetni azokat a betegjogi, ellátottjogi, illetve gyermekjogi képviselőket, akik e tevékenységet végzik és azokat, akik a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendelet szerinti tanfolyamot elvégezték, de a tevékenységet nem végzik.
+(4) A nyilvántartásban külön kell feltüntetni azokat a betegjogi képviselőket, akik e tevékenységet végzik és azokat, akik a betegjogi képviselőt foglalkoztató szerv feladat- és hatásköréről szóló kormányrendelet szerinti tanfolyamot elvégezték, de a tevékenységet nem végzik.
 
 33/B. § Az Integrált Jogvédelmi Szolgálatot vezető jogvédelmi biztos a kormányzati igazgatásról szóló 2018. évi CXXV. törvény 1. melléklet I. pontjában foglalt Illetménytábla szerinti helyettes államtitkári illetményre jogosult, amelynek összegét a munkáltatói jogkör gyakorlója állapítja meg, ezenfelül helyettes államtitkári juttatásokra jogosult.
 
@@ -2051,7 +2051,7 @@ a törléstől, illetve a kérelem elutasításától számított egy évig,
 (4) A működési nyilvántartás az alábbi adatokat tartalmazza:
 
 - a) az egészségügyi dolgozó neve, természetes személyazonosító adatai, az egészségügyi tevékenység gyakorlása során használt neve, lakóhelye és tartózkodási helye, állampolgársága,
-- b) a 115. § (2) bekezdés a), b) és d) pontja szerinti egészségügyi ágazati szakmai képzések keretében megszerzett szakképesítések, valamint szakirányú továbbképzések megnevezése, az erről kiállított bizonyítvány vagy oklevél száma, a kiállítás helye és időpontja, továbbá a kiállító intézmény megnevezése, a képzés nyelve, továbbá a 110. § (2) bekezdés a) pontja szerinti, az egészségügyi felsőfokú szakirányú szakképzés teljesítése során az egészségügyi tevékenység önálló végzésére feljogosító kompetenciára vonatkozó adat,
+- b) az egészségügyi szakképesítés 111. § (3) bekezdés b) pontja szerinti adatai, a 115. § (2) bekezdés d) pontja szerinti szakirányú továbbképzések megnevezése, továbbá a 110. § (2) bekezdés a) pontja szerinti, az egészségügyi felsőfokú szakirányú szakképzés teljesítése során az egészségügyi tevékenység önálló végzésére feljogosító kompetenciára vonatkozó adat,
 - c) a működési nyilvántartási ciklus megújításának és lejártának időpontja, valamint az egészségügyi dolgozó által megszerzett és a működési nyilvántartásban szereplő valamennyi szakképesítés és szakképzettség tekintetében fennálló, e törvény és jogszabály szerinti továbbképzési kötelezettség teljesítése vagy továbbképzési kötelezettség alóli mentesülés ténye,
 - d) idegen nyelv vagy nyelvek ismeretének szintje, típusa, az arról kiállított bizonyítvány vagy azzal egyenértékű okirat száma, kiállításának helye és ideje, a kiállító szerv megnevezése, valamint az e törvényben meghatározott esetben az igazolt magyar nyelvismeret alapján végezhető tevékenységi kör megjelölése,
 - e) a korlátozott alkalmasság ténye,
@@ -2136,6 +2136,8 @@ tekintetében.
 
 - a) az adott szakképesítés tekintetében első alkalommal kéri, és az egészségügyi szakképesítése megszerzésének, illetve jogszabály szerinti magyarországi elismerésének vagy honosításának napja óta több mint 8 év eltelt, vagy
 - b) a nyilvántartásból való törlését követően kéri, e törvény, valamint jogszabály szerinti, a működési nyilvántartás megújításához szükséges továbbképzési kötelezettség teljesítésére vonatkozó feltételek szerint annyi továbbképzési pont igazolására köteles, amennyi egyébként a működési nyilvántartás megújításához szükséges, kivéve azon személyeket, akik e törvény alapján mentesülnek a továbbképzési kötelezettség teljesítése alól.
+
+(7) A (6) bekezdés b) pontjában foglaltaktól eltérően amennyiben a működési nyilvántartásból törlés oka a törölt működési nyilvántartási ciklus időtartamán belül megszűnik, az egészségügyi dolgozó működési nyilvántartása a törlés okának megszűnésének napjával az egészségügyi dolgozó kérelmére visszaállítható.
 
 113/A. § (1) A működési nyilvántartásból a nyilvántartást vezető szerv – a (2) bekezdésben foglalt eltéréssel – törli azt a személyt
 
@@ -2868,7 +2870,7 @@ költségének fedezetét.
 
 (2e) A miniszter a (2a) bekezdés szerinti átfogó vizsgálat során megismert adatokat a (2b) bekezdés szerinti jelentés elkészítését követő hat hónapig, de legfeljebb azok megismerését követő egy évig kezeli. A miniszter a (2a) bekezdés szerinti átfogó vizsgálat során megismert adatokat kizárólag a jelentés elkészítése, az egészségügyi szolgáltatóval való egyeztetése és a (2c) bekezdésben foglalt tájékoztatás céljából, az ehhez szükséges mértékben kezelheti.
 
-(3) A miniszter tevékenységét az ETT, az egészségügyi szakmai kollégium, a Közép- és Kelet-európai Onkológiai Akadémia Alapítvány, valamint az országos gyógyintézetek segítik.
+(3) A miniszter tevékenységét az ETT, az egészségügyi szakmai kollégium, valamint az országos gyógyintézetek segítik.
 
 (3a) Az országos gyógyintézet az egészségügyért felelős miniszter által vezetett minisztérium gyógyító-megelőző, szervezési-módszertani, továbbképző és tudományos alapintézményeként, népegészségügyi szempontból kiemelkedő jelentőségű szakmacsoportokon belül lát el gyógyító, módszertani, epidemiológiai, szervezési, kutatási és oktatási tevékenységet.
 
@@ -2882,32 +2884,7 @@ költségének fedezetét.
 - b) az adott betegséggel, betegségcsoporttal összefüggésben érdekképviseletet lát el,
 - c) kapcsolatot tart az egészségügyi szakmai kollégium adott tagozatával, a civil, érdekképviseleti szervezetekkel, az illetékes egészségügyi szakmai kamarákkal, a vallási közösségekkel, valamint az alapítványokkal.
 
-### Közép- és Kelet-európai Onkológiai Akadémia Alapítvány
-
-151/A. § (1) Az Országgyűlés felhívja a Kormányt a Közép- és Kelet-európai Onkológiai Akadémia Alapítvány (a továbbiakban: Alapítvány) létrehozására.
-
-(2) Az Alapítvány az onkológia oktatásával, kutatásával, a kutatás támogatásával, az elért eredmények hazai és nemzetközi bemutatásával, az eredmények gyógyításban történő felhasználásával összefüggő alábbi országos közfeladatokat és nemzetközi feladatokat látja el:
-
-- a) elősegíti az onkológiai szakma fejlesztését, oktatását, kutatását, tudományos eredmények megszületését,
-- b) figyelemmel kíséri az onkológiai szakterület hazai és nemzetközi fejlődését, az elért tudományos eredményeket,
-- c) közreműködik az onkológia hazai és nemzetközi elméleti és gyakorlati oktatásában, ezen feladata megvalósítása érdekében kétoldalú együttműködési megállapodásokat köt, szakmai konferenciákat, képzéseket szervez,
-- d) támogatja az új tudományos eredményeket, képzési módszereket feltáró munkákat, illetve a szaktudományos és oktatási kiadványok megjelenését, szaktudományos kiadványokat ad ki,
-- e) együttműködik a hazai és nemzetközi szakmai, tudományos szervezetekkel, egészségtudományi képzést folytató felsőoktatási intézményekkel, az egészségügyben működő szakmai kamarákkal,
-- f) feladatkörében együttműködik az egészségügy területén működő civil szervezetekkel, az egészségügyben működő szakmai kamarákkal,
-- g) a tevékenysége során hazai és nemzetközi adatok elemzésével közreműködik a szakterületének fejlesztésében,
-- h) ellátja azokat a további feladatokat, amelyeket törvény a hatáskörébe utal, illetve azokat az érintettek megállapodása alapján átadott feladatokat, amelyek átvételét jogszabály nem tiltja.
-
-(3) Az Alapítvány olyan közfeladatot lát el, amely a közép-kelet-európai régió onkológus szakemberei közötti kapcsolatépítést ösztönző tevékenységét pályázatok kiírásával, és programszervezéssel, képzések szervezésével támogatja.
-
-(4) Az Alapítvány oktatási tevékenysége megvalósítása érdekében az illetékes országos gyógyintézettel együttműködve alakítja ki oktatási programját.
-
-(5) A (2) és (3) bekezdésekben foglalt feladatok ellátásához és az Alapítvány működéséhez szükséges pénzügyi fedezet biztosításáról a központi költségvetésről szóló törvény rendelkezik.
-
-(6) Az Alapítvány közhasznú jogállással rendelkezik.
-
-(7) Az Alapítvány vagyonának biztosításáról a Kormány gondoskodik.
-
-(8) Az Alapítvány önálló jogi személyiséggel rendelkező szervezeti egysége az Onkológiai Akadémia, amely az Alapítvány elismert hazai és nemzetközi szaktekintélyű tagjai révén látja el a (2) bekezdésben foglalt egyes feladatokat.
+#### 151/A. §
 
 ### Az állami fenntartású egészségügyi intézményeket irányító miniszter feladatai
 
@@ -3038,7 +3015,7 @@ gyakorolja.
 
 (11a) Az (1a) bekezdés b) pontjától eltérően az irányító megyei intézmény vezetője jogosult az irányítása alá tartozó városi intézmény kapacitásai átcsoportosítására – ideértve az irányító megyei intézmény javára történő kapacitás-átcsoportosítást is –, csökkentésére, illetve szakmai összetételének módosítására.
 
-(11b) A városi intézmény 200 000 forint feletti értékű eszközeinek vagyonkezelője az irányító megyei intézmény.
+(11b)
 
 (12) A városi intézmény vezetője tekintetében
 
@@ -3234,7 +3211,7 @@ fenntartására, irányítására.
 
 - a) a kutatás célja az, hogy a kutatás alanyának állapotához, betegségéhez kapcsolódó tudományos ismeretek gyarapításával belátható időn belül hozzájáruljon olyan eredmények eléréséhez, amelyek hasznosak a kutatás alanyának vagy más hasonló korú és azonos betegségben szenvedő, illetőleg hasonló jellegzetességeket mutató és hasonló egészségi állapotú személy számára;
 - b) a kutatás a kutatás alanyára nézve a minimálist jelentősen meg nem haladó kockázattal és enyhe igénybevétellel jár;
-- c) a kutatásra – az ETT-nek az a) és b) pontban foglalt feltételek fennállása kérdésében kiadott szakhatósági állásfoglalása alapján – az egészségügyi államigazgatási szerv engedélyt ad.
+- c) a kutatásra – az ETT-nek az a) és b) pontban foglalt feltételek fennállása kérdésében kiadott szakhatósági állásfoglalása vagy szakmai-etikai véleménye alapján – az egészségügyi államigazgatási szerv engedélyt ad.
 
 (6) A kutatást
 
@@ -4878,7 +4855,7 @@ időtartamnak a megszűnt jogosultság szerinti gazdasági tevékenységéből s
 
 hatályban marad.
 
-244/N. § E törvénynek az állam működését érintő egyes törvények módosításáról szóló 2024. évi XXIX. törvénnyel megállapított 155. § (11b) bekezdése szerinti vagyonkezelés átadásáról 2027. március 1-jéig szükséges gondoskodni.
+#### 244/N. §
 
 244/O. § E törvénynek a belügyi ágazatokat érintő törvények módosításáról szóló 2024. évi LXXVII. törvénnyel megállapított 189. § (3) bekezdését és 201/C. §-át a 2025. március 1-jét követően meghozott, a 201/C. § (3) bekezdés a)–c) pontjai szerinti kártalanítást megalapozó határozatok tekintetében lehet alkalmazni.
 
@@ -4917,7 +4894,7 @@ rendeletben kijelölje.
 - h) a nem-konvencionális eljárásokra vonatkozó szabályokat
 - i) az állami mentőszolgálat vagy mentőszolgálatok kijelölését és az állami mentőszolgálat működésére vonatkozó részletes szabályokat,
 - j) az állami vérellátó szolgálat vagy szolgálatok kijelölését és az állami vérellátó szolgálat működésére vonatkozó részletes szabályokat,
-- k) a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szerv feladat- és hatáskörét, a betegjogi, ellátottjogi és gyermekjogi képviselő jogállását és eljárását, a jogviszonyára, a képzettségére, a tevékenysége végzésének feltételeire, az összeférhetetlenségére vonatkozó szabályokat, a betegjogi, ellátottjogi és gyermekjogi képviselőt foglalkoztató szervre vonatkozó részletes szabályokat, valamint a betegjogi, ellátottjogi és gyermekjogi képviselői nyilvántartás vezetésének szabályait, továbbá a betegjogi, ellátottjogi és gyermekjogi képviselők képzésére, továbbképzésére vonatkozó szabályokat,
+- k) a betegjogi képviselőt foglalkoztató szerv feladat- és hatáskörét, a betegjogi képviselő jogállását és eljárását, a jogviszonyára, a képzettségére, a tevékenysége végzésének feltételeire, az összeférhetetlenségére vonatkozó szabályokat, a betegjogi képviselőt foglalkoztató szervre vonatkozó részletes szabályokat, valamint a betegjogi képviselői nyilvántartás vezetésének szabályait, továbbá a betegjogi képviselők képzésére, továbbképzésére vonatkozó szabályokat,
 - l) a külön jogszabály szerinti beavatkozással nem járó vizsgálat esetében a szakmai-etikai engedélyt kiadó szervet,
 - m) az egészségügyi felsőfokú szakirányú szakképzés tekintetében:
   - ma) az egészségügyi felsőfokú szakirányú szakképzés szabályait,

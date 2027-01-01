@@ -65,6 +65,28 @@ Az adóbevételek biztosítása érdekében, az állampolgárok közterhekhez va
 - d) 2728 Cirkuszi és hasonló előadóművész, és
 - e) 3711 Segédszínész, statiszta.
 
+1/C. § (1) A külföldi illetőségű előadóművész (ide nem értve a mozgóképről szóló 2004. évi II. törvény 31/B. § (2a) bekezdés g) pontja szerint bejelentett külföldi illetőségű előadóművészt) vagy sportoló az előadóművészi vagy sportolói minőségében Magyarországon kifejtett tevékenységével összefüggésben megszerzett (ideértve azt is, ha az e tevékenységből származó jövedelem nem a magánszemélynél, hanem egy másik külföldi személynél keletkezik), kifizetőnek minősülő személytől származó, nemzetközi egyezmény alapján, vagy nemzetközi egyezmény hiányában belföldön adóztatható jövedelme után keletkező adókötelezettségét e § rendelkezései szerint teljesíti. A szabály alkalmazásának feltétele, hogy a magánszemély ideiglenesen tartózkodik Magyarországon és a Tbj. szerint nem belföldi. Ideiglenesnek tekinthető a magyarországi tartózkodás, ha a magánszemély bármely 12 hónapos időszakban 30 napot meg nem haladóan tartózkodik Magyarországon.
+
+(2) Az (1) bekezdés szerinti jövedelem megállapítása során nem kell bevételként figyelembe venni a tevékenység ellátásával összefüggésben utazásra és szállásra fizetett költségtérítést, ideértve a magánszemély részére kifizető által közvetlenül biztosított utazás, szállás ellenértékét is. A kifizető a jövedelmet az előzőek figyelembevételével megállapított bevétel 50 százalékát meg nem haladó mértékű, az előadóművész, a sportoló magánszemély, vagy a másik külföldi személy nyilatkozata szerinti vagy a bevétel 50 százalékát meghaladó mértékű, igazolt költség (bármely esetben figyelembe véve a belföldi illetőségű előadóművésznek, sportolónak kifizetett díjat is) levonásával állapítja meg. Az ily módon megállapított jövedelem nem tartozik az összevont adóalapba. Ha az e tevékenységből származó jövedelem nem a magánszemélynél, hanem egy másik külföldi személynél keletkezik, a kifizető a jövedelmet a másik külföldi személy által nyilatkozott vagy igazolt költség figyelembevételével, de arra tekintet nélkül állapítja meg, hogy a kifizetés (jóváírás) kizárólag az előadóművész vagy sportoló magánszemélyt illeti-e meg.
+
+(3) A kifizető a bevétel kifizetését, jóváírását az előadóművész vagy a sportoló adóazonosító jele közlése nélkül is teljesítheti, feltéve, hogy az előadóművész vagy a sportoló magánszemély külföldi adóügyi illetőségét az előadóművész vagy a sportoló magánszemély, vagy a másik külföldi személy (utóbbi esetben akár több magánszemélyt érintően) egyidejűleg közli.
+
+(4) A kifizető a levont adóról igazolást ad a magánszemélynek (vagy a másik külföldi személynek), amelyen feltünteti az adó alapját és a levont adót. A kifizetőnek a megállapított adót a kifizetés (a juttatás) hónapját követő hónap 12. napjáig kell megfizetnie, továbbá az adózás rendjéről szóló törvény rendelkezése szerint kell bevallania az állami adó- és vámhatóság részére.
+
+(5) A külföldi illetőség igazolására a kifizető a külföldi adóhatóság által kiállított okirat helyett az illetőségről az előadóművész vagy sportoló írásbeli nyilatkozatát is elfogadhatja. Amennyiben a jövedelem nem a magánszemélynél, hanem egy másik külföldi személynél keletkezik, a kifizető a másik külföldi személy írásbeli nyilatkozatát is elfogadhatja a külföldi illetőség igazolására.
+
+(6) E § alkalmazásában előadóművésznek minősül a Központi Statisztikai Hivatal elnökének 7/2010. (IV. 23.) számú közleményével kiadott Foglalkozások Egységes Osztályozási Rendszere alapján az alábbiakban meghatározott foglalkozást végző magánszemély, függetlenül attól, hogy azt a magánszemély önálló tevékenység (ideértve az egyéni vállalkozói tevékenységet is) vagy nem önálló tevékenység keretében végzi:
+
+- a) 2724 Zeneszerző, zenész, énekes foglalkozásból a zenész, énekes,
+- b) 2726 Színész, bábművész,
+- c) 2727 Táncművész, koreográfus foglalkozásból a táncművész,
+- d) 2728 Cirkuszi és hasonló előadóművész, és
+- e) 3711 Segédszínész, statiszta.
+
+(7) E § alkalmazásában sportolónak minősül a sportról szóló 2004. évi I törvény 1. § (1), (2) és (5) bekezdése szerinti sportoló, hivatásos sportoló.
+
+(8) Amennyiben az (1)–(3) bekezdés szerinti feltételek nem teljesülnek, a külföldi illetőségű előadóművész vagy sportoló az általa megszerzett bevétellel összefüggő adókötelezettségeket az általános szabályok alapján teljesíti.
+
 ### II. Fejezet — A TÖRVÉNY HATÁLYA
 
 2. § (1) A törvény hatálya a magánszemélyre, annak jövedelmére, és az e jövedelemmel összefüggő adókötelezettségre terjed ki.
@@ -188,7 +210,7 @@ azzal, hogy munkaerő-kölcsönzés, illetve egy munkakörre több munkáltatóv
 - 34. Értékpapír: minden olyan okirat, elektronikus jelsorozat, amely a kibocsátás helyének joga szerint értékpapírnak minősül, továbbá a közkereseti társaságban és a betéti társaságban fennálló részesedés, a korlátolt felelősségű társaság üzletrésze és a szövetkezeti részesedés, ideértve más, törvényben meghatározott olyan vagyoni hozzájárulást is, amely tagsági jogviszonyt keletkeztet, különösen az ügyvédi iroda alapításakor szolgáltatott vagyont.
 - 35. Szociális segély: a szociálisan rászorulónak pénzben vagy nem pénzben ellenszolgáltatás nélkül nyújtott vissza nem térítendő támogatás.
 - 36. Szociálisan rászoruló: az a magánszemély, akinek (eltartottainak) létfenntartása oly mértékben veszélyeztetett, hogy azt – vagyoni viszonyára is tekintettel – csak külső segítséggel képes biztosítani.
-- 37. A Magyar Honvédség és a rendvédelmi szervezetek tagja fogalmába tartozik a Magyar Honvédség, a Rendőrség, az állami és helyi önkormányzati hivatásos tűzoltóság, a Polgári Védelem, a büntetés-végrehajtás és a polgári nemzetbiztonsági szolgálatok tagja.
+- 37. A Magyar Honvédség és a rendvédelmi szervezetek tagja fogalmába tartozik a Magyar Honvédség, a Rendőrség, a hivatásos tűzoltó és polgári védelmi szerv, a büntetés-végrehajtás és a polgári nemzetbiztonsági szolgálatok tagja.
 - 38. Egyenruha: a Magyar Honvédség, a rendvédelmi szervezetek és a polgári nemzetbiztonsági szolgálatok tagjának, valamint a Nemzeti Adó- és Vámhivatal pénzügyőri státuszú foglalkoztatottjának egyforma, hivatalos öltözete, valamint törvényben előírt hivatalos öltözet.
 - 39. Kis- és középvállalkozásoknak nyújtott állami támogatásra vonatkozó bizottsági rendeletben foglaltak szerinti támogatás: az Európai Unió működéséről szóló szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i 651/2014/EU rendelet (HL L 187 2014.06.26. 1–78. o.) 1–14. és 17. cikke szerinti támogatás.
 - 40. Agrár csoportmentességi (ABER) támogatás: az Európai Unió működéséről szóló szerződés 107. és 108. cikkének alkalmazásában a mezőgazdasági és az erdőalapú ágazatban, valamint a vidéki térségekben nyújtott támogatások bizonyos kategóriáinak a belső piaccal összeegyeztethetőnek nyilvánításáról szóló 2022. december 14-i 2022/2472/EU bizottsági rendelet (HL L 327., 2022.12.21., 1. o.) 1–14. és 17. cikkei szerinti támogatás.
@@ -212,11 +234,14 @@ azzal, hogy az a)–c) pontokban foglalt feltételek fennállása szempontjábó
 - 52. Szellemi termék: a találmány, az iparjogvédelemben részesülő javak közül a szabadalom és az ipari minta, a védjegy, a szerzői jogvédelemben részesülő dolog, a szoftvertermék, az egyéb szellemi alkotás (újítás, műszaki, gazdasági, szellemi szolgáltatás stb.), a jogvédelemben nem részesülő, de titkosság révén monopolizált javak közül a know-how és a gyártási eljárás.
 - 53. Termőföld haszonbérbe adása: a termőföld, illetve halastó magánszemély tulajdonosa vagy haszonélvezője által egy vagy több évre, írásban kötött megállapodás alapján, ellenérték fejében a föld használati jogosultságának mező-, erdőgazdasági, illetve halászati hasznosításra történő átengedése.
 - 54. Beruházási költség: az e törvény szerint költségként elismert, igazolt, a tárgyi eszköz, a nem anyagi javak üzembe helyezése érdekében az üzembe helyezés napjáig felmerült, az előírt nyilvántartásban feltüntetett kiadás.
-- 55.
-- 56. A csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezménye: a csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményéről szóló 2025. évi XVI. törvény szerinti kedvezmény.
-- 57. A három gyermeket nevelő anyák kedvezménye: a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény szerinti kedvezmény.
-- 58. A két gyermeket nevelő anyák kedvezménye: a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény szerinti kedvezmény.
-- 59. A 30 év alatti anyák kedvezménye: a 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény szerinti kedvezmény.
+- 55. Családi pótlék: a családok támogatásáról szóló 1998. évi LXXXIV. törvény (a továbbiakban: Cst.) szerinti családi pótlék.
+- 56. Jogosultság családi pótlékra: az 55. pont szerinti ellátásra megszerzett jogosultság, továbbá az 1999 előtti időszak tekintetében az a jogosultság, amely a Cst. feltételei szerint egyébként megállapítható lett volna.
+- 57. Munkával szerzett jövedelem:
+  - a) a 21. pont szerint bérnek minősülő jövedelem,
+  - b) az a) pontban nem említett, nem önálló tevékenységből származó jövedelmek összege, ide nem értve a munkaviszony megszüntetésére tekintettel kapott végkielégítés törvényben előírt mértéket meghaladó összegét,
+  - c) az önálló tevékenységből származó jövedelmek közül: a vállalkozói jövedelem szerinti adózást alkalmazó egyéni vállalkozó vállalkozói kivétje, átalányadózás esetén az átalányban megállapított jövedelme; a mezőgazdasági őstermelő e tevékenységéből származó jövedelme; az európai parlamenti képviselő e tevékenységéből származó jövedelme; a helyi önkormányzati képviselő e tevékenységéből származó jövedelme; a választott könyvvizsgáló e tevékenységéből származó jövedelme és a magánszemély által nem egyéni vállalkozóként kötött, díjazás ellenében történő munkavégzésre irányuló más szerződés alapján folytatott tevékenységéből származó jövedelme.
+- 58.
+- 59.
 - 60. Sportrendezvény: sportszervezet vagy sportszövetség által versenyrendszerben vagy azon kívül, résztvevők jelenlétében megtartott verseny, mérkőzés.
 - 61. Ingatlannak közérdekű célra történő megvásárlása: a kisajátításról szóló 2007. évi CXXIII. törvény rendelkezései szerint történő vásárlás.
 - 62. Magánalapítvány:
@@ -228,7 +253,7 @@ feltéve, hogy kizárólag magánszemély alapító, csatlakozó által rendelke
 - 63. Csoportos személyszállítás: ha a munkáltató a munkavégzés érdekében legalább négy munkavállaló szállításáról gondoskodik
   - a) a tulajdonában (üzemeltetésében) lévő vagy általa bérelt, lízingelt járművel, vagy
   - b) kifizetőtől igénybe vett személyszállítási szolgáltatás útján azzal, hogy egyidejűleg négynél kevesebb munkavállaló szállítása is csoportos személyszállításnak minősülhet, ha a munkavállalók munkarendje vagy a munkahely földrajzi elhelyezkedése miatt a munkába járás, illetve a hazautazás közösségi közlekedési eszköz igénybevételével nem valósítható meg.
-- 64. Családi pótlék: a családok támogatásáról szóló 1998. évi LXXXIV. törvény szerinti családi pótlék.
+- 64.
 - 65. Szociális gondozói díj: az a költségtérítést nem tartalmazó bevétel, amelyet a személyes gondoskodásról szóló jogszabályi rendelkezések alapján, illetőleg azoknak megfelelően nem munkaviszony keretében folytatott tevékenységért és nem munkaviszony keretében folytatott lelki segélyszolgálatért kap a magánszemély.
 - 66. Alapkutatás: a tudományos kutatásról, fejlesztésről és innovációról szóló törvényben (a továbbiakban: Innovációs tv.) meghatározott alapkutatás.
 - 67. Alkalmazott kutatás: az Innovációs tv. szerinti alkalmazott kutatás.
@@ -276,6 +301,7 @@ váltja ki, feltéve, hogy a nyugdíjbiztosítási szerződés létrejöttétől
 - 100. Pénzügyi intézmény: a hitelintézetekről és a pénzügyi vállalkozásokról szóló törvény szerinti hitelintézet és pénzügyi vállalkozás, továbbá a befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az általuk végezhető tevékenységek szabályairól szóló törvény szerinti befektetési vállalkozás.
 - 101. Vagyonrendelő: az a személy, aki a bizalmi vagyonkezelési jogviszony alapján a vagyonelemet bizalmi vagyonkezelésbe adta.
 - 102. Kriptoeszköz: az érték vagy jogok digitális megtestesítője, amely megosztott főkönyvi technológia vagy hasonló technológia alkalmazásával elektronikusan átruházható és tárolható.
+- 103. Induló tőke: a kezelt vagyon és a magánalapítvány saját tőkéjében a számviteli jogszabályok szerint ilyen címen kimutatott összeg, magánalapítvány esetében növelve a számviteli jogszabályok rendelkezései szerinti tőkeváltozásnak azzal a részével, amelyet a tartós vagyonkezelésében lévő kezelt vagyon kedvezményezettjeként a kezelt vagyon saját tőkéjéből nem hozamkifizetés címén szerzett.
 
 #### 3/A. §
 
@@ -518,10 +544,11 @@ azzal, hogy a b) pont alkalmazásában az adóbevallási tervezetben szereplő a
 - f) amely pénzbeli nyereménynek [76. § (2) bekezdés] minősül;
 - g) amely nemzetközi szerződés vagy viszonosság alapján Magyarországon nem adóztatható;
 - h) amelyet külön törvény rendelkezése szerint nem kell bevallani.
+- i) amely az 1/C. § szerint adóztatható és abból a kifizető az adót levonta.
 
 (4) A magánszemély a külön adózó jövedelmei közül annak a jövedelemnek az adóját, amely nem kifizetőtől származik vagy egyébként, amely jövedelem adójának megállapítására maga köteles – ha az nem tartozik az adóelőleg megállapítására irányadó rendelkezések hatálya alá – az adóhatóság közreműködése nélkül elkészített bevallásában vagy az adóhatóság által elkészített adóbevallási tervezet kiegészítésével az adófizetési kötelezettség gyakoriságának megfelelő (havi, negyedéves) bontásban, negyedéves gyakoriságú adófizetési kötelezettség esetében a negyedév utolsó hónapjának kötelezettségeként vallja be.
 
-(5) A két gyermeket nevelő anyák kedvezményét, a három gyermeket nevelő anyák kedvezményét vagy a négy vagy több gyermeket nevelő anyák kedvezményét érvényesítő egyébként a Tbj. szerint saját jogú nyugdíjasnak minősülő magánszemély a kedvezmény alapba tartozó jövedelmeiről bevallást kizárólag akkor ad be, ha a kedvezményre jogosító jogcímen megszerzett jövedelme nem kifizetőtől származik vagy abból a 46. § (4) bekezdése alapján a kifizető egyébként nem lenne köteles adóelőleget levonni és az e jövedelme alapjául szolgáló tárgyévi bevételeinek összege meghaladja az éves átlagkereset négyszeresét.
+(5)
 
 11/A. § (1) Ha a vállalkozási tevékenységet nem folytató és általános forgalmi adó fizetésére nem kötelezett magánszemélynek a személyi jövedelemadó-bevallás elkészítéséhez, az adóbevallási tervezet adatainak felülvizsgálatához szükséges iratok, igazolások önhibáján kívül nem állnak rendelkezésére és ezért bevallását előreláthatóan nem tudja határidőben benyújtani, az adóbevallási tervezetet nem tudja határidőben felülvizsgálni, a bevallási késedelemről a bevallás benyújtására előírt határidőn belül bejelentést tesz az állami adóhatósághoz. A magánszemély a bejelentéshez kapcsolódó adóbevallást és a bevallási késedelmet kimentő igazolási kérelmet együtt nyújtja be. Az igazolási kérelem nem utasítható el, ha a magánszemély külföldről származó jövedelemmel is rendelkezik és a határidő mulasztását azzal menti ki, hogy az adókötelezettségének megállapításához nemzetközi egyezmény, viszonosság, vagy külföldi adójog vizsgálata szükséges.
 
@@ -877,190 +904,21 @@ kell jövedelemnek tekinteni. A kötelező várakozási időszak leteltét köve
 
 29. § Az összevont adóalap az adóévben adókötelezettség alá eső valamennyi önálló, nem önálló tevékenységből származó, valamint egyéb bevételből megállapított jövedelem, továbbá átalányadózás esetén az egyéni vállalkozói, a mezőgazdasági őstermelői bevételből az átalányban megállapított jövedelem. Ha a jövedelem után a magánszemély kötelezett a szociális hozzájárulási adó megfizetésére (kivéve, ha az költségként elszámolható, vagy azt számára megtérítették), a megállapított jövedelem 89 százalékát kell jövedelemként figyelembe venni.
 
-### Családi kedvezmény
+#### 29/A. §
 
-29/A. § (1) A családi kedvezményt érvényesítő magánszemély az összevont adóalapját [29. §] a családi kedvezménnyel csökkenti.
+#### 29/B. §
 
-(2) A családi kedvezmény – az eltartottak lélekszámától függően – kedvezményezett eltartottanként és jogosultsági hónaponként
+#### 29/C. §
 
-- a) egy eltartott esetén 133 340 forint,
-- b) kettő eltartott esetén 266 660 forint,
-- c) három és minden további eltartott esetén 440 000 forint.
+#### 29/D. §
 
-(2a) A (2) bekezdés szerinti családi kedvezmény minden olyan kedvezményezett eltartott után, aki a családok támogatásáról szóló törvény szerint tartósan beteg, illetve súlyosan fogyatékos személynek minősül, jogosultsági hónaponként és kedvezményezett eltartottanként 133 340 forinttal növelt összegben vehető igénybe. E rendelkezés alkalmazásában tartósan beteg, illetve súlyosan fogyatékos személynek minősül az a 18. életévét betöltött magánszemély is, aki a magasabb összegű családi pótlék helyett fogyatékossági támogatásban részesül.
+#### 29/E. §
 
-(3) A családi kedvezmény érvényesítésére jogosult
-
-- a) az a magánszemély, aki gyermekre tekintettel családi pótlékra jogosult, továbbá a jogosulttal közös háztartásban élő, családi pótlékra nem jogosult házastársa, azonban nem minősül jogosultnak az a magánszemély, aki a családi pótlékot
-  - aa) gyermekotthon vezetőjeként a gyermekotthonban nevelt gyermekre (személyre) tekintettel,
-  - ab) szociális intézmény vezetőjeként a szociális intézményben elhelyezett gyermekre (személyre) tekintettel,
-  - ac) javítóintézet igazgatójaként, illetve büntetés-végrehajtási intézet parancsnokaként a javítóintézetben nevelt vagy büntetés-végrehajtási intézetben lévő, és gyermekvédelmi gondoskodás alatt álló gyermekre (személyre) tekintettel
-
-kapja;
-
-- b) a várandós nő és a vele közös háztartásban élő házastársa;
-- c) a családi pótlékra saját jogán jogosult gyermek (személy);
-- d) a rokkantsági járadékban részesülő magánszemély a c)–d) pont szerinti esetben azzal, hogy az ott említett jogosult és a vele közös háztartásban élő hozzátartozói (ideértve a gyermek szüleinek hozzátartozóit is) közül egy – a döntésük szerinti – minősül jogosultnak.
-
-(4) Kedvezményezett eltartott
-
-- a) az, akire tekintettel a magánszemély családi pótlékra jogosult,
-- b) a magzat a várandósság időszakában (fogantatásának 91. napjától megszületéséig),
-- c) az, aki a családi pótlékra saját jogán jogosult,
-- d) a rokkantsági járadékban részesülő magánszemély.
-
-(5) Eltartott
-
-- a) a kedvezményezett eltartott,
-- b) az, aki a családok támogatásáról szóló törvény szerint a családi pótlék összegének megállapítása szempontjából figyelembe vehető vagy figyelembe vehető lenne, akkor is, ha a kedvezményezett eltartott után nem családi pótlékot állapítanak meg, családi pótlékot nem állapítanak meg, vagy a családi pótlék összegét a gyermekek száma nem befolyásolja.
-
-(6) E § alkalmazásában jogosultsági hónap az a hónap,
-
-- a) amelyre tekintettel a családi pótlékra való jogosultság fennáll,
-- b) amelyre tekintettel a rokkantsági járadékot folyósítják,
-- c) amelyben a várandósság orvosi igazolása alapján a jogosultság legalább egy napig fennáll, kivéve azt a hónapot, amikor a megszületett gyermek után a családi pótlékra való jogosultság megnyílik.
-
-29/B. § (1) A családi kedvezmény ugyanazon kedvezményezett eltartott után egyszeresen vehető igénybe.
-
-(1a) A családi kedvezményt a jogosult arra a hónapra tekintettel veheti igénybe, mely számára jogosultsági hónapnak minősül. Több jogosult esetén az adott jogosultsági hónap után járó családi kedvezményt a jogosultak közösen is igénybe vehetik.
-
-(1b) Ha az adott jogosultsági hónap után járó családi kedvezményre egy magánszemély jogosult, az őt megillető családi kedvezményt adóbevallásban megoszthatja a vele közös háztartásban élő, jogosultnak nem minősülő házastársával, élettársával, ideértve azt az esetet is, ha a családi kedvezményt a jogosult egyáltalán nem tudja érvényesíteni. Azon jogosultsági hónapokra eső családi kedvezményre, amelyre vonatkozóan a jogosult vagy házastársa, élettársa a gyermeket nevelő egyedülálló családi pótlékát igénybe veszi, a megosztás nem alkalmazható, ide nem értve, ha a jogosult a családok támogatásáról szóló 1998. évi LXXXIV. törvény 12. § (3) bekezdése alapján minősül egyedülállónak.
-
-(1c) A családi kedvezmény közös igénybevétele, megosztása az adóbevallásban független attól, hogy az adóelőleg megállapításánál mely jogosultnál történt annak figyelembevétele.
-
-(1d) Több jogosult vagy a kedvezmény megosztása esetén az igénybevétel feltétele az érintett magánszemélyek adóbevallásban közösen tett, egymás adóazonosító jelét is feltüntető – nyilatkozata, amely tartalmazza, hogy a kedvezményt melyikük veszi igénybe, továbbá a kedvezmény összegének – az összeg vagy a kedvezményezett eltartottak számának felosztásával történő – közös igénybevételére, megosztására vonatkozó döntésüket.
-
-(1e) Ha jogerős bírósági döntés, egyezség, közös nyilatkozat alapján a szülők egyenlő időszakokban felváltva gondozzák gyermeküket, és ezért a családi pótlékra 50-50 százalékos arányban mindkét szülő jogosult, a gyermek mindkét szülő – valamint a szülő házastársa – vonatkozásában kedvezményezett eltartottnak minősül. A felváltva gondozott gyermek után a szülő (házastársa) a családi kedvezmény 29/A. § (2) bekezdés szerint meghatározott összege 50 százalékának érvényesítésére jogosult. A gyermeket felváltva gondozó szülők a családi kedvezmény közös érvényesítésére egymás között nem jogosultak.
-
-(2) A családi kedvezmény érvényesítésének feltétele a magánszemély adóbevalláshoz tett írásbeli nyilatkozata
-
-- a) a jogosultság 29/A. § (3) bekezdés szerinti jogcíméről,
-- b) a 29/A. § (2a) bekezdése szerinti növelt összegű kedvezmény szempontjából figyelembe vehető kedvezményezett eltartottról, és
-- c) a családi kedvezmény megosztása, közös érvényesítése esetén erről a tényről,
-
-amelyen fel kell tüntetnie – a magzat kivételével – minden eltartott (kedvezményezett eltartott) adóazonosító jelét, továbbá azt, hogy e személyek – ideértve a magzatot is – az adóév mely hónapjaiban minősültek eltartottnak, kedvezményezett eltartottnak. A családi kedvezmény megosztása, közös érvényesítése esetén a másik fél adóazonosító jelét is fel kell tüntetni.
-
-(2a) A családi kedvezmény
-
-- a) több jogosulttal való közös érvényesítése, vagy
-- b) adóévre vonatkozó közös érvényesítése mellett a kedvezmény megosztása
-
-esetén az adóbevallásban – a másik jogosult vagy a megosztással érintett házastárs, élettárs adóazonosító jelének közlésével – fel kell tüntetni, hogy hány jogosultsági hónap tekintetében érvényesítik közösen a kedvezményt, vagy a kedvezmény megosztásával érintett házastársak, élettársak hány jogosultsági hónap tekintetében osztják meg a kedvezményt. A jogosultnak nem minősülő házastárssal, élettárssal történő megosztás nem alkalmazható azokra a hónapokra, amelyekre a családi kedvezményt a jogosultak közösen érvényesítették.
-
-(3) Ha a magzat (ikermagzat) felismerése az adóévi adó megállapítását követően történik, a várandósság időszakának a bevallott jövedelem adóévére eső jogosultsági hónapjai alapján járó családi kedvezmény az elévülési időn belül önellenőrzéssel érvényesíthető.
-
-(4) Az állami adó- és vámhatóság az ellenőrzés során kérheti a várandósság tényéről kiadott orvosi igazolást.
-
-(5) E törvénynek a családi kedvezményre vonatkozó szabályait – figyelemmel az 1/A. § rendelkezéseire is – megfelelően alkalmazni kell bármely EGT-állam és a Magyarországgal határos, nem EGT-állam jogszabálya alapján családi pótléknak megfelelő ellátásra, rokkantsági járadékra, vagy más hasonló ellátásra jogosult magánszemély (jogosult, eltartott) esetében is azzal, hogy
-
-- a) kedvezményezett eltartottként az a magánszemély (gyermek) vehető figyelembe, akire tekintettel a családok támogatásáról szóló törvény megfelelő alkalmazásával a kedvezményt érvényesítő magánszemély családi pótlékra való jogosultsága megállapítható lenne;
-- b) eltartottként az a magánszemély (gyermek) vehető figyelembe, akit a családok támogatásáról szóló törvény megfelelő alkalmazásával más magánszemély (gyermek) után járó családi pótlék megállapításánál figyelembe lehetne venni.
-
-(6) Ha a családi kedvezményre jogosult magánszemély vagy a kedvezményre szintén jogosult más magánszemély a családi járulékkedvezmény havi vagy negyedéves összegét a Tbj. 79. §-a vagy 80. §-a szerint érvényesítette, akkor a személyi jövedelemadóról szóló bevallásban a jogosult(ak) által, vagy a kedvezmény megosztásával érintett házastársak, élettársak által együttesen érvényesíthető családi kedvezmény összegét csökkenti az általuk együttesen igénybe vett családi járulékkedvezmény összegének az adó mértékére vonatkozó rendelkezés szerinti mértékkel elosztott része (667 százaléka).
-
-### Az első házasok kedvezménye
-
-29/C. § (1) Az első házasok kedvezményét érvényesítő magánszemély az összevont adóalapját [29. §] az első házasok kedvezményével csökkenti.
-
-(2) Az első házasok kedvezményét az a házaspár érvényesítheti, amely esetében legalább az egyik házastárs első házasságát köti.
-
-(3) A házastársak által együttesen érvényesíthető kedvezmény jogosultsági hónaponként 33 335 forint.
-
-(4) Jogosultsági hónapként a házassági életközösség fennállása alatt a házasságkötést követő hónaptól (azt első jogosultsági hónapnak tekintve) legfeljebb 24 hónap vehető figyelembe.
-
-(5) A kedvezményt a házastársak – döntésük szerint – az összeg megosztásával közösen érvényesítik, ideértve azt az esetet is, ha a kedvezményt kizárólag egyikük veszi igénybe. A kedvezmény közös igénybevétele az adóbevallásban független attól, hogy az adóelőleg megállapításánál mely házastársnál történt annak figyelembevétele.
-
-(6) Az igénybevétel feltétele a házastársak – adóbevallásban közösen tett, egymás adóazonosító jelét is feltüntető – nyilatkozata, amely tartalmazza, hogy a kedvezményt melyikük veszi igénybe, vagy a kedvezmény összegének megosztására vonatkozó döntésüket.
-
-(7) A kedvezményt az EGT-államok és a Magyarországgal határos, nem EGT-államok állampolgára érvényesítheti.
-
-### A négy vagy több gyermeket nevelő anyák kedvezménye
-
-29/D. § (1) A négy vagy több gyermeket nevelő anyák kedvezményét érvényesítő magánszemély az összevont adóalapját [29. §] a négy vagy több gyermeket nevelő anyák kedvezményével csökkenti.
-
-(2) A négy vagy több gyermeket nevelő anyák kedvezménye a kedvezményre jogosult által a jogosultsági időszakban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági időszakra elszámolt), összevont adóalapba tartozó
-
-- a) e törvény szerint bérnek minősülő jövedelme [3. § 21. pont],
-- b) az a) pontban nem említett nem önálló tevékenységből származó jövedelmeinek összege, ide nem értve a munkaviszony megszüntetésére tekintettel kapott végkielégítés törvényben előírt mértéket meghaladó összegét,
-- c) önálló tevékenységből származó jövedelmei közül
-  - ca) a vállalkozói jövedelem szerinti adózást alkalmazó egyéni vállalkozó vállalkozói kivétje, átalányadózás esetén az átalányban megállapított jövedelme;
-  - cb) a mezőgazdasági őstermelő e tevékenységéből származó jövedelme;
-  - cc) az európai parlamenti képviselő e tevékenységéből származó jövedelme;
-  - cd) a helyi önkormányzati képviselő e tevékenységéből származó jövedelme;
-  - ce) a választott könyvvizsgáló e tevékenységéből származó jövedelme;
-  - cf) a magánszemély által nem egyéni vállalkozóként kötött, díjazás ellenében történő munkavégzésre irányuló más szerződés alapján folytatott tevékenységéből származó jövedelme.
-
-(3) Négy vagy több gyermeket nevelő anyának minősül az a nő, aki vér szerinti vagy örökbefogadó szülőként az általa nevelt gyermekre tekintettel
-
-- a) családi pótlékra jogosult, vagy
-- b) családi pótlékra már nem jogosult, de jogosultsága legalább 12 éven keresztül fennállt,
-
-és az a) és b) pont szerinti gyermekek száma a négy főt eléri, azzal, hogy a b) pont szerinti gyermekkel esik egy tekintet alá az a gyermek is, aki után a családi pótlékra való jogosultság a gyermek elhunyta miatt szűnt meg.
-
-(3a) A (3) bekezdés
-
-- 1. a) pontja szerinti gyermekkel esik egy tekintet alá az a gyermek is, aki után az anya családi pótlékra nem jogosult, de a családok támogatásáról szóló 1998. évi LXXXIV. törvény 12. § (1) bekezdés b) pontja szerint e gyermeket az anyát megillető családi pótlék összegének megállapítása szempontjából figyelembe kell venni,
-- 2. b) pontja arra a gyermekre is irányadó, akire tekintettel az anya vagy a szociális intézmény vezetője családi pótlékra való jogosultsága már nem áll fenn, de legalább 12 éven keresztül e két személy valamelyike, vagy mindkettejük esetében összesen fennállt, feltéve, hogy a szociális intézmény vezetőjénél fennálló jogosultság időszaka alatt az 1. pontban foglaltak teljesültek.
-
-(4) A kedvezményre való jogosultság annak a hónapnak az első napján nyílik meg, amely hónap bármely napján a magánszemély négy vagy több gyermeket nevelő anyának minősül, és megszűnik annak a hónapnak az utolsó napján, amelynek egészében már nem minősül ilyennek.
-
-(5) Amennyiben a négy vagy több gyermeket nevelő anyának minősülő magánszemély kedvezményre való jogosultsága az adóév egészében nem áll fenn, és a jogosultság időszakában megszerzett, összevont adóalapba tartozó önálló tevékenységből származó jövedelme másként nem állapítható meg, azt az ilyen címen megszerzett adóévi jövedelmének a jogosultsági időszak hónapjaival arányos részeként kell figyelembe venni.
-
-(6) A négy vagy több gyermeket nevelő anyák kedvezménye érvényesítésének feltétele az anya adóbevalláshoz tett nyilatkozata, amelyen fel kell tüntetni a (3), illetve (3a) bekezdés szerinti gyermekek nevét, adóazonosító jelét (ha az adóhatóság adóazonosító jelet nem állapított meg, a természetes személyazonosító adatait), valamint – ha a kedvezményre való jogosultság nem állt fenn az adóév egészében – a jogosultság megnyíltának vagy megszűntének napját és a (2) bekezdés szerinti összeget.
-
-### Személyi kedvezmény
-
-29/E. § (1) A súlyosan fogyatékos magánszemély az összevont adóalapját [29. §] személyi kedvezménnyel csökkenti.
-
-(2) Súlyosan fogyatékos magánszemélynek azt kell tekinteni, aki az összevont adóalap adóját csökkentő kedvezmény igénybevétele szempontjából súlyos fogyatékosságnak minősülő betegségekről szóló kormányrendeletben említett betegségben szenved, továbbá, aki rokkantsági járadékban vagy fogyatékossági támogatásban részesül.
-
-(3) A kedvezmény jogosultsági hónaponként a minimálbér egyharmada száz forintra kerekítve.
-
-(4) Jogosultsági hónapként azok a hónapok vehetők figyelembe, amelyekben a fogyatékos állapot az erről szóló igazolás, határozat alapján legalább egy napig fennáll.
-
-### A 25 év alatti fiatalok kedvezménye
-
-29/F. § (1) A 25. életévét be nem töltött magánszemély (a továbbiakban: fiatal) az összevont adóalapját [29. §] a 25 év alatti fiatalok kedvezményével csökkenti.
-
-(2) A 25 év alatti fiatalok kedvezménye a fiatal által a jogosultsági hónapokban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági hónapokra elszámolt), összevont adóalapba tartozó
-
-- a) e törvény szerint bérnek minősülő jövedelme [3. § 21. pont],
-- b) az a) pontban nem említett nem önálló tevékenységből származó jövedelmeinek összege, ide nem értve a munkaviszony megszüntetésére tekintettel kapott végkielégítés törvényben előírt mértéket meghaladó összegét,
-- c) önálló tevékenységből származó jövedelmei közül
-  - ca) a vállalkozói jövedelem szerinti adózást alkalmazó egyéni vállalkozó vállalkozói kivétje, átalányadózás esetén az átalányban megállapított jövedelme;
-  - cb) a mezőgazdasági őstermelő e tevékenységéből származó jövedelme;
-  - cc) az európai parlamenti képviselő e tevékenységéből származó jövedelme;
-  - cd) a helyi önkormányzati képviselő e tevékenységéből származó jövedelme;
-  - ce) a választott könyvvizsgáló e tevékenységéből származó jövedelme;
-  - cf) a magánszemély által nem egyéni vállalkozóként kötött, díjazás ellenében történő munkavégzésre irányuló más szerződés alapján folytatott tevékenységéből származó jövedelme,
-
-de adóévenként legfeljebb a jogosultsági hónapok számának és a tárgyévet megelőző év július hónapjára vonatkozóan közzétett nemzetgazdasági szintű bruttó átlagkeresetnek a szorzata.
-
-(3) Jogosultsági hónapként azok a hónapok vehetők figyelembe, amelyekben a fiatal a 25. életévét nem töltötte be, utoljára a 25. életéve betöltésének hónapja.
-
-(3a) Az állami adó- és vámhatóság az adóbevallási tervezetben a nyilvántartásaiban szereplő adatok alapján feltünteti a 25 év alatti fiatalok kedvezményének jogosultat megillető összegét.
-
-(4) Amennyiben a 25 év alatti fiatalok kedvezményére való jogosultság az adóév egészében nem áll fenn, és a jogosultsági hónapokban megszerzett, összevont adóalapba tartozó önálló tevékenységből származó jövedelem másként nem állapítható meg, azt az ilyen címen megszerzett adóévi jövedelemnek a jogosultsági hónapokkal arányos részeként kell figyelembe venni.
-
-(5) Ha a 29/C. § szerinti első házasok kedvezményére jogosult házaspár esetén mindkét házastárs 25 év alatti fiatal, az első házasok kedvezménye érvényesítésének első jogosultsági hónapja a 29/C. § (4) bekezdésétől eltérően az a hónap, amelyet megelőző hónapban a házastársak valamelyike a 25. életévét betölti.
-
-(6) A kedvezményt az EGT-államok és a Magyarországgal határos, nem EGT-államok állampolgára érvényesítheti.
+#### 29/F. §
 
 #### 29/G. §
 
-### Az adóalap-csökkentő kedvezmények érvényesítésének sorrendje
-
-29/H. § (1) Az adóalap-csökkentő kedvezmények érvényesítésének sorrendje:
-
-- a) a 30 év alatti anyák kedvezménye,
-- b) a négy vagy több gyermeket nevelő anyák kedvezménye, a három gyermeket nevelő anyák kedvezménye vagy a két gyermeket nevelő anyák kedvezménye,
-- c) a csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezménye,
-- d) a 25 év alatti fiatalok kedvezménye,
-- e) személyi kedvezmény,
-- f) az első házasok kedvezménye,
-- g) családi kedvezmény.
-
-(2) Amennyiben a gyermeket nevelő anya jogosultsága a négy vagy több gyermeket nevelő anyák kedvezményére, a három gyermeket nevelő anyák kedvezményére, a két gyermeket nevelő anyák kedvezményére vagy a 30 év alatti anyák kedvezményére több egymást követően érvényesíthető jogcímen az év egészében fennáll, a kedvezményt az év egészére az év első napján érvényesíthető kedvezmény – ha ilyenből több is van, az anya döntése szerinti – jogcím alapján lehet igénybe venni. Ilyen esetben új adóelőleg-nyilatkozat megtételére és a kedvezmény alapjául szolgáló jövedelmek jogcímek közötti megosztására nincs szükség.
+#### 29/H. §
 
 ### VII. Fejezet — AZ ÖSSZEVONT ADÓALAP ADÓJÁNAK MEGHATÁROZÁSA
 
@@ -1076,7 +934,20 @@ de adóévenként legfeljebb a jogosultsági hónapok számának és a tárgyév
 
 (2) Az (1) bekezdés rendelkezését az átalányadózást választó magánszemélynek azon bevétele alapján átalányban megállapított, a jövedelemszerzés helye szerint külföldről származó jövedelmére kell alkalmaznia, amelyre vonatkozóan a jövedelemszerzés helye szerinti államban jövedelemadót fizetett.
 
-#### 33. §
+### Adójóváírás
+
+33. § (1) A számított adót adójóváírás csökkenti.
+
+(2) Az adójóváírás a magánszemélyt a jogosultsági hónapra tekintettel illeti meg.
+
+(3) Jogosultsági hónapnak az a hónap számít, amelyre a magánszemélyt az adóévben a 3. § 21. pontja szerinti bér illette meg. Az a hónap, amelyben többször vagy több kifizetőtől illette meg bér a magánszemélyt, egy jogosultsági hónapnak számít. Egy adóévben legfeljebb 12 jogosultsági hónap vehető figyelembe.
+
+(4) Az adójóváírás adóévben érvényesíthető összege
+
+- a) az adóévben megszerzett bér 6 százaléka, de legfeljebb a jogosultsági hónapok száma és a minimálbér szorzatának a 6 százaléka, ha az adóévben megszerzett bér nem haladja meg a jogosultsági hónapok száma és a minimálbér szorzatát, vagy
+- b) a jogosultsági hónapok száma és a minimálbér szorzatának 6 százaléka, csökkentve a jogosultsági hónapok száma és a minimálbér szorzatát meghaladó bér 6 százalékával, ha a magánszemély adóévre megszerzett bére meghaladja a jogosultsági hónapok száma és a minimálbér szorzatát.
+
+(5) A (4) bekezdés a) és b) pontjában meghatározott jövedelemhatár vizsgálatakor, valamint a (4) bekezdés b) pontja szerinti adójóváírás összegének megállapításakor az egyszerűsített közteherviselési hozzájárulásról szóló 2005. évi CXX. törvény szerint adózó bért is figyelembe kell venni.
 
 #### 33/A. §
 
@@ -1088,33 +959,214 @@ de adóévenként legfeljebb a jogosultsági hónapok számának és a tárgyév
 
 (2)
 
-#### 36. §
+### Családi kedvezmény
 
-#### 36/A. §
+36. § (1) A családi kedvezményt érvényesítő magánszemély az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – a családi kedvezménnyel csökkenti.
 
-#### 37. §
+(2) A családi kedvezmény – az eltartottak lélekszámától függően – kedvezményezett eltartottanként és jogosultsági hónaponként
 
-#### 38. §
+- a) egy eltartott esetén 20 000 forint,
+- b) kettő eltartott esetén 40 000 forint,
+- c) három és minden további eltartott esetén 66 000 forint.
 
-### Tevékenységi kedvezmények
+(3) A (2) bekezdés szerinti családi kedvezmény minden olyan kedvezményezett eltartott után, aki a Cst. szerint tartósan beteg, illetve súlyosan fogyatékos személynek minősül, jogosultsági hónaponként és kedvezményezett eltartottanként 20 000 forinttal növelt összegben vehető igénybe. E rendelkezés alkalmazásában tartósan beteg, illetve súlyosan fogyatékos személynek minősül az a 18. életévét betöltött magánszemély is, aki a magasabb összegű családi pótlék helyett fogyatékossági támogatásban részesül.
 
-39. § (1) Az összevont adóalap adóját csökkenti a tételes költségelszámolást, vagy a 10 százalék költséghányadot alkalmazó mezőgazdasági őstermelő e tevékenységből származó éves jövedelme adójának, valamint, ha tételes költségelszámolást alkalmaz, a könyvelői díjkedvezménynek az együttes összege, de legfeljebb 100 ezer forint (őstermelői adókedvezmény). Könyvelői díjkedvezmény címén a könyvelőnek fizetett, számlával igazolt díj vehető figyelembe, de csak olyan arányban, amilyen arányt a mezőgazdasági őstermelői tevékenységből származó jövedelem az összevont adóalapon belül képvisel. Az őstermelői tevékenységből származó jövedelem adóját úgy kell kiszámítani, hogy meg kell határozni az összevont adóalap adóját e jövedelemmel együtt és nélküle is, és meg kell állapítani a két adóösszeg különbözetét. Az adókedvezmény igénybevételének feltétele, hogy a magánszemély adóbevallásában feltüntesse a mezőgazdasági és vidékfejlesztési támogatási szerv által a mezőgazdasági, agrár-vidékfejlesztési, valamint halászati támogatásokhoz és egyéb intézkedésekhez kapcsolódó eljárás egyes kérdéseiről szóló 2007. évi XVII. törvény alapján vezetett Egységes Mezőgazdasági Ügyfél-nyilvántartási Rendszerben nyilvántartásba vett ügyfél ügyfél-azonosítóját. Az e bekezdés alapján érvényesített kedvezmény az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett mezőgazdasági csekély összegű (de minimis) támogatásnak vagy halászati csekély összegű (de minimis) támogatásnak minősül.
+(4) A családi kedvezmény érvényesítésére jogosult
 
-(2)
+- a) az a magánszemély, aki gyermekre tekintettel családi pótlékra jogosult, továbbá a jogosulttal közös háztartásban élő, családi pótlékra nem jogosult házastársa, azonban nem minősül jogosultnak az a magánszemély, aki a családi pótlékot
+  - aa) gyermekotthon vezetőjeként a gyermekotthonban nevelt gyermekre (személyre) tekintettel,
+  - ab) szociális intézmény vezetőjeként a szociális intézményben elhelyezett gyermekre (személyre) tekintettel,
+  - ac) javítóintézet igazgatójaként, illetve büntetés-végrehajtási intézet parancsnokaként a javítóintézetben nevelt vagy büntetés-végrehajtási intézetben lévő és gyermekvédelmi gondoskodás alatt álló gyermekre (személyre) tekintettel
 
-(3)
+kapja;
 
-(4)
+- b) a várandós nő és a vele közös háztartásban élő házastársa;
+- c) a családi pótlékra saját jogán jogosult gyermek (személy);
+- d) a rokkantsági járadékban részesülő magánszemély
 
-#### 40. §
+a c) és d) pont szerinti esetben azzal, hogy az ott említett jogosult és a vele közös háztartásban élő hozzátartozói (ideértve a gyermek szüleinek hozzátartozóit is) közül egy – a döntésük szerinti – minősül jogosultnak.
 
-#### 41. §
+(5) Kedvezményezett eltartott
 
-#### 42. §
+- a) az, akire tekintettel a magánszemély családi pótlékra jogosult,
+- b) a magzat a várandósság időszakában (fogantatásának 91. napjától megszületéséig),
+- c) az, aki a családi pótlékra saját jogán jogosult,
+- d) a rokkantsági járadékban részesülő magánszemély.
 
-#### 43. §
+(6) Eltartott
 
-#### 44. §
+- a) a kedvezményezett eltartott,
+- b) az, aki a Cst. szerint a családi pótlék összegének megállapítása szempontjából figyelembe vehető vagy figyelembe vehető lenne, akkor is, ha a kedvezményezett eltartott után nem családi pótlékot állapítanak meg, családi pótlékot nem állapítanak meg, vagy a családi pótlék összegét a gyermekek száma nem befolyásolja.
+
+(7) E § alkalmazásában jogosultsági hónap az a hónap,
+
+- a) amelyre tekintettel a családi pótlékra való jogosultság fennáll,
+- b) amelyre tekintettel a rokkantsági járadékot folyósítják,
+- c) amelyben a várandósság orvosi igazolása alapján a jogosultság legalább egy napig fennáll, kivéve azt a hónapot, amikor a megszületett gyermek után a családi pótlékra való jogosultság megnyílik.
+
+37. § (1) A családi kedvezmény ugyanazon kedvezményezett eltartott után egyszeresen vehető igénybe.
+
+(2) A családi kedvezményt a jogosult arra a hónapra tekintettel veheti igénybe, amely számára jogosultsági hónapnak minősül. Több jogosult esetén az adott jogosultsági hónap után járó családi kedvezményt a jogosultak közösen is igénybe vehetik.
+
+(3) Ha az adott jogosultsági hónap után járó családi kedvezményre egy magánszemély jogosult, az őt megillető családi kedvezményt adóbevallásban megoszthatja a vele közös háztartásban élő, jogosultnak nem minősülő házastársával, élettársával, ideértve azt az esetet is, ha a családi kedvezményt a jogosult egyáltalán nem tudja érvényesíteni. Azon jogosultsági hónapokra eső családi kedvezményre, amelyre vonatkozóan a jogosult vagy házastársa, élettársa a gyermeket nevelő egyedülálló családi pótlékát igénybe veszi, a megosztás nem alkalmazható, ide nem értve, ha a jogosult a Cst. 12. § (3) bekezdése alapján minősül egyedülállónak.
+
+(4) A családi kedvezmény közös igénybevétele, megosztása az adóbevallásban független attól, hogy az adóelőleg megállapításánál mely jogosultnál történt annak figyelembevétele.
+
+(5) Több jogosult vagy a kedvezmény megosztása esetén az igénybevétel feltétele az érintett magánszemélyek adóbevallásban közösen tett, egymás adóazonosító jelét is feltüntető nyilatkozata, amely tartalmazza, hogy a kedvezményt melyikük veszi igénybe, továbbá a kedvezmény összegének – az összeg vagy a kedvezményezett eltartottak számának felosztásával történő – közös igénybevételére, megosztására vonatkozó döntésüket.
+
+(6) Ha a szülők egyenlő időszakokban felváltva gondozzák gyermeküket, és ezért a családi pótlékra 50-50 százalékos arányban mindkét szülő jogosult, a gyermek mindkét szülő – valamint a szülő házastársa – vonatkozásában kedvezményezett eltartottnak minősül. A felváltva gondozott gyermek után a szülő (házastársa) a családi kedvezmény 36. § (2) és (3) bekezdés szerint meghatározott összege 50 százalékának érvényesítésére jogosult. A gyermeket felváltva gondozó szülők a családi kedvezmény közös érvényesítésére egymás között nem jogosultak.
+
+(7) A családi kedvezmény érvényesítésének feltétele a magánszemély adóbevalláshoz tett írásbeli nyilatkozata
+
+- a) a jogosultság 36. § (4) bekezdés szerinti jogcíméről,
+- b) a 36. § (3) bekezdése szerinti növelt összegű kedvezmény szempontjából figyelembe vehető kedvezményezett eltartottról, és
+- c) a családi kedvezmény megosztása, közös érvényesítése esetén erről a tényről,
+
+amelyen fel kell tüntetnie – a magzat kivételével – minden eltartott (kedvezményezett eltartott) adóazonosító jelét, továbbá azt, hogy e személyek – ideértve a magzatot is – az adóév mely hónapjaiban minősültek eltartottnak, kedvezményezett eltartottnak. A családi kedvezmény megosztása, közös érvényesítése esetén a másik fél adóazonosító jelét is fel kell tüntetni.
+
+(8) A családi kedvezmény
+
+- a) több jogosulttal való közös érvényesítése, vagy
+- b) adóévre vonatkozó közös érvényesítése mellett a kedvezmény megosztása
+
+esetén az adóbevallásban – a másik jogosult vagy a megosztással érintett házastárs, élettárs adóazonosító jelének közlésével – fel kell tüntetni, hogy hány jogosultsági hónap tekintetében érvényesítik közösen a kedvezményt, vagy a kedvezmény megosztásával érintett házastársak, élettársak hány jogosultsági hónap tekintetében osztják meg a kedvezményt. A jogosultnak nem minősülő házastárssal, élettárssal történő megosztás nem alkalmazható azokra a hónapokra, amelyekre a családi kedvezményt a jogosultak közösen érvényesítették.
+
+(9) Ha a magzat (ikermagzat) felismerése az adóévi adó megállapítását követően történik, a várandósság időszakának a bevallott jövedelem adóévére eső jogosultsági hónapjai alapján járó családi kedvezmény az elévülési időn belül önellenőrzéssel érvényesíthető.
+
+(10) Az állami adó- és vámhatóság az ellenőrzés során kérheti a várandósság tényéről kiadott orvosi igazolást.
+
+(11) E törvénynek a családi kedvezményre vonatkozó szabályait – figyelemmel az 1/A. § rendelkezéseire is – megfelelően alkalmazni kell bármely EGT-állam és a Magyarországgal határos, nem EGT-állam jogszabálya alapján családi pótléknak megfelelő ellátásra, rokkantsági járadékra, vagy más hasonló ellátásra jogosult magánszemély (jogosult, eltartott) esetében is azzal, hogy
+
+- a) kedvezményezett eltartottként az a magánszemély (gyermek) vehető figyelembe, akire tekintettel a Cst. megfelelő alkalmazásával a kedvezményt érvényesítő magánszemély családi pótlékra való jogosultsága megállapítható lenne;
+- b) eltartottként az a magánszemély (gyermek) vehető figyelembe, akit a Cst. megfelelő alkalmazásával más magánszemély (gyermek) után járó családi pótlék megállapításánál figyelembe lehetne venni.
+
+(12) Ha a családi kedvezményre jogosult magánszemély vagy a kedvezményre szintén jogosult más magánszemély a családi járulékkedvezmény havi vagy negyedéves összegét a Tbj. 79. §-a vagy 80. §-a szerint érvényesítette, akkor a személyi jövedelemadóról szóló bevallásban a jogosult(ak) által, vagy a kedvezmény megosztásával érintett házastársak, élettársak által együttesen érvényesíthető családi kedvezmény összegét csökkenti az általuk együttesen igénybe vett családi járulékkedvezmény összege.
+
+### Az első házasok kedvezménye
+
+38. § (1) Az első házasok kedvezményét érvényesítő magánszemély az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – az első házasok kedvezményével csökkenti.
+
+(2) Az első házasok kedvezményét az a házaspár érvényesítheti, amely esetében legalább az egyik házastárs első házasságát köti.
+
+(3) A házastársak által együttesen érvényesíthető kedvezmény jogosultsági hónaponként 5000 forint.
+
+(4) Jogosultsági hónapként a házassági életközösség fennállása alatt a házasságkötést követő hónaptól (azt első jogosultsági hónapnak tekintve) legfeljebb 24 hónap vehető figyelembe.
+
+(5) A kedvezményt a házastársak – döntésük szerint – az összeg megosztásával közösen érvényesítik, ideértve azt az esetet is, ha a kedvezményt kizárólag egyikük veszi igénybe. A kedvezmény közös igénybevétele az adóbevallásban független attól, hogy az adóelőleg megállapításánál mely házastársnál történt annak figyelembevétele.
+
+(6) Az igénybevétel feltétele a házastársak – adóbevallásban közösen tett, egymás adóazonosító jelét is feltüntető – nyilatkozata, amely tartalmazza, hogy a kedvezményt melyikük veszi igénybe, vagy a kedvezmény összegének megosztására vonatkozó döntésüket.
+
+(7) A kedvezményt az EGT-államok és a Magyarországgal határos, nem EGT-államok állampolgára érvényesítheti.
+
+### A három vagy több gyermeket nevelő anyák kedvezménye
+
+39. § (1) A három vagy több gyermeket nevelő anya az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – a három vagy több gyermeket nevelő anyák kedvezményével csökkenti.
+
+(2) A három vagy több gyermeket nevelő anyák kedvezménye a kedvezményre jogosult által a jogosultsági időszakban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági időszakra elszámolt), összevont adóalapba tartozó, munkával szerzett jövedelmet terhelő, az adó 8. § szerinti mértékével számított adó, de legfeljebb a jogosultsági hónapok száma és 1 millió forint szorzatának az adó 8. § szerinti mértékével megállapított összege.
+
+(3) Három vagy több gyermeket nevelő anyának minősül az a nő, aki vér szerinti vagy örökbefogadó szülőként az általa nevelt gyermekre tekintettel
+
+- a) családi pótlékra jogosult, vagy
+- b) családi pótlékra már nem jogosult, de jogosultsága legalább 12 éven keresztül fennállt,
+
+és az a) és b) pont szerinti gyermekek száma a három főt eléri, azzal, hogy a b) pont szerinti gyermekkel esik egy tekintet alá az a gyermek is, aki után a családi pótlékra való jogosultság a gyermek elhunyta miatt szűnt meg.
+
+(4) Jogosultsági hónapként az a hónap vehető figyelembe, amely hónap bármely napján a magánszemély három vagy több gyermeket nevelő anyának minősül.
+
+### A 40 év alatti, két gyermeket nevelő anyák kedvezménye
+
+40. § (1) A 40 év alatti, két gyermeket nevelő anya az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – a 40 év alatti, két gyermeket nevelő anyák kedvezményével csökkenti.
+
+(2) A 40 év alatti, két gyermeket nevelő anyák kedvezménye a kedvezményre jogosult által a jogosultsági időszakban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági időszakra elszámolt), összevont adóalapba tartozó, munkával szerzett jövedelmét terhelő, az adó 8. § szerinti mértékével számított adó, de legfeljebb a jogosultsági hónapok száma és 1 millió forint szorzatának az adó 8. § szerinti mértékével megállapított összege.
+
+(3) 40 év alatti, két gyermeket nevelő anyának minősül az a nő, aki az adóévet megelőző év december 31-ét követően tölti be a 40. életévét és aki vér szerinti vagy örökbefogadó szülőként az általa nevelt gyermekre tekintettel
+
+- a) családi pótlékra jogosult, vagy
+- b) családi pótlékra már nem jogosult, de jogosultsága legalább 12 éven keresztül fennállt,
+
+és az a) és b) pont szerinti gyermekek száma kettő, azzal, hogy a b) pont szerinti gyermekkel esik egy tekintet alá az a gyermek is, aki után a családi pótlékra való jogosultság a gyermek elhunyta miatt szűnt meg.
+
+(4) Jogosultsági hónapként az a hónap vehető figyelembe, amely hónap bármely napján a magánszemély 40 év alatti, két gyermeket nevelő anyának minősül. A kedvezmény legfeljebb annak az évnek az utolsó jogosultsági hónapjáig érvényesíthető, amely évben az anya betölti a 40. életévét.
+
+### A 30 év alatti anyák kedvezménye
+
+41. § (1) A 30 év alatti anya az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – a 30 év alatti anyák kedvezményével csökkenti.
+
+(2) A 30 év alatti anyák kedvezménye a kedvezményre jogosult által a jogosultsági időszakban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági időszakra elszámolt), összevont adóalapba tartozó, munkával szerzett jövedelmét terhelő az adó 8. § szerinti mértékével számított adó, de legfeljebb a jogosultsági hónapok száma és 1 millió forint szorzatának az adó 8. § szerinti mértékével megállapított összege.
+
+(3) 30 év alatti anyának minősül az a gyermeket vállaló nő, aki az adóévet megelőző év december 31-ét követően tölti be a 30. életévét és
+
+- a) a 36. § (4) bekezdés a) pontja szerint a vér szerinti vagy örökbe fogadott gyermekére tekintettel, vagy
+- b) a 36. § (4) bekezdés b) pontja szerint magzatra tekintettel
+
+családi kedvezmény érvényesítésére jogosult.
+
+(4) Jogosultsági hónapként az a hónap vehető figyelembe, amelyben a 30 év alatti anya családi kedvezményre való jogosultsága a (3) bekezdés szerint fennáll. A kedvezmény legfeljebb annak az évnek az utolsó jogosultsági hónapjáig érvényesíthető, amely évben az anya betölti a 30. életévét.
+
+### A gyermeket nevelő anyák kedvezményeinek érvényesítésére vonatkozó közös szabályok
+
+42. § (1) A 39–41. § szerinti kedvezményeket az adóévben az anya a jogosultsági időszakban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági időszakra elszámolt), összevont adóalapba tartozó, munkával szerzett jövedelmének a jogosultsági hónapok száma és 1 millió forint szorzatát meg nem haladó részére érvényesítheti.
+
+(2) Amennyiben a 39–41. § szerinti kedvezményekre való jogosultság az adóév egészében nem áll fenn, és a jogosultsági hónapokban megszerzett, összevont adóalapba tartozó, önálló tevékenységből származó jövedelem másként nem állapítható meg, azt az ilyen címen megszerzett adóévi jövedelemnek a jogosultsági hónapokkal arányos részeként kell figyelembe venni.
+
+(3) A 39–40. § alkalmazásában
+
+- a) a 39. § (3) bekezdés a) pontja vagy a 40. § (3) bekezdés a) pontja szerinti gyermekkel esik egy tekintet alá az a gyermek is, aki után az anya családi pótlékra nem jogosult, de a Cst. 12. § (1) bekezdés b) pontja szerint e gyermeket az anyát megillető családi pótlék összegének megállapítása szempontjából figyelembe kell venni,
+- b) a 39. § (3) bekezdés b) pontja vagy a 40. § (3) bekezdés b) pontja arra a gyermekre is irányadó, akire tekintettel az anya vagy a szociális intézmény vezetője családi pótlékra való jogosultsága már nem áll fenn, de legalább 12 éven keresztül e két személy valamelyike, vagy mindkettejük esetében összesen fennállt, feltéve, hogy a szociális intézmény vezetőjénél fennálló jogosultság időszaka alatt az a) pontban foglaltak teljesültek.
+
+(4) A 39–41. § szerinti kedvezmények érvényesítésének feltétele az anya adóbevalláshoz tett nyilatkozata, amelyen fel kell tüntetni
+
+- a) a kedvezményre való jogosultság jogcímét,
+- b) a kedvezményre jogosító gyermekek nevét, adóazonosító jelét (ha az adóhatóság adóazonosító jelet nem állapított meg, a természetes személyazonosító adatait), magzat esetében a várandósság időszakát,
+- c) a jogosultság megnyílásának vagy megszűnésének napját, ha a kedvezményre való jogosultság nem állt fenn az adóév egészében, valamint
+- d) a kedvezmény összegét.
+
+(5) Ha az anya egy jogosultsági hónapban több jogcímen is jogosult a 39–41. § szerinti kedvezményre, akkor abban a hónapban csak egy – a választása szerinti – kedvezményt vehet igénybe.
+
+### A 25 év alatti fiatalok kedvezménye
+
+43. § (1) A 25. életévét be nem töltött magánszemély (a továbbiakban: fiatal) az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – a 25 év alatti fiatalok kedvezményével csökkenti.
+
+(2) A 25 év alatti fiatalok kedvezménye a fiatal által a jogosultsági hónapokban megszerzett (munkaviszonyból származó jövedelem esetében a jogosultsági hónapokra elszámolt), összevont adóalapba tartozó, munkával szerzett jövedelmet terhelő, az adó 8. § szerinti mértékével számított adó, de adóévenként legfeljebb a jogosultsági hónapok számának és a tárgyévet megelőző év július hónapjára vonatkozóan közzétett nemzetgazdasági szintű bruttó átlagkeresetet terhelő adónak a szorzata.
+
+(3) Jogosultsági hónapként azok a hónapok vehetők figyelembe, amelyekben a fiatal a 25. életévét nem töltötte be, utoljára a 25. életéve betöltésének hónapja.
+
+(4) Az állami adó- és vámhatóság az adóbevallási tervezetben a nyilvántartásaiban szereplő adatok alapján feltünteti a 25 év alatti fiatalok kedvezményének jogosultat megillető összegét.
+
+(5) Amennyiben a 25 év alatti fiatalok kedvezményére való jogosultság az adóév egészében nem áll fenn, és a jogosultsági hónapokban megszerzett, összevont adóalapba tartozó, önálló tevékenységből származó jövedelem másként nem állapítható meg, azt az ilyen címen megszerzett adóévi jövedelemnek a jogosultsági hónapokkal arányos részeként kell figyelembe venni.
+
+(6) Ha a 38. § szerinti első házasok kedvezményére jogosult házaspár mindkét tagja 25 év alatti fiatal, az első házasok kedvezménye érvényesítésének első jogosultsági hónapja a 38. § (4) bekezdésétől eltérően az a hónap, amelyet megelőző hónapban a házastársak valamelyike a 25. életévét betölti.
+
+(7) A kedvezményt az EGT-államok és a Magyarországgal határos, nem EGT-államok állampolgára érvényesítheti.
+
+### Személyi kedvezmény
+
+43/A. § (1) A súlyosan fogyatékos magánszemély az összevont adóalapba tartozó, munkával szerzett jövedelmének adóját a 33. § szerinti adójóváírás érvényesítését követően – figyelemmel a 44. § szerinti érvényesítési sorrendre – személyi kedvezménnyel csökkenti.
+
+(2) Súlyosan fogyatékos magánszemélynek azt kell tekinteni, aki az összevont adóalap adóját csökkentő kedvezmény igénybevétele szempontjából súlyos fogyatékosságnak minősülő betegségekről szóló kormányrendeletben említett betegségben szenved, továbbá, aki rokkantsági járadékban vagy fogyatékossági támogatásban részesül.
+
+(3) A személyi kedvezmény jogosultsági hónaponként a minimálbér 5 százaléka száz forintra kerekítve.
+
+(4) Jogosultsági hónapként azok a hónapok vehetők figyelembe, amelyekben a fogyatékos állapot az erről szóló igazolás, határozat alapján legalább egy napig fennáll.
+
+### Tevékenységi kedvezmény
+
+43/B. § Az összevont adóalapba tartozó, munkával szerzett jövedelem adóját csökkenti a tételes költségelszámolást, vagy a 10 százalék költséghányadot alkalmazó mezőgazdasági őstermelő e tevékenységből származó éves jövedelme adójának, valamint, ha tételes költségelszámolást alkalmaz, a könyvelői díjkedvezménynek az együttes összege, de legfeljebb 100 ezer forint (őstermelői adókedvezmény). Könyvelői díjkedvezmény címén a könyvelőnek fizetett, számlával igazolt díj vehető figyelembe, de csak olyan arányban, amilyen arányt a mezőgazdasági őstermelői tevékenységből származó jövedelem az összevont adóalapon belül képvisel. Az őstermelői tevékenységből származó jövedelem adóját úgy kell kiszámítani, hogy meg kell határozni az összevont adóalap adóját e jövedelemmel együtt és nélküle is, és meg kell állapítani a két adóösszeg különbözetét. Az adókedvezmény igénybevételének feltétele, hogy a magánszemély adóbevallásában feltüntesse a mezőgazdasági és vidékfejlesztési támogatási szerv által a mezőgazdasági, agrár-vidékfejlesztési, valamint halászati támogatásokhoz és egyéb intézkedésekhez kapcsolódó eljárás egyes kérdéseiről szóló 2007. évi XVII. törvény alapján vezetett Egységes Mezőgazdasági Ügyfél-nyilvántartási Rendszerben nyilvántartásba vett ügyfél ügyfél-azonosítóját. Az e § alapján érvényesített kedvezmény az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett mezőgazdasági csekély összegű (de minimis) támogatásnak vagy halászati csekély összegű (de minimis) támogatásnak minősül.
+
+### Az összevont adóalap adóját csökkentő kedvezmények érvényesítésének sorrendje
+
+44. § (1) Az összevont adóalap adóját csökkentő kedvezmények érvényesítésének sorrendje:
+
+- a) három vagy több gyermeket nevelő anyák kedvezménye,
+- b) 40 év alatti, két gyermeket nevelő anyák kedvezménye,
+- c) 30 év alatti anyák kedvezménye,
+- d) 25 év alatti fiatalok kedvezménye,
+- e) személyi kedvezmény,
+- f) első házasok kedvezménye,
+- g) tevékenységi kedvezmény,
+- h) családi kedvezmény.
+
+(2) Amennyiben az anya jogosultsága a három vagy több gyermeket nevelő anyák kedvezményére, a 40 év alatti, két gyermeket nevelő anyák kedvezményére vagy a 30 év alatti anyák kedvezményére több egymást követően érvényesíthető jogcímen az év egészében fennáll, a kedvezményt az év egészére az év első napján érvényesíthető kedvezmény – ha ilyenből több is van, az anya döntése szerinti – jogcíme alapján lehet igénybe venni. Ilyen esetben új adóelőleg-nyilatkozat megtételére és a kedvezmény alapjául szolgáló jövedelmek jogcímek közötti megosztására nincs szükség.
 
 ### Rendelkezés az adóról
 
@@ -1272,15 +1324,16 @@ de legfeljebb az adóévben – az a)–b) pontok vonatkozásában együttesen �
 - b) a vállalkozói bevételből, ha az egyéni vállalkozó az e bevételéről kiállított bizonylatán feltünteti az egyéni vállalkozói jogállását bizonyító közokirat számát;
 - c) lakás bérbeadásából származó bevételből, ha a magánszemély nyilatkozik arról, hogy a 17. § (5) bekezdését alkalmazza.
 
-(5) Az adóelőleg-megállapításra kötelezett kifizető a levont adóelőlegről igazolást ad a magánszemélynek, amelyen feltünteti az adóelőleg alapját és az abban figyelembe vett
+(5) Az adóelőleg-megállapításra kötelezett kifizető a levont adóelőlegről igazolást ad a magánszemélynek, amelyen feltünteti az adóelőleg alapját, valamint az adóelőlegből levont
 
-- a) 30 év alatti anyák kedvezményét,
-- b) négy vagy több gyermeket nevelő anyák kedvezményét, a három gyermeket nevelő anyák kedvezményét vagy a két gyermeket nevelő anyák kedvezményét,
-- c) csecsemőgondozási díj, gyermekgondozási díj és örökbefogadói díj kedvezményét,
-- d) 25 év alatti fiatalok kedvezményét,
-- e) személyi kedvezményt,
-- f) első házasok kedvezményét,
-- g) családi kedvezményt.
+- a) adójóváírást,
+- b) három vagy több gyermeket nevelő anyák kedvezményét,
+- c) 40 év alatti, két gyermeket nevelő anyák kedvezményét,
+- d) 30 év alatti anyák kedvezményét,
+- e) 25 év alatti fiatalok kedvezményét,
+- f) személyi kedvezményt,
+- g) első házasok kedvezményét,
+- h) családi kedvezményt.
 
 (6) Az adóelőleg-megállapításra kötelezett kifizető
 
@@ -1347,18 +1400,18 @@ ha azonban a da) pont esetén az adóelőleg-alap az ott meghatározott értékh
 
 (2) Az adóelőleg-nyilatkozatban a magánszemély az adott esettől függően nyilatkozik
 
-- a) a bevétel adóelőleg-alapjának megállapításához levonandó költségről, költséghányadról,
-- b) az első házasok kedvezményének érvényesítéséről,
-- c) a családi kedvezmény érvényesítéséről, közös érvényesítéséről,
-- d) a súlyosan fogyatékos magánszemélynél az erről szóló igazolás alapján a fogyatékos állapot kezdő napjának hónapjától ezen állapot fennállásának időtartamáról azzal, hogy a végleges fogyatékos állapotról ugyanazon kifizetőnek elegendő egyszer nyilatkozni,
-- e) a négy vagy több gyermeket nevelő anyák kedvezményének érvényesítéséről,
-- f) a három gyermeket nevelő anyák kedvezményének érvényesítéséről,
-- g) a két gyermeket nevelő anyák kedvezményének érvényesítéséről,
-- h) a 30 év alatti anyák kedvezményének érvényesítéséről.
+- a) az adójóváírás érvényesítéséről,
+- b) a bevétel adóelőleg-alapjának megállapításához levonandó költségről, költséghányadról,
+- c) az első házasok kedvezményének érvényesítéséről,
+- d) a családi kedvezmény érvényesítéséről, közös érvényesítéséről,
+- e) a súlyosan fogyatékos magánszemélynél az erről szóló igazolás alapján a fogyatékos állapot kezdő napjának hónapjától ezen állapot fennállásának időtartamáról azzal, hogy a végleges fogyatékos állapotról ugyanazon kifizetőnek elegendő egyszer nyilatkozni,
+- f) a három vagy több gyermeket nevelő anyák kedvezményére való jogosultságról,
+- g) a 40 év alatti, két gyermeket nevelő anyák kedvezményére való jogosultságról,
+- h) a 30 év alatti anyák kedvezményére való jogosultságról.
 
-(2a) A (2) bekezdés b) és d)–g) pontja szerinti nyilatkozat esetében a magánszemély kérheti, hogy a kifizető a nyilatkozat tartalmát mindaddig változatlan tartalommal vegye figyelembe, ameddig a magánszemély nem tesz új nyilatkozatot, vagy nem kéri a korábban tett nyilatkozatának mellőzését (a továbbiakban: folytatólagos nyilatkozat), azzal, hogy a (2) bekezdés b) pontja szerinti esetben a folytatólagos nyilatkozatban foglaltak legfeljebb a 29/C. § (4) bekezdése szerinti időtartamban vehetők figyelembe. Ha a magánszemély új nyilatkozat benyújtásával nem jelezte a jogosultság feltételeiben bekövetkezett változást, és a folytatólagos nyilatkozatban foglaltak alkalmazása miatt adóhiány keletkezett, a jogkövetkezmények nem mérsékelhetők.
+(2a) A (2) bekezdés c) és e)–h) pontja szerinti nyilatkozat esetében a magánszemély kérheti, hogy a kifizető a nyilatkozat tartalmát mindaddig változatlan tartalommal vegye figyelembe, ameddig a magánszemély nem tesz új nyilatkozatot, vagy nem kéri a korábban tett nyilatkozatának mellőzését (a továbbiakban: folytatólagos nyilatkozat), azzal, hogy a (2) bekezdés c) pontja szerinti esetben a folytatólagos nyilatkozatban foglaltak legfeljebb a 38. § (4) bekezdése szerinti időtartamban vehetők figyelembe. A (2) bekezdés g) és h) pontja szerinti kedvezményt a kifizető nem érvényesítheti – folytatólagos nyilatkozat esetében sem – abban az évben, amelyben az anya a kedvezmény életkori feltételének már nem felel meg. Ha a magánszemély új nyilatkozat benyújtásával nem jelezte a jogosultság feltételeiben bekövetkezett változást, és a folytatólagos nyilatkozatban foglaltak alkalmazása miatt adóhiány keletkezett, a jogkövetkezmények nem mérsékelhetők.
 
-(2b) Ha az anya a családi kedvezmény, családi járulékkedvezmény érvényesítése érdekében adóelőleg-nyilatkozatot tesz, e nyilatkozatában a jogcím megjelölésével bejelentheti, hogy a nyilatkozatban feltüntetett kedvezményezett eltartottakra, eltartottakra tekintettel a (2) bekezdés e)–g) jogcím szerinti kedvezmény érvényesítését kéri, feltéve, hogy az érvényesítés feltételei fennállnak. Az anya (2) bekezdés e)–g) jogcím szerinti kedvezmény érvényesítését kérő nyilatkozatát a munkáltató, kifizető folytatólagos adóelőleg-nyilatkozatnak tekinti, kivéve, ha az anya új adóelőleg-nyilatkozatot tesz.
+(2b) Ha a három vagy több gyermeket nevelő anya, a 40 év alatti, két gyermeket nevelő anya vagy a 30 év alatti anya a családi kedvezmény érvényesítése érdekében adóelőleg-nyilatkozatot tesz, e nyilatkozatában a jogcím megjelölésével bejelentheti, hogy a nyilatkozatban feltüntetett kedvezményezett eltartottakra, eltartottakra tekintettel a (2) bekezdés f)–h) pontja szerinti kedvezmény érvényesítését kéri, feltéve, hogy az érvényesítés feltételei fennállnak. Az anya (2) bekezdés f)–h) pontja szerinti nyilatkozatát a munkáltató, kifizető folytatólagos adóelőleg-nyilatkozatnak tekinti, kivéve, ha az anya új adóelőleg-nyilatkozatot tesz.
 
 (3) A magánszemély családi kedvezmény érvényesítésére, súlyosan fogyatékos állapotra vonatkozó nyilatkozatot az adóelőleget megállapító munkáltató, a magánszemély részére az összevont adóalapba tartozó rendszeres bevételt (különösen havi, heti bért, munkadíjat, tiszteletdíjat, személyes közreműködés ellenértékét, egyéb juttatást) juttató kifizető számára adhat. A családi kedvezmény közös igénybevétele esetén a jogosultakat jogosultsági hónaponként együttesen megillető családi kedvezményt az adóelőleget megállapító munkáltató, a rendszeres bevételt juttató kifizető – az összeg vagy a kedvezményezett eltartottak megosztásával – a nyilatkozat szerint veszi figyelembe. A családi kedvezményre vonatkozó adóelőleg-nyilatkozat legalább a következő adatokat tartalmazza:
 
@@ -1367,6 +1420,7 @@ ha azonban a da) pont esetén az adóelőleg-alap az ott meghatározott értékh
 - c) a családi kedvezmény közös érvényesítése esetén az erre vonatkozó döntést, a másik fél nevét és adóazonosító jelét;
 - d) a nyilatkozó magánszemély adóelőleget megállapító munkáltatójának, rendszeres bevételt juttató kifizetőjének nevét (elnevezését) és adószámát;
 - e) a családi kedvezmény közös érvényesítése esetén a másik fél adóelőleget megállapító munkáltatójának, rendszeres bevételt juttató kifizetőjének nevét (elnevezését) és adószámát.
+- f) a 36. § (3) bekezdése szerinti növelt összegű kedvezmény szempontjából figyelembe vehető kedvezményezett eltartott megjelölését.
 
 (3a) A magánszemély az első házasok kedvezményének érvényesítésére vonatkozó nyilatkozatot az adóelőleget megállapító munkáltató, a magánszemély részére az összevont adóalapba tartozó rendszeres bevételt (különösen havi, heti bért, munkadíjat, tiszteletdíjat, személyes közreműködés ellenértékét, egyéb juttatást) juttató kifizető számára adhat. A jogosult házastársakat jogosultsági hónaponként együttesen megillető kedvezményt az adóelőleget megállapító munkáltató, a rendszeres bevételt juttató kifizető a nyilatkozat szerint veszi figyelembe. A kedvezményre vonatkozó adóelőleg-nyilatkozat legalább a következő adatokat tartalmazza:
 
@@ -1376,61 +1430,60 @@ ha azonban a da) pont esetén az adóelőleg-alap az ott meghatározott értékh
 - d) a nyilatkozó magánszemély adóelőleget megállapító munkáltatójának, rendszeres bevételt juttató kifizetőjének nevét (elnevezését) és adószámát;
 - e) az első házasok kedvezményének közös érvényesítése esetén a házastárs adóelőleget megállapító munkáltatójának, rendszeres bevételt juttató kifizetőjének nevét (elnevezését) és adószámát.
 
-(3b) A magánszemély a négy vagy több gyermeket nevelő anyák kedvezményének, a három gyermeket nevelő anyák kedvezményének és a két gyermeket nevelő anyák kedvezményének érvényesítése érdekében az összevont adóalapba tartozó bevételt juttató kifizető, munkáltató részére nyilatkozatot adhat. Az adóelőleg-nyilatkozat tartalmazza a nyilatkozó magánszemély nevét és adóazonosító jelét, a nyilatkozó magánszemély részére bevételt juttató kifizető, munkáltató nevét (elnevezését) és adószámát, valamint a 29/D. § (3) és (3a) bekezdése, a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény 1. § (3) és (4) bekezdése, valamint a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény 1. § (3) és (4) bekezdése szerinti gyermekek nevét és adóazonosító jelét, vagy – ha az adóhatóság adóazonosító jelet nem állapított meg – természetes személyazonosító adatait.
+(3b) A magánszemélynek a három vagy több gyermeket nevelő anyák, a 40 év alatti, két gyermeket nevelő anyák vagy a 30 év alatti anyák kedvezményének érvényesítése érdekében tett adóelőleg-nyilatkozata tartalmazza a nyilatkozó magánszemély nevét és adóazonosító jelét, a nyilatkozó magánszemély részére bevételt juttató kifizető, munkáltató nevét (elnevezését) és adószámát, továbbá a kedvezményre jogosító gyermekek nevét és adóazonosító jelét, vagy – ha az adóhatóság adóazonosító jelet nem állapított meg – természetes személyazonosító adatait, valamint a 30 év alatti anyák kedvezményének érvényesítésekor magzat esetén a várandósság időszakát.
 
-(3c) A négy vagy több gyermeket nevelő anyák kedvezményét érvényesítő magánszemély 29/D. § (2) bekezdése szerinti, a három gyermeket nevelő anyák kedvezményét érvényesítő magánszemély a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény 1. § (2) bekezdése szerinti, a két gyermeket nevelő anyák kedvezményét érvényesítő magánszemély a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény 1. § (2) bekezdése szerinti, a 30 év alatti anyák kedvezményét érvényesítő magánszemély a 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény 1. § (3) bekezdése szerinti – kedvezményre jogosító – jövedelmének adóelőleg-alapját más kedvezménnyel a kifizető, a munkáltató nem csökkenti, azonban a magánszemély a családi kedvezményről adóelőleg-nyilatkozatot tehet a munkáltató, az összevont adóalapba tartozó rendszeres bevételt juttató kifizető részére. A családi kedvezményről tett adóelőleg-nyilatkozat szerinti családi kedvezmény adóelőleg-alap terhére nem érvényesíthető értékének az e törvény 8. §-a szerinti adómértékkel meghatározott összege a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
+(3c) Az összevont adóalapba tartozó jövedelmet juttató, adóelőleget megállapító munkáltató, az összevont adóalapba tartozó bevételt juttató kifizető a fiatal munkával szerzett jövedelmének adóelőleg-alapját terhelő adót – a fiatalnak a 25 év alatti fiatalok kedvezménye részben vagy egészben történő érvényesítésének mellőzését kérő nyilatkozata hiányában – jogosultsági hónaponként csökkenti a 43. § (2) bekezdése szerinti összeggel.
 
-(3d) A 29/F. § (2) bekezdése szerinti jövedelmet juttató, adóelőleget megállapító munkáltató, az összevont adóalapba tartozó bevételt juttató kifizető a fiatal adóelőleg-alapját – a fiatalnak a 25 év alatti fiatalok kedvezménye részben vagy egészben történő érvényesítésének mellőzését kérő nyilatkozata hiányában – jogosultsági hónaponként csökkenti a 29/F. § (2) bekezdése szerinti összeggel.
+(3d) A családi kedvezmény érvényesítésére jogosult magánszemély a családi kedvezményről abban az esetben is tehet adóelőleg-nyilatkozatot a munkáltató, az összevont adóalapba tartozó rendszeres bevételt juttató kifizető részére, ha az adójóváírás és a 44. § (1) bekezdés a)–f) pontja szerinti kedvezmény érvényesítése miatt az adóelőleg-alapját terhelő adó nullára csökken. A családi kedvezményről tett adóelőleg-nyilatkozat szerinti családi kedvezménynek a munkával szerzett jövedelem adóelőleg-alapját terhelő adó terhére nem érvényesíthető része vagy fizetendő adó hiányában annak egésze a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
 
-(3e) A 25 év alatti fiatalok kedvezményét érvényesítő fiatal a családi kedvezményről abban az esetben is tehet adóelőleg-nyilatkozatot a munkáltató, az összevont adóalapba tartozó rendszeres bevételt juttató kifizető részére, ha a 25 év alatti fiatalok kedvezményének érvényesítése miatt az adóelőleg-alapja nullára csökken. A családi kedvezményről tett adóelőleg-nyilatkozat szerinti családi kedvezmény adóelőleg-alap terhére nem érvényesíthető értékének az adó mértékével [8. §] meghatározott összege a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
+(3e) A gyermekgondozási díjban részesülő magánszemély a díjat folyósító szerv részére nyilatkozatot tehet a családi kedvezmény fizetendő adó hiányában nem érvényesíthető részének vagy egészének családi járulékkedvezményként való érvényesítéséről. A családi kedvezményről tett adóelőleg-nyilatkozat szerinti családi kedvezménynek a munkával szerzett jövedelem adóelőleg-alapját terhelő adó terhére nem érvényesíthető része vagy fizetendő adó hiányában annak egésze a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
 
-(3f) A magánszemély a (3) bekezdés szerinti adóelőleg-nyilatkozatban feltüntetheti, ha a kedvezményezett eltartott a 29/A. § (2a) bekezdése szerinti növelt összegű kedvezmény szempontjából figyelembe vehető kedvezményezett eltartottnak minősül.
+(3f)
 
-(3g) A 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény szerinti 30 év alatti anya a 30 év alatti anyák kedvezményének érvényesítése érdekében az összevont adóalapba tartozó bevételt juttató kifizető, munkáltató részére adóelőleg-nyilatkozatot tehet. Az adóelőleg-nyilatkozat tartalmazza a nyilatkozó magánszemély nevét és adóazonosító jelét, a nyilatkozó magánszemély részére bevételt juttató kifizető, munkáltató nevét (elnevezését) és adószámát, a gyermek nevét és adóazonosító jelét, vagy – ha az adóhatóság adóazonosító jelet nem állapított meg – természetes személyazonosító adatait, magzat (ikermagzat) esetében a várandósság tényére vonatkozó kijelentést.
+(3g)
 
 (3h)
 
-(3i) A gyermekgondozási díj után kedvezményt érvényesítő magánszemély a gyermekgondozási díjat folyósító szerv részére nyilatkozatot tehet a családi kedvezmény adóalap hiányában nem érvényesíthető részének családi járulékkedvezményként való érvényesítéséről. A családi kedvezményről tett adóelőleg-nyilatkozat szerinti családi kedvezmény adóelőleg-alap terhére nem érvényesíthető értékének az e törvény 8. §-a szerint az adómértékkel meghatározott összege a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
+(3i)
 
 (4) Ha a magánszemély az adóévben megszerzett bármely bevételét terhelő adóelőleg megállapításához tett nyilatkozatában
 
 - a) tételes igazolással elszámolható költség levonását kérte, és a nyilatkozat alapján levont költség meghaladja az összevont adóalap megállapításánál e törvény rendelkezései szerint az adóbevallásban elszámolt igazolt költséget, a költségkülönbözet 12 százalékát,
-- b) a nyilatkozattételkor fennálló körülmények ellenére a négy vagy több gyermeket nevelő anyák kedvezménye, a három gyermeket nevelő anyák kedvezménye, a két gyermeket nevelő anyák kedvezménye, a 30 év alatti anyák kedvezménye, a családi kedvezmény, az első házasok kedvezménye vagy a személyi kedvezmény érvényesítését jogalap nélkül kérte, aminek következtében utóbb befizetési különbözet mutatkozik, a befizetési különbözet 12 százalékát
+- b) a nyilatkozattételkor fennálló körülmények ellenére az adójóváírás, a három vagy több gyermeket nevelő anyák kedvezménye, a 40 év alatti, két gyermeket nevelő anyák kedvezménye, a 30 év alatti anyák kedvezménye, a családi kedvezmény, az első házasok kedvezménye vagy a személyi kedvezmény érvényesítését jogalap nélkül kérte, aminek következtében utóbb befizetési különbözet mutatkozik, a befizetési különbözet 12 százalékát
 
-különbözeti bírságként az adóévre vonatkozó bevallásban külön kötelezettségként kell feltüntetnie, és a személyi jövedelemadó-fizetési kötelezettségre vonatkozó szabályok szerint kell megfizetnie. Nem kell e rendelkezést alkalmazni, ha a költségkülönbözet vagy a befizetési különbözet a 10 ezer forintot nem haladja meg.
+különbözeti bírságként az adóévre vonatkozó bevallásban külön kötelezettségként kell feltüntetnie, és a személyi jövedelemadó-fizetési kötelezettségre vonatkozó szabályok szerint kell megfizetnie. Nem kell e rendelkezést alkalmazni, ha a költségkülönbözet vagy a befizetési különbözet az 50 ezer forintot nem haladja meg.
 
-(4a) A fiatal a (3d) bekezdés szerinti nyilatkozatot – megjelölve abban azt az összeget, amelyre nem kéri a 25 év alatti fiatalok kedvezménye érvényesítését – akkor tesz, ha a nyilatkozat hiányában az adóév egészére vonatkozóan keletkező befizetési különbözet a 10 ezer forintot meghaladná. Ha a fiatal a (3d) bekezdés szerint nem tesz nyilatkozatot, és a nyilatkozata hiányában keletkező befizetési különbözet az adóévben a 10 ezer forintot meghaladja, a befizetési különbözet után a fiatal az adóévre vonatkozó bevallásában külön feltüntetve 12 százalék különbözeti-bírságot állapít meg, amelyet a személyi jövedelemadó-fizetési kötelezettségre vonatkozó rendelkezések szerint fizet meg.
+(4a) A fiatal a (3c) bekezdés szerinti nyilatkozatot – megjelölve abban azt az összeget, amelyre nem kéri a 25 év alatti fiatalok kedvezménye érvényesítését – akkor tesz, ha a nyilatkozat hiányában az adóév egészére vonatkozóan keletkező befizetési különbözet a 10 ezer forintot meghaladná. Ha a fiatal a (3c) bekezdés szerint nem tesz nyilatkozatot, és a nyilatkozata hiányában keletkező befizetési különbözet az adóévben a 10 ezer forintot meghaladja, a befizetési különbözet után a fiatal az adóévre vonatkozó bevallásában külön feltüntetve 12 százalék különbözeti-bírságot állapít meg, amelyet a személyi jövedelemadó-fizetési kötelezettségre vonatkozó rendelkezések szerint fizet meg.
 
-(4b) A 30 év alatti anya a (3g) bekezdés szerinti nyilatkozatát visszavonja, ha a visszavonás hiányában az adóév egészére vonatkozóan keletkező befizetési különbözet a 10 ezer forintot meghaladná. Ha a 30 év alatti anya nem tesz visszavonó nyilatkozatot, és a visszavonás hiányában keletkező befizetési különbözet az adóévben a 10 ezer forintot meghaladja, a befizetési különbözet után a 30 év alatti anya az adóévre vonatkozó bevallásában külön feltüntetve 12 százalék különbözeti bírságot állapít meg, amelyet a személyi jövedelemadó-fizetési kötelezettségre vonatkozó rendelkezések szerint fizet meg.
+(4b) A három vagy több gyermeket nevelő anya, a 40 év alatti, két gyermeket nevelő anya vagy a 30 év alatti anya a (3b) bekezdés szerinti nyilatkozatát visszavonja, ha a visszavonás hiányában az adóév egészére vonatkozóan keletkező befizetési különbözet az 50 ezer forintot meghaladná. Ha az anya nem tesz visszavonó nyilatkozatot, és a visszavonás hiányában keletkező befizetési különbözet az adóévben az 50 ezer forintot meghaladja, a befizetési különbözet után az anya az adóévre vonatkozó bevallásában külön feltüntetve 12 százalék különbözeti bírságot állapít meg, amelyet a személyi jövedelemadó-fizetési kötelezettségre vonatkozó rendelkezések szerint fizet meg.
 
 (5) Az adóelőleg-levonásra kötelezett kifizető a kifizetést megelőzően tájékoztatja a magánszemélyt az adóelőleg-nyilatkozat lehetőségéről és az adott vagy nem adott nyilatkozat következményeiről.
 
 ### A fizetendő adóelőleg
 
-49. § (1) Az adóelőleg a 47. § szerint megállapított adóelőleg-alap – a négy vagy több gyermeket nevelő anyák kedvezményét, a három gyermeket nevelő anyák kedvezményét, a két gyermeket nevelő anyák kedvezményét, a 30 év alatti anyák kedvezményét, a csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményét, a 25 év alatti fiatalok kedvezményét, a személyi kedvezményt, az első házasok kedvezményét, a családi kedvezményt érvényesítő magánszemély esetében az adóévben az adóelőleg megállapításánál általa vagy más jogosult által korábban még nem érvényesített kedvezménnyel csökkentett adóelőleg-alap – összege után az e törvény 8. §-a szerinti adómértékkel számított összeg, figyelemmel a (3) és (4) bekezdésben foglalt rendelkezésekre is.
+49. § (1) Az adóelőleg a 47. § szerint megállapított adóelőleg-alap összege után a 8. § szerinti adómértékkel számított összeg, figyelemmel a (2)–(7) bekezdésben foglalt rendelkezésekre és a 48. § rendelkezései alapján tett adóelőleg-nyilatkozatra is.
 
-(1a) A négy vagy több gyermeket nevelő anyák kedvezményét érvényesítő magánszemély a 29/D. § (2) bekezdése szerinti, a csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményét érvényesítő magánszemély a csecsemőgondozási díj, a gyermekgondozási díj és az örökbefogadói díj kedvezményéről szóló 2025. évi XVI. törvény szerinti, a három gyermeket nevelő anyák kedvezményét érvényesítő magánszemély a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény 1. § (2) bekezdése szerinti, a két gyermeket nevelő anyák kedvezményét érvényesítő magánszemély a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény 1. § (2) bekezdése szerinti, a 30 év alatti anyák kedvezményét érvényesítő magánszemély a 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény 1. § (3) bekezdése szerinti – kedvezményre jogosító – jövedelmének adóelőleg-alapja más kedvezménnyel nem csökkenthető. A családi kedvezmény adóelőleg-alap terhére nem érvényesíthető értékének az e törvény 8. §-a szerinti adómértékkel meghatározott összege a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként vehető igénybe.
+(2) A bér kifizetője az adóelőleg levonásánál figyelembe veszi a havi adójóváírást, amely a jogosultsági hónapban
 
-(2)
+- a) a bér 6 százaléka, ha a magánszemély jogosultsági hónapban megszerzett bére legfeljebb a minimálbér,
+- b) a minimálbér 6 százaléka csökkentve a minimálbér összegét meghaladó bér 6 százalékával, ha a magánszemély jogosultsági hónapban megszerzett bére meghaladja a minimálbért.
 
-(3) Az adóelőleg-levonásra kötelezett kifizető (ideértve az adóelőleget megállapító munkáltatót is) az állami adó- és vámhatósághoz bejelentett módszerrel állapítja meg az adóelőleget, ha ez által az adóévi adó megállapításánál jelentkező adókülönbözet mérsékelhető. Nem kell bejelentést tenni olyan módszer választása esetén, amelyet a számítástechnikai program kidolgozója az állami adó- és vámhatósághoz bejelentett.
+(3) Az adójóváírást, a 44. § a)–f) pontja szerinti kedvezményt érvényesítő, valamint a gyermekgondozási díjban részesülő magánszemély az általa fizetendő adó hiányában nem érvényesíthető családi kedvezményt vagy annak nem érvényesíthető részét a Tbj. szerinti szabályok alkalmazásával családi járulékkedvezményként veheti igénybe.
 
-(4) Az egyéni vállalkozó által negyedévenként fizetendő adóelőleg
+(4) Az adóelőleg-levonásra kötelezett kifizető (ideértve az adóelőleget megállapító munkáltatót is) az állami adó- és vámhatósághoz bejelentett módszerrel állapítja meg az adóelőleget, ha ezáltal az adóévi adó megállapításánál jelentkező adókülönbözet mérsékelhető. Nem kell bejelentést tenni olyan módszer választása esetén, amelyet a számítástechnikai program kidolgozója az állami adó- és vámhatósághoz bejelentett.
+
+(5) Az egyéni vállalkozó által negyedévenként fizetendő adóelőleg
 
 - a) a negyedévben elszámolt vállalkozói kivét után az (1) bekezdés szerint megállapított összeg;
 - b) a vállalkozói adóelőleg-alap után számított vállalkozói személyi jövedelemadónak az a része, amely meghaladja
   - ba) a vállalkozói bevétel alapján az egyéni vállalkozó által az adóévre már megállapított adóelőleg(ek), valamint
-  - bb) az egyéni vállalkozót – az adóévben már megfizetett, igazolt kamat alapján – a negyedév végéig megillető kisvállalkozások adókedvezménye
+  - bb) az egyéni vállalkozót – az adóévben már megfizetett, igazolt kamat alapján – a negyedév végéig megillető kisvállalkozások adókedvezménye összegét
 
-összegét azzal, hogy a vállalkozói személyi jövedelemadó-előleg az adóelőleg-alap 9 százaléka.
+azzal, hogy a vállalkozói személyi jövedelemadó-előleg az adóelőleg-alap 9 százaléka.
 
-(5)
+(6) Ha az egyéni vállalkozó családi járulékkedvezményt kíván igénybe venni, akkor – saját döntése alapján, az e fejezetben előírtaktól eltérően – a vállalkozói kivét és az átalányban megállapított jövedelem adóelőlegét havi bontásban negyedévente állapítja meg és vallja be az adózás rendjéről szóló törvény szerinti bevallásban.
 
-(6) Ha az egyéni vállalkozó családi járulékkedvezményt kíván igénybe venni, akkor – saját döntése alapján, az e fejezetben előírtaktól eltérően – a vállalkozói kivét adóelőlegét havonta, az átalányban megállapított jövedelem adóelőlegét negyedévente állapítja meg és vallja be az adózás rendjéről szóló törvény szerinti adó- és járulékbevallásban.
-
-(7) Amennyiben a négy vagy több gyermeket nevelő anyának minősülő magánszemély, a három gyermeket nevelő anyák kedvezményére, a két gyermeket nevelő anyák kedvezményére, valamint a 30 év alatti anyák kedvezményére jogosult magánszemély kedvezményre való jogosultsága az adott negyedév egészében nem áll fenn, és az adott negyedévi, jogosultsági időszakban megszerzett, összevont adóalapba tartozó önálló tevékenységből származó jövedelmének adóelőleg-alapja másként nem állapítható meg, azt az adott negyedévi önálló tevékenységből származó jövedelem adóelőleg-alapjának a jogosultsági időszak hónapjával (hónapjaival) arányos részeként kell figyelembe venni.
-
-(8) Amennyiben a fiatalnak a 25 év alatti fiatalok kedvezményére való jogosultsága az adott negyedév egészében nem áll fenn, és az adott negyedévi jogosultsági hónapban (hónapokban) megszerzett, összevont adóalapba tartozó önálló tevékenységből származó jövedelmének adóelőleg-alapja másként nem állapítható meg, azt az adott negyedévi önálló tevékenységből származó jövedelem adóelőleg-alapjának a negyedév jogosultsági hónapjával (hónapjaival) arányos részeként kell figyelembe venni.
+(7) Amennyiben a magánszemélynek a 44. § (1) bekezdés a)–e) pontja szerinti kedvezményre való jogosultsága az adott negyedév egészében nem áll fenn, és az adott negyedévi jogosultsági hónapban (hónapokban) megszerzett, összevont adóalapba tartozó, önálló tevékenységből származó jövedelmének adóelőleg-alapja másként nem állapítható meg, azt az adott negyedévi önálló tevékenységből származó jövedelem adóelőleg-alapjának a negyedév jogosultsági hónapjával (hónapjaival) arányos részeként kell figyelembe venni.
 
 ## HARMADIK RÉSZ — EGYES KÜLÖN ADÓZÓ JÖVEDELMEK
 
@@ -1527,7 +1580,7 @@ adott készletek szokásos piaci értéke.
   - ca) a szolgáltatást nyújtó nyilatkozik arról, hogy a szolgáltatást nem belföldi illetőségű adózótól, külföldi vállalkozó belföldi telephelyétől vagy a személyi jövedelemadóról szóló törvény szerinti egyéni vállalkozótól megrendelt kutatási és kísérleti fejlesztési szolgáltatás igénybevételével teljesítette,
   - cb) az elszámolás nem támogatásból származó bevétellel szemben történt;
 
-a felsőoktatási intézmény, a Magyar Tudományos Akadémia, a HUN-REN Magyar Kutatási Hálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely (ideértve az Európai Unió tagállamának vagy az Európai Gazdasági Térségről szóló megállapodásban részes államnak a megfelelő szervezetét is) és az egyéni vállalkozó által írásban kötött szerződés alapján az egyéni vállalkozó tevékenységi körében közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén az egyéni vállalkozó az előző rendelkezés alkalmazásakor az ott meghatározott összeg háromszorosát veheti (de legfeljebb 50 millió forintot vehet) figyelembe, amelynek a (9)–(10) bekezdés szerinti adókulccsal számított értéke az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett csekély összegű (de minimis) támogatásnak minősül;
+a felsőoktatási intézmény, a Magyar Tudományos Akadémia, a Magyar Tudományos Akadémia Kutatóhálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely (ideértve az Európai Unió tagállamának vagy az Európai Gazdasági Térségről szóló megállapodásban részes államnak a megfelelő szervezetét is) és az egyéni vállalkozó által írásban kötött szerződés alapján az egyéni vállalkozó tevékenységi körében közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén az egyéni vállalkozó az előző rendelkezés alkalmazásakor az ott meghatározott összeg háromszorosát veheti (de legfeljebb 50 millió forintot vehet) figyelembe, amelynek a (9)–(10) bekezdés szerinti adókulccsal számított értéke az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett csekély összegű (de minimis) támogatásnak minősül;
 
 - d) a 250 főnél kevesebb alkalmazottat foglalkoztató egyéni vállalkozónál legfeljebb a (12) bekezdésben meghatározott összeggel (a továbbiakban: kisvállalkozói kedvezmény), azzal, hogy az egyéni vállalkozó által az adóévben érvényesített kisvállalkozói kedvezmény és a (9)–(10) bekezdésben meghatározott adókulcs szorzata az állami támogatásokra irányadó rendelkezések alkalmazásában az egyéni vállalkozó választása szerint
   - da) agrár csoportmentességi (ABER) támogatásnak vagy mezőgazdasági csekély összegű (de minimis) támogatásnak minősül, ha a beruházás elsődleges mezőgazdasági termelést szolgál,
@@ -2137,6 +2190,97 @@ veszi figyelembe.
 
 (12) E § alkalmazásában az átadott vagyonelemmel azonos megjelenési formában történő bevételjuttatásnak minősül, ha a juttatásban részesülő magánszemély ugyanazt a vagyonelemet szerzi meg, amelyet az átadó bizalmi vagyonkezelésbe rendelt, magánalapítvány tulajdonába adott, elhasználódó vagyonelem esetében a már meglévő használhatóságot biztosító karbantartást, javítást is ideértve.
 
+### Az adóügyi illetőség változásából származó jövedelem
+
+65/D. § (1) A belföldi adóügyi illetőségű magánszemély a belföldi illetőségének megszűnése esetén az illetőségváltással érintett eszköz (a továbbiakban: illetőségváltási eszköz) – a (6) bekezdés d) pontja szerinti illetőségváltási eszköz kivételével – esetében az eszköz ellenérték fejében történő átruházására, beváltására, visszaváltására, visszafizetésére, bevonására, megszűnésére vagy más módon történő realizálására (a továbbiakban együtt: realizálás) e törvény szerint irányadó jövedelemmegállapítási szabályok megfelelő alkalmazásával nem realizált pozitív vagy negatív eszközérték-különbözetet kell megállapítani. Bevételnek az illetőség megszűnését megelőző napra megállapított szokásos piaci értéket kell tekinteni.
+
+(2) Illetőségváltásból származó jövedelmet akkor kell megállapítani, ha
+
+- a) a magánszemély az illetőség megszűnését megelőző tíz évben összesen legalább öt évig belföldi illetőségű volt, és
+- b) az illetőségváltási eszközök együttes szokásos piaci értéke az illetőség megszűnését megelőző napon meghaladja az 500 000 000 forintot, vagy a magánszemély tulajdonában álló, legalább 20 százalékos mértékű vagyoni részesedés szokásos piaci értéke legalább 250 000 000 forint, és
+- c) az illetőség megszűnése következtében Magyarországnak az illetőségváltási eszköz későbbi realizálásából származó jövedelem adóztatására fennálló joga megszűnik vagy korlátozottá válik.
+
+(3) A (2) bekezdés a) pontjának alkalmazásában a belföldi illetőség fennállásának a vizsgált tízéves időszakra eső, egymástól elkülönülő időtartamait össze kell számítani. Az időtartam megállapítása során a belföldi illetőség fennállásának kezdőnapját és utolsó napját is figyelembe kell venni.
+
+(4) Nem kell illetőségváltásból származó jövedelmet megállapítani azon illetőségváltási eszköz tekintetében, amelynek későbbi átruházásából vagy más módon történő realizálásából származó jövedelem adóztatására Magyarország az illetőség megszűnését követően is az illetőség megszűnését megelőzővel azonos terjedelemben jogosult, továbbá azon eszköz tekintetében, amely az illetőség megszűnését követően is a magánszemély belföldi telephelyéhez tartozik.
+
+(5) Az (1) bekezdés szerinti realizálás és az illetőségváltásból származó jövedelem megszerzésének időpontja az illetőség megszűnését megelőző nap.
+
+(6) E § és a 65/E. § alkalmazásában illetőségváltási eszköz
+
+- a) az értékpapír,
+- b) a külföldi jog alapján létrejött, jogi személyiséggel rendelkező vagy azzal nem rendelkező szervezetben fennálló, értékpapírnak nem minősülő vagyoni részesedés, ideértve a tagsági, tulajdoni és nyereségrészesedési jogot is,
+- c) az a) vagy b) pont szerinti eszköz megszerzésére, jegyzésére, átváltására vagy átruházására vonatkozó opció (vételi, jegyzési, átváltási, eladási vagy más hasonló jog), amely forgalomképes vagy egyébként értékkel bír, valamint az ilyen eszközhöz kapcsolódó, származtatott pénzügyi eszközben fennálló pozíció,
+- d) az a) vagy b) pont szerinti eszköz alapján jóváhagyott osztalékból, valamint az ilyen eszközhöz kapcsolódó tőkekivonásból, vagy más vagyonkiadásból származó, az illetőség megszűnését megelőző napon már fennálló, összegében meghatározott, de még nem teljesített követelés, feltéve, hogy az annak alapjául szolgáló bevételt a magánszemély e törvény szerint még nem szerezte meg,
+- e) a kriptoeszköznek minősülő eszköz.
+
+(7) A (6) bekezdés d) pontja szerinti követelés esetében az illetőségváltásból származó jövedelmet a követelés alapjául szolgáló bevételből – az e törvény szerint irányadó jövedelemmegállapítási szabályok megfelelő alkalmazásával – úgy kell meghatározni, mintha a magánszemély a bevételt az illetőség megszűnését megelőző napon megszerezte volna. Az így megállapított pozitív jövedelmet a (10) bekezdés alkalmazásában az (1) bekezdés szerinti pozitív különbözetnek kell tekinteni. A (2) bekezdés c) pontja és a (4) bekezdés alkalmazásában az adóztatási jog fennmaradását a követelés alapjául szolgáló jövedelem tekintetében kell vizsgálni. A követelés teljesítése a 65/E. § (4) bekezdés a) pontja szerinti realizálásnak minősül, az ennek során teljesített kifizetést a 65/E. § (4) bekezdés c) pontja alkalmazásában nem kell figyelembe venni. Ha a követelés alapján később megszerzett bevétel e törvény szerint Magyarországon adóköteles, az ugyanazon bevételhez kapcsolódó illetőségváltásból származó jövedelem után ténylegesen megfizetett adót legfeljebb az ugyanazon bevétel után fizetendő adó összegéig megfizetett adóként kell figyelembe venni.
+
+(8) Nem minősül illetőségváltási eszköznek a készpénz, a fizetési számlán fennálló pénzkövetelés, valamint a bankbetét. Nem minősül illetőségváltási eszköznek továbbá a nyugdíj-előtakarékossági számlán nyilvántartott pénzeszköz és befektetési eszköz, valamint a 67/B. § szerinti tartós befektetési szerződés alapján vezetett lekötési nyilvántartásban az illetőség megszűnését megelőző napon szereplő eszköz.
+
+(9) Nem kell az illetőségváltásból származó jövedelem megállapításánál figyelembe venni azt az illetőségváltási eszközt, amelynek az illetőség megszűnését megelőző napon történő tényleges realizálásából származó jövedelem e törvény alapján adómentes lenne, vagy amelynek realizálása esetén e törvény kifejezett rendelkezése alapján, a realizálásból származó nyereség vagy veszteség összegétől függetlenül, jövedelmet nem kellene megállapítani. E bekezdés alkalmazásában a 77/A. § (7) bekezdés b) pontja szerinti adómentességet nem lehet figyelembe venni.
+
+(10) Az illetőségváltásból származó jövedelem az (1) bekezdés alapján az egyes illetőségváltási eszközökre megállapított pozitív különbözetek, valamint a (7) bekezdés alapján megállapított jövedelmek együttes összege, csökkentve az e bekezdés szerint figyelembe vehető negatív különbözetekkel. Az (1) bekezdés szerinti negatív különbözet kizárólag az ugyanazon, e törvény szerinti jövedelemkategóriába tartozó illetőségváltási eszközök pozitív különbözeteivel szemben, és csak olyan mértékben vehető figyelembe, amilyen mértékben az adott jövedelemkategóriára irányadó rendelkezések az eszközök tényleges realizálása esetén a veszteségnek a nyereséggel szembeni elszámolását lehetővé tennék. Az így figyelembe vett negatív különbözetet az érintett jövedelemkategóriába tartozó pozitív különbözetet eredményező eszközök között azok pozitív különbözete arányában kell elszámolni. Ha az illetőségváltási eszköz kedvezményezett részesedéscsere keretében megszerzett értékpapír, amelyre a magánszemély a 77/A. § (7) bekezdés b) pontja alapján az ügylet időpontjában adómentességet választott, az illetőségváltásból származó jövedelem megállapítása során az értékpapír megszerzésére fordított értékeként a 77/A. § (8) bekezdés b) pontja szerinti értéket kell figyelembe venni. A szerzési értéket és az elszámolható költséget a magánszemély igazolja; igazolás hiányában az igazolatlan összeg nem vehető figyelembe.
+
+(11) Az illetőségváltásból származó jövedelmet és az az után fizetendő adót a magánszemély az illetőségváltás adóévére vonatkozó bevallásában, illetőségváltási eszközönkénti kimutatással állapítja meg és vallja be. A magánszemély az így megállapított adót – a 65/E. § szerinti részletfizetés vagy fizetési halasztás hatálya alá tartozó adó kivételével – az ezen adóévre vonatkozó bevallás benyújtására előírt határidőig fizeti meg. Az illetőségváltásból származó jövedelem és az az után fizetendő adó esetében az adózás rendjéről szóló törvény 148. §-át nem kell alkalmazni.
+
+(12) E § alkalmazásában a 3. § 9. pontjának a tőzsdén nem forgalmazott részvény, vagyoni betét, üzletrész és más hasonló, tagsági jogot megtestesítő vagyoni részesedés szokásos piaci értékére vonatkozó rendelkezése alkalmazása során a vagyoni részesedés megszerzésének alapjául szolgáló szerződés megkötésének, illetve jogügylet létrejöttének napja alatt az illetőség megszűnését megelőző napot kell érteni.
+
+(13) Ha a magánszemély az illetőségváltási eszközre jutó, illetőségváltásból származó jövedelem után megállapított adót teljes egészében megfizette, és az adót nem térítették vissza, az illetőségváltási eszköz későbbi realizálásából származó, e törvény szerint adóköteles jövedelem megállapítása során az eszköz megszerzésére fordított értékeként az illetőség megszűnését megelőző napra megállapított szokásos piaci értéket kell figyelembe venni.
+
+65/E. § (1) Ha a magánszemély az adóügyi illetőségét részletfizetésre jogosító államba helyezi át és a másik államban fennálló illetőségét az illetékes külföldi hatóság (adóhatóság) által a magyarországi adóbevallás benyújtásáig kiállított illetőségigazolással igazolja, kérelmére a 65/D. § szerint megállapított adót hét éven keresztül, évente egyenlő részletekben fizetheti meg. A részletfizetés kamatmentes. A részletfizetés feltétele, hogy a magánszemély az illetőségváltásból származó jövedelmet és a fizetendő adót határidőben bevallja, továbbá az illetőségváltási eszközönkénti kimutatást benyújtsa. A részletfizetés iránti kérelmet az illetőségváltás adóévére vonatkozó személyijövedelemadó-bevallás benyújtására előírt határidőig kell előterjeszteni. E § alkalmazásában részletfizetésre jogosító állam az Európai Unió tagállama, valamint az Európai Gazdasági Térségről szóló megállapodásban részes más állam.
+
+(2) Az (1) bekezdés szerinti részletfizetés esetén az első részlet az illetőségváltás adóévére vonatkozó személyijövedelemadó-bevallás benyújtására előírt határidőben, a további részletek évente, május 20-án esedékesek.
+
+(3) A részletfizetés, illetve az e § szerinti fizetési halasztás időtartama alatt a magánszemély évente, az adóévet követő év május 20-áig tájékoztatja az állami adó- és vámhatóságot az aktuális lakóhelyéről és államáról, az adóügyi illetőségéről, valamint arról, hogy az illetőségváltási eszköz továbbra is a tulajdonában áll-e, illetve az illetőségváltási eszköznek minősülő jog vagy követelés fennáll-e, továbbá a tájékoztatáshoz csatolja a másik államban fennálló illetőségéről kiállított illetőségigazolást. A (11) bekezdés szerinti fizetési halasztás esetén a magánszemély a külföldi munkavégzés fennállását és várható befejezési időpontját a foglalkoztató vagy a kiküldő szerv által kiállított okirattal is igazolja. A magánszemély a még meg nem fizetett adó (4) bekezdés szerinti esedékessé válását eredményező körülményt annak bekövetkezésétől számított 30 napon belül bejelenti az állami adó- és vámhatóságnak. A (11) bekezdés szerinti fizetési halasztás esetén az e bekezdés harmadik mondatában meghatározott bejelentési kötelezettséget nem kell teljesíteni.
+
+(4) A megállapított adó meg nem fizetett része az (5) bekezdésben meghatározott összegben esedékessé válik, ha
+
+- a) az illetőségváltási eszköz részben vagy egészben realizálódik,
+- b) a magánszemély az illetőségváltási eszközt részben vagy egészben ingyenesen átruházza,
+- c) az illetőségváltási eszköznek minősülő vagyoni részesedéshez kapcsolódóan az illetőség megszűnését követően teljesített osztalékfizetés, tőkekivonás vagy más vagyonkiadás együttes összege meghaladja a vagyoni részesedés illetőség megszűnését megelőző napra megállapított szokásos piaci értékének 25 százalékát,
+- d) a részletfizetésre jogosító államban illetőséget szerző magánszemély később olyan külföldi államban válik adóügyi illetőségűvé, amely részletfizetésre nem jogosító állam,
+- e) a magánszemély a (3) bekezdés szerinti tájékoztatási vagy bejelentési kötelezettségét az állami adó- és vámhatóság felszólításában meghatározott, legalább 30 napos póthatáridőben sem teljesíti,
+- f) a magánszemély az esedékes adórészletet határidőben nem fizeti meg, vagy
+- g) a magánszeméllyel szemben a természetes személyek adósságrendezéséről szóló törvény szerinti adósságrendezési vagy külföldön fizetésképtelenségi eljárás indul.
+
+(5) A (4) bekezdés a) vagy b) pontja szerinti esetben az érintett eszközrészre jutó, még meg nem fizetett adó válik esedékessé. A (4) bekezdés c) pontja szerinti esetben az adott illetőségváltási eszközre jutó, még nem esedékes és meg nem fizetett adó az összesített értékkivonás 25 százalékos értékhatárt meghaladó, e jogcímen korábban még figyelembe nem vett részének az illetőségváltási eszköz illetőség megszűnését megelőző napra megállapított szokásos piaci értékéhez viszonyított arányában válik esedékessé, legfeljebb azonban az adott eszközre jutó, még nem esedékes és meg nem fizetett adó összegéig. Az így esedékessé váló adóval a részletfizetés esetén később esedékes éves részleteket arányosan csökkenteni kell. A (4) bekezdés d)–g) pontja szerinti esetekben a teljes még meg nem fizetett adó esedékessé válik.
+
+(6) A (4) bekezdés a) vagy b) pontja szerinti esetben, ha az illetőségváltási eszköz realizálása során e törvény szerint figyelembe veendő bevétel, illetve ingyenes átruházás esetén az átruházás időpontjára megállapított szokásos piaci érték alacsonyabb az illetőség megszűnését megelőző napra megállapított szokásos piaci értéknél, az adott eszközre jutó adót az értékcsökkenés figyelembevételével újra kell számítani. Az értékcsökkenés csak annyiban vehető figyelembe, amennyiben azt a magánszemély illetősége szerinti állam az ugyanazon eszközhöz kapcsolódó jövedelem vagy veszteség megállapításánál nem vette és később sem veszi figyelembe. Az illetőségváltásból származó jövedelem e bekezdés alkalmazásával nem lehet kevesebb nullánál.
+
+(7) A magánszemély halálával az adónak a halál időpontjában még nem esedékes része megszűnik. A halál időpontjáig megfizetett adó nem jár vissza. E rendelkezés nem érinti a halált megelőzően egyösszegben esedékessé vált adót.
+
+(8) Ha a (4) bekezdés szerinti körülmény a 65/D. § (11) bekezdésében meghatározott adófizetési határidőig következik be, az ennek alapján esedékessé váló adót az ott meghatározott határidőig kell megfizetni. Ha a (4) bekezdés szerinti körülmény ezt követően következik be, az ennek alapján esedékessé váló adót a körülmény bekövetkezésétől számított 30 napon belül kell megfizetni. A (12) bekezdés szerinti fizetési halasztás megszűnése esetén a meg nem fizetett adót a (12) bekezdésben meghatározott szabályok szerint kell megfizetni.
+
+(9) Ha a magánszemély az adóügyi illetőségét részletfizetésre jogosító államba helyezi át, azonban a belföldi adóügyi illetőségének megszűnésétől számított hét éven belül ismét belföldi adóügyi illetőségűvé válik, az illetőségváltásból származó jövedelem után megállapított adókötelezettsége az érintett illetőségváltási eszköz, illetve annak megtartott része tekintetében megszűnik, feltéve, hogy
+
+- a) a magánszemély az illetőségváltási eszközt, illetve annak érintett részét időközben nem realizálta, és azt vállalkozási tevékenysége körébe sem vonta, valamint
+- b) Magyarországnak az illetőségváltási eszköz realizálásából származó jövedelem adóztatására fennálló joga legalább az illetőség megszűnését megelőzővel azonos terjedelemben helyreáll.
+
+Az adókötelezettség az illetőségváltási eszközhöz kapcsolódóan teljesített osztalékfizetés, tőkekivonás vagy más vagyonkiadás együttes összegének az eszköz illetőség megszűnését megelőző napra megállapított szokásos piaci értéke 25 százalékát meghaladó részével az említett szokásos piaci értékhez viszonyított arányában – legfeljebb azonban az adott eszközre jutó adó teljes összegéig – nem szűnik meg. Az e jogcímen korábban esedékessé vált adórészt az így fennmaradó adókötelezettség részeként kell figyelembe venni.
+
+(10) A (9) bekezdés szerinti adókötelezettség-megszűnés attól függetlenül alkalmazandó, hogy a magánszemély az (1) bekezdés szerinti részletfizetést igénybe vette-e. A (9) bekezdés vagy a (12) bekezdés szerinti adókötelezettség-megszűnés esetén az állami adó- és vámhatóság az érintett adókötelezettségre korábban megfizetett adót visszatéríti.
+
+(11) Ha a magánszemély az adóügyi illetőségét részletfizetésre jogosító államba azért helyezi át, mert belföldön fennálló foglalkoztatásra irányuló jogviszonyához kapcsolódóan a magánszemélytől és közeli hozzátartozójától független foglalkoztatója vagy az arra jogosult szerv az illetőség megszűnését megelőzően, írásban, határozott időre külföldi munkavégzésre kiküldte, kirendelte vagy vezényelte, ideértve a tartós külszolgálatra történő kihelyezést is, a magánszemély kérelmére az (1) bekezdés szerinti részletfizetés éves részleteinek megfizetését az illetőség megszűnésétől számított legfeljebb hét évig el kell halasztani. A fizetési halasztás kamatmentes. A fizetési halasztás időtartama alatt az illetőségváltási eszköz realizálása, vagy vállalkozási tevékenység körébe vonása nem eredményezi az adó esedékessé válását.
+
+(12) A (9) bekezdéstől eltérően, ha a magánszemély a (11) bekezdés szerinti külföldi munkavégzés időtartama alatt vagy annak megszűnésétől számított 90 napon belül, de legkésőbb belföldi adóügyi illetőségének megszűnésétől számított hét éven belül ismét belföldi adóügyi illetőségűvé válik, az illetőségváltásból származó jövedelem után megállapított adókötelezettsége megszűnik. Az adókötelezettség megszűnését az illetőségváltási eszköz időközbeni realizálása, vagy vállalkozási tevékenység körébe vonása nem zárja ki. Ha a magánszemély az e bekezdésben meghatározott feltételekkel nem válik ismét belföldi adóügyi illetőségűvé, a fizetési halasztás a külföldi munkavégzés megszűnésétől számított 90 nap elteltével megszűnik, és a magánszemély a fizetési halasztás megszűnését követően esedékessé váló éves részleteket a (2) bekezdésben meghatározott határidőkben fizeti meg. A fizetési halasztás időtartamára eső, meg nem fizetett éves részletek nem válnak visszamenőleg esedékessé; azokat a magánszemély a (2) bekezdés szerinti utolsó éves részlet esedékességekor, ha pedig a fizetési halasztás ezen időpontban még fennáll, annak megszűnését követő 30. napon, egy összegben fizeti meg. Ha a fizetési halasztás a belföldi adóügyi illetőség megszűnésétől számított hét év elteltével ér véget, a még meg nem fizetett adó a hétéves időtartam lejártát követő 30. napon, de legkorábban a (2) bekezdés szerinti utolsó éves részlet esedékességekor válik esedékessé.
+
+(13) A (11) bekezdés szerinti fizetési halasztás feltétele, hogy a magánszemély az illetőségváltásból származó jövedelmet és a fizetendő adót határidőben bevallja, az illetőségváltási eszközönkénti kimutatást benyújtsa, a másik államban fennálló adóügyi illetőségét az illetékes külföldi hatóság által kiállított illetőségigazolással igazolja, valamint a külföldi munkavégzés elrendelését, időtartamát és alapjául szolgáló foglalkoztatási jogviszonyt a foglalkoztató vagy a kiküldő szerv által kiállított okirattal igazolja. A fizetési halasztás iránti kérelmet az illetőségváltás adóévére vonatkozó személyijövedelemadó-bevallás benyújtására előírt határidőig kell előterjeszteni. A magánszemély a külföldi munkavégzés megszűnését, meghosszabbítását, valamint a belföldi adóügyi illetőségének ismételt keletkezését 30 napon belül bejelenti az állami adó- és vámhatóságnak. E § alkalmazásában a foglalkoztató nem minősül függetlennek, ha abban a magánszemély vagy közeli hozzátartozója közvetlenül vagy közvetve tulajdoni részesedéssel vagy szavazati joggal rendelkezik, vagy a kiküldetés elrendelésére meghatározó befolyást gyakorolhat. A (11) bekezdés szerinti fizetési halasztás iránti kérelem az (1) bekezdés szerinti részletfizetés iránti kérelemnek is minősül. A (11) bekezdés szerinti fizetési halasztás időtartama alatt a (2) bekezdés szerinti éves részletek nem esedékesek, továbbá a (4) bekezdés rendelkezéseit nem kell alkalmazni.
+
+65/F. § (1) A 65/D–65/E. § alkalmazásában a magánszemély illetőségváltási eszközének kell tekinteni a bizalmi vagyonkezelési jogviszony alapján kezelt vagyonba, magánalapítvány részére, valamint az ezeknek megfelelő külföldi vagyonkezelési struktúrába általa átadott, a 65/D. § (6) bekezdése szerinti illetőségváltási eszközt, ha az eszköz a magánszemély belföldi adóügyi illetőségének megszűnését megelőző napon az érintett vagyonkezelési struktúra részét képezi, és a magánszemély annak kezelésére, befektetésére, hasznosítására vagy kiadására vonatkozó meghatározó döntésekre közvetlenül vagy közvetve meghatározó befolyást gyakorol.
+
+(2) Az (1) bekezdés szerinti meghatározó befolyás fennállását az eset összes körülménye alapján kell megítélni, különösen arra figyelemmel, hogy a magánszemély közvetlenül vagy közvetve jogosult-e a vagyonkezelő kijelölésére vagy visszahívására, a kezelt vagyon befektetésére vagy értékesítésére vonatkozó lényeges döntések meghozatalára, jóváhagyására vagy megakadályozására, a kedvezményezettek körének meghatározására vagy módosítására, illetve a vagyonkiadásról való döntésre.
+
+(3) Az (1) bekezdés alkalmazásában kizárólag az eredetileg átadott, a belföldi adóügyi illetőség megszűnését megelőző napon azonosíthatóan, azonos megjelenési formában fennálló illetőségváltási eszközt kell figyelembe venni. Az eszköz értékesítéséből vagy más módon történő realizálásából származó ellenértéket, valamint az annak felhasználásával megszerzett vagy az eszköz helyébe lépő más vagyontárgyat e § alapján nem kell a magánszemélyhez rendelni.
+
+(4) A 65/D. § (2) bekezdés b) pontjának alkalmazásában a magánszemély közvetlen tulajdonában álló és az e § szerint hozzá rendelt illetőségváltási eszközök szokásos piaci értékét együttesen kell figyelembe venni. A legalább 20 százalékos mértékű vagyoni részesedésre vonatkozó feltétel megállapításakor a magánszemély közvetlen tulajdonában álló és az e § szerint hozzá rendelt, ugyanazon szervezetben fennálló vagyoni részesedések mértékét és szokásos piaci értékét össze kell számítani.
+
+(5) Az (1) bekezdés szerint a magánszemélyhez rendelt illetőségváltási eszköz tekintetében az illetőségváltásból származó jövedelmet a 65/D. § alkalmazásával úgy kell megállapítani, hogy kizárólag e jövedelem és a fizetendő adó megállapítása szempontjából figyelmen kívül kell hagyni az eszköz vagyonátadásával bekövetkezett tulajdonosváltozást. Az eszköz megszerzésére fordított értékeként a magánszemély által az eszköz eredeti megszerzésére fordított, e törvény szerint figyelembe vehető értéket kell alkalmazni.
+
+(6) A 65/D. § (2) bekezdés c) pontjának és (4) bekezdésének alkalmazásában Magyarország adóztatási jogának megszűnését vagy korlátozódását úgy kell megítélni, mintha az (1) bekezdés szerint a magánszemélyhez rendelt illetőségváltási eszköz közvetlenül a magánszemély tulajdonában állna, és annak későbbi realizálásából származó jövedelmet a magánszemély szerezné meg. Az érintett kezelt vagyon vagy magánalapítvány belföldi adóalanyiságának fennmaradása önmagában nem zárja ki az adóztatási jog megszűnésének vagy korlátozódásának megállapítását.
+
+(7) Ha az (1) bekezdés szerinti eszközhöz a 65/C. § alapján nyilvántartott eszközérték-növekmény kapcsolódik, a nyilvántartott eszközérték-növekménynek az illetőségváltásból származó jövedelemmel átfedő része az e jövedelemre jutó adó tényleges megfizetésének arányában vezethető ki a 65/C. § szerinti alapnyilvántartásból. Ha az így figyelembe vett adót utóbb a 65/E. § (10) bekezdése alapján részben vagy egészben visszatérítik, a korábban kivezetett eszközérték-növekményt a visszatérített adó arányában vissza kell vezetni az alapnyilvántartásba.
+
 ### Az osztalékból származó jövedelem
 
 66. § (1) A magánszemély osztalékból, osztalékelőlegből származó bevételének egésze jövedelem. E törvény alkalmazásában (azzal, hogy nem minősül osztaléknak az a)–b) pontban említett jogcímen szerzett bevétel, ha azt a törvény előírásai szerint más jövedelem megállapításánál kell figyelembe venni)
@@ -2288,9 +2432,14 @@ az említett napra vonatkozó állapot szerint kell megállapítani. Amennyiben 
 
 (6) Az e törvény és az adózás rendjéről szóló törvény szerint kifizetőnek minősülő hitelintézet, befektetési szolgáltató
 
-- a) a tartós befektetésből származó jövedelemről, az első befizetés napjáról (a szerződés újrakötése esetén a befizetés napjának minősülő napról), valamint a lekötési időszak megszűnésének vagy megszakításának napjáról a jövedelem keletkezésének adóévét követő év január 31-éig igazolást ad a magánszemélynek,
-- b) az igazolás tartalmáról – a magánszemély nevének, adóazonosító számának feltüntetésével – adatot szolgáltat az állami adó- és vámhatóságnak,
+- a) a tartós befektetésből származó jövedelemről, az első befizetés napjáról (a szerződés újrakötése esetén a befizetés napjának minősülő napról), a szerződés újrakötése esetén a (10) bekezdés alapján befizetésnek minősülő összegről, valamint a lekötési időszak megszűnésének vagy megszakításának napjáról a jövedelem keletkezésének adóévét követő év január 31-éig igazolást ad a magánszemélynek,
+- b) az igazolás tartalmáról – a magánszemély nevének, adóazonosító jelének feltüntetésével – adatot szolgáltat az állami adó- és vámhatóságnak,
 - c) a lekötési nyilvántartásban rögzített osztalékra jogosító értékpapír esetében az osztalékfizetést megelőzően értesíti a kibocsátót, hogy e jövedelemmel összefüggésben adókötelezettség nem terheli.
+
+(6a) Az e törvény és az adózás rendjéről szóló törvény szerint kifizetőnek minősülő hitelintézet, befektetési szolgáltató az adóévet követő év január 31-éig adatot szolgáltat az állami adó- és vámhatóságnak
+
+- a) a magánszemély nevének és adóazonosító jelének feltüntetésével a magánszemély adóévben megkötött tartós befektetési szerződéseiről, a megkötött szerződés típusáról (betéti vagy portfólió típusú), továbbá tartós befektetési szerződésenként a magánszemély által az elhelyezés naptári évében a tartós befektetési szerződés alapján befizetett összegről (lekötött pénzösszegről, ide nem értve a (10) bekezdés alapján befizetésnek minősülő eseteket),
+- b) lekötési átutalás esetén az átadó hitelintézet, befektetési szolgáltató – lekötési utalást indító magánszemélyenként – a (12) bekezdés alapján kiállított lekötési igazolás tartalmáról.
 
 (7) A tartós befektetésből származó jövedelmet a magánszemélynek nem kell bevallania, ha az adójának mértéke nulla százalék. Egyéb esetben az adót a magánszemély az adóbevallásában állapítja meg, és a bevallás benyújtására nyitva álló határidőig fizeti meg.
 
@@ -2419,7 +2568,7 @@ azzal, hogy a szerződés szerint keletkező hozam adókötelezettségére e § 
 
 kell megállapítania és a kifizetésekkel, juttatásokkal összefüggő adó és járulékok bevallására, megfizetésére az adózás rendjéről szóló törvényben előírt módon és határidőre kell bevallania és megfizetnie.
 
-(5a) Ha az adóév folyamán a 70. § (4a) bekezdése szerinti jövedelem meghaladja a 100 millió forintot, a meghaladó rész után a juttatónak a juttatás hónapját magában foglaló negyedév kötelezettségeként adóelőleget kell megállapítania, és azt a kifizetésekkel, juttatásokkal összefüggő adó és járulékok bevallására, megfizetésére az adózás rendjéről szóló törvényben előírt módon és határidőre kell bevallania, valamint megfizetnie. A tevékenységét év közben kezdő juttató adóelőleget nem fizet.
+(5a) Ha az adóév folyamán a 70. § (4a) bekezdése szerinti jövedelem meghaladja az 50 millió forintot, a meghaladó rész után a juttatónak a juttatás hónapját magában foglaló negyedév kötelezettségeként adóelőleget kell megállapítania, és azt a kifizetésekkel, juttatásokkal összefüggő adó és járulékok bevallására, megfizetésére az adózás rendjéről szóló törvényben előírt módon és határidőre kell bevallania, valamint megfizetnie. A tevékenységét év közben kezdő juttató adóelőleget nem fizet.
 
 (5b) A 70. § (4a) bekezdése szerinti jövedelemnek az értékhatárt meghaladó része után keletkező adókötelezettséget a juttatónak az adóévre elszámolt éves összes bevétel megállapítására előírt időpontot követően kell megállapítania, és az elszámolt éves összes bevétel megállapításának hónapját követő negyedév 12. napjáig – az adóév során az (5a) bekezdés szerint megfizetett adóelőleg figyelembevételével – kell a kifizetésekkel, juttatásokkal összefüggő adó és járulékok bevallására, megfizetésére az adózás rendjéről szóló törvényben előírt módon és határidőre bevallania és megfizetnie.
 
@@ -2436,7 +2585,7 @@ kell megállapítania és a kifizetésekkel, juttatásokkal összefüggő adó �
 
 (4) Egyes meghatározott juttatásnak minősül az adóévben reprezentáció és üzleti ajándékok juttatása alapján meghatározott jövedelem azzal, hogy a jövedelem meghatározásánál figyelmen kívül kell hagyni az e törvény előírásai szerint adómentes juttatásokat.
 
-(4a) A 69. § (5a) és (5b) bekezdésétől, valamint a (4) bekezdéstől eltérően mentes az adó alól az étteremben, cukrászdában nyújtott vendéglátás (étel, ital) formájában adott reprezentációs juttatás alapján meghatározott jövedelemnek (juttatás értékének) az adóévben elszámolt éves összes bevétel 1 százalékát, de legfeljebb 100 millió forintot meg nem haladó része. A tevékenységét év közben kezdő vagy megszüntető juttató az értékhatárt a tevékenység folytatásának napjaival arányosan veheti figyelembe.
+(4a) A 69. § (5a) és (5b) bekezdésétől, valamint a (4) bekezdéstől eltérően mentes az adó alól az étteremben, cukrászdában nyújtott vendéglátás (étel, ital) formájában adott reprezentációs juttatás alapján meghatározott jövedelemnek (juttatás értékének) az adóévben elszámolt éves összes bevétel 1 százalékát, de legfeljebb 50 millió forintot meg nem haladó része. A tevékenységét év közben kezdő vagy megszüntető juttató az értékhatárt a tevékenység folytatásának napjaival arányosan veheti figyelembe.
 
 (4b) A (4a) bekezdés alkalmazásában
 
@@ -2445,7 +2594,7 @@ kell megállapítania és a kifizetésekkel, juttatásokkal összefüggő adó �
 - c) elszámolt éves összes bevétel: a kifizető által az adóévre vonatkozó beszámolóban – ide nem értve az összevont (konszolidált) beszámolót – kimutatott (ennek hiányában az adóév utolsó napjára vonatkozó könyvviteli zárlat alapján megállapított) összes bevétel, egyéni vállalkozó esetében az adóévi vállalkozói bevétel;
 - d) étterem: az a vendéglátó üzlet, amelyet a helyi kereskedelmi hatóság a kereskedelmi tevékenységek végzésének feltételeiről szóló kormányrendelet szerinti étterem üzlettípusként vett nyilvántartásba.
 
-(5) Ha a kifizető egyesület, köztestület, egyházi jogi személy, alapítvány (ideértve a közalapítványt is), a (4) bekezdéstől eltérően mentes az adó alól az adóévben reprezentáció és a minimálbér 25 százalékának megfelelő egyedi értéket meg nem haladó üzleti ajándékok juttatása alapján meghatározott jövedelem azon része, amely a közhasznú, illetve cél szerinti tevékenysége érdekében felmerült, az adóévre vonatkozó beszámolóban kimutatott összes ráfordítás 10 százalékát, de legfeljebb az adóévre elszámolt éves összes bevétele 10 százalékát nem haladja meg.
+(5) Ha a kifizető egyesület, köztestület, egyházi jogi személy, alapítvány (ideértve a közalapítványt is), a Magyar Tudományos Akadémia Kutatóhálózat és annak jogi személy szervezeti egységei, a (4) bekezdéstől eltérően mentes az adó alól az adóévben reprezentáció és a minimálbér 25 százalékának megfelelő egyedi értéket meg nem haladó üzleti ajándékok juttatása alapján meghatározott jövedelem azon része, amely a közhasznú, illetve cél szerinti tevékenysége érdekében felmerült, az adóévre vonatkozó beszámolóban kimutatott összes ráfordítás 10 százalékát, de legfeljebb az adóévre elszámolt éves összes bevétele 10 százalékát nem haladja meg.
 
 (5a) A vagyonelem tulajdonba adását nem eredményező vagyoni érték kedvezményezett magánszemély részére történő juttatása – ideértve különösen az ingyenes vagy kedvezményes használat biztosítását – esetén egyes meghatározott juttatásnak minősül az e juttatással összefüggő, a kezelt vagyont, magánalapítványi vagyont terhelő költség, ráfordítás. Az adót a bizalmi vagyonkezelési jogviszony alapján kezelt vagyon, a magánalapítványi vagyon terhére kell elszámolni. E rendelkezést nem kell alkalmazni, ha egyébként a belföldi vagyonelem tulajdonba adásakor az azt megszerző magánszemélynek illetékfizetési kötelezettsége nem keletkezne, külföldi vagyonelem tulajdonba adása esetén pedig a vagyonelem belföldi szerzése esetén nem keletkezne illetékfizetési kötelezettség.
 
@@ -3398,6 +3547,18 @@ veszi figyelembe a személyijövedelemadó-bevallásban.
 
 (5) Az állami adó- és vámhatóság 2028. január 1-jétől valamennyi, bizalmi vagyonkezelési jogviszony alapján kezelt vagyon, magánalapítvány tekintetében ellenőrzést folytat le az adó megállapításához való jog elévülési idején belül.
 
+115. § (1) Az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 67/B. § (6) és (6a) bekezdését első alkalommal a 2027. adóév tekintetében kell alkalmazni, függetlenül attól, hogy a tartós befektetési szerződés megkötésére, újrakötésére vagy a lekötési átutalásra mikor került sor.
+
+(2) Az e törvény és az adózás rendjéről szóló törvény szerint kifizetőnek minősülő hitelintézet, befektetési szolgáltató a 2027. január 1-jén nála fennálló tartós befektetési szerződésekről – ideértve a korábban újrakötött vagy lekötési átutalással érintett szerződéseket is – első alkalommal 2027. június 30-áig szolgáltat adatot az állami adó- és vámhatóságnak. Az első adatszolgáltatás során – a 67/B. § (6a) bekezdés a) pontjától eltérően – az újrakötött tartós befektetési szerződések esetében a 67/B. § (10) bekezdése alapján befizetésnek minősülő összegről is adatot kell szolgáltatni.
+
+(3) Az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel 2027. január 1-jétől módosított 69. § (5a) bekezdését és 70. § (4a) bekezdését a 2027. január 1-jén kezdődő, eltérő üzleti év esetén a 2027-ben kezdődő adóévre elszámolt, étteremben, cukrászdában nyújtott vendéglátás (étel, ital) formájában adott reprezentációs juttatás alapján meghatározott jövedelemre (juttatás értékére) lehet alkalmazni.
+
+116. § (1) Az egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról szóló 2026. évi LXXVII. törvénnyel módosított 33. § szerinti adójóváírás, valamint a 36–41. §, 43. § és 43/A. § szerinti kedvezmények a 2026. december 31-ét követően megszerzett, munkaviszonyból származó jövedelem esetében a 2026. december 31-ét követő időszakra elszámolt jövedelmek után érvényesíthetők.
+
+(2) E törvénynek az egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról szóló 2026. évi LXXVII. törvénnyel módosított, illetve hatályon kívül helyezett, 2026. december 31-én hatályos rendelkezéseit a 2026. évi adókötelezettség megállapítása során még alkalmazni kell.
+
+(3) A négy vagy több gyermeket nevelő anyák kedvezménye, valamint a három gyermeket nevelő anyák kedvezménye érvényesítése érdekében az anya által a munkáltatónak, kifizetőnek 2027. január 1-jét megelőzően tett folytatólagos adóelőleg-nyilatkozatot a munkáltató, kifizető a három vagy több gyermeket nevelő anyák kedvezménye érvényesítése érdekében tett folytatólagos adóelőleg-nyilatkozatnak tekinti, kivéve, ha az anya új adóelőleg-nyilatkozatot tesz.
+
 ### 1. számú melléklet az 1995. évi CXVII. törvényhez
 
 #### Az adómentes bevételekről
@@ -3422,7 +3583,7 @@ b) jövedelempótló kártérítési járadék, feltéve, hogy a rá irányadó 
 
 1.7. a családi pótlék, a családok támogatásáról szóló törvényben meghatározott gyermekgondozást segítő ellátás, anyasági támogatás és gyermeknevelési támogatás;
 
-1.8.
+1.8. a kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény szerinti csecsemőgondozási díj, gyermekgondozási díj, örökbefogadói díj;
 
 1.9. a szociális gondozói díj évi 180 ezer forintot meg nem haladó része.
 
@@ -3536,7 +3697,7 @@ b) a COVID-19 vírus járványban elhunytak hozzátartozóit segítő alapítvá
 
 c) az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló 2011. évi CLXXV. törvény 32/A. §-a szerinti alapítványtól származó, az alapítvány céljainak megvalósítása érdekében nyilvánosan meghirdetett ösztöndíj- és támogatási program keretében, a pályázati feltételeknek megfelelő juttatás;
 
-3.9. a magánszemély részére kifizetett azon összeg, amelyet ösztöndíj címén a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, valamint a HUN-REN Magyar Kutatási Hálózat közfeladatának ellátásával összhangban folyósít.
+3.9. a magánszemély részére kifizetett azon összeg, amelyet ösztöndíj címén a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, valamint a Magyar Tudományos Akadémia Kutatóhálózat vagy annak jogi személy szervezeti egységei közfeladatának ellátásával összhangban folyósít.
 
 4. Egyes tevékenységekhez kapcsolódóan adómentes:
 
@@ -3723,7 +3884,7 @@ figyelemmel a 9. pont 9.9. alpont rendelkezésére is;
 
 4.50. a Magyar Tudományos Akadémia és a Nemzeti Közszolgálati Egyetem által John Lukács életműve előtti tiszteletadás céljából évente megítélt és a Nemzeti Közszolgálati Egyetem által folyósított díj összege;
 
-4.51. a Tbj. szerint belföldinek nem minősülő személy részére adott juttatás, amelyet az említett személy a HUN-REN Magyar Kutatási Hálózattal, a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, egyházi jogi személlyel, a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, egyházi jogi személy által fenntartott felsőoktatási intézménnyel vagy a nemzeti felsőoktatásról szóló törvény 1. melléklete szerinti más felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszony alapján szerez, feltéve, hogy a munkavégzésre irányuló jogviszonnyal összefüggésben a magyarországi tartózkodása bármely 12 hónapos időszakban nem haladja meg a 30 napot.
+4.51. a Tbj. szerint belföldinek nem minősülő személy részére adott juttatás, amelyet az említett személy a Magyar Tudományos Akadémia Kutatóhálózattal vagy annak jogi személy szervezeti egységével, a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, egyházi jogi személlyel, a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, egyházi jogi személy által fenntartott felsőoktatási intézménnyel vagy a nemzeti felsőoktatásról szóló törvény 1. melléklete szerinti más felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszony alapján szerez, feltéve, hogy a munkavégzésre irányuló jogviszonnyal összefüggésben a magyarországi tartózkodása bármely 12 hónapos időszakban nem haladja meg a 30 napot.
 
 4.52. a végső felhasználó magánszemély az energiahatékonyságról szóló törvény szerint hitelesített energiamegtakarítást eredményező – nem egyéni vállalkozóként végzett – cselekményére (így különösen beruházásra, korszerűsítésre, felújításra) tekintettel e magánszemély által megszerzett bevétel, így különösen a magánszemély javára nyilvántartásba vett hitelesített energia megtakarítás (vagyoni értékű jog), az energia megtakarítás érdekében igénybe vett szolgáltatás, vásárolt termék árengedménye, továbbá az említett magánszemély által a hitelesített energia megtakarítás mint vagyoni értékű jog átengedése ellenében megszerzett bevétel.
 
@@ -4085,7 +4246,7 @@ az adóévben legfeljebb – az a), b) és c) pont szerinti juttatási körben k
 
 8.32. a villamos energiáról szóló törvényben szabályozott szociális villamosenergia-ellátás keretében – a törvény felhatalmazása alapján kiadott jogszabályban meghatározott körben – nyújtott kedvezmény vagy támogatás, valamint a közüzemi szolgáltató által a közüzemi fogyasztói kör egészét vagy széles körét érintő, közvetlenül vagy közvetve juttatott támogatás (visszatérítés), ideértve a közüzemi díjtartozás elengedését is;
 
-8.33. a kutatási, felsőoktatási tevékenységet végző költségvetési szerv, a HUN-REN Magyar Kutatási Hálózat, a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, illetve az általa fenntartott intézmény mint juttató által a juttató kutatással, felsőoktatással kapcsolatos, jogszabályban meghatározott közfeladat-ellátását szolgáló tevékenységével összefüggésben keletkezett kiadványok (könyv, folyóirat, egyéb kiadvány, mozgóképi megjelenítés) juttatása, elektronikus formában vagy elektronikus adathordozón is;
+8.33. a kutatási, felsőoktatási tevékenységet végző költségvetési szerv, a Magyar Tudományos Akadémia Kutatóhálózat vagy annak jogi személy szervezeti egysége, a közfeladatot ellátó közérdekű vagyonkezelő alapítvány, illetve az általa fenntartott intézmény mint juttató által a juttató kutatással, felsőoktatással kapcsolatos, jogszabályban meghatározott közfeladat-ellátását szolgáló tevékenységével összefüggésben keletkezett kiadványok (könyv, folyóirat, egyéb kiadvány, mozgóképi megjelenítés) juttatása, elektronikus formában vagy elektronikus adathordozón is;
 
 8.34.
 
@@ -4576,6 +4737,8 @@ A gépjármű használatával összefüggő költségeket a családi őstermelő
 6. Amennyiben a kiegészítő tevékenység bevételének mértéke – több kiegészítő tevékenység esetében együttesen számítva – meghaladja a családi gazdaságokról szóló törvény szerinti bevételi arányt, akkor a kiegészítő tevékenységből, tevékenységekből származó teljes bevételre az önálló tevékenységből származó jövedelemre vonatkozó szabályok alkalmazandók. A bevételi arány átlépésének következtében őstermelői bevételnek nem minősülő kiegészítő tevékenységből, tevékenységekből származó bevétel és költség elszámolására – a tagok eltérő megállapodásának hiányában – a 2. pont rendelkezései az irányadóak.
 
 7. Ha az őstermelők családi gazdasága év közben megszűnik, akkor az őstermelők családi gazdasága tagjainak jövedelmét úgy kell meghatározni, hogy az őstermelők családi gazdaságának az őstermelői nyilvántartásból való törlése időpontjáig megszerzett bevételt és – tételes költségelszámolás esetén – a költségeket fel kell osztani 2. pontban meghatározottak szerint a törlés napján közös tevékenységeket folytató tagok között.
+
+8. Ha az őstermelők családi gazdaságának tagjai év közben módosítják az alapító szerződésben a nyereség-veszteség tagok közötti megoszlásának arányát, akkor – az 5. pontban foglaltaktól eltérően – a családi őstermelői tevékenységet folytató őstermelő e tevékenységből származó bevételét és – tételes költségelszámolás esetén – azzal kapcsolatos költségét a 2. pont szerinti arányban, az alapító szerződés évközi módosításának az őstermelői nyilvántartásba történő bejegyzése időpontját figyelembe véve kell megállapítani.
 
 ### 7. számú melléklet az 1995. évi CXVII. törvényhez
 
@@ -5106,7 +5269,7 @@ IV. A jövedelem megállapításakor költségként figyelembe nem vehető kiad�
 
 7. azok a kiadások, amelyek az I–III. fejezetben és az általános, valamint a vállalkozói tevékenységre vonatkozó rendelkezések között említett költségek esetében az ott leírt rendelkezéseknek (mértékek, feltételek stb.) nem felelnek meg;
 
-8. az egyéni vállalkozó személyi jövedelemadója, vállalkozói személyi jövedelemadója és a vállalkozói osztalékalap után fizetett személyi jövedelemadója, a vállalkozói személyi jövedelemadó, a kisadózó vállalkozások tételes adója és a 40 százalékos mértékű adó, a kisadózó vállalkozók tételes adója és a 40 százalékos mértékű különadó;
+8. az egyéni vállalkozó személyi jövedelemadója, vállalkozói személyi jövedelemadója és a vállalkozói osztalékalap után fizetett személyi jövedelemadója, továbbá a kisadózó vállalkozók tételes adója, a kisadózó egyéni vállalkozók tételes adója, a 40 százalékos mértékű különadó, valamint a 15 százalékos mértékű kiegészítő adó;
 
 9. a Tbj. szerint nem megállapodás alapján fizetett saját társadalombiztosítási járulék, a magánnyugdíjról és a magán-nyugdíjpénztárakról szóló törvény rendelkezései szerint nem megállapodás alapján és nem kiegészítésként fizetett saját tagdíj;
 

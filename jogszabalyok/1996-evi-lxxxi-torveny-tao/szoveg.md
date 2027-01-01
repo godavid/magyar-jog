@@ -66,22 +66,15 @@ Az állami feladatok ellátásához szükséges bevételek biztosítása, a vál
 
 2/A. § (1) Belföldi illetőségű adózónak minősül legalább két, a (2) bekezdésben meghatározott személy által létrehozott csoportos társasági adóalany.
 
-(2) A csoportos társasági adóalany tagja (a továbbiakban: csoporttag) a gazdasági társaság a nonprofit gazdasági társaság kivételével, az egyesülés, az európai részvénytársaság, a szövetkezet a szociális szövetkezet, a közérdekű nyugdíjas szövetkezet, az iskolaszövetkezet kivételével, az európai szövetkezet, az egyéni cég, az üzletvezetésének helyére tekintettel belföldi illetőségű adózónak minősülő külföldi személy és belföldi telephelye útján a külföldi vállalkozó lehet, ha
+(2) A csoportos társasági adóalany tagja (a továbbiakban: csoporttag) az a belföldi személy – az adóalapját a 9–12. §, a 13/A. §, a 15. § vagy a 15/A. § szerint megállapító személy kivételével –, az üzletvezetésének helyére tekintettel belföldi illetőségű adózónak minősülő külföldi személy és belföldi telephelye útján a külföldi vállalkozó lehet, amely
 
-- a) a csoporttagok között a (3) bekezdésben meghatározottak szerinti kapcsolat áll fenn,
+- a) eszközeit, kötelezettségeit, bevételeit, ráfordításait a globális minimum-adószintet biztosító kiegészítő adókról és ezzel összefüggésben egyes adótörvények módosításáról szóló törvény (a továbbiakban: Minimumadó törvény) szerinti elfogadható pénzügyibeszámoló-készítési standard szerinti összevont (konszolidált) pénzügyi beszámolóban – több szinten rendelkezésre álló összevont (konszolidált) pénzügyi beszámoló esetén a legfelsőbb szintű összevont (konszolidált) pénzügyi beszámolóban – teljes körűen (soronként) konszolidálja,
 - b) a csoporttagok számviteli politikája szerinti mérlegfordulónapja, beszámoló készítésére nem kötelezett adózó esetén az adóév utolsó napja azonos,
-- c) a beszámoló, a könyvviteli zárlat összeállítása az összes csoporttagnál egységesen vagy a számviteli törvény III. Fejezete, vagy az IFRS-ek szerint történik.
+- c) a beszámoló, a könyvviteli zárlat összeállítása az összes csoporttagnál egységesen vagy a számvitelről szóló törvény III. Fejezete, vagy az IFRS-ek szerint történik.
 
-(3) A csoportos társasági adóalany tagjai olyan adózók lehetnek, amelyek között
+(3) A (2) bekezdés szerinti személy egyidejűleg csak egy csoportos társasági adóalany tagja lehet.
 
-- a) olyan, a Ptk. rendelkezéseinek megfelelő közvetlen többségi befolyás áll fenn, amelynek keretében az egyik csoporttag, leendő csoporttag a másik csoporttagban, leendő csoporttagban vagy más személy a csoporttagokban, leendő csoporttagokban legalább 75 százalékos arányú szavazati joggal rendelkezik, vagy
-- b) olyan, a Ptk. rendelkezéseinek megfelelő közvetett többségi befolyás áll fenn, amelynek keretében az egyik csoporttag, leendő csoporttag a másik csoporttagban, leendő csoporttagban vagy más személy a csoporttagokban, leendő csoporttagokban legalább 75 százalékos arányú szavazati joggal rendelkezik, azzal, hogy a köztes jogi személy szavazati jogát csak akkor lehet a benne befolyással rendelkezőnél figyelembe venni, ha a befolyással rendelkező a köztes jogi személyben legalább 75 százalékos arányú szavazati joggal rendelkezik.
-
-(4) Az adózó egyidejűleg csak egy csoportos társasági adóalany tagja lehet.
-
-(5) Csoportos társasági adóalany tagja lehet a tevékenységét év közben kezdő személy is, amennyiben teljesíti a (2) bekezdésben meghatározott feltételeket.
-
-(6) A (3) bekezdés alkalmazásában a Ptk. szerinti közeli hozzátartozók közvetlen és közvetett szavazati jogát egybe kell számítani.
+(4) Csoporttag lehet a tevékenységét év közben kezdő személy is, amennyiben teljesíti a (2) bekezdésben meghatározott feltételeket.
 
 ### Teljes körű és korlátozott adókötelezettség
 
@@ -93,7 +86,7 @@ Az állami feladatok ellátásához szükséges bevételek biztosítása, a vál
 
 4. § E törvény alkalmazásában
 
-- 1. azonos vagy hasonló tevékenység: a fejlesztési adókedvezmény iránti kérelem, illetve bejelentés benyújtásának időpontjában hatályos TEÁOR szerint ugyanazon szakágazatba sorolt tevékenység;
+- 1.
 - 1/a. adomány: a közhasznú szervezet részére törvényben meghatározott közhasznú tevékenysége támogatására, valamint az egyházi jogi személy részére törvényben meghatározott tevékenysége támogatására, továbbá a közérdekű kötelezettségvállalás céljára az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, térítés nélkül átadott eszköz könyv szerinti értéke, térítés nélkül nyújtott szolgáltatás bekerülési értéke, feltéve hogy az nem jelent az e törvényben meghatározottakon túl vagyoni előnyt az adományozónak, az adományozó tagjának vagy részvényesének, vezető tisztségviselőjének, felügyelőbizottsága vagy igazgatósága tagjának, könyvvizsgálójának, illetve ezen személyek vagy a természetes személy tag vagy részvényes közeli hozzátartozójának azzal, hogy nem minősül vagyoni előnynek az adományozó nevére, tevékenységére történő utalás;
 - 2. adózó: a 2. § (2)–(4), (6) és (7) bekezdése szerinti belföldi és külföldi személy, a 2. § (5) és (8) bekezdésében meghatározottak kivételével, továbbá a 2/A. §-ban meghatározott csoportos társasági adóalany;
 - 2a. alternatív beruházás, felújítás: a 22/E. § alkalmazásában az adózó által végrehajtandó, adókedvezmény alapját képező beruházáshoz, felújításhoz hasonló termelési kapacitással és élettartammal rendelkező olyan beruházás, felújítás, amely eleget tesz az érvényben lévő uniós szabványoknak és amelyet az adózó adókedvezmény vagy más állami támogatás hiányában hitelt érdemlően végrehajtott volna, továbbá amely
@@ -111,8 +104,8 @@ Az állami feladatok ellátásához szükséges bevételek biztosítása, a vál
   - e) az a) alpontban foglaltaktól eltérően az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító adózónál a helyi adókról szóló törvény „Az éves beszámolóját az IFRS-ek szerint elkészítő vállalkozóra vonatkozó sajátos rendelkezések” című alcíme alatt meghatározott nettó árbevétel csökkentve a termeléshez, a tevékenységhez, a szolgáltatáshoz, az értékesítéshez kapcsolódó – a saját termelésű készlet költségei között el nem számolt – fogyasztási adó, jövedéki adó összegével, növelve az e törvény szerinti jogdíjból származó, árbevételként elszámolt ellenértékkel,
   - f) a b)–d) alpontokban foglaltaktól eltérően az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító adózónál a helyi adókról szóló törvény „Az éves beszámolóját az IFRS-ek szerint elkészítő vállalkozóra vonatkozó sajátos rendelkezések” című alcíme alatt meghatározott nettó árbevétel;
 - 4/a. behajthatatlan követelés: az a követelés, amely megfelel a számvitelről szóló törvény szerinti behajthatatlan követelés fogalmának, valamint azon követelés bekerülési értékének 20 százaléka, amelyet a fizetési határidőt követő 365 napon belül nem egyenlítettek ki, kivéve, ha a követelés elévült vagy bíróság előtt nem érvényesíthető;
-- 5. bejelentett részesedés: a belföldi jogszabályok alapján létrejött jogi személyben és külföldi személyben (kivéve az ellenőrzött külföldi társaságot) szerzett részesedés (a korábban már bejelentett részesedés értékének a növekedése) a határozatlan futamidejű befektetési alap által kibocsátott befektetési jegy kivételével, feltéve, hogy az adózó a szerzést (ide nem értve a korábban már bejelentett részesedés értékének a növekedését és a korábban már bejelentett részesedésre vonatkozóan az átalakulás, egyesülés, szétválás során a jogutódban történő vagy jogutód általi részesedésszerzést) a szerzést követő 75 napon belül bejelenti az adóhatóságnak; a határidő elmulasztása esetén igazolási kérelem előterjesztésének nincs helye; e rendelkezés alkalmazásában szerzés időpontjának a cégbírósági bejegyzés napja, cégbírósági bejegyzés hiányában az alapul szolgáló jogügylet hatályosulásának napja minősül; az üzletvezetés helyére tekintettel vagy határokon átnyúló átalakulás következtében belföldi illetőségű adózó e rendelkezést azzal az eltéréssel alkalmazza, hogy az első jognyilatkozat megtételének napját, illetve a cégbírósági bejegyzés napját követő 75 napon belül jogosult bejelentést tenni azokról a részesedésekről, amelyeket a belföldi illetőség megszerzése előtt szerzett; a bejelentést az adózó a csoportos társasági adóalanyban fennálló csoporttagsága időtartama alatt önállóan teszi meg;
-- 5a. bejelentett immateriális jószág: a megszerzett, előállított jogdíjra jogosító immateriális jószág, feltéve, hogy az adózó a szerzést, előállítást követő 60 napon belül bejelenti az adóhatóságnak; a határidő elmulasztása esetén igazolási kérelem előterjesztésének nincs helye; e rendelkezés alkalmazásában szerzés időpontjának a cégbírósági bejegyzés napja, cégbírósági bejegyzés hiányában az alapul szolgáló jogügylet hatálybalépésének napja, előállítás napjának a használatbavétel napja minősül; az üzletvezetés helyére tekintettel belföldi illetőségű adózó e rendelkezést azzal az eltéréssel alkalmazza, hogy az első jognyilatkozat megtételének napját követő 60 napon belül jogosult bejelentést tenni azokról a jogdíjra jogosító immateriális jószágokról, amelyeket a belföldi illetőség megszerzése előtt szerzett vagy állított elő; a bejelentést az adózó a csoportos társasági adóalanyban fennálló csoporttagsága időtartama alatt önállóan teszi meg;
+- 5.
+- 5a.
 - 6. belföld: Magyarország területe, ideértve a vámszabad- és a tranzitterületet is;
 - 7. belföldi személy: a belföldi jogszabály alapján létrejött jogi személy, személyi egyesülés, egyéb szervezet, valamint a személyi jövedelemadóról szóló törvény szerint belföldi illetőségűnek minősülő magánszemély;
 - 8. biológiai sokféleség: a fenntartható befektetések előmozdítását célzó keret létrehozásáról, valamint az (EU) 2019/2088 rendelet módosításáról szóló 2020. június 18-i 2020/852/EU parlamenti és tanácsi rendelet 2. cikk 15. pontjában meghatározott biológiai sokféleség;
@@ -183,7 +176,7 @@ Az állami feladatok ellátásához szükséges bevételek biztosítása, a vál
 
 feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák meg, azzal, hogy a valós gazdasági, kereskedelmi okok fennállását az adózó köteles bizonyítani;
 
-- 23b. kedvezményezett eszközátruházás: az a jogügylet, amelynek alapján egy társaság (az átruházó társaság) – megszűnése nélkül – legalább egy önálló szervezeti egységét átruházza egy másik társaságra (az átvevő társaságra) annak jegyzett tőkéjét megtestesítő részesedés ellenében, továbbá a leválás, feltéve, hogy a jogügyletet, leválást valós gazdasági, kereskedelmi okok alapozzák meg, azzal, hogy a valós gazdasági, kereskedelmi okok fennállását az adózó köteles bizonyítani;
+- 23b. kedvezményezett eszközátruházás: az a jogügylet, leválás, amelynek alapján egy társaság (az átruházó társaság) – megszűnése nélkül – legalább egy önálló szervezeti egységét átruházza egy másik társaságra (az átvevő társaságra) annak jegyzett tőkéjét megtestesítő részesedés ellenében, feltéve, hogy a jogügyletet, leválást valós gazdasági, kereskedelmi okok alapozzák meg, azzal, hogy a valós gazdasági, kereskedelmi okok fennállását az adózó köteles bizonyítani;
 - 23/c. kedvezményezett részesedéscsere: az a jogügylet, amelynek alapján egy társaság (a megszerző társaság) a szavazati jogok többségét biztosító vagy azt tovább növelő részesedést szerez egy másik társaság (a megszerzett társaság) jegyzett tőkéjében annak ellenében, hogy a megszerzett társaság tagja (tagjai), részvényese (részvényesei) a megszerző társaságban részesedést, valamint – szükség esetén – a részesedés névértékének (névérték hiányában arányos könyv szerinti értékének) a 10 százalékát meg nem haladó pénzeszközt szerez, feltéve, hogy a részesedéscserét valós gazdasági, kereskedelmi okok alapozzák meg, azzal, hogy a valós gazdasági, kereskedelmi okok fennállását az adózó köteles bizonyítani, ha a megszerző társaság ellenőrzött külföldi társaságnak minősül;
 - 23/d. kis- és középvállalkozásoknak nyújtott állami támogatásra vonatkozó bizottsági rendeletben foglaltak szerinti támogatás: a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i 651/2014/EU bizottsági rendelet 1–14. és 17. cikkei alapján a mikro-, kis- és középvállalkozásokat megillető támogatás;
 - 23/e. kutatás-fejlesztési megállapodás: a tudományos kutatásról, fejlesztésről és innovációról szóló törvény szerinti kutatás-fejlesztési megállapodás;
@@ -195,7 +188,11 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 - 24. mikro-, kis- és középvállalkozás: a kis- és középvállalkozásokról, fejlődésük támogatásáról szóló törvényben ilyenként meghatározott vállalkozás, ideértve az említett törvényben előírt feltételeknek megfelelő ügyvédi irodát, végrehajtói irodát, szabadalmi ügyvivői irodát, és közjegyzői irodát is azzal, hogy kisvállalkozásnak minősül az említett törvény szerinti mikrovállalkozás is;
 - 24/a. munkahelyi óvoda: olyan óvodai nevelési ellátást nyújtó intézmény, amely az éves átlagos gyermeklétszámot figyelembe véve legalább 80 százalékban az adózó által foglalkoztatottak gyermekeinek az óvodai nevelését biztosítja;
 - 25. munkáltatói és munkavállalói érdekképviseleti szervezet: az az egyesületként bírósági nyilvántartásba vett szervezet vagy szervezetek szövetsége, amelynek az alapszabály szerinti főtevékenysége a munkáltatói/munkavállalói érdekképviselet, és tagja az Nemzeti Gazdasági és Társadalmi Tanácsnak, valamint e szervezet azon tagszervezete, amely megyei, régiós vagy szakmai szövetségként működik;
-- 25a.
+- 25a. nagyvállalat: az az adózó, az adóalapját a 9–12. §, a 13/A. §, a 15. § és a 15/A. § szerint megállapító személy kivételével, amely
+  - a) eszközeit, kötelezettségeit, bevételeit, ráfordításait a Minimumadó törvény szerinti elfogadható pénzügyibeszámoló-készítési standard szerinti összevont (konszolidált) pénzügyi beszámolóban – több szinten rendelkezésre álló összevont (konszolidált) pénzügyi beszámoló esetén a legfelsőbb szintű összevont (konszolidált) pénzügyi beszámolóban – teljes körűen (soronként) konszolidálja, és az ezen beszámoló szerinti éves összes bevétel az adóévet megelőző második adóévben eléri a Magyar Nemzeti Bank hivatalos, az adóévet megelőző második adóév utolsó napján érvényes árfolyamának alapulvételével számított, legalább 500 millió eurónak megfelelő forintösszeget, 12 hónapnál rövidebb adóév esetén a Magyar Nemzeti Bank hivatalos, az adóévet megelőző második adóév utolsó napján érvényes árfolyamának alapulvételével számított az 500 millió eurónak megfelelő forintösszeg napokra arányosított értékét,
+  - b) az adóévet megelőző második adóévi egyedi beszámolója alapján úgy éri el az a) alpontban meghatározott értékhatárt, hogy nem kerül konszolidálásra vagy nem teljes körűen (soronként) kerül konszolidálásra az a) alpont szerinti összevont (konszolidált) pénzügyi beszámolóban,
+  - c) amennyiben az adóévet megelőző második adóévre vonatkozó a) vagy b) alpont szerinti feltétel nem áll fenn, választása szerint nagyvállalatnak tekinti magát a választás adóévét megelőző adóév utolsó előtti hónapjának huszadik napjáig az állami adó- és vámhatóság részére külön nyomtatványon megtett, a választás adóévére szóló nyilatkozattal, amely nem módosítható és nem vonható vissza;
+- 25b. nagyvállalkozás: a mikro-, kis- és középvállalkozásnak nem minősülő vállalkozás;
 - 26. nyilvántartott értékvesztés: a követelésekre a számviteli előírások alapján elszámolt és adózás előtti eredménynövelésként figyelembe vett értékvesztés csökkentve az adózás előtti eredmény csökkentéseként számításba vett összeggel;
 - 27. külföldi személy: a külföldi jogszabályok alapján létrejött jogi személy, jogi személyiséggel nem rendelkező társas cég, személyi egyesülés, egyéb szervezet;
 - 28. önálló környezetvédelmi beruházás: az a beruházás, amely a környezet védelmének általános szabályairól szóló 1995. évi LIII. törvény 1. § (2) bekezdés a)–c) pontja szerinti célt szolgál;
@@ -250,23 +247,21 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 - 38. villamosenergia-tároló: a villamos energiáról szóló törvény szerinti villamosenergia-tároló;
 - 39.
 - 40. egyéni cég: az egyéni vállalkozóról és az egyéni cégről szóló 2009. évi CXV. törvény (a továbbiakban: Evectv.) által egyéni cégként meghatározott jogalany.
-- 40a. hivatásos sportoló: a sportról szóló 2004. évi I. törvény 1. § (4) bekezdésében meghatározott, a látvány-csapatsportnak minősülő sportágban foglalkoztatott sportoló azzal, hogy az általa jövedelemszerző foglalkoztatásban és díjazás ellenében nyújtott szolgáltatásként folytatott sporttevékenység hivatásos sporttevékenységnek minősül, amennyiben a részére sporttevékenységével összefüggésben az érintett támogatási időszakban nyújtott pénzbeli juttatás – a sportrendezvényen való részvételhez kapcsolódó utazási költségek és szállásköltségek kivételével – meghaladja a részvételi költséget és a sportoló jövedelmének legalább 50 százalékát teszi ki, függetlenül attól, hogy a sportoló és az érintett sportszervezet kötött-e egymással munkaszerződést;
-- 40b. korlátozott mértékű gazdasági célú létesítmény: olyan sportlétesítmény, amely nem áll látvány-csapatsportban működő hivatásos sportszervezet használatában, és amely esetén a gazdasági tevékenységre allokált éves kapacitás nem haladja meg a létesítmény tényleges teljes éves kapacitásának húsz százalékát;
-- 41. látvány-csapatsport: a labdarúgás, a kézilabda, a kosárlabda, a vízilabda, a jégkorong, valamint a röplabda sportág;
-- 42. látvány-csapatsportban működő amatőr sportszervezet: minden olyan, a sportról szóló törvényben meghatározott szabályok szerint működő sportegyesület vagy sportvállalkozás, amelyik nem minősül a 43. pontban meghatározott hivatásos sportszervezetnek;
-- 43. látvány-csapatsportban működő hivatásos sportszervezet: a látvány-csapatsportágak országos sportági szakszövetsége által kiírt versenyrendszer:
-  - a) legmagasabb felnőtt bajnoki osztályában – a veterán korosztályokra kiírt versenyrendszer kivételével – részt vevő (indulási jogot elnyert) sportszervezet, vagy
-  - b) alsóbb bajnoki osztályaiban részt vevő (indulási jogot elnyert) sportszervezet abban az esetben, ha az ilyen sportszervezet hivatásos sportolót alkalmaz. Több látvány-csapatsportban több jogi személy szervezeti egységgel (szakosztállyal) működő sportszervezet esetén az e törvényben a hivatásos sportszervezetekre előírt rendelkezéseket csak arra a jogi személy szervezeti egységre (szakosztályra) kell alkalmazni, amelyik az a)–b) pont szerinti versenyrendszerek bajnoki osztályaiban részt vesz.
-- 43/a. látvány-csapatsport fejlesztése érdekében létrejött alapítvány: a látvány-csapatsportban működő, a sportról szóló 2004. évi I. törvény 77. § t) pontjában meghatározott szervezet;
-- 44. látvány-csapatsport támogatása: az adóévben visszafizetési kötelezettség nélkül nyújtott támogatás, juttatás, véglegesen átadott pénzeszköz és térítés nélkül átadott eszköz könyv szerinti értéke, az adóévben térítés nélkül nyújtott szolgáltatás bekerülési értéke az e törvényben meghatározott jogcímeken;
-- 44a. képzés: a 22/C. § alkalmazásában olyan oktatást tartalmazó képzés, amely nem kizárólag vagy nem elsődlegesen a munkavállalónak a vállalkozásnál jelenleg betöltött vagy későbbiekben beöltendő állásában alkalmazható, hanem olyan képesítést ad, amely nagymértékben hasznosítható más vállalkozásoknál vagy munkaterületeken és – a 651/2014/EU bizottsági rendeletnek a kikötői és repülőtéri infrastruktúrákra irányuló támogatás, a kultúrát és a kulturális örökség megőrzését előmozdító támogatásra és a sportlétesítményekre és multifunkcionális szabadidős létesítményekre nyújtott támogatásra vonatkozó bejelentési határértékek, továbbá a legkülső régiókban biztosított regionális működési támogatási programok tekintetében, valamint a 702/2014/EU rendeletnek a támogatható költségek összegének meghatározása tekintetében történő módosításáról szóló, 2017. június 14-i (EU) 2017/1084 bizottsági rendelettel módosított – a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló, 2014. június 17-i 651/2014/EU bizottsági rendelet 31. cikke szerinti támogatásból valósul meg;
+- 40a.
+- 40b.
+- 41.
+- 42.
+- 43.
+- 43/a.
+- 44.
+- 44a.
 - 44/b.
 - 45. termőföld: a mező- és erdőgazdasági földek forgalmáról szóló törvényben meghatározott mező-, erdőgazdasági hasznosítású föld;
-- 46. sportcélú ingatlan: az az ingatlan, ingatlanrész, amelynek alapvető, közvetlen és kizárólagos rendeltetése, hogy a sportról szóló törvényben meghatározott sporttevékenységre használják;
-- 47. sportcélú ingatlan üzemeltetésének költségei: az üzembe helyezett sportcélú ingatlan által nyújtott szolgáltatások működési költségei, ideértve különösen a személyi jellegű ráfordításokat, az anyagköltségeket, a szerződéses szolgáltatások, a távközlés, az energia és a karbantartás költségeit, a bérleti díjakat, az adminisztrációval kapcsolatos költségeket, az olyan értékcsökkenési és finanszírozási költségek kivételével, amelyeket a sportcélú ingatlanhoz nyújtott beruházási támogatásból már fedeztek;
-- 47a. sportakadémia: a sportakadémiákról szóló 303/2019. (XII. 12.) Korm. rendelet 2. § (1) bekezdés a) pontja alapján ekként meghatározott szervezet;
+- 46.
+- 47.
+- 47a.
 - 47b.
-- 47c. kizárólag helyi hatással bíró sportcélú ingatlan: az olyan sportcélú ingatlan, amely esetén igazolható, hogy korlátozott vonzáskörzettel rendelkezik, látogatóinak jelentős részét az adott államon belülről vonzza és támogatása marginális hatással van a határon átnyúló beruházásokra és letelepedésekre;
+- 47c.
 - 48.
 - 49. vendéglátóhely: olyan, a kereskedelmi tevékenységek végzésének feltételeiről szóló kormányrendelet rendelkezései szerinti melegkonyhás vendéglátóhely, továbbá borospince, amelynek adóévi árbevételéből legalább 75 százalék a kereskedelmi tevékenységek végzésének feltételeiről szóló kormányrendelet rendelkezései szerinti melegkonyhás vendéglátóhelyen, továbbá borospincében nyújtott étel- és italforgalomból, illetve szálláshely-szolgáltatás nyújtásából származik;
 - 50. finanszírozási költség: a kamatráfordítás, a kamattal gazdasági értelemben egyenértékű költség, ráfordítás, valamint a finanszírozási forrás bevonásával összefüggésben elszámolt költség, ráfordítás, ideértve az eszköz bekerülési értéke részeként és a 18. § (1) bekezdés a) pontja alapján csökkentésként elszámolt összeget is, de ide nem értve az olyan finanszírozási költséget, amelynek célja hosszú távú állami infrastrukturális beruházás finanszírozása, feltéve, hogy a beruházás üzemeltetője, a finanszírozási költségek, a beruházás részét képező tárgyi eszközök és az annak kapcsán keletkező jövedelem egyaránt az Európai Unióban található, illetve merül fel;
@@ -291,6 +286,7 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 - 59. hibrid gazdálkodó szervezet: olyan szervezet vagy struktúra, amely egy adott adójogrendszer értelmében adózó gazdálkodó szervezetnek minősül, és amelynek jövedelmét vagy költségeit, ráfordításait egy másik adójogrendszer egy vagy több másik személy jövedelmeként vagy költségeiként, ráfordításaiként kezeli;
 - 60. önálló adóalanyként figyelembe nem vett állandó telephely: olyan tevékenység, amelyet annak az államnak az adójogrendszere szerint, ahol az adózó belföldi illetőségűnek minősül, úgy vesznek figyelembe, mint amely külföldi állandó telephelyet keletkeztet, de az érintett külföldi adójogrendszer szabályai értelmében nem minősül állandó telephelynek.
 - 61. sportfióktelep: a sportról szóló törvényben ekként meghatározott szervezet.
+- 62. kiemelt részesedés: a belföldi jogszabályok alapján létrejött jogi személyben és a külföldi személyben (kivéve az ellenőrzött külföldi társaságot) szerzett részesedés (részesedés értékének a növekedése) a határozatlan futamidejű befektetési alap által kibocsátott befektetési jegy kivételével, feltéve, hogy a részesedés mértéke a könyvekből történő kivezetéskor az érintett személy nyereségéhez, tőkéjéhez, tartalékaihoz vagy szavazati jogaihoz fűződő jogok legalább 10 százalékát eléri.
 
 ## MÁSODIK RÉSZ — A TÁRSASÁGI ADÓ
 
@@ -328,6 +324,10 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 
 (11) A csoportos társasági adóalany adókötelezettségét a csoporttagok közül e célra kijelölt és az állami adó- és vámhatóságnak bejelentett csoporttag mint csoportképviselő útján, a csoportazonosító szám alatt teljesíti, valamint ugyanilyen módon gyakorolja adózói jogait. A csoportképviselő olyan nyilvántartást vezet, amely alkalmas a csoportos társasági adóalany adókötelezettségének teljesítése és jogai gyakorlása érdekében szükséges minden adat alátámasztására és ellenőrzésére. A csoportos társasági adóalany adókötelezettségének teljesítése és jogai gyakorlása érdekében a csoporttag olyan nyilvántartást vezet, amely alkalmas a 6. § (12) bekezdésében meghatározott nyilatkozatában foglalt minden adat alátámasztására és ellenőrzésére. E nyilvántartást a csoporttag a csoportos társasági adóalany bevallásának benyújtására nyitva álló határidőt megelőző 15. napig a csoportképviselő rendelkezésére bocsátja.
 
+(12) A 4. § 25a. pont a) és b) alpontja szerinti nagyvállalat az adóévet megelőző adóév utolsó előtti hónapjának huszadik napjáig külön nyomtatványon bejelenti az állami adó- és vámhatóság részére, hogy a 4. § 25a. pont a) vagy b) alpontjában foglalt feltételnek megfelelve az adóévben nagyvállalatnak minősül.
+
+(13) Amennyiben a (12) bekezdés szerinti bejelentés megtételének esedékességét követően az adóévet megelőző második adóévi összevont (konszolidált) pénzügyi beszámoló, egyedi beszámoló számviteli hiba miatti helyesbítéséből eredően a 4. § 25a. pont a) vagy b) alpontja szerinti feltétel nem teljesül, akkor ezt a tényt az adózó a helyesbítést követő 15 napon belül bejelenti az állami adó- és vámhatóságnak, és ezen bejelentésben nyilatkozik arról, hogy az érintett adóévre választása szerint nagyvállalatnak tekinti magát, amely nyilatkozat nem módosítható és nem vonható vissza.
+
 ### A társasági adóalap megállapítása
 
 6. § (1) A társasági adó alapja belföldi illetőségű adózó és külföldi vállalkozó esetében az adózás előtti eredmény, módosítva a 7., 8., 16., 18. és a 28. §-okban, valamint a VII. fejezetben foglaltakkal.
@@ -335,6 +335,8 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 (2) A belföldi illetőségű adózó és a külföldi vállalkozó az adózás előtti eredményt a beszámoló, ha az adóévre vonatkozó beszámoló készítésére az adóévről készítendő bevallás határidejéig nem kötelezett, könyvviteli zárlat alapján állapítja meg.
 
 (2a) Az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító adózó az (1)–(2) bekezdés rendelkezéseit a II/A. fejezetben foglaltak figyelembevételével alkalmazza.
+
+(2b) A nagyvállalat az (1)–(2a) bekezdés rendelkezéseit a II/B. Fejezetben foglaltak figyelembevételével alkalmazza.
 
 (3) A társasági adóalapja a szabályozott ingatlanbefektetési elővállalkozás, szabályozott ingatlanbefektetési társaság és a szabályozott ingatlanbefektetési projekttársaság esetén a 15. §-ban, az ingatlannal rendelkező társaság tagja esetében a 15/A. §-ban meghatározott jövedelem.
 
@@ -392,9 +394,11 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 
 (12) A csoportos társasági adóalany adóévi adóalapja a csoporttagok által az (1)–(2a), valamint az (5)–(10) bekezdés szerint egyedileg megállapított, nem negatív adóalapok összege, módosítva a 17. § (15)–(18) bekezdése szerint. A csoporttag az (1)–(2a), valamint az (5)–(10) bekezdés szerint megállapított egyedi adóalapjáról adóévenként, a csoportos társasági adóalany adóévre vonatkozó éves társasági adóbevallása benyújtására előírt határidőt megelőző 15. napig a csoportképviselő részére nyilatkozatot tesz. A csoportképviselő a többi csoporttag nyilatkozatát átveszi, valamint a többi tag és saját nyilatkozatán feltüntetett adatokról – csoporttagonként elkülönítve – az éves társasági adóbevallásban adatot szolgáltat az állami adó- és vámhatóságnak. Ha a csoporttag az adóhatóság ellenőrzésének megkezdését megelőzően feltárja, hogy egyedi adóalapját nem e törvénynek megfelelően állapította meg, vagy nyilatkozata számítási hiba vagy elírás miatt az egyedi adóalap tekintetében hibás, a csoportos társasági adóalany adóalapjának módosítása érdekében egyedi adóalapjáról haladéktalanul új nyilatkozatot tesz.
 
-(13) A (12) bekezdés alkalmazásában a csoporttagok egyedi adóalapjaik megállapítása során úgy járnak el, mintha csoporttagságuk nem állna fenn. Az egyedileg megállapított adóalap meghatározása során a csoporttagok között a 7. § (1) bekezdés w) és x) pontja, valamint a (18a)–(18d) bekezdése nem alkalmazható, továbbá a csoporttagok közötti ügyletek esetén a 7. § (1) bekezdés s) és t) pontja alkalmazásakor a csoporttag nem érvényesíthet több kedvezményt annál, mint ami a szokásos piaci ár figyelembevételével megilleti.
+(13) A (12) bekezdés alkalmazásában a csoporttagok egyedi adóalapjaik megállapítása során úgy járnak el, mintha csoporttagságuk nem állna fenn. Az egyedileg megállapított adóalap meghatározása során a csoporttagok között a 7. § (1) bekezdés w) pontja, valamint a (18a)–(18d) bekezdése nem alkalmazható, továbbá a csoporttagok közötti ügyletek esetén a 7. § (1) bekezdés s) és t) pontja alkalmazásakor a csoporttag nem érvényesíthet több kedvezményt annál, mint ami a szokásos piaci ár figyelembevételével megilleti.
 
 (14) A csoporttag a (12) bekezdés szerinti egyedi adóalapja meghatározása során köteles az (5)–(11) bekezdés megfelelő alkalmazására. Az egyedi adóalap tekintetében az (5) bekezdés a) pontja alkalmazását és a (11) bekezdés szerinti nyilatkozatot az érintett csoporttag vonatkozásában – az érintett csoporttag által a (12) bekezdésben meghatározottak szerint adott nyilatkozat alapján – a csoportképviselő választja és teszi meg. Amennyiben a csoporttag egyedi adóalapja az (5) bekezdés a) pontja szerint kerül megállapításra, akkor az (1)–(2a) bekezdés szerint megállapított negatív összegre a 17. § alkalmazandó.
+
+(15) Amennyiben a csoportos társasági adóalanynak van nagyvállalatnak minősülő tagja, akkor a nagyvállalatnak nem minősülő csoporttag úgy határozza meg az egyedi adóalapját – a II/B. Fejezetben foglaltakra is figyelemmel –, mintha nagyvállalat lenne.
 
 ### Az adóalap megállapításakor csökkentő jogcímek
 
@@ -402,22 +406,20 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 
 - a) a korábbi adóévek elhatárolt veszteségéből – a 17. §-ban és a VII. fejezetben foglaltakat figyelembe véve – az adózó döntése szerinti összeg,
 - b) a kettős könyvvitelt vezető adózónál a várható kötelezettségekre és a jövőbeni költségekre képzett céltartalék (kivéve a Diákhitel Központ Részvénytársaság által kormányrendeletben előírt feltételeknek megfelelően képzett céltartalék) felhasználása miatt az adóévben bevételként elszámolt összeg,
-- c) a jogdíjra jogosító immateriális jószág (a bejelentett immateriális jószág kivételével) értékesítéséből, nem pénzbeli vagyoni hozzájárulásként történő kivezetéséből származó nyereségnek az eredménytartalékból az adóévben lekötött tartalékba átvezetett és az adóév utolsó napján lekötött tartalékként kimutatott összege, figyelemmel a (16) és (22)–(25) bekezdésben foglaltakra,
+- c)
   - cs) a terven felüli értékcsökkenés adóévben visszaírt összege, kivéve az 1. számú melléklet 10. pontja szerint az adóalapnál érvényesített vagy az 1. számú melléklet 10/a. pontja szerint az adóalapnál érvényesíthető terven felüli értékcsökkenés adóévben visszaírt összegét;
 - d) értékcsökkenési leírásként az 1. és 2. számú mellékletben foglalt előírások szerint az adóévre megállapított összeg, továbbá az immateriális jószág, a tárgyi eszköz állományból bármely jogcímen történő kivezetésekor – kivéve, ha az kedvezményezett eszközátruházás miatt következik be, és teljesülnek a 16. § (13)–(15) bekezdésében előírt feltételek –, a forgóeszközök közé való átsorolásakor, valamint egyszeres könyvvitelt vezetőnél az eszközhöz kapcsolódó kötelezettség részleges vagy teljes elengedésekor, átvállalásakor az eszköz számított nyilvántartási értékének a készletre vett hulladékanyag, haszonanyag értékét meghaladó része, feltéve minden esetben, hogy az eszköz értékcsökkenését az adózó a számvitelről szóló törvény szerint az adózás előtti eredmény terhére számolta el,
-- dz) a bejelentett részesedés (ideértve a bejelentett részesedés nyilvántartásba vételétől számított egy éven belüli könyvekből történő részbeni kivezetése esetén a részbeni kivezetés után megmaradó részesedést) értékesítésének, nem pénzbeli vagyoni hozzájárulásként történő kivezetésének adóévi árfolyamnyeresége (csökkentve mindkét esetben az üzleti vagy cégérték kivezetése következtében elszámolt ráfordítással), feltéve, hogy a részesedést az adózó (ideértve jogelődjét is) az értékesítését megelőzően legalább egy éven át folyamatosan eszközei között tartotta nyilván (az átalakulás, egyesülés, szétválás miatti kivezetés nem minősül a folyamatos tartás megszakításának), továbbá a bejelentett részesedésre az adóévben visszaírt értékvesztés,
+- dz) a kiemelt részesedés bármely jogcímen történő kivezetésének, részbeni kivezetésének adóévi árfolyamnyeresége (csökkentve az üzleti vagy cégérték kivezetése következtében elszámolt ráfordítással), továbbá a kiemelt részesedésre az adóévben visszaírt értékvesztés,
 - dzs) az adózó
 - a) döntése szerint, a fedezeti ügylettel nem fedezett, külföldi pénzértékre szóló befektetett pénzügyi eszköz értékének növekedéseként, illetve a hosszúlejáratú kötelezettség értékének csökkenéseként a mérlegfordulónapi értékeléskor a devizaárfolyam változása alapján eszközönként, kötelezettségenként elszámolt összeg,
-- b) az eszköznek (kivéve a bejelentett részesedést) a befektetett pénzügyi eszközök közül történő kikerülésekor (ideértve az értékvesztés elszámolását is), a kötelezettségnek a könyvekből történő kikerülésekor a megelőző adóévekben a 8. § (1) bekezdés dzs) pont a) alpontja alapján adózás előtti eredmény növeléseként elszámolt összeggel, részbeni kikerülése esetén a külföldi pénzértékben kimutatott könyv szerinti érték csökkenésének a megelőző adóév utolsó napján kimutatott könyv szerinti értékkel arányosan számított összeggel, azzal, hogy e rendelkezést valamennyi olyan értékelt eszközre, kötelezettségre alkalmazni kell, amelyeknek az árfolyam különbözetét bevételként el kell számolni,
-- e) a bejelentett immateriális jószág értékesítéséből, nem pénzbeli vagyoni hozzájárulásként történő kivezetéséből származó nyereség, feltéve, hogy
-  - ea) az adózó (ideértve a jogelődjét is) az immateriális jószágot az értékesítést (kivezetést) megelőzően legalább egy éven át folyamatosan eszközei között tartotta nyilván, és
-  - eb) a bejelentés adóévét megelőző adóév(ek)ben az ugyanazon jogdíjra jogosító immateriális jószág értékesítéséből, kivezetéséből származó nyereségre nem alkalmazta az (1) bekezdés c) pontját, figyelemmel a (22)–(25) bekezdésben foglaltakra,
+- b) az eszköznek (kivéve a kiemelt részesedést) a befektetett pénzügyi eszközök közül történő kikerülésekor (ideértve az értékvesztés elszámolását is), a kötelezettségnek a könyvekből történő kikerülésekor a megelőző adóévekben a 8. § (1) bekezdés dzs) pont a) alpontja alapján adózás előtti eredmény növeléseként elszámolt összeggel, részbeni kikerülése esetén a külföldi pénzértékben kimutatott könyv szerinti érték csökkenésének a megelőző adóév utolsó napján kimutatott könyv szerinti értékkel arányosan számított összeggel, azzal, hogy e rendelkezést valamennyi olyan értékelt eszközre, kötelezettségre alkalmazni kell, amelyeknek az árfolyam különbözetét bevételként el kell számolni,
+- e) a sportról szóló 2004. évi I. törvény (a továbbiakban: Stv.) alapján kizárólag amatőr sportolóval jogviszonyban álló sportszervezet vagy az Stv. szerinti sportszövetség részére az alapszabályában vagy alapító okiratában rögzített cél támogatására, vagy az Stv. szerinti sportrendezvény szervezője részére a sportrendezvény költségeinek fedezetére, továbbá az Stv. szerinti amatőr sportoló részére felkészülésével és versenyzésével összefüggő indokolt és igazolt költségeinek megtérítésére az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, térítés nélkül átadott eszköz könyv szerinti értékének, térítés nélkül nyújtott szolgáltatás bekerülési értékének 20 százaléka, de együttesen legfeljebb az adóévi adózás előtti eredmény összege, feltéve, hogy a támogató és a juttatásban részesülő a támogatás, juttatás célját szerződésben rögzítik, és a támogatás juttatásáért a támogató ellenszolgáltatásra nem jogosult, amelyet az adóbevallás benyújtásakor rendelkezésre álló szerződés igazol,
 - f) az eredménytartaléknak az adóévben lekötött tartalékba átvezetett és az adóév utolsó napján lekötött tartalékként kimutatott összege, de legfeljebb az adóévi adózás előtti nyereség (a továbbiakban: fejlesztési tartalék), figyelemmel a (15)–(15b) bekezdésben foglaltakra,
 - g) az adózónál a kapott (járó) osztalék és részesedés címén 1. az adóévben nem ellenőrzött külföldi társaságtól kapott (járó) osztalék és részesedés következtében elszámolt bevétel (egyszeres könyvvitelt vezetőnél az ennek megfelelő adóköteles bevétel), 2. az adóévben az ellenőrzött külföldi társaságtól kapott (járó) osztalék és részesedés következtében elszámolt bevétel, azzal, hogy az ellenőrzött külföldi társaság nem valódi jogügyletéből, nem valódi jogügyleteinek sorozatából származó összeg legfeljebb a 8. § (1) bekezdés f) pontja alapján az adózás előtti eredmény növeléseként elszámolt – az adózó erre vonatkozó adóbevallásával és az azt alátámasztó kimutatásokkal igazolt – és az adózás előtti eredmény csökkentéseként még nem érvényesített összegig vehető figyelembe,
 - gy) a tagnál (részvényesnél, üzletrész-tulajdonosnál) 1. a kivezetett (részben kivezetett) részesedés – ideértve az előtársasággal szemben a vagyoni hozzájárulás alapján kimutatott követelést is, de ide nem értve az ellenőrzött külföldi társaságban lévő részesedést – következtében az adóévben elszámolt bevétel csökkentve a részesedés (10) bekezdés szerinti bekerülési értékének a könyv szerinti értéket meghaladó részével, ha a tulajdoni részesedést jelentő befektetés jogutód nélküli megszűnés, jegyzett tőke tőkekivonás útján történő leszállítása vagy kedvezményezett átalakulás következtében szűnt meg, illetve csökkent, 2. az ellenőrzött külföldi társaságban fennálló részesedés 1. pont szerinti kivonásakor a kivonás következtében az adóévben elszámolt bevétel csökkentve a részesedés (10) bekezdés szerinti bekerülési értékének a könyv szerinti értéket meghaladó részével, azzal hogy az ellenőrzött külföldi társaság nem valódi jogügyletéből, nem valódi jogügyletek sorozatából származó összeg legfeljebb a 8. § (1) bekezdésének f) pontja alapján az adózás előtti eredmény növeléseként elszámolt – az erre vonatkozó adóbevallással és az azt alátámasztó kimutatásokkal igazolt – és az adózás előtti eredmény csökkentéseként még figyelembe nem vett összegig vehető figyelembe, 3. az ellenőrzött külföldi társaság részesedésének értékesítésekor, nem pénzbeli vagyoni hozzájárulásként történő kivezetésekor a kivezetés következtében az adóévben elszámolt bevétel csökkentve a részesedés (10) bekezdés szerinti bekerülési értékének a könyv szerinti értéket meghaladó részével, de legfeljebb a 8. § (1) bekezdésének f) pontja alapján az adózás előtti eredmény növeléseként elszámolt – az erre vonatkozó adóbevallással és az azt alátámasztó kimutatásokkal igazolt – és az adózás előtti eredmény csökkentéseként még figyelembe nem vett összeg,
 - h) a megszerzett társaság tagjánál (részvényesénél) a kedvezményezett részesedéscsere alapján kivezetett részesedésre az adóévben elszámolt árfolyamnyereség [ideértve a kivezetett részesedés kapcsán – a kedvezményezett részesedéscsere során – a 8. § (1) bekezdés dzs) pont b) alpontja alapján elszámolt összeget is], ha az adózó igénybe kívánja venni e kedvezményt; e kedvezmény alkalmazása esetén az adózó a kedvezményezett részesedéscsere alapján megszerzett valamennyi részesedést elkülönítetten tartja nyilván,
 - i) a szakképzésről szóló törvény alapján
-  - ia) szakképzési munkaszerződés keretében duális képzőhelyen folytatott szakirányú oktatásban részt vevő tanulónként, képzésben részt vevő személyenként megkezdett hónap után havonta az adóév első napján érvényes minimálbér 24%-a,
+  - ia) szakképzési munkaszerződés keretében duális képzőhelyen folytatott szakirányú oktatásban részt vevő tanulónként, képzésben részt vevő személyenként az elszámolt személyi jellegű ráfordítás összege, de legfeljebb minden megkezdett hónap után havonta az adóév első napján érvényes minimálbér 24 százaléka,
   - ib) folytatott szakmai oktatáshoz kapcsolódó szakmai vizsga megszerzését követően az ia) alpont szerinti tanuló, illetve a képzésben részt vevő személy, a (3) bekezdésben meghatározott, korábban álláskereső személy, a szabadulást követő 6 hónapon belül alkalmazott szabadságvesztésből szabaduló személy, továbbá a pártfogó felügyelet hatálya alatt álló személy után a foglalkoztatásának ideje alatt, de legfeljebb 12 hónapon át befizetett szociális hozzájárulási adó, annak költségenkénti elszámolásán túl, azzal, hogy az adózó akkor járhat el e rendelkezés szerint, ha a korábban álláskereső magánszemély alkalmazása óta, illetve azt megelőző hat hónapon belül azonos munkakörben foglalkoztatott más munkavállaló munkaviszonyát rendes felmondással nem szüntette meg, és a korábban álláskereső magánszemély az alkalmazását megelőző hat hónapon belül nála nem állt munkaviszonyban,
 - j) a tulajdoni részesedésnek a könyvekből történő kivezetésekor a megelőző adóévekben a 8. § (1) bekezdés w) pontja alapján az adózás előtti eredmény növeléseként elszámolt – az adóbevallásokkal és az azt alátámasztó kimutatásokkal igazolt – összegből az a rész, amellyel az adózó még nem csökkentette az adózás előtti eredményét,
 - k) legfeljebb az adózás előtti nyereség összegéig
@@ -431,24 +433,22 @@ feltéve, hogy az átalakulást valós gazdasági, kereskedelmi okok alapozzák 
 - ny) legfeljebb az adóévet megelőző adóévben (adóévekben) a 8. § (1) bekezdés j) pontja alapján alkalmazott adóalap-növelő tételnek az adóévet megelőzően e rendelkezés szerint az adózó vagy jogelődje, valamint az átruházó társaság által figyelembe nem vett része, azzal, hogy az e rendelkezés szerint csökkentésként figyelembe vett összeg nem haladhatja meg az adóévi kamatlevonási kapacitás összegét,
 - o) a társasház, a társasüdülő (a továbbiakban együtt: társasház) tulajdonostársainak közössége által a közös név alatt megszerzett olyan jövedelemből való részesedés alapján az adózó által az adóévben bevételként elszámolt összeg, amely jövedelemre vonatkozóan a társasház a személyi jövedelemadóról szóló törvény rendelkezései szerint az adót megfizette, továbbá a kezelt vagyon, az alapítvány, a vagyonkezelő alapítvány által megszerzett, a személyi jövedelemadóról szóló törvény rendelkezései szerint megállapított, tartós befektetésből származó jövedelem,
 - p) a forintról devizára, devizáról forintra, vagy devizáról más devizára való áttérés következtében az eredménytartalék csökkentéseként elszámolt átszámítási különbözetek összege az áttérést követő adóévben,
-- q) a tulajdoni részesedésre visszaírt értékvesztés, ha azt az adózó korábban adózás előtti eredményt növelő tételként vette számításba, amelyet az erre vonatkozó adóbevallással és az azt alátámasztó kimutatásokkal igazol,
+- q) a tulajdoni részesedésre visszaírt értékvesztés, ha azt az adózó korábban adózás előtti eredményt növelő tételként vette számításba, amelyet az erre vonatkozó adóbevallással és az azt alátámasztó kimutatásokkal igazol, feltéve, hogy az elszámolt értékvesztés e törvény más rendelkezése alapján nem csökkenti az adóalapot,
 - r) a bírságnak, továbbá az adóigazgatási rendtartásról, az adózás rendjéről és a társadalombiztosításról szóló törvényekben előírt jogkövetkezménynek az elengedése, a visszatérítése miatt az adóévben bevételként elszámolt, az adóévben vagy az előző adóévekben az adózás előtti eredményt növelő tételként figyelembe vett összeg,
 - s) a jogdíjból származó nyereség 50 százaléka, figyelemmel a (14), (22)–(25) bekezdésben foglaltakra,
-- sz) a műemlék ingatlan (ideértve többek között annak ingatlan jellegű védett tartozékát, a történeti kertet, a történeti temetkezési helyet) karbantartásának az adóévben elszámolt költsége, ráfordítása az ingatlant nyilvántartó adózónál (ideértve többek között a kincstári vagy az önkormányzati vagyonba tartozó ingatlan – törvényi kijelölés vagy vagyonkezelési szerződés szerinti – vagyonkezelőjét, valamint a pénzügyi lízing keretében használatba vett ingatlan esetén a lízingbe vevőt, továbbá a koncessziós szerződés alapján beszerzett, megvalósított ingatlanok tulajdonosát is), de legfeljebb az adózás előtti nyereség 50 százaléka, figyelemmel a (26), (28) és (29) bekezdésekben foglaltakra,
-- t) a (17)–(18d) bekezdésben foglaltakra is figyelemmel az adózó saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ide nem értve a belföldi illetőségű adózótól, a külföldi vállalkozó belföldi telephelyétől vagy a személyi jövedelemadóról szóló törvény szerinti egyéni vállalkozótól közvetlenül vagy közvetve igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget) a felmerülés adóévében, vagy – az adózó választása szerint, ha a költséget kísérleti fejlesztés aktivált értékeként (szellemi termékként) állományba veszi – legfeljebb az elszámolt értékcsökkenés összegéig az értékcsökkenés elszámolásának adóévében; az adózó nem csökkentheti az adózás előtti eredményt az említett költségből (ráfordításból) a fejlesztés céljára vagy a tevékenység költségei (ráfordításai) ellentételezésére a mérlegkészítés napjáig az adóhatóságtól igényelt, vagy az adóévben – visszafizetési kötelezettség nélkül – kapott támogatás, juttatás összegével, illetve – ha él a választási lehetőséggel – a támogatás, juttatás alapján az adóévi adózás előtti eredménye javára elszámolt bevétellel,
-- ty) a műemlék ingatlant (ideértve többek között annak ingatlan jellegű védett tartozékát, a történeti kertet, a történeti temetkezési helyet) érintő, kulturális örökségvédelmi célú, a számvitelről szóló törvény szerinti tárgyi eszköz beszerzésnek minősülő beruházás, illetve a (26a) bekezdés szerinti vagyoni betét beszerzése esetén a bekerülési érték kétszerese, továbbá a számvitelről szóló törvény szerinti beruházás, felújítás adóévi bekerülési értéke tárgyévi növekedésének kétszerese, ha a beruházás, felújítás az adóévben nem fejeződik be, illetve a beruházás, felújítás korábbiakban adóalap-csökkentésként fel nem használt bekerülési értékének kétszerese, ha a beruházás felújítás az adóévben befejeződik az ingatlant, illetve a vagyoni betétet nyilvántartó adózónál (ideértve többek között a kincstári vagy az önkormányzati vagyonba tartozó ingatlan – törvényi kijelölés vagy vagyonkezelési szerződés szerinti – vagyonkezelőjét, valamint a pénzügyi lízing keretében használatba vett ingatlan esetén a lízingbe vevőt, továbbá a koncessziós szerződés alapján beszerzett, megvalósított ingatlanok tulajdonosát is) a beszerzés adóévében és az azt követő öt adóévben, illetve a beruházás, valamint a felújítás megkezdésének adóévétől a beruházás, továbbá felújítás befejezését követő öt adóévben, az adózó döntése szerinti részletekben, figyelemmel a (26)–(28) bekezdésben foglaltakra is,
+- sz)
+- t) a (17)–(18e) bekezdésben foglaltakra is figyelemmel az adózó saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ide nem értve az igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget, kivéve a kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint a felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, a központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget) a felmerülés adóévében, vagy – az adózó választása szerint, ha a költséget kísérleti fejlesztés aktivált értékeként (szellemi termékként) állományba veszi – legfeljebb az elszámolt értékcsökkenési leírás összegéig az értékcsökkenés elszámolásának adóévében, az adózó nem csökkentheti az adózás előtti eredményt az említett költségből (ráfordításból) a fejlesztés céljára vagy a tevékenység költségei (ráfordításai) ellentételezésére a mérlegkészítés napjáig az adóhatóságtól igényelt, vagy az adóévben – visszafizetési kötelezettség nélkül – kapott támogatás, juttatás összegével, illetve – ha él a választási lehetőséggel – a támogatás, juttatás alapján az adóévi adózás előtti eredménye javára elszámolt bevétellel,
+- ty)
 - u) az adóellenőrzés, az adóigazgatási rendtartásról, az adózás rendjéről szóló törvény szerinti önellenőrzés során megállapított, adóévi bevételként, vagy aktivált saját teljesítmény növeléseként (egyszeres könyvvitelt vezetőnél adóköteles bevételként, kifizetett vásárolt készlet növekedéseként) vagy adóévi költség, ráfordítás csökkenéseként elszámolt összeg,
 - v) megváltozott munkaképességű személy foglalkoztatása esetén személyenként, havonta a megváltozott munkaképességű munkavállalónak kifizetett munkabér, de legfeljebb az adóév első napján érvényes minimálbér, feltéve, hogy az adózó által foglalkoztatottak átlagos állományi létszáma az adóévben nem haladja meg a 20 főt,
 - w) a (18c) és a (21) bekezdésben foglaltakra is figyelemmel, az adózó választása szerint az e törvény hatálya alá tartozó kapcsolt vállalkozása saját tevékenységi körében végzett kutatás-fejlesztési tevékenységének közvetlen költségére tekintettel a t) pont szerint megállapított, de választása szerint nem érvényesített összeg [ide nem értve a (17) bekezdés szerinti összeget], azzal, hogy a 3. számú melléklet A) rész 15. pontja szerinti körülmények fennállását az adózó vonatkozásában is vizsgálni kell,
-- x) a kulturális örökségvédelmi célú, a számvitelről szóló törvény szerinti tárgyi eszköz beszerzésnek minősülő beruházás, valamint a ty) pont szerinti vagyoni betét beszerzés, továbbá beruházás, felújítás bekerülési értékére vagy a karbantartás költségére tekintettel
-  - xa) a ty) pont szerint megállapított, de a ty) pont szerinti jogosult adózó által választása szerint nem érvényesített adóévi összeg, a ty) pont szerinti jogosult adózó kapcsolt vállalkozásának minősülő adózónál, figyelemmel a (26)–(28) bekezdésben foglaltakra is,
-  - xb) az sz) pont szerint megállapított, de az sz) pont szerinti jogosult adózó által választása szerint nem érvényesített adóévi összeg az sz) pont szerinti jogosult adózó kapcsolt vállalkozásának minősülő adózónál, de legfeljebb a kapcsolt vállalkozás adózás előtti nyereségének 50 százaléka, figyelemmel a (26), (28) és (29) bekezdésekben foglaltakra is,
+- x)
 - y) az adóév első napján mikrovállalkozásnak minősülő adózónál – döntése szerint – a (19) és (20) bekezdésben foglaltakat is figyelembe véve a foglalkoztatottak átlagos állományi létszáma előző adóévhez, az adózó átalakulása, egyesülése, szétválása esetén a jogelőd utolsó adóévéhez, előző adóév hiányában nullához viszonyított növekményének és az adóév első napján érvényes havi minimálbér adóévre számított összege szorzatának 150 százaléka, feltéve, hogy az adózó foglalkoztatottainak átlagos állományi létszáma a megelőző adóévben legfeljebb 10 fő és az adózónak az adóév utolsó napján nincs az állami vagy önkormányzati adóhatóságnál nyilvántartott adótartozása,
 - z) a közhasznú szervezetnek, a közhasznú szervezettel kötött adományozási szerződés keretében, az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló törvény szerinti közhasznú tevékenysége támogatására, továbbá a Magyar Kármentő Alapnak, a Nemzeti Kulturális Alapnak, a HUN-REN-nek, továbbá a mezőgazdasági termelést érintő időjárási és más természeti kockázatok kezeléséről szóló 2011. évi CLXVIII. törvény 7. § (1) bekezdése szerinti mezőgazdasági kockázatkezelési pénzeszköz (a továbbiakban: Kárenyhítési Alap) javára önkéntesen, nem jogszabályi kötelezés alapján vagy a felsőoktatási intézménynek (fenntartójának) felsőoktatási támogatási megállapodás keretében az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, térítés nélkül átadott eszköz könyv szerinti értékének, térítés nélkül nyújtott szolgáltatás bekerülési értékének, valamint a közfeladatot ellátó közérdekű vagyonkezelő alapítvány részére az adóévben alapítói vagy csatlakozói vagyonrendelés keretében, továbbá a közhasznú tevékenysége támogatására visszafizetési kötelezettség nélkül adott támogatás, juttatás, térítés nélkül átadott eszköz könyv szerinti értékének, térítés nélkül nyújtott szolgáltatás bekerülési értékének
   - za) 20 százaléka – tartós adományozási szerződés keretében 40 százaléka – a közfeladatot ellátó közérdekű vagyonkezelő alapítvány kivételével közhasznú szervezet, valamint a HUN-REN,
   - zb) 50 százaléka a Magyar Kármentő Alap, a Nemzeti Kulturális Alap, továbbá a Kárenyhítési Alap,
   - zc) 300 százaléka közfeladatot ellátó közérdekű vagyonkezelő alapítványi vagy egyházi fenntartásban lévő egyetem, illetve annak fenntartója felsőoktatási támogatási megállapodás alapján történő,
-  - zd) 20 százaléka – alapítói vagy csatlakozói vagyonrendelés esetén 40 százaléka – közfeladatot ellátó közérdekű vagyonkezelő alapítvány zc) alponton kívüli,
+  - zd)
   - ze) 50 százaléka felsőoktatási intézmény a zc) alponton kívüli felsőoktatási támogatási megállapodás alapján történő
 
 támogatása esetén, de együttesen legfeljebb az adózás előtti eredmény összege,
@@ -470,7 +470,7 @@ támogatása esetén, de együttesen legfeljebb az adózás előtti eredmény ö
 - a) az (1) bekezdés z) pont za) alpontjára vonatkozóan a közhasznú szervezet, illetve a HUN-REN,
 - b) az (1) bekezdés z) pont zb) alpontja esetében a Magyar Kármentő Alapra vonatkozóan a Magyar Kármentő Alap, a Nemzeti Kulturális Alapra vonatkozóan a Nemzeti Kulturális Alap,
 - c) az (1) bekezdés z) pont zc) alpontjára vonatkozóan az egyetem, vagy fenntartója,
-- d) az (1) bekezdés z) pont zd) alpontjára vonatkozóan a közfeladatot ellátó közérdekű vagyonkezelő alapítvány,
+- d)
 - e) az (1) bekezdés z) pont ze) alpontjára vonatkozóan a felsőoktatási intézmény
 
 által az adóalap megállapítása céljából kiállított igazolással, amely tartalmazza a kiállító és az adózó megnevezését, székhelyét, adószámát, a támogatás, juttatás összegét, célját.
@@ -518,21 +518,23 @@ támogatása esetén, de együttesen legfeljebb az adózás előtti eredmény ö
 
 (15b) Amennyiben az adózónál az (1) bekezdés f) pontja szerinti fejlesztési tartalék lekötése adóévét követő négy adóévben elemi kár merül fel, akkor a fejlesztési tartaléknak az elemi kár adóévében beruházásra még fel nem használt részére vonatkozóan a (15) bekezdés szerinti feloldási időtartam a fejlesztési tartalék lekötése adóévét követő ötödik adóév végéig, egy alkalommal meghosszabbodik. E bekezdés alkalmazásában elemi kár az elemi csapás (így különösen a jégeső, az árvíz, a belvíz, a fagy, a homokverés, az aszály, a hó-, jég- és széltörés, a vihar, a földrengés, valamint természeti vagy biológiai eredetű tűz) okozta kár. Az elemi csapás igazolására a kár tényét tartalmazó okmány (különösen a biztosító, a mezőgazdasági igazgatási szerv, a katasztrófavédelem végrehajtását végző szerv által kiállított szakvélemény, jegyzőkönyv, más okmány), vagy – ha az adózó nem rendelkezik független szervezet által kiállított okmánnyal – az adózó által kiállított jegyzőkönyv szolgál. Az adózó az általa kiállított, a kár tényét és mértékét tartalmazó jegyzőkönyvet a kár keletkezését követő 15 napon belül megküldi az illetékes állami adóhatóság részére. A határidő elmulasztása esetén igazolási kérelem nem terjeszthető elő.
 
-(16) Az adózó az (1) bekezdés c) pontja szerinti összeget a lekötése adóévét követő öt adóévben jogdíjra jogosító immateriális jószág szerzésére oldhatja fel, kivéve, ha a feloldott rész után a 19. § lekötés adóévében hatályos rendelkezései szerint előírt mértékkel az adót, valamint azzal összefüggésben a késedelmi pótlékot megállapítja, és azokat a feloldást követő 30 napon belül megfizeti. Az adózó a lekötött tartalékba átvezetett összegnek a lekötés adóévét követő ötödik adóév végéig jogdíjra jogosító immateriális jószág szerzésére fel nem használt része után az említett mértékkel az adót, valamint azzal összefüggésben a késedelmi pótlékot az ötödik adóévet követő adóév első hónapja utolsó napjáig megállapítja, és megfizeti. A késedelmi pótlékot a kedvezmény érvényesítését tartalmazó adóbevallás benyújtása esedékességének napját követő naptól a nem elismert feloldás napjáig, illetve a felhasználásra rendelkezésre álló időpontig kell felszámítani és a megállapított adóval együtt az említett napot követő első társaságiadó-bevallásban kell bevallani.
+(16)
 
-(16a) Ha a (16) bekezdésben meghatározott adó és késedelmi pótlék fizetési kötelezettség olyan adózót terhelne, amely csoportos társasági adóalany tagja, akkor a lekötött tartalék nem elismert feloldására, vagy a lekötésének adóévét követő ötödik adóév végéig jogdíjra jogosító immateriális jószág szerzésére fel nem használt részére tekintettel megállapított adót, valamint azzal összefüggésben a késedelmi pótlékot az adózó a csoporttagság időtartama alatt csoporttagként, a csoportképviselő útján fizeti meg.
+(16a)
 
-(17) A felsőoktatási intézmény, a Magyar Tudományos Akadémia, a központi költségvetési szervként működő kutatóintézet, a HUN-REN Magyar Kutatási Hálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaság, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézet és az adózó által írásban kötött szerződés alapján közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén az adózó az (1) bekezdés t) pontjában foglaltak alkalmazásakor az ott meghatározott összeg háromszorosát, legfeljebb 150 millió forintot vehet figyelembe, amelynek a 19. § szerinti adókulccsal számított értéke az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett csekély összegű (de minimis) támogatásnak minősül, amely az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló 2023. december 13-i (EU) 2023/2831 bizottsági rendelet szabályaival összhangban nyújtható. E rendelkezésben foglaltakat az Európai Unió tagállamának vagy az Európai Gazdasági Térségről szóló megállapodásban részes államnak a megfelelő szervezetére is alkalmazni kell.
+(17) A felsőoktatási intézmény, az egyetemi klinika, a Magyar Tudományos Akadémia, a központi költségvetési szervként működő kutatóintézet, a HUN-REN Magyar Kutatási Hálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaság, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézet és az adózó által írásban kötött szerződés alapján közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén az adózó az (1) bekezdés t) pontjában foglaltak alkalmazásakor az ott meghatározott összeg háromszorosát, legfeljebb 150 millió forintot vehet figyelembe, amelynek a 19. § szerinti adókulccsal számított értéke az állami támogatásokra vonatkozó rendelkezések alkalmazásában az adóévben igénybe vett csekély összegű (de minimis) támogatásnak minősül, amely az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló 2023. december 13-i (EU) 2023/2831 bizottsági rendelet szabályaival összhangban nyújtható. E rendelkezésben foglaltakat az Európai Unió tagállamának vagy az Európai Gazdasági Térségről szóló megállapodásban részes államnak a megfelelő szervezetére is alkalmazni kell.
 
-(18) Az (1) bekezdés t) pontjában foglaltak az igénybevett kutatási és kísérleti fejlesztési szolgáltatásra a megrendelőnél akkor alkalmazhatóak, ha a szolgáltatást nyújtó a megrendelőnek nyilatkozik arról, hogy a szolgáltatást nem belföldi illetőségű adózótól, külföldi vállalkozó belföldi telephelyétől vagy a személyi jövedelemadóról szóló törvény szerinti egyéni vállalkozótól megrendelt kutatási és kísérleti fejlesztési szolgáltatás igénybevételével teljesítette.
+(18) Az (1) bekezdés t) pontjában foglaltak az igénybe vett kutatási és kísérleti fejlesztési szolgáltatásra a szolgáltatást igénybe vevőnél akkor alkalmazhatóak, ha a szolgáltatást nyújtó a szolgáltatást igénybe vevőnek nyilatkozik arról, hogy az általa nyújtott szolgáltatás igénybe vett kutatási és kísérleti fejlesztési szolgáltatást tartalmazó részét kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől megrendelt kutatási és kísérleti fejlesztési szolgáltatás igénybevételével teljesítette vagy arról, hogy az általa nyújtott szolgáltatás igénybe vett kutatási és kísérleti fejlesztési szolgáltatást nem tartalmaz. Az e bekezdés hatálya alá tartozó igénybe vett kutatási és kísérleti fejlesztési szolgáltatás esetén az (1) bekezdés t) pontja szerinti adóalap-csökkentés azonos közvetlen költségre vagy a szolgáltatást nyújtónál vagy a szolgáltatást igénybe vevőnél vehető figyelembe.
 
-(18a) Az (1) bekezdés t) pontjában foglaltaktól eltérően a belföldi illetőségű adózótól közvetlenül igénybe vett kutatási és kísérleti fejlesztési szolgáltatásra vonatkozóan az (1) bekezdés t) pontja szerinti csökkentést a megrendelő és a szolgáltatás nyújtója megosztottan érvényesítheti a megrendelő és a szolgáltatást nyújtó (18b) bekezdés szerinti közös írásbeli nyilatkozata alapján, összesen legfeljebb a szolgáltatás nyújtója által az (1) bekezdés t) pontja alapján érvényesíthető összegben.
+(18a)
 
-(18b) A (18a) bekezdésben foglalt rendelkezés alkalmazásának feltétele, hogy a megrendelő és a szolgáltatást nyújtó az adóbevallás benyújtásáig írásbeli nyilatkozatban rögzítik a szolgáltatás kutatási és kísérleti fejlesztési szolgáltatási minőségét, a szolgáltatás nyújtója által az (1) bekezdés t) pontja alapján érvényesíthető összeget, valamint ebből a megrendelő és a szolgáltatást nyújtó által figyelembe vehető összeget.
+(18b)
 
-(18c) A (18b) bekezdés szerinti nyilatkozatban foglaltak valóságtartalmáért és teljesüléséért a megrendelő és a szolgáltatás nyújtója egyetemlegesen felel.
+(18c)
 
-(18d) A (18a) bekezdés szerinti csökkentésre sem a szolgáltatás nyújtója, sem a megrendelő nem alkalmazhatja az (1) bekezdés w) pontjában foglaltakat.
+(18d)
+
+(18e) Az adózó az (1) bekezdés t) pontjában foglaltak alkalmazásakor a saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költségében elszámolt, a kutató-fejlesztő által használt tárgyi eszköz adóévi értékcsökkenési leírás és a kutató-fejlesztőre vonatkozó személyi jellegű ráfordítás összegének – kivéve az alapkutatáshoz, alkalmazott kutatáshoz, kísérleti fejlesztéshez közvetetten kapcsolódó személyi jellegű ráfordítást – kétszeresét veheti figyelembe.
 
 (19) Az (1) bekezdés y) pontjában és a 8. § (1) bekezdés v) pontjában foglaltak alkalmazásakor a foglalkoztatottak átlagos állományi létszámát két tizedes jegy pontossággal, azon személy nélkül kell megállapítani, aki az alkalmazást, de legkorábban 2004. január 1-jét megelőző tizenkét hónapban
 
@@ -545,28 +547,28 @@ végezte.
 
 (21) Az (1) bekezdés w) pontjában foglaltak akkor alkalmazhatóak, ha az adózó rendelkezik az adóbevallás benyújtásáig a kapcsolt vállalkozása írásos nyilatkozatával, amely tartalmazza a kapcsolt vállalkozás adóévi saját tevékenységi körében végzett kutatás-fejlesztési tevékenysége közvetlen költségének összegét, valamint az összegre tekintettel az adózó(k) által érvényesíthető összeget. A kapcsolt vállalkozás által adott nyilatkozat(ok)ban meghatározott összeg(ek) nem haladhatják meg a nyilatkozat kiállítója által az (1) bekezdés t) pontja alapján érvényesíthető összeget. A nyilatkozatban foglaltak teljesüléséért az adózó és kapcsolt vállalkozása egyetemlegesen felel. A nyilatkozatban szereplő adatokról a nyilatkozat kiállítója, valamint a kedvezményezett a társasági adóbevallásban adatszolgáltatásra kötelezett.
 
-(22) A jogdíjra jogosító immateriális jószág, bejelentett immateriális jószág szerzése, előállítása érdekében kapcsolt vállalkozástól (kivéve telephelytől) megrendelt kutatás-fejlesztési szolgáltatás vagy vásárolt (átvett) jogdíjra jogosító immateriális jószág, bejelentett immateriális jószág esetén az adózó legfeljebb
+(22) A jogdíjra jogosító immateriális jószág szerzése, előállítása érdekében kapcsolt vállalkozástól (kivéve telephelytől) megrendelt kutatás-fejlesztési szolgáltatás vagy vásárolt (átvett) jogdíjra jogosító immateriális jószág esetén az adózó legfeljebb
 
-- a) az ezen jószág szerzése, kifejlesztése érdekében felmerült alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ideértve az adózó telephelye által elszámolt költséget, de ide nem értve a kapcsolt vállalkozástól (kivéve telephelytől) megrendelt kutatás-fejlesztési szolgáltatás közvetlen költségét, és a vásárolt (átvett) jogdíjra jogosító immateriális jószág, bejelentett immateriális jószág bekerülési értékét), és
-- b) az ezen jószág szerzése, kifejlesztése érdekében felmerült alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ideértve az adózó telephelye által elszámolt közvetlen költséget, a kapcsolt vállalkozástól megrendelt kutatás-fejlesztési szolgáltatás közvetlen költségét és a vásárolt (átvett) jogdíjra jogosító immateriális jószág, bejelentett immateriális jószág bekerülési értékét)
+- a) az ezen jószág szerzése, kifejlesztése érdekében felmerült alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ideértve az adózó telephelye által elszámolt költséget, de ide nem értve a kapcsolt vállalkozástól (kivéve telephelytől) megrendelt kutatás-fejlesztési szolgáltatás közvetlen költségét, és a vásárolt (átvett) jogdíjra jogosító immateriális jószág bekerülési értékét), és
+- b) az ezen jószág szerzése, kifejlesztése érdekében felmerült alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költsége (ideértve az adózó telephelye által elszámolt közvetlen költséget, a kapcsolt vállalkozástól megrendelt kutatás-fejlesztési szolgáltatás közvetlen költségét és a vásárolt (átvett) jogdíjra jogosító immateriális jószág bekerülési értékét)
 
-arányára figyelemmel meghatározott összeget veheti figyelembe az (1) bekezdés c), e) és s) pontja szerinti csökkentő tételként, azzal, hogy a közvetlen költséget az arány meghatározásakor szokásos piaci áron kell figyelembe venni a költség felmerülésének adóévében (időbeli elhatárolásától függetlenül).
+arányára figyelemmel meghatározott összeget veheti figyelembe az (1) bekezdés s) pontja szerinti csökkentő tételként, azzal, hogy a közvetlen költséget az arány meghatározásakor szokásos piaci áron kell figyelembe venni a költség felmerülésének adóévében (időbeli elhatárolásától függetlenül).
 
 (23) A (22) bekezdés a) pontja szerinti összeg bármely esetben 30 százalékkal növelhető, de legfeljebb a (22) bekezdés b) pontjában meghatározott összeg mértékéig.
 
-(24) Amennyiben a jogdíjra jogosító immateriális jószág, bejelentett immateriális jószág közül több egy termékbe, szolgáltatásba épül be, akkor a (22) bekezdés szerinti arányszámot az adózó termékenként, termékcsoportonként, szolgáltatásonként, szolgáltatáscsoportonként is megállapíthatja.
+(24) Amennyiben a jogdíjra jogosító immateriális jószág közül több egy termékbe, szolgáltatásba épül be, akkor a (22) bekezdés szerinti arányszámot az adózó termékenként, termékcsoportonként, szolgáltatásonként, szolgáltatáscsoportonként is megállapíthatja.
 
-(25) Amennyiben az (1) bekezdés c), e) és s) pontja szerinti kedvezmény a (22) bekezdés szerint vehető igénybe, az adózás előtti eredmény csökkentésének feltétele, hogy az adózó dokumentációval támassza alá a (22) bekezdés szerinti arányszám meghatározását.
+(25) Amennyiben az (1) bekezdés s) pontja szerinti kedvezmény a (22) bekezdés szerint vehető igénybe, az adózás előtti eredmény csökkentésének feltétele, hogy az adózó dokumentációval támassza alá a (22) bekezdés szerinti arányszám meghatározását.
 
-(26) Ugyanazon adóév tekintetében, ugyanazon ingatlanra vonatkozóan az (1) bekezdés sz) és ty) pontja szerinti csökkentés együttesen is érvényesíthető. Az (1) bekezdés sz) és ty) pontja szerinti csökkentés feltétele, hogy az (1) bekezdés ty) pontja szerinti beruházásra, továbbá felújításra vagy a karbantartásra ne hatósági kötelezés eredményeként kerüljön sor, kivéve, ha az ilyen kötelezettséggel terhelt ingatlanra vonatkozóan új, az adózó kapcsolt vállalkozásának nem minősülő tulajdonos (vagyonkezelő, lízingbe vevő) vállalja a kötelezettség teljesítését és azt újabb hatósági felszólítás nélkül teljesíti. Az (1) bekezdés sz) és ty) pontja szerinti csökkentés feltétele továbbá az (1) bekezdés ty) pontja szerinti beruházás, illetve felújítás vagy a karbantartás szabályszerű elvégzéséről és összegéről a területileg illetékes örökségvédelmi hatóság által kiállított igazolás, amelynek az adóévre vonatkozó társasági adóbevallás benyújtásakor az adózónál rendelkezésre kell állnia. Az (1) bekezdés ty) pontja szerinti tárgyi eszköz beszerzésnek minősülő beruházás, valamint a (26a) bekezdés szerinti vagyoni betét beszerzése esetén örökségvédelmi hatósági igazolás a megszerzés időpontjában nem szükséges.
+(26)
 
-(26a) Az (1) bekezdés ty) pontja szerinti műemléki ingatlant vagy nyilvántartott műemléki értéknek minősülő ingatlant, illetve helyi egyedi védelem alatt álló ingatlant (mindhárom esetben ideértve többek között annak ingatlan jellegű védett tartozékát, a védett területet, a történeti kertet, a történeti temetkezési helyet, ezek maradványát, továbbá azok rendeltetésszerűen összetartozó együttesét, rendszerét) érintő vagyoni betét beszerzésnek minősül az illetékekről szóló törvény szerinti belföldi ingatlanvagyonnal rendelkező társaságban fennálló vagyoni betét (részvény, üzletrész, szövetkezeti részesedés, átalakított befektetői részjegy) megszerzése, amennyiben az adózó tulajdonába kerülő vagyoni betétek aránya eléri vagy meghaladja az összes vagyoni betét 75%-át és a társaság ingatlanvagyonában kizárólag műemlék ingatlan szerepel.
+(26a)
 
-(27) Az ingatlant vagy vagyoni betétet nyilvántartó adózó kapcsolt vállalkozása adózó az (1) bekezdés x) pont xa) alpontjában foglaltakat választása szerint alkalmazza. Az (1) bekezdés x) pont xa) alpontjában foglaltak alkalmazásának feltétele, hogy az ingatlant, illetve a vagyoni betétet nyilvántartó adózó kapcsolt vállalkozása az adóévre vonatkozó társasági adóbevallással egyidejűleg rendelkezzen az (1) bekezdés ty) pontja szerinti jogosult adózó írásos nyilatkozatával, amely tartalmazza az (1) bekezdés ty) pontja szerinti jogosult adózó által az (1) bekezdés ty) pontja szerinti tárgyi eszköz beszerzésnek minősülő beruházás, illetve vagyoni betét beszerzése esetén a bekerülési érték kétszeresének, valamint az (1) bekezdés ty) pontja szerinti jogosult adózónál végzett beruházás, felújítás bekerülési értéke vagy bekerülési érték tárgyévi növekedése kétszeresének összegét, az (1) bekezdés ty) pontja szerinti csökkentés egészben vagy meghatározott részben történő igénybevétele mellőzésére vonatkozó nyilatkozatot, valamint az ingatlant illetve a vagyoni betétet nyilvántartó adózó kapcsolt vállalkozása által érvényesíthető adóévi összeget. Az (1) bekezdés ty) pontja szerinti jogosult adózó által adott nyilatkozat(ok)ban meghatározott összeg(ek) nem haladhatják meg az (1) bekezdés ty) pontja szerinti jogosult adózó által az (1) bekezdés ty) pontja alapján érvényesíthető összeget. A nyilatkozatban foglaltak teljesüléséért az ingatlant, illetve a vagyoni betétet nyilvántartó adózó kapcsolt vállalkozása és az (1) bekezdés ty) pontja szerinti jogosult egyetemlegesen felel. A nyilatkozatban szereplő adatokról a nyilatkozat kiállítója, valamint a kedvezményezett az adóévre vonatkozó társasági adóbevallásban adatszolgáltatásra kötelezett.
+(27)
 
-(28) Az (1) bekezdés sz) pontja és x) pont xb) alpontja szerint adóévenként, adózónként érvényesített összeg 19. § szerinti adókulccsal számított értéke nem lehet több 50 millió eurónak megfelelő forintösszegnél. Az (1) bekezdés ty) pontja és x) pont xa) alpontja szerint érvényesített összeg 19. § szerinti adókulccsal számított értéke beruházásonként nem lehet több 100 millió eurónak megfelelő forintösszegnél.
+(28)
 
-(29) Az ingatlant nyilvántartó adózó kapcsolt vállalkozása az (1) bekezdés x) pont xb) alpontjában foglaltakat választása szerint alkalmazza. Az (1) bekezdés x) pont xb) alpontjában foglaltak alkalmazásának feltétele, hogy az (1) bekezdés sz) pontja szerinti jogosult kapcsolt vállalkozása az adóévre vonatkozó társasági adóbevallással egyidejűleg rendelkezzen az (1) bekezdés sz) pontja szerinti jogosult írásos nyilatkozatával, amely tartalmazza az (1) bekezdés sz) pontja szerinti jogosultnál nyilvántartott ingatlanon végzett karbantartás adóévi elszámolt költségének, ráfordításának összegét, az (1) bekezdés sz) pontja szerinti csökkentés egészben vagy meghatározott részben történő igénybevétele mellőzésére vonatkozó nyilatkozatot, valamint az (1) bekezdés sz) pontja szerinti jogosult kapcsolt vállalkozása(i) által érvényesíthető összeget. Az (1) bekezdés sz) pontja szerinti jogosult által adott nyilatkozat(ok)ban meghatározott összeg(ek) nem haladhatják meg az (1) bekezdés sz) pontja szerinti jogosult által az (1) bekezdés sz) pontja alapján érvényesíthető összeget. A nyilatkozatban foglaltak teljesüléséért az (1) bekezdés sz) pontja szerinti jogosult és kapcsolt vállalkozása egyetemlegesen felel. A nyilatkozatban szereplő adatokról a nyilatkozat kiállítója, valamint a kedvezményezett az adóévre vonatkozó társasági adóbevallásban adatszolgáltatásra kötelezett.
+(29)
 
 (30) Az (1) bekezdés k) pont kc) alpontja akkor alkalmazható, ha az épület olyan legalább heti 36 órás munkaidőben foglalkoztatott munkavállaló és ennek vele együtt lakó közeli hozzátartozója elhelyezésére szolgál, akinek nincs lakóhelye azon a településen, ahol a munkahelye van, továbbá, akinek lakóhelye és a munkahelye legalább 60 kilométerre van egymástól, vagy akinek a munkahelye és lakóhelye közötti, naponta, tömegközlekedési eszközzel történő oda- és visszautazás ideje a 3 órát meghaladja. Az (1) bekezdés k) pont kc) alpontja nem alkalmazható, ha az adózó kapcsolt vállalkozásának minősülő munkavállalóját, ennek hozzátartozóját szállásolja el.
 
@@ -584,26 +586,26 @@ arányára figyelemmel meghatározott összeget veheti figyelembe az (1) bekezd�
 - d) az a költségként, ráfordításként elszámolt, az adózás előtti eredmény csökkenéseként számításba vett összeg – ideértve az immateriális javak és tárgyi eszközök értékcsökkenési leírását is –, amely nincs összefüggésben a vállalkozási, a bevételszerző tevékenységgel, különös tekintettel a 3. számú mellékletben foglaltakra,
 - dzs) az adózó
 - a) a 7. § (1) bekezdésének dzs) pontja a) alpontjában foglaltak alkalmazása esetén a fedezeti ügylettel nem fedezett, befektetett pénzügyi eszköz értékének csökkenéseként, illetve a hosszúlejáratú kötelezettség értékének növekedéseként a mérlegfordulónapi értékeléskor a devizaárfolyam változása alapján eszközönként, kötelezettségenként elszámolt összeg,
-- b) az eszköznek (kivéve a bejelentett részesedést) a befektetett pénzügyi eszközök közül történő kikerülésekor (ideértve az értékvesztés elszámolását is), a kötelezettségnek a könyvekből történő kikerülésekor a megelőző adóévekben a 7. § (1) bekezdés dzs) pontja a) alpontja alapján adózás előtti eredmény csökkentéseként elszámolt összeggel, részbeni kikerülése esetén a külföldi pénzértékben kimutatott könyv szerinti érték csökkenésének a megelőző adóév utolsó napján kimutatott könyv szerinti értékkel arányosan számított összeggel, azzal, hogy e rendelkezést valamennyi olyan értékelt eszközre, kötelezettségre alkalmazni kell, amelyeknek az árfolyam különbözetét ráfordításként el kell számolni,
+- b) az eszköznek (kivéve a kiemelt részesedést) a befektetett pénzügyi eszközök közül történő kikerülésekor (ideértve az értékvesztés elszámolását is), a kötelezettségnek a könyvekből történő kikerülésekor a megelőző adóévekben a 7. § (1) bekezdés dzs) pontja a) alpontja alapján adózás előtti eredmény csökkentéseként elszámolt összeggel, részbeni kikerülése esetén a külföldi pénzértékben kimutatott könyv szerinti érték csökkenésének a megelőző adóév utolsó napján kimutatott könyv szerinti értékkel arányosan számított összeggel, azzal, hogy e rendelkezést valamennyi olyan értékelt eszközre, kötelezettségre alkalmazni kell, amelyeknek az árfolyam különbözetét ráfordításként el kell számolni,
 - e) a jogerős határozatban megállapított bírság, továbbá az adóigazgatási rendtartásról, az adózás rendjéről, továbbá a társadalombiztosításról szóló törvények szerinti jogkövetkezményekből adódó kötelezettség ráfordításként elszámolt összege, kivéve, ha önellenőrzéshez kapcsolódik,
 - f) az adózó azon adóévében, amelyben az ellenőrzött külföldi társaság adóévének (üzleti évének) utolsó napja van, az ellenőrzött külföldi társaság nem valódi jogügyletéből, nem valódi jogügyletek sorozatából származó, az ellenőrzött külföldi társaság adóévének (üzleti évének) utolsó napján kimutatott pozitív adózott eredmény jóváhagyott (felosztott) osztalékkal csökkentett része olyan mértékben, amilyen mértékben az az adózó által ellátott jelentős személyi funkciókhoz kapcsolódó eszközökhöz és kockázatokhoz kötődik, feltéve, hogy az így kapott összeg pozitív,
 - g) az adózás előtti eredmény csökkentéseként a 7. § (1) bekezdés m) pontja alapján elszámolt összeg kétszerese a kivezetés adóévében, ha a részesedésszerzés adóévét követő harmadik adóév végéig a szerzett részesedést bármilyen jogcímen – az átalakulás, egyesülés, szétválás, kedvezményezett eszközátruházás, kedvezményezett részesedéscsere miatti kivezetést kivéve – az adózó kivezeti, részben kivezeti,
 - gy) az adóévben követelésre (kivéve hitelintézetnél és pénzügyi vállalkozásnál a pénzügyi szolgáltatásból, befektetési szolgáltatási tevékenységből származó és befektetési vállalkozásnál a befektetési szolgáltatási tevékenységből származó követelést) elszámolt értékvesztés összege,
 - h) a behajthatatlan követelésnek nem minősülő, adóévben elengedett követelés, kivéve 1. ha a követelés elengedése magánszemély javára történik, vagy 2. ha az adózó olyan külföldi személlyel vagy magánszemélynek nem minősülő belföldi személlyel szemben fennálló követelését engedi el, amellyel kapcsolt vállalkozási viszonyban nem áll,
-- i) a 7. § (1) bekezdés m) pontjában foglaltak alkalmazása esetén a korai fázisú vállalkozásban szerzett részesedésre (kivéve a bejelentett részesedést) elszámolt értékvesztés összege, de legfeljebb a 7. § (1) bekezdés m) pontja szerint érvényesített összeg,
+- i) a 7. § (1) bekezdés m) pontjában foglaltak alkalmazása esetén a korai fázisú vállalkozásban szerzett részesedésre (kivéve a kiemelt részesedést) elszámolt értékvesztés összege, de legfeljebb a 7. § (1) bekezdés m) pontja szerint érvényesített összeg,
 - j) a – pénzügyi intézmény, a befektetési vállalkozás, az alternatív befektetésialap-kezelő, az átruházható értékpapírokkal foglalkozó kollektív befektetés vállalkozás alapkezelő társasága, a biztosító és a viszontbiztosító kivételével – nettó finanszírozási költségnek a kamatfizetés, adózás és értékcsökkenés előtti adóévi eredmény 30 százaléka és 939 810 000 forint közül a nagyobb összeget meghaladó része, azzal, hogy a meghaladó részt csökkenti – legfeljebb annak összegéig – a megelőző adóévben (adóévekben) keletkezett kamatlevonási kapacitásnak az a része, amely az adózónál vagy jogelődjénél, valamint az átruházó társaságnál e rendelkezés vagy a 7. § (1) bekezdés ny) pontja alapján még nem került felhasználásra,
 - k) a termőföldből átminősített ingatlanvagyont tulajdonában tartó társaság tagjánál azon összeg kétszerese, amellyel a részesedés értékesítéséből származó árfolyamnyereség (a részesedés egyéb jogcímen történő kivezetése esetén a nyereség, árfolyamnyereség összege) meghaladja a részesedés tulajdonban tartásának időszakára kiszámított szokásos eredményt,
 - l) a termőföldből átminősített ingatlan értékesítéséből, vagy más módon a könyvekből való kivezetéséből származó nyereség azon részének a kétszerese, amellyel az elszámolt nyereség meghaladja a termőföldből átminősített ingatlan tulajdonban tartásának időszakára kiszámított szokásos eredményt,
 - m) az adózónál
   - ma) az ellenőrzött külföldi társaságban fennálló részesedésre az adóévben ráfordításként elszámolt értékvesztésből, árfolyamveszteségből, valamint e részesedés bármely jogcímen történő kivezetése következtében elszámolt veszteségből, árfolyamveszteségből az a rész, amely meghaladja az f) pont alapján az ellenőrzött külföldi társaságra tekintettel az adóévben vagy azt megelőzően az adózás előtti eredmény növeléseként elszámolt összeget,
-  - mb) a bejelentett részesedéshez kapcsolódó, az adóévben ráfordításként elszámolt értékvesztés, árfolyamveszteség, a részesedés bármely jogcímen történő kivezetése (ide nem értve az átalakulás, egyesülés, szétválás miatti elszámolást) következtében elszámolt veszteség, árfolyamveszteség (figyelembe véve az üzleti vagy cégérték kivezetése következtében elszámolt ráfordítást is),
-- n) a bejelentett immateriális jószág bármely jogcímen történő kivezetése (ide nem értve az átalakulás, egyesülés, szétválás miatti elszámolást) következtében elszámolt, a 7. § (22)–(24) bekezdése szerinti arányszámmal megállapított veszteség,
+  - mb) a kiemelt részesedés kapcsán az adóévben ráfordításként elszámolt értékvesztés, árfolyamveszteség, a kiemelt részesedés bármely jogcímen történő kivezetése, részbeni kivezetése következtében elszámolt veszteség, árfolyamveszteség (figyelembe véve az üzleti vagy cégérték kivezetése következtében elszámolt ráfordítást is),
+- n)
 - o) a forintról devizára, devizáról forintra, vagy devizáról más devizára való áttérés során a tőketartalék növeléseként elszámolt átszámítási különbözetek összege az áttérést követő adóévben,
 - p) az adóellenőrzés, az adóigazgatási rendtartásról, az adózás rendjéről szóló törvény szerinti önellenőrzés során megállapított, adóévi költségként, ráfordításként (egyszeres könyvvitelt vezetőnél ideértve a kifizetett vásárolt készletek csökkenését is) vagy adóévi nettó árbevétel, bevétel, aktivált saját teljesítmény csökkentéseként elszámolt összeg,
 - q) a kisvállalati adóalanyiság időszakában a tőkebevonásra (különösen a jegyzett tőke emelésre) tekintettel, a kisvállalati adóalap megállapítása során alkalmazott csökkentés összege a tőke kivonásakor,
-- r) a 7. § (1) bekezdés gy) pontja alapján az adózás előtti eredmény csökkentéseként elszámolt összegből a kedvezményezett átalakulás alapján megszerzett részesedés (kivéve, ha a kedvezményezett átalakulás alapján kivezetett részesedés bejelentett részesedésnek minősült) bekerülési értéke csökkentéseként, könyv szerinti értéke kivezetéseként az adóévben bármely jogcímen elszámolt (de összesen legfeljebb a részesedésre az említett rendelkezés alapján az adózás előtti eredmény csökkentéseként figyelembe vett) összeg, figyelemmel a (7) bekezdésben foglaltakra,
+- r) a 7. § (1) bekezdés gy) pontja alapján az adózás előtti eredmény csökkentéseként elszámolt összegből a kedvezményezett átalakulás alapján megszerzett részesedés (kivéve, ha a kedvezményezett átalakulás alapján kivezetett részesedés kiemelt részesedésnek minősült) bekerülési értéke csökkentéseként, könyv szerinti értéke kivezetéseként az adóévben bármely jogcímen elszámolt (de összesen legfeljebb a részesedésre az említett rendelkezés alapján az adózás előtti eredmény csökkentéseként figyelembe vett) összeg, figyelemmel a (7) bekezdésben foglaltakra,
 - s) a 7. § (1) bekezdésének z) pontja alapján az adóévet megelőző év(ek)ben az adózás előtti eredmény csökkentéseként, az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló törvény szerinti tartós adományozásra tekintettel elszámolt azon többletkedvezmény, továbbá a felsőoktatási intézmény 7. § (1) bekezdésének z) pont zc) és ze) alpontja szerinti támogatására tekintettel elszámolt azon kedvezmény, amelyre vonatkozóan az adózó az adóévben a tartós adományozásról szóló szerződésben vagy a felsőoktatási támogatási megállapodásban vállaltakat a másik szerződő fél közhasznúsági nyilvántartásból való törlése vagy jogutód nélküli megszűnése miatt nem teljesítette, vagy ennek kétszerese, ha az adózó bármely más ok miatt nem teljesített a szerződésnek (megállapodásnak) megfelelően,
-- t) a 7. § (1) bekezdés h) pontja alapján az adózás előtti eredmény csökkentéseként elszámolt összegből a kedvezményezett részesedéscsere alapján megszerzett részesedés (kivéve, ha a kedvezményezett részesedéscsere alapján kivezetett részesedés bejelentett részesedésnek minősült) könyv szerinti értéke csökkentéseként, könyv szerinti értéke kivezetéseként az adóévben bármely jogcímen elszámolt (de összesen legfeljebb az említett rendelkezés alapján az adózás előtti eredmény csökkentéseként figyelembe vett) összeg, figyelemmel a (7) bekezdésben foglaltakra,
+- t) a 7. § (1) bekezdés h) pontja alapján az adózás előtti eredmény csökkentéseként elszámolt összegből a kedvezményezett részesedéscsere alapján megszerzett részesedés (kivéve, ha a kedvezményezett részesedéscsere alapján kivezetett részesedés kiemelt részesedésnek minősült) könyv szerinti értéke csökkentéseként, könyv szerinti értéke kivezetéseként az adóévben bármely jogcímen elszámolt (de összesen legfeljebb az említett rendelkezés alapján az adózás előtti eredmény csökkentéseként figyelembe vett) összeg, figyelemmel a (7) bekezdésben foglaltakra,
 - u) azon beruházás, szellemi termék bekerülési értékéből az adózás előtti eredmény csökkentéseként a 7. § (1) bekezdés zs) pontja alapján elszámolt összeg kétszerese,
   - ua) amely beruházást, szellemi terméket az adózó az adózás előtti eredmény csökkentésének adóévét követő negyedik adóév utolsó napjáig nem helyez üzembe, illetve nem vesz használatba, az említett negyedik adóévről készített bevallásban, kivéve, ha az üzembe helyezés, a használatbavétel elháríthatatlan külső ok miatti megrongálódás következtében maradt el,
   - ub) amely beruházást az adózó az adózás előtti eredmény csökkentésének adóévét követő negyedik adóév utolsó napjáig az egyéb berendezések, felszerelések, járművek között helyez üzembe, az üzembe helyezés adóévéről készített bevallásban,
@@ -613,7 +615,8 @@ arányára figyelemmel meghatározott összeget veheti figyelembe az (1) bekezd�
 azzal, hogy az e pontban foglaltakat a jótállási időn belül cserére visszaadott tárgyi eszköz, szellemi termék után elszámolt összegre nem kell alkalmazni, de a jótállási időn belül cserébe kapott eszköz esetén az ua)–ud) alpont szerinti határidőt a cserére visszaadott eszköz üzembe helyezésétől, használatbavételétől kell számítani,
 
 - v) a (6) bekezdésben, valamint a 7. § (19) bekezdésében foglaltakra is figyelemmel az átlagos állományi létszám előző adóévhez viszonyított csökkenése és a megelőző adóév első napján érvényes havi minimálbér adóévre számított összege szorzata 150 százalékának 20 százalékkal növelt összege, de legfeljebb a 7. § (1) bekezdés y) pontja alapján igénybe vett kedvezmény 20 százalékkal növelt összege, azzal, hogy nem kell az igénybe vett kedvezmény összegébe beszámítani a foglalkoztatottak átlagos állományi létszámának csökkenését megelőző negyedik adóévben vagy azt megelőzően az adózás előtti eredmény csökkentéseként figyelembe vett összeget,
-- w) az adózó döntése szerint az adóévben a tulajdoni részesedésre az adóévi adózás előtti eredmény terhére elszámolt értékvesztés összege.
+- w) az adóévben a tulajdoni részesedésre az adóévi adózás előtti eredmény terhére elszámolt értékvesztés összege, feltéve, hogy az elszámolt értékvesztés e törvény más rendelkezése alapján nem növeli az adóalapot,
+- x) a Büntető Törvénykönyvről szóló 2012. évi C. törvényben meghatározott vesztegetéssel, vesztegetés elfogadásával, hivatali vesztegetéssel, hivatali vesztegetés elfogadásával, bírósági vagy hatósági eljárásban történő vesztegetéssel, vesztegetés bírósági vagy hatósági eljárásban történő elfogadásával, befolyással üzérkedéssel vagy ennek megfeleltethető jogellenes cselekmény érdekében vagy azzal összefüggésben felmerülő adóévi költség, ráfordítás.
 
 (2) Az (1) bekezdés k) és l) pontjának alkalmazásában szokásos eredménynek
 
@@ -785,7 +788,7 @@ azzal, hogy az e pontban foglaltakat a jótállási időn belül cserére vissza
 
 15. § (1) A szabályozott ingatlanbefektetési elővállalkozás, a szabályozott ingatlanbefektetési társaság és a szabályozott ingatlanbefektetési projekttársaság adóalapja az adóévi beszámolóban kimutatott adózás előtti eredmény (2)–(5) bekezdésében felsorolt tételekkel módosított pozitív összege.
 
-(2) Az adózás előtti eredményt csökkenti a 7. § (1) bekezdés b), cs), d), dz), dzs), g), gy),h), n), ny), p), q), r), ty) és u) pontja, valamint a 7. § (10) bekezdése szerinti összeg.
+(2) Az adózás előtti eredményt csökkenti a 7. § (1) bekezdés b), cs), d), dz), dzs), g), gy),h), n), ny), p), q), r) és u) pontja, valamint a 7. § (10) bekezdése szerinti összeg.
 
 (3) Az adózás előtti eredményt növeli a 8. § (1) bekezdés a), b), d), dzs), e), f), gy), h), j), k), l), m), o), p), r) és t) pontja, valamint a 8. § (5)–(5e) és (7) bekezdése szerinti összeg.
 
@@ -809,6 +812,8 @@ azzal, hogy az e pontban foglaltakat a jótállási időn belül cserére vissza
 (10) Az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító szabályozott ingatlanbefektetési elővállalkozás, szabályozott ingatlanbefektetési társaság és szabályozott ingatlanbefektetési projekttársaság az (1)–(9) bekezdés rendelkezéseit a II/A. Fejezetben foglaltak figyelembevételével alkalmazza.
 
 (11) A (10) bekezdés hatálya alá tartozó adózó a 18/D. § rendelkezéseit kizárólag a (7)–(9) bekezdések vonatkozásában alkalmazza.
+
+(12) A nagyvállalatnak minősülő szabályozott ingatlanbefektetési elővállalkozás, szabályozott ingatlanbefektetési társaság és szabályozott ingatlanbefektetési projekttársaság az (1)–(11) bekezdés rendelkezéseit a II/B. Fejezetben foglaltak figyelembevételével alkalmazza.
 
 ### Az ingatlannal rendelkező társaság tagjának
 
@@ -839,8 +844,8 @@ adóalapja és az adó mértéke
 
 16. § (1) Az adózó
 
-- a) a 7. § (1) bekezdésének c) és f) pontjában foglaltakat nem alkalmazhatja a végelszámolás, a felszámolás kezdő napját megelőző nappal lezáruló adóévben és a végelszámolás időszaka alatt, vagy – ha végelszámolás, felszámolás nélkül szűnik meg jogutód nélkül – utolsó adóévében;
-- b) a végelszámolás, a felszámolás kezdő napját megelőző nappal lezáruló adóévet (ha végelszámolás, felszámolás nélkül szűnik meg jogutód nélkül, az utolsó adóévét) megelőzően lekötött fejlesztési tartaléknak, valamint a 7. § (1) bekezdés c) pontja szerinti tartaléknak az említett adóév utolsó napjáig fel nem használt része után a 19. § lekötés adóévében hatályos rendelkezései szerint előírt mértékkel az adót, valamint azzal összefüggésben a késedelmi pótlékot megállapítja, és azokat 30 napon belül megfizeti. A késedelmi pótlékot a kedvezmény érvényesítését tartalmazó adóbevallás benyújtása esedékességének napját követő naptól a felhasználásra rendelkezésre álló időpontig kell felszámítani és a megállapított adóval együtt az említett napot követő első társaságiadó-bevallásban kell bevallani;
+- a) a 7. § (1) bekezdésének f) pontjában foglaltakat nem alkalmazhatja a végelszámolás, a felszámolás kezdő napját megelőző nappal lezáruló adóévben és a végelszámolás időszaka alatt, vagy – ha végelszámolás, felszámolás nélkül szűnik meg jogutód nélkül – utolsó adóévében;
+- b) a végelszámolás, a felszámolás kezdő napját megelőző nappal lezáruló adóévet (ha végelszámolás, felszámolás nélkül szűnik meg jogutód nélkül, az utolsó adóévét) megelőzően lekötött fejlesztési tartaléknak az említett adóév utolsó napjáig fel nem használt része után a 19. § lekötés adóévében hatályos rendelkezései szerint előírt mértékkel az adót, valamint azzal összefüggésben a késedelmi pótlékot megállapítja, és azokat 30 napon belül megfizeti. A késedelmi pótlékot a kedvezmény érvényesítését tartalmazó adóbevallás benyújtása esedékességének napját követő naptól a felhasználásra rendelkezésre álló időpontig kell felszámítani és a megállapított adóval együtt az említett napot követő első társaságiadó-bevallásban kell bevallani;
 - c) jogutód nélküli megszűnésekor
   - ca) az adózás előtti eredményt csökkenti az az összeg, amellyel az immateriális javak és a tárgyi eszközök együttes számított nyilvántartási értéke meghaladja együttes könyv szerinti értéküket, növeli az az összeg, amellyel az együttes könyv szerinti érték az együttes számított nyilvántartási értéket meghaladja,
   - cb) az adózás előtti eredményt növeli a kedvezményezett átalakulás alapján a 7. § (1) bekezdés gy) pontja szerint az adóévben vagy korábban az adózás előtti eredmény csökkentéseként elszámolt összegből az a rész, amellyel a 8. § (1) bekezdés r) pontja szerint korábban nem növelte adózás előtti eredményét,
@@ -1054,7 +1059,10 @@ azzal, hogy a b)–c) pont nem alkalmazandó azon EGT-tagállamokba történő �
 
 (4) A szokásos haszon az a haszon, amelyet összehasonlítható tevékenységet végző független felek összehasonlítható körülmények között elérnek.
 
-(5) Az adóév utolsó napján kisvállalkozásnak nem minősülő gazdasági társaság, egyesülés, európai részvénytársaság, szövetkezet, európai szövetkezet és külföldi vállalkozó (kivéve a közhasznú non-profit gazdasági társaságot, és azt az adózót, amelyben az állam rendelkezik közvetlenül vagy közvetve többségi befolyással), a bevallás benyújtásáig köteles az e törvény felhatalmazása alapján kiadott miniszteri rendelet előírásai szerint rögzíteni a szokásos piaci árat, az annak meghatározásánál általa alkalmazott módszert, valamint az azt alátámasztó tényeket és körülményeket, továbbá az éves társasági adóbevallásában az e törvény felhatalmazása alapján kiadott miniszteri rendeletben meghatározottak szerint a szokásos piaci ár meghatározásával összefüggésben adatot szolgáltat az állami adó- és vámhatóságnak.
+(5) Az adóév utolsó napján kisvállalkozásnak nem minősülő gazdasági társaság, egyesülés, európai részvénytársaság, szövetkezet, európai szövetkezet és külföldi vállalkozó (kivéve a közhasznú nonprofit gazdasági társaságot, és azt az adózót, amelyben az állam rendelkezik közvetlenül vagy közvetve többségi befolyással), köteles az e törvény felhatalmazása alapján kiadott miniszteri rendelet előírásai szerint
+
+- a) a társaságiadó-bevallás benyújtásáig rögzíteni a szokásos piaci árat, az annak meghatározásánál általa alkalmazott módszert, valamint az azt alátámasztó tényeket és körülményeket, továbbá
+- b) a társaságiadó-bevallás benyújtására előírt határidőben az állami adó- és vámhatóság által rendszeresített külön nyomtatványon a szokásos piaci ár meghatározásával összefüggésben adatot szolgáltatni az állami adó- és vámhatóságnak.
 
 (6) Az alapítónak (ide nem értve az átalakulással, egyesüléssel, szétválással történő alapítást), a tőkét befogadó, a vagyont kiadó adózónak (ide nem értve a kedvezményezett eszközátruházásnak minősülő leválás keretében történő vagyonkiadást), továbbá a tagnak (részvényesnek) az (1)–(5) bekezdés előírásait a jegyzett tőke, tőketartalék nem pénzbeli hozzájárulással történő teljesítése, emelése, a jegyzett tőke tőkekivonással történő leszállítása, az adózó által ellenérték fejében megszerzett üzletrész tagok részére történő térítés nélküli átadása, vagy bevonása esetén, továbbá a jogutód nélküli megszűnéskor a nem pénzben történő vagyonkiadásra, valamint az osztalék nem pénzbeli vagyoni értékű juttatásként történő teljesítésére is alkalmaznia kell, ha kapcsolt vállalkozás vagy a nem pénzbeli hozzájárulással kapcsolt vállalkozássá váló tag (részvényes) teljesíti a nem pénzbeli hozzájárulást, illetve részesedik a vagyonból.
 
@@ -1098,7 +1106,7 @@ elszámolt összeg még nem ellentételezte.
 18/B. § (1) A 18/A. § (1) bekezdése szerinti adózó adózás előtti eredményét csökkenti:
 
 - a) a helyi iparűzési adó és az innovációs járulék tényleges nyereségadó-ráfordításként elszámolt adóévi összege,
-- b) a 22. § (1) bekezdése, a 22/C. § (2) bekezdése szerint az arra jogosult szervezet részére juttatott támogatás nyereségadó-ráfordításként elszámolt adóévi összege (ide nem értve a kiegészítő támogatás, kiegészítő sportfejlesztési támogatás összegét),
+- b) a 22. § (1) bekezdése szerint az arra jogosult szervezet részére juttatott támogatás nyereségadó-ráfordításként elszámolt adóévi összege (ide nem értve a kiegészítő támogatás összegét),
 - c) az adókedvezménynek az adózás előtti eredmény javára elszámolt adóévi összege,
 - d)
 - e) a saját részvény, a saját üzletrész értékesítése, nem pénzbeli hozzájárulásként történő kivezetése esetén közvetlenül a saját tőke csökkenéseként az értékesítés, a kivezetés adóévében és azt megelőzően elszámolt összeg,
@@ -1108,7 +1116,7 @@ elszámolt összeg még nem ellentételezte.
   - ha) a munkavállalóknak nyújtott, tőkeinstrumentumban kiegyenlített részvényalapú kifizetési ügyletekre és az MRP szervezet által résztvevőinek tőkeinstrumentumban teljesítendő részvényalapú juttatásokra tekintettel az adózás előtti eredmény javára az adóévben elszámolt,
   - hb) az e pontban foglalt adózás előtti eredményt csökkentő tételektől függetlenül, a teljesítés adóévében az MRP szervezet által teljesített juttatással kapcsolatban az adóévben vagy az azt megelőző adóévekben a (2) bekezdés d) pont db) alpontja szerint az adózás előtti eredmény növeléseként érvényesített, valamint – a teljesítés adóévében – a tőkeinstrumentumban kiegyenlített részvényalapú kifizetési ügyletekre az MRP szervezet részére átadott saját részvénytől eltérő eszközből származóan kimutatott eszköz teljesítéskor kivezetett könyv szerinti értékeként kimutatott,
   - hc) a munkavállalók részére, valamint az MRP szervezet részére az adóévben átadott saját részvények visszavásárlási értékeként kimutatott,
-- i) a tőkeinstrumentumban fennálló befektetés kivezetésekor a befektetésen összességében (a tárgyévben és az azt megelőző években) elért, az egyéb átfogó jövedelemben elszámolt és az adóalapban korábban nem érvényesített veszteség összege, amennyiben az olyan tőkeinstrumentumban történő befektetéshez kapcsolódott, amelynek a valós értékében történő változást az adózó az IFRS 9 Pénzügyi instrumentumok standard szerint egyéb átfogó jövedelemként számolja el, azzal hogy e rendelkezés a bejelentett részesedésnek minősülő részesedés vonatkozásában nem alkalmazható.
+- i) a tőkeinstrumentumban fennálló befektetés kivezetésekor a befektetésen összességében (a tárgyévben és az azt megelőző években) elért, az egyéb átfogó jövedelemben elszámolt és az adóalapban korábban nem érvényesített veszteség összege, amennyiben az olyan tőkeinstrumentumban történő befektetéshez kapcsolódott, amelynek a valós értékében történő változást az adózó az IFRS 9 Pénzügyi instrumentumok standard szerint egyéb átfogó jövedelemként számolja el, azzal hogy e rendelkezés a kiemelt részesedésnek minősülő részesedés vonatkozásában nem alkalmazható.
 
 (2) A 18/A. § (1) bekezdése szerinti adózó adózás előtti eredményét növeli:
 
@@ -1122,7 +1130,7 @@ elszámolt összeg még nem ellentételezte.
 - e) a kamatozó részvényre adóévi kamatráfordításként elszámolt összeg, valamint a visszaváltható részvény és az elsőbbségi részvény alapján fizetendő osztalék kamatráfordításként elszámolt adóévi összege,
 - f) az (1) bekezdés g) pontja alapján a korábbi adóév(ek)ben az adózás előtti eredményt csökkentő tételként figyelembe vett összegből az adózás előtti eredmény terhére elszámolt adóévi összeg,
 - g) a kibocsátónál az összetett pénzügyi instrumentum kötelezettség komponenséhez kapcsolódóan, az adózás előtti eredmény terhére az instrumentum névleges kamatát meghaladóan elszámolt adóévi összeg,
-- h) a tőkeinstrumentumban fennálló befektetés kivezetésekor a befektetésen összességében (a tárgyévben és az azt megelőző években) elért, az egyéb átfogó jövedelemben elszámolt és az adóalapban korábban el nem számolt nyereség összege, amennyiben az olyan tőkeinstrumentumban történő befektetéshez kapcsolódott, amelynek a valós értékében történő változást az adózó az IFRS 9 Pénzügyi instrumentumok standard szerint az egyéb átfogó jövedelemként számolja el, azzal, hogy e rendelkezés a bejelentett részesedésnek minősülő részesedés értékesítése, nem pénzbeli hozzájárulásként történő kivezetése vonatkozásában nem alkalmazható, feltéve, hogy a bejelentett részesedést a kivezetést megelőzően legalább egy évig folyamatosan eszközei között tartotta nyilván.
+- h) a tőkeinstrumentumban fennálló befektetés kivezetésekor a befektetésen összességében (a tárgyévben és az azt megelőző években) elért, az egyéb átfogó jövedelemben elszámolt és az adóalapban korábban el nem számolt nyereség összege, amennyiben az olyan tőkeinstrumentumban történő befektetéshez kapcsolódott, amelynek a valós értékében történő változást az adózó az IFRS 9 Pénzügyi instrumentumok standard szerint az egyéb átfogó jövedelemként számolja el, azzal, hogy e rendelkezés a kiemelt részesedésnek minősülő részesedés értékesítése, nem pénzbeli hozzájárulásként történő kivezetése vonatkozásában nem alkalmazható, feltéve, hogy a kiemelt részesedést a kivezetést megelőzően legalább egy évig folyamatosan eszközei között tartotta nyilván.
 
 18/C. § (1) A 18/A. § (1) bekezdése szerinti adózó a 18/B. § (1) és (2) bekezdése alkalmazásával megállapított összeget (a továbbiakban: korrigált adózás előtti eredmény) csökkenti:
 
@@ -1206,13 +1214,13 @@ kapcsolatban az adóévi adózás előtti eredmény terhére elszámolt ráford�
 - a) csökkenti az Ltp. szerinti kiegyenlítési tartalék képzésének (növelésének) megfeleltethető, de az adózás előtti eredmény terhére el nem számolt adóévi összeggel,
 - b) növeli az Ltp. szerinti kiegyenlítési tartalék felhasználásának (csökkentésének) megfeleltethető, de az adózás előtti eredmény javára el nem számolt adóévi összeggel.
 
-(14) A 18/A. § (1) bekezdése szerinti adózó a 7. § (1) bekezdés c) pontja, a 7. § (1) bekezdés f) pontja, a 7. § (15) bekezdése, a 7. § (16) bekezdése, a 16. § (1) bekezdés b) pontja és az 1. számú melléklet 12. pontja alkalmazásában az eredménytartaléknak az adóévben lekötött tartalékba átvezetett és az adóév utolsó napján lekötött tartalékként kimutatott összegét a számvitelről szóló törvény 114/B. § (4) bekezdés e) és h) pontja figyelembevételével határozza meg.
+(14) A 18/A. § (1) bekezdése szerinti adózó a 7. § (1) bekezdés f) pontja, a 7. § (15) bekezdése, a 16. § (1) bekezdés b) pontja és az 1. számú melléklet 12. pontja alkalmazásában az eredménytartaléknak az adóévben lekötött tartalékba átvezetett és az adóév utolsó napján lekötött tartalékként kimutatott összegét a számvitelről szóló törvény 114/B. § (4) bekezdés e) és h) pontja figyelembevételével határozza meg.
 
 (15) A 18/A. § (1) bekezdése szerinti adózó a 8. § (5) és (5a) bekezdés szerinti saját tőkéje adóévi napi átlagos állományát a számvitelről szóló törvény 114/B. §-a megfelelő alkalmazásával állapítja meg.
 
 (16) A 18/B. § (2) bekezdés g) pontja szerinti növelő tételt figyelembe vevő adózó a 8. § (1) bekezdés j) pontját az adóévben ráfordításként, eszköz bekerülési értékeként elszámolt kamatnak a 18/B. § (2) bekezdés g) pontja szerinti összeg levonása után fennmaradó részére alkalmazza.
 
-(17) A 18/A. § (1) bekezdése szerinti adózó e törvény 6. § (5) bekezdése, 7. § (1) bekezdés f), k), sz), z) pontja, 7. § (12) bekezdése és 7. § (14) bekezdése alkalmazása során az adózás előtti eredmény (nyereség) helyett a korrigált adózás előtti eredményt (nyereséget) veszi figyelembe.
+(17) A 18/A. § (1) bekezdése szerinti adózó e törvény 6. § (5) bekezdése, 7. § (1) bekezdés f), k), z) pontja, 7. § (12) bekezdése és 7. § (14) bekezdése alkalmazása során az adózás előtti eredmény (nyereség) helyett a korrigált adózás előtti eredményt (nyereséget) veszi figyelembe.
 
 (18) A 18/A. § (1) bekezdése szerinti adózó esetében a végelszámolás, a felszámolás kezdő napját megelőző nappal lezáruló adóévben, a végelszámolás, felszámolás nélküli jogutód nélküli megszűnéskor az utolsó adóévben a (4) bekezdés alapján választása szerint elhalasztott összeg egy összegben esedékessé válik. E bekezdés alkalmazásában jogutód nélküli megszűnésnek minősül, ha az adózó – az átalakulás, egyesülés, szétválás miatti megszűnést kivéve – bármely okból kikerül e törvény hatálya alól, továbbá, ha a székhelyét külföldre helyezi át. Nem kell e rendelkezést alkalmaznia az európai részvénytársaságnak és az európai szövetkezetnek a székhelye belföldről külföldre történő áthelyezésekor azon tevékenységére, amelyet külföldi vállalkozóként folytat. Nem kell továbbá e rendelkezést alkalmaznia a külföldi vállalkozónak, ha a tevékenységét az európai részvénytársaság, az európai szövetkezet folytatja.
 
@@ -1227,6 +1235,8 @@ kapcsolatban az adóévi adózás előtti eredmény terhére elszámolt ráford�
 (23) A 18/A. § (1) bekezdése szerinti adózó a saját részvény, saját üzletrész közfeladatot ellátó közérdekű vagyonkezelő alapítvány, illetve a HUN-REN részére történő térítés nélküli átadásának társasági adóalapját külön nyilvántartás alapján úgy határozza meg, mintha azt a számvitelről szóló törvény szerint számolta volna el.
 
 (24) Az IFRS-ekre beolvadással, a vagyonmérleg összeállítása során történő áttérés esetén a 18/A. § (1) bekezdése szerinti átvevőnek (beolvasztónak) alkalmaznia kell az (1) bekezdés b) pontjában, a (2) bekezdés a) pontjában és a (4) bekezdésben foglalt rendelkezéseket, azzal, hogy az áttérés adóévének az átalakulás napját követő napot magában foglaló adóév minősül.
+
+(25) A 18/A. § (1) bekezdése szerinti adózó a 7. § (1) bekezdés dz) pontja és 8. § (1) bekezdés m) pont mb) alpontja alkalmazásakor a kiemelt részesedésre a tőke módszerrel kimutatott nyereséget és veszteséget, továbbá az adózás előtti eredménnyel szemben elszámolt valósérték-különbözetet külön nyilvántartás alapján úgy veszi figyelembe, mintha azt a számvitelről szóló törvény szerint számolta volna el.
 
 18/D. § (1) Amennyiben a 18/A. § (1) bekezdése szerinti adózó az áttérés adóévéről szóló adóbevallásában meghatározott, az adóbevallás esedékességét követő második naptári hónap első napjával kezdődő 12 hónapos időszakra jutó társasági adóelőlegének összege nem éri el az áttérés adóévét megelőző adóév fizetendő adóját, akkor az adóbevallás esedékességét követő második naptári hónap első napjával kezdődő 12 hónapos időszakra jutó adóelőleget az áttérés adóévét megelőző adóév fizetendő adója alapulvételével kell meghatározni (a továbbiakban: adóelőleg-minimum). Amennyiben az áttérés adóévét megelőző adóév időtartama nem éri el a 12 hónapot, akkor az adóelőleg-minimum megegyezik az áttérés adóévét megelőző adóév fizetendő adójának a működés naptári napjai alapján 12 hónapra számított összegével.
 
@@ -1250,11 +1260,32 @@ kapcsolatban az adóévi adózás előtti eredmény terhére elszámolt ráford�
 
 (11) A (10) bekezdésben meghatározott esetben a (8) bekezdés szerinti kérelem a csoportképviselő útján terjeszthető elő.
 
+### II/B. Fejezet — A NAGYVÁLLALAT ADÓALAPJÁRA VONATKOZÓ KÜLÖNÖS RENDELKEZÉSEK
+
+18/E. § (1) A nagyvállalat a társasági adóalapját a 7. §, a 8. §, a 16. §, a 18. és a 28. §, valamint a II/A. Fejezet és VII. Fejezet alkalmazásakor az e Fejezetben foglalt eltérések figyelembevételével határozza meg.
+
+(2) A nagyvállalat adózás előtti eredményét csökkenti a (3) bekezdés alapján az adózás előtti eredmény növeléseként elszámolt – adóbevallással és az azt alátámasztó kimutatással igazolt – összegből az a rész, amellyel a rá vonatkozó halasztott adókötelezettség egészben vagy részben lecsökkent, vagy lecsökkenne.
+
+(3) A nagyvállalat adózás előtti eredményét növeli az adóévet követően várható adóalap nagyvállalat döntése szerint meghatározott összege, ha arra az adózó halasztott adókötelezettséget képez vagy képezhet.
+
+(4) A nagyvállalat a 7. § (1) bekezdés g) pont 1. alpontját azzal az eltéréssel alkalmazza, hogy az adóévben nem ellenőrzött külföldi társaságtól kapott (járó) osztalék és részesedés következtében elszámolt bevétellel akkor csökkenti az adózás előtti eredményét, ha
+
+- a) a felosztás (kifizetés) időpontjában a nagyvállalat a társaság nyereségéhez, tőkéjéhez, tartalékaihoz vagy szavazati jogaihoz fűződő jogok legalább 10 százalékának tulajdonosa, vagy
+- b) a felosztás (kifizetés) időpontjában a nagyvállalat a társaság nyereségéhez, tőkéjéhez, tartalékaihoz vagy szavazati jogaihoz fűződő jogai a 10 százalékot nem érik el, de a nagyvállalat a részesedést legalább 12 hónapon keresztül folyamatosan tartja,
+
+azzal, hogy amennyiben az a) és b) pont szerinti részesedés a nagyvállalat Minimumadó törvény szerinti befektetési szervezetben lévő tulajdonosi érdekeltsége, a nagyvállalat csak akkor csökkenti az adózás előtti eredményét, ha ezen érdekeltsége tekintetében nem alkalmaz a Minimumadó törvény szerinti adóköteles felosztási módszert.
+
 ### AZ ADÓ MEGÁLLAPÍTÁSA
 
 ### III. Fejezet — A társasági adó mértéke
 
-19. § A társasági adó mértéke 9 százalék. A társasági adó a pozitív adóalap (ideértve a csoportos társasági adóalany pozitív adóalapját is, de ide nem értve a csoporttagok egyedi adóalapját) és az adómérték szorzata.
+19. § (1) A társasági adó mértéke – a (2) és (3) bekezdésben foglalt kivétellel – 9 százalék.
+
+(2) Nagyvállalat esetén a társasági adó mértéke 15 százalék.
+
+(3) Amennyiben a csoportos társasági adóalanynak van nagyvállalat tagja, akkor a társasági adó mértéke 15 százalék.
+
+(4) A társasági adó a pozitív adóalap (ideértve a csoportos társasági adóalany pozitív adóalapját is, de ide nem értve a csoporttagok egyedi adóalapját) és az adómérték szorzata.
 
 ### Adómentesség
 
@@ -1373,307 +1404,108 @@ kapcsolatban az adóévi adózás előtti eredmény terhére elszámolt ráford�
 
 22/B. § (1) Az adózó adókedvezményt vehet igénybe
 
-- a) jelenértéken legalább 3 milliárd forint értékű beruházás,
-- b) az e törvény felhatalmazása alapján kiadott, a fejlesztési adókedvezményről szóló kormányrendeletben (a továbbiakban: kormányrendelet) meghatározott kedvezményezett települési önkormányzat közigazgatási területén üzembe helyezett és üzemeltetett, jelenértéken legalább 1 milliárd forint értékű beruházás,
-- c) jelenértéken legalább 100 millió forint értékű, korábban már használatba vett, állati eredetű élelmiszert előállító létesítmény jogszabályban meghatározott élelmiszer-higiéniai feltételeinek megteremtését szolgáló beruházás,
-- d) jelenértéken legalább 100 millió forint értékű önálló környezetvédelmi beruházás,
-- e) jelenértéken legalább 100 millió forint értékű, alapkutatást, alkalmazott kutatást vagy kísérleti fejlesztést szolgáló beruházás,
-- f) jelenértéken legalább 100 millió forint értékű, kizárólag film- és videogyártást szolgáló beruházás,
-- g) munkahelyteremtést szolgáló beruházás,
-- h) a jegyzett tőkéjének felemelése keretében kibocsátott részvényeknek (vagy egy részének) a tőkepiacról szóló törvényben meghatározott szabályozott piacra (a továbbiakban: szabályozott piac) történő bevezetésének a napját (az első kereskedési napot) követően, de legkésőbb az e napot követő harmadik év utolsó napjáig megkezdett, jelenértéken legalább 100 millió forint értékű beruházás,
-- i) jelenértéken legalább
-  - ia) 50 millió forint értékű, kisvállalkozás által,
-  - ib) 100 millió forint értékű, középvállalkozás által
+- a) jelenértéken legalább 5 milliárd forint értékű beruházás,
+- b) az e törvény felhatalmazása alapján kiadott, a fejlesztési adókedvezményről szóló kormányrendeletben (a továbbiakban: fejlesztési kormányrendelet) meghatározott kedvezményezett települési önkormányzat közigazgatási területén üzembe helyezett és üzemeltetett, jelenértéken legalább 1 milliárd forint értékű beruházás,
+- c) jelenértéken legalább 100 millió forint értékű, alapkutatást, alkalmazott kutatást vagy kísérleti fejlesztést szolgáló beruházás,
+- d) jelenértéken legalább 100 millió forint értékű, szabad vállalkozási zóna területén megvalósított beruházás,
+- e) jelenértéken legalább
+  - ea) 50 millió forint értékű, kisvállalkozás által,
+  - eb) 100 millió forint értékű, középvállalkozás által
 
 megvalósított beruházás,
 
-- j) jelenértéken legalább 100 millió forint értékű, szabad vállalkozási zóna területén megvalósított beruházás,
-- k)
-- l) a tiszta technológiák gyártási kapacitásának biztosítását szolgáló beruházás
+- f) jelenértéken legalább 100 millió forint értékű önálló környezetvédelmi beruházás,
+- g) munkahelyteremtést szolgáló beruházás,
+- h) a tiszta technológiák gyártási kapacitásának biztosítását szolgáló, jelenértéken legalább 100 millió forint értékű beruházás
 
-üzembe helyezése és a kormányrendeletben foglaltak szerinti üzemeltetése esetén.
+üzembe helyezése és a fejlesztési kormányrendeletben foglaltak szerinti üzemeltetése esetén.
 
-(1a) Az adókedvezmény igénybevételének feltétele, hogy a beruházás olyan induló beruházásnak minősüljön, amelyet
+(2) Az adókedvezményt az adózó e törvény és a fejlesztési kormányrendelet előírásai alapján maga állapítja meg.
+
+(3) Az adózó az adókedvezményt – az e törvényben és a fejlesztési kormányrendeletben foglaltak teljesítése esetén – a beruházás üzembe helyezését követő adóévben – vagy döntése szerint a beruházás üzembe helyezésének adóévében – és az azt követő tíz adóévben, legfeljebb a bejelentés, illetve a kérelem benyújtásának adóévét követő tizenkettedik adóévben veheti igénybe.
+
+(4) Az adózó által igénybe vett adókedvezmény mértéke adózónként, továbbá beruházásonként a beruházáshoz igényelt összes állami támogatással együttesen jelenértéken nem haladhatja meg a bejelentett, határozat esetén a megállapított, de legfeljebb jelenértéken a ténylegesen felmerült, elszámolható költség összegére vetített, a fejlesztési kormányrendeletben meghatározott aránnyal és az e törvényben meghatározott korlátokra figyelemmel számított értéket.
+
+(5) Az adókedvezmény azonos vagy részben azonos elszámolható költségek esetén akkor halmozható más állami támogatással, ha az nem vezet a (4) bekezdés szerinti érték túllépéséhez.
+
+(6) Az adókedvezmény igénybevételének feltétele, hogy a beruházás tervezett megkezdése előtt az adózó
+
+- a) – a b) pont szerinti eset kivételével – adókedvezmény iránti bejelentést, vagy
+- b) a jelenértéken legalább 110 millió eurónak megfelelő forintösszegű elszámolható költségű beruházás esetén, ha a beruházáshoz igényelt összes állami támogatás meghaladja az Atr. 25. § (1) bekezdés a) pontja szerinti településen a 41,25 millió eurónak, az Atr. 25. § (1) bekezdés b) pontja szerinti településen a 24,75 millió eurónak, az Atr. 25. § (1) bekezdés c) pontja szerinti településen a 49,5 millió eurónak megfelelő forintösszeget, vagy kis- és középvállalkozás által Budapesten megvalósított beruházáshoz igényelt összes állami támogatás jelenértéken, adózónként meghaladja a 8,25 millió eurónak megfelelő forintösszeget, akkor adókedvezmény iránti kérelmet
+
+nyújtson be az adópolitikáért felelős miniszterhez.
+
+(7) A (6) bekezdés a) és b) pontjában előírtak késedelmes teljesítése esetén igazolási kérelem előterjesztésének nincs helye.
+
+(8) A (6) bekezdés a) és b) pontja alapján benyújtott bejelentéssel és kérelemmel kapcsolatos részletes szabályokat a fejlesztési kormányrendelet tartalmazza.
+
+(9) Az adókedvezmény igénybevételének feltétele, hogy a beruházás olyan induló beruházásnak minősüljön, amelyet
 
 - a) kis- és középvállalkozás valósít meg, vagy
 - b) Észak-Magyarország, Észak-Alföld, Dél-Alföld, Dél-Dunántúl, Közép-Dunántúl, Nyugat-Dunántúl vagy Pest tervezési-statisztikai régióban nagyvállalkozás valósít meg.
 
-(1b)
+(10) Az (1) bekezdés a) és b) pontja szerinti beruházás esetén nagyvállalkozás az adókedvezményt akkor veheti igénybe, ha az adókedvezmény első igénybevételének adóévét követő három adóévben az adózó által foglalkoztatottak átlagos állományi létszáma (a külföldi telephelyen foglalkoztatott létszám és a kölcsönvett munkaerő létszámának figyelmen kívül hagyásával) nem csökken a beruházás megkezdését megelőző három adóév adataiból számított számtani átlagnak megfelelő foglalkoztatottak átlagos állományi létszáma alá.
 
-(2) Az adókedvezményt az adózó e törvény és a kormányrendelet előírásai alapján maga állapítja meg. A (2a) bekezdésben meghatározott beruházás esetén az adózó az adókedvezményt a Kormány – Európai Bizottság engedélyén alapuló – határozata alapján, a határozatban meghatározott feltételek szerint veheti igénybe. A Kormány a határozatot az adózó kérelmére, a kérelemben bemutatott fejlesztési program és az Európai Bizottság engedélye alapján hozza meg, ha a fejlesztési program és a kérelem megfelel az e törvényben és a kormányrendeletben meghatározott valamennyi feltételnek.
+(11) Az (1) bekezdés g) pontja szerinti beruházás esetén az adókedvezmény abban az adóévben vehető igénybe, amelyben a beruházással érintett létesítményben az adózó által foglalkoztatottak átlagos állományi létszáma (a külföldi telephelyen foglalkoztatott létszám és a kölcsönvett munkaerő létszámának figyelmen kívül hagyásával) a beruházás megkezdését megelőző tizenkét hónap átlagát nettó módon meghaladja.
 
-(2a) Az adókedvezmény igénybevételének feltétele a Kormány – Európai Bizottság engedélyén alapuló – határozata, ha
+(12) Nagyvállalkozásnak minősülő adózó esetén az adókedvezmény igénybevételének feltétele, hogy
 
-- a) a jelenértéken legalább 110 millió eurónak megfelelő forintösszegű elszámolható költségű beruházás esetén a beruházáshoz igényelt összes állami támogatás meghaladja az európai uniós versenyjogi értelemben vett állami támogatásokkal kapcsolatos eljárásról és a regionális támogatási térképről szóló 37/2011. (III. 22.) Korm. rendelet (a továbbiakban: Atr.) 25. § (1) bekezdés a) pontja szerinti településen a 41,25 millió eurónak, az Atr. 25. § (1) bekezdés b) pontja szerinti településen a 24,75 millió eurónak, az Atr. 25. § (1) bekezdés c) pontja szerinti településen a 49,5 millió eurónak megfelelő forintösszeget,
-- b) kis- és középvállalkozás által Budapesten megvalósított beruházáshoz igényelt összes állami támogatás jelenértéken, adózónként meghaladja a 8,25 millió eurónak megfelelő forintösszeget.
+- a) a nagyvállalkozás a saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költségének összegét (ide nem értve az igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget, kivéve a kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint a felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, a központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget) az igénybevétel első adóévében és az azt követő két adóévben évente legalább 5 százalékkal növeli az adóévet megelőző három adóév számtani átlagához képest, azzal, hogy ha az adóévet megelőző három adóév bármelyikében a saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költségének fentiek szerint meghatározott összege nulla, akkor helyette a nagyvállalkozás az érintett adóévre kimutatott nettó árbevétele 2 százalékát veszi figyelembe, majd az igénybevétel első adóévét követő harmadik adóévtől kezdődően a növekményt az igénybevétel utolsó adóévéig fenntartja, vagy
+- b) a nagyvállalkozásnál az igénybevétel első adóévétől az igénybevétel utolsó adóévéig a saját tevékenységi körében végzett alapkutatás, alkalmazott kutatás, kísérleti fejlesztés közvetlen költségének összege (ide nem értve az igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget, kivéve a kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint a felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, a központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költséget) elérje a nagyvállalkozás nettó árbevételének 5 százalékát,
 
-(2b) Az adózó a (2a) bekezdésben meghatározott esetekben az adókedvezmény iránti kérelmet a kormányrendeletben előírt formában és tartalommal az adópolitikáért felelős miniszterhez nyújtja be. A kérelmet a benyújtást, hiánypótlás esetén a hiánypótlás benyújtását követő 90 napon belül kell a Kormány elé terjeszteni; a határidő egy alkalommal, legfeljebb 90 nappal meghosszabbítható. A (2a) bekezdésben felsorolt esetekben, a kérelem Kormány elé terjesztését megelőzően az adópolitikáért felelős miniszter – az Atr. szabályaival összhangban – megkéri az Európai Bizottság engedélyét, azzal, hogy az ügyintézési határidőbe nem számít bele az Európai Bizottság megkeresésének napjától az Európai Bizottság válaszának megérkezéséig terjedő időtartam. Ha a kérelem nem felel meg a kormányrendeletben előírt formának vagy tartalomnak, és az adózó a hiányt felszólítás ellenére nem pótolja, az adópolitikáért felelős miniszter határozatban elutasítja a kérelmet.
+feltéve, hogy az adókedvezmény igénybevételének első adóévéről szóló adóbevallásban nyilatkozik arról, hogy az a) vagy b) pont szerinti feltétel teljesítését vállalja.
 
-(3) Az adókedvezmény igénybevételének feltétele, hogy az adózó a beruházás tervezett megkezdése előtt
+(13) Ha az adózó a környezeti elemek védelme, valamint a környezetet veszélyeztető hatások elleni védelem érdekében jogszabályban vagy hatósági határozatban megállapított kibocsátási határértéket túllépi, az adókedvezményt nem veheti igénybe abban az adóévben, amelyben a túllépés tényét megállapító határozat véglegessé válik.
 
-- a) az adópolitikáért felelős miniszternek bejelenti a kormányrendeletben meghatározott valamennyi adatot, vagy
-- b) a (2a) bekezdésben meghatározott esetekben az adókedvezmény iránti kérelmet a kormányrendeletben meghatározott tartalommal és formában benyújtja az adópolitikáért felelős miniszterhez.
+(14) Az adózó az adókedvezményt nem veheti igénybe abban az adóévben, amelyben a munkavédelmi hatóság legalább háromszoros mértékű munkavédelmi bírságot megállapító határozata véglegessé válik.
 
-(4) A (3) bekezdés a) és b) pontjában előírtak késedelmes teljesítése esetén igazolási kérelem előterjesztésének nincs helye.
+(15) Amennyiben az adózó az adóévben a (13) és a (14) bekezdés hatálya alá is kerül, akkor az adókedvezmény igénybevételére az adóévet követő adóévben sem jogosult.
 
-(5) Az adókedvezmény a környezeti elemek védelme, valamint a környezetet veszélyeztető hatások elleni védelem érdekében, a beruházás üzembe helyezését követő 5 év során abban az adóévben nem vehető igénybe, amelyben az adózó a jogszabályban vagy hatósági határozatban megállapított kibocsátási határértéket jogerős határozattal megállapított módon túllépi.
+(16) Amennyiben az adózó három egymást követő adóévben a (13) és a (14) bekezdés hatálya alá is kerül, akkor az adókedvezmény igénybevételére nem jogosult és a már igénybe vett adókedvezményt késedelmi pótlékkal növelten köteles visszafizetni legkésőbb a harmadik adóévi társasági adóbevallás benyújtásának esedékességéig.
 
-(6) Az adózó az adókedvezményt a beruházás üzembe helyezését követő adóévben – vagy döntése szerint a beruházás üzembe helyezésének adóévében – és az azt követő tizenkét adóévben, legfeljebb a bejelentés, illetve a kérelem benyújtásának adóévét követő tizenhatodik adóévben veheti igénybe.
+(17) Az (1) bekezdés f) pontja szerinti önálló környezetvédelmi beruházás esetén az adókedvezmény igénybevételének feltétele, hogy az adózó adókötelezettsége a kérelem, a bejelentés benyújtása évét megelőző ötödik évben vagy korábban kezdődött.
 
-(7) Az adózó által igénybe vett adókedvezmény, valamint a kormányrendeletben meghatározott más állami támogatás együttes összege jelenértéken nem haladhatja meg a bejelentett, határozat esetén a megállapított, de legfeljebb jelenértéken a ténylegesen felmerült, elszámolható költség összegére vetített, a kormányrendeletben meghatározott aránnyal számított értéket.
+(18) Az adózó nem jogosult az (1) bekezdés a)–g) pontja szerinti beruházása alapján adókedvezményre, és a már igénybe vett adókedvezmény jogosulatlanul igénybe vett támogatásnak minősül, ha az e törvényben, a fejlesztési kormányrendeletben, illetve a határozatban meghatározott bármely feltételt nem teljesíti, azzal, hogy nem kell e rendelkezést alkalmazni, ha a feltétel teljesítését elháríthatatlan külső ok akadályozta meg.
 
-(8) Az (1) bekezdés d) pontja szerinti önálló környezetvédelmi beruházás esetén az adókedvezmény igénybevételének feltétele, hogy az adózó adókötelezettsége a kérelem, a bejelentés benyújtása évét megelőző ötödik évben vagy korábban kezdődött.
+(19) A fejlesztési kormányrendelet az e törvényben foglaltakon kívüli feltételeket is megállapíthat, vagy rendelkezhet az adókedvezmény igénybevételének tilalmáról.
 
-(9) Az (1) bekezdés a), b) és i) pontja szerinti beruházás esetén az adókedvezmény igénybevételének további feltétele, hogy az adókedvezmény első igénybevételének adóévét követő négy adóévben az adózó által foglalkoztatottak átlagos állományi létszáma (a külföldi telephelyen foglalkoztatott létszám figyelmen kívül hagyásával) ne csökkenjen a beruházás megkezdését megelőző három adóév adataiból számított számtani átlagnak megfelelő foglalkoztatottak átlagos állományi létszáma alá.
+(20) Az adózó a fejlesztési kormányrendeletben meghatározott adatokat társasági adóbevallásában beruházásonként feltünteti.
 
-(10) Kizárólag film- és videogyártást szolgáló beruházás esetén az adókedvezmény igénybevételének további feltétele, hogy az adózó a beruházás üzembe helyezését követő öt évben az üzembe helyezett tárgyi eszköz igénybevételével nem állít elő olyan filmet, amelyet a médiaszolgáltatásokról és tömegkommunikációról szóló 2010. évi CLXXXV. törvény 9. §-a alapján a VI. kategóriába kellene sorolni.
+(21) Az adópolitikáért felelős miniszter a (6) bekezdésben meghatározott adatokat havonta közli az állami adó- és vámhatósággal. Az állami adó- és vámhatóság a rendelkezésére álló valamennyi adatról adózónként és beruházásonként haladéktalanul tájékoztatja a kincstárt, amely a kapott adatok felhasználásával, megkeresésre – törvénnyel kihirdetett nemzetközi szerződésben előírt tájékoztatási kötelezettség teljesítése érdekében – az európai uniós ügyek koordinációjáért felelős miniszter részére adatot szolgáltat. A kincstár által a tájékoztatás révén megszerzett adatra az adózás rendjéről szóló törvénynek az adótitokra vonatkozó rendelkezéseit kell megfelelően alkalmazni.
 
-(11)
+(22) Az adókedvezmény a kérelem, bejelentés benyújtásakor hatályos rendelkezéseknek megfelelően vehető igénybe.
 
-(12)
+(23) Az (1) bekezdés h) pontja szerinti beruházás esetén a fejlesztési adókedvezmény a (3), (4) és (19)–(21) bekezdésben, továbbá a (24)–(31) bekezdésben foglaltak alapján vehető igénybe.
 
-(13) Az (1) bekezdés h) pontja szerinti beruházásnál az adókedvezmény igénybevételének további feltétele, hogy
+(24) Az (1) bekezdés h) pontja szerinti beruházás esetén a fejlesztési adókedvezmény igénybevételének feltétele, hogy az adózó a beruházás megkezdése előtt bejelentést nyújtson be az adópolitikáért felelős miniszterhez. A benyújtás késedelmes teljesítése esetén igazolási kérelem előterjesztésének nincs helye.
 
-- a) a részvényeknek a szabályozott piacra történő bevezetésétől a beruházás megkezdésének évét követő ötödik adóév végéig a szabályozott piacra bevezetett részvények együttes névértéke folyamatosan eléri az adózó jegyzett tőkéjének legalább 50 százalékát, és ebben az időszakban az adózó nem alakul át;
-- b) az adózó jegyzett tőkéjét megtestesítő részvények szabályozott piacra történő bevezetése első ízben az a) pontnak megfelelő bevezetéssel valósul meg;
-- c) az adózó által a jegyzett tőke felemelése keretében kibocsátott és a szabályozott piacra bevezetett részvények együttes kibocsátási értéke az – adókedvezmény iránti kérelemben, bejelentésben szereplő – elszámolható költség folyó áron számított összegének legalább az 50 százalékát eléri;
-- d) a szabályozott piacra bevezetett részvények tekintetében a kérelem, a bejelentés benyújtásakor az adózónak legalább 25 részvényese van, vagy a szabályozott piacra bevezetett részvények legalább 25 százalékát meghaladó részvények olyan részvényesek tulajdonában vannak, akiknek (amelyeknek) egyike sem rendelkezik a szabályozott piacra bevezetett részvények névértékének 5 százalékát elérő részesedéssel.
+(25) Az (1) bekezdés h) pontja szerinti beruházás esetén a fejlesztési adókedvezmény igénybevétele iránti bejelentést az adózó a Magyar Nemzeti Bank hivatalos, a bejelentés benyújtását megelőző hónap utolsó napján érvényes devizaárfolyamának alapulvételével nyújtja be.
 
-(14)
+(26) Az (1) bekezdés h) pontja szerinti beruházás esetén a fejlesztési adókedvezmény kizárólag olyan beruházáshoz nyújtható, amely állami támogatás hiányában EGT-tagállamon kívül valósulna meg.
 
-(15) A kormányrendelet az e törvényben foglaltakon kívüli feltételeket is megállapíthat, vagy rendelkezhet az adókedvezmény igénybevételének tilalmáról.
+(27) A (24) bekezdés szerinti bejelentést az adópolitikáért felelős miniszter legkésőbb 2030. december 31. napján veszi nyilvántartásba.
 
-(16) Az adózó nem jogosult a (7) bekezdés szerinti adókedvezményre, és a már igénybe vett adókedvezmény jogosulatlanul igénybe vett támogatásnak minősül, ha az e törvényben, a kormányrendeletben, illetve a határozatban meghatározott bármely feltételt nem teljesíti. Nem kell e rendelkezést alkalmazni, ha a feltétel teljesítését elháríthatatlan külső ok akadályozta meg.
+(28) Az (1) bekezdés h) pontja szerinti beruházás esetén – a (29) bekezdés szerinti eset kivételével – a fejlesztési adókedvezmény mértéke nem haladhatja meg jelenértéken a beruházás elszámolható költsége
 
-(17) Az adózó a kormányrendeletben meghatározott adatokat társasági adóbevallásában beruházásonként feltünteti.
-
-(18) Az adópolitikáért felelős miniszter a (3) bekezdésben meghatározott adatokat havonta közli az állami adó- és vámhatósággal. Az állami adó- és vámhatóság a rendelkezésére álló valamennyi adatról adózónként és beruházásonként haladéktalanul tájékoztatja a kincstárt, amely a kapott adatok felhasználásával, megkeresésre – törvénnyel kihirdetett nemzetközi szerződésben előírt tájékoztatási kötelezettség teljesítése érdekében – a miniszter részére adatot szolgáltat. A kincstár által a tájékoztatás révén megszerzett adatra az adózás rendjéről szóló törvénynek az adótitokra vonatkozó rendelkezéseit kell megfelelően alkalmazni.
-
-(19) A fejlesztési adókedvezmény a kérelem, bejelentés benyújtásakor hatályos rendelkezéseknek megfelelően vehető igénybe.
-
-(20)
-
-(21)
-
-(22)
-
-(23)
-
-(24)
-
-(25)
-
-(26)
-
-(27)
-
-(28)
-
-(29)
-
-(30)
-
-(31)
-
-(32)
-
-(33)
-
-(34)
-
-(35)
-
-(36) Az (1) bekezdés l) pontja szerinti beruházás esetén a fejlesztési adókedvezmény a (6), (7), (15), (17), (19) bekezdésben, továbbá a (37)–(50) bekezdésben foglaltak alapján vehető igénybe.
-
-(37) Az (1) bekezdés l) pontja szerinti beruházás esetén a fejlesztési adókedvezmény igénybevételének feltétele, hogy az adózó a beruházás megkezdése előtt bejelentést nyújtson be az adópolitikáért felelős miniszterhez. A benyújtás késedelmes teljesítése esetén igazolási kérelem előterjesztésének nincs helye.
-
-(38) Az (1) bekezdés l) pontja szerinti beruházás esetén a fejlesztési adókedvezmény igénybevétele iránti bejelentést az adózó a Magyar Nemzeti Bank hivatalos, a bejelentés benyújtását megelőző hónap utolsó napján érvényes devizaárfolyamának alapulvételével nyújtja be.
-
-(39) Az (1) bekezdés l) pontja szerinti beruházás esetén a fejlesztési adókedvezmény kizárólag olyan beruházáshoz nyújtható, amely állami támogatás hiányában EGT-tagállamon kívül valósulna meg.
-
-(40) Amennyiben az (1) bekezdés l) pontja szerinti beruházáshoz igényelt összes állami támogatás – ideértve az adózó kapcsolt vállalkozása által ugyanazon beruházáshoz igényelt állami támogatást is – jelenértéken nem haladja meg Budapesten megvalósított beruházás esetén a 150 millió eurónak megfelelő forintösszeget, Budapesten kívüli településen megvalósított beruházás esetén a 350 millió eurónak megfelelő forintösszeget, akkor a bejelentés nyilvántartásba vételéről az adópolitikáért felelős miniszter dönt.
-
-(41) A (40) bekezdés szerinti eljárásban a bejelentést az adópolitikáért felelős miniszter legkésőbb 2030. december 31. napján veszi nyilvántartásba.
-
-(42) Amennyiben az (1) bekezdés l) pontja szerinti beruházáshoz igényelt összes állami támogatás – ideértve az adózó kapcsolt vállalkozása által ugyanazon beruházáshoz igényelt állami támogatást is – jelenértéken meghaladja Budapesten megvalósított beruházás esetén a 150 millió eurónak megfelelő forintösszeget, Budapesten kívüli településen megvalósított beruházás esetén a 350 millió eurónak megfelelő forintösszeget, akkor az adózó a fejlesztési adókedvezményt a bejelentésére az adópolitikáért felelős miniszter által kiadott határozat alapján, a határozatban meghatározott feltételek szerint veheti igénybe.
-
-(43) A (42) bekezdés szerinti határozatot az adópolitikáért felelős miniszter a bejelentésben bemutatott fejlesztési program és az Európai Bizottság engedélye alapján hozza meg, ha a fejlesztési program és a bejelentés megfelel az e törvényben és a kormányrendeletben, valamint a Bizottság engedélyező határozatában meghatározott valamennyi feltételnek.
-
-(44) A (42) bekezdés szerinti határozatot az adópolitikáért felelős miniszter az Európai Bizottság engedélye napját, amennyiben hiánypótlási felhívásra kerül sor, a hiánypótlás benyújtásának napját követő 90 napon belül hozza meg. A határidő egy alkalommal, legfeljebb 90 nappal meghosszabbítható. A határozat meghozatalára az e bekezdésben nem szabályozott kérdésekben a (2b) bekezdésben foglaltak alkalmazandóak.
-
-(45) A (42) bekezdés szerinti eljárásban az adópolitikáért felelős miniszter legkésőbb 2030. december 31. napján hoz határozatot.
-
-(46) Az (1) bekezdés l) pontja szerinti beruházás esetén a fejlesztési adókedvezmény mértéke nem haladhatja meg jelenértéken a beruházás elszámolható költsége
-
-- a) Budapesten 15 százalékának,
-- b) Budapesten kívüli településen megvalósított beruházás esetén 35 százalékának
+- a) Budapesten megvalósított beruházás esetén 15 százalékának, de legfeljebb a 150 millió eurónak,
+- b) Budapesten kívüli településen megvalósított beruházás esetén 35 százalékának, de legfeljebb 350 millió eurónak
 
 megfelelő forintösszeget, figyelembe véve a részben vagy egészben ugyanazon elszámolható költségekhez kapcsolódó állami támogatásokra vonatkozó támogatáshalmozási szabályokat.
 
-(47) A (42) bekezdés szerinti esetben a fejlesztési adókedvezmény igénybevételének feltétele, hogy az adózó az (1) bekezdés l) pontja szerinti beruházásával megvalósuló tevékenységéhez a környezeti kibocsátások szempontjából a kereskedelmi forgalomban elérhető legkorszerűbb termelési technológiát használja.
+(29) Amennyiben az (1) bekezdés h) pontja szerinti beruházás elem- és akkumulátortechnológiák, továbbá energiatárolási technológiák gyártására irányul, akkor a fejlesztési adókedvezmény mértéke nem haladhatja meg jelenértéken a beruházás elszámolható költsége
 
-(48) Az (1) bekezdés l) pontja szerinti beruházás esetén az adózó nem veheti igénybe a fejlesztési adókedvezményt attól az adóévtől kezdődően, amelyben a jogszabályban vagy hatósági határozatban megállapított kibocsátási határértéket jogerős határozattal megállapított módon túllépi, továbbá az igénybe vett fejlesztési adókedvezményt késedelmi pótlékkal növelten köteles visszafizetni.
+- a) Budapesten megvalósított beruházás esetén 15 százalékának, de legfeljebb a 15 millió eurónak,
+- b) Budapesten kívüli településen megvalósított beruházás esetén 35 százalékának, de legfeljebb 35 millió eurónak
 
-(49) A (42) bekezdés szerinti esetben az adózó az (1) bekezdés l) pontja szerinti beruházásával megvalósuló tevékenységével nem szoríthatja ki az Európai Unió területéről a már létező vagy olyan termelési kapacitást, amelynek kiépítésére kötelezettséget vállaltak.
+megfelelő forintösszeget, figyelembe véve a részben vagy egészben ugyanazon elszámolható költségekhez kapcsolódó állami támogatásokra vonatkozó támogatáshalmozási szabályokat.
 
-(50) Nem jogosult az (1) bekezdés l) pontja szerinti beruházás esetén fejlesztési adókedvezményre az adózó, ha nehéz helyzetben lévő társaságnak minősül.
+(30) Az (1) bekezdés h) pontja szerinti beruházás esetén az adózó nem veheti igénybe a fejlesztési adókedvezményt a jogszabályban vagy hatósági határozatban megállapított kibocsátási határérték túllépése esetén attól az adóévtől kezdődően, amelyben a túllépés tényét megállapító határozat véglegessé válik, továbbá a már igénybe vett fejlesztési adókedvezményt késedelmi pótlékkal növelten köteles visszafizetni legkésőbb a véglegessé válás adóévére vonatkozó társasági adóbevallás benyújtásának esedékességéig.
+
+(31) Nem jogosult az (1) bekezdés h) pontja szerinti beruházás esetén fejlesztési adókedvezményre az adózó, ha nehéz helyzetben lévő társaságnak minősül.
 
 ### Látvány-csapatsportok támogatásának adókedvezménye
 
-22/C. § (1) Látvány-csapatsport támogatása (e § alkalmazásában a továbbiakban: támogatás) keretében az adózó a következő jogcímekre nyújthat támogatást (juttatást):
-
-- a) a látvány-csapatsport országos sportági szakszövetsége részére
-  - aa) az utánpótlás-nevelési feladatainak ellátására,
-  - ab) a személyi jellegű ráfordításaira – azzal, hogy a sportról szóló törvény szerinti hivatásos sportoló részére, valamint az amatőr sportoló részére a sportról szóló törvény szerint díjazásnak nem minősülő, de pénzben kifejezhető vagyoni értékkel bíró támogatásként személyi jellegű ráfordítás nem nyújtható –,
-  - ac) az ad) pontban foglaltakra is figyelemmel tárgyi eszköz beruházásra, felújításra,
-  - ad) a sportrendezvények biztonságáról szóló külön jogszabályban meghatározott biztonsági követelmények teljesülését szolgáló infrastruktúra-fejlesztésre,
-  - ae) képzéssel összefüggő feladatokra,
-  - af) az amatőr sportszervezetek versenyeztetéssel összefüggő költségeinek támogatására;
-  - ag) sportcélú ingatlan üzemeltetésének költségeire;
-- b) a látvány-csapatsport országos sportági szakszövetsége tagjaként működő amatőr sportszervezet – ideértve a sportról szóló törvényben meghatározott szabályok szerint a szakszövetség tagjaként működő sportiskolát is – részére
-  - ba) az utánpótlás-nevelési feladatainak ellátására,
-  - bb) a versenyeztetéssel összefüggő költségek támogatására – kivéve, ha a látvány-csapatsportban működő amatőr sportszervezet hivatásos sportolót alkalmaz –,
-  - bc) a személyi jellegű ráfordításaira – azzal, hogy a sportról szóló törvény szerinti hivatásos sportoló részére, valamint az amatőr sportoló részére a sportról szóló törvény szerint díjazásnak nem minősülő, de pénzben kifejezhető vagyoni értékkel bíró támogatásként személyi jellegű ráfordítás nem nyújtható –,
-  - bd) a be) pontban foglaltakra is figyelemmel tárgyi eszköz beruházásra, felújításra,
-  - be) a sportrendezvények biztonságáról szóló külön jogszabályban meghatározott biztonsági követelmények teljesülését szolgáló infrastruktúra-fejlesztésre,
-  - bf) képzéssel összefüggő feladatokra,
-  - bg) sportcélú ingatlan üzemeltetésének költségeire;
-- c) a látvány-csapatsport országos sportági szakszövetsége tagjaként működő hivatásos sportszervezet részére
-  - ca) az utánpótlás-nevelési feladatainak ellátására,
-  - cb) a cc) alpontban foglaltakra is figyelemmel tárgyi eszköz beruházásra, felújításra,
-  - cc) a sportrendezvények biztonságáról szóló külön jogszabályban meghatározott biztonsági követelmények teljesülését szolgáló infrastruktúra-fejlesztésre,
-  - cd) képzéssel összefüggő feladatokra – azzal, hogy az ilyen jogcímen nyújtott támogatás a 651/2014/EU bizottsági rendelet 31. cikkével összhangban képzési támogatásként nyújtható –,
-  - ce) a személyi jellegű ráfordításaira – azzal, hogy az ilyen jogcímen nyújtott támogatás csekély összegű (de minimis) támogatásnak minősül, amely az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló 2023. december 13-i (EU) 2023/2831 bizottsági rendelet szabályaival összhangban nyújtható, –,
-  - cf) sportcélú ingatlan üzemeltetésének költségeire – azzal, hogy az ilyen jogcímen nyújtott támogatás a 651/2014/EU bizottsági rendelet 55. cikkével összhangban sportlétesítményhez nyújtott működési támogatásként nyújtható;
-- d) a látvány-csapatsport fejlesztése érdekében létrejött alapítvány részére
-  - da) az utánpótlás-nevelési feladatainak ellátására,
-  - db) a személyi jellegű ráfordításaira – azzal, hogy a sportról szóló törvény szerinti hivatásos sportoló részére, valamint az amatőr sportoló részére a sportról szóló törvény szerint díjazásnak nem minősülő, de pénzben kifejezhető vagyoni értékkel bíró támogatásként személyi jellegű ráfordítás nem nyújtható –,
-  - dc) a dd) pontban foglaltakra is figyelemmel tárgyi eszköz beruházásra, felújításra,
-  - dd) a sportrendezvények biztonságáról szóló külön jogszabályban meghatározott biztonsági követelmények teljesülését szolgáló infrastruktúra-fejlesztésre,
-  - de) képzéssel összefüggő feladatokra;
-  - df) versenyeztetéssel összefüggő költségek támogatására – kivéve, ha a látvány-csapatsport fejlesztése érdekében létrejött közhasznú alapítvány hivatásos sportolót alkalmaz –,
-  - dg) sportcélú ingatlan üzemeltetésének költségeire;
-- e) a sport stratégiai fejlesztését szolgáló, a költségvetési törvényben meghatározott állami sportcélú támogatás felhasználásában döntéshozatali jogkörrel rendelkező és a támogatást folyósító sportköztestület (a továbbiakban: Magyar Olimpiai Bizottság) részére
-  - ea) a személyi jellegű ráfordításaira – azzal, hogy a sportról szóló törvény szerinti hivatásos sportoló részére, valamint az amatőr sportoló részére a sportról szóló törvény szerint díjazásnak nem minősülő, de pénzben kifejezhető vagyoni értékkel bíró támogatásként személyi jellegű ráfordítás nem nyújtható –,
-  - eb) képzéssel összefüggő feladatokra.
-
-(1a)
-
-(2) Az adózó a (3) bekezdés szerint a részére kiállított támogatási igazolásban szereplő összegig – döntése szerint – a támogatás (juttatás) adóéve és az azt követő adóévek adójából, de utoljára a támogatás (juttatás) naptári évét követő nyolcadik naptári évben lezáruló adóév adójából – feltéve, hogy a támogatási igazolás kiállítására irányuló kérelemnek a támogatás igénybevételére jogosult szervezet általi benyújtásakor az adózónak nincs lejárt köztartozása – adókedvezményt vehet igénybe, függetlenül attól, hogy e támogatással nem növeli adózás előtti eredményét az adóalap megállapításakor.
-
-(2a) A támogató az (1)– bekezdés szerinti támogatás juttatásáért a támogatott szervezet részéről – szponzori szerződés keretében juttatott kiegészítő sportfejlesztési támogatás kivételével – ellenszolgáltatásra nem jogosult, az ezzel ellentétes megállapodás semmis. Ilyen megállapodás esetén a támogató nem jogosult sem a (2) bekezdés szerinti adókedvezményre, sem a 24/B. § szerinti jóváírásra.
-
-(3) Az adókedvezmény támogatási igazolás alapján vehető igénybe. Az adókedvezmény igénybevételének feltétele, hogy az adózó – jogszabályban meghatározottak szerint –
-
-- a) az (5) bekezdés i) pontja szerinti támogatási szándéknyilatkozatot a támogatás igénybevételére jogosult szervezet részére a támogatási igazolás iránti kérelem benyújtását megelőzően kiállítja, továbbá a támogatási igazolás kiállítását követően a támogatási igazolásban szereplő összegű támogatást és a (3a) bekezdésben meghatározott kiegészítő sportfejlesztési támogatást (a továbbiakban: kiegészítő sportfejlesztési támogatás) a (3a) bekezdés szerint arra jogosult szervezet számára átutalja, valamint
-- b) a támogatás és a kiegészítő sportfejlesztési támogatás átutalásának megtörténtét az állami adóhatóság részére – a (3d) bekezdés figyelembe vételével – bejelentse.
-
-(3a) Az adózó a támogatási igazolásban meghatározott összeg 19. § szerinti adókulccsal számított értéke legalább 75 százalékát köteles szponzori vagy támogatási szerződés keretében, kizárólag a szerződésben meghatározott sporttevékenység támogatása érdekében
-
-- a) az (1) bekezdés a)–d) pontja hatálya alá tartozó támogatás esetén – az adózó döntése szerint – vagy a támogatási igazolás szerint támogatásban részesített látvány-csapatsport országos sportági szakszövetsége részére, vagy az e látvány-csapatsport keretében vagy érdekében az (1) bekezdés b)–d) pontjában meghatározottak szerint működő sportszervezet (sportiskola), alapítvány részére,
-- b) az (1) bekezdés e) pontjában meghatározott támogatás esetén a támogatásban részesített Magyar Olimpiai Bizottság részére
-
-a támogatás adóévében megfizetni.
-
-(3b)
-
-(3c) Az adózó a támogatást és a kiegészítő sportfejlesztési támogatást az arra jogosult önálló fizetési számlájára történő átutalással a támogatási igazolás kézhezvételét követően teljesíti. A támogatás és a kiegészítő sportfejlesztési támogatás fogadására szolgáló fizetési számlát támogatás esetében a támogatási igazolás, kiegészítő sportfejlesztési támogatás esetében az annak alapjául szolgáló szponzori vagy támogatási szerződés határozza meg. Ha a kiegészítő sportfejlesztési támogatás jogosultja nem országos sportági szakszövetség, az annak alapjául szolgáló szponzori vagy támogatási szerződés egy eredeti vagy hiteles másolati példányát az adózó a megkötését követő 8 napon belül megküldi a kiegészítő sportfejlesztési támogatásban részesített látvány-csapatsport országos sportági szakszövetsége részére.
-
-(3d) Az adózó a támogatás és a kiegészítő sportfejlesztési támogatás kifizetésének tényét – annak pénzügyi teljesítésétől számított 30 napon belül – az állami adóhatóság részére bejelenti. Amennyiben a kiegészítő sportfejlesztési támogatás pénzügyi teljesítésétől számított 30 nap a támogatás adóévére vonatkozó társasági adóbevallás benyújtását követően járna le, akkor az adózó a kiegészítő sportfejlesztési támogatás kifizetésének tényét a támogatás adóévére vonatkozó társasági adóbevallásában jelenti be az állami adóhatóság részére.
-
-(3e) A támogatási igazolást az (1) bekezdés a) és e) pontjában meghatározott támogatás igénybevételére jogosult szervezet, valamint a sportakadémia, mint támogatás igénybevételére jogosult szervezet kérelmére a sportpolitikáért felelős miniszter, az (1) bekezdés b)–d) pontjában meghatározott támogatás igénybevételére jogosult szervezet kérelmére – a sportakadémia kivételével – a látvány-csapatsport országos sportági szakszövetsége állítja ki azt követően, hogy a támogatás igénybevételére jogosult szervezet által benyújtott, a támogatás igénybevételének feltételét képező, tervezett támogatással érintett sportfejlesztési programot részben vagy egészben jóváhagyta. A sportfejlesztési program jóváhagyása során vizsgálni kell, hogy a benyújtott sportfejlesztési program megvalósítása összhangban van-e a szakági szövetség sportpolitikai érdekeivel, valamint azt, hogy az miként illeszkedik a nemzetgazdaság érdekeihez, különös figyelemmel a hosszú távú fenntarthatóság követelményére. A támogatási igazolás a sportfejlesztési program jóváhagyását követően arra tekintet nélkül állítható ki, hogy a támogatás elő- vagy utófinanszírozással valósul meg.
-
-(3f) A támogatási igazolás tartalmazza:
-
-- a) a támogatást (juttatást) nyújtó köztartozásmentes adózó megnevezését, székhelyét, adószámát,
-- b) a kedvezményre jogosító támogatás (juttatás) összegét, valamint
-- c) – jogcímenként – a támogatott szervezet önálló fizetési számlájának számát.
-
-(3g) A támogató a szponzori szerződés keretében történő kiegészítő sportfejlesztési támogatás juttatásáért a támogatott szervezet részéről ellenszolgáltatásra jogosult. Az erre vonatkozó szerződés a támogató (2) bekezdésben meghatározott adókedvezmény igénybevételére való jogosultságát és a támogató 24/B. § szerinti jóváírás igénybevételére való jogosultságát nem érinti.
-
-(4) A támogatási igazolások összértéke nem haladhatja meg a támogatott szervezet jóváhagyott, adott támogatási időszakra vonatkozó sportfejlesztési programjában szereplő,
-
-- a) utánpótlás-fejlesztésre fordítandó igazolt költségeinek 90 százalékát,
-- b) versenyeztetéssel összefüggő igazolt költségeinek 90 százalékát,
-- c) személyi jellegű ráfordítása 50 százalékát,
-- d) képzési feladataival összefüggő kiadásainak 50 százalékát, amely a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló, 2014. június 17-i 651/2014/EU bizottsági rendelet 31. cikk (4) bekezdése szerint legfeljebb 70 százalékig növelhető,
-- e) tárgyi eszköz beruházás, felújítás beruházási, felújítási értéke – ideértve a biztonsági követelmények teljesülését szolgáló infrastruktúra-fejlesztést is –
-  - ea) (6) bekezdés ba) alpontjában foglaltak teljesülése esetén 70,
-  - eb) (6) bekezdés bb) alpontjában foglaltak teljesülése esetén 50,
-  - ec) (6) bekezdés bc) alpontjában foglaltak teljesülése esetén 30 százalékát, kivéve, ha a beruházás, felújítás sportcélú ingatlanra irányul és az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározottak szerint utófinanszírozás keretében kerül a támogatott szerv részére kifizetésre. Ilyen esetben a jóváhagyott sportfejlesztési program alapján a támogatási időszakban a sportcélú ingatlanfejlesztés készültségével arányos elszámolás benyújtását és annak elfogadását követően nyújtható támogatás,
-- f) sportcélú ingatlan üzemeltetésének 4. § 47. pontja szerint elszámolható költségeinek 80 százalékát, de legfeljebb – ha a támogatás a 30/I. § (3) bekezdése alapján a 651/2014/EU bizottsági rendelet hatálya alá tartozik – sportcélú ingatlanonként és támogatási időszakonként a 651/2014/EU bizottsági rendeletben a sportlétesítményekre nyújtott működési támogatás vonatkozásában meghatározott bejelentési határértéknek megfelelő forintösszeget.
-
-(4a) A látvány-csapatsportban működő hivatásos sportszervezet, valamint az olyan támogatásra jogosult szervezet támogatása esetén, amely vonatkozásában a támogatás a 30/I. § alapján az Európai Bizottságnak a 30/I. § (1) bekezdésében rögzített határozatai vagy a 651/2014/EU bizottsági rendelet hatálya alá tartozik, a (4) bekezdés c)–f) pontja szerinti mértékeket a támogatási igazolások összértékének támogatási szerződés keretében az (1) bekezdés a) pont ac) és ag) alpontjában, az (1) bekezdés b) pont bd), bf) és bg) alpontjában, az (1) bekezdés c) pont cb) és cd)–cf) alpontjában, valamint az (1) bekezdés d) pont dc), de) és dg) alpontjában meghatározott jogcímekre nyújtott támogatáshoz kapcsolódó, a támogatott szervezet részére azonos elszámolható költségekkel kapcsolatban megfizetett kiegészítő sportfejlesztési támogatással összevont értékére kell alkalmazni.
-
-(4b) Az (1) bekezdés c) pont cb), cd)–cf) alpontja és az olyan támogatásra jogosult szervezet támogatása esetén, amely vonatkozásában a támogatás a 30/I. § alapján az Európai Bizottságnak a 30/I. § (1) bekezdésében rögzített határozatai vagy a 651/2014/EU bizottsági rendelet hatálya alá tartozik, az (1) bekezdés a) pont ac) és ag) alpontja, az (1) bekezdés b) pont bd), bf) és bg) alpontja, az (1) bekezdés c) pont cb), cd)–cf) alpontja, az (1) bekezdés d) pont dc), de) és dg) alpontja szerinti támogatás, valamint más helyi, regionális, államháztartási vagy európai uniós forrásból származó állami támogatás együttes összege azonos elszámolható költségek tekintetében nem haladhatja meg a (4) bekezdésben meghatározott mértékeket.
-
-(4c) A (4) bekezdésben foglaltaktól eltérően a támogatási igazolások összértéke az (1) bekezdés a), b) és d) pontja szerinti támogatott szervezet – ide nem értve azokat a szervezeteket, amelyekkel összefüggésben a támogatás a 30/I. § alapján az Európai Bizottságnak a 30/I. § (1) bekezdésében rögzített határozatai vagy a 651/2014/EU bizottsági rendelet hatálya alá tartozik – sportfejlesztési programjában szereplő igazolt költségek, ráfordítások, kiadások legfeljebb 100 százaléka lehet.
-
-(4d)
-
-(5) Támogatási igazolás a támogatás igénybevételére jogosult szervezettel kapcsolatban akkor állítható ki, ha
-
-- a) a támogatás igénybevételére jogosult szervezetnek nincs lejárt köztartozása,
-- b) a korábban kapott állami támogatással, látvány-csapatsport támogatással megfelelő módon elszámolt,
-- c) a látvány-csapatsportban sportvállalkozásként működő hivatásos vagy amatőr sportszervezettel szemben a bíróság nem rendelte el a csődeljárást vagy a sportszervezet felszámolását, továbbá amely sportszervezet nem áll végelszámolás vagy kényszer-végelszámolás vagy kényszertörlési eljárás alatt,
-- d) a látvány-csapatsportban működő országos sportági szakszövetség vagy a látvány-csapatsportban sportegyesületként működő amatőr vagy hivatásos sportszervezet működését a bíróság nem függesztette fel, valamint amelynek megszüntetésére az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló törvény szerint eljárás nincs folyamatban,
-- e) a látvány-csapatsportban sportegyesületként működő amatőr vagy hivatásos sportszervezettel szemben a bíróság nem rendelte el a csődeljárást vagy a sportszervezet felszámolását,
-- f) működését a bíróság nem függesztette fel, valamint megszüntetésére eljárás nincs folyamatban,
-- g) nem áll az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározottak szerint alkalmazott támogatásból kizárás hatálya alatt, és
-- h) a látvány-csapatsportban működő hivatásos vagy amatőr sportszervezet vagy látvány-csapatsport fejlesztése érdekében létrejött alapítvány a támogatási igazolási kérelem benyújtásának időpontjában – az (5a) bekezdésben meghatározott kivételekkel – legalább 2 éve működik és:
-  - ha) az országos sportági szakszövetség országos hivatásos, amatőr vagy vegyes (nyílt) versenyrendszerében (nemzeti bajnokság) a sportág versenyszabályzata szerinti valamelyik felnőtt vagy utánpótlás osztály egyikében – diák sportegyesület feladatait ellátó amatőr sportszervezet esetén az országos jelleggel működő diák-, vagy főiskolai-egyetemi sportszövetség által szervezett versenyeken – részt vesz vagy a részvételre indulási jogot szerzett, vagy
-  - hb) valamely felsőoktatási intézménnyel kötött együttműködési megállapodás alapján biztosítja a felsőoktatási intézmény keretei között szervezett sporttevékenység ellátását azzal, hogy egy felsőoktatási intézmény egy látványsportágban csak egy sportszervezettel köthet együttműködési megállapodást – kivéve, ha a felsőoktatási intézmény keretei között több kar működik, ilyen esetben felsőoktatási intézményi karonként köthető egy sportszervezettel együttműködési megállapodás –, és a sportszervezet az országos sportági szakszövetség országos hivatásos, vegyes (nyílt) vagy amatőr versenyrendszerének (nemzeti bajnokság) valamelyik osztályában, vagy az országos jelleggel működő főiskolai-egyetemi sportszövetség által kiírt főiskolai-egyetemi bajnokságban részt vesz,
-- i) a támogatás igénybevételére jogosult szervezet a támogatási igazolás kiállítására jogosult szerv felé előzetesen igazolja, hogy részére, legalább a kiállítani kért támogatási igazolás iránti kérelemben szereplő összegű támogatást, a kérelemben megjelölt támogató szervezet támogatási szándéknyilatkozat alapján rendelkezésre bocsátja,
-- j) a támogatás igénybevételére jogosult szervezet
-  - ja) a támogatással érintett tárgyi eszköz beruházást, felújítást a saját tulajdonában vagy vagyonkezelésében lévő ingatlanon valósítja meg, vagy
-  - jb) a támogatási igazolás kiállítására jogosult szerv felé előzetesen benyújtja a tárgyi eszköz beruházással, felújítással érintett ingatlan tulajdonosával (tulajdonosi joggyakorlójával) vagy vagyonkezelőjével megkötött, a (6) bekezdés a) és b) pontja szerinti, ingatlan hasznosításra vonatkozó megállapodást azzal, hogy állami vagy helyi önkormányzati tulajdon esetén vagyonhasznosításra vonatkozó megállapodás versenyeztetés mellőzésével is megköthető,
-- k) a támogatás igénybevételére jogosult szervezet a sportcélú ingatlan üzemeltetésének költségeihez nyújtott támogatást saját tulajdonában vagy saját használatában lévő sportcélú ingatlan üzemeltetésére használja fel, és vállalja, hogy a látvány-csapatsport támogatás mellett erre a célra központi költségvetési támogatást nem vesz igénybe.
-- l) az Állami Számvevőszék az Állami Számvevőszékről szóló 2011. évi LXVI. törvény 31/A. §-a szerinti vagyonmegóvási intézkedéssel nem fordult illetékes hatósághoz vagy szervezethez a támogatás igénybevételére jogosult szervezet vonatkozásában.
-
-(5a) Támogatási igazolás a támogatás igénybevételére jogosult szervezettel kapcsolatban akkor is kiállítható,
-
-- a) ha a támogatási igazolási kérelem benyújtásának időpontjában a látvány-csapatsportban működő hivatásos vagy amatőr sportszervezet azért nem működik legalább 2 éve, mert
-  - aa) a sportegyesület versenyrendszerben (bajnokságban) való részvétel céljából gazdasági társaságot alapít (abban tagként részt vesz), és az indulási jogát erre a társaságra 2 éven belül ruházza át,
-  - ab) a sportvállalkozás az amatőr versenyrendszerbe (bajnokságba) kerül, köztartozása nincs, és az indulási jogát a tagjaként működő sportegyesületre 2 éven belül ruházza át,
-  - ac) a támogatás igénybevételére jogosult szervezet 2 éven belül megszűnt sportszervezet általános jogutódjaként annak indulási jogát gyakorolja,
-  - ad) ha a támogatás igénybevételére jogosult sportszervezet az utánpótlás-nevelés területén működő sportvállalkozásként 2 éven belül létrehozott olyan sportszervezet, amelynek a felkészítésre és a versenyeztetésre vonatkozó együttműködési megállapodása van felnőtt korosztályos versenyrendszerben (nemzeti bajnokság) részt vevő sportvállalkozással;
-  - ae) a támogatás igénybevételére jogosult, két éven belül létrehozott sportszervezet az indulási jogot a sportról szóló törvény 33. § (2) bekezdés c) pontja alapján megszerző sportszervezetnek vagy a sportszervezet által erre a célra alapított sportvállalkozásnak minősül;
-- b) ha a támogatási igazolás kiállítását megelőző támogatási időszakban a látvány-csapatsportban működő hivatásos vagy amatőr sportszervezet az országos sportági szakszövetség által jóváhagyott sportfejlesztési programmal rendelkezik. Az a)–b) pontokban foglalt feltételek fennállását a támogatási igazolás kiállítása során az országos sportági szakszövetség vizsgálja. Amennyiben az a)–b) pontokban foglaltaknak a kérelmező nem felel meg, a támogatási igazolás kiállítására irányuló kérelmet az országos sportági szakszövetség elutasítja.
-
-(6) Ha az építési engedélyhez kötött tárgyi eszköz beruházás, felújítás sportcélú ingatlanra irányul, a támogatási igazolás kiállításának feltétele, hogy a támogatás igénybevételére jogosult szervezet vállalja, hogy
-
-- a) a beruházás üzembe helyezését követő legalább 15 évben az adókedvezmény alapjául szolgáló beruházás révén üzembe helyezett ingatlan sportcélú, elsődlegesen piaci alapon történő hasznosítását – a b) pontban meghatározott kivétellel és a (7) bekezdésben foglaltakra figyelemmel – fenntartja, valamint benyújtja a sportcélú ingatlan tulajdonosának előzetes írásbeli hozzájárulását arról, hogy erre az időtartamra – a beruházás üzembe helyezését követő 30 napon belül – a Magyar Állam javára az ingatlan-nyilvántartásba az igénybe vett adókedvezmény mértékéig jelzálogjog kerül bejegyzésre,
-- b) a beruházás üzembe helyezését követő legalább 15 évben az adókedvezmény alapjául szolgáló beruházás révén üzembe helyezett sportcélú ingatlant iskolai és diák-, főiskolai-egyetemi sport események, szabadidősport események és más, közösségi célú (különösen: kulturális, turisztikai) események lebonyolítása céljából
-  - ba) naponta a sportcélú ingatlan üzemidejének legalább 20%-ában és évente legalább 10 nap, vagy
-  - bb) naponta a sportcélú ingatlan üzemidejének legalább 16%-ában és évente legalább 8 nap, vagy
-  - bc) naponta a sportcélú ingatlan üzemidejének legalább 12%-ában és évente legalább 6 nap ingyenesen vagy kedvezményes áron hasznosítja,
-- c) bérelt vagy más jogcímen használt, nem a látvány-csapatsportban működő hivatásos sportszervezet tulajdonában álló ingatlan esetén a sportcélú ingatlant piaci áron béreli vagy más jogcímen használja, azzal, hogy a látvány-csapatsportban működő hivatásos sportszervezet által fizetett bérleti, vagy a használatért járó egyéb díj nem lehet alacsonyabb a bérelt vagy más jogcímen használt létesítménynek – ideértve a támogatásból finanszírozott beruházások eredményeként megvalósuló létesítményeket is – a bérleményre vagy más jogcímen történő használatra eső tényleges értékcsökkenési költségei és működési költségei összegének 50%-ánál, figyelembe véve a létesítmény teljes és a hivatásos sportszervezet által ténylegesen igénybe vett kapacitásának arányát.
-- d) a jelenértékén legalább 5 millió forint értékű tárgyi eszköz felújítás esetén a (3) bekezdésben meghatározott sportfejlesztési program benyújtásával egyidejűleg írásban nyilatkozik a sportpolitikáért felelős miniszter vagy – a sportakadémia kivételével az (1) bekezdés b)–d) pontjában meghatározott támogatás igénybevételére jogosult szervezet kérelme esetén – a látvány-csapatsport országos sportági szakszövetsége felé arról, hogy a támogatásból megvalósuló felújítást legalább 5 évig az eredeti rendeltetésének megfelelően hasznosítja, valamint benyújtja a sportcélú ingatlan tulajdonosának előzetes írásbeli hozzájárulását arról, hogy erre az időtartamra – a felújított sportcélú ingatlan üzembe helyezését követő 30 napon belül – az állam javára az ingatlan-nyilvántartásba az igénybe vett adókedvezmény mértékéig jelzálogjog kerül bejegyzésre,
-- e) a jelenértékén legalább 10 millió forint értékű tárgyi eszköz beruházás, felújítás esetén a (3) bekezdésben meghatározott sportfejlesztési program benyújtásával egyidejűleg írásban nyilatkozik a sportpolitikáért felelős miniszter vagy – a sportakadémia kivételével – az (1) bekezdés b)–d) pontjában meghatározott támogatás igénybevételére jogosult szervezet kérelme esetén – a látvány-csapatsport országos sportági szakszövetsége felé arról, hogy a sportcélú ingatlanfejlesztésre nyílt pályázatot ír ki és a pályázati eljárás eredménye alapján nyertes személlyel köt szerződést a tárgyi eszköz beruházás, felújítás megvalósítására.
-
-(6a)
-
-(6a) A (6) bekezdés a) és d) pontjában a magyar állam javára szóló jelzálogjog-bejegyzésre vonatkozó rendelkezéseket nem kell alkalmazni, ha a (6) bekezdés a) vagy d) pontja szerinti, építési engedélyhez kötött tárgyi eszköz beruházás, felújítás állami vagy helyi önkormányzati tulajdonban álló ingatlanon valósul meg, és az üzembe helyezését követő 90 napon belül a tulajdonos állam vagy helyi önkormányzat részére átadásra kerül.
-
-(6b) A (6) bekezdés e) pontját a támogatásból megvalósuló, építési beruházással járó, sportcélú ingatlanra irányuló tárgyi eszköz beruházás, felújítás esetén nem kell alkalmazni, ha a támogatási kérelem tárgya sportcélú ingatlanra irányuló, nem a támogatásból finanszírozott, már megkezdett építési beruházással járó tárgyi eszköz beruházás, felújítás, és ezen sportcélú ingatlanfejlesztést közbeszerzési eljárás eredményeként nyertes ajánlattevő végzi.
-
-(7) A támogatott szervezet a (6) bekezdés a) pontjában meghatározott piaci alapon történő hasznosítási kötelezettségtől – az elsődleges sportcél veszélyeztetése nélkül – a sportcélú ingatlan nem versenyrendszerben szervezett szabadidősport-események lebonyolítása, valamint a helyi önkormányzat sportról szóló törvényben meghatározott iskolai testneveléssel és diáksporttal kapcsolatos feladatainak ellátása, főiskolai-egyetemi sport események, valamint közösségi célú szabadidős, szórakoztató és kulturális események lebonyolítása céljából a (6) bekezdés ba)–bc) pontjában meghatározott mértékeken felül is eltérhet.
-
-(8) A tárgyi eszköz beruházást – a (8a) bekezdésben foglalt kivétellel – az adott tárgyi eszköz beruházásra vonatkozó, első támogatási igazolás kiállítását követő évben kezdődő támogatási időszaktól számított 6. támogatási időszak végéig üzembe kell helyezni a támogatás és annak jegybanki alapkamattal növelt összege magyar állam részére történő megfizetése terhével.
-
-(8a) Ha a támogatott szervezet ingatlan-fejlesztésre irányuló tárgyi eszköz beruházást, felújítást tartalmazó sportfejlesztési programja 7. hosszabbított támogatási időszakkal rendelkezik, a tárgyi eszköz beruházást legkésőbb a 7. hosszabbított támogatási időszaknak az e törvény felhatalmazása alapján kiadott kormányrendeletben megállapított végső időpontjáig üzembe kell helyezni a támogatás és annak jegybanki alapkamattal növelt összege magyar állam részére történő megfizetése terhével.
-
-(9) Az (1) bekezdés a) és e) pontjában meghatározott támogatás igénybevételére jogosult szervezet kérelme esetén a sportpolitikáért felelős miniszter a jelenértéken legalább 300 millió forint értékű sportfejlesztési program esetében az e törvény felhatalmazása alapján kiadott kormányrendeletben foglaltak szerint az adópolitikáért felelős miniszter véleményét figyelembe véve hoz döntést. Az adópolitikáért felelős miniszter az erre irányuló megkereséstől számított 45 napon belül közli álláspontját a sportpolitikáért felelős miniszterrel. A sportpolitikáért felelős miniszter az adópolitikáért felelős miniszter véleményét figyelembe véve jóváhagyja, részben jóváhagyja vagy elutasítja a sportfejlesztési program e törvény szerinti támogatását és az erről szóló döntést közli a támogatás igénybevételére jogosult szervezettel. Véleményeltérés esetén a sportfejlesztési program e törvény szerinti támogatására vonatkozó jóváhagyó döntést megelőzően a sportpolitikáért felelős miniszter a Kormány döntését kéri.
-
-(9a) A (9b) bekezdésben foglalt kivétellel az (1) bekezdés b)–d) pontjában meghatározott támogatás igénybevételére jogosult szervezet kérelme esetén a látvány-csapatsport országos sportági szakszövetsége a jelenértéken legalább 300 millió forint értékű sportfejlesztési program esetében az e törvény felhatalmazása alapján kiadott kormányrendeletben foglaltak szerint a sportpolitikáért felelős miniszter és az adópolitikáért felelős miniszter véleményét figyelembe véve hoz döntést. A sportpolitikáért felelős miniszter és az adópolitikáért felelős miniszter az erre irányuló megkereséstől számított 45 napon belül közli álláspontját a látvány-csapatsport országos sportági szakszövetséggel. A miniszteri vélemények közötti eltérés esetén a sportfejlesztési program e törvény szerinti támogatására vonatkozó jóváhagyó döntést megelőzően a látvány-csapatsport országos sportági szakszövetsége a sportpolitikáért felelős miniszter útján a Kormány döntését kéri. Ebben az esetben a látvány-csapatsport országos sportági szakszövetsége a Kormány döntésének megfelelően hagyja jóvá, hagyja részben jóvá vagy utasítja el a sportfejlesztési program e törvény szerinti támogatását, és az erről szóló döntést közli a támogatás igénybevételére jogosult szervezettel.
-
-(9b) Sportakadémia kérelme esetén a sportpolitikáért felelős miniszter az e törvény felhatalmazása alapján kiadott kormányrendeletben foglaltak szerint hoz döntést. Sportakadémia jelenértéken legalább 300 millió forint értékű sportfejlesztési programja esetén a sportpolitikáért felelős miniszter az e törvény felhatalmazása alapján kiadott kormányrendeletben foglaltak szerint az adópolitikáért felelős miniszter véleményét figyelembe véve hoz döntést. Az adópolitikáért felelős miniszter véleményét igénylő kérelem esetén az adópolitikáért felelős miniszter az erre irányuló megkereséstől számított 45 napon belül közli álláspontját a sportpolitikáért felelős miniszterrel. A sportpolitikáért felelős miniszter az adópolitikáért felelős miniszter véleményét figyelembe véve jóváhagyja, részben jóváhagyja vagy elutasítja a sportfejlesztési program e törvény szerinti támogatását és az erről szóló döntést közli a támogatás igénybevételére jogosult szervezettel. Véleményeltérés esetén a sportfejlesztési program e törvény szerinti támogatására vonatkozó jóváhagyó döntést megelőzően a sportpolitikáért felelős miniszter a Kormány döntését kéri.
-
-(10) Az e § alapján folyó sportfejlesztési program jóváhagyására, valamint a támogatási igazolás kiállítására irányuló eljárás tekintetében a támogatás igénybevételére jogosult szervezet az általános közigazgatási rendtartásról szóló törvény elektronikus kapcsolattartásra vonatkozó rendelkezései alapján elektronikus úton tart kapcsolatot a sportfejlesztési program jóváhagyását, valamint a támogatási igazolás kiállítását végző szervezettel.
-
-(11) A beszerzéskor 100 ezer forintot meghaladó bekerülési értékű nyilvántartásba vett tárgyi eszköz – ide nem értve a 22/C. § (6a) bekezdés szerinti esetet – a jogszabály szerinti kötelező fenntartási időszak vége, vagy a könyv szerinti érték leírása közül a később bekövetkező időpontig nem idegeníthető el, nem terhelhető meg, kivéve annak indoklásával és a jóváhagyást végző szervezet előzetes írásbeli hozzájárulásával.
-
-(12) Amennyiben az adózó a (3a) bekezdésben meghatározott összeget a támogatás adóévét követően, de legkésőbb a támogatás adóévére vonatkozó társasági adóbevallás benyújtására nyitva álló határidőig fizeti meg, akkor az adózó a (2) bekezdés szerinti adókedvezményt legfeljebb a (3) bekezdés szerint a részére kiállított támogatási igazolásban szereplő összeg 80 százalékáig veheti igénybe.
+#### 22/C. §
 
 ### Az olimpiai pályázat támogatásának adókedvezménye
 
@@ -1767,11 +1599,11 @@ megfelelő mértéket, de legfeljebb a 30 millió eurónak megfelelő forintöss
 
 ### Kutatás-fejlesztési tevékenység adókedvezménye
 
-22/G. § (1) Az adózó a 7. § (1) bekezdés t) és w) pontja szerinti kedvezmény alkalmazása helyett – választása szerint – a 4. § 23/h–23/j. pontjai szerinti alapkutatás, alkalmazott (ipari) kutatás, kísérleti fejlesztés tevékenységére tekintettel kutatás-fejlesztési projektenként adókedvezményt vehet igénybe az elszámolható költség felmerülésének adóévében és az azt követő három adóévben.
+22/G. § (1) Az adózó a 4. § 23/h–23/j. pontja szerinti alapkutatás, alkalmazott (ipari) kutatás, kísérleti fejlesztés tevékenységére tekintettel kutatás-fejlesztési projektenként adókedvezményt vehet igénybe az elszámolható költség felmerülésének adóévében és az azt követő három adóévben.
 
-(2) Az (1) bekezdés szerinti választás az adózónál a 4. § 23/h–23/j. pontjai szerinti alapkutatás, alkalmazott (ipari) kutatás, kísérleti fejlesztés öt egymást követő adóévben felmerülő elszámolható költségei összességére vonatkozik.
+(2)
 
-(3) Az (1) bekezdés szerinti választást a választással érintett első adóévről szóló éves adóbevallásban kell bejelenteni az állami adó- és vámhatóság részére. Az (1) bekezdés szerinti választás megváltoztatására legkorábban a választással érintett első adóévet követő ötödik adóévtől van lehetőség, amelyet az adóévről szóló adóbevallásban be kell jelenteni az állami adó- és vámhatóság részére.
+(3)
 
 (4) Az adózó az e § szerinti adókedvezményt az elszámolható költség keletkezésének sorrendjében érvényesíti. Az adózó adóévenként a (6) bekezdésben meghatározott, az adóévben rendelkezésre álló teljes összeget, de legfeljebb az adóévi számított adó összegét érvényesítheti adókedvezményként.
 
@@ -1779,8 +1611,8 @@ megfelelő mértéket, de legfeljebb a 30 millió eurónak megfelelő forintöss
 
 (6) Az adókedvezmény mértéke – a (7) bekezdésben foglaltakra is figyelemmel –
 
-- a) – a b) pontban foglalt eset kivételével – az elszámolható költség 10 százaléka,
-- b) a felsőoktatási intézmény, a Magyar Tudományos Akadémia, a központi költségvetési szervként működő kutatóintézet, a HUN-REN Magyar Kutatási Hálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaság, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézet és az adózó által írásban kötött szerződés alapján közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén (6a) bekezdés szerint meghatározott mérték, de legfeljebb 500 millió forint.
+- a) – a b) pontban foglalt eset kivételével – az elszámolható költség 20 százaléka,
+- b) a felsőoktatási intézmény, az egyetemi klinika, a Magyar Tudományos Akadémia, a központi költségvetési szervként működő kutatóintézet, a HUN-REN Magyar Kutatási Hálózat, továbbá bármelyikük által vagy közösen alapított kutatóintézet, kutatóhely, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaság, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézet és az adózó által írásban kötött szerződés alapján közösen végzett alapkutatás, alkalmazott kutatás vagy kísérleti fejlesztés esetén (6a) bekezdés szerint meghatározott mérték, de legfeljebb 500 millió forint.
 
 (6a) A (6) bekezdés b) pontja alkalmazásában az adókedvezmény elszámolható költség arányában meghatározott mértéke nem haladhatja meg
 
@@ -1800,7 +1632,7 @@ megfelelő mértéket, de legfeljebb a 30 millió eurónak megfelelő forintöss
 - b) a kutató-fejlesztőre vonatkozóan elszámolt személyi jellegű ráfordítás a kutató-fejlesztőnek a kutatás-fejlesztési projektben való foglalkoztatása mértékéig, kivéve a kutatás-fejlesztési tevékenységhez közvetetten kapcsolódó ráfordítás (ideértve többek között a reprezentációt, a végkielégítést, a felmentési időre járó bért és ezek járulékait),
 - c) a kutatás-fejlesztési tevékenységhez felhasznált szabadalom költsége, ráfordítása,
 - d) működési és üzemeltetési költségek, ráfordítások, amelyek közvetlenül a kutatás-fejlesztési projekt folyamán merülnek fel,
-- e) a kapcsolt vállalkozásnak nem minősülő személytől közvetlenül vagy közvetve igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költség, ráfordítás az e pont szerinti költséget, ráfordítást nem tartalmazó elszámolható költség összegének 20 százaléka, amelyből a kapcsolt vállalkozásnak minősülő személytől közvetlenül vagy közvetve igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költség, ráfordítás legfeljebb annak 10 százaléka lehet, azzal, hogy a szolgáltatást nyújtó a megrendelőnek legkésőbb a megrendelő adóbevallása benyújtásáig nyilatkozik arról, hogy a közvetlenül vagy közvetve igénybe vett kutatási és kísérleti fejlesztési szolgáltatás adókedvezményben vagy más – állami forrás terhére járó – támogatásban nem részesül, azzal hogy e nyilatkozat valóságtartalmáért és teljesüléséért a megrendelő és a szolgáltatás nyújtója egyetemlegesen felel.
+- e) a kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint a felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, a központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől igénybe vett kutatási és kísérleti fejlesztési szolgáltatás ellenértéke alapján elszámolt közvetlen költség, azzal, hogy a szolgáltatást nyújtó a szolgáltatást igénybe vevőnek legkésőbb a szolgáltatást igénybe vevő adóbevallása benyújtásáig nyilatkozik arról, hogy az általa nyújtott szolgáltatás igénybe vett kutatási és kísérleti fejlesztési szolgáltatást tartalmazó részét kis- és középvállalkozástól, az egészségügyi szolgáltatókról és az egészségügyi közszolgáltatások szervezéséről szóló törvény szerinti egyetemi klinikától, valamint a felsőoktatási intézménytől, a Magyar Tudományos Akadémiától, a központi költségvetési szervként működő kutatóintézettől, a HUN-REN Magyar Kutatási Hálózattól, továbbá bármelyikük által vagy közösen alapított kutatóintézettől, kutatóhelytől, továbbá az ezen intézmények 100 százalékos tulajdonában álló és fő céljaként ezen intézmények tudáshasznosítási feladatait ellátó gazdasági társaságtól, valamint a közvetlenül vagy közvetve többségi állami tulajdonban lévő gazdasági társaság formájában működő kutatóintézettől igénybe vett kutatási és kísérleti fejlesztési szolgáltatással teljesítette vagy arról, hogy az általa nyújtott szolgáltatás igénybe vett kutatási és kísérleti fejlesztési szolgáltatást nem tartalmaz. Az e pont hatálya alá tartozó igénybe vett kutatási és kísérleti fejlesztési szolgáltatás esetén az adókedvezmény azonos elszámolható költségre vagy a szolgáltatást nyújtónál, vagy a szolgáltatást igénybe vevőnél vehető figyelembe.
 
 (9) Nem minősül elszámolható költségnek
 
@@ -1811,9 +1643,9 @@ megfelelő mértéket, de legfeljebb a 30 millió eurónak megfelelő forintöss
 
 (11) A szabályozott ingatlanbefektetési elővállalkozás, a szabályozott ingatlanbefektetési társaság, a szabályozott ingatlanbefektetési projekttársaság és az MRP nem veheti igénybe az e § szerinti adókedvezményt.
 
-(12) Ugyanazon elszámolható költségre vonatkozóan az e § szerinti adókedvezmény együttesen nem alkalmazható az e törvény szerinti más adókedvezménnyel.
+(12) Ugyanazon elszámolható költségre vonatkozóan az e § szerinti adókedvezmény együttesen nem alkalmazható az e törvény szerinti más adókedvezménnyel, továbbá a 7. § (1) bekezdés t) pontja szerinti adóalap-csökkentő tétellel.
 
-(13) Ugyanazon adóévre vonatkozóan az e § szerinti adókedvezmény együttesen nem alkalmazható a 7. § (1) bekezdés t) és w) pontja szerinti adóalap-csökkentő tétellel.
+(13)
 
 (14) Az e § szerinti adókedvezmény igénybevételének adóéveiben az adózó éves adóbevallásában évenkénti bontásban adatot szolgáltat
 
@@ -1932,39 +1764,38 @@ de legfeljebb 30 millió eurónak megfelelő forintösszeget.
 
 ### Az adókedvezmények igénybevételének szabályai
 
-23. § (1)
+23. § (1) A számított társasági adó 22/G. § szerinti kutatás-fejlesztési adókedvezménnyel csökkentett összegéből legfeljebb a csökkentett összeg 70 százalékáig érvényesíthető minden más adókedvezmény.
 
-(2) A számított társasági adó 22/G. § szerinti kutatás-fejlesztési adókedvezménnyel csökkentett összegéből – legfeljebb a csökkentett összeg 80 százalékáig – érvényesíthető a 22/B. § alapján fejlesztési adókedvezmény.
+(2) Az adókedvezmény adóvisszatartás formájában vehető igénybe.
 
-(3) A (2) bekezdés szerint igénybe vett adókedvezményekkel csökkentett adóból – legfeljebb annak 70 százalékáig – érvényesíthető minden más adókedvezmény.
+(3) A külföldi vállalkozó az e törvényben meghatározott adókedvezményekkel a belföldi telephelyén megvalósított beruházás, foglalkoztatottak éves átlagos állományi létszáma, illetve a belföldi telephelye útján elért árbevétel alapján élhet.
 
-(4) Az adókedvezmény adóvisszatartás formájában vehető igénybe.
+(4) Ugyanazon adóév tekintetében a 22. § (1) bekezdésében meghatározott adókedvezmény együttesen nem alkalmazható a 24/A. § szerinti felajánlással és a 24/B. § szerinti jóváírással.
 
-(5) A külföldi vállalkozó az e törvényben meghatározott adókedvezményekkel a belföldi telephelyén megvalósított beruházás, foglalkoztatottak éves átlagos állományi létszáma, illetve a belföldi telephelye útján elért árbevétel alapján élhet.
+(5) A csoportos társasági adóalany – a (6)–(10) bekezdésben foglaltak figyelembevételével – az adókedvezmények érvényesítése szempontjából egyetlen adózónak minősül.
 
-(6) Ha törvény az adókedvezmény igénybevételének utolsó évét meghatározza, akkor azt utoljára abban az adóévben lehet érvényesíteni, amelynek utolsó napja a törvényben megjelölt évben van.
+(6) Azt az adókedvezményt, amelyre egy adott csoporttag a csoporttagsága előtt szerzett jogot, a csoportos társasági adóalany akkor érvényesítheti, ha az adókedvezményre jogot szerzett csoporttag a kedvezmény feltételeinek csoporttagként is megfelel. Amennyiben az adókedvezményre jogot szerzett csoporttag csoporttagsága a jogutód nélküli megszűnéstől eltérő ok miatt szűnik meg, az adókedvezmény érvényesítésére – a csoporttagság alatt a csoportos társasági adóalany által fel nem használt keretösszeg erejéig – továbbra is jogosult marad.
 
-(7) Ugyanazon adóév tekintetében a 22. § (1) bekezdésében és a 22/C. § (2) bekezdésében meghatározott adókedvezmény együttesen nem alkalmazható a 24/A. § szerinti felajánlással és a 24/B. § szerinti jóváírással.
+(7) A csoportos társasági adóalany adókedvezményt akkor vehet igénybe, ha az adókedvezményre vonatkozó feltételeknek való megfelelést egy csoporttagja vállalja és e csoporttag a feltételeket ténylegesen teljesíti, azzal, hogy a 22. § (1) bekezdése szerinti adókedvezmény esetén a támogatás nyújtására csoporttagonként kerülhet sor. Amennyiben a feltételek teljesítését vállaló csoporttag csoporttagsága megszűnik, az adókedvezmény érvényesítésére a csoportos társasági adóalany a továbbiakban nem lesz jogosult, kivéve, ha a csoporttag jogutódlással szűnik meg és jogutódja szintén a csoportos társasági adóalanyiság tagja.
 
-(8) A csoportos társasági adóalany – a (9)–(14) bekezdésben foglaltak figyelembevételével – az adókedvezmények érvényesítése szempontjából egyetlen adózónak minősül.
+(8) Amennyiben a (7) bekezdés szerinti, a feltételek teljesítését vállaló csoporttag csoporttagsága nem jogutódlás miatt szűnik meg, de továbbra is e törvény hatálya alá tartozik, akkor az adókedvezmény érvényesítésére a csoporttagsága megszűnését követően – a csoporttagság alatt a csoportos társasági adóalany által fel nem használt keretösszeg erejéig – jogosulttá válik.
 
-(9) Azt az adókedvezményt, amelyre egy adott csoporttag a csoporttagsága előtt szerzett jogot, a csoportos társasági adóalany akkor érvényesítheti, ha az adókedvezményre jogot szerzett csoporttag a kedvezmény feltételeinek csoporttagként is megfelel. Amennyiben az adókedvezményre jogot szerzett csoporttag csoporttagsága a jogutód nélküli megszűnéstől eltérő ok miatt szűnik meg, az adókedvezmény érvényesítésére – a csoporttagság alatt a csoportos társasági adóalany által fel nem használt keretösszeg erejéig – továbbra is jogosult marad.
+(9) A csoportos társasági adóalany adókedvezményre történő jogszerzés és az adókedvezmény érvényesítése érdekében szükséges jognyilatkozatát a csoportos társasági adóalany esetében kizárólag a csoportképviselő teheti meg.
 
-(10) A csoportos társasági adóalany adókedvezményt akkor vehet igénybe, ha az adókedvezményre vonatkozó feltételeknek való megfelelést egy csoporttagja vállalja és e csoporttag a feltételeket ténylegesen teljesíti, azzal, hogy a 22. § (1) bekezdése és a 22/C. § szerinti adókedvezmény esetén a támogatás nyújtására csoporttagonként kerülhet sor. Amennyiben a feltételek teljesítését vállaló csoporttagsága megszűnik, az adókedvezmény érvényesítésére a csoportos társasági adóalany a továbbiakban nem lesz jogosult, kivéve, ha a csoporttag jogutódlással szűnik meg és jogutódja szintén a csoportos társasági adóalanyiság tagja.
+(10) Az (1) bekezdéstől eltérően a csoportos társasági adóalany a jogosult csoporttagra a pozitív adóalapja arányában jutó számított adó 22/G. § szerinti kutatás-fejlesztési adókedvezménnyel csökkentett összegéből legfeljebb a jogosult csoporttagra jutó csökkentett összeg 70 százalékáig érvényesíthet minden más adókedvezményt.
 
-(10a) Amennyiben a (10) bekezdés szerinti, a feltételek teljesítését vállaló csoporttag tagsága nem jogutódlás miatt szűnik meg, de továbbra is e törvény hatálya alá tartozik, akkor az adókedvezmény érvényesítésére a csoporttagsága megszűnését követően – a csoporttagság alatt a csoportos társasági adóalany által fel nem használt keretösszeg erejéig – jogosulttá válik.
+### Adóalap- és adókedvezmények igénybevételének különös rendelkezései nagyvállalat esetén
 
-(11) A csoportos társasági adóalany adókedvezményre történő jogszerzés és az adókedvezmény érvényesítése érdekében szükséges jognyilatkozatát, továbbá a 22/C. § szerinti adókedvezményhez tartozó bejelentést a csoportos társasági adóalany esetében kizárólag a csoportképviselő teheti meg.
+23/A. § (1) A nagyvállalat által a 7. § (1) bekezdés e), i), k), l), m), t), v), w) és z) pontja szerinti adóalap-csökkentés 19. § szerinti adómértékkel számított értéke, továbbá a 22. § (1) bekezdés, 22/A. §, 22/B. §, 22/E. §, 22/F. §, 22/H. § és 22/I. § szerinti adókedvezmény adóévi együttes összege nem haladhatja meg
 
-(12) A (2) bekezdéstől eltérően a csoportos társasági adóalany a jogosult csoporttagra a pozitív adóalapja arányában jutó számított adó 22/G. § szerinti kutatás-fejlesztési adókedvezménnyel csökkentett összegéből érvényesíti a 22/B. § alapján a fejlesztési adókedvezményt, legfeljebb a jogosult csoporttagra jutó csökkentett számított adó 80 százalékáig.
+- a) az adóévben az adózás előtti eredmény terhére elszámolt bérköltség és a tárgyi eszközök adóévi adózás előtti eredmény terhére elszámolt értékcsökkenési leírása közül a magasabb érték 5,5 százalékát, vagy
+- b) – az adózó választása szerint – azon tárgyi eszközök, amelyek értékcsökkenését a nagyvállalat az adózás előtti eredmény terhére számolja el, adóévi beszámolóban kimutatott könyv szerinti értékének 1 százalékát.
 
-(13) A (3) bekezdéstől eltérően a csoportos társasági adóalany a (12) bekezdés szerint igénybe vett adókedvezményekkel csökkentett számított adóból érvényesíti a 22/E. § alapján az energiahatékonysági beruházás, felújítás adókedvezményét, legfeljebb a jogosult csoporttagra jutó, a (12) bekezdés szerint megállapított összeg 70 százalékáig.
-
-(14) A (3) bekezdéstől eltérően a csoportos társasági adóalany a (12) és (13) bekezdés szerint igénybe vett adókedvezménnyel csökkentett egyedi számított adók összegéből – legfeljebb annak 70 százalékáig – érvényesíthet minden más, a (12)–(13) bekezdésben nem említett adókedvezményt.
+(2) Amennyiben a csoportos társasági adóalanynak van nagyvállalat tagja, a csoportos társasági adóalany az (1) bekezdés szerinti adóalap-csökkentést az egyedi adóalapra, az adókedvezményt a jogosult csoporttagra, az (1) bekezdés a) és b) pontja szerinti értékeket a csoporttagok által összességében elszámolt bérköltségre, értékcsökkenési leírásra, illetve könyv szerinti értékre vonatkoztatva határozza meg.
 
 ### A fizetendő adó
 
-24. § (1) A fizetendő adó a 19. § szerint megállapított társasági adó, csökkentve az adókedvezményekkel és a 28. § rendelkezéseinek figyelembevételével a külföldön megfizetett társasági adóval (annak megfelelő jövedelemadóval).
+24. § (1) A fizetendő adó a 19. § szerint megállapított társasági adó, csökkentve az adókedvezményekkel és a 28. § rendelkezéseinek figyelembevételével a külföldön megfizetett társasági adóval (annak megfelelő jövedelemadóval), továbbá nagyvállalatnál és nagyvállalat csoporttaggal rendelkező csoportos társasági adóalanynál a helyi iparűzési adó adóévi ráfordításként elszámolt összegének (nagyvállalat csoporttaggal rendelkező csoportos társasági adóalanynál a pozitív egyedi adóalappal rendelkező csoporttag helyi iparűzési adó adóévi ráfordításként elszámolt összegének) 85 százalékával, de legfeljebb a helyi iparűzési adóra vonatkozó csökkentés nélkül – továbbá nagyvállalat csoporttaggal rendelkező csoportos társasági adóalanynál a csoporttagra annak pozitív egyedi adóalapja arányában – meghatározott fizetendő adó 25 százalékával.
 
 (2) Az éves beszámolóját, a könyvviteli zárlatát az IFRS-ek szerint összeállító adózó az (1) bekezdés rendelkezéseit a II/A. fejezetben foglaltak figyelembevételével alkalmazza.
 
@@ -1984,40 +1815,40 @@ tett rendelkező nyilatkozata útján rendelkezhet a kedvezményezett szervezet(
 (3) E rendelkezés alkalmazásában kedvezményezett célnak minősül:
 
 - a) a filmalkotás 22. § (2) bekezdésében meghatározott támogatása;
-- b) a látvány-csapatsport 22/C. § (1)– bekezdésében meghatározott támogatása.
+- b)
 
-(4) Az adózó az (1) bekezdés szerinti rendelkező nyilatkozatot – az (1) bekezdésben meghatározott korlátra is figyelemmel – a társasági adóelőleg-fizetési kötelezettségének teljesítése során, a havi vagy negyedéves adóelőleg-fizetési kötelezettség teljesítésére nyitva álló határidő utolsó napjáig az állami adó- és vámhatóság által rendszeresített külön nyomtatványon, elektronikus úton tett nyilatkozata útján egy adóévben összesen legfeljebb öt alkalommal a soron következő adóelőlegekre tekintettel módosíthatja. A Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaság részére a (3) bekezdés a) pontjában meghatározott célra történő felajánlás kivételével a módosítás érvényességének feltétele, hogy az adózó a (16)–(17) bekezdés szerint kiállított igazolást az állami adóhatóságnak – a nyilatkozat tételével egyidejűleg – benyújtsa, illetve, hogy a (19)–(21) bekezdés szerint kiállított igazolás a (21a) bekezdésben foglaltak szerint az állami adóhatósághoz beérkezzen.
+(4) Az adózó az (1) bekezdés szerinti rendelkező nyilatkozatot – az (1) bekezdésben meghatározott korlátra is figyelemmel – a társasági adóelőleg-fizetési kötelezettségének teljesítése során, a havi vagy negyedéves adóelőleg-fizetési kötelezettség teljesítésére nyitva álló határidő utolsó napjáig az állami adó- és vámhatóság által rendszeresített külön nyomtatványon, elektronikus úton tett nyilatkozata útján egy adóévben összesen legfeljebb öt alkalommal a soron következő adóelőlegekre tekintettel módosíthatja. A Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaság részére a (3) bekezdés a) pontjában meghatározott célra történő felajánlás kivételével a módosítás érvényességének feltétele, hogy az adózó a (16)–(17) bekezdés szerint kiállított igazolást az állami adóhatóságnak – a nyilatkozat tételével egyidejűleg – benyújtsa.
 
 (5) Az adózó a társasági adóelőleg-fizetési és társasági adófizetési kötelezettségének az (1) vagy (2) bekezdés szerinti rendelkező nyilatkozat megtételétől függetlenül eleget tesz.
 
-(6) Az adózó az (1) vagy a (2) bekezdés szerinti, kedvezményezett célra történő felajánlásáért és annak pénzügyi teljesítéséért a kedvezményezett szervezet részéről – szponzori szerződés keretében juttatott kiegészítő sportfejlesztési támogatás kivételével – ellenszolgáltatásra nem jogosult, az ezzel ellentétes megállapodás semmis. Ilyen megállapodás esetén
+(6) Az adózó az (1) vagy a (2) bekezdés szerinti, kedvezményezett célra történő felajánlásáért és annak pénzügyi teljesítéséért a kedvezményezett szervezet részéről ellenszolgáltatásra nem jogosult, az ezzel ellentétes megállapodás semmis. Ilyen megállapodás esetén
 
 - a) az adózó által az adóhatóság részére teljesített befizetés nem minősül az (1) és (2) bekezdés szerinti felajánlásnak, és
 - b) az (1) és (2) bekezdés szerinti felajánlás kedvezményezettje a részére átutalt összeget az állami adóhatóság által kezelt elkülönített számlára köteles visszautalni az adózó azonosítására szolgáló adatok feltüntetésével, és
 - c) az adózó nem jogosult az 24/B. § szerinti jóváírásra.
 
-(7) Az adózó a látvány-csapatsportok támogatására történő felajánlás esetében a 22/C. § (1)– bekezdés szerinti támogatási jogcímek megjelölésével teszi meg a rendelkező nyilatkozatot.
+(7)
 
-(8) Az (1)–(2) bekezdés szerinti rendelkező nyilatkozatban, illetve a (4) bekezdés szerinti nyilatkozatban a (3) bekezdés szerinti célok és a (7) bekezdés szerinti jogcímek között megosztva is lehet rendelkezni.
+(8)
 
-(9) A látvány-csapatsportok támogatása esetében az (1) és (2) bekezdés szerinti rendelkező nyilatkozatban felajánlott összeg 12,5 százaléka kiegészítő sportfejlesztési támogatásnak minősül. A kiegészítő sportfejlesztési támogatásról az adózó és a látvány-csapatsportban tevékenykedő szervezet szerződésben rendelkezik, azzal, hogy amennyiben az adózó a szerződés alapján ellenszolgáltatásra jogosult, akkor a kiegészítő sportfejlesztési támogatás az ellenszolgáltatás általános forgalmi adó nélkül számított, a látvány-csapatsportban tevékenykedő szervezet által árbevételként elszámolandó értékét jelenti és az ellenszolgáltatás értékét nem kell figyelembe venni a 22/C. § (4), (4a), (4b), (4c) bekezdésében meghatározott támogatási intenzitások meghaladása vonatkozásában.
+(9)
 
 (10)
 
 (11) Az állami adóhatóság az (1) és (2) bekezdés szerinti rendelkező nyilatkozatot és az adózó felajánlásra való jogosultságát megvizsgálja és
 
-- a) az adózó az (1) bekezdés szerinti rendelkező nyilatkozata, illetve a társasági adóbevallásban bevallott adatok alapján – figyelemmel a (24) bekezdésben foglaltakra – a havonta, illetve negyedévente fizetendő előleg legfeljebb 80 százalékát – látvány-csapatsportok támogatása esetében a (9) és (25) bekezdés szerint csökkentett mértékben – a havonta, illetve a negyedévente teljesítendő kötelezettség teljesítését követő 15 munkanapon belül,
+- a) az adózó az (1) bekezdés szerinti rendelkező nyilatkozata, illetve a társasági adóbevallásban bevallott adatok alapján – figyelemmel a (24) bekezdésben foglaltakra – a havonta, illetve negyedévente fizetendő előleg legfeljebb 80 százalékát a havonta, illetve a negyedévente teljesítendő kötelezettség teljesítését követő 15 munkanapon belül,
 - b) az adózó (2) bekezdés szerinti rendelkező nyilatkozata alapján a társasági adóbevallásban bevallott adatok figyelembevételével a rendelkező nyilatkozatban megjelölt összeget – a látvány-csapatsportok támogatása esetében a (9) és (25) bekezdés szerint csökkentett mértékben – a társasági adóbevallás benyújtását követő 15 munkanapon belül
 
 a felajánlás fogadására jogosult szervezetnek átutalja, feltéve, hogy teljesülnek az átutalás e §-ban meghatározott feltételei.
 
-(11a) Amennyiben az adózó (1) bekezdés szerinti felajánlását látvány-csapatsport támogatása céljából, tárgyi eszköz beruházás, felújítás jogcímén teszi meg, továbbá az építési engedélyhez kötött tárgyi eszköz beruházás, felújítás sportcélú ingatlanra irányul és az e törvény felhatalmazása alapján kiadott kormányrendeletben meghatározottak szerint utófinanszírozottnak minősül, az adóhatóság a (19) vagy a (20) bekezdés szerinti igazolást kiállító szervezet e célra vezetett elkülönített fizetési számlájára teljesíti az átutalást.
+(11a)
 
-(12) Látvány-csapatsportok támogatása céljából történő felajánlás esetében az állami adóhatóság az átutalást azzal az eltéréssel teljesíti, hogy a kiegészítő sportfejlesztési támogatás (9) bekezdés szerint meghatározott összegét a (11) bekezdés szerinti határidőben a 22/C. § (1) bekezdés a)–d) pontjának hatálya alá tartozó támogatás esetén – az adózó döntése szerint – vagy a (16)–(21) bekezdés szerinti igazolás szerint támogatásban részesítendő látvány-csapatsport országos sportági szakszövetsége részére, vagy az e látvány-csapatsport keretében vagy érdekében a 22/C. § (1) bekezdés b)–d) pontjában meghatározottak szerint működő sportszervezet (sportiskola), alapítvány részére, ideértve a sportakadémiát is, a 22/C. § (1) bekezdés e) pontjában meghatározott támogatás esetén a támogatásban részesítendő sportköztestület részére átutalja.
+(12)
 
 (13) Az állami adóhatóság a (11) bekezdés szerinti átutalást abban az esetben teljesíti, ha
 
-- a) a Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaság részére a (3) bekezdés a) pontjában meghatározott célra történő felajánlás esetének kivételével a (16)–(17) bekezdés szerint kiállított igazolást az (1) bekezdés szerinti rendelkező nyilatkozat benyújtásával egyidejűleg, a (2) bekezdés szerinti rendelkező nyilatkozat esetén legkésőbb a társasági adóbevallás benyújtásáig az állami adó- és vámhatóság kézhez kapja, illetve, hogy a (19)–(21) bekezdés szerint kiállított igazolás a (21a) bekezdésben foglaltak szerint az állami adó- és vámhatóság részére beérkezzen,
+- a) a Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaság részére a (3) bekezdés a) pontjában meghatározott célra történő felajánlás esetének kivételével a (16)–(17) bekezdés szerint kiállított igazolást az (1) bekezdés szerinti rendelkező nyilatkozat benyújtásával egyidejűleg, a (2) bekezdés szerinti rendelkező nyilatkozat esetén legkésőbb a társasági adóbevallás benyújtásáig az állami adó- és vámhatóság kézhez kapja
 - b) az adózó, továbbá a felajánlás kedvezményezettjének állami adóhatóságnál nyilvántartott, végrehajtható, nettó módon számított adótartozása (csoportos társasági adóalany esetében a csoportos társasági adóalany társasági adónemen fennálló adótartozás) az átutaláskor nem haladja meg a százezer forintot,
 - c) az adózó a vonatkozó társasági adóbevallását határidőben benyújtotta, és
 - d) a társasági adóbevallásában fizetendő adóelőlegként, adóként megjelölt összeget esedékességig megfizette, továbbá a (2) bekezdés szerinti esetben az adóbevallásban bevallott, fizetendő adó 80 százaléka a (2) bekezdés szerinti rendelkező nyilatkozatban szereplő összeget eléri vagy meghaladja.
@@ -2029,9 +1860,9 @@ a felajánlás fogadására jogosult szervezetnek átutalja, feltéve, hogy telj
 
 (13b) A (13a) bekezdés szerinti kérelem előterjesztésére előírt határidő elmulasztása esetén igazolási kérelemnek nincs helye. Amennyiben a (13a) bekezdés szerinti kérelem az elutasító határozat meghozatalát megelőzően beérkezik az állami adó- és vámhatósághoz, az elutasító határozatot nem szükséges meghozni.
 
-(14) Ha az adózó egyidejűleg több társasági adóelőlege vonatkozásában tesz rendelkező nyilatkozatot, akkor az állami adó- és vámhatóság a (13) bekezdés a) pontja szerinti igazolást azon adóelőleg(ek) tekintetében veszi figyelembe, amely(ek) átutalása az igazolás benyújtásakor, illetve a (21a) bekezdés esetében az igazolás beérkezésekor még nem vált esedékessé.
+(14) Ha az adózó egyidejűleg több társasági adóelőlege vonatkozásában tesz rendelkező nyilatkozatot, akkor az állami adó- és vámhatóság a (13) bekezdés a) pontja szerinti igazolást azon adóelőleg(ek) tekintetében veszi figyelembe, amely(ek) átutalása az igazolás benyújtásakor még nem vált esedékessé.
 
-(15) Az állami adó- és vámhatóság a (11)–(12) bekezdés szerinti átutalás megtörténtéről és annak összegéről az adózót és a (16)–(21) bekezdés szerinti igazolást kiállító szervezetet az átutalást követő 15 napon belül tájékoztatja. Az állami adó- és vámhatóság a jelen bekezdés szerinti határidőben az átutalások elmaradásáról is tájékoztatja az igazolást kiállító szervezetet. Az állami adó- és vámhatóság a részére a (21a) bekezdés szerint eljuttatott igazolás esetében az e bekezdés szerinti tájékoztatást a központi elektronikus szolgáltató rendszeren keresztül küldi meg az igazolást kiállító szervezet részére.
+(15) Az állami adó- és vámhatóság a (11) bekezdés szerinti átutalás megtörténtéről és annak összegéről az adózót és a (16)–(17) bekezdés szerinti igazolást kiállító szervezetet az átutalást követő 15 napon belül tájékoztatja. Az állami adó- és vámhatóság a jelen bekezdés szerinti határidőben az átutalások elmaradásáról is tájékoztatja az igazolást kiállító szervezetet.
 
 (16) A (3) bekezdés a) pontjában meghatározott kedvezményezett cél megjelölése esetén a mozgóképszakmai hatóság az adózó és a felajánlás fogadására jogosult szervezet együttes kérelmére, az Mktv. 31/C. § (1) bekezdése szerinti jogerős költségellenőrzési határozat száma és a felajánlott összeg megjelölésével igazolást állít ki arról, hogy az adózó által felajánlott összeg nem eredményezi a mozgóképszakmai hatóság által jóváhagyott közvetlen filmgyártási költség Mktv. 12. § (10) bekezdésében meghatározott része 30 százalékának meghaladását. E bekezdés rendelkezései nem alkalmazandók a Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaság részére a (3) bekezdés a) pontjában meghatározott célra történő felajánlás vonatkozásában.
 
@@ -2039,39 +1870,33 @@ a felajánlás fogadására jogosult szervezetnek átutalja, feltéve, hogy telj
 
 (18)
 
-(19) A (3) bekezdés b) pontjában meghatározott kedvezményezett cél megjelölése esetén, ha a támogatás fogadására jogosult szervezet látvány-csapatsport országos sportági szakszövetsége, a Magyar Olimpiai Bizottság vagy sportakadémia, a sportpolitikáért felelős miniszter az adózó és a támogatás fogadására jogosult szervezet együttes kérelmére, a sportfejlesztési program jóváhagyásáról rendelkező határozat száma, a felajánlott összeg és a 22/C. § (1) bekezdése szerinti jogcím megjelölésével igazolást állít ki arról, hogy az adózó által felajánlott összeg nem eredményezi 22/C. § (4)–(4c) bekezdésében meghatározott támogatási intenzitások meghaladását. Az e bekezdés szerinti igazolás visszavonásig érvényes.
+(19)
 
-(20) A (3) bekezdés b) pontjában meghatározott kedvezményezett cél megjelölése esetén, ha felajánlás fogadására jogosult szervezet – a sportakadémia kivételével –
+(20)
 
-- a) a látvány-csapatsport országos sportági szakszövetsége tagjaként működő amatőr sportszervezet – ideértve a sportról szóló törvényben meghatározott szabályok szerint a szakszövetség tagjaként működő sportiskolát is –,
-- b) a látvány-csapatsport országos sportági szakszövetsége tagjaként működő hivatásos sportszervezet vagy
-- c) a látvány-csapatsport fejlesztése érdekében létrejött alapítvány,
+(20a)
 
-akkor a látvány-csapatsport országos sportági szakszövetsége az adózó és a támogatás fogadására jogosult szervezet együttes kérelmére, a sportfejlesztési program jóváhagyásáról rendelkező határozat száma, a felajánlott összeg és a 22/C. § (1) bekezdése szerinti jogcím megjelölésével igazolást állít ki arról, hogy az adózó által felajánlott összeg nem eredményezi a 22/C. § (4)–(4c) bekezdésében meghatározott támogatási intenzitások meghaladását. Az e bekezdés szerinti igazolás visszavonásig érvényes.
+(21)
 
-(20a) A (19) és (20) bekezdés alkalmazásában a támogatási igazolás kiállításakor a sportpolitikáért felelős miniszter és a látvány-csapatsport országos sportági szakszövetsége figyelembe veszi az azonos elszámolható költségek vonatkozásában a 22/C. § (3) bekezdése szerint kiállított támogatási igazolások, támogatási szerződés keretében a 22/C. § (1) bekezdés a) pont ac) és ag) alpontjában, (1) bekezdés b) pont bd)–bf) és bg) alpontjában, (1) bekezdés c) pont cb) és cd)–cf) alpontjában, (1) bekezdés d) pont dc), de) és dg) alpontjában meghatározott jogcímre nyújtott támogatáshoz kapcsolódó, a támogatás fogadására jogosult szervezet részére megfizetett kiegészítő sportfejlesztési támogatások és a (19) és (20) bekezdés szerinti ugyanazon adóév vonatkozásában kibocsátott igazolások (11) és (11a) bekezdés alapján esedékessé vált, de az állami adóhatóság által át nem utalt felajánlás összegével csökkentett összegét.
+(21a)
 
-(21) A (19)–(20) bekezdésben meghatározott igazolást a sportpolitikáért felelős miniszter és a látvány-csapatsport országos sportági szakszövetsége a 22/C. §-ban foglaltak figyelembevételével állítja ki azzal, hogy az adó 24/A. § alapján kedvezményezett célra történő felajánlása esetében az adózó és a felajánlás fogadására jogosult szervezet állami adóhatóságnál nyilvántartott, végrehajtható, nettó módon számított adótartozása az igazolás igénylésének időpontjában nem haladhatja meg a százezer forintot. Az igazolást kiállító szervezet az igazolás (19)–(20) bekezdésben meghatározott adatairól adatot szolgáltat az adóhatóság részére.
+(22) Amennyiben az állami adóhatóság azt állapítja meg, hogy a kedvezményezett célra az (1) és (2) bekezdés szerint felajánlott összeg meghaladja a (16) és (17) bekezdés szerint kiállított igazolásban szereplő összeget, akkor a különbözetet, de legfeljebb az igazolásban szereplő összeg 2 százalékát a Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaságnak teljesíti. Az állami adóhatóság ezen kötelezettségének évente egy alkalommal, a megelőző naptári év december 31-ével záruló adóév vonatkozásában tett, e fejezet szerinti adóról történő összes rendelkezésre tekintettel augusztus 31-éig tesz eleget.
 
-(21a) A (19)–(21) bekezdés szerint kiállított igazolást, valamint annak módosítását vagy visszavonását az igazolás kiállítója kizárólag a központi elektronikus szolgáltató rendszeren keresztül küldi meg az állami adó- és vámhatóság részére. Az állami adó- és vámhatóság a részére e bekezdés szerint megküldött igazolást az (1) és (2) bekezdés szerint megtett rendelkező nyilatkozat és az adózó felajánlásra való jogosultságának vizsgálatához használja fel.
+(23) Amennyiben az állami adóhatóság határozata vagy az adózó önellenőrzése eredményeképpen az e törvény 24. §-a szerint fizetendő adó 80 százalékos korlátnak megfelelő összege módosulna, ez nem érinti a (11) és a (22) bekezdés szerint átutalt összeget.
 
-(22) Amennyiben az állami adóhatóság azt állapítja meg, hogy a kedvezményezett célra az (1)–(2) bekezdés szerint felajánlott összeg meghaladja a (16)–(21) bekezdés szerint kiállított igazolásban szereplő összeget, akkor a különbözetet, de legfeljebb az igazolásban szereplő összeg 2 százalékát a (3) bekezdés a) pontjában foglalt esetben a Nemzeti Filmintézet Közhasznú Nonprofit Zártkörűen Működő Részvénytársaságnak, a (3) bekezdés b) pontjában foglalt esetben a sportpolitikáért felelős miniszter által vezetett minisztérium fizetési számlájára teljesíti, azzal, hogy ezen utóbbi összeget az utánpótlás-nevelés központi költségvetési támogatására kell fordítani. Az állami adóhatóság ezen kötelezettségének évente egy alkalommal, a megelőző naptári év december 31-ével záruló adóév vonatkozásában tett, e fejezet szerinti adóról történő összes rendelkezésre tekintettel augusztus 31-éig tesz eleget.
+(24) Az (1) bekezdés szerinti esetben, amennyiben az adózó az adóelőleg bevallás benyújtását követően az adózás rendjéről szóló törvény alapján az adóelőlege módosítását kéri, az állami adóhatóság – a módosítás jóváhagyása esetén – a (11) és a (22) bekezdés szerint átutalásra kerülő összeget a csökkentett összegű adóelőleggel arányosan mérsékli, vagy amennyiben az adózó számításai szerint adófizetési kötelezettsége várhatóan nem keletkezik, a rendelkező nyilatkozat szerinti átutalást nem teljesíti.
 
-(23) Amennyiben az állami adóhatóság határozata vagy az adózó önellenőrzése eredményeképpen az e törvény 24. §-a szerint fizetendő adó 80 százalékos korlátnak megfelelő összege módosulna, ez nem érinti a (11), (12), (22), (25) bekezdések szerint átutalt összeget.
+(25)
 
-(24) Az (1) bekezdés szerinti esetben, amennyiben az adózó az adóelőleg bevallás benyújtását követően az adózás rendjéről szóló törvény alapján az adóelőlege módosítását kéri, az állami adóhatóság – a módosítás jóváhagyása esetén – a (11), (12), (22), (25) bekezdés szerint átutalásra kerülő összeget a csökkentett összegű adóelőleggel arányosan mérsékli, vagy amennyiben az adózó számításai szerint adófizetési kötelezettsége várhatóan nem keletkezik, a rendelkező nyilatkozat szerinti átutalást nem teljesíti.
+(26) Amennyiben az adóévre vonatkozóan a (11) és a (22) bekezdés szerint átutalt összeg meghaladja az e törvény 24. §-a szerinti fizetendő adóösszegének 80 százalékát, akkor a 80 százalékot meghaladó részt az (1)–(2) bekezdés szerinti rendelkező nyilatkozat megtétele adóévét követő adóév(ek)re felajánlott összegnek kell tekinteni, azzal, hogy az adózó a következő adóév(ek)ben az (1)–(2) bekezdés szerinti rendelkező nyilatkozatot ezen összeg teljes figyelembevételét követően tehet.
 
-(25) Az állami adó- és vámhatóság a (3) bekezdés b) pontja szerinti kedvezményezett célra történő felajánlás összegének a (9) bekezdésben foglalt kiegészítő sportfejlesztési támogatással csökkentett része 1 százalékának 1/3 részét a sportpolitikáért felelős miniszter által vezetett minisztérium által közzétett fizetési számlára, 2/3 részét az érintett országos sportági szakszövetség által közzétett fizetési számlára a (11) bekezdés szerint meghatározott határidőben átutalja. Az állami adó- és vámhatóság a sportakadémia és a Magyar Olimpiai Bizottság támogatása esetén a (3) bekezdés c) pontja szerinti kedvezményezett célra történő felajánlás összegének a (9) bekezdésben foglalt kiegészítő sportfejlesztési támogatással csökkentett része 1 százalékát a sportpolitikáért felelős miniszter által közzétett fizetési számlára utalja át.
+(27) Amennyiben az adóévre vonatkozóan a (11) és a (22) bekezdés szerint átutalt összeg meghaladja az e törvény 24. §-a szerinti fizetendő adót és az adózót visszaigényelhető adó illetné meg, az adózót ezen különbözet erejéig más adónemre történő átvezetés, valamint kiutalás nem illeti meg.
 
-(26) Amennyiben az adóévre vonatkozóan a (11), (12), (22), (25) bekezdések szerint átutalt összeg meghaladja az e törvény 24. §-a szerinti fizetendő adóösszegének 80 százalékát, akkor a 80 százalékot meghaladó részt az (1)–(2) bekezdés szerinti rendelkező nyilatkozat megtétele adóévét követő adóév(ek)re felajánlott összegnek kell tekinteni, azzal, hogy az adózó a következő adóév(ek)ben az (1)–(2) bekezdés szerinti rendelkező nyilatkozatot ezen összeg teljes figyelembevételét követően tehet.
-
-(27) Amennyiben az adóévre vonatkozóan a (11), (12), (22), (25) bekezdések szerint átutalt összeg meghaladja az e törvény 24. §-a szerinti fizetendő adót és az adózót visszaigényelhető adó illetné meg, az adózót ezen különbözet erejéig más adónemre történő átvezetés, valamint kiutalás nem illeti meg.
-
-(28) Az állami adóhatóság által a (11) bekezdés szerint átutalt összeg a 30. § (10) bekezdése szerint meghatározott támogatásnak minősül.
+(28)
 
 ### Adófelajánlás esetén járó jóváírás
 
-24/B. § (1) Az adózó a 24/A. § (1) és (2) bekezdése szerinti rendelkező nyilatkozatban kedvezményezett célra felajánlott és az állami adóhatóság által a 24/A. § (11) bekezdése alapján átutalt összegre tekintettel – látvány-csapatsportok támogatása esetén a (9) és a (25) bekezdés szerint csökkentett mértékben – jóváírásra jogosult, amelyet az állami adóhatóság a társasági adóbevallás esedékességét követő második naptári hónap első napjával vezet át az adózó adófolyószámlájára társasági adónemre.
+24/B. § (1) Az adózó a 24/A. § (1) és (2) bekezdése szerinti rendelkező nyilatkozatban kedvezményezett célra felajánlott és az állami adóhatóság által a 24/A. § (11) bekezdése alapján átutalt összegre tekintettel jóváírásra jogosult, amelyet az állami adóhatóság a társasági adóbevallás esedékességét követő második naptári hónap első napjával vezet át az adózó adófolyószámlájára társasági adónemre.
 
 (2) Az (1) bekezdés szerinti jóváírás összege
 
@@ -2132,53 +1957,7 @@ akkor a látvány-csapatsport országos sportági szakszövetsége az adózó é
 - a) a Katv. szerinti adóalanyisága megszűnésének adóévében elszámolt bevétel 0,25 százaléka, ha az adóév időtartama 12 hónap volt,
 - b) a Katv. szerinti adóalanyisága megszűnésének adóévében elszámolt bevételnek a működés naptári napjai alapján 12 hónapra számított összegének 0,25 százaléka minden más esetben.
 
-### Növekedési adóhitel
-
-26/A. § (1) A 26. §-ban és az adózás rendjéről szóló törvényben foglaltaktól függetlenül, ha az adózó
-
-- a) társasági adóalanyisága az adóévet megelőző harmadik adóévben vagy korábban kezdődött, és
-- b) az adóévben és az adóévet megelőző három adóévben nem vett részt átalakulásban, egyesülésben, szétválásban, és
-- c) az adóévi adózás előtti eredményének a megelőző adóévi adózás előtti eredményét meghaladó része (a továbbiakban: növekedési adóhitel) eléri vagy meghaladja az adózó megelőző adóévi adózás előtti eredménye abszolút értékének az ötszörösét, valamint
-- d) az éves társasági adóbevallás teljesítésére nyitva álló határidőig az adóhatóság részére nyilatkozik arról, hogy a növekedési adóhitelre vonatkozó rendelkezéseket kívánja alkalmazni,
-
-akkor a növekedési adóhitel összegének vonatkozásában adóbevallási és adófizetési kötelezettségének az adóévet követő második adóév végéig – az általános szabályoktól eltérően – e § rendelkezései alapján tehet eleget azzal, hogy a növekedési adóhitel összegének számításakor a kapott (járó) osztalék, a kapott (esedékes) kamat összegét, valamint az adóévben az adózó kapcsolt vállalkozásától visszafizetési kötelezettség nélkül kapott támogatás, juttatás, véglegesen átvett pénzeszköz összegét, és térítés nélkül átvett eszköz értékét, továbbá az adózó kapcsolt vállalkozása által ellenérték nélkül átvállalt kötelezettségnek adóévi bevételként elszámolt összegét nem lehet figyelembe venni.
-
-(2)
-
-(3)
-
-(4) Az (1) bekezdés szerinti feltételeknek megfelelő adózó az adóévi társasági adóbevallásában a növekedési adóhitel összegére jutó fizetendő adót megállapítja, bevallja és a növekedési adóhitel összegére jutó adó összegét (ide nem értve az adóévet megelőző adóév negatív adózás előtti eredményére jutó adó összegét) az adóévet követő adóév harmadik és negyedik negyedévében, valamint az adóévet követő második adóévben negyedévenként, a negyedév második hónapjának 20. napjáig hat egyenlő részletben megfizeti.
-
-(5) Az (1) bekezdés szerinti feltételeknek megfelelő adózó a növekedési adóhitel vonatkozásában a fizetendő adót a 6. § (1)–(4) bekezdésében foglaltak szerint a 19. § szerinti mértékkel állapítja meg. Az (1) bekezdés szerinti feltételeknek megfelelő adózó a növekedési adóhitel vonatkozásában a fizetendő adó megállapításakor az e törvény szerinti adóévi adóalap-csökkentő és adóalap-növelő jogcímeken figyelembe vett összeget arányosan [a növekedési adóhitelnek az adóévi, az (1) bekezdés szerint számított adózás előtti eredményhez viszonyított részarányával számítva] veszi számításba, azzal, hogy amennyiben az arányszám elérné vagy meghaladná a száz százalékot, akkor az adóalap-módosító tételeket teljes összegükben kell figyelembe venni.
-
-(6) A növekedési adóhitel összegére jutó adóelőleg, adó korábban meg nem fizetett összege egy összegben esedékessé válik az növekedési adóhitelre vonatkozó rendelkezéseket alkalmazó adózó
-
-- a) adókötelezettsége megszűnésének napján, ha adókötelezettsége a jogutódlás melletti megszűnésétől eltérő ok miatt szűnik meg;
-- b) csoportos társasági adóalanyban fennálló tagsága keletkezésének napján.
-
-(6a) Az átalakulás, egyesülés, szétválás napjától számított 30 napon belül – ha az átalakulás, egyesülés, szétválás napja a növekedési adóhitel adóévére vonatkozó adóbevallás benyújtását megelőzi, az adóbevallás benyújtásával egyidejűleg – a jogutód köteles a növekedési adóhitel korábban meg nem fizetett (az átalakulás, egyesülés, szétválás formájától függően azzal egyező, összesített, megosztott) összegét bevallani és a jogelődre vonatkozó határidő figyelembe vételével megfizetni. Kiválás esetén a fennmaradó gazdasági társaság e rendelkezés alkalmazásában jogutódnak is minősül.
-
-(7) Nem alkalmazhatja az (1) bekezdés szerinti rendelkezéseket az adózó:
-
-- a) a végelszámolás kezdőnapját megelőző nappal lezáruló adóévében és a végelszámolás időszaka alatt;
-- b) a csoportos társasági adóalanyban fennálló tagsága első adóévét megelőző adóévben és a csoportos adóalany időszaka alatt;
-- c) utolsó adóévében, ha adókötelezettsége a jogutódlás melletti megszűnésétől eltérő ok miatt szűnik meg.
-
-(7a) Ugyanazon adóév tekintetében az (1)–(5) bekezdésben meghatározott, a növekedési adóhitelre vonatkozó különös adóbevallási és adófizetési kötelezettség együttesen nem alkalmazható a 24/A. § szerinti felajánlással.
-
-(8) A növekedési adóhitelt igénybe vevő adózó az (1) bekezdés d) pontja szerinti nyilatkozat megtételének adóévében és az azt követő adóévben megvalósult beruházása kapcsán a növekedési adóhitel összegére jutó adó még esedékessé nem vált összegét választása szerint csökkentheti a (9) bekezdés szerinti kedvezményezett beruházási érték 9 százalékával, legfeljebb a növekedési adóhitelre jutó adó még esedékessé nem vált összegének 90 százalékával a (9)–(11) bekezdésben meghatározott feltételek teljesülése esetén. A csökkentés elsőként a növekedési adóhitelre jutó legközelebbi esedékességű adóból érvényesíthető.
-
-(9) Kedvezményezett beruházási érték az (1) bekezdés d) pontja szerinti nyilatkozat adóévében és az azt követő adóévben az adózó (ide nem értve az adózó külföldi telephelyét) által beszerzett, előállított, korábban még használatba nem vett tárgyi eszköz bekerülési értéke, de legfeljebb a foglalkoztatottak átlagos állományi létszáma az (1) bekezdés d) pontja szerinti nyilatkozat adóévében majd pedig az azt követő adóévben bekövetkezett, a külföldi telephelyen foglalkozatott létszám figyelmen kívül hagyásával számított növekményének és 10 millió forintnak a szorzata, azzal, hogy a (8) bekezdés szerinti kedvezmény nem érvényesíthető olyan tárgyi eszközzel kapcsolatban elszámolt beruházásra, amely tárgyi eszközre nem számolható el vagy nem szabad elszámolni terv szerinti értékcsökkenést. A létszámnövekményt az adóév utolsó napjára megállapított átlagos állományi létszámnak a megelőző adóév utolsó napjára megállapított átlagos állományi létszámhoz fennálló állapothoz képest kell meghatározni, azzal, hogy a várható létszámnövekményt év közben is figyelembe lehet venni a (8) bekezdés szerinti csökkentés számításakor. Amennyiben az adózó tényleges létszámnövekménye kisebb, mint amit az adózó év közben várható létszámnövekményként figyelembe vett és emiatt több kedvezményt (adócsökkentést) vett igénybe, mint amennyi a tényleges létszámnövekménye alapján elérhető, akkor a kedvezménytöbbletet a kedvezmény érvényesítésének adóévére vonatkozó társaságiadó-bevallásában köteles bevallani és az e bevallásra előírt határidőig – társasági adóként – visszafizetni.
-
-(10) A (9) bekezdésben meghatározott tárgyi eszköz vonatkozásában a (8) bekezdés szerint érvényesített összegre jutó adóalapot az adóalapnál elszámolt értékcsökkenési leírásnak kell tekinteni.
-
-(11) A (9) bekezdésben meghatározott beruházás esetén a kedvezmény igénybevételének feltétele, hogy az adózó a foglalkoztatottak átlagos állományi létszámát növelje és azokat az új munkahelyeket, amelyeket a foglalkoztatottak átlagos állományi létszáma növekményénél figyelembe vett az első alkalommal történő betöltésük időpontját követően legalább két éven keresztül az érintett régióban fenntartja. Amennyiben a (9) bekezdés szerint figyelembe vett foglalkoztatottak átlagos állományi létszáma csökken, az adózó a létszámcsökkenés adóévére vonatkozó társaságiadó-bevallásban köteles bevallani és e bevallásra előírt határidőig – társasági adóként – visszafizetni a nem teljesített létszámnövekmény és 10 millió forint szorzata 9 százalékának megfelelő összeget.
-
-(12) A növekedési adóhitelt igénybe vevő azon adózó, amely az adóbevallás megtételét követően alkalmazza a (8) bekezdést, a (4) bekezdés szerint megállapított növekedési adóhitelre jutó adót az adóhatósághoz benyújtott önellenőrzéssel pótlékmentesen módosíthatja.
-
-(13) Nem alkalmazhatja a (8) bekezdés szerinti rendelkezéseket az adózó, ha az (1) bekezdés d) pontja szerinti nyilatkozat megtételét megelőző adóévében e törvény szerinti adókedvezményt vesz igénybe beruházására tekintettel, továbbá ugyanazon adóév tekintetében a (8) bekezdés szerinti kedvezmény együttesen nem alkalmazható a 24/A. § szerinti felajánlással és a 24/B. § szerinti jóváírással.
-
-(14) Az (1) bekezdés szerinti feltételeknek megfelelő adózó a növekedési adóhitel összegére jutó adóra vonatkozó általános fizetési határidő szerinti esedékesség napját követő naptól kezdődően a (4), (6), (6a) bekezdés szerinti fizetési határidő szerinti esedékesség napjáig, vagy ha a növekedési adóhitel összegére jutó adót a (4), (6), (6a) bekezdés szerinti fizetési határidő lejáratát megelőzően fizeti meg, akkor a megfizetés napjáig, kamatot fizet. A kamat mértéke minden naptári nap után az adott napon érvényes jegybanki alapkamat 365-öd része, amelyet az önellenőrzési pótlékra vonatkozó szabályok megfelelő alkalmazásával kell meghatározni. A kamatot a növekedési adóhitel összegére jutó, a (8) bekezdés szerinti kedvezménnyel csökkentett adóra kell felszámítani, esedékes részletenként külön-külön. Az adózó az adott részlethez tartozó kamatot a növekedési adóhitel összegére jutó adó adott részletének megfizetésével egyidejűleg, az állami adó- és vámhatóság által meghatározott számla javára fizeti meg. Az adózó a kamat összegéről bevallás benyújtására nem köteles.
+#### 26/A. §
 
 ## HARMADIK RÉSZ — OSZTALÉKADÓ
 
@@ -2279,7 +2058,7 @@ akkor a növekedési adóhitel összegének vonatkozásában adóbevallási és 
 
 (10) E törvénynek a Módosító törvénnyel módosított 7. § (1) bekezdés r) pontját az adózó a 2015. adóévi adókötelezettségének megállapítása során választása szerint alkalmazza.
 
-(11) E törvénynek a Módosító törvénnyel megállapított, növekedési adóhitelre vonatkozó rendelkezéseit az adózó első alkalommal a 2015. adóévi adókötelezettsége megállapítása során alkalmazhatja.
+(11)
 
 (12) A Budapesti Közlekedési Zártkörűen Működő Részvénytársaság adózás előtti eredményét csökkenti a jogszabály vagy kormányhatározat alapján a Magyar Állam részéről átvállalt vagy elengedett kötelezettség elszámolásából adódó bevétel összege.
 
@@ -2287,51 +2066,41 @@ akkor a növekedési adóhitel összegének vonatkozásában adóbevallási és 
 
 (14) Az alapítvány, a közalapítvány, az egyesület és a köztestület a 2015. évben kezdődő adóévi adókötelezettsége megállapítása során választása szerint vagy az e törvénynek az adózás rendjéről szóló 2003. évi XCII. törvény és egyes adótörvények módosításáról szóló 2015. évi CLXXXVII. törvénnyel megállapított 9. §-át és 20. §-át, vagy az e törvény 2015. január 1-jén hatályos 9. §-át, 20. §-át és a 6. számú melléklet A) részét veszi figyelembe.
 
-(15) E törvénynek az adózás rendjéről szóló 2003. évi XCII. törvény és egyes adótörvények módosításáról szóló 2015. évi CLXXXVII. törvénnyel megállapított, növekedési adóhitelre vonatkozó rendelkezéseit az adózó első alkalommal a 2015. adóévi adókötelezettsége megállapítása során alkalmazhatja.
+(15)
 
-(16) E törvénynek az egyes törvényeknek a Nemzeti Adó- és Vámhivatal átalakításával, valamint a költségvetési tervezéssel és gazdálkodással kapcsolatos módosításáról szóló 2015. évi CXCI. törvénnyel megállapított 22/C. § (3d) bekezdését első alkalommal a 2015–2016-os támogatási időszakra 2016. január 1-jét követően benyújtott új sportfejlesztési programok támogatásával (juttatásával) összefüggésben kell alkalmazni.
+(16)
 
-(17) Az adózó a 2015. adóévi társasági adóbevallás benyújtására nyitva álló határidő utolsó napjáig az adóhatósághoz benyújtott kérelme alapján mentesül e törvénynek az adó- és egyéb közterhekkel kapcsolatos nemzetközi közigazgatási együttműködés egyes szabályairól szóló 2013. évi XXXVII. törvénnyel megállapított 22/C. § (3d) bekezdése szerinti, a támogatás, kiegészítő támogatás bejelentésére nyitva álló 8 napos határidő elmulasztásával összefüggő, az adóigazgatási rendtartásról szóló törvény és az adózás rendjéről szóló törvény szerinti jogkövetkezmények és a 22/C. § szerinti adókedvezményre vonatkozó jogosultság elvesztése alól.
+(17)
 
 (18)
 
 (19)
 
-(20) E törvénynek a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény és a sportról szóló 2004. évi I. törvény módosításáról szóló 2016. évi XVIII. törvénnyel (a továbbiakban: Módtv3.) megállapított 22/C. § (4a) bekezdését, valamint 24/A. § (19) és (20) bekezdését első alkalommal a 2013–2014-es támogatási időszaktól kiállított igazolásokkal összefüggésben is alkalmazni kell.
+(20)
 
-(21) E törvénynek a Módtv3.-mal megállapított 24/A. § (11a) bekezdését a folyamatban lévő sportfejlesztési programok megvalósítása során is alkalmazni kell.
+(21)
 
 (22) A pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő intézményrendszer továbbfejlesztéséről szóló törvényben meghatározott szanálási vagyonkezelő által a szanálási eljárás során átvett részesedések értékesítésének eredménye (nyeresége) a szanálás alá vont intézmény részére a szanálási tevékenység keretében nyújtott állami támogatás mértékéig csökkenti az adózás előtti eredményt.
 
 (23) A pénzügyi közvetítőrendszer egyes szereplőinek biztonságát erősítő intézményrendszer továbbfejlesztéséről szóló törvényben meghatározott szanálási vagyonkezelő a (22) bekezdést a 2016. adóévi adókötelezettségének megállapítása során alkalmazhatja.
 
-(24) E törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel megállapított
+(24)
 
-- a) 22/C. § (2a) és (3g) bekezdését az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvény hatálybalépésekor folyamatban lévő ügyekben,
-- b) 22/C. § (11) bekezdését első alkalommal a 2016–2017-es támogatási időszaktól jóváhagyott sportfejlesztési programok során megvalósult tárgyi eszköz beruházásokkal összefüggésben
-
-kell alkalmazni.
-
-(25) E törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel megállapított 24/A. § (4) bekezdését, (13) bekezdés a) pontját, (14) bekezdését, (15) bekezdését és (21a) bekezdését első alkalommal a 2014–2015-ös támogatási időszakról kiállított igazolásokkal összefüggésben, az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvény hatálybalépését követő 30 napon túl esedékes átutalásokra kell alkalmazni.
+(25)
 
 (26) E törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel megállapított 7. § (1) bekezdése ly) pontját, valamint 1. számú melléklet 14. pontját az adózó első alkalommal a 2016. adóévre alkalmazhatja.
 
 (27)
 
-(28) A 2016. június 30-át követően szerzett, előállított jogdíjra jogosító immateriális jószág vagy a 2016. június 30-át követően bejelentett immateriális jószág vonatkozásában e törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel módosított 4. § 5a. és 20. pontját, 7. § (1) bekezdés c), e) és s) pontját, (16), (22)–(25) bekezdését, 8. § (1) bekezdés c) és n) pontját kell alkalmazni, figyelemmel a (29)–(30) bekezdésben foglaltakra.
+(28)
 
-(29) Azon adózó, amely 2016. június 30-ig a 7. § (1) bekezdés c), e) vagy s) pontja alapján
+(29)
 
-- a) csökkentette az adózás előtti eredményét a bevallás benyújtásáig hozott döntése alapján, vagy
-- b) 2016. január 1-je és 2016. június 30-a közötti időszakban jogosult lett volna az adózás előtti eredményét csökkenteni,
+(30)
 
-e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pontjának, (16) bekezdésének, 8. § (1) bekezdésének n) pontjának 2016. június 30-án hatályos szövege szerint meghatározott kedvezményt utoljára a 2021. június 30-ig lezáruló adóévi adóalapból veheti igénybe, figyelemmel a (30) és (31) bekezdésben foglaltakra.
+(31)
 
-(30) A (29) bekezdés szerinti adózó a (29) bekezdés szerinti kedvezményt a 2016. június 30-ig szerzett, előállított, e törvény 2016. június 30-án hatályos 4. § 20. pontja szerinti jószág vagy a 2016. június 30-ig bejelentett immateriális jószág vonatkozásában alkalmazhatja abban az esetben is, ha az érintett jószággal kapcsolatban az adózónak 2016. június 30-át követően költsége, ráfordítása merül fel.
-
-(31) A 2016. június 30-án hatályos 7. § (1) bekezdés c), e) és s) pontja alapján az adózás előtti eredmény utoljára a 2016. december 31-ével végződő adóévben csökkenthető a 2016. január 1-je és 2016. június 30-a között kapcsolt vállalkozástól beszerzett, a 2016. június 30-án hatályos 4. § 20. pontja szerinti jószágra tekintettel szerzett bevétel alapján, ha e jószág a kapcsolt vállalkozást nem jogosította a 7. § (1) bekezdés c), e), s) pontja szerinti vagy annak megfelelő kedvezményre az átruházáskor.
-
-(32) E törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel megállapított 8. § (1) bekezdés c) és n) pontját kizárólag a 2016. június 30-át követően szerzett, előállított jogdíjra jogosító immateriális jószág vagy 2016. június 30-át követően bejelentett immateriális jószág vonatkozásában kell alkalmazni.
+(32)
 
 (33) E törvénynek az egyes adótörvények és más kapcsolódó törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2016. évi LXVI. törvénnyel módosított 7. § (12) bekezdését, 22/A. § (2) és (4) bekezdését első alkalommal a 2017. adóévi adókötelezettségre kell alkalmazni.
 
@@ -2341,9 +2110,9 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (36)
 
-(37) Az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2016. évi CXXV. törvénnyel megállapított 22/C. § (3b) és (12) bekezdését első alkalommal a 2015–2016-os támogatási időszakra benyújtott sportfejlesztési programok támogatásával összefüggésben a 2016. adóévi adózás előtti eredmény terhére nyújtott támogatásra (juttatásra) kell alkalmazni.
+(37)
 
-(38) Az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2016. évi CXXV. törvénnyel megállapított 22/C. § (8) bekezdését az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2016. évi CXXV. törvény hatálybalépésekor folyamatban lévő, 2013–2014-es támogatási időszaktól jóváhagyott sportfejlesztési programok megvalósítása során is alkalmazni kell.
+(38)
 
 (39) Az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2016. évi CXXV. törvénnyel módosított 29/ZS. § (1), (4), (10) bekezdés rendelkezései a 2015. évi és a 2016. évi adókötelezettség megállapításakor is alkalmazhatóak.
 
@@ -2365,7 +2134,7 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (48) Az egyes pénzügyi és gazdasági tárgyú törvények módosításáról szóló 2016. évi CLXXXII. törvénnyel megállapított 22/B. § (6) bekezdését első alkalommal a 2016. december 31-ét követően benyújtott fejlesztési adókedvezmény iránti bejelentésekben és kérelmekben szereplő beruházások vonatkozásában lehet alkalmazni.
 
-(49) Az egyes pénzügyi és gazdasági tárgyú törvények módosításáról szóló 2016. évi CLXXXII. törvénnyel megállapított 22/C. § (2) bekezdését első alkalommal a 2011–2012-es támogatási időszakra nyújtott támogatások kapcsán lehet alkalmazni.
+(49)
 
 (50) Az egyes pénzügyi és gazdasági tárgyú törvények módosításáról szóló 2016. évi CLXXXII. törvénnyel hatályon kívül helyezett 22. § (7) bekezdését és 22/C. § (3b) bekezdését a 2016. adóévi adózás előtti eredmény terhére nyújtott támogatásokra is alkalmazni kell.
 
@@ -2381,11 +2150,11 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (56) Az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2017. évi LXXVII. törvénnyel megállapított 7. § (1) bekezdés l) pontját, (31)–(32) bekezdését első alkalommal a 2017. június 30-át követően megkezdett beruházások tekintetében lehet alkalmazni.
 
-(57) Az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2017. évi LXXVII. törvénnyel megállapított 26/A. § (14) bekezdését a hatálybalépését követően megtett, a 26/A. § (1) bekezdés d) pontja szerinti nyilatkozatra vonatkozóan kell alkalmazni, azzal hogy az adózó ezt megelőzően tett nyilatkozata vonatkozásában a 26/A. § (14) bekezdését választása szerint alkalmazza és a kamatot a növekedési adóhitelre jutó adó utolsó részletével egyidejűleg fizeti meg.
+(57)
 
-(58) E törvénynek a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény módosításáról szóló 2017. évi LXXIII. törvénnyel megállapított 4. § 40a. pontját és 40b. pontját, 22/C. § (1) bekezdés b) pont bb) alpontját és d) pont df) alpontját, (4a) bekezdését, (4b) bekezdését és (5) bekezdés j) pontját, 24/A. § (9), (19) és (20) bekezdését, valamint 30/I. §-át első alkalommal a 2017–2018-as támogatási időszakra benyújtott sportfejlesztési program jóváhagyására, valamint az igazolás, támogatási igazolás kiállítására irányuló kérelmek benyújtásával összefüggésben kell alkalmazni.
+(58)
 
-(59) E törvénynek a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény módosításáról szóló 2017. évi LXXIII. törvénnyel megállapított 4. § 43/a. pontját, 22/C. § (1) bekezdés d) pontját, (3a) bekezdés a) pontját, (5) bekezdés h) pontját, (6a) bekezdését és (8) bekezdését, 24/A. § (12) és (20) bekezdését a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény módosításáról szóló 2017. évi LXXIII. törvény hatálybalépésekor folyamatban lévő sportfejlesztési programok jóváhagyására irányuló kérelmek elbírálása, és a folyamatban lévő sportfejlesztési programok megvalósítása során is alkalmazni kell.
+(59)
 
 (60) A sportvállalkozásokat érintő egyes adózási tárgyú törvények módosításáról szóló 2017. évi CLXIII. törvénnyel megállapított 24/A. § (13a) bekezdése alapján kérelmet a sportvállalkozásokat érintő egyes adózási tárgyú törvények módosításáról szóló 2017. évi CLXIII. törvénnyel megállapított 24/A. § (13a) bekezdésének hatálybalépését követően felajánlott adóval, adóelőleggel kapcsolatos eljárások vonatkozásában lehet benyújtani.
 
@@ -2399,7 +2168,7 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (65) Az adózó a 2018-ban kezdődő adóéve adókötelezettségére e törvénynek az egyes adótörvények és más kapcsolódó törvények módosításáról, valamint a bevándorlási különadóról szóló 2018. évi XLI. törvénnyel megállapított 18/B. § (1) bekezdés i) pontját és 18/B. § (2) bekezdés h) pontját választása szerint alkalmazza.
 
-(66) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel megállapított 22/C. § (4a) és (4b) bekezdését első alkalommal a 2018–2019-es támogatási időszakra benyújtott sportfejlesztési program jóváhagyására, valamint az igazolás, támogatási igazolás kiállítására irányuló kérelmek benyújtásával összefüggésben kell alkalmazni.
+(66)
 
 (67) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénynek az előadó-művészeti szervezetek támogatásának adókedvezménye megszüntetésével összefüggő módosításaira tekintettel az előadó-művészeti szervezeteknek a 22. § szerint a 2018. adóév terhére, 2018. december 31-ig nyújtott támogatásra e törvénynek a támogatás tényleges teljesítésekor hatályos rendelkezéseit kell figyelembe venni.
 
@@ -2407,11 +2176,11 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (69) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénynek az előadó-művészeti szervezetek támogatásának adókedvezménye és a részükre történő, jóváírással járó adófelajánlás megszüntetésével összefüggő módosításaira tekintettel az adózó a 22. § (1) és (6) bekezdése szerinti támogatásra és kiegészítő támogatásra vonatkozó támogatási, szponzori szerződést 2018. december 31-ét követően nem köthet. Az említett összefüggésben 2019. január 1-jét megelőzően megkötött szerződések alapján a 22. § (1) és (6) bekezdése szerinti támogatást, kiegészítő támogatást legkésőbb 2018. december 31-én lehet ténylegesen teljesíteni.
 
-(70) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel megállapított 4. § 47c. pontját és a 30/I. § (1) bekezdését a 2017–2018-as támogatási időszaktól jóváhagyott sportfejlesztési programokkal, valamint az igazolás, támogatási igazolás kiállítására irányuló kérelmekkel összefüggésben is alkalmazni kell.
+(70)
 
-(71) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel módosított 22/C. § (5) bekezdés b) pontját a hatálybalépésekor folyamatban lévő igazolás, támogatási igazolás kiállítására irányuló kérelmek elbírálásakor is alkalmazni kell.
+(71)
 
-(72) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel megállapított 22/C. § (11) bekezdését a hatálybalépésekor folyamatban lévő sportfejlesztési programok jóváhagyására irányuló kérelmek elbírálása és a folyamatban lévő tárgyi eszköz beruházások, felújítások megvalósítása során is alkalmazni kell.
+(72)
 
 (73) A 2016. június 17-e előtt megkötött, finanszírozási költség alapjául szolgáló szerződések esetében az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel módosított 8. § (1) bekezdés j) pontját első alkalommal e finanszírozási költség alapjául szolgáló szerződések finanszírozási összegének növelése vagy futamidejének meghosszabbítása hatálybalépését követő naptól, a módosított összeg vagy futamidő tekintetében kell figyelembe venni. A 2016. június 17-e előtt megkötött, finanszírozási költség alapjául szolgáló szerződések finanszírozási összegének növelése vagy futamidejének meghosszabbítása hatálybalépését megelőzően az érintett szerződésekre a 8. § (1) bekezdés j) pontjának 2018. december 31-én hatályos rendelkezését kell alkalmazni azzal, hogy az adózó választhatja a 8. § (1) bekezdés j) pontja az adott adóévben hatályos rendelkezésének az alkalmazását.
 
@@ -2419,13 +2188,13 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (75) Az adózó a 2019-ben kezdődő adóévére választhatja, hogy adókötelezettségét a 4. § 11. pontja, valamint 8. § (1) bekezdés f) pontja és (9) bekezdése 2018. december 31-én hatályos rendelkezései szerint teljesíti.
 
-(76) Az egyes adótörvények uniós kötelezettségekhez kapcsolódó, valamint egyes törvények adóigazgatási tárgyú módosításáról szóló 2018. évi LXXXII. törvénnyel megállapított 4. § 47–47b. pontját, 22/C. § (1) bekezdés b) pont bg) alpontját, c) pont cf) alpontját, d) pont dg) alpontját, (4) bekezdését, (5) bekezdését és 30/I. § (3) bekezdését első alkalommal a 2019–2020-as támogatási időszakra benyújtott sportfejlesztési program jóváhagyására, valamint az igazolás, támogatási igazolás kiállítására irányuló kérelmek benyújtásával összefüggésben kell alkalmazni.
+(76)
 
-(77) Az egyes adótörvények és más kapcsolódó törvények uniós jogharmonizációs kötelezettségek miatt szükséges módosításáról szóló 2019. évi LXXII. törvénnyel megállapított 22/C. § (4) bekezdés f) pontját első alkalommal a 2020–2021-es támogatási időszakra benyújtott sportfejlesztési program jóváhagyásával összefüggésben kell alkalmazni.
+(77)
 
-(78) A 4. § 47a. és 47b. pontjainak és a 22/C. § (4) bekezdés f) pontjának 2019. április 30-án hatályos rendelkezése utoljára a 2019–2020-as támogatási időszakra 2019. április 30-ig benyújtott, majd jóváhagyott sportfejlesztési programmal összefüggésben alkalmazandó.
+(78)
 
-(79) Az egyes adótörvények és más kapcsolódó törvények uniós jogharmonizációs kötelezettségek miatt szükséges módosításáról szóló 2019. évi LXXII. törvénnyel megállapított 22/C. § (4c) bekezdését az e rendelkezés hatálybalépésekor folyamatban lévő, jóváhagyott sportfejlesztési programokkal összefüggésben is alkalmazni kell.
+(79)
 
 (80) A hitelintézetek első alkalommal a 2022. december 31-ét követően kezdődő adóévben alkalmazzák az egyes adótörvények és más kapcsolódó törvények uniós jogharmonizációs kötelezettségek miatt szükséges módosításáról szóló 2019. évi LXXII. törvénnyel megállapított 16/B. § (2) és (3) bekezdését azokra 4. § 57. pont a)–g) alpontja szerinti különbségekre, amelyek a pénzügyi eszközhöz kapcsolódó kamatfizetés kapcsolt vállalkozás részére való teljesítése kapcsán keletkeznek, ha
 
@@ -2446,13 +2215,13 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (86) A természetes személlyel mint vagyonrendelővel kötött bizalmi vagyonkezelési szerződés alapján a vagyonkezelő által kizárólag természetes személy mint kedvezményezett javára kezelt vagyon a 2019. adóévére vonatkozóan az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2019. évi LXXIII. törvénnyel megállapított 5. § (7a) bekezdését, továbbá az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2019. évi LXXIII. törvénnyel módosított 20. § (1) bekezdés b) pontját választása szerint alkalmazza.
 
-(87) E törvénynek a társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény módosításáról szóló 2019. évi CXXV. törvénnyel (a továbbiakban: 2019. évi CXXV. törvény) megállapított 22/C. § (4c) bekezdését a 2019. évi CXXV. törvény hatálybalépésekor folyamatban lévő, jóváhagyott sportfejlesztési programokkal összefüggésben is alkalmazni kell.
+(87)
 
-(88) E törvénynek a 2019. évi CXXV. törvénnyel megállapított 22/C. § (8) bekezdését a 2019. évi CXXV. törvény hatálybalépésekor folyamatban lévő, jóváhagyott sportfejlesztési programokkal összefüggésben is alkalmazni kell.
+(88)
 
-(89) E törvénynek a Nemzeti Kulturális Tanácsról, a kultúrstratégiai intézményekről, valamint egyes kulturális vonatkozású törvények módosításáról szóló 2019. évi CXXIV. törvénnyel megállapított 7. § (1) bekezdés ty) pontját, x) pontját, (26)–(27) bekezdését a 2019-ben kezdődő adóévében az adózó választása szerint alkalmazza.
+(89)
 
-(90) E törvénynek az egyes adózási tárgyú törvényeknek a koronavírus-járvány gazdasági hatásainak mérséklése érdekében szükséges módosításáról szóló 2020. évi XLVI. törvénnyel módosított 7. § (1) bekezdés f) pontját – ha a koronavírus-járvány gazdasági hatásainak mérséklése érdekében a beruházások társasági adózási korlátjának enyhítéséről szóló kormányrendelet alapján erre még nem került sor – az adózó a 2019-ben kezdődő adóévre – figyelemmel a (91) és (92) bekezdésben foglaltakra – választása szerint alkalmazza.
+(90)
 
 (91) A (90) bekezdés szerinti választás esetén, ha az adózó a 2019-ben kezdődő adóévre vonatkozóan a (90) bekezdés hatálybalépésének napjáig már nyújtott be társasági adóbevallást, és a 2019-ben kezdődő adóévre vonatkozóan elfogadott számviteli beszámolóval rendelkezik, akkor az éves társasági adóbevallást 2020. szeptember 30-ig az adózás rendjéről szóló törvény szerint önellenőrzi, és ezzel egyidejűleg a 2019-ben kezdődő adóévre vonatkozó, elfogadott számviteli beszámolója tekintetében a számviteli ellenőrzés szabályai szerint lekötött tartalékot képez.
 
@@ -2522,7 +2291,7 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (124) Az egyes adótörvények módosításáról szóló 2024. évi LV. törvénnyel megállapított 1. számú melléklet 5. pont i) alpontja szerinti értékcsökkenés az adózó választása szerint első alkalommal a 2024. adóévre alkalmazható.
 
-(125) E törvénynek az egyes adótörvények módosításáról szóló 2024. évi LV. törvénnyel megállapított 22/C. § (1) bekezdés a) pont ag) alpontját az egyes adótörvények módosításáról szóló 2024. évi LV. törvény hatálybalépésekor folyamatban lévő sportfejlesztési programok megvalósítása során is alkalmazni kell.
+(125)
 
 (126) E törvénynek a HUN-REN Magyar Kutatási Hálózatról szóló 2024. évi XCI. törvénnyel (a továbbiakban: HUN-REN törvény) módosított 7. § (1) bekezdés z) pontját, 7. § (7) bekezdés a) pontját, 18/C. § (23) bekezdését, 3. számú melléklet B) rész 25. pontját első alkalommal e rendelkezések hatálybalépése napját követően létrejött jogviszonyok tekintetében kell alkalmazni.
 
@@ -2538,7 +2307,7 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (131) Az egyes adókötelezettségekről és egyes adótörvények módosításáról szóló 2025. évi LIV. törvénnyel módosított 18. § (6) bekezdését az adózó első alkalommal a 2024. december 31-ét követően végrehajtott leválások esetében alkalmazhatja.
 
-(132) Az egyes adókötelezettségekről és egyes adótörvények módosításáról szóló 2025. évi LIV. törvénnyel megállapított 22/C. § (3e) bekezdését, (6) bekezdés d) és e) pontját, (9a)–(9b) bekezdését, 24/A. § (12) bekezdését, (19)–(20a) bekezdését az ezen rendelkezések hatálybalépésekor folyamatban lévő ügyekre is alkalmazni kell.
+(132)
 
 (133) Az egyes adókötelezettségekről és egyes adótörvények módosításáról szóló 2025. évi LIV. törvénnyel módosított 3. számú melléklet B) rész 9. pontja első alkalommal a 2025-ben kezdődő adóévre alkalmazandó.
 
@@ -2558,29 +2327,53 @@ e törvény 4. § 5/a. és 20. pontjának, 7. § (1) bekezdés c), e) és s) pon
 
 (140a) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 7. § (15b) bekezdését az adózó első alkalommal arra a fejlesztési tartalékra alkalmazhatja, amelyet az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvény hatálybalépésének adóévében beruházásra még nem használt fel.
 
-29/B. § (1) A tőkepiac stabilitásának erősítése érdekében tett egyes kárrendezési intézkedésekről szóló 2015. évi CCXIV. törvény (a továbbiakban: Kárrendezési Törvény) alapján a Kárrendezési Alap részére a Kárrendezési Törvény 11. § (1) bekezdése alapján befizetést teljesítő adózó által az adóévben, a Kárrendezési Törvény 11. § (2) bekezdésére figyelemmel megállapított, befizetett összeg (továbbiakban e §-ban: befizetés) csökkenti az adózó által fizetendő társasági adót, a fizetendő pénzügyi szervezetek különadóját a fizetendő pénzügyi tranzakciós illetéket.
+(140b) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 18. § (5) bekezdése szerinti adatszolgáltatást a 2026. adóévre vonatkozóan az adózó választása szerint a 18. § (5) bekezdésének 2026. december 31-én hatályos rendelkezései szerint is teljesítheti.
 
-(2) A befizetést teljesítő adózó a visszajáró összeget első alkalommal a 2017. évi adókötelezettsége megállapítása során – az adókötelezettséget csökkentő tételként – veszi figyelembe az (1) bekezdés szerinti adónemekben. Az adózó a csökkentést elsőként a 2017. első negyedévére vonatkozó pénzügyi szervezetek különadója kötelezettség vonatkozásában, majd pedig az (1) bekezdés szerinti adónemekre vonatkozó adófizetési kötelezettség felmerülésének sorrendjében veszi figyelembe.
+(141) E törvénynek a 2026. december 31. napján hatályos 7. § (1) bekezdés sz), ty) és x) pontja alapján és figyelembevételével utoljára a 2026-ban kezdődő adóévi társasági adóalap csökkenthető.
 
-(3) Az adózó a társasági adó vonatkozásában a csökkentő tételre tekintettel a 2017. január 1-jét követően felmerülő adóelőleg-fizetési kötelezettségére az adóelőleg módosítását kérheti az adóhatóságtól.
+(142) Az adózó a 2026. adóévben és az azt megelőző adóévekben keletkezett és még fennálló növekedési adóhitele tekintetében kötelezettségeit e törvény 2026. december 31. napján hatályos rendelkezései alapján teljesíti azzal az eltéréssel, hogy beruházása kapcsán utoljára a 2027. január 1. napját megelőzően esedékes növekedési adóhitel összegére jutó adó csökkenthető.
 
-(4) Ha az adóévre vonatkozóan teljesített befizetés több, mint az (1) és (2) bekezdés szerint érvényesített csökkentés összege, akkor különbözetüket az adózó kapcsolt vállalkozása érvényesítheti a 2017-ben kezdődő adóévére fizetendő társasági adója, pénzügyi szervezetek különadója, pénzügyi tranzakciós illeték megállapításánál a (2) bekezdésben meghatározott módszer és sorrend szerint. Ha a különbözetet egynél több kapcsolt vállalkozás érvényesíti, akkor ezen adózókat e jogcímen külön-külön megillető adócsökkentés teljes összege nem haladhatja meg a különbözetet. Az adózó és kapcsolt vállalkozása írásos megállapodásban rögzítik a külön-külön érvényesítendő csökkentés összegét.
+29/B. § (1) E törvénynek a 2026. december 31. napján hatályos 22/C. §-a alapján utoljára a 2027. január 1. napját megelőzően jóváhagyott sportfejlesztési programhoz a 2027. január 1. napját megelőzően átutalt támogatásra és kiegészítő támogatásra, legkésőbb a 2029. július 1. napját megelőzően benyújtott éves társasági adóbevallásban vehető igénybe a látvány-csapatsportok támogatásának adókedvezménye.
 
-(5) A befizetés azon része, amelyre tekintettel az adózó vagy kapcsolt vállalkozása az (1)–(4) bekezdés szerinti csökkentést nem alkalmazta, csökkenti a soron következő adóévre (adóévekre) az adózó és kapcsolt vállalkozása adókötelezettségét az (1)–(4) bekezdés szerinti módszer alkalmazásával.
+(2) E törvénynek a 2026. december 31. napján hatályos 22/C. §-a alapján 2027. január 1. napját megelőzően átutalt támogatásra és kiegészítő támogatásra e törvénynek a 2026. december 31. napján hatályos rendelkezései alkalmazandóak.
 
-(5a) A befizetés azon része után, amelyre tekintettel az adózó vagy kapcsolt vállalkozása az (1)–(4) bekezdés szerinti csökkentést a befizetés pénzügyi teljesítésétől számított 30 napon belül nem tudja alkalmazni, az adózó a mindenkori jegybanki alapkamatnak megfelelő egyszerű időarányos kamatot érvényesíthet, amelynek összegével csökkentheti a soron következő fizetendő adóját.
+(3) E törvénynek a 2026. december 31. napján hatályos 24/A. §-a alapján az állami adóhatóság a látvány-csapatsport támogatására utoljára a 2027. január 1. napját megelőzően teljesít átutalást a felajánlás fogadására jogosult szervezetnek.
 
-(5b) A pénzügyi szervezetek különadója, illetve a pénzügyi tranzakciós illeték csökkentése esetén a (2)–(5a) bekezdés alapján csökkentésként figyelembe vett összeg az adózó társaságiadó-alapja megállapításakor csökkenti az adott adóév adózás előtti eredményét.
+(4) E törvénynek a 2026. december 31. napján hatályos 24/A. §-a alapján a látvány-csapatsport támogatására megtett adóelőleg- és adófelajánlással összefüggésben e törvénynek a 2026. december 31. napján hatályos rendelkezései alkalmazandóak.
 
-(5c) Az (1)–(5b) bekezdésekkel összefüggő adókötelezettségek teljesítése és azok ellenőrzése érdekében az adózó és az érintett kapcsolt vállalkozása külön nyilvántartást vezet.
+(5) E törvénynek a 2026. december 31. napján hatályos 3. számú melléklet B) rész 27. pontja utoljára a 2027. január 1. napját megelőzően adott visszafizetési kötelezettség nélküli támogatás, juttatás, véglegesen átadott pénzeszköz, térítés nélkül átadott eszköz, ellenérték nélkül átvállalt kötelezettség, nyújtott szolgáltatás vonatkozásában alkalmazandó.
 
-(6) Ha az adózó az adókedvezményre jogosító beruházást 1998. december 31-ig megkezdte, akkor a beruházás értékének meghatározásakor figyelembe veheti a 4. § 9. pontjának 1998. december 31-én hatályos rendelkezéseit is.
+(5a)
 
-(7)
+(5b)
 
-(8) Az 1998. december 31-ig üzembe helyezett tárgyi eszközre vonatkozóan az adózó változatlanul alkalmazhatja az 1. számú és a 2. számú melléklet 1998. december 31. napján hatályos rendelkezéseit, de ebben az esetben a tárgyi eszköz besorolásánál az 1995. december 31-én hatályos KSH Ipari Termékek Jegyzéke az irányadó.
+(5c)
 
-(9) Az az adózó, amely a 21. § (7) vagy (10), illetve (11) bekezdésében meghatározott adókedvezményre jogosító beruházást 1998. december 31-ig megkezdte, az adókedvezmény első igénybevételekor benyújtott adóbevallásában választhat, hogy az adókedvezményt a 21. § (8), illetve (12) bekezdésének 1998. december 31. napján vagy 1999. január 1. napján hatályos előírása szerint veszi igénybe, de választásától ezt követően nem térhet el.
+(6) E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel megállapított 4. § 62. pontját, 7. § (1) bekezdés dz) pontját, 8. § (1) bekezdés m) pont mb) alpontját, és 18/C. § (25) bekezdését első alkalommal a részesedés 2026. december 31. napját követően történő kivezetésére kell alkalmazni.
+
+(7) Amennyiben e törvény 2026. december 31. napján bejelentett részesedésnek minősülő részesedés 2026. december 31. napját követő kivezetésekor a részesedés a 4. § 62. pontja szerint nem minősül kiemelt részesedésnek, akkor – a (6) bekezdéstől eltérően – a társasági adóalapot e törvény 2026. december 31. napján hatályos szabályai szerint kell megállapítani.
+
+(8) E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel módosított 22/B. §-a első alkalommal a 2027. január 1. napjától kezdődően bejelentett és megkezdett beruházásokra alkalmazandó.
+
+(9) E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel módosított 22/G. §-a első alkalommal a 2027. adóévre és a 2027. január 1. napjától kezdődően megkezdett kutatás-fejlesztési projektre, valamint felmerült elszámolható költségre alkalmazandó.
+
+(10) A 4. § 25a. pont c) alpontjában és 5. § (12) bekezdésben foglalt határidőtől eltérően a nagyvállalat 2027-ben kezdődő adóévére szóló 4. § 25a. pont c) alpontja szerinti választását és 5. § (12) bekezdése szerinti bejelentést, a 2027. adóév második hónapjának 20. napjáig teszi meg.
+
+(11) Amennyiben a nagyvállalatnak a 26. § (2) és (8) bekezdése szerint a 2027-ben kezdődő adóéve első félévére vonatkozó adóelőleg-kötelezettsége nem éri el a 2026-ban kezdődő adóév fizetendő adója 125 százalékának a felét, akkor a különbözetet a 2026-ban kezdődő adóévről szóló éves adóbevallásban bevallja és a 2027-ben kezdődő adóév első félévére vonatkozó utolsó előlegfizetés esedékességéig – a 2027-ben kezdődő adóév első félévére már megfizetett adóelőleg levonásával – megfizeti.
+
+(12) A 26. § (2) és (8) bekezdésében foglaltaktól eltérően a nagyvállalat a 2027-ben kezdődő adóév második félévére és a 2028-ban kezdődő adóév első félévére vonatkozó adóelőlege a 2026-ban kezdődő adóévi fizetendő adó összegének a 125 százaléka.
+
+(13) A (11) bekezdés szerinti különbözet bevallásával kapcsolatban a (11) bekezdésben meghatározottak szerint jár el az a csoportos társasági adóalany is, amely e törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel megállapított 19. § (3) bekezdése szerinti mértékkel állapítja meg az adókötelezettségét.
+
+(14) A 2026. adóéve utolsó napján csoportos társasági adóalanynak minősülő adózó és a csoportos társasági adóalany létrehozására irányuló, a 2026. adóéve utolsó előtti hónapjának 20. napjáig benyújtott kérelme alapján engedélyezett csoportos társasági adóalany a 2026. december 31. napján hatályos 2/A. §-t alkalmazza addig, ameddig a 2/A. § 2026. december 31. napján hatályos rendelkezéseinek megfelel vagy az adóévtől a 2026. december 31. napját követően hatályos 2/A. § alkalmazását választja, amely választás nem módosítható és nem vonható vissza. Az adózó e választását az adóévet megelőző adóév utolsó előtti hónapjának 20. napjáig, az állami adó- és vámhatóság részére benyújtott nyilatkozatában teszi meg, azzal, hogy első alkalommal a 2027. adóévre tehető választás – akkor is, ha a 2027. adóév a csoportos társasági adóalany első adóéve – és az erre vonatkozó nyilatkozat határideje a 2027. adóév második hónapjának 20. napja.
+
+(15) E törvény 2026. december 31. napját követően hatályos 2/A. §-a első alkalommal a 2027-ben kezdődő adóévre és az állami adó- és vámhatósághoz 2026. december 31. napját követően benyújtott csoportos társasági adóalany létrehozására irányuló kérelemre és az az alapján engedélyezett csoportos társasági adóalanyra alkalmazandó. A 2026. december 31. napját követően hatályos 2/A. § szerinti csoportos társasági adóalany 2027-ben kezdődő adóévtől történő létrehozásának engedélyezésére irányuló kérelem a 2027-ben kezdődő adóév második hónapjának első napjától a 2027-ben kezdődő adóév második hónapjának 20. napjáig nyújtható be az állami adó- és vámhatóság részére, azzal, hogy csoportos társasági adóalany létrehozását engedélyező határozat esetén a csoportos társasági adóalany a 2027. adóév 1. napján jön létre.
+
+(16) E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel hatályon kívül helyezett 4. § 40a–44a., 46–47a. és 47c. pontját, 22/C. § (1), (6)–(8a), (9)–(9b) és (11) bekezdését, 24/A. § (7)–(9) bekezdését, 30/I. §-át, továbbá a 2026. december 31. napján hatályos 24/A. § (6) bekezdését a 2027. január 1. napján folyamatban lévő sportfejlesztési programok megvalósítása, ellenőrzése és utóellenőrzése során is alkalmazni kell.
+
+(17) E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel hatályon kívül helyezett 22/C. § (4)–(4c) bekezdését a 2027. január 1. napján folyamatban lévő, és a 2027. január 1. napját követően indult ellenőrzések és utóellenőrzések során is alkalmazni kell.
+
+(18) Az (1) bekezdés 2026. december 31. napján hatályos rendelkezése szerinti befizetés azon részére, amelyet az adózó a 2027. adóévet megelőzően csökkentésre még nem használt fel, az (1)–(5c) bekezdés 2026. december 31. napján hatályos rendelkezései alkalmazandóak.
 
 29/C. § (1) Az egyes fogyasztói kölcsönszerződésekből eredő követelések forintra átváltásával kapcsolatos kérdések rendezéséről szóló 2015. évi CXLV. törvény (a továbbiakban e §-ban: 2015. évi CXLV. törvény) 12. § (2) bekezdése és 16. §-a alapján az adózó által elengedett, fogyasztóval közölt tartozás 50 százaléka (a továbbiakban e §-ban: elengedési kedvezmény összege) csökkenti az adózó által a 2016-ban kezdődő adóévére fizetendő társasági adót, pénzügyi szervezetek különadóját, pénzügyi tranzakciós illetéket. Az adózó az elengedési kedvezményt a döntése szerinti megosztásban számolhatja el az említett adók csökkentéseként (ideértve azt az esetet is, ha egyetlen adó csökkentéseként számolja el annak teljes összegét). Amennyiben az adózó döntése arra irányul, hogy az adott adókötelezettséget a lehető legnagyobb mértékben csökkentse, akkor ezt az önellenőrzés és az adóellenőrzés során is figyelembe veheti.
 
@@ -2874,7 +2667,7 @@ az e törvény 2009. december 31-én hatályos 7. §-a (1) bekezdése ly) alpont
 
 (8) Felhatalmazást kap az adópolitikáért felelős miniszter, hogy rendeletben szabályozza a szokásos piaci ár meghatározásával összefüggő nyilvántartási- és adatszolgáltatási kötelezettség teljesítésének részletes szabályait.
 
-(9) Az adópolitikáért felelős miniszter felhatalmazást kap arra, hogy rendeletben szabályozza a társasági adókedvezményhez kapcsolódóan bejelentett adatok módosításának feltételeit.
+(9)
 
 (10) Felhatalmazást kap a Kormány, hogy a látvány-csapatsport egyes támogatási jogcímein nyújtható támogatás igénybevételének részletes feltételeit és eljárásrendjét, a támogatás feltételét képező sportfejlesztési program jóváhagyásának, a 22/C. § és 24/A. § szerinti igazolás kiállításának, sportlétesítmény-fejlesztési célra irányuló tárgyi eszköz beruházás, felújítás kiszorító hatás elkerülése miatti korlátozásának, a sportcélú ingatlanfejlesztésre irányuló nyílt pályázat kiírásának és elbírálásának, a (támogatási) igazolás alapján igénybe vehető egyes jogcímeken nyújtott támogatás felhasználásának, elszámolásának, ellenőrzésének, valamint a támogató és a támogatott szervezet között a felajánlásra tekintettel a támogató részére nyújtott juttatás tilalmának és a tilalom megszegése következményeinek részletes szabályait rendeletben állapítsa meg.
 
@@ -2901,7 +2694,7 @@ hatálya alá tartozó támogatást tartalmaz.
 
 30/C. § A 4. § 8.–8e. pontjai és a 22/I. § a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló, 2014. június 17-i 651/2014/EU bizottsági rendelet (HL L 187 2014.06.26., 1–78. o.) I. és II. fejezete, valamint 45. cikke hatálya alá tartozó támogatást tartalmaz.
 
-30/D. § E törvény 7. § (1) bekezdés sz), ty) és x) pontja, valamint 7. § (26)–(29) bekezdése a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-ei 651/2014/EU bizottsági rendelet (HL L 187 2014.06.26., 1–78. o.) I. és II. fejezete, valamint 53. cikke hatálya alá tartozó, kultúrát és kulturális örökség megőrzését előmozdító támogatást tartalmaz.
+#### 30/D. §
 
 30/E. § E törvény a Gazdasági Együttműködési és Fejlesztési Szervezet Adóalap-erózió és Nyereség-átcsoportosítás Projekt 5. akciópontja kapcsán publikált jelentés 4. fejezete figyelembevételével készült szabályozást tartalmaz.
 
@@ -2909,22 +2702,11 @@ hatálya alá tartozó támogatást tartalmaz.
 
 (2) A 4. § 11a. pontja, 29a. pontja, 34b. pontja és a 22/E. § (12)–(17) bekezdése a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-i 651/2014/EU bizottsági rendelet (HL L 187 2014.06.26., 1–78. o.) I. és II. fejezete és 38a. cikke és a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 651/2014/EU rendelet, valamint az Európai Unió működéséről szóló szerződés 107. és 108. cikke alkalmazásában a halászati és akvakultúra-termékek előállításával, feldolgozásával és forgalmazásával foglalkozó vállalkozások számára nyújtott támogatások bizonyos fajtáinak a belső piaccal összeegyeztethetőnek nyilvánításáról szóló (EU) 2022/2473 rendelet módosításáról szóló 2023/1315/EU bizottsági rendelet (HL L 167 2023. június 23., 1–90. o.) 34. pontja hatálya alá tartozó támogatást tartalmaz.
 
-30/G. § E törvény 26/A. § (8)–(13) bekezdése a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-ei 651/2014/EU bizottsági rendelet (HL L 187 2014.06.26., 1–78. o.) 1–14. és 17. cikkei hatálya alá tartozó támogatást tartalmaz.
+#### 30/G. §
 
-30/H. § A 4. § 33a. pontja, a 22/B. § (1) bekezdés l) pontja és (36)–(50) bekezdése szerint igénybe vett támogatás a CISAF közlemény 6. fejezetének szabályaival, továbbá a támogatási programot jóváhagyó határozatban és az azt módosító európai bizottsági határozatokban foglalt rendelkezésekkel összhangban nyújtott támogatásnak minősül.
+30/H. § A 4. § 33a. pontja, a 22/B. § (1) bekezdés h) pontja és (23)–(31) bekezdése szerint igénybe vett támogatás a CISAF közlemény 6. fejezetének szabályaival, továbbá a támogatási programot jóváhagyó határozatban és az azt módosító európai bizottsági határozatokban foglalt rendelkezésekkel összhangban nyújtott támogatásnak minősül.
 
-30/I. § (1) A 22/C. § (1) bekezdés a) pont ac) alpontja, b) pont bd) alpontja és d) pont dc) alpontja szerinti jogcímeken nyújtott támogatás nem minősül az Európai Bizottság SA.31722 (2011/N), SA.46615 (2016/N), SA.48265 (2017/N) és SA.104802 (2022/N) számú határozata hatálya alá tartozó támogatásnak, amennyiben
-
-- a) a támogatott részéről – a látvány-csapatsport országos sportági szakszövetsége kivételével – hivatásos sportoló alkalmazására nem kerül sor,
-- b) a támogatással érintett tárgyi eszköz beruházás, felújítás tekintetében teljesülnek a korlátozott mértékű gazdasági célú létesítmény feltételei, vagy
-- c) a támogatással érintett tárgyi eszköz beruházás, felújítás tekintetében teljesülnek a kizárólag helyi hatással bíró sportcélú ingatlan feltételei.
-
-(2) A 22/C. § (1) bekezdés b) pont bf) alpontja, és d) pont de) alpontja alkalmazásában, amennyiben a támogatott részéről hivatásos sportoló alkalmazására kerül sor, a képzéssel összefüggő feladatokra nyújtott támogatás a Szerződés 107. és 108. cikke alkalmazásában bizonyos támogatási kategóriáknak a belső piaccal összeegyeztethetővé nyilvánításáról szóló 2014. június 17-ei 651/2014/EU bizottsági rendelet (HL L 187 2014.06.26. 1–78. o.) 31. cikkével összhangban képzési támogatásként nyújtható.
-
-(3) A 22/C. § (1) bekezdés a) pont ag) alpontja, b) pont bg) alpontja és d) pont dg) alpontja szerinti jogcímeken nyújtott támogatás nem minősül a 651/2014/EU bizottsági rendelet 55. cikke szerinti sportlétesítményhez nyújtott működési támogatásnak, amennyiben a támogatással érintett sportcélú ingatlan tekintetében teljesülnek
-
-- a) a korlátozott mértékű gazdasági célú létesítmény feltételei, vagy
-- b) a kizárólag helyi hatással bíró sportcélú ingatlan feltételei.
+#### 30/I. §
 
 30/J. § A 3. számú melléklet B) rész 9. pontjának a műszaki szabályokkal és az információs társadalom szolgáltatásaira vonatkozó szabályokkal kapcsolatos információszolgáltatási eljárás megállapításáról szóló, 2015. szeptember 9-i (EU) 2015/1535 európai parlamenti és tanácsi irányelv 5–7. cikke szerinti előzetes bejelentése megtörtént.
 
@@ -3154,13 +2936,7 @@ d) azon kamat, jogdíj összegét, amelyre a külföldi személy, telephely a t�
 
 7. a társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről szóló törvény szerinti egészségügyi szolgáltatás biztosítására kötött megállapodás alapján fizetett járulék;
 
-8. az a költség, ráfordítás, amely
-
-a) a 2013. június 30-ig hatályban volt, a Büntető Törvénykönyvről szóló 1978. évi IV. törvényben meghatározott vesztegetés, befolyással üzérkedés, vesztegetés nemzetközi kapcsolatokban vagy befolyásolással üzérkedés nemzetközi kapcsolatokban, vagy
-
-b) a Büntető Törvénykönyvről szóló 2012. évi C. törvényben meghatározott vesztegetés, vesztegetés elfogadása, hivatali vesztegetés, hivatali vesztegetés elfogadása, vesztegetés bírósági vagy hatósági eljárásban, vesztegetés elfogadása bírósági vagy hatósági eljárásban vagy befolyással üzérkedés
-
-bűncselekmény elkövetése érdekében vagy azzal összefüggésben merült fel;
+8.
 
 9. az a költség, ráfordítás, amely ellenőrzött külföldi társaság részére juttatott ellenérték következtében merült fel, kivéve, ha az adózó bizonyítja, hogy a költség, a ráfordítás vállalkozási tevékenységét szolgálja, figyelemmel a 13. pontban foglaltakra is. Az adózó a bizonyítási kötelezettsége körében szerződésenként külön nyilvántartás (azonos tárgyú szerződések esetében összevont nyilvántartás) készítésére kötelezett, amely tartalmazza az ügyletben részt vevő vállalkozások nevét, székhelyét, adószámát (vagy annak megfelelő azonosítót, ezek hiányában cégjegyzékszámát vagy nyilvántartási számát), a cégjegyzéket (nyilvántartását) vezető bíróság (hatóság) megnevezését és székhelyét, a szerződés tárgyát (tárgyait), megkötésének és módosításának időpontját, a szerződés időbeli hatályát, a teljesítés módját, feltételeit, a nyilvántartás elkészítésének időpontját, a költség, ráfordítás elszámolását megalapozó okokat. Nem kell még egyszer növelni az adózás előtti eredményt azzal a költséggel, ráfordítással, amellyel az adózó az 1. pont alapján adóalapját megnövelte;
 
@@ -3168,7 +2944,7 @@ bűncselekmény elkövetése érdekében vagy azzal összefüggésben merült fe
 
 11. a Ptk. gazdasági társaságokra vonatkozó rendelkezései szerint előírt saját tőke jegyzett tőke arány, vagy a veszteség fedezetét szolgáló tőkeemelés révén szerzett tulajdoni részesedésre elszámolt értékvesztés;
 
-12. a 22. § (6) és (8) bekezdésében meghatározott kiegészítő támogatás és a 22/C. § (3a) bekezdésében meghatározott kiegészítő sportfejlesztési támogatás adóévi adózás előtti eredmény terhére elszámolt összege;
+12. a 22. § (6) és (8) bekezdésében meghatározott kiegészítő támogatás adóévi adózás előtti eredmény terhére elszámolt összege;
 
 13. az adózó által (a közhasznú szervezet kivételével) az adóévben nem adomány céljából, visszafizetési kötelezettség nélkül adott támogatás, juttatás, véglegesen átadott pénzeszköz, a térítés nélkül átadott eszköz könyv szerinti értéke (ide nem értve az általános forgalmi adóról szóló törvény szerinti árumintát), az adózó által ellenérték nélkül átvállalt kötelezettségnek az adóévi adózás előtti eredmény terhére elszámolt összege, az adóévben térítés nélkül nyújtott szolgáltatás bekerülési értéke, valamint e juttatásokkal kapcsolatban ráfordításként elszámolt általános forgalmi adó, ha a juttatás külföldi személy vagy az üzletvezetés helye alapján külföldi illetőségű részére történik, vagy az adózó nem rendelkezik a juttatásban részesülő nyilatkozatával, amely szerint a juttatás adóévében a juttatást az eredményében bevételként elszámolta és az adózás előtti eredménye, adóalapja e juttatás következtében elszámolt bevétel nélkül számítva nem lesz negatív, továbbá az e bevételre jutó társasági adót megfizeti, amelyet a társasági adóbevallás elkészítését követően nyilatkozat útján igazol; amennyiben a juttatásban részesülő vállalkozási tevékenységet nem végez, a nyilatkozatra vonatkozó feltételt teljesítettnek kell tekinteni, amennyiben a juttatásban részesülő arról nyilatkozik, hogy a juttatás adóévében vállalkozási tevékenységet nem végzett, vagy, hogy a támogatást nem a vállalkozási tevékenységéhez kapta, vagy a vállalkozási tevékenysége után adófizetési kötelezettsége nem keletkezik;
 
@@ -3212,7 +2988,7 @@ A 8. § (1) bekezdés d) pontjának alkalmazásában a vállalkozási tevékenys
 
 14. a kifizető által viselt olyan oktatás és képzés költsége (ideértve az azzal összefüggő, törvényen alapuló, az államháztartás valamely alrendszere számára történő kötelező befizetést is), amelyet az annak szervezője jogszabályban meghatározott alapfeladata vagy felnőttképzési tevékenysége keretében szervez és az ahhoz kapcsolódóan a képzés szervezője által kiállított és a kifizető rendelkezésére bocsátott nyilatkozat tanúsítja, hogy a jogszabályban előírt adatszolgáltatási kötelezettségét teljesítette;
 
-15. az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, véglegesen átadott pénzeszköz, a térítés nélkül átadott eszköz könyv szerinti értéke, az adózó által ellenérték nélkül átvállalt kötelezettségnek az adóévi adózás előtti eredmény terhére elszámolt összege, az adóévben térítés nélkül nyújtott szolgáltatás bekerülési értéke, valamint e juttatásokkal kapcsolatban ráfordításként elszámolt általános forgalmi adó, ha az adóévben visszafizetési kötelezettség nélkül adott támogatásra, juttatásra a 22. § (1) bekezdése vagy a 22/C. § (1) bekezdése alapján került sor.
+15. az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, véglegesen átadott pénzeszköz, a térítés nélkül átadott eszköz könyv szerinti értéke, az adózó által ellenérték nélkül átvállalt kötelezettségnek az adóévi adózás előtti eredmény terhére elszámolt összege, az adóévben térítés nélkül nyújtott szolgáltatás bekerülési értéke, valamint e juttatásokkal kapcsolatban ráfordításként elszámolt általános forgalmi adó, ha az adóévben visszafizetési kötelezettség nélkül adott támogatásra, juttatásra a 22. § (1) bekezdése alapján került sor.
 
 16. a személyi jövedelemadóról szóló törvényben meghatározott reprezentáció, üzleti ajándék címen személyi jellegű egyéb kifizetésként elszámolt juttatás;
 
@@ -3236,7 +3012,11 @@ A 8. § (1) bekezdés d) pontjának alkalmazásában a vállalkozási tevékenys
 
 26. a társaságnál a Különleges Munkavállalói Résztulajdonosi Program szervezet vagy Különleges Munkavállalói Résztulajdonosi Program szervezetet kezelő vagyonkezelő alapítvány részére a rendeltetésszerű joggyakorlás elvének betartásával keletkezett finanszírozási és működési költségekre, ráfordításokra visszafizetési kötelezettség nélkül adott támogatás, juttatás, vagyoni hozzájárulás adóévi adózás előtti eredményben elszámolt összege;
 
-27. az adóévi gazdasági, vagy gazdasági-vállalkozási tevékenységből származó árbevétele legalább 75 százalékát sporttevékenységből (ideértve többek között a sporttevékenység szervezését, sporttevékenység feltételeinek megteremtését, sportszer értékesítést, sporteseményre szóló belépőjegy- és bérletértékesítést, sporttevékenységgel kapcsolatos reklámszolgáltatást) szerző látvány-csapatsportban működő hivatásos sportszervezet számára az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, véglegesen átadott pénzeszköz, a térítés nélkül átadott eszköz könyv szerinti értéke, az adózó által ellenérték nélkül átvállalt kötelezettségnek az adóévi adózás előtti eredmény terhére elszámolt összege, az adóévben térítés nélkül nyújtott szolgáltatás bekerülési értéke, valamint e juttatásokkal kapcsolatban ráfordításként elszámolt általános forgalmi adó, összesen legfeljebb a juttató adóévi árbevétele 1 százalékát meg nem haladó értékig, ha a juttatásra nem a 7. § (1) bekezdés z) pontja vagy a 22/C. § (1) bekezdése alapján került sor, feltéve, hogy a juttató rendelkezik a látvány-csapatsportban működő hivatásos sportszervezet által az adóalap megállapítása céljából kiállított igazolással, amely tartalmazza a látvány-csapatsportban működő hivatásos sportszervezet és a juttató megnevezését, székhelyét, adószámát, a juttatás összegét, valamint a látvány-csapatsportban működő hivatásos sportszervezet nyilatkozatát a hivatásos sportszervezetre vonatkozó árbevételi feltétel teljesítéséről.
+27.
+
+28.az Stv. szerinti sportszervezettel, az Stv. szerinti sportrendezvény szponzorálására vagy az Stv. szerinti sportoló sportösztöndíja biztosítására ellenérték fejében kötött kereskedelmi reklámszerződés vagy szponzori szerződés alapján az adóévi adózás előtti eredmény terhére elszámolt költség, ráfordítás összege,
+
+29. a kizárólag amatőr sportolóval jogviszonyban álló sportszervezet vagy az Stv. szerinti sportszövetség részére az alapszabályában vagy alapító okiratában rögzített cél támogatására, vagy az Stv. szerinti sportrendezvény szervezője részére a sportrendezvény költségeinek fedezetére, továbbá az Stv. szerinti amatőr sportoló részére felkészülésével és versenyzésével összefüggő indokolt és igazolt költségeinek megtérítésére az adóévben visszafizetési kötelezettség nélkül adott támogatás, juttatás, térítés nélkül átadott eszköz könyv szerinti értékének, térítés nélkül nyújtott szolgáltatás bekerülési értékének az adóévi adózás előtti eredmény terhére elszámolt költség, ráfordítás összege.
 
 ### 4. számú melléklet az 1996. évi LXXXI. törvényhez
 

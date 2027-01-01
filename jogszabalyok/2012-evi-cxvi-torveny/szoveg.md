@@ -107,13 +107,13 @@ köteles teljesíteni.
 
 - a) a b)–j) pont szerinti kivétellel az az összeg, amellyel a pénzforgalmi szolgáltató a fizető fél fizetési számláját – a fizető fél saját vagy a kedvezményezett megbízása alapján – megterheli,
 - b) készpénzátutalás esetén az átutalási megbízásban szereplő pénzösszeg,
-- c) a Posta Elszámoló Központot működtető intézmény útján kezdeményezett készpénzbefizetés esetén a Posta Elszámoló Központot működtető intézménynél kezdeményezett befizetés 50 ezer forintot meghaladó összege,
+- c) a Posta Elszámoló Központot működtető intézmény útján kezdeményezett készpénzbefizetés esetén a Posta Elszámoló Központot működtető intézménynél kezdeményezett befizetés 150 ezer forintot meghaladó összege,
 - d) kölcsöntörlesztés esetén az az összeg, amellyel a pénzforgalmi szolgáltató az ügyfél fizetési számláját megterheli, illetve amelyet az ügyfél a pénzforgalmi szolgáltatónak nem minősülő, hitelt és pénzkölcsönt nyújtó pénzügyi intézménynek készpénzben megfizet,
 - e) készpénz-helyettesítő fizetési eszköz útján történő készpénzkifizetés esetén a kifizetett összeg,
 - f) a pénzváltási tevékenység végzésre jogosult hitelintézet, valamint pénzváltás közvetítésére jogosult kiemelt közvetítő útján történő pénzváltási tevékenységnél az eladott fizetőeszköz összege,
 - g) jutalék- és díjbevételek esetén az az összeg, amellyel a pénzforgalmi szolgáltató a fizető fél fizetési számláját megterheli, illetve amelyet a készpénz-helyettesítő fizetési eszközre tekintettel felszámít,
 - h) a fizető fél által a kedvezményezett útján kezdeményezett fizetés esetén a fizető fél ugyanazon készpénz-helyettesítő fizetési eszközzel lebonyolított előző naptári évi fizetési műveletei,
-- i) magánszemély fizetési számlájáról (kivéve a magánszemély egyéni vállalkozói számlájáról) történő átutalás esetén átutalásonként a 50 ezer forintot meghaladó összeg.
+- i) magánszemély fizetési számlájáról (kivéve a magánszemély egyéni vállalkozói számlájáról) történő átutalás esetén átutalásonként a 150 ezer forintot meghaladó összeg.
 
 (2) Külföldi pénznemre szóló fizetési megbízás, kölcsöntörlesztés, jutalék és díjbevétel felszámítás és pénzváltási tevékenység esetén az (1) bekezdés szerinti összeget a teljesítési napon érvényes, az MNB által közzétett hivatalos devizaárfolyamon kell forintra átszámítani.
 
@@ -127,14 +127,14 @@ köteles teljesíteni.
 
 7. § (1) A pénzügyi tranzakciós illeték mértéke
 
-- a) az e)–f) pont szerinti kivétellel a pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként legfeljebb 20 ezer forint,
+- a) az e)–f) pont szerinti kivétellel a pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként legfeljebb 30 ezer forint,
 - b) a h) pont szerinti kivétellel a pénzügyi tranzakciós illeték alapjának 0,45 százaléka, ha az illetékfizetésre a Posta Elszámoló Központot működtető intézmény kötelezett,
 - c) a pénzügyi tranzakciós illeték alapjának 0,9 százaléka a fizetési számláról történő készpénzkifizetés, illetve a készpénz-helyettesítő fizetési eszköz útján történő készpénzkifizetés esetén,
 - d)
 - e) a 6. § (1) bekezdés h) pontja szerinti illetékalap esetén – az f) pont szerinti kivétellel – 800 forint,
 - f) az érintés nélküli fizetési funkcióval rendelkező készpénz-helyettesítő fizetési eszköz ezen funkciójának használatával végrehajtott műveletet is tartalmazó, a 6. § (1) bekezdés h) pontja szerinti illetékalap esetén 500 forint,
 - g)
-- h) a pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként legfeljebb 20 ezer forint a 6. § (1) bekezdés c) pontja esetében átutalásonként, illetve kifizetésenként, ha az illetékfizetésre a Posta Elszámoló Központot működtető intézmény kötelezett,
+- h) a pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként legfeljebb 30 ezer forint a 6. § (1) bekezdés c) pontja esetében átutalásonként, illetve kifizetésenként, ha az illetékfizetésre a Posta Elszámoló Központot működtető intézmény kötelezett.
 
 (2) Az (1) bekezdés alkalmazásában a csoportos átutalás egyes átutalási megbízásai és a csoportos beszedési megbízás egyes beszedési megbízásai önálló fizetési műveletnek minősülnek.
 
@@ -176,14 +176,14 @@ köteles teljesíteni.
 
 (2) Az e § szerinti tranzakciós illeték alapja a pénzügyi eszköz ügyfélszámlán (értékpapírszámlán) jóváírt értéke (vételára), azzal hogy amennyiben ezen érték külföldi pénznemben denominált, akkor a Magyar Nemzeti Bank által közzétett, a teljesítési napon érvényes hivatalos devizaárfolyamon kell forintra átszámítani.
 
-(3) Az e § szerinti tranzakciós illeték mértéke az illeték alapjának 0,45 százaléka, de vételenként legfeljebb 20 ezer forint.
+(3) Az e § szerinti tranzakciós illeték mértéke az illeték alapjának 0,45 százaléka, de vételenként legfeljebb 30 ezer forint.
 
 (4) Az e § szerinti tranzakciós illetékfizetési kötelezettség a pénzügyi eszköz vétele teljesítésének napján keletkezik.
 
 (5) Mentesül az e § szerinti kötelezettség alól a pénzügyi eszköz vétele, ha
 
 - a) a befektetési szolgáltatást a Magyar Államkincstár vagy a Posta Elszámoló Központot működtető intézmény nyújtja,
-- b) magánszemély (kivéve egyéni vállalkozói minőségében) javára vételenként 20 ezer forintot meg nem haladó értékben történik,
+- b) magánszemély (kivéve egyéni vállalkozói minőségében) javára vételenként 150 ezer forintot meg nem haladó értékben történik,
 - c) az ügyfélszámla (értékpapírszámla) tulajdonosa kizárólag olyan természetes személy, jogi személy vagy egyéb jogi megállapodás (különösen a gazdasági társaság, a polgári jogi társasági szerződés, a bizalmi vagyonkezelési szerződés vagy az alapítvány), aki (amely) az Európai Unió más tagállama vagy más állam adójogszabályai értelmében más tagállambeli vagy más állambeli illetőségű, illetve olyan elhunyt hagyatéka, aki más tagállambeli vagy más állambeli illetőségű volt.
 
 (6) Az 1. § (1) bekezdés c) és d) pontja szerinti személy az e § szerinti tranzakciós illetékfizetési kötelezettséget havonta, a teljesítési napot követő hónap 20. napjáig állapítja meg, és az állami adóhatóság által rendszeresített nyomtatványon ezer forintra kerekítve vallja be és fizeti meg.
@@ -221,11 +221,11 @@ köteles megfizetni.
 
 - a) az (1) bekezdés a) pontja szerinti művelet esetében a 6. § (1) bekezdés a)–g) és i) pontja szerinti adóalap,
 - b) az (1) bekezdés b) pontja szerinti vétel esetében a 8/A. § (2) bekezdése szerinti adóalap figyelemmel a 8/A. § (5) bekezdés b) pontjára,
-- c) az (1) bekezdés c) pontja szerinti csereügylet esetében az az összeg, amelyre a csereügyletre vonatkozó megbízás vonatkozik, azzal, hogy magánszemély – ide nem értve az egyéni vállalkozót – megbízó esetén a csereügyletre vonatkozó megbízás 50 ezer forintot meghaladó összege.
+- c) az (1) bekezdés c) pontja szerinti csereügylet esetében az az összeg, amelyre a csereügyletre vonatkozó megbízás vonatkozik, azzal, hogy magánszemély – ide nem értve az egyéni vállalkozót – megbízó esetén a csereügyletre vonatkozó megbízás 150 ezer forintot meghaladó összege.
 
 (7) Külföldi pénznemre szóló művelet esetén a (6) bekezdés szerinti összeget az (1) bekezdés a)–b) pontja szerinti művelet esetében a teljesítési napon, az (1) bekezdés c) pontja szerinti művelet esetében, amennyiben a csereügylet egy azonnali és egy határidős adásvételi ügyletből áll, akkor az azonnali ügylet értéknapján, amennyiben a csereügylet több határidős ügyletből áll, akkor az első határidős ügylet értéknapján érvényes, az MNB által közzétett hivatalos devizaárfolyamon kell forintra átszámítani.
 
-(8) A kiegészítő pénzügyi tranzakciós illetékfizetési kötelezettség a kiegészítő pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként, vételenként, illetve csereügyletenként legfeljebb 20 ezer forint.
+(8) A kiegészítő pénzügyi tranzakciós illetékfizetési kötelezettség a kiegészítő pénzügyi tranzakciós illeték alapjának 0,45 százaléka, de fizetési műveletenként, vételenként, illetve csereügyletenként legfeljebb 30 ezer forint.
 
 (9) A kiegészítő pénzügyi tranzakciós illetékfizetési kötelezettséget
 
@@ -253,5 +253,7 @@ megfelelően kell megállapítani, bevallani és megfizetni.
 12. § E törvénynek az egyes törvényeknek a távolléti díj számításával és a közpénzek szabályozásával összefüggő módosításáról szóló 2013. évi CIII. törvénnyel (a továbbiakban: Mód tv.) megállapított 3. § (4) bekezdés m) pontjának rendelkezését a Mód tv. hatálybalépését megelőzően, 2013. évben kezdeményezett átutalásokra is alkalmazni kell.
 
 13. § E törvénynek az egyes adótörvények és azokkal összefüggő más törvények, valamint a Nemzeti Adó- és Vámhivatalról szóló 2010. évi CXXII. törvény módosításáról szóló 2014. évi LXXIV. törvénnyel a fizető fél által a kedvezményezett útján kezdeményezett fizetés esetére a 6. § (1) bekezdés h) pontja, a 6. § (3) bekezdése, valamint a 7. § (1) bekezdés e)–f) pontja szerint megállapított illetékkötelezettséget a pénzforgalmi szolgáltató első alkalommal 2015. január 20-ig, állapítja meg, vallja be és fizeti meg.
+
+14. § E törvénynek az egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról szóló 2026. évi LXXIX. törvénnyel módosított 6. § (1) bekezdés c) és i) pontját, 7. § (1) bekezdés a) és h) pontját, 8/A. § (3) bekezdését és (5) bekezdés b) pontját, valamint 8/B. § (6) bekezdés c) pontját és (8) bekezdését első alkalommal azon műveletekre kell alkalmazni, amelyek teljesítési napja 2026. december 31. napját követő napra esik.
 
 15. § A 3. § (1) és (2) bekezdésétől eltérően nem keletkeztet pénzügyi tranzakciós illetékfizetési kötelezettséget a Magyarország 2027. évi központi költségvetésének megalapozásáról szóló 2026. évi LXXXIX. törvény rendelkezései alapján az alanyi kör Áht. 84. § (1a) bekezdése szerinti kiterjesztésével érintett önkormányzatok esetében a kincstár által üzemeltetett tesztidőszak alatt a belföldi hitelintézet által az Áht. 84. § (1a) és (1e) bekezdésének, a kincstár által az Áht. 84. § (1d) bekezdésének, valamint az alanyi kör kiterjesztésében érintett önkormányzat és költségvetési szerve számlái közötti, az Áht. 84. § (1a) és (1d) bekezdésének megfeleltethetően végrehajtott fizetési művelet.

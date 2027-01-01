@@ -76,7 +76,7 @@ Magyarország kiberbiztonságáról
 
 (7) E törvény kiberbiztonsági tanúsításra vonatkozó rendelkezéseit az információs és kommunikációs technológiai (a továbbiakban: IKT) termékek, IKT-szolgáltatások vagy IKT-folyamatok tanúsításával kapcsolatos tevékenységre kell alkalmazni.
 
-(8) E törvény poszt-kvantumtitkosításra vonatkozó rendelkezéseit a Szabályozott Tevékenységek Felügyeleti Hatósága (a továbbiakban: SZTFH) elnökének rendeletében meghatározott, a következő szervezetekre (a továbbiakban: poszt-kvantumtitkosítás alkalmazására kötelezett szervezet) és hatósági felügyeletükre irányuló tevékenységrekell alkalmazni:
+(8) E törvény poszt-kvantumtitkosításra vonatkozó rendelkezéseit a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter (a továbbiakban: kiberbiztonságért felelős miniszter) rendeletében meghatározott, a következő szervezetekre (a továbbiakban: poszt-kvantumtitkosítás alkalmazására kötelezett szervezet) és hatósági felügyeletükre irányuló tevékenységre kell alkalmazni:
 
 - a) a kormányzati célú hálózatokról szóló kormányrendelet szerinti igénybevételre kötelezett szervezet, valamint
 - b) a következő törvények hatálya alá tartozó közműszolgáltató és a következő törvények felhatalmazása alapján kiadott jogszabályok hatálya alá tartozó, közszolgáltatást nyújtó szervezet:
@@ -332,7 +332,7 @@ működésére.
 
 (8) Az (1)–(5) bekezdés szerinti egyes követelményeknek való megfelelés igazolására – ha rendelkezésre áll – európai vagy nemzeti kiberbiztonsági tanúsítási rendszer alapján tanúsított IKT-termék, IKT-szolgáltatás vagy IKT-folyamat alkalmazható.
 
-(9) Az informatikáért felelős miniszter rendeletében – a honvédelmi célú elektronikus információs rendszerek tekintetében a honvédelmi miniszter rendeletében – meghatározott, 1. § (1) bekezdés a)–c) és f) pontja szerinti szervezetek, valamint az SZTFH elnökének rendeletében meghatározott, 1. § (1) bekezdés d) és e) pontja szerinti szervezetek kötelesek az európai vagy nemzeti kiberbiztonsági tanúsítási rendszer alapján tanúsított – az informatikáért felelős miniszter, a honvédelmi miniszter vagy az SZTFH elnöke rendeletében meghatározott – IKT-terméket, IKT-szolgáltatást vagy IKT-folyamatot használni.
+(9) Az informatikáért felelős miniszter rendeletében – a honvédelmi célú elektronikus információs rendszerek tekintetében a honvédelmi miniszter rendeletében – meghatározott, 1. § (1) bekezdés a)–c) és f) pontja szerinti szervezetek, valamint a kiberbiztonságért felelős miniszter rendeletében meghatározott, 1. § (1) bekezdés d) és e) pontja szerinti szervezetek kötelesek az európai vagy nemzeti kiberbiztonsági tanúsítási rendszer alapján tanúsított – az informatikáért felelős miniszter, a honvédelmi miniszter vagy a kiberbiztonságért felelős miniszter rendeletében meghatározott – IKT-terméket, IKT-szolgáltatást vagy IKT-folyamatot használni.
 
 (10) Az 1. § (1) bekezdés a) és c) pontja hatálya alá tartozó fontos szervezet, valamint a 2. és 3. melléklet szerinti szervezetnek nem minősülő, 1. § (1) bekezdés b) pontja hatálya alá tartozó szervezet rendelkezésében lévő elektronikus információs rendszerek vonatkozásában
 
@@ -344,11 +344,11 @@ működésére.
 
 (12) A hazai kiberbiztonsági gyakorlatok megtartásának részletszabályait, valamint az 1. § (1) bekezdés a)–c) és f) pontja hatálya alá tartozó szervezetek kötelezettségeire vonatkozó részletes rendelkezéseket kormányrendelet határozza meg.
 
-7. § (1) A kiberbiztonsági felügyeleti tevékenységért – a költségvetési szervek kivételével – az 1. § (1) bekezdés b) pontja szerinti azon szervezet, amely egyúttal a 2. és 3. melléklet szerinti szervezet is, valamint az 1. § (1) bekezdés d) és e) pontja szerinti szervezet – ha a szervezet a Polgári Törvénykönyvről szóló törvény szerinti elismert vállalatcsoport (a továbbiakban: elismert vállalatcsoport) ellenőrzött tagja, helyette az uralkodó tag – az SZTFH elnökének rendeletében – a (2) bekezdésben foglaltak alapján – meghatározott mértékű kiberbiztonsági felügyeleti díj fizetésére köteles.
+7. § (1) A kiberbiztonsági felügyeleti tevékenységért – a költségvetési szervek kivételével – az 1. § (1) bekezdés b) pontja szerinti azon szervezet, amely egyúttal a 2. és 3. melléklet szerinti szervezet is, valamint az 1. § (1) bekezdés d) és e) pontja szerinti szervezet – ha a szervezet a Polgári Törvénykönyvről szóló törvény szerinti elismert vállalatcsoport (a továbbiakban: elismert vállalatcsoport) ellenőrzött tagja, helyette az uralkodó tag – a kiberbiztonságért felelős miniszter rendeletében – a (2) bekezdésben foglaltak alapján – meghatározott mértékű kiberbiztonsági felügyeleti díj fizetésére köteles.
 
-(2) Az éves kiberbiztonsági felügyeleti díj mértéke az (1) bekezdés szerinti szervezet előző üzleti évi nettó árbevételének – árbevétel hiányában a tárgyévi árbevétel egész évre vetített időarányos részének – legfeljebb 0,015 százaléka, de legfeljebb 10 millió forint. Az ugyanazon elismert vállalatcsoportban vagy az ugyanazon, a Polgári Törvénykönyvről szóló törvény szerinti tényleges vállalatcsoportban, vagy a számvitelről szóló törvény szerinti anyavállalatot, leányvállalatokat és a konszolidálásba bevont közös vezetésű vállalkozásokat tartalmazó, egy konszolidációs körbe tartozó vállalkozáscsoportban részt vevő szervezetek tekintetében a fizetendő éves kiberbiztonsági felügyeleti díj együttes mértéke nem haladhatja meg az 50 millió forintot. A tényleges vállalatcsoportként vagy az egy konszolidációs körbe tartozó vállalkozáscsoportként való működés tényét az (1) bekezdés szerinti szervezet az SZTFH elnökének rendeletében foglaltak szerint igazolja.
+(2) Az éves kiberbiztonsági felügyeleti díj mértéke az (1) bekezdés szerinti szervezet előző üzleti évi nettó árbevételének – árbevétel hiányában a tárgyévi árbevétel egész évre vetített időarányos részének – legfeljebb 0,015 százaléka, de legfeljebb 10 millió forint. Az ugyanazon elismert vállalatcsoportban vagy az ugyanazon, a Polgári Törvénykönyvről szóló törvény szerinti tényleges vállalatcsoportban, vagy a számvitelről szóló törvény szerinti anyavállalatot, leányvállalatokat és a konszolidálásba bevont közös vezetésű vállalkozásokat tartalmazó, egy konszolidációs körbe tartozó vállalkozáscsoportban részt vevő szervezetek tekintetében a fizetendő éves kiberbiztonsági felügyeleti díj együttes mértéke nem haladhatja meg az 50 millió forintot. A tényleges vállalatcsoportként vagy az egy konszolidációs körbe tartozó vállalkozáscsoportként való működés tényét az (1) bekezdés szerinti szervezet a kiberbiztonságért felelős miniszter rendeletében foglaltak szerint igazolja.
 
-(3) A kiberbiztonsági felügyeleti díjat az (1) bekezdés szerinti kötelezett az SZTFH elnökének rendeletében meghatározott módon és időpontban köteles megfizetni az SZTFH részére.
+(3) A kiberbiztonsági felügyeleti díjat az (1) bekezdés szerinti kötelezett a kiberbiztonságért felelős miniszter rendeletében meghatározott módon és időpontban köteles megfizetni a kiberbiztonságért felelős miniszter által vezetett minisztérium részére.
 
 8. § (1) Az e törvény hatálya alá tartozó elektronikus információs rendszert működtető, nem Magyarországon bejegyzett szervezetnek Magyarország területén működő képviselőt kell írásban kijelölnie, aki az e törvényben foglaltak végrehajtásáért a szervezet vezetőjére vonatkozó szabályok szerint felel. A képviselő kijelölése nem érinti a szervezet, illetve a szervezet vezetőjének felelősségét.
 
@@ -368,7 +368,7 @@ működésére.
 - e) 180 napon belül megküldi a nemzeti kiberbiztonsági hatóság részére a szervezet információbiztonsági szabályzatát,
 - f) 180 napon belül a 6. § szerinti kockázatmenedzsment keretrendszer létrehozatalával együttesen – amennyiben annak végrehajtására kötelezett – elvégzi a már meglévő elektronikus információs rendszereinek biztonsági osztályba sorolását, valamint felméri az elektronikus információs rendszerekhez kapcsolódó védelmi intézkedéseket, azok megfelelőségét és státuszát, továbbá megteszi a Kormány rendeletében meghatározott tartalmú bejelentést a nemzeti kiberbiztonsági hatóságnak.
 
-(5) Az 1. § (1) bekezdés b) pontja hatálya alá tartozó, és egyidejűleg 2. és 3. melléklet szerinti szervezetnek minősülő szervezet, valamint az 1. § (1) bekezdés d) és e) pontja szerinti szervezet köteles a működése megkezdését követő vagy az e törvény hatálya alá kerülést követő 30 napon belül a 29. § (1) bekezdés a) pontjában meghatározott adatokat – a 29. § (1) bekezdés a) pont ab) alpontja szerinti adatok kivételével – megküldeni az SZTFH részére a nyilvántartásba vétel érdekében.
+(5) Az 1. § (1) bekezdés b) pontja hatálya alá tartozó, és egyidejűleg 2. és 3. melléklet szerinti szervezetnek minősülő szervezet, valamint az 1. § (1) bekezdés d) és e) pontja szerinti szervezet köteles a működése megkezdését követő vagy az e törvény hatálya alá kerülést követő 30 napon belül a 29. § (1) bekezdés a) pontjában meghatározott adatokat – a 29. § (1) bekezdés a) pont ab) alpontja szerinti adatok kivételével – megküldeni a kiberbiztonságért felelős miniszter részére a nyilvántartásba vétel érdekében.
 
 (6) A (4) és (5) bekezdés alkalmazása szempontjából az e törvény hatálya alá kerülés időpontja
 
@@ -542,7 +542,7 @@ a 13. §-ban foglaltak helyett e § rendelkezései az irányadóak.
 
 (4) Ha az (1) bekezdés szerinti szervezet honvédelmi célú elektronikus információs rendszer felett is rendelkezési jogosultsággal bír, a szervezet vezetője felelős a (3) bekezdésben foglalt rendelkezések teljesüléséért.
 
-(5) A honvédelmi kiberbiztonsági hatóság a jogszabály szerint a honvédelmi érdekhez kapcsolódó tevékenységet folytató gazdasági társaságok és az ország védelme és biztonsága szempontjából jelentős kettős kijelöléssel nem érintett szervezet és honvédelmi infrastruktúra elektronikus információs rendszere esetében a honvédelmi célú elektronikus információs rendszerként történő nyilvántartásba vételről tájékoztatja az SZTFH-t.
+(5) A honvédelmi kiberbiztonsági hatóság a jogszabály szerint a honvédelmi érdekhez kapcsolódó tevékenységet folytató gazdasági társaságok és az ország védelme és biztonsága szempontjából jelentős kettős kijelöléssel nem érintett szervezet és honvédelmi infrastruktúra elektronikus információs rendszere esetében a honvédelmi célú elektronikus információs rendszerként történő nyilvántartásba vételről tájékoztatja a kiberbiztonságért felelős minisztert.
 
 #### 11. A támogató rendszerekre vonatkozó speciális rendelkezések
 
@@ -626,7 +626,7 @@ a 13. §-ban foglaltak helyett e § rendelkezései az irányadóak.
 
 (3) A (2) bekezdés szerinti adatok kezelésének célja a doménnevet kezelő adminisztratív kapcsolattartó, valamint a doménnév-használó természetes vagy jogi személy azonosító és kapcsolattartási adatainak naprakészen tartása.
 
-(4) A központi doménnév-nyilvántartás adatai hitelességének ellenőrzése és integritásának biztosítása érdekében a legfelső szintű doménnév-nyilvántartó köteles az ellenőrzésre vonatkozó – az SZTFH által előzetesen jóváhagyott – eljárásrendet nyilvánosan közzétenni.
+(4) A központi doménnév-nyilvántartás adatai hitelességének ellenőrzése és integritásának biztosítása érdekében a legfelső szintű doménnév-nyilvántartó köteles az ellenőrzésre vonatkozó – a kiberbiztonságért felelős miniszter által előzetesen jóváhagyott – eljárásrendet nyilvánosan közzétenni.
 
 (5) A legfelső szintű doménnév-nyilvántartó a központi doménnév-nyilvántartásban szereplő adatokat – a személyes adatok kivételével – nyilvánosan hozzáférhetővé teszi.
 
@@ -638,9 +638,9 @@ a 13. §-ban foglaltak helyett e § rendelkezései az irányadóak.
 
 21. § (1) Az elektronikus információs rendszerek biztonsági osztályba sorolása, valamint a biztonsági osztályba sorolás szerinti védelmi intézkedések megfelelőségét az auditor ellenőrzi a kiberbiztonsági audit végrehajtása során.
 
-(2) Kiberbiztonsági auditot az az auditor végezhet, amely a feladat ellátásához szükséges szakértelemmel és infrastrukturális feltételekkel rendelkezik, valamint az 57. § (1) bekezdés c) pontja szerinti gazdálkodó szervezetnek (a továbbiakban: sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezet) minősül. Az auditorral szemben támasztott követelményeket az SZTFH elnöke rendeletben határozza meg.
+(2) Kiberbiztonsági auditot az az auditor végezhet, amely a feladat ellátásához szükséges szakértelemmel és infrastrukturális feltételekkel rendelkezik, valamint az 57. § (1) bekezdés c) pontja szerinti gazdálkodó szervezetnek (a továbbiakban: sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezet) minősül. Az auditorral szemben támasztott követelményeket a Kormány rendeletben határozza meg.
 
-(3) Az audit végrehajtására jogosult gazdálkodó szervezeteket a (2) bekezdés szerinti követelmények igazolt teljesítése esetén az SZTFH nyilvántartásba veszi az SZTFH elnökének rendeletében foglalt részletes szabályok szerint.
+(3) Az audit végrehajtására jogosult gazdálkodó szervezeteket a (2) bekezdés szerinti követelmények igazolt teljesítése esetén a kiberbiztonságért felelős miniszter nyilvántartásba veszi a Kormány rendeletében foglalt részletes szabályok szerint.
 
 (4) A (3) bekezdés szerinti nyilvántartás tartalmazza:
 
@@ -651,13 +651,13 @@ a 13. §-ban foglaltak helyett e § rendelkezései az irányadóak.
 
 (4a) A (3) bekezdés szerinti nyilvántartás a (4) bekezdés b) pontjában meghatározott adatok tekintetében közhiteles hatósági nyilvántartás.
 
-(5) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvénytől eltérően, ha a (3) bekezdés szerinti nyilvántartásba történő felvételről az SZTFH a rá irányadó ügyintézési határidőn belül nem döntött, a kérelmezőt nem illeti meg a kérelmében megjelölt tevékenység megkezdésének, illetve folytatásának joga, és az általános közigazgatási rendtartásról szóló törvénynek a hatóság mulasztására vonatkozó általános szabályait kell alkalmazni.
+(5) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvénytől eltérően, ha a (3) bekezdés szerinti nyilvántartásba történő felvételről a kiberbiztonságért felelős miniszter a rá irányadó ügyintézési határidőn belül nem döntött, a kérelmezőt nem illeti meg a kérelmében megjelölt tevékenység megkezdésének, illetve folytatásának joga, és az általános közigazgatási rendtartásról szóló törvénynek a hatóság mulasztására vonatkozó általános szabályait kell alkalmazni.
 
-(6) Ha az auditor auditori tevékenységet már nem végez, akkor a (4) bekezdés szerinti adatokat az SZTFH a tevékenység befejezésének bejelentését követő 5 év elteltével köteles a nyilvántartásból törölni.
+(6) Ha az auditor auditori tevékenységet már nem végez, akkor a (4) bekezdés szerinti adatokat a kiberbiztonságért felelős miniszter a tevékenység befejezésének bejelentését követő 5 év elteltével köteles a nyilvántartásból törölni.
 
-(7) Ha a (4) bekezdés szerinti adatok változását az auditor bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot az SZTFH az adat változása bejegyzését követő 5 év elteltével a nyilvántartásból törli.
+(7) Ha a (4) bekezdés szerinti adatok változását az auditor bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot a kiberbiztonságért felelős miniszter az adat változása bejegyzését követő 5 év elteltével a nyilvántartásból törli.
 
-(8) A (4) bekezdés szerinti adatok kezelésének célja az auditorokra vonatkozó információk naprakészen tartása, valamint az SZTFH ellenőrzési tevékenységének ellátása.
+(8) A (4) bekezdés szerinti adatok kezelésének célja az auditorokra vonatkozó információk naprakészen tartása, valamint a kiberbiztonságért felelős miniszter ellenőrzési tevékenységének ellátása.
 
 (9) A (4) bekezdés szerinti nyilvántartásból – ha jogszabály eltérően nem rendelkezik – adattovábbítás kizárólag a kiberbiztonsági hatóságok, valamint a kiberbiztonsági incidenskezelő központok részére végezhető.
 
@@ -667,14 +667,14 @@ a 13. §-ban foglaltak helyett e § rendelkezései az irányadóak.
 - b) kriptográfiai megfelelőségvizsgálatot, valamint
 - c) „jelentős” vagy „magas” biztonsági osztály esetén a kritikus biztonsági funkciókat végző egyedileg fejlesztett szoftverek biztonsági forráskódvizsgálatát.
 
-(2) Az audit eredményét az auditor az SZTFH és a szervezet részére az audit befejezését követően haladéktalanul megküldi.
+(2) Az audit eredményét az auditor a kiberbiztonságért felelős miniszter és a szervezet részére az audit befejezését követően haladéktalanul megküldi.
 
-(3) Az auditor írásban haladéktalanul tájékoztatja az SZTFH-t, ha a szervezet elektronikus információs rendszerével kapcsolatosan olyan tényt állapít meg, amely
+(3) Az auditor írásban haladéktalanul tájékoztatja a kiberbiztonságért felelős minisztert, ha a szervezet elektronikus információs rendszerével kapcsolatosan olyan tényt állapít meg, amely
 
 - a) a szervezet folyamatos működését súlyosan veszélyezteti, vagy
 - b) bűncselekmény elkövetésére, jogszabály megsértésére, a szervezet belső szabályzatának súlyos megsértésére vagy ezek veszélyére utaló körülményeket észlel.
 
-(4) Az audit eredményét, valamint a (3) bekezdés szerinti tájékoztatást az SZTFH
+(4) Az audit eredményét, valamint a (3) bekezdés szerinti tájékoztatást a kiberbiztonságért felelős miniszter
 
 - a) az 1. § (1) bekezdés b) pontja szerinti szervezet esetében hivatalból megküldi,
 - b) az 1. § (1) bekezdés d) és e) pontja szerinti szervezet esetében a nemzeti kiberbiztonsági hatóság kérésére megküldi
@@ -687,16 +687,16 @@ a nemzeti kiberbiztonsági hatóság részére.
 
 (7) A jelen alcím szerinti kiberbiztonsági audit nem érinti a más jogszabály által előírt tanúsítási kötelezettséget.
 
-(8) Az auditor kötelezettségeinek teljesítését az SZTFH ellenőrzi a 25. § (1) és (3) bekezdésének alkalmazásával.
+(8) Az auditor kötelezettségeinek teljesítését a kiberbiztonságért felelős miniszter ellenőrzi a 25. § (1) és (3) bekezdésének alkalmazásával.
 
-(9) Az SZTFH elnöke rendeletben határozza meg az audit – általános forgalmi adó nélkül számított – legmagasabb díját, valamint a kiberbiztonsági audit lefolytatásának rendjét.
+(9) A kiberbiztonságért felelős miniszter rendeletben határozza meg az audit – általános forgalmi adó nélkül számított – legmagasabb díját, valamint a Kormány rendeletben határozza meg a kiberbiztonsági audit lefolytatásának rendjét.
 
 #### 16. A kiberbiztonsági hatóságra vonatkozó általános rendelkezések
 
 23. § (1) Az e törvény hatálya alá tartozó elektronikus információs rendszerek kiberbiztonsági felügyeletét – a honvédelmi célú elektronikus információs rendszerek kivételével –
 
 - a) az 1. § (1) bekezdés a)–c) pontja szerinti szervezetek elektronikus információs rendszerei esetében a Kormány rendeletében kijelölt nemzeti kiberbiztonsági hatóság,
-- b) az 1. § (1) bekezdés d) és e) pontja szerinti – az a) pont hatálya alá nem tartozó – szervezetek elektronikus információs rendszerei esetében az SZTFH
+- b) az 1. § (1) bekezdés d) és e) pontja szerinti – az a) pont hatálya alá nem tartozó – szervezetek elektronikus információs rendszerei esetében a kiberbiztonságért felelős miniszter
 
 látja el.
 
@@ -738,9 +738,9 @@ látja el.
 
 (4) A nemzeti kiberbiztonsági hatóság, valamint a honvédelmi kiberbiztonsági hatóság feladat- és hatáskörét, valamint az eljárására vonatkozó részletes szabályokat kormányrendelet tartalmazza.
 
-(5) Az SZTFH
+(5) A kiberbiztonságért felelős miniszter
 
-- a) az (1) bekezdés 4., 5., 7., 8. és 11–15. pontjában, valamint a (3) és (4) bekezdésben, továbbá az SZTFH elnökének rendeletében foglaltak szerint jár el,
+- a) az (1) bekezdés 4., 5., 7., 8. és 11–15. pontjában, valamint a (3) és (4) bekezdésben, továbbá a Kormány rendeletében foglaltak szerint jár el,
 - b) elrendelhet és ellenőrizhet minden olyan, az elektronikus információs rendszerek védelmére vonatkozó intézkedést, amellyel az érintett elektronikus információs rendszert veszélyeztető fenyegetések kezelhetőek,
 - c) nyilvántartja a 29. § (1) bekezdése szerinti adatokat,
 - d) jelentős kiberbiztonsági incidens bekövetkezése vagy a biztonsági követelményeknek való nem megfelelés gyanúja esetén rendkívüli ellenőrzést hajthat végre vagy rendkívüli auditot rendelhet el,
@@ -749,7 +749,7 @@ látja el.
   - eb) a belső informatikai biztonsági vizsgálat végrehajtásáról készült dokumentumot, és
   - ec) egyéb, a jogszabályi megfelelést alátámasztó adatot, információt, dokumentumot a felügyeleti feladatok elvégzése céljából.
 
-(6) Az SZTFH hatósági ellenőrzése lefolytatásának részletes szabályait az SZTFH elnökének rendelete határozza meg.
+(6) A kiberbiztonságért felelős miniszter hatósági ellenőrzése lefolytatásának részletes szabályait a Kormány rendeletben határozza meg.
 
 (7) A kiberbiztonsági hatóság jogosult felügyeleti intézkedések megtételére vagy jogkövetkezmények alkalmazására
 
@@ -758,7 +758,7 @@ látja el.
 
 (8) A kiberbiztonsági hatóság jogszabályban meghatározott feladatai ellátása érdekében jogosult kockázatelemzés alapján rangsorolni a felügyeleti feladatok végrehajtását.
 
-(9) A Kormány rendeletében meghatározott élelmiszerlánc-felügyeleti szervek minden év február 1. napjáig tájékoztatják az SZTFH-t és a nemzeti kiberbiztonsági hatóságot – a 23. § (1) bekezdése szerinti kiberbiztonsági felügyelettel kapcsolatos feladatok ellátása céljából – a 3. mellékletben foglalt táblázat 3. sora szerinti szervezetek megnevezéséről, székhelyéről és adószámáról.
+(9) A Kormány rendeletében meghatározott élelmiszerlánc-felügyeleti szervek minden év február 1. napjáig tájékoztatják a kiberbiztonságért felelős minisztert és a nemzeti kiberbiztonsági hatóságot – a 23. § (1) bekezdése szerinti kiberbiztonsági felügyelettel kapcsolatos feladatok ellátása céljából – a 3. mellékletben foglalt táblázat 3. sora szerinti szervezetek megnevezéséről, székhelyéről és adószámáról.
 
 #### 18. A hatósági eljárás általános szabályai
 
@@ -766,9 +766,17 @@ látja el.
 
 (2) A nemzeti kiberbiztonsági hatóság által lefolytatott hatósági eljárás és hatósági ellenőrzés ügyintézési határideje a védelmi intézkedések teljesítésére irányuló ellenőrzés, valamint a kiberbiztonsági incidensek kivizsgálására irányuló hatósági eljárás esetén 120 nap.
 
-(3) Az SZTFH által lefolytatott hatósági ellenőrzés ügyintézési határideje 120 nap, az auditorok, a sérülékenységvizsgálat végzésére, az incidens vizsgálatára jogosult gazdálkodó szervezet hatósági nyilvántartásával, valamint a poszt-kvantumtitkosítás alkalmazását tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezetek ellenőrzésével kapcsolatos eljárás esetén 90 nap.
+(3) A kiberbiztonságért felelős miniszter által lefolytatott hatósági ellenőrzés ügyintézési határideje 120 nap, az auditorok, a sérülékenységvizsgálat végzésére, az incidens vizsgálatára jogosult gazdálkodó szervezet hatósági nyilvántartásával, valamint a poszt-kvantumtitkosítás alkalmazását tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezetek ellenőrzésével kapcsolatos eljárás esetén 90 nap.
 
 (4) A (3) bekezdés szerinti eljárás felfüggeszthető a cégellenőrzés befejezéséig terjedő időtartamra.
+
+25/A. § (1) A kiberbiztonságért felelős miniszter által lefolytatott e törvény szerinti hatósági eljárás során az általános közigazgatási rendtartásról szóló törvénynek a rendelkezéseit az e törvényben, a fogyasztóvédelemről szóló törvényben és a termékek piacfelügyeletéről szóló törvényben foglalt eltérésekkel és kiegészítésekkel kell alkalmazni.
+
+(2) Hiánypótlási felhívás kibocsátásának legfeljebb három alkalommal van helye.
+
+(3) A kiberbiztonságért felelős miniszter hatáskörébe tartozó ügyre vonatkozó kérelem kormányablaknál nem terjeszthető elő.
+
+(4) A kiberbiztonságért felelős miniszter a kiberbiztonsági tanúsítással és a kiberbiztonsági felügyelettel kapcsolatos ellenőrzési feladatokat ellátó személy részére e minősége igazolására megbízólevelet állít ki.
 
 #### 19. Azonosítási eljárás
 
@@ -840,11 +848,11 @@ adatot igényelni.
 
 (3) A nemzeti kiberbiztonsági hatóság, valamint a nemzeti kiberbiztonsági incidenskezelő központ a honvédelmi kiberbiztonsági hatóság nyilvántartásából az (1) bekezdés 1. pont a)–c), j)–k) és p) alpontjai szerinti adatokat megismerheti.
 
-(4) A nemzeti kiberbiztonsági hatóság – az SZTFH által nyújtott adatszolgáltatást is figyelembe véve – összeállítja az alapvető és fontos szervezetek jegyzékét, és azt kétévente felülvizsgálja.
+(4) A nemzeti kiberbiztonsági hatóság – a kiberbiztonságért felelős miniszter által nyújtott adatszolgáltatást is figyelembe véve – összeállítja az alapvető és fontos szervezetek jegyzékét, és azt kétévente felülvizsgálja.
 
 (5) Az (1) és a (2) bekezdés szerinti nyilvántartásból – ha jogszabály eltérően nem rendelkezik – adattovábbítás kizárólag
 
-- a) az SZTFH,
+- a) a kiberbiztonságért felelős miniszter,
 - b) a nemzeti kiberbiztonsági incidenskezelő központ,
 - c) az (EU) 2022/2555 európai parlamenti és tanácsi irányelv szerinti egyedüli kapcsolattartó pont,
 - d) a Nemzeti Adatvédelmi és Információszabadság Hatóság,
@@ -862,7 +870,7 @@ részére végezhető.
 
 (7) A nemzeti kiberbiztonsági hatóság a honlapján közzéteszi az elektronikus információs rendszer biztonságáért felelős személy feladatainak ellátására alkalmas természetes személyek listáját.
 
-29. § (1) Az SZTFH – az e törvényben meghatározott feladatainak végrehajtása céljából – az SZTFH elnökének rendeletében foglaltak szerint nyilvántartja és kezeli
+29. § (1) A kiberbiztonságért felelős miniszter – az e törvényben meghatározott feladatainak végrehajtása céljából – a Kormány rendeletében foglaltak szerint nyilvántartja és kezeli
 
 - a) az 1. § (1) bekezdés b), d) és e) pontja szerinti szervezet vonatkozásában:
   - aa) a szervezet azonosításához szükséges adatokat,
@@ -871,7 +879,7 @@ részére végezhető.
   - ad) a szervezet nyilvántartásba vételének és az abból történő törlésének időpontját,
   - ae) az elektronikus információs rendszer biztonságáért felelős személy természetes személyazonosító adatait, telefonszámát és elektronikus levelezési címét,
   - af) azon európai uniós tagállamok listáját, amelyben a szervezet szolgáltatásokat nyújt,
-  - ag) az SZTFH elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat;
+  - ag) a Kormány rendeletében előírt további, személyes adatnak nem minősülő adatokat;
 - b) a sérülékenységvizsgálat végzésére jogosult szervezet
   - ba) azonosításához szükséges adatokat,
   - bb) elérhetőségeit, ideértve az elektronikus elérhetőségeket és
@@ -885,13 +893,13 @@ részére végezhető.
 
 (1a) Az (1) bekezdés a) pontja szerinti nyilvántartás az (1) bekezdés a) pont ad) alpontjában, az (1) bekezdés b) pontja szerinti nyilvántartás az (1) bekezdés b) pont bc) alpontjában, az (1) bekezdés c) pontja szerinti nyilvántartás az (1) bekezdés c) pont cd) alpontjában meghatározott adatok tekintetében közhiteles hatósági nyilvántartás.
 
-(2) Az SZTFH összeállítja az 1. § (1) bekezdés d) és e) pontja hatálya alá tartozó alapvető és fontos szervezetek, valamint a doménnév-nyilvántartási szolgáltatásokat nyújtó szervezetek jegyzékét, és azt kétévente felülvizsgálja. A jegyzék összeállítását és felülvizsgálatát követően az SZTFH tájékoztatja a nemzeti kiberbiztonsági hatóságot a kormányrendeletben meghatározott adatokról.
+(2) A kiberbiztonságért felelős miniszter összeállítja az 1. § (1) bekezdés d) és e) pontja hatálya alá tartozó alapvető és fontos szervezetek, valamint a doménnév-nyilvántartási szolgáltatásokat nyújtó szervezetek jegyzékét, és azt kétévente felülvizsgálja. A jegyzék összeállítását és felülvizsgálatát követően a kiberbiztonságért felelős miniszter tájékoztatja a nemzeti kiberbiztonsági hatóságot a kormányrendeletben meghatározott adatokról.
 
 (3) Az (1) bekezdés szerinti nyilvántartásból – ha jogszabály eltérően nem rendelkezik – adattovábbítás kizárólag a kiberbiztonsági hatóságok, a kiberbiztonsági incidenskezelő központok, valamint a 24. § (9) bekezdése szerinti szervezetek részére végezhető.
 
-(4) Az SZTFH közvetlen hozzáférést biztosít a nemzeti kiberbiztonsági hatóság, valamint a nemzeti kiberbiztonsági incidenskezelő központ részére a szervezetnek az SZTFH által kezelt nyilvántartási adataihoz.
+(4) A kiberbiztonságért felelős miniszter közvetlen hozzáférést biztosít a nemzeti kiberbiztonsági hatóság, valamint a nemzeti kiberbiztonsági incidenskezelő központ részére a szervezetnek a kiberbiztonságért felelős miniszter által kezelt nyilvántartási adataihoz.
 
-(5) Ha az (1) bekezdés a) pontja szerinti nyilvántartásban szereplő szervezet bejelenti, hogy már nem minősül az 1. § (1) bekezdés b), d) vagy e) pontja szerinti szervezetnek, akkor az (1) bekezdés a) pontja szerinti adatokat az SZTFH a bejelentést követő 5 év elteltével köteles a nyilvántartásból törölni.
+(5) Ha az (1) bekezdés a) pontja szerinti nyilvántartásban szereplő szervezet bejelenti, hogy már nem minősül az 1. § (1) bekezdés b), d) vagy e) pontja szerinti szervezetnek, akkor az (1) bekezdés a) pontja szerinti adatokat a kiberbiztonságért felelős miniszter a bejelentést követő 5 év elteltével köteles a nyilvántartásból törölni.
 
 #### 21. Jogkövetkezmények
 
@@ -900,7 +908,7 @@ részére végezhető.
 - a) figyelmezteti a jogszabályokban foglalt biztonsági követelmények és az azokhoz kapcsolódó eljárási szabályok betartására, valamint megfelelő határidő tűzésével felszólítja a követelmények, az ellenőrzés vagy az audit során feltárt vagy tudomására jutott biztonsági hiányosságok elhárítására vagy a megfeleléshez szükséges intézkedések meghozatalára, a jelentéstételi, az adatszolgáltatási kötelezettségek teljesítésére,
 - b) kötelezheti a jogsértő magatartás megszüntetésére, valamint arra, hogy tartózkodjon a jogsértő magatartás ismételt elkövetésétől,
 - c) – ha a szervezet azzal rendelkezik – a szervezetet felügyelő szervhez vagy a nemzeti vagyonról szóló törvény szerinti tulajdonosi joggyakorlóhoz fordulhat és kérheti a közreműködését, valamint
-- d) jogosult kormányrendeletben vagy – az 1. § (1) bekezdés d) és e) pontja szerinti szervezetek esetében – az SZTFH elnöke által kiadott rendeletben meghatározottak szerint a szervezet költségére információbiztonsági felügyelőt kirendelni.
+- d) jogosult kormányrendeletben meghatározottak szerint a szervezet költségére információbiztonsági felügyelőt kirendelni.
 
 (2) Ha az (1) bekezdés szerinti intézkedések alkalmazása ellenére az érintett szervezet a jogszabályokban foglalt biztonsági követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, a biztonsági hiányosságokat nem hárítja el, a megfeleléshez szükséges intézkedések meghozatalát elmulasztja, vagy a tevékenységet nem hagyja abba, a kiberbiztonsági hatóság az eset összes körülményének mérlegelésével kormányrendeletben meghatározott mértékű bírságot szabhat ki.
 
@@ -918,7 +926,7 @@ részére végezhető.
 (6) Ha a nem közigazgatási szervnek minősülő alapvető szervezet a kiberbiztonsági hatóság által szabott határidőn belül nem tesz eleget a hatósági kötelezésnek, a kiberbiztonsági hatóság
 
 - a) kezdeményezheti az illetékes hatóságnál az alapvető szervezet által nyújtott, a jogsértéssel érintett alapvető szolgáltatások vagy tevékenységek egészére vagy egy részére vonatkozó tanúsítás vagy engedély ideiglenes felfüggesztését és
-- b) kezdeményezheti a cégbíróságnál az alapvető szervezet vezetőjének az adott szervezetben betöltött vezető tisztségviselői feladatainak ellátásától való ideiglenes eltiltását.
+- b) kezdeményezheti a bíróságnál az alapvető szervezet vezetőjének az adott szervezetben betöltött vezető tisztségviselői feladatainak ellátásától való ideiglenes eltiltását.
 
 (7) Az (1), (2), valamint a (5) és (6) bekezdésben foglalt jogkövetkezmények együttesen és ismételten is alkalmazhatóak.
 
@@ -928,7 +936,7 @@ részére végezhető.
 
 (10) Ha a hatósági kötelezést az 1. § (1) bekezdés a)–c) és f) pontja szerinti szervezet figyelmen kívül hagyja, vagy a nemzeti kiberbiztonsági hatóság által javasolt védelmi intézkedéseket önhibájából nem teljesíti és ezzel kiberbiztonsági incidens vagy kiberbiztonsági incidensközeli helyzet áll elő, a nemzeti kiberbiztonsági hatóság a szervezetet a kiberbiztonsági incidens vagy kiberbiztonsági incidensközeli helyzet bekövetkezésének elhárítására fordított költségének megtérítésére kötelezheti.
 
-(11) Ha az 1. § (1) bekezdés d) és e) pontja szerinti szervezet a jogszabályokban foglalt kiberbiztonsági követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, az SZTFH az (1)–(5) bekezdésben foglaltakon túl
+(11) Ha az 1. § (1) bekezdés d) és e) pontja szerinti szervezet a jogszabályokban foglalt kiberbiztonsági követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, a kiberbiztonságért felelős miniszter az (1)–(5) bekezdésben foglaltakon túl
 
 - a) jogosult a szervezet tevékenységét engedélyező vagy felügyelő hatóság véleményének figyelembevételével eltiltani az érintett szervezetet a biztonsági követelmények teljesülését közvetlenül veszélyeztető tevékenységtől,
 - b) bírság kiszabása esetén tájékoztatja a szervezet tevékenységét engedélyező vagy felügyelő hatóságot a bírság kiszabásáról és a kiszabást megalapozó tényekről.
@@ -938,19 +946,29 @@ részére végezhető.
 (2) Az 1. § (1) bekezdés
 
 - a) a)–c) pontja szerinti szervezetek esetében az információbiztonsági felügyelő személyével szembeni követelményeket, a kirendelésére, jogosítványaira, feladataira vonatkozó részletes szabályokat kormányrendelet, a végzettségére, továbbképzési kötelezettségére és szakmai gyakorlatára vonatkozó követelményeket, valamint a szakképzettségeknek a 75. § (1) bekezdése szerinti nemzeti koordinációs központ általi közzétételi rendjét az informatikáért felelős miniszter rendelete,
-- b) d) és e) pontja szerinti szervezetek esetében az információbiztonsági felügyelő személyével szembeni követelményeket, a kirendelésére, jogosítványaira, feladataira vonatkozó részletes szabályokat az SZTFH elnöke rendeletben
+- b) d) és e) pontja szerinti szervezetek esetében az információbiztonsági felügyelő személyével szembeni követelményeket, a kirendelésére, jogosítványaira, feladataira vonatkozó részletes szabályokat a Kormány rendeletben
 
 határozza meg.
 
-32. § (1) Ha az SZTFH azt észleli vagy – akár a nemzeti kiberbiztonsági hatóság jelzése alapján – tudomást szerez arról, hogy az auditor a jogszabályokban foglalt kiberbiztonsági követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, az SZTFH jogosult
+32. § (1) Ha a kiberbiztonságért felelős miniszter azt észleli vagy – akár a nemzeti kiberbiztonsági hatóság jelzése alapján – tudomást szerez arról, hogy az auditor a jogszabályokban foglalt kiberbiztonsági követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, a kiberbiztonságért felelős miniszter jogosult
 
 - a) figyelmeztetni a jogszabályokban foglalt követelmények vagy az ehhez kapcsolódó eljárási szabályok teljesítésére,
 - b) határidő tűzésével elrendelni az azonosított hiányosságok elhárítását vagy a megfeleléshez szükséges intézkedések meghozatalát, vagy
 - c) az auditort az auditori tevékenységtől ideiglenesen eltiltani, amiről tájékoztatja a nemzeti kiberbiztonsági hatóságot.
 
-(2) Ha az (1) bekezdés szerinti intézkedések alkalmazása ellenére az auditor a jogszabályokban foglalt követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, az azonosított hiányosságokat nem hárítja el, a megfeleléshez szükséges intézkedések meghozatalát elmulasztja, vagy a tevékenységet nem hagyja abba, az SZTFH az eset összes körülményének mérlegelésével kormányrendeletben meghatározottak szerint bírságot szabhat ki, amely további nemteljesítés esetén megismételhető.
+(2) Ha az (1) bekezdés szerinti intézkedések alkalmazása ellenére az auditor a jogszabályokban foglalt követelményeket vagy az ehhez kapcsolódó eljárási szabályokat nem teljesíti vagy nem tartja be, az azonosított hiányosságokat nem hárítja el, a megfeleléshez szükséges intézkedések meghozatalát elmulasztja, vagy a tevékenységet nem hagyja abba, a kiberbiztonságért felelős miniszter az eset összes körülményének mérlegelésével kormányrendeletben meghatározottak szerint bírságot szabhat ki, amely további nemteljesítés esetén megismételhető.
 
-(3) Ha az SZTFH az (1) bekezdés szerint olyan jogsértést tár fel, amely hatással van az auditor által ellenőrzött szervezetre, az SZTFH az adott auditor által ellenőrzött szervezetnél kijelölt elektronikus információs rendszer biztonságáért felelős személyt haladéktalanul értesíti, és tájékoztatást ad az esetleges kiberbiztonsági incidens vagy adatszivárgás körülményeiről.
+(3) Ha a kiberbiztonságért felelős miniszter az (1) bekezdés szerint olyan jogsértést tár fel, amely hatással van az auditor által ellenőrzött szervezetre, a kiberbiztonságért felelős miniszter az adott auditor által ellenőrzött szervezetnél kijelölt elektronikus információs rendszer biztonságáért felelős személyt haladéktalanul értesíti, és tájékoztatást ad az esetleges kiberbiztonsági incidens vagy adatszivárgás körülményeiről.
+
+32/A. § A kiberbiztonságért felelős miniszter a 45. § (1) bekezdése szerinti, tanúsító hatósági feladatkörében az ellenőrzés eredményeként a feltárt jogsértés súlyával arányosan, a jogsértésben rejlő kockázat mértékének és jellegének figyelembevételével – a termékek piacfelügyeletéről szóló törvényben és az e törvényben foglaltakon túl – a következő jogkövetkezményeket is alkalmazhatja:
+
+- a) kötelezheti a gyártót az uniós és a nemzeti megfelelőségi nyilatkozat módosítására vagy visszavonására,
+- b) a megfelelőségértékelő szervezet tanúsítványkibocsátási jogát részben vagy teljeskörűen felfüggesztheti vagy visszavonhatja,
+- c) a megfelelőségértékelő szervezetet törölheti a nyilvántartásból,
+- d) az engedélyköteles tevékenység végzésére vonatkozó engedélyt módosíthatja vagy visszavonhatja,
+- e) az érintett termék, szolgáltatás vagy folyamat vonatkozásában elrendelheti a tanúsításra utaló kifejezés, jelölés használatával történő forgalmazás, nyújtás, reklámozás korlátozását vagy megtiltását,
+- f) az érintett termék, szolgáltatás vagy folyamat vonatkozásában elrendelheti a megfelelőségi jelölés eltávolíttatását, valamint
+- g) az uniós vagy a nemzeti kiberbiztonsági tanúsítvány hatályát korlátozhatja, felfüggesztheti vagy visszavonhatja.
 
 #### 22. Az ideiglenes hozzáférhetetlenné tétel
 
@@ -1085,7 +1103,7 @@ minimalizálására törekszik.
 
 (3) A tanúsított IKT-termék, IKT-szolgáltatás vagy IKT-folyamat gyártója vagy az olyan IKT-termék, IKT-szolgáltatás vagy IKT-folyamat gyártója, amelynek tekintetében megfelelőségi nyilatkozatot állítottak ki, köteles az IKT-termék, IKT-szolgáltatás vagy IKT-folyamat biztonságát érintő sebezhetőségről vagy rendellenességről haladéktalanul tájékoztatni a tanúsító hatóságot.
 
-42. § (1) Azon az IKT-terméken, IKT-szolgáltatáson vagy IKT-folyamatban, amely tanúsított, vagy amelynek tekintetében megfelelőségi nyilatkozatot állítottak ki, – az SZTFH elnökének vagy a 45. § (1) bekezdés b) pontja szerinti esetben a Kormány rendeletében meghatározott módon és formában – megfelelőségi jelölést kell elhelyezni.
+42. § (1) Azon az IKT-terméken, IKT-szolgáltatáson vagy IKT-folyamatban, amely tanúsított, vagy amelynek tekintetében megfelelőségi nyilatkozatot állítottak ki, – a Kormány rendeletében meghatározott módon és formában – megfelelőségi jelölést kell elhelyezni.
 
 (2) Tilos az (1) bekezdés szerinti megfelelőségi jelölés jogosulatlan elhelyezése, valamint olyan jelölés elhelyezése, amely hasonlít a megfelelőségi jelölés formájára, vagy azt a látszatot kelti, hogy az IKT-termék, az IKT-szolgáltatás vagy az IKT-folyamat tanúsított, vagy annak vonatkozásában megfelelőségi nyilatkozatot állítottak ki, és így harmadik felet megtéveszthet.
 
@@ -1100,15 +1118,10 @@ minimalizálására törekszik.
 44. § (1) Harmadik fél által végzett megfelelőségértékelési tevékenységet csak olyan szervezet végezhet,
 
 - a) amelyet a vonatkozó nemzeti vagy európai kiberbiztonsági tanúsítási rendszerben meghatározott követelményekre figyelemmel a nemzeti akkreditálásról szóló törvény szerint kijelölt akkreditáló szerv akkreditált vagy külföldi akkreditált státusz esetén e státuszát elismerte,
-- b) amely – az európai tanúsítási rendszer kivételével – az SZTFH elnökének – a 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság tekintetében a Kormány – rendeletében az egyes megbízhatósági szintekre vonatkozóan meghatározott követelményeknek megfelel, és
+- b) amely – az európai tanúsítási rendszer kivételével – a Kormány rendeletében az egyes megbízhatósági szintekre vonatkozóan meghatározott követelményeknek megfelel, és
 - c) amelyet a tanúsító hatóság nyilvántartásba vett.
 
-(2) A megfelelőségi önértékelésre, a tanúsítási eljárásra, európai tanúsítási rendszer esetében az (1) bekezdés c) pontja szerinti nyilvántartásba vétel feltételeire, valamint a megfelelőségértékelő szervezetek kötelezettségeire és tevékenységére vonatkozó részletes szabályokat
-
-- a) a hadiipari kutatás, fejlesztés, gyártás és kereskedelem kivételével az SZTFH elnöke,
-- b) a hadiipari kutatás, fejlesztés, gyártás és kereskedelem vonatkozásban a Kormány
-
-rendeletben határozza meg.
+(2) A megfelelőségi önértékelésre, a tanúsítási eljárásra, európai tanúsítási rendszer esetében az (1) bekezdés c) pontja szerinti nyilvántartásba vétel feltételeire, valamint a megfelelőségértékelő szervezetek kötelezettségeire és tevékenységére vonatkozó részletes – a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében az eltérő – szabályokat a Kormány rendeletben határozza meg.
 
 (3) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvénytől eltérően, ha az (1) bekezdés c) pontja szerinti nyilvántartásba történő felvételről a tanúsító hatóság a rá irányadó ügyintézési határidőn belül nem döntött, a kérelmezőt nem illeti meg a kérelmében megjelölt tevékenység megkezdésének, illetve folytatásának joga, és az általános közigazgatási rendtartásról szóló törvénynek a hatóság mulasztására vonatkozó általános szabályait kell alkalmazni.
 
@@ -1116,12 +1129,15 @@ rendeletben határozza meg.
 
 45. § (1) A tanúsító hatóság feladatait
 
-- a) az SZTFH,
+- a) a kiberbiztonságért felelős miniszter,
 - b) az a) ponttól eltérően a hadiipari kutatással, fejlesztéssel, gyártással és kereskedelemmel összefüggő kiberbiztonsági tanúsító hatósági feladatok tekintetében a Kormány által kijelölt hatóság
 
 látja el.
 
-(2) A hadiipari kutatás, fejlesztés, gyártás és kereskedelem kivételével a nemzeti kiberbiztonsági tanúsítási rendszereket az SZTFH elnöke rendeletben határozza meg. A hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében a nemzeti kiberbiztonsági tanúsítási rendszerekre figyelemmel a tanúsítási rendszereket a Kormány rendeletben határozza meg.
+(2) A Kormány rendeletben határozza meg
+
+- a) a nemzeti kiberbiztonsági tanúsítási rendszereket, valamint
+- b) a nemzeti kiberbiztonsági tanúsítási rendszerekre figyelemmel a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében az eltérő szabályokat.
 
 46. § (1) A tanúsító hatóság az európai kiberbiztonsági tanúsítási rendszerekkel kapcsolatosan
 
@@ -1137,7 +1153,7 @@ látja el.
 - b) felülvizsgálatot megalapozó ok felmerülését követően haladéktalanul intézkedik a nemzeti kiberbiztonsági tanúsítási rendszer felülvizsgálata érdekében,
 - c) európai kiberbiztonsági tanúsítási rendszer kiadása esetén haladéktalanul intézkedik az azonos tárgyú nemzeti kiberbiztonsági tanúsítási rendszer felülvizsgálata, továbbá hatályon kívül helyezése érdekében.
 
-(3) Az (1) bekezdés b) és e) pontja szerinti feladatok tekintetében tanúsító hatóságként az SZTFH jár el.
+(3) Az (1) bekezdés b) és e) pontja szerinti feladatok tekintetében tanúsító hatóságként a kiberbiztonságért felelős miniszter jár el.
 
 47. § (1) A tanúsító hatóság eljárása során a sommás eljárás kizárt.
 
@@ -1163,13 +1179,13 @@ látja el.
 
 (9) A tanúsító hatóság eljár azzal – a 44. § szerinti követelményeknek nem megfelelő – szervezettel szemben, amely jogosulatlanul végez megfelelőségértékelési tevékenységet.
 
-(10) A 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság által lefolytatott eljárásokért igazgatási szolgáltatási díjat kell fizetni. Az igazgatási szolgáltatási díj mértékét és az annak beszedésével, megosztásával, kezelésével, nyilvántartásával és visszatérítésével kapcsolatos részletes szabályokat az e törvény végrehajtására a honvédelemért felelős miniszter által kiadott rendelet határozza meg.
+(10) A tanúsító hatóság által lefolytatott eljárásokért igazgatási szolgáltatási díjat kell fizetni. Az igazgatási szolgáltatási díj mértékét és az annak beszedésével, megosztásával, kezelésével, nyilvántartásával és visszatérítésével kapcsolatos részletes szabályokat a 45. § (1) bekezdés a) pontja szerinti hatóság tekintetében a kiberbiztonságért felelős miniszter, a hatóság tekintetében a honvédelemért felelős miniszter által kiadott rendelet határozza meg.
 
 48. § (1) A tanúsító hatóság nyilvántartja és kezeli:
 
 - 1. az IKT-termékek, az IKT-szolgáltatások vagy az IKT-folyamatok gyártója által rendelkezésre bocsátott megfelelőségi nyilatkozat adatait,
 - 2. a megfelelőségi nyilatkozathoz benyújtott műszaki dokumentációt és az IKT-termékek, IKT-szolgáltatások vagy IKT-folyamatok tanúsítási rendszernek való megfelelésével kapcsolatos információkat,
-- 3. a megfelelőségértékelő szervezet és annak kijelölt kapcsolattartója azonosításához szükséges adatokat, ha a megfelelőségértékelő szervezet egyben az (EU) 2019/881 európai parlamenti és tanácsi rendelet 56. cikk (5) bekezdése szerinti közjogi szerv, ennek tényét, valamint az SZTFH elnökének rendeletében meghatározott követelmények teljesülését alátámasztó dokumentumokat,
+- 3. a megfelelőségértékelő szervezet és annak kijelölt kapcsolattartója azonosításához szükséges adatokat, ha a megfelelőségértékelő szervezet egyben az (EU) 2019/881 európai parlamenti és tanácsi rendelet 56. cikk (5) bekezdése szerinti közjogi szerv, ennek tényét, valamint a Kormány rendeletében meghatározott követelmények teljesülését alátámasztó dokumentumokat,
 - 4. a nemzeti akkreditáló szerv által akkreditált megfelelőségértékelő szervezet akkreditált státuszára vonatkozó határozatban foglalt, valamint az akkreditált státusz változására vonatkozó információkat,
 - 5. ha a 47. § (4) bekezdése szerinti engedélyezési eljárás lefolytatása szükséges, akkor az azzal kapcsolatos kérelmet, adatokat és dokumentumokat,
 - 6. az engedélyezési eljárás során kiadott engedélyre, annak felfüggesztésére, részben vagy egészben történő visszavonására vonatkozó adatokat, valamint annak tényét, hogy az engedély hatályát vesztette,
@@ -1210,9 +1226,9 @@ látja el.
 
 (3) A tanúsító hatóság munkatársait az (1) bekezdés szerint megismert adatok tekintetében – a jogszabályban meghatározott kivételekkel – titoktartási kötelezettség terheli, amely a foglalkoztatásra irányuló jogviszony megszűnését követő 5 évig, minősített adatok tekintetében azok érvényességi idejének végéig, személyes adatok tekintetében pedig időkorlát nélkül fennmarad.
 
-(4) A tanúsító hatóság a tanúsító hatósági tevékenységét, a hatósági ellenőrzést, valamint a nyilvántartás vezetésével kapcsolatos feladatainak ellátását az SZTFH elnöke – a 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság tekintetében a Kormány – rendeletében foglaltak szerint végzi.
+(4) A tanúsító hatóság a tanúsító hatósági tevékenységét, a hatósági ellenőrzést, valamint a nyilvántartás vezetésével kapcsolatos feladatainak ellátását a Kormány rendeletében foglaltak szerint végzi.
 
-(5) A gyártó a megfelelőségi önértékelés során, valamint a megfelelőségértékelő szervezet a tanúsítási eljárás során az SZTFH elnöke – a 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság tekintetében a Kormány – rendeletében foglaltak szerint jár el.
+(5) A gyártó a megfelelőségi önértékelés során, valamint a megfelelőségértékelő szervezet a tanúsítási eljárás során a Kormány rendeletében foglaltak szerint jár el.
 
 ### V. Fejezet — A POSZT-KVANTUMTITKOSÍTÁS
 
@@ -1249,7 +1265,7 @@ zárt, teljes körű, folytonos és a kockázatokkal arányos védelmét.
 
 (2) A tanúsító szervezet szakvéleményt bocsát ki a poszt-kvantumtitkosítás alkalmazást nyújtani kívánó szervezetnek arra vonatkozóan, hogy a végpontok közötti alkalmazása kriptográfiai alkalmazáson felüli biztonságot nyújtó poszt-kvantumtitkosításra alkalmas.
 
-(3) Ha tanúsító szervezet a tanúsított szervezet informatikai rendszerével kapcsolatosan olyan tényt állapít meg, amely a szervezet folyamatos működését kedvezőtlenül érinti vagy bűncselekmény elkövetésére, jogszabály megsértésére vagy ezek veszélyére utaló körülményeket észlel, haladéktalanul értesíti az SZTFH-t.
+(3) Ha tanúsító szervezet a tanúsított szervezet informatikai rendszerével kapcsolatosan olyan tényt állapít meg, amely a szervezet folyamatos működését kedvezőtlenül érinti vagy bűncselekmény elkövetésére, jogszabály megsértésére vagy ezek veszélyére utaló körülményeket észlel, haladéktalanul értesíti a kiberbiztonságért felelős minisztert.
 
 #### 33. A tanúsító szervezetre vonatkozó rendelkezések
 
@@ -1261,14 +1277,14 @@ zárt, teljes körű, folytonos és a kockázatokkal arányos védelmét.
 
 #### 34. A poszt-kvantumtitkosítás felügyelete
 
-56. § (1) Az SZTFH a felügyeleti jogkörében a tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezetek tekintetében
+56. § (1) A kiberbiztonságért felelős miniszter a felügyeleti jogkörében a tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezetek tekintetében
 
 - a) hatósági ellenőrzést végezhet,
 - b) a jelen fejezetben meghatározott követelményeknek való nem megfelelés gyanúja esetén rendkívüli ellenőrzést hajthat végre.
 
-(2) A tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezet kötelezettségeinek teljesítését az SZTFH ellenőrzi a 25. § (1) és (3) bekezdésének alkalmazásával az SZTFH elnökének rendeletében meghatározott részletes szabályok szerint.
+(2) A tanúsító szervezet, illetve a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezet kötelezettségeinek teljesítését a kiberbiztonságért felelős miniszter ellenőrzi a 25. § (1) és (3) bekezdésének alkalmazásával a Kormány rendeletében meghatározott részletes szabályok szerint.
 
-(3) Az SZTFH – az e törvény szerinti ellenőrzési feladatainak végrehajtása céljából – nyilvántartást vezet
+(3) A kiberbiztonságért felelős miniszter – az e törvény szerinti ellenőrzési feladatainak végrehajtása céljából – nyilvántartást vezet
 
 - a) a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezetekről, valamint
 - b) az 54. § szerinti tanúsítást végző tanúsító szervezetről.
@@ -1277,13 +1293,13 @@ zárt, teljes körű, folytonos és a kockázatokkal arányos védelmét.
 
 - a) a szervezet megnevezését és székhelyét, valamint annak kijelölt kapcsolattartója természetes személyazonosító adatait, telefonszámát, és elektronikus levelezési címét,
 - b) a szervezet nyilvántartásba vételének időpontját, valamint – nyilvántartásba vételekor kapott – azonosító számát,
-- c) az SZTFH elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
+- c) a Kormány rendeletében előírt további, személyes adatnak nem minősülő adatokat.
 
 (4a) A (3) bekezdés szerinti nyilvántartás a (4) bekezdés b) pontja szerinti adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
 
-(5) Ha a (3) bekezdés szerinti nyilvántartásban szereplő szervezet poszt-kvantumtitkosítás alkalmazás nyújtására vonatkozó tevékenységet vagy tanúsító tevékenységet már nem végez, akkor a (3) bekezdés szerinti adatokat az SZTFH a tevékenység befejezésének bejelentését követő 5 év elteltével köteles a nyilvántartásból törölni.
+(5) Ha a (3) bekezdés szerinti nyilvántartásban szereplő szervezet poszt-kvantumtitkosítás alkalmazás nyújtására vonatkozó tevékenységet vagy tanúsító tevékenységet már nem végez, akkor a (3) bekezdés szerinti adatokat a kiberbiztonságért felelős miniszter a tevékenység befejezésének bejelentését követő 5 év elteltével köteles a nyilvántartásból törölni.
 
-(6) Ha a (3) bekezdés szerinti adatok változását a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezet vagy a tanúsító szervezet bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot az SZTFH az adat változása bejegyzését követő 5 év elteltével a nyilvántartásból törli.
+(6) Ha a (3) bekezdés szerinti adatok változását a poszt-kvantumtitkosítás alkalmazás nyújtására jogosult szervezet vagy a tanúsító szervezet bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot a kiberbiztonságért felelős miniszter az adat változása bejegyzését követő 5 év elteltével a nyilvántartásból törli.
 
 (7) A (3) bekezdés szerinti nyilvántartásból – ha jogszabály eltérően nem rendelkezik – adattovábbítás kizárólag a kiberbiztonsági hatóságok, valamint a kiberbiztonsági incidenskezelő központok részére végezhető.
 
@@ -1295,18 +1311,18 @@ zárt, teljes körű, folytonos és a kockázatokkal arányos védelmét.
 
 - a) a honvédelmi célú elektronikus információs rendszerek kivételével a Kormány rendeletében kijelölt állami szerv,
 - b) a honvédelmi célú elektronikus információs rendszerek vonatkozásában a honvédelmi kiberbiztonsági incidenskezelő központ, valamint
-- c) a telephely biztonsági tanúsítvánnyal, továbbá a feladat ellátásához szükséges infrastrukturális feltételekkel és szakértelemmel rendelkező gazdálkodó szervezet, amely szerepel a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezetek SZTFH által vezetett nyilvántartásában.
+- c) a telephely biztonsági tanúsítvánnyal, továbbá a feladat ellátásához szükséges infrastrukturális feltételekkel és szakértelemmel rendelkező gazdálkodó szervezet, amely szerepel a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezetek a kiberbiztonságért felelős miniszter által vezetett nyilvántartásában.
 
 (2) A sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezet részéről kizárólag olyan személy végezheti a vizsgálatot,
 
 - a)
 - b) aki rendelkezik a sérülékenységvizsgálat lefolytatásához szükséges szakértelemmel,
 - c) aki a sérülékenységvizsgálati szakterületen legalább kétéves szakmai tapasztalattal rendelkezik, és
-- d) aki szerepel a sérülékenységvizsgálat lefolytatására jogosult személyek SZTFH által vezetett nyilvántartásában.
+- d) aki szerepel a sérülékenységvizsgálat lefolytatására jogosult személyek a kiberbiztonságért felelős miniszter által vezetett nyilvántartásában.
 
-(3) Az (1) bekezdés c) pontja szerinti nyilvántartásba vétel feltétele, hogy a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezet legalább 2 fő, (2) bekezdés szerinti szakértőt foglalkoztasson. Az (1) bekezdés c) pontja és a (2) bekezdés d) pontja szerinti nyilvántartásba vétel részletes szabályait, a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet az SZTFH elnöke által – az informatikáért felelős miniszter véleményének kikérésével – kiadott rendelet határozza meg.
+(3) Az (1) bekezdés c) pontja szerinti nyilvántartásba vétel feltétele, hogy a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezet legalább 2 fő, (2) bekezdés szerinti szakértőt foglalkoztasson. Az (1) bekezdés c) pontja és a (2) bekezdés d) pontja szerinti nyilvántartásba vétel részletes szabályait, a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet a Kormány rendeletben határozza meg.
 
-(4) Az (1) és (2) bekezdés szerinti nyilvántartásba történő felvételi eljárás során az SZTFH a feladat ellátásához szükséges szakértelem és infrastrukturális feltételek teljesülésének megállapítása érdekében bevonja a sérülékenységvizsgálat végzésére jogosult állami szervet.
+(4) Az (1) és (2) bekezdés szerinti nyilvántartásba történő felvételi eljárás során a kiberbiztonságért felelős miniszter a feladat ellátásához szükséges szakértelem és infrastrukturális feltételek teljesülésének megállapítása érdekében bevonja a sérülékenységvizsgálat végzésére jogosult állami szervet.
 
 (5) A sérülékenységvizsgálatot – a honvédelmi célú elektronikus információs rendszerek kivételével – a sérülékenységvizsgálat végzésére jogosult állami szerv végzi
 
@@ -1361,7 +1377,7 @@ elektronikus információs rendszere vonatkozásában.
 
 (2) A Kormány a honvédelmi célú elektronikus információs rendszereket érintő fenyegetések, kiberbiztonsági incidensek és válságok kezelése érdekében kiberbiztonsági incidenskezelő központot működtet az általa rendeletben kijelölt szerv útján.
 
-(3) A nemzeti kiberbiztonsági incidenskezelő központ jóváhagyásával – a honvédelmi ágazat kivételével – ágazaton belüli kiberbiztonsági incidenskezelő központ (a továbbiakban: ágazaton belüli kiberbiztonsági incidenskezelő központ) is létrehozható a kormányrendeletben meghatározottak szerint. A nemzeti kiberbiztonsági incidenskezelő központ elvégzi vagy elvégezteti az ágazaton belüli kiberbiztonsági incidenskezelő központ képességeinek felmérését és vizsgálatát, amely alapján együttműködési megállapodást kötnek. A vizsgálat során az SZTFH elnökének a 70. § (3) bekezdés b) pontja szerinti rendeletében meghatározott feltételeket is figyelembe kell venni.
+(3) A nemzeti kiberbiztonsági incidenskezelő központ jóváhagyásával – a honvédelmi ágazat kivételével – ágazaton belüli kiberbiztonsági incidenskezelő központ (a továbbiakban: ágazaton belüli kiberbiztonsági incidenskezelő központ) is létrehozható a kormányrendeletben meghatározottak szerint. A nemzeti kiberbiztonsági incidenskezelő központ elvégzi vagy elvégezteti az ágazaton belüli kiberbiztonsági incidenskezelő központ képességeinek felmérését és vizsgálatát, amely alapján együttműködési megállapodást kötnek. A vizsgálat során a 70. § (3) bekezdés b) pontja szerinti kormányrendeletben meghatározott feltételeket is figyelembe kell venni.
 
 64. § (1) A nemzeti kiberbiztonsági incidenskezelő központ ellátja:
 
@@ -1455,24 +1471,24 @@ kapcsolatos, kormányrendeletben részletezett feladatokat.
 (3) Az érintett kiberbiztonsági incidens kezelését
 
 - a) megfelelő szaktudással rendelkező foglalkoztatott alkalmazása esetén a szervezet önmaga,
-- b) a szervezet által megbízott, telephely biztonsági tanúsítvánnyal, továbbá a feladat ellátásához szükséges – az SZTFH elnökének rendeletében meghatározott – szakértelemmel és infrastrukturális feltételekkel rendelkező és az SZTFH által vezetett (4) bekezdés szerinti nyilvántartásban szereplő gazdálkodó szervezet,
+- b) a szervezet által megbízott, telephely biztonsági tanúsítvánnyal, továbbá a feladat ellátásához szükséges – a Kormány rendeletében meghatározott – szakértelemmel és infrastrukturális feltételekkel rendelkező és a kiberbiztonságért felelős miniszter által vezetett (4) bekezdés szerinti nyilvántartásban szereplő gazdálkodó szervezet,
 - c) az ágazaton belüli kiberbiztonsági incidenskezelő központ,
 - d) a nemzeti kiberbiztonsági incidenskezelő központ, vagy
 - e) honvédelmi kiberbiztonsági incidenskezelő központ
 
 végzi.
 
-(4) Az SZTFH nyilvántartást vezet a kiberbiztonsági incidens kezelésére jogosult gazdálkodó szervezetekről az SZTFH elnökének rendeletében foglalt részletes szabályok szerint.
+(4) A kiberbiztonságért felelős miniszter nyilvántartást vezet a kiberbiztonsági incidens kezelésére jogosult gazdálkodó szervezetekről a Kormány rendeletében foglalt részletes szabályok szerint.
 
 (5) A (4) bekezdés szerinti nyilvántartás tartalmazza:
 
 - a) a gazdálkodó szervezet megnevezését és székhelyét, valamint annak kijelölt kapcsolattartója természetes személyazonosító adatait, telefonszámát, és elektronikus levelezési címét,
 - b) a gazdálkodó szervezet nyilvántartásba vételének időpontját, valamint – nyilvántartásba vételekor kapott – azonosító számát,
-- c) az SZTFH elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
+- c) a Kormány rendeletében előírt további, személyes adatnak nem minősülő adatokat.
 
 (5a) A (4) bekezdés szerinti nyilvántartás az (5) bekezdés b) pontja szerinti adatok tekintetében közhiteles hatósági nyilvántartásnak minősül.
 
-(6) A (4) bekezdés szerinti nyilvántartásba történő felvételi eljárás során az SZTFH a feladat ellátásához szükséges – az SZTFH elnökének rendeletében meghatározott – szakértelem és infrastrukturális feltételek teljesülésének megállapítása érdekében bevonja a nemzeti kiberbiztonsági incidenskezelő központot.
+(6) A (4) bekezdés szerinti nyilvántartásba történő felvételi eljárás során a kiberbiztonságért felelős miniszter a feladat ellátásához szükséges – a Kormány rendeletében meghatározott – szakértelem és infrastrukturális feltételek teljesülésének megállapítása érdekében bevonja a nemzeti kiberbiztonsági incidenskezelő központot.
 
 (7) Ha az 1. § (1) bekezdés d) és e) pontja szerinti szervezet a kiberbiztonsági incidens kezelését nem maga végzi, a (4) bekezdés szerinti nyilvántartásban szereplő gazdálkodó szervezetek közül választ. Ha a kiberbiztonsági incidens kezelése meghaladja a gazdálkodó szervezet kapacitásait, a szervezet megkeresheti az ágazaton belüli kiberbiztonsági incidenskezelő központot vagy a nemzeti kiberbiztonsági incidenskezelő központot az érintett kiberbiztonsági incidens kezelése érdekében.
 
@@ -1502,7 +1518,7 @@ végzi.
 
 #### 44. A kiberbiztonságért felelős biztos
 
-72. § (1) A kiberbiztonságért felelős biztost az informatikáért felelős miniszter jelöli ki.
+72. § (1) A kiberbiztonságért felelős biztost az informatikáért felelős miniszter jelöli ki. Kijelölés hiányában a kiberbiztonságért felelős biztos feladatát az informatikáért felelős miniszter látja el.
 
 (2) A kiberbiztonságért felelős biztos felel az Európai Unió egész területén egységesen magas szintű kiberbiztonságot biztosító intézkedésekről szóló irányelv szerinti
 
@@ -1658,67 +1674,67 @@ részére végezhető.
 - 3. megfelelőségértékelés: az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 3. cikk 27. pontjában meghatározott fogalom;
 - 4. piacfelügyeleti hatóság: az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 3. cikk 33. pontjában meghatározott fogalom.
 
-80/B. § Az (EU) 2024/2847 európai parlamenti és tanácsi rendelet előírásai tekintetében bejelentő hatóságként és piacfelügyeleti hatóságként az SZTFH jár el.
+80/B. § Az (EU) 2024/2847 európai parlamenti és tanácsi rendelet előírásai tekintetében bejelentő hatóságként és piacfelügyeleti hatóságként a kiberbiztonságért felelős miniszter jár el.
 
 #### 48/B. Bejelentő hatósági tevékenység
 
 80/C. § (1) E fejezet szerinti megfelelőségértékelési tevékenységet csak olyan szervezet végezhet,
 
 - a) amely megfelel az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikk (2)–(12) bekezdése szerinti követelményeknek,
-- b) amelyet az SZTFH nyilvántartásba vett, és
+- b) amelyet a kiberbiztonságért felelős miniszter nyilvántartásba vett, és
 - c) amely esetében teljesül az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikk (5) bekezdése szerinti feltétel.
 
-(2) Az e fejezetben szabályozott megfelelőségértékelési tevékenységre, valamint az SZTFH e fejezet szerinti tevékenységére nem kell alkalmazni a megfelelőségértékelő szervezetek tevékenységéről szóló törvény rendelkezéseit.
+(2) Az e fejezetben szabályozott megfelelőségértékelési tevékenységre, valamint a kiberbiztonságért felelős miniszter e fejezet szerinti tevékenységére nem kell alkalmazni a megfelelőségértékelő szervezetek tevékenységéről szóló törvény rendelkezéseit.
 
 (3) Az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 36. cikk (1) bekezdése szerinti kijelölésre az (1) bekezdés b) pontja szerinti nyilvántartásba vétellel kerül sor.
 
-(4) A megfelelőségértékelő szervezetek (1) bekezdés b) pontja szerinti nyilvántartásba vételének feltételeire, valamint az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikk (2)–(12) bekezdése szerinti egyes követelmények teljesítésére vonatkozó részletes szabályokat, ezek igazolásának módját, továbbá a nyilvántartásba vételi eljárás rendjét az SZTFH elnöke rendeletben határozza meg.
+(4) A megfelelőségértékelő szervezetek (1) bekezdés b) pontja szerinti nyilvántartásba vételének feltételeire, valamint az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikk (2)–(12) bekezdése szerinti egyes követelmények teljesítésére vonatkozó részletes szabályokat, ezek igazolásának módját, továbbá a nyilvántartásba vételi eljárás rendjét a Kormány rendeletben határozza meg.
 
-(5) Az SZTFH mint bejelentő hatóság eljárása során a sommás eljárás kizárt.
+(5) A kiberbiztonságért felelős miniszter mint bejelentő hatóság eljárása során a sommás eljárás kizárt.
 
-(6) Az SZTFH mint bejelentő hatóság ügyintézési határideje 120 nap.
+(6) A kiberbiztonságért felelős miniszter mint bejelentő hatóság ügyintézési határideje 120 nap.
 
-80/D. § (1) Az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikke szerinti összeférhetetlenségi követelmények megsértését bárki bejelentheti az SZTFH-nak.
+80/D. § (1) Az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikke szerinti összeférhetetlenségi követelmények megsértését bárki bejelentheti a kiberbiztonságért felelős miniszternek.
 
-(2) Az (1) bekezdés szerinti bejelentést az SZTFH kivizsgálja. Ha a bejelentés megalapozott, továbbá ha az összeférhetetlenséget saját hatáskörben maga észleli, az SZTFH haladéktalanul értesíti a bejelentett szervezetet, amely az értesítés kézhezvételét követően haladéktalanul köteles felfüggeszteni az összeférhetetlenséggel érintett tevékenységet.
+(2) Az (1) bekezdés szerinti bejelentést a kiberbiztonságért felelős miniszter kivizsgálja. Ha a bejelentés megalapozott, továbbá ha az összeférhetetlenséget saját hatáskörben maga észleli, a kiberbiztonságért felelős miniszter haladéktalanul értesíti a bejelentett szervezetet, amely az értesítés kézhezvételét követően haladéktalanul köteles felfüggeszteni az összeférhetetlenséggel érintett tevékenységet.
 
-(3) Ha a bejelentett szervezet az összeférhetetlenség fennállását maga észleli, az észlelést követően haladéktalanul köteles azt bejelenteni az SZTFH-nak és felfüggeszteni az összeférhetetlenséggel érintett tevékenységet.
+(3) Ha a bejelentett szervezet az összeférhetetlenség fennállását maga észleli, az észlelést követően haladéktalanul köteles azt bejelenteni a kiberbiztonságért felelős miniszternek és felfüggeszteni az összeférhetetlenséggel érintett tevékenységet.
 
-(4) A bejelentett szervezet köteles tájékoztatni az SZTFH-t az összeférhetetlenség megszüntetésére tett vagy tervezett intézkedéseiről a (2) bekezdés szerinti esetben az SZTFH értesítésének kézhezvételétől számított, a (3) bekezdés szerinti esetben pedig a saját bejelentésétől számított huszonegy napon belül.
+(4) A bejelentett szervezet köteles tájékoztatni a kiberbiztonságért felelős minisztert az összeférhetetlenség megszüntetésére tett vagy tervezett intézkedéseiről a (2) bekezdés szerinti esetben a kiberbiztonságért felelős miniszter értesítésének kézhezvételétől számított, a (3) bekezdés szerinti esetben pedig a saját bejelentésétől számított huszonegy napon belül.
 
-(5) Az SZTFH az összeférhetetlenség megszüntetésére tett intézkedésekről szóló tájékoztatás kézhezvételétől számított nyolc napon belül dönt az intézkedések megfelelőségéről. Ha az összeférhetetlenség megszüntetése biztosított, a bejelentett szervezet az SZTFH döntése alapján a tevékenységet folytathatja, ellenkező esetben az SZTFH megszüntethető összeférhetetlenség esetén az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést felfüggeszti, a meg nem szüntethető összeférhetetlenség esetén visszavonja.
+(5) A kiberbiztonságért felelős miniszter az összeférhetetlenség megszüntetésére tett intézkedésekről szóló tájékoztatás kézhezvételétől számított nyolc napon belül dönt az intézkedések megfelelőségéről. Ha az összeférhetetlenség megszüntetése biztosított, a bejelentett szervezet a kiberbiztonságért felelős miniszter döntése alapján a tevékenységet folytathatja, ellenkező esetben a kiberbiztonságért felelős miniszter megszüntethető összeférhetetlenség esetén az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést felfüggeszti, a meg nem szüntethető összeférhetetlenség esetén visszavonja.
 
-(6) Az SZTFH az összeférhetetlenségi követelmények megsértésével végzett megfelelőségértékelési tevékenységek eredményének, továbbá az így kiadott tanúsítványok visszavonására kötelezi a kijelölt szervezetet. Nem kell alkalmazni ezt a rendelkezést, ha az összeférhetetlenség a megfelelőségértékelési tevékenységet elvégző munkavállaló vagy a bejelentett szervezettel munkavégzésre irányuló egyéb jogviszonyban álló személy vonatkozásában állt fenn, azonban a bejelentett szervezet más, összeférhetetlenséggel nem érintett munkavállalója vagy vele munkavégzésre irányuló egyéb jogviszonyban álló ilyen személy által harminc napon belül elvégzett megfelelőségértékelés azonos eredményre vezetett.
+(6) A kiberbiztonságért felelős miniszter az összeférhetetlenségi követelmények megsértésével végzett megfelelőségértékelési tevékenységek eredményének, továbbá az így kiadott tanúsítványok visszavonására kötelezi a kijelölt szervezetet. Nem kell alkalmazni ezt a rendelkezést, ha az összeférhetetlenség a megfelelőségértékelési tevékenységet elvégző munkavállaló vagy a bejelentett szervezettel munkavégzésre irányuló egyéb jogviszonyban álló személy vonatkozásában állt fenn, azonban a bejelentett szervezet más, összeférhetetlenséggel nem érintett munkavállalója vagy vele munkavégzésre irányuló egyéb jogviszonyban álló ilyen személy által harminc napon belül elvégzett megfelelőségértékelés azonos eredményre vezetett.
 
-80/E. § (1) Az SZTFH nyilvántartja és kezeli
+80/E. § (1) A kiberbiztonságért felelős miniszter nyilvántartja és kezeli
 
-- a) a megfelelőségértékelő vagy a bejelentett szervezet és annak kijelölt kapcsolattartója azonosításához szükséges adatokat, elérhetőségét, valamint az SZTFH elnökének rendeletében meghatározott követelmények teljesülését alátámasztó dokumentumokat,
+- a) a megfelelőségértékelő vagy a bejelentett szervezet és annak kijelölt kapcsolattartója azonosításához szükséges adatokat, elérhetőségét, valamint a Kormány rendeletében meghatározott követelmények teljesülését alátámasztó dokumentumokat,
 - b) a megfelelőségértékelő vagy a bejelentett szervezet nyilvántartásba vételének és nyilvántartásból való törlésének időpontját, és nyilvántartási számát,
 - c) a nyilvántartásból való törlés indokát,
 - d) az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentés időpontját,
 - e) az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 44. cikk (1) bekezdése szerinti azonosító számot,
-- f) annak tényét, ha az SZTFH az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést korlátozta, felfüggesztette vagy visszavonta, valamint e döntés időpontját,
+- f) annak tényét, ha a kiberbiztonságért felelős miniszter az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést korlátozta, felfüggesztette vagy visszavonta, valamint e döntés időpontját,
 - g) azon megfelelőségértékelési modult vagy modulokat, amely tekintetében a bejelentett szervezet megfelelőségértékelési eljárást folytathat,
 - h) a bejelentett szervezet által kiadott tanúsítvány adatait,
 - i) a tanúsítványok kiállításának elutasításával, hatályának korlátozásával, felfüggesztésével és a visszavonásával kapcsolatos információkat,
 - j) a benyújtott panaszokkal kapcsolatos adatokat, dokumentumokat,
-- k) az SZTFH elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
+- k) a Kormány rendeletében előírt további, személyes adatnak nem minősülő adatokat.
 
 (2) Az (1) bekezdés szerinti nyilvántartás az (1) bekezdés b) és f) pontja szerinti adatok tekintetében közhiteles hatósági nyilvántartás.
 
-(3) Az (1) bekezdés szerinti adatok kezelésének célja a megfelelőségértékelő szervezetekkel és a bejelentett szervezetekkel kapcsolatos információk naprakészen tartása, valamint az SZTFH ellenőrzési és nyomonkövetési tevékenységének ellátása.
+(3) Az (1) bekezdés szerinti adatok kezelésének célja a megfelelőségértékelő szervezetekkel és a bejelentett szervezetekkel kapcsolatos információk naprakészen tartása, valamint a kiberbiztonságért felelős miniszter ellenőrzési és nyomonkövetési tevékenységének ellátása.
 
-(4) A megfelelőségértékelő szervezet vagy a bejelentett szervezet az (1) bekezdés szerinti adatokat az adatok rendelkezésre állásától, valamint az adatok változását a változás bekövetkezésétől számított 8 napon belül megküldi az SZTFH részére a nyilvántartásba vétel érdekében.
+(4) A megfelelőségértékelő szervezet vagy a bejelentett szervezet az (1) bekezdés szerinti adatokat az adatok rendelkezésre állásától, valamint az adatok változását a változás bekövetkezésétől számított 8 napon belül megküldi a kiberbiztonságért felelős miniszter részére a nyilvántartásba vétel érdekében.
 
-(5) Az SZTFH a honlapján közzéteszi a bejelentett szervezet megnevezését, székhelyének címét, elektronikus levelezési címét és telefonszámát, valamint az (1) bekezdés b), e) és g) pontja szerinti adatait.
+(5) A kiberbiztonságért felelős miniszter a honlapján közzéteszi a bejelentett szervezet megnevezését, székhelyének címét, elektronikus levelezési címét és telefonszámát, valamint az (1) bekezdés b), e) és g) pontja szerinti adatait.
 
-(6) Ha a bejelentett szervezet az e fejezet szerinti megfelelőségértékelési tevékenységet már nem végez, akkor az SZTFH a rá vonatkozó (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést haladéktalanul visszavonja.
+(6) Ha a bejelentett szervezet az e fejezet szerinti megfelelőségértékelési tevékenységet már nem végez, akkor a kiberbiztonságért felelős miniszter a rá vonatkozó (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést haladéktalanul visszavonja.
 
-(7) Ha az SZTFH az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést visszavonja, vagy az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikk (5) bekezdése szerinti feltétel nem teljesül, az SZTFH az érintett bejelentett vagy megfelelőségértékelő szervezet (1) bekezdés szerinti adatait az e körülmények bekövetkezését követő öt év elteltével törli a nyilvántartásból.
+(7) Ha a kiberbiztonságért felelős miniszter az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikke szerinti bejelentést visszavonja, vagy az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 43. cikk (5) bekezdése szerinti feltétel nem teljesül, a kiberbiztonságért felelős miniszter az érintett bejelentett vagy megfelelőségértékelő szervezet (1) bekezdés szerinti adatait az e körülmények bekövetkezését követő öt év elteltével törli a nyilvántartásból.
 
-(8) Ha az (1) bekezdés szerinti adatok változását a bejelentett vagy megfelelőségértékelő szervezet bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot az SZTFH az adat változása bejegyzését követő öt év elteltével a nyilvántartásból törli.
+(8) Ha az (1) bekezdés szerinti adatok változását a bejelentett vagy megfelelőségértékelő szervezet bejelenti, a nyilvántartásban a változás bejegyzését megelőzően szereplő adatot a kiberbiztonságért felelős miniszter az adat változása bejegyzését követő öt év elteltével a nyilvántartásból törli.
 
-80/F. § (1) A bejelentett szervezet az e fejezet szerinti megfelelőségértékelési tevékenységéről évente jelentést készít, amelyet az SZTFH elnökének rendeletében meghatározott tartalommal, határidőben és módon nyújt be az SZTFH részére.
+80/F. § (1) A bejelentett szervezet az e fejezet szerinti megfelelőségértékelési tevékenységéről évente jelentést készít, amelyet a Kormány rendeletében meghatározott tartalommal, határidőben és módon nyújt be a kiberbiztonságért felelős miniszter részére.
 
 (2) A bejelentett szervezet közvetlenül vagy kijelölt képviselőjén keresztül részt vesz az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 51. cikk (1) bekezdése szerinti csoport munkájában.
 
@@ -1755,8 +1771,8 @@ részére végezhető.
 - 10. a kiberbiztonsági hatóság által kiszabható bírság mértékét, megállapításának szempontrendszerét, valamint a bírság megfizetése módjának részletes eljárási szabályait;
 - 11. a tanúsító hatóság által kiszabható bírság mértékét, megállapításának szempontrendszerét, valamint a bírság megfizetése módjának részletes eljárási szabályait;
 - 12. a 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság feladatának, a tanúsító hatósági tevékenység eljárásrendjének, az engedélyezési eljárásnak, a hatósági ellenőrzésnek, a nyilvántartás vezetésének részletes szabályait, valamint a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a megfelelőségi jelölés elhelyezésére vonatkozó szabályokat;
-- 13. a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében a megfelelőségi önértékelésre, a tanúsítási eljárásra, nemzeti kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetekkel szemben támasztott követelményekre, európai kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetek nyilvántartásba vételének feltételeire, valamint a megfelelőségértékelő szervezetek kötelezettségeire és tevékenységére vonatkozó részletes szabályokat;
-- 14. a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében a nemzeti kiberbiztonsági tanúsítási rendszerekre figyelemmel a tanúsítási rendszereket;
+- 13. a megfelelőségi önértékelésre, a tanúsítási eljárásra, nemzeti kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetekkel szemben támasztott követelményekre, európai kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetek nyilvántartásba vételének feltételeire, valamint a megfelelőségértékelő szervezetek kötelezettségeire és tevékenységére vonatkozó részletes szabályokat, valamint a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében az e pont szerinti tárgykörökre vonatkozó eltérő szabályokat;
+- 14. a nemzeti kiberbiztonsági tanúsítási rendszereket, valamint ezekre figyelemmel a tanúsítási rendszereket, valamint a hadiipari kutatás, fejlesztés, gyártás és kereskedelem tekintetében az eltérő szabályokat;
 - 15. a sérülékenységvizsgálat végrehajtására vonatkozó részletszabályokat, az egyes sérülékenységvizsgálati módszereket, az állásfoglalás tartalmi elemeit;
 - 16. a nemzeti kiberbiztonsági incidenskezelő központ, valamint a honvédelmi kiberbiztonsági incidenskezelő központ feladat- és hatáskörét, feladatai ellátásának részletes szabályait;
 - 17. az ágazaton belüli kiberbiztonsági incidenskezelő központ létrehozatalára vonatkozó részletes szabályokat;
@@ -1769,6 +1785,19 @@ részére végezhető.
 - 24. a Nemzeti Kiberbiztonsági Munkacsoport és annak működését támogató testületek létrehozásával, működtetésével kapcsolatos szabályokat, feladat- és hatásköröket, valamint
 - 25. a 76. § (1) bekezdése szerinti szervek közötti és a 76. § (3) bekezdése szerinti szervezetekkel való együttműködés, valamint az Európai Bizottság és az ENISA részére történő tájékoztatás és adatszolgáltatás rendjére vonatkozó részletes szabályokat,
 - 26. a nemzeti koordinációs központ feladat- és hatáskörére, eljárására, valamint a nyilvántartásra vonatkozó részletes szabályokat.
+- 27. az auditorok nyilvántartásba vételi eljárásának rendjét, és az auditorral szemben támasztott követelményeket,
+- 28. a kiberbiztonsági audit lefolytatásának rendjét,
+- 29. az 1. § (1) bekezdés d) és e) pontja szerinti szervezetek, illetve az auditorok vonatkozásában a kiberbiztonsági felügyelet és feladatellátás, továbbá a hatósági ellenőrzés lefolytatásának részletes szabályait,
+- 30. az 1. § (1) bekezdés b), d) és e) pontja szerinti szervezeteknek a 29. § (1) bekezdés a) pontja szerinti kiberbiztonsági felügyeleti hatósági nyilvántartásba vételének rendjét, valamint a nyilvántartás személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat,
+- 31. az 1. § (1) bekezdés d) és e) pontja szerinti szervezetek esetében az információbiztonsági felügyelő személyével szembeni követelményeket, a kirendelésére, jogosítványaira, feladataira vonatkozó részletes szabályokat,
+- 32. a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet nyilvántartásba vételére, a nyilvántartás személyes adatot nem tartalmazó adattartalmára, valamint a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet ellenőrzésére vonatkozó részletes szabályokat,
+- 33. a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet informatikai rendszerelemei zártsága tanúsítására vonatkozó részletes szabályokat,
+- 34. a tanúsító szervezet nyilvántartásba vételére, a nyilvántartás személyes adatot nem tartalmazó adattartalmára, valamint a tanúsító szervezet ellenőrzésére vonatkozó részletes szabályokat,
+- 35. a 45. § (1) bekezdés b) pontja szerinti tanúsító hatósági tevékenység kivételével a tanúsító hatósági tevékenység eljárásrendjének, az engedélyezési eljárásnak, a hatósági ellenőrzésnek, a nyilvántartás vezetésének részletes szabályait és a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a megfelelőségi jelölés elhelyezésére vonatkozó szabályokat,
+- 36. a megfelelőségértékelő szervezetek 80/C. § (1) bekezdés b) pontja szerinti nyilvántartásba vételének feltételeire, valamint az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikk (2)–(12) bekezdése szerinti egyes követelmények teljesítésére vonatkozó részletes szabályokat, ezek igazolásának módját, továbbá a nyilvántartásba vételi eljárás rendjét és a nyilvántartás törvényben nem szabályozott személyes adatnak nem minősülő adattartalmát,
+- 37. a 80/F. § (1) bekezdése szerinti jelentés tartalmi követelményeit, benyújtásának idejét és módját,
+- 38. a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezetek és személyek nyilvántartásba vételének részletes szabályait, a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet,
+- 39. a kiberbiztonsági incidensek kezelésére jogosult gazdálkodó szervezetek nyilvántartásba vételének részletes szabályait, a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet.
 
 (3) Felhatalmazást kap az informatikáért felelős miniszter, hogy rendeletben meghatározza
 
@@ -1777,35 +1806,32 @@ részére végezhető.
 - c) a – 11. § (3) bekezdés b) pontjában megjelölt szervezetek vonatkozásában – az elektronikus információs rendszer biztonságáért felelős személyeknél a feladatellátásához szükséges végzettséget, a szakképzettségeknek a 75. § (1) bekezdése szerinti nemzeti koordinációs központ általi közzétételi rendjét, vagy az elfogadható szakmai tapasztalatot, valamint – az 1. § (1) bekezdés a)–c) pontja szerinti szervezetek vonatkozásában – az információbiztonsági felügyelő feladatellátásához szükséges végzettséget, továbbképzési kötelezettséget és szakmai gyakorlatot és a szakképzettségeknek a 75. § (1) bekezdése szerinti nemzeti koordinációs központ általi közzétételi rendjét,
 - d) a kötelezően alkalmazandó nemzeti vagy európai kiberbiztonsági tanúsítási rendszer alapján tanúsított IKT-termékeket, IKT-szolgáltatásokat vagy IKT-folyamatokat, valamint az ezek alkalmazására kötelezett, 1. § (1) bekezdés a)–c) és f) pontja szerinti szervezeteket.
 
-(4) Az informatikáért felelős miniszter a (3) bekezdés a) pontja szerinti rendeletet az SZTFH elnöke véleményének kikérését követően adja ki.
+(4) Az informatikáért felelős miniszter a (3) bekezdés a) pontja szerinti rendeletet a kiberbiztonságért felelős miniszter véleményének kikérését követően adja ki.
 
 (5) Felhatalmazást kap a honvédelemért felelős miniszter, hogy rendeletben meghatározza az adópolitikáért felelős miniszterrel egyetértésben a 45. § (1) bekezdés b) pontja szerinti tanúsító hatóság eljárásáért fizetendő igazgatási szolgáltatási díj mértékét, a díjak beszedésével, megosztásával, kezelésével, nyilvántartásával és visszatérítésével kapcsolatos részletes szabályokat.
 
-(6) Felhatalmazást kap az SZTFH elnöke, hogy rendeletben meghatározza
+(6) Felhatalmazást kap a kiberbiztonságért felelős miniszter, hogy rendeletben meghatározza
 
 - a) a kiberbiztonsági felügyeleti díj mértékét, megfizetésére vonatkozó rendelkezéseket,
-- b) az auditorok nyilvántartásba vételi eljárásának rendjét, és az auditorral szemben támasztott követelményeket,
-- c) a kiberbiztonsági audit lefolytatásának rendjét, valamint a kiberbiztonsági audit – általános forgalmi adó nélkül számított – legmagasabb díját,
-- d) az 1. § (1) bekezdés d) és e) pontja szerinti szervezetek, illetve az auditorok vonatkozásában a kiberbiztonsági felügyelet és feladatellátás, továbbá a hatósági ellenőrzés lefolytatásának részletes szabályait,
-- e) az 1. § (1) bekezdés b), d) és e) pontja szerinti szervezeteknek a 29. § (1) bekezdés a) pontja szerinti kiberbiztonsági felügyeleti hatósági nyilvántartásba vételének rendjét, valamint a nyilvántartás személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat,
-- f) az 1. § (1) bekezdés d) és e) pontja szerinti szervezetek esetében az információbiztonsági felügyelő személyével szembeni követelményeket, a kirendelésére, jogosítványaira, feladataira vonatkozó részletes szabályokat,
+- b)
+- c) a kiberbiztonsági audit – általános forgalmi adó nélkül számított – legmagasabb díját,
+- d)
+- e)
+- f)
 - g) a poszt-kvantumtitkosítás alkalmazására kötelezett szervezeteket,
-- h) a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet nyilvántartásba vételére, a nyilvántartás személyes adatot nem tartalmazó adattartalmára, valamint a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet ellenőrzésére vonatkozó részletes szabályokat,
-- i) a poszt-kvantumtitkosítás alkalmazást nyújtó szervezet informatikai rendszerelemei zártsága tanúsítására vonatkozó részletes szabályokat,
-- j) a tanúsító szervezet nyilvántartásba vételére, a nyilvántartás személyes adatot nem tartalmazó adattartalmára, valamint a tanúsító szervezet ellenőrzésére vonatkozó részletes szabályokat,
-- k) a 45. § (1) bekezdés b) pontja szerinti tanúsító hatósági tevékenység kivételével a tanúsító hatósági tevékenység eljárásrendjének, az engedélyezési eljárásnak, a hatósági ellenőrzésnek, a nyilvántartás vezetésének részletes szabályait és a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a megfelelőségi jelölés elhelyezésére vonatkozó szabályokat,
-- l) – a hadiipari kutatás, fejlesztés, gyártás és kereskedelem kivételével – a megfelelőségi önértékelésre, a tanúsítási eljárásra, nemzeti kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetekkel szemben támasztott követelményekre, európai kiberbiztonsági tanúsítási rendszer esetében a megfelelőségértékelő szervezetek nyilvántartásba vételének feltételeire, valamint a megfelelőségértékelő szervezetek kötelezettségeire és azok tevékenységére vonatkozó részletes szabályokat,
-- m) a hadiipari kutatás, fejlesztés, gyártás és kereskedelem kivételével a nemzeti kiberbiztonsági tanúsítási rendszereket,
+- h)
+- i)
+- j)
+- k)
+- l)
+- m)
 - n) a kötelezően alkalmazandó nemzeti vagy európai kiberbiztonsági tanúsítási rendszer alapján tanúsított IKT-termékeket, IKT-szolgáltatásokat vagy IKT-folyamatokat, valamint az ezek alkalmazására kötelezett, 1. § (1) bekezdés d) és e) pontja szerinti szervezeteket.
-- o) a megfelelőségértékelő szervezetek 80/C. § (1) bekezdés b) pontja szerinti nyilvántartásba vételének feltételeire, valamint az (EU) 2024/2847 európai parlamenti és tanácsi rendelet 39. cikk (2)–(12) bekezdése szerinti egyes követelmények teljesítésére vonatkozó részletes szabályokat, ezek igazolásának módját, továbbá a nyilvántartásba vételi eljárás rendjét és a nyilvántartás törvényben nem szabályozott személyes adatnak nem minősülő adattartalmát,
-- p) a 80/F. § (1) bekezdése szerinti jelentés tartalmi követelményeit, benyújtásának idejét és módját.
+- o)
+- p)
 
-(7) Felhatalmazást kap az SZTFH elnöke, hogy rendeletben meghatározza
+(7) Felhatalmazást kap a kiberbiztonságért felelős miniszter, hogy – az adópolitikáért felelős miniszterrel egyetértésben – rendeletben meghatározza a 45. § (1) bekezdés a) pontja szerinti tanúsító hatóság eljárásáért fizetendő igazgatási szolgáltatási díj mértékét, a díjak beszedésével, megosztásával, kezelésével, nyilvántartásával és visszatérítésével kapcsolatos részletes szabályokat.
 
-- a) a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezetek és személyek nyilvántartásba vételének részletes szabályait, a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet, valamint
-- b) a kiberbiztonsági incidensek kezelésére jogosult gazdálkodó szervezetek nyilvántartásba vételének részletes szabályait, a nyilvántartás személyes adatot nem tartalmazó adattartalmát, valamint a tevékenység végzéséhez szükséges infrastrukturális feltételeket és szakértelmet.
-
-(8) Az SZTFH elnöke a (7) bekezdés szerinti rendeletet az informatikáért felelős miniszter véleményének kikérését követően adja ki.
+(8)
 
 #### 50. Hatályba léptető rendelkezések
 
@@ -1852,7 +1878,7 @@ részére végezhető.
 
 (2) A létfontosságú rendszerek és létesítmények azonosításáról, kijelöléséről és védelméről szóló 2012. évi CLXVI. törvény alapján kijelölt létfontosságú rendszerelem üzemeltetője a Kszetv.-ben, illetve a Vbö.-ben meghatározott kijelölési eljárásban hozott döntés véglegessé válásáig e törvény alkalmazásában kritikus szervezetnek minősül.
 
-89. § (1) Az az 1. § (1) bekezdés b), d) vagy e) pontja szerinti szervezet, amely 2024. december 31. napján az SZTFH által a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 26. § (1) bekezdése szerint vezetett nyilvántartásban érintett szervezetként szerepel, nem köteles a 8. § (5) bekezdése szerinti bejelentés megtételére, a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 26. § (1) bekezdése szerinti nyilvántartásban szereplő adatait az SZTFH a 29. § (1) bekezdés a) pontja szerinti nyilvántartás részeként kezeli. A 29. § (1) bekezdés a) pont ae) alpontja szerinti adatokat 2025. február 15. napjáig kell bejelenteni az SZTFH részére.
+89. § (1)
 
 (1a) Az 1. § (1) bekezdés b) pontja szerinti azon szervezet, amely egyúttal a 2. és 3. melléklet szerinti szervezet is, valamint az 1. § (1) bekezdés d) pontja és – a kis- és középvállalkozásokról, fejlődésük támogatásáról szóló törvény szerinti mikrovállalkozás kivételével – az 1. § (1) bekezdés e) pontja szerinti szervezet, amely 2025. január 1-je előtt megkezdte működését, a 16. § (2) bekezdés a) pontja szerinti kötelezettséget legkésőbb 2025. augusztus 31-ig köteles teljesíteni.
 
@@ -1860,25 +1886,66 @@ részére végezhető.
 
 (3) Az a gazdálkodó szervezet, amely a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 26. § (1) bekezdése szerint vezetett nyilvántartásban érintett szervezetként szerepel, és 2024. december 31. napjáig a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 20. § (1) bekezdése szerint az elektronikus információs rendszereinek, valamint az azon tárolt, továbbított vagy feldolgozott adatoknak a biztonsági osztályba sorolását elvégezte, nem köteles a 10. § (1) bekezdése alapján ismételten elvégezni a biztonsági osztályba sorolást.
 
-(4) Az a gazdálkodó szervezet, amely 2024. december 31. napján a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 23. § (6) bekezdése szerinti nyilvántartásban auditorként szerepel, nem köteles ismételten kérni nyilvántartásba vételét, a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 23. § (6) bekezdése szerinti nyilvántartásban szereplő adatait az SZTFH a 21. § (3) bekezdése szerinti nyilvántartás részeként kezeli.
+(4)
 
-(5) Az a szervezet, amely 2024. december 31. napján a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 14. § (1) bekezdése szerinti nyilvántartásban megfelelőségértékelő szervezetként szerepel, nem köteles ismételten kérni nyilvántartásba vételét, a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 14. § (1) bekezdés c)–e), g)–j) és l) pontja szerinti adatait az SZTFH a 48. § (1) bekezdése szerinti nyilvántartás részeként kezeli.
+(5)
 
-(6) A kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény 14. § (1) bekezdése szerinti nyilvántartásban 2024. december 31. napján szereplő – (7) bekezdés szerinti adatok körébe nem tartozó – adatokat nem kell ismételten bejelenteni, azokat az SZTFH a 48. § (1) bekezdése szerinti nyilvántartás részeként kezeli.
+(6)
 
-(7) Az e törvény hatálybalépésekor a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény alapján folyamatban lévő hatósági eljárásokat az SZTFH a kiberbiztonsági tanúsításról és a kiberbiztonsági felügyeletről szóló 2023. évi XXIII. törvény rendelkezéseinek alkalmazásával folytatja le azzal, hogy az e törvény hatálybalépésétől számított 30 napon belül az SZTFH jogosult hiánypótlást kibocsátani. Az eljárás eredményeként e törvény szerint nyilvántartandó adatokat az SZTFH az e törvény szerinti nyilvántartásokba jegyzi be.
+(7)
 
-(8) Az a szervezet, amely 2024. december 31. napján a sérülékenységvizsgálat lefolytatásának szabályairól szóló kormányrendelet szerinti, a sérülékenységvizsgálat lefolytatására jogosult gazdálkodó szervezetekről vezetett nyilvántartásban szerepel, nem köteles ismételten kérni nyilvántartásba vételét, a nyilvántartásban szereplő adatait az SZTFH – az Alkotmányvédelmi Hivatal adatszolgáltatása alapján – az 57. § (1) bekezdés c) pontja szerinti nyilvántartás részeként kezeli.
+(8)
 
-(9) Az 57. § (1) bekezdés c) pontja szerinti nyilvántartásba a (8) bekezdés alapján bejegyzett szervezet az e törvényben és az e törvény végrehajtására kiadott jogszabályban a nyilvántartásba vétel feltételeként meghatározott követelmények teljesítését 2025. július 31. napjáig igazolja az SZTFH részére. Az igazolás elmulasztása esetén az SZTFH törli a szervezetet a nyilvántartásából.
+(9)
 
-#### 52. Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
+89/A. § A Szabályozott Tevékenységek Felügyeleti Hatóságának (a továbbiakban: SZTFH) vagy az SZTFH elnökének az egyes közigazgatási tárgyú és kapcsolódó törvények kormányzati szerkezetátalakítással összefüggő módosításáról szóló 2026. évi CX. törvénnyel (a továbbiakban: Módtv.) a kiberbiztonságért felelős miniszterhez vagy a kiberbiztonságért felelős miniszter által vezetett minisztériumhoz (a továbbiakban: Minisztérium) átkerülő feladat- és hatáskörei tekintetében – az ellátásukhoz kapcsolódó egyéb feladatokra, jogosultságokra és kötelezettségekre kiterjedően – az SZTFH vagy az SZTFH elnökének jogutódja a kiberbiztonságért felelős miniszter, valamint a Minisztérium.
 
-90. § (1) A 93. § az Alaptörvény 46. cikk (6) bekezdése alapján sarkalatosnak minősül.
+89/B. § (1) Az SZTFH-nak a 89/A. § szerint átkerülő feladat- és hatásköröket ellátó szervezeti egységénél a különleges jogállású szervekről és az általuk foglalkoztatottak jogállásáról szóló 2019. évi CVII. törvény (a továbbiakban: Küt.) alapján közszolgálati jogviszonyban foglalkoztatott személy (a továbbiakban: érintett) jogviszonya 2027. január 1-jével a Módtv. erejénél fogva a kormányzati igazgatásról szóló 2018. évi CXXV. törvény (a továbbiakban: Kit.) 79. §-a szerinti kormányzati szolgálati jogviszonnyá alakul át azzal, hogy
 
-(2) A 97. § az Alaptörvény IX. cikk (6) bekezdése alapján sarkalatosnak minősül.
+- a) a jogviszonyt folyamatosnak kell tekinteni,
+- b) próbaidő nem köthető ki,
+- c) az érintett 2026. december 31. napján meglévő szabadságát 2027. június 30-ig ki kell adni és
+- d) az érintett illetménye nem lehet kevesebb annál, mint amekkora összegre köztisztviselőként a közszolgálati munkaszerződése alapján 2026. december 31-én jogosult volt.
 
-(3) A 118–121. § és a 123. § az Alaptörvény 23. cikk (4) bekezdése alapján sarkalatosnak minősül.
+(2) A jogviszony átalakulásáról és a kinevezési okmány tervezett tartalmáról az érintettet a Minisztérium 2027. január 10-ig írásban tájékoztatja. Az érintettet 2027. január 20-áig írásban benyújtott kérelmére a Küt. 29. § (8) bekezdésének alkalmazásával – a kinevezésmódosítást megelőző illetménye alatt a 2026. december 31-én irányadó illetményét értve – fel kell menteni.
+
+(3) Az (1) bekezdéstől eltérően az érintett közszolgálati jogviszonya nem alakul át a Kit. 79. §-a szerinti kormányzati szolgálati jogviszonnyá, ha 2026. december 31. előtt kötött megállapodás, illetve valamelyik fél 2026. december 31. előtt tett egyoldalú jognyilatkozata alapján e törvénynek a Módtv.-nyel megállapított rendelkezéseinek hatálybalépését követően szűnik meg a jogviszony.
+
+(4) Az e törvénynek a Módtv.-nyel megállapított rendelkezéseinek hatálybalépése a 2026. december 31. napján fennálló jogviszonyból eredő igények elévülését nem szakítja meg.
+
+89/C. § (1) Az SZTFH elnöke 2027. január 31. napjáig átadja a kiberbiztonságért felelős miniszter részére a központi államigazgatási szervekről, valamint a Kormány tagjai és az államtitkárok jogállásáról szóló 2010. évi XLIII. törvény 5/A. §-a szerinti átadás-átvételi eljárás keretében a kiberbiztonságért felelős miniszterhez a Módtv.-nyel átkerülő feladatokkal kapcsolatos valamennyi iratot, dokumentumot, közhiteles és egyéb nyilvántartást, ideértve különösen a Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII. törvény 1. § (1) bekezdés 5., 6., 8. pontja, 3. § (6) és (9) bekezdése, 13. § y) pontja, 13/A. § 2. és 3. pontja, valamint a légiközlekedésről szóló 1995. évi XCVII. törvény 3/C. § (14) bekezdése, a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény 9. § (4c)–(4e) bekezdése szerinti feladatok ellátása során keletkezett dokumentumokat, felállított közhiteles és egyéb nyilvántartásokat, kapcsolódó dokumentumokat, a lefolytatott és folyamatban lévő hatósági ügyekkel összefüggésben keletkezett iratokat, kapcsolódó esetleges peres iratokat, valamint az egyes eljárásokkal kapcsolatos iratmintákat.
+
+(2) Az a szervezet vagy személy, amely 2026. december 31. napján az SZTFH által vezetett (1) bekezdés szerinti nyilvántartásban szerepel, nem köteles ismételten kérni nyilvántartásba vételét, valamint az (1) bekezdés szerinti nyilvántartásban szereplő adatokat nem kell ismételten bejelentenie.
+
+(3) A feladatátadással kapcsolatos részletes rendelkezéseket az SZTFH és a kiberbiztonságért felelős miniszter közötti átadás-átvételi megállapodás rögzíti.
+
+(4) A jogok és kötelezettségek átszállása az SZTFH-val szemben fennálló követeléseket nem teszi lejárttá, és arra való hivatkozással szerződésszegési igényt vagy biztosíték nyújtására vonatkozó igényt nem lehet érvényesíteni.
+
+(5) A kiberbiztonságért felelős miniszterhez a Módtv.-nyel átkerülő feladatokhoz kapcsolódóan a 2027. január 1-je előtt indult, folyamatban lévő közbeszerzési eljárásokban az SZTFH helyébe a kiberbiztonságért felelős miniszter lép.
+
+(6) A kiberbiztonságért felelős miniszterhez a Módtv.-nyel átkerülő feladatokhoz kapcsolódóan a 2027. január 1-jén folyamatban lévő
+
+- a) peres és nemperes eljárásokban,
+- b) hatósági ügyekben,
+- c) kiberbiztonsági felügyeleti eljárásokban
+
+az SZTFH helyébe a kiberbiztonságért felelős miniszter lép.
+
+(7) A kiberbiztonságért felelős miniszterhez a Módtv.-nyel átkerülő feladatokhoz kapcsolódóan az SZTFH által 2027. január 1-jét megelőzően hozott hatósági döntéssel szemben közigazgatási per megindítására irányuló keresetet 2027. január 1-jét követően a kiberbiztonságért felelős miniszter ellen kell benyújtani.
+
+(8) A kiberbiztonságért felelős miniszterhez a Módtv.-nyel átkerülő feladatokhoz kapcsolódóan az SZTFH által kötött együttműködési megállapodás, valamint nemzetközi szervezetben 2026. december 31-én fennálló tagság tekintetében az SZTFH szerződő fél vagy tag vonatkozásában 2027. január 1-jétől a kiberbiztonságért felelős miniszter jogosult eljárni. A kiberbiztonságért felelős miniszter köteles 2027. február 28. napjáig tájékoztatni az együttműködési megállapodásokban részes feleket és a szervezeteket arról, hogy a megállapodással érintett jogviszony és tagsági jogviszony tekintetében az SZTFH helyett a kiberbiztonságért felelős miniszter jogosult eljárni.
+
+(9) Nem jelenti az adótitok és üzleti titok sérelmét, ha az SZTFH a kiberbiztonságért felelős miniszter számára ezen titokkörbe eső adatokat ad át a Módtv.-nyel átkerülő feladatok ellátása érdekében.
+
+(10) Ha az SZTFH elnöke által a Szabályozott Tevékenységek Felügyeleti Hatóságáról szóló 2021. évi XXXII. törvény 13. § y) pontjának, 13/A. § 2. és 3. pontjának, az elektronikus hírközlésről szóló 2003. évi C. törvény 182. § (5) és (6) bekezdésének, a Magyarország kiberbiztonságáról szóló 2024. évi LXIX. törvény 81. § (6) és (7) bekezdésének, a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény 115. § (2) bekezdésének, vagy a fenntartható finanszírozás és az egységes vállalati felelősségvállalás ösztönzését szolgáló környezettudatos, társadalmi és szociális szempontokat is figyelembe vevő, vállalati társadalmi felelősségvállalás szabályairól és azzal összefüggő egyéb törvények módosításáról szóló 2023. évi CVIII. törvény 52. § (5) bekezdés d) pontjának felhatalmazása alapján kiadott rendelet alapján végrehajtandó cselekményt kell 2026. december 31-ét követően az SZTFH felé teljesíteni, vagy valamely feladatot az SZTFH-nak kell teljesítenie, a cselekmény vagy feladat címzettje a kiberbiztonságért felelős miniszter.
+
+(11) 2027. január 31-jétől a 7. § (1) bekezdése alapján fizetendő kiberbiztonsági felügyeleti díjfizetési kötelezettséget – a kiberbiztonsági felügyeleti díjról szóló 2/2025. (I. 31.) SZTFH rendeletben meghatározott előirányzat-felhasználási keretszámla helyett – a Minisztériumnak a Magyar Államkincstár által vezetett, 10032000-01425190-00000000 számú előirányzat-felhasználási keretszámlájára történő átutalással kell teljesíteni.
+
+(12) A Szabályozott Tevékenységek Felügyeleti Hatósága kiberbiztonsági feladataival összefüggő eljárásainak igazgatási szolgáltatási díjairól szóló 15/2023. (VII. 31.) SZTFH rendelet (a továbbiakban: 15/2023. SZTFH rendelet) alapján fizetendő kiberbiztonsági felügyeleti díjfizetési kötelezettséget – a 15/2023. SZTFH rendeletben meghatározott előirányzat-felhasználási keretszámla helyett – a Minisztériumnak a Magyar Államkincstár által vezetett, 10032000-01425190-00000000 számú előirányzat-felhasználási keretszámlájára történő átutalással kell teljesíteni.
+
+#### 52.
+
+#### 90. §
 
 #### 52/A. A törvény hivatalos rövid megjelölése
 

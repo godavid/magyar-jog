@@ -388,7 +388,7 @@ vonatkozó címadatokat;
 
 (5) Az (1) bekezdés szerinti nyilvántartást az egészségügyi államigazgatási szerv a honlapján közzéteszi.
 
-#### 8. §
+8. § Az egészségügyi államigazgatási szerv közegészségügyi és járványügyi tevékenysége körében vizsgálja a települési szennyvízben előforduló kórokozók és közegészségügyi szempontból releváns paraméterek koncentrációját.
 
 #### 9. §
 
@@ -577,7 +577,13 @@ körében a kérelemre lefolytatott közigazgatási eljárásáért – ideértv
 
 (2) Az egészségügyi szolgáltatók működésének engedélyezésére, a működési engedély módosítására és visszavonására irányuló eljárásokban a kérelem a kormányablaknál nem terjeszthető elő.
 
-(3)
+(3) Az ügyintézési határidő
+
+- a) a gyógyhellyé nyilvánítás engedélyezése,
+- b) az elismert ásványvíz, gyógyvíz, gyógyhatású víz, gyógyiszap és egyéb természetes gyógytényezők elnevezésének engedélyezése és
+- c) a szűrő-forgató rendszer létesítése és üzemeltetése alóli felmentés engedélyezése
+
+eljárásokban százhúsz nap.
 
 (4)
 
@@ -593,7 +599,7 @@ körében a kérelemre lefolytatott közigazgatási eljárásáért – ideértv
 
 (7b)
 
-(8) Az ivóvízbiztonsággal, az ivóvíz vizsgálatával, valamint a természetes gyógytényezőkkel, természetes ásványvizekkel kapcsolatos hatósági ügyekben nincs helye sommás eljárásnak.
+(8) Az ivóvízbiztonsággal, az ivóvíz vizsgálatával, a közhasználatú fürdőkkel, valamint a természetes gyógytényezőkkel, természetes ásványvizekkel kapcsolatos hatósági ügyekben nincs helye sommás eljárásnak.
 
 (9) Az ivóvízzel és használati melegvízzel érintkezésbe kerülő közegészségügyi szempontú nyilvántartásba vételhez kötött termékek, vízkezelő vegyszerek és szűrőanyagok bejelentésével, az ivóvízzel és használati melegvízzel érintkezésbe kerülő, ivóvíz-biztonsági engedély alapján forgalomba hozható termékek, vízkezelésére szolgáló berendezések ivóvíz-biztonsági engedélyezésével, valamint a fürdővízzel közvetlenül érintkezésbe kerülő bejelentésköteles anyagok, termékek bejelentésével és a fürdővíz-biztonsági engedélyhez kötött fürdővíz-vízkezelési eljárások engedélyezésével kapcsolatos hatósági ügyekben nincs helye sommás eljárásnak.
 
@@ -691,3 +697,5 @@ vonatkozó szabályokat.
 15/F. § A 2023. június 1-jén a szolgáltatói nyilvántartásban szereplő bentlakásos intézmények által nyújtott, jogszabályban meghatározott kötelező szolgáltatásai körébe tartozó egészségügyi tevékenységnek a 6/A. § (1) bekezdése szerinti hatósági nyilvántartásba vételére a szociális igazgatásról és szociális ellátásokról szóló 1993. évi III. törvény szerinti működést engedélyező szerv (a továbbiakban: működést engedélyező szerv) adatszolgáltatása alapján, hivatalból kerül sor. A működést engedélyező szerv a bejelentéshez szükséges adatokat 2023. július 1. napjáig bocsátja az egészségügyi államigazgatási szerv rendelkezésére. A nyilvántartásba vétel tényét az egészségügyi államigazgatási szerv közli az érintett bentlakásos intézménnyel.
 
 16. § Ez a törvény a HOSPEEM és az EPSU közötti, a kórházakban és az egészségügyi ágazatban előforduló, éles vagy hegyes eszközök által okozott sérülések megelőzéséről szóló keretmegállapodás végrehajtásáról szóló 2010. május 10-i 2010/32/EU tanácsi irányelv melléklete 3. szakasz 4. pontjának való megfelelést szolgálja.
+
+17. § Ez a törvény a települési szennyvíz kezeléséről szóló, 2024. november 27-i (EU) 2024/3019 európai parlamenti és tanácsi irányelvnek történő megfelelést szolgálja.

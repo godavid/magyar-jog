@@ -362,6 +362,8 @@ kell figyelembe venni.
 
 33/A. § (1) A Gazdasági Versenyhivatal önálló, gazdasági szervezettel rendelkező központi költségvetési szerv, amely a központi költségvetés szerkezeti rendjében önálló fejezetet alkot; a fejezetet irányító szerv vezetőjének jogosítványait a Gazdasági Versenyhivatal elnöke gyakorolja. E jogkörében a Gazdasági Versenyhivatal elnöke a kiemelt előirányzatok közötti átcsoportosítás keretében a személyi juttatások kiemelt előirányzatot is növelheti.
 
+(1a) A Gazdasági Versenyhivatal költségvetésében a Versenytanács feladatainak ellátásához szükséges személyi és működési kiadások előirányzatait elkülönítetten kell megtervezni és nyilvántartani. Az elkülönített előirányzatokat a Gazdasági Versenyhivatal költségvetésén belül a Versenytanács elnökének előzetes egyetértése nélkül csökkenteni vagy más célra átcsoportosítani nem lehet.
+
 (2) A Gazdasági Versenyhivatal a költségvetésére vonatkozó javaslatát és a költségvetésének végrehajtásáról szóló beszámolóját maga állítja össze, és azt a Kormány változtatás nélkül terjeszti be a központi költségvetésről, illetve az annak végrehajtásáról szóló törvényjavaslat részeként az Országgyűlésnek. A Gazdasági Versenyhivatal tárgyévi költségvetésének kiadási és bevételi főösszegei kizárólag az Országgyűlés által csökkenthetők.
 
 (3) A Gazdasági Versenyhivatal eljárásaiért fizetendő igazgatási szolgáltatási díj teljes összege a Gazdasági Versenyhivatal saját bevétele, amelyet a Gazdasági Versenyhivatal a működésével és működtetésével kapcsolatos kiadások fedezésére használ fel. Az előző évi bevételeiből származó maradványt a Gazdasági Versenyhivatal a következő években felhasználhatja. A maradvány felhasználásáról a Gazdasági Versenyhivatal elnöke dönt.
@@ -378,9 +380,9 @@ kell figyelembe venni.
 - b) a Büntető Törvénykönyvről szóló 2012. évi C. törvény szerinti minősített adattal visszaélés, bűnszervezetben részvétel, XXXV–XLIII. Fejezetében meghatározott bűncselekmény miatt vagy
 - c) olyan bűntett miatt, amelyet bűnszervezet keretében követett el, szándékos bűncselekmény miatt kiszabott, ötévi vagy azt meghaladó végrehajtandó szabadságvesztés esetén az elítéléshez fűződő hátrányos jogkövetkezmények alóli mentesítés (a továbbiakban: büntetőjogi mentesítés) beálltától számított tizenkét évig, szándékos bűncselekmény miatt kiszabott, öt évet el nem érő végrehajtandó szabadságvesztés esetén a büntetőjogi mentesítés beálltától számított tíz évig, szándékos bűncselekmény miatt kiszabott közérdekű munka vagy pénzbüntetés esetén a büntetőjogi mentesítés beálltától számított öt évig, szándékos bűncselekmény miatt kiszabott, végrehajtásában felfüggesztett szabadságvesztés esetén a büntetőjogi mentesítés beálltától számított nyolc évig, szándékos bűncselekmény miatt kiszabott, végrehajtásában felfüggesztett pénzbüntetés esetén a büntetőjogi mentesítés beálltától számított három évig.
 
-35. § (1) A Gazdasági Versenyhivatal élén az elnök áll.
+35. § (1) A Gazdasági Versenyhivatal élén az elnök áll. A Gazdasági Versenyhivatal stratégiai, szervezeti és általános szakmai irányításával kapcsolatos, e törvényben meghatározott hatásköröket a 35/B. §-ban foglaltak szerint a Gazdasági Versenyhivatal elnöksége (a továbbiakban: elnökség) gyakorolja.
 
-(2) A Gazdasági Versenyhivatal elnökét a miniszterelnök javaslatára a köztársasági elnök nevezi ki. A Gazdasági Versenyhivatal két elnökhelyettese személyére javaslatot a Gazdasági Versenyhivatal elnöke tesz a miniszterelnöknek, aki azt – egyetértése esetén – előterjeszti a köztársasági elnöknek. Az elnökhelyetteseket a köztársasági elnök nevezi ki, és egyben megbízza az egyik elnökhelyettest a Versenytanács elnöki teendőinek az ellátásával. Az elnök és az elnökhelyettesek kinevezése hat évre szól. A kinevezett személyek a hat év lejártát követően újból kinevezhetők.
+(2) A Gazdasági Versenyhivatal elnökét és a vizsgálati főigazgatói feladatokat ellátó elnökhelyettest a miniszterelnök javaslatára a köztársasági elnök nevezi ki. A Versenytanács elnöki tisztségét betöltő elnökhelyettest a Versenytanács, illetve a 37. § (2a) bekezdésében meghatározott esetben az elnökség javaslata alapján a miniszterelnök javaslatára a köztársasági elnök nevezi ki. Az elnök és az elnökhelyettesek kinevezése hat évre szól. Nem nevezhető ki a Gazdasági Versenyhivatal elnökévé, elnökhelyettesévé vagy a Versenytanács tagjává az, akit korábban a Gazdasági Versenyhivatal elnökévé vagy elnökhelyettesévé neveztek ki. Az e bekezdés szerinti kinevezési tilalom alá tartozó személy a Versenytanács elnökjelöltjévé nem választható meg, és az elnökség a 37. § (2a) bekezdése alapján a kinevezésére nem tehet javaslatot.
 
 (3) A miniszterelnök javaslatának megtétele előtt a jelölteket a miniszterelnök kezdeményezésére az Országgyűlés illetékes bizottsága nyilvánosan meghallgatja.
 
@@ -394,23 +396,55 @@ kell figyelembe venni.
 
 (8) A Gazdasági Versenyhivatal elnökét, elnökhelyettesét az elődje megbízatásának lejártát megelőző három hónapon belül meg kell nevezni, valamint a kinevezéséhez szükséges folyamatot az előző kinevezés lejárta előtt egy hónappal be kell fejezni.
 
-35/A. § (1) A Gazdasági Versenyhivatal elnökének, elnökhelyettesének javasolt személy a miniszterelnök részére, a Versenytanács tagjának javasolt személy a Gazdasági Versenyhivatal elnöke részére – a javaslat előterjesztését megelőzően – hatósági bizonyítvánnyal igazolja azt a tényt, hogy vele szemben nem áll fenn a 34/A. §-ban és a Küt. 24. §-ában meghatározott kizáró ok.
+(9) A Gazdasági Versenyhivatal elnökévé vagy elnökhelyettesévé az nevezhető ki, aki jogi vagy közgazdasági egyetemi végzettséggel és legalább tízéves szakmai tapasztalattal rendelkezik, amelyből legalább öt év a Gazdasági Versenyhivatal feladatköréhez kapcsolódó szakmai tapasztalat. A Gazdasági Versenyhivatal feladatköréhez kapcsolódó szakmai tapasztalatnak minősül különösen a versenyjog, a közgazdasági elemzés, a gazdasági szabályozás, a fogyasztókkal szembeni tisztességtelen kereskedelmi vagy piaci gyakorlatokra vonatkozó jogszabályok hatósági vagy bírósági alkalmazása, illetve a versenypolitika területén szerzett tapasztalat.
 
-(2) A miniszterelnök a Gazdasági Versenyhivatal elnökét, elnökhelyettesét, a Gazdasági Versenyhivatal elnöke a Versenytanács tagját kinevezésének időtartama alatt írásban, a mulasztás jogkövetkezményének ismertetésével felhívhatja annak igazolására, hogy vele szemben nem áll fenn a 34/A. §-ban és a Küt. 24. §-ában meghatározott kizáró ok.
+(10) Nem nevezhető ki a Gazdasági Versenyhivatal elnökévé vagy elnökhelyettesévé az, aki a kinevezés napját megelőző hat évben
+
+- a) köztársasági elnök, országgyűlési képviselő, európai parlamenti képviselő, helyi vagy megyei önkormányzati képviselő, nemzetiségi önkormányzati képviselő, polgármester vagy alpolgármester, főpolgármester vagy főpolgármester-helyettes, illetve megyei közgyűlés elnöke vagy alelnöke volt,
+- b) a Kormány tagja, politikai felsővezető, politikai vezető, kormánybiztos, miniszterelnöki biztos vagy miniszteri biztos volt, vagy
+- c) politikai párt tagja volt, pártban tisztséget viselt vagy párt alkalmazásában állt.
+
+35/A. § (1) A Gazdasági Versenyhivatal elnökének és a vizsgálati főigazgatói feladatokat ellátó elnökhelyettesének javasolt személy a miniszterelnök részére, a Versenytanács elnöki tisztségét betöltő elnökhelyettesnek javasolt személy a Versenytanács, illetve a 37. § (2a) bekezdésében meghatározott esetben az elnökség részére, a Versenytanács tagjának javasolt személy az elnökség részére – a javaslat előterjesztését megelőzően – hatósági bizonyítvánnyal igazolja azt a tényt, hogy vele szemben nem áll fenn a 34/A. §-ban és a Küt. 24. §-ában meghatározott kizáró ok.
+
+(2) A miniszterelnök a Gazdasági Versenyhivatal elnökét és a vizsgálati főigazgatói feladatokat ellátó elnökhelyettest, a Versenytanács, illetve a 37. § (2a) bekezdésében meghatározott esetben az elnökség a Versenytanács elnöki tisztségét betöltő elnökhelyettest, az elnökség a Versenytanács tagját kinevezésének időtartama alatt írásban, a mulasztás jogkövetkezményének ismertetésével felhívhatja annak igazolására, hogy vele szemben nem áll fenn a 34/A. §-ban és a Küt. 24. §-ában meghatározott kizáró ok.
 
 (3) Ha a (2) bekezdés szerinti felhívásra a felhívástól számított húsz napon belül – ha e határidőn belül a felhívott személyen kívül álló ok miatt nem lehetséges, az ok megszűnését követően haladéktalanul – a Gazdasági Versenyhivatal elnöke, elnökhelyettese vagy a Versenytanács tagja igazolja, hogy vele szemben nem áll fenn a 34/A. §-ban és a Küt. 24. §-ában meghatározott kizáró ok, a Gazdasági Versenyhivatal az igazolás céljából a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány kiadása iránti eljárásért megfizetett igazgatási szolgáltatási díjat az igazolást benyújtó tisztségviselőnek megtéríti.
 
-(4) A miniszterelnök a Gazdasági Versenyhivatal elnökének, elnökhelyettesének, a Gazdasági Versenyhivatal elnöke a Versenytanács tagjának az (1) és (3) bekezdés alapján megismert személyes adatait az adatalany megbízatásának megszűnéséig kezeli.
+(4) A miniszterelnök a Gazdasági Versenyhivatal elnökének és a vizsgálati főigazgatói feladatokat ellátó elnökhelyettesének, a Versenytanács, illetve a 37. § (2a) bekezdésében meghatározott esetben az elnökség a Versenytanács elnöki tisztségét betöltő elnökhelyettesének, az elnökség pedig a Versenytanács tagjának az (1) és (3) bekezdés alapján megismert személyes adatait az adatalany megbízatásának megszűnéséig, ha pedig kinevezésére nem kerül sor, a kinevezési eljárás lezárásáig kezeli.
+
+35/B. § (1) Az elnökség a Gazdasági Versenyhivatal elnökéből és két elnökhelyetteséből áll.
+
+(2) Az elnökség hatáskörébe tartozik
+
+- a) a Gazdasági Versenyhivatal stratégiájának, éves munkatervének és általános szakmai prioritásainak elfogadása,
+- b) a Gazdasági Versenyhivatal szervezeti és működési szabályzatának jóváhagyása, a Versenytanács működési szabályzatának jóváhagyása,
+- c) a Gazdasági Versenyhivatal alaplétszámának meghatározására, az álláshelyek besorolási kategóriáinak meghatározására vonatkozó szabályzat, valamint a Gazdasági Versenyhivatal közszolgálati szabályzatának jóváhagyása,
+- d) a Gazdasági Versenyhivatal költségvetésére vonatkozó javaslatának, a szervezeti egységek közötti belső előirányzat-felosztásnak és a költségvetésének végrehajtásáról szóló beszámolójának jóváhagyása,
+- e) a Gazdasági Versenyhivatal egészére irányadó, általános tartalmú szakmai módszertani dokumentumok és közlemények elfogadása,
+- f) a versenybarát szabályozási környezet kialakítása és a jogszabálytervezetek versenyszempontú értékelésének általános irányaira vonatkozó döntéshozatal,
+- g) az e törvényben meghatározott egyéb hatáskörök gyakorlása.
+
+(3) Az elnökség határozatképes, ha legalább két tagja jelen van. Az elnökség döntéseit legalább két elnökségi tag egybehangzó szavazatával hozza meg. Minden tag egy szavazattal rendelkezik. Ha a szavazás során nem adnak le a döntéshozatalhoz szükséges két egybehangzó szavazatot, ismételt szavazást kell tartani. Amennyiben az ismételt szavazás is eredménytelen, a döntést a Gazdasági Versenyhivatal elnöke hozza meg.
+
+(4) Az elnökség ülését a Gazdasági Versenyhivatal elnöke hívja össze és vezeti. Bármely két tag indítványára az ülést öt munkanapon belül össze kell hívni. Az ülésről jegyzőkönyv készül, amely tartalmazza az ülésen meghozott döntéseket és azok indokait. Amennyiben a Gazdasági Versenyhivatal elnöke az ülést az indítvány kézhezvételétől számított öt munkanapon belül nem hívja össze, az ülés összehívására az indítványozó két tag jogosult.
+
+(5) Az elnökség döntéseinek végrehajtásáról a Gazdasági Versenyhivatal elnöke gondoskodik. A Gazdasági Versenyhivatal elnöke az elnökség által meghozott döntésektől eltérően nem járhat el.
+
+(6) Az elnökség a Gazdasági Versenyhivatal jogalkalmazási gyakorlatának alapjait ismertető közleményt adhat ki. A közleménynek kötelező ereje nincs, rendeltetése a jogalkalmazás kiszámíthatóságának növelése.
 
 36. § (1) A Gazdasági Versenyhivatal elnöke
 
 - a) vezeti a Gazdasági Versenyhivatalt,
-- b) képviseli a Gazdasági Versenyhivatalt,
-- c) megállapítja a Gazdasági Versenyhivatal szervezeti és működési szabályzatát, jóváhagyja a Versenytanács szervezeti és működési szabályzatát, meghatározza a Gazdasági Versenyhivatal szervezetét, alaplétszámát, kiadmányozási rendjét, szabályzatban meghatározhatja az álláshelyek besorolási kategóriáit,
-- d) gyakorolja – az e törvényben meghatározott kivételekkel – a munkáltatói jogokat a Gazdasági Versenyhivatal elnökhelyettesei, a Versenytanács tagjai, valamint a Gazdasági Versenyhivatal köztisztviselői és munkavállalói felett, ellátja a Küt.-ben a hivatali szerv vezetője számára meghatározott feladatokat,
-- e) kijelöli az 1/2003/EK tanácsi rendelet szerinti Versenykorlátozó Magatartások és Erőfölényes Helyzetek Tanácsadó Bizottságában, a 139/2004/EK tanácsi rendelet szerinti Összefonódások Tanácsadó Bizottságában, valamint az (EU) 2022/1925 európai parlamenti és tanácsi rendelet szerinti Digitális Piac Tanácsadó Bizottságában és – az Európai Versenyhatóságok Hálózatától érkező felkérés esetén – a Digitális Piacok Magas Szintű Szakértői Bizottságában a Gazdasági Versenyhivatalt képviselő személyeket,
-- f) irányítja a Gazdasági Versenyhivatal versenykultúrát és a tudatos fogyasztói döntéshozatal kultúráját fejlesztő tevékenységét,
-- g) megállapítja a Gazdasági Versenyhivatalnál foglalkoztatottakra vonatkozó hivatásetikai alapelveket és az etikai, valamint a fegyelmi eljárásra vonatkozó részletszabályokat.
+- b) gondoskodik az elnökség üléseinek összehívásáról és vezetéséről, az elnökség döntéseinek végrehajtásáról,
+- c) irányítja a Gazdasági Versenyhivatal napi igazgatási működését,
+- d) képviseli a Gazdasági Versenyhivatalt,
+- e) gondoskodik a szervezeti és működési szabályzat végrehajtásáról, ellátja a kiadmányozási rend végrehajtásához szükséges igazgatási feladatokat,
+- f) gyakorolja – az e törvényben meghatározott kivételekkel – a munkáltatói jogokat a Gazdasági Versenyhivatal elnökhelyettesei, a Versenytanács tagjai, valamint a Gazdasági Versenyhivatal köztisztviselői és munkavállalói felett, ellátja a Küt.-ben a hivatali szerv vezetője számára meghatározott feladatokat,
+- g) kijelöli az 1/2003/EK tanácsi rendelet szerinti Versenykorlátozó Magatartások és Erőfölényes Helyzetek Tanácsadó Bizottságában, a 139/2004/EK tanácsi rendelet szerinti Összefonódások Tanácsadó Bizottságában, valamint az (EU) 2022/1925 európai parlamenti és tanácsi rendelet szerinti Digitális Piac Tanácsadó Bizottságában és – az Európai Versenyhatóságok Hálózatától érkező felkérés esetén – a Digitális Piacok Magas Szintű Szakértői Bizottságában a Gazdasági Versenyhivatalt képviselő személyeket,
+- h) irányítja a Gazdasági Versenyhivatal versenykultúrát és a tudatos fogyasztói döntéshozatal kultúráját fejlesztő tevékenységét,
+- i) az elnökség által elfogadott irányoknak megfelelően felel a versenybarát szabályozási környezet előmozdításáért, valamint összehangolja a jogszabálytervezetek versenyszempontú értékelését.
+
+(1a) A Gazdasági Versenyhivatal elnöke a Gazdasági Versenyhivatal szervezetét és működését, valamint tevékenységét szabályozó normatív utasításait, más szabályzatait a 35/B. § (2) bekezdésében meghatározott esetekben az elnökség, illetve a 37. § (1b) bekezdésében meghatározott esetekben a Versenytanács egyetértő jóváhagyását követően adja ki.
 
 (2) A Gazdasági Versenyhivatal elnöke
 
@@ -421,7 +455,7 @@ kell figyelembe venni.
 
 (3) A (2) bekezdés c) pontja szerinti éves beszámolónak tartalmaznia kell különösen a Versenytanács tagjainak kinevezéséről és felmentéséről, a 33/A. § (2) bekezdésével összefüggésben az adott évben kiutalt források összegéről, valamint az ezen összegben az előző évekhez képest bekövetkező bármely változásról szóló tájékoztatást. Az éves beszámolót a Gazdasági Versenyhivatal honlapján nyilvánosan hozzáférhetővé teszi.
 
-(4) A Gazdasági Versenyhivatal elnöke
+(4) A Gazdasági Versenyhivatal elnöke a vizsgálati főigazgatói feladatokat ellátó elnökhelyettes javaslatára
 
 - a) a Gazdasági Versenyhivatal hatáskörébe tartozó, feltételezetten jogsértő piaci magatartással kapcsolatos aggályainak ismertetése érdekében, és
 - b) a feltételezetten jogsértő piaci magatartásnak a magatartást tanúsító vállalkozás általi felülvizsgálata, valamint a jogkövető magatartás elősegítése céljából
@@ -449,25 +483,43 @@ felszólító levelet (a továbbiakban: felszólító levél) küldhet a magatar
 
 tartalmazó listát.
 
+(4e) A Gazdasági Versenyhivatal a felszólító levelet annak a címzett vállalkozás részére történő kézbesítését követően haladéktalanul, a címzett vállalkozás azonosítására alkalmas adatok, valamint az üzleti titkot vagy törvény alapján korlátozottan megismerhető adatot tartalmazó részek mellőzésével, anonimizált formában a honlapján közzéteszi.
+
 (5) A Kormány, a miniszterek vagy a nemzetközi szervezetek felkérésére a Gazdasági Versenyhivatal elnöke tájékoztatást ad a gazdasági versenyt érintően a működése során szerzett tapasztalatairól és a gazdasági versennyel kapcsolatos kérdésekről.
 
-(6) A Gazdasági Versenyhivatal elnöke a Versenytanács elnökével együttesen a Gazdasági Versenyhivatal jogalkalmazási gyakorlatának alapjait ismertető közleményt adhat ki. A közleménynek kötelező ereje nincs, rendeltetése a jogalkalmazás kiszámíthatóságának növelése.
+(6)
 
 (7) A Gazdasági Versenyhivatal elnöke a Gazdasági Versenyhivatalnak a magyarországi és európai uniós versenykultúra fejlesztése, valamint a regionális versenyjogi intézményrendszer fejlesztésének előmozdítása érdekében létrehozott szervezeti egységét az alapító határozatban önálló jogi személyiséggel ruházhatja fel.
 
-36/A. § A Gazdasági Versenyhivatal főtitkárát az elnök nevezi ki. A főtitkár a Gazdasági Versenyhivatal szervezeti és működési szabályzatában meghatározottak szerint, az elnök irányításával – a jogszabályoknak és a szakmai követelményeknek megfelelően – ellátja a Gazdasági Versenyhivatal hivatali szervezetének vezetésével összefüggő feladatokat.
+36/A. § A Gazdasági Versenyhivatal főtitkárát az elnökség nevezi ki. A főtitkár a Gazdasági Versenyhivatal szervezeti és működési szabályzatában meghatározottak szerint, az elnökség irányításával – a jogszabályoknak és a szakmai követelményeknek megfelelően – ellátja a Gazdasági Versenyhivatal hivatali szervezetének vezetésével összefüggő feladatokat.
+
+36/B. § (1) A Gazdasági Versenyhivatal vizsgálati szervezete a vizsgálati főigazgatóság. A vizsgálati főigazgató feladata a vizsgálók e törvényben meghatározott feladatai ellátásának koordinálása, különös tekintettel a versenyfelügyeleti eljárások vizsgálati szakaszában a tényállás tisztázásához szükséges vizsgálati cselekmények elvégzésének és a szükséges bizonyítékok beszerzésének összehangolására.
+
+(2) A vizsgálati főigazgatóságot a vizsgálati főigazgatói feladatokat ellátó elnökhelyettes vezeti.
+
+(3) A vizsgálati főigazgató felel a vizsgálati szervezet szakmai és operatív irányításáért, a vizsgálati feladatok összehangolásáért és a vizsgálati erőforrások felhasználásáért. A szakmai és operatív irányítás nem érinti a vizsgálók és az eljáró versenytanács e törvényben meghatározott hatásköreinek önálló gyakorlását.
 
 37. § (1) A Versenytanács elnökből és tagokból áll. A Versenytanács ellátja a törvényben meghatározott feladatokat. A Versenytanács elnöke és tagjai döntéshozataluk során függetlenek, a jogszabályok alapján meggyőződésüknek megfelelően döntenek, döntéseik meghozatalával összefüggésben nem befolyásolhatók és nem utasíthatók.
+
+(1a) A Versenytanács a saját működésére vonatkozó szabályzatot testületileg fogadja el és módosítja. A Versenytanács akkor határozatképes, ha a Versenytanács tagjainak – az elnökét is beleértve – több mint fele jelen van. A Versenytanács döntését – az (1b) bekezdésben meghatározott kivétellel – a jelen lévő tagok több mint felének szavazatával hozza meg.
+
+(1b) A Versenytanács döntési függetlenségét, az ügyek elosztását, a tagok kizárását, az iratbetekintést vagy az ügyfél védekezési jogait érintő gazdasági versenyhivatali szabályzat kizárólag a Versenytanács tagjai – az elnökét is beleértve – több mint felének jóváhagyásával alkotható meg.
+
+(1c) A Versenytanács – az elnökét is beleértve – legalább öt és legfeljebb tizenöt tagból áll.
 
 (2) A Versenytanács elnöke
 
 - a) szervezi a Versenytanács munkáját,
 - b) ellenőrzi az eljárási határidők megtartását,
-- c) elkészíti és jóváhagyásra [36. § (1) bekezdés c) pont] előterjeszti a Versenytanács szervezeti és működési szabályzatát,
+- c) az elnökség számára jóváhagyásra [35/B. § (2) bekezdés b) pont] előterjeszti a Versenytanács által az (1a) bekezdés szerint elfogadott működési szabályzatát,
 - d) gondoskodik a Versenytanács döntéseinek nyilvánosságra hozataláról (80. §),
 - e) az eljáró Versenytanács tagjaként eljárhat.
 
-(3) A Versenytanács tagját a Gazdasági Versenyhivatal elnökének javaslatára a köztársasági elnök nevezi ki és menti fel. A köztársasági elnök e döntéséhez ellenjegyzésre nincs szükség. A kinevezés hat évre szól. A kinevezett személy megbízatásának lejártát követően újból kinevezhető.
+(2a) A Versenytanács tagjai saját soraikból, titkos szavazással, a kinevezett tagok több mint felének támogatásával választják meg a Versenytanács elnökjelöltjét. A Versenytanács a megválasztott személyre javaslatot tesz a miniszterelnöknek. A miniszterelnök a javaslat kézhezvételétől számított harminc napon belül javaslatot tesz a köztársasági elnöknek a megválasztott személy kinevezésére. A megválasztott személyt a köztársasági elnök a 35. § (2) bekezdése szerint a Versenytanács elnöki tisztségét betöltő elnökhelyettessé nevezi ki. A szavazás eredménytelensége esetén ismételt szavazást kell tartani. Ha a második szavazás is eredménytelen, az elnökség a Versenytanács tagjai közül tesz javaslatot a miniszterelnöknek a Versenytanács elnöki tisztségét betöltő elnökhelyettes személyére.
+
+(2b) A Versenytanács elnökének megbízatása nem függ a Gazdasági Versenyhivatal elnökének megbízatásától.
+
+(3) A Versenytanács tagját az elnökség javaslatára a miniszterelnök egyetértésével a köztársasági elnök nevezi ki és – a 38. § (5) bekezdésében meghatározott felmentési ok fennállása esetén – menti fel. A köztársasági elnök e bekezdés szerinti döntéséhez ellenjegyzésre nincs szükség. A kinevezés hat évre szól. A kinevezett személy a megbízatásának megszűnését követően a Versenytanács tagjának újból nem nevezhető ki.
 
 (4) A Gazdasági Versenyhivatal köztisztviselőjének közszolgálati jogviszonya a Versenytanács tagjává való kinevezésekor a köztársasági elnöki kinevezésnek (megbízatás) megfelelő tartalmú közszolgálati jogviszonnyá alakul át. Ha a Versenytanács tagjának megbízatása a megbízatás időtartamának letelte miatt szűnik meg, a köztisztviselőt vissza kell helyezni a megbízatása előtt ellátott feladatkörbe vagy a végzettségének és szakképzettségének, szakképesítésének megfelelő más feladatkörben kell továbbfoglalkoztatni. Ha a megváltozott feladatkörben való továbbfoglalkoztatása miatt a köztisztviselő a Küt. 29. § (7) bekezdése alapján felmentését kéri, a Küt. 29. § (8) bekezdése alkalmazásában a kinevezés-módosítást megelőző illetményként a versenytanácstagként járó illetményét kell figyelembe venni.
 
@@ -486,15 +538,15 @@ tartalmazó listát.
 
 (4) A Gazdasági Versenyhivatal elnökének, elnökhelyettesének és a Versenytanács tagjának összeférhetetlenségét – az elnök esetében a miniszterelnök, egyéb esetben az elnök előterjesztésére – a köztársasági elnök állapítja meg.
 
-(5) A Gazdasági Versenyhivatal elnökét, elnökhelyettesét, a Versenytanács tagját a köztársasági elnök – az elnök esetében a miniszterelnök, egyéb esetben az elnök előterjesztésére –
+(5) A Gazdasági Versenyhivatal elnökét és elnökhelyettesét a miniszterelnök javaslatára, a Versenytanács tagját pedig az elnökség javaslatára, a miniszterelnök egyetértésével a köztársasági elnök –
 
 - a) felmenti, ha
-  - aa) kilencven napon túl – neki felróható okból – nem képes eleget tenni a megbízatásából eredő feladatainak,
+  - aa) kilencven napon túl – neki felróható okból – nem tesz eleget a megbízatásából eredő feladatainak,
   - ab) a közszolgálati jogviszony létesítéséhez szükséges, a Küt.-ben, illetve az e törvényben meghatározott feltételeknek nem felel meg, vagy
-  - ac) vagyonnyilatkozat-tételi kötelezettségének teljesítését megtagadja, a teljesítést elmulasztja, vagy vagyonnyilatkozatában lényeges adatot, tényt szándékosan valótlanul közöl, illetve
+  - ac) vagyonnyilatkozat-tételi kötelezettségének teljesítését megtagadja, a teljesítést elmulasztja, vagy vagyonnyilatkozatában lényeges adatot, tényt szándékosan valótlanul közöl vagy elhallgat, illetve
 - b) felmentheti, ha száznyolcvan napon túl – neki fel nem róható okból – nem képes eleget tenni a megbízatásából eredő feladatainak.
 
-(6) Az elnök, az elnökhelyettes és a Versenytanács tagja összeférhetetlenségének megállapítására vagy felmentésére vonatkozó előterjesztést – az elnök esetében a miniszterelnök, egyéb esetben az elnök – a köztársasági elnöknek való továbbítást megelőzően megküldi az érintett részére, aki a közszolgálati jogvitára vonatkozó rendelkezések szerint nyolc napon belül bírósághoz fordulhat. A keresetlevelet az érintett haladéktalanul megküldi az összeférhetetlenség kimondása, illetve a felmentés iránt előterjesztésre jogosultnak.
+(6) A (4) és (5) bekezdés szerinti, az összeférhetetlenség megállapítására vagy a felmentésre irányuló előterjesztést az eljárás kezdeményezésére jogosult a köztársasági elnöknek való továbbítást megelőzően megküldi az érintettnek. Az érintett a közszolgálati jogvitára vonatkozó rendelkezések szerint nyolc napon belül bírósághoz fordulhat. A keresetlevelet az érintett haladéktalanul megküldi az eljárás kezdeményezésére jogosultnak.
 
 (7) Az összeférhetetlenség megállapítására vagy a felmentésre vonatkozó előterjesztés a bírósághoz fordulásra nyitva álló határidő lejártát vagy – bírósághoz fordulás esetén – a bíróság döntésének jogerőre emelkedését követően küldhető meg a köztársasági elnöknek. A köztársasági elnök határozatával szemben jogorvoslatnak vagy közszolgálati jogvita kezdeményezésének nincs helye.
 
@@ -550,11 +602,13 @@ juttatásra jogosult.
 
 42/D. § A Versenytanács tagja és a vizsgáló a Gazdasági Versenyhivatallal fennálló jogviszonyának megszűnését követően nem vehet részt abban a versenyfelügyeleti eljárásban és az ahhoz kapcsolódó utóvizsgálatban, végrehajtási, peres és nemperes eljárásban annak jogerős lezárásáig, amelynek elintézésében jogviszonyának megszűnését megelőzően részt vett.
 
-43. § (1) A Versenytanács tagja szakirányú felsőfokú végzettséggel rendelkező személy lehet. A Versenytanács jogi végzettségű tagjának jogi szakvizsgával kell rendelkeznie.
+43. § (1) A Versenytanács tagjává az nevezhető ki, aki jogi vagy közgazdasági egyetemi végzettséggel és legalább tízéves szakmai tapasztalattal rendelkezik, amelyből legalább öt év a Gazdasági Versenyhivatal feladatköréhez kapcsolódó szakmai tapasztalat. A Gazdasági Versenyhivatal feladatköréhez kapcsolódó szakmai tapasztalatnak minősül különösen a versenyjog, a közgazdasági elemzés, a gazdasági szabályozás, a fogyasztókkal szembeni tisztességtelen kereskedelmi vagy piaci gyakorlatokra vonatkozó jogszabályok hatósági vagy bírósági alkalmazása, illetve a versenypolitika területén szerzett tapasztalat. A Versenytanács jogi végzettségű tagjának jogi szakvizsgával vagy közigazgatási szakvizsgával kell rendelkeznie.
 
-(2) Az (1) bekezdés szerinti szakirányú felsőfokú végzettségnek tekinthető képesítések, végzettségek körét a Gazdasági Versenyhivatal közszolgálati szabályzata határozza meg.
+(2) Nem nevezhető ki a Versenytanács tagjává az, aki a kinevezés napját megelőző hat évben
 
-(3)
+- a) köztársasági elnök, országgyűlési képviselő, európai parlamenti képviselő, helyi vagy megyei önkormányzati képviselő, nemzetiségi önkormányzati képviselő, polgármester vagy alpolgármester, főpolgármester vagy főpolgármester-helyettes, illetve megyei közgyűlés elnöke vagy alelnöke volt,
+- b) a Kormány tagja, politikai felsővezető, politikai vezető, kormánybiztos, miniszterelnöki biztos vagy miniszteri biztos volt, vagy
+- c) politikai párt tagja volt, pártban tisztséget viselt vagy párt alkalmazásában állt.
 
 43/A. § (1) A Gazdasági Versenyhivatalnál közszolgálati jogviszonyban állók képzéséről és továbbképzéséről – a vezetőképzést is ideértve – a Gazdasági Versenyhivatal maga gondoskodik. A képzésre és továbbképzésre vonatkozó részletszabályokat a Gazdasági Versenyhivatal közszolgálati szabályzata határozza meg.
 
@@ -2622,6 +2676,18 @@ végrehajtási eljárásokra is alkalmazni kell.
 
 (2) Az európai uniós forrásokhoz való hozzáférés érdekében szükséges egyes törvények módosításáról szóló 2026. évi XVIII. törvény hatálybalépése napján folyamatban lévő vagyonnyilatkozattal kapcsolatos eljárásokban az eljárás megindulása napján hatályos szabályokat kell alkalmazni.
 
+95/P. § (1) A Versenytanács elnöki teendőinek ellátásával megbízott elnökhelyettes elnökhelyettesi megbízatása, valamint a Versenytanács elnöki teendőinek ellátására vonatkozó megbízatása, továbbá a közszolgálati jogviszonya a tisztességtelen piaci magatartás és a versenykorlátozás tilalmáról szóló 1996. évi LVII. törvény módosításáról szóló 2026. évi XCVII. törvény (a továbbiakban: Módtv7.) hatálybalépésekor megszűnik.
+
+(2) A Versenytanács a Módtv7. hatálybalépésétől számított kilencven napon belül, a Módtv7. által módosított 37. § (2a) bekezdésében meghatározott eljárás szerint megválasztja a Versenytanács elnökjelöltjét, és a megválasztott személyre javaslatot tesz a miniszterelnöknek. A kinevezési eljárást az elnökjelölt megválasztásától számított harminc napon belül be kell fejezni.
+
+(3) A Gazdasági Versenyhivatal elnökének megbízatása és közszolgálati jogviszonya a Módtv7. hatálybalépésekor megszűnik.
+
+(4) A Módtv7. hatálybalépésétől számított harminc napon belül a Módtv7. által módosított 35. § (2) bekezdése szerint ki kell nevezni a Gazdasági Versenyhivatal elnökét és a vizsgálati főigazgatói feladatokat ellátó elnökhelyettest.
+
+(5) A (3) bekezdés szerinti megbízatás megszűnésétől a Gazdasági Versenyhivatal elnökének kinevezéséig a főtitkár a 36/A. §-ban meghatározott feladatait önállóan látja el, és e körben meghozza a Gazdasági Versenyhivatal folyamatos működésének biztosításához szükséges és nélkülözhetetlen döntéseket.
+
+(6) A (2) bekezdés alapján a Versenytanács elnöki teendőinek ellátására megválasztott és kinevezett tag megbízatása a Versenytanács tagjaként fennálló megbízatásának hátralévő időtartamára szól.
+
 ### Felhatalmazó rendelkezések
 
 96. § Felhatalmazást kap a Kormány, hogy rendeletben szabályozza a megállapodások egyes csoportjainak a 11. §-ban foglalt tilalom alól történő mentesülését.
@@ -2640,10 +2706,10 @@ végrehajtási eljárásokra is alkalmazni kell.
 
 (3) E törvény
 
-- a) 1. § (2) bekezdése, 33. § (1) és (2a) bekezdése, 36. § (1) bekezdés e) pontja, 43/H. § (11) bekezdése, 80/A. § (1) bekezdése, 80/B. §-a, 80/C. §-a, 80/D. § (1)–(3) bekezdése, 80/E. §-a, 80/F. §-a és 80/I–80/K. §-a a Szerződés 81. és 82. cikkében meghatározott versenyszabályok végrehajtásáról szóló, 2002. december 16-i 1/2003/EK tanácsi rendeletnek,
-- b) 36. § (1) bekezdés e) pontja, 80/A. § (2) bekezdése, 80/D. § (4)–(7) bekezdése, 80/F. §-a és 80/I–80/K. §-a a vállalkozások közötti összefonódások ellenőrzéséről szóló, 2004. január 20-i 139/2004/EK tanácsi rendeletnek,
+- a) 1. § (2) bekezdése, 33. § (1) és (2a) bekezdése, 36. § (1) bekezdés g) pontja, 43/H. § (11) bekezdése, 80/A. § (1) bekezdése, 80/B. §-a, 80/C. §-a, 80/D. § (1)–(3) bekezdése, 80/E. §-a, 80/F. §-a és 80/I–80/K. §-a a Szerződés 81. és 82. cikkében meghatározott versenyszabályok végrehajtásáról szóló, 2002. december 16-i 1/2003/EK tanácsi rendeletnek,
+- b) 36. § (1) bekezdés g) pontja, 80/A. § (2) bekezdése, 80/D. § (4)–(7) bekezdése, 80/F. §-a és 80/I–80/K. §-a a vállalkozások közötti összefonódások ellenőrzéséről szóló, 2004. január 20-i 139/2004/EK tanácsi rendeletnek,
 - c) 43/H. § (12) bekezdése és XI/B. Fejezete – a Gazdasági Versenyhivatal feladatkörében és eljárásában – a fogyasztóvédelmi jogszabályok végrehajtásáért felelős nemzeti hatóságok közötti együttműködésről és a 2006/2004/EK rendelet hatályon kívül helyezéséről szóló, 2017. december 12-i (EU) 2017/2394 európai parlamenti és tanácsi rendeletnek,
-- d) 33. § (2d) bekezdése, 36. § (1) bekezdés e) pontja, 55/A. § (1) bekezdés e) pontja, 80/D. § (4a) bekezdése és 80/Q–80/S. §-a a digitális ágazat vonatkozásában a versengő és tisztességes piacokról, valamint az (EU) 2019/1937 és az (EU) 2020/1828 irányelv módosításáról (digitális piacokról szóló jogszabály) szóló, 2022. szeptember 14-i (EU) 2022/1925 európai parlamenti és tanácsi rendeletnek
+- d) 33. § (2d) bekezdése, 36. § (1) bekezdés g) pontja, 55/A. § (1) bekezdés e) pontja, 80/D. § (4a) bekezdése és 80/Q–80/S. §-a a digitális ágazat vonatkozásában a versengő és tisztességes piacokról, valamint az (EU) 2019/1937 és az (EU) 2020/1828 irányelv módosításáról (digitális piacokról szóló jogszabály) szóló, 2022. szeptember 14-i (EU) 2022/1925 európai parlamenti és tanácsi rendeletnek
 - e) 33. § (2e) bekezdése és XI/E. Fejezete a belső piacot torzító külföldi támogatásokról szóló, 2022. december 14-i (EU) 2022/2560 európai parlamenti és tanácsi rendeletnek
 
 a végrehajtásához szükséges rendelkezéseket állapít meg.

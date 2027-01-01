@@ -108,9 +108,9 @@ Az állam gazdasági szerepvállalásának csökkentéséhez szükség van a gaz
 - h) törvényes képviselő, és – önkéntes adatszolgáltatás alapján, a gazdálkodó szervezet erre irányuló kérelme esetén – a kamarai kapcsolattartásra jogosult személy neve és elérhetőségei.
 - i) az élelmiszerlánc-felügyeleti szerv által megállapított FELIR azonosító.
 
-(3) A kamarai nyilvántartásba az a gazdálkodó szervezet jegyezhető be, amely a (2) bekezdésben meghatározott adatait tartalmazó kamarai adatlapot kitöltve és cégszerűen aláírva a területi gazdasági kamara részére elektronikus úton benyújtotta, valamint a 34/A. §-ban meghatározott kamarai hozzájárulást megfizette. Egyéni vállalkozó esetében a papír alapú kamarai adatlapot az egyéni vállalkozók nyilvántartását végző hatóság továbbítja a területi gazdasági kamara részére.
+(3) A kamarai nyilvántartásba az a gazdálkodó szervezet jegyezhető be, amely a (2) bekezdésben meghatározott adatait tartalmazó kamarai adatlapot kitöltve és cégszerűen aláírva a területi gazdasági kamara részére elektronikus úton benyújtotta. Egyéni vállalkozó esetében a papír alapú kamarai adatlapot az egyéni vállalkozók nyilvántartását végző hatóság továbbítja a területi gazdasági kamara részére.
 
-(4) Amennyiben a területi gazdasági kamara azt állapítja meg, hogy a gazdálkodó szervezet az e törvény szerinti kamarai nyilvántartásban nem szerepel, felszólítja, hogy e kötelezettségének tizenöt munkanapon belül tegyen eleget. A felszólítás eredménytelensége esetén a gazdálkodó szervezetet az illetékes területi gazdasági kamara a kamarai nyilvántartásba bejegyzi és intézkedik a kamarai hozzájárulás összegének behajtása iránt.
+(4) Amennyiben a területi gazdasági kamara azt állapítja meg, hogy a gazdálkodó szervezet az e törvény szerinti kamarai nyilvántartásban nem szerepel, felszólítja, hogy e kötelezettségének tizenöt munkanapon belül tegyen eleget. A felszólítás eredménytelensége esetén a gazdálkodó szervezetet az illetékes területi gazdasági kamara a kamarai nyilvántartásba bejegyzi.
 
 (5) A gazdálkodó szervezet a megszűnése, vagy a kamarai nyilvántartásban szereplő adataiban történt változás esetén köteles tizenöt munkanapon belül a nyilvántartást vezető területi gazdasági kamaránál a kamarai nyilvántartásból való törlését, illetve az adatmódosítást kezdeményezni. A kamarai nyilvántartásból való törlésért, illetve a változás-bejelentés alapján történő adatmódosításért díjat nem kell fizetni.
 
@@ -484,7 +484,7 @@ a tisztségviselőkkel szemben támasztott követelmények
 34. § (1) A gazdasági kamarák a közfeladataik ellátásával, illetve működésükkel járó költségeket a következő bevételekből fedezik:
 
 - a) tagdíjakból;
-- b) kamarai hozzájárulásból;
+- b)
 - c) a kamara szolgáltatásaiért fizetett díjakból;
 - d) a kamarák által alapított társaságok tevékenységéből származó bevételből;
 - e) egyéb bevételekből, ideértve az önkéntesen felajánlott hozzájárulásokat is;
@@ -496,19 +496,7 @@ a tisztségviselőkkel szemben támasztott követelmények
 
 (4) A gazdasági kamarák részére közfeladatot abban az esetben lehet átadni, ha az adott közfeladatot a kamarák más szervezeteknél költséghatékonyabban látják el.
 
-### Kamarai hozzájárulás
-
-34/A. § (1) A kamarai közfeladatok ellátásához történő hozzájárulásként a gazdálkodó szervezet köteles kamarai hozzájárulást fizetni. Nem köteles kamarai hozzájárulást fizetni az egyéni vállalkozó, ha vállalkozási tevékenységét a naptári év teljes időszakában szünetelteti és ezt a nyilvántartását vezető területi gazdasági kamarának bejelenti.
-
-(2) A kamarai hozzájárulás összege évi 5000 forint.
-
-(3) A kamarai hozzájárulást a tárgyév március 31-ig kell megfizetni az országos gazdasági kamara részére. A kamara tagja a kamarai hozzájárulás összegét a kamarai tagdíjból levonhatja.
-
-(4) A kamarai hozzájárulás fizetésének és felhasználásának részletes szabályait az országos gazdasági kamara alapszabálya határozza meg.
-
-(5) A meg nem fizetett kamarai hozzájárulás köztartozás, amelyet az állami adóhatóság adók módjára hajt be. A kamarai hozzájárulás behajtása érdekében az országos gazdasági kamara akkor is megkeresheti az állami adóhatóságot, ha a tartozás a 10 000 forintot nem haladja meg, de eléri az 5000 forintot.
-
-(6)
+#### 34/A. §
 
 ### Társaság alapítása
 

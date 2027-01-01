@@ -116,7 +116,7 @@ az Európai Unió mesterséges intelligenciáról szóló rendeletének magyaror
 - b) a Magyar Nemzeti Bank,
 - c) a Gazdasági Versenyhivatal,
 - d) a Nemzeti Adatvédelmi és Információszabadság Hatóság,
-- e) a Szabályozott Tevékenységek Felügyeleti Hatósága,
+- e)
 - f) a Szellemi Tulajdon Nemzeti Hivatala,
 - g) a Nemzeti Adó- és Vámhivatal,
 - h) az MI bejelentő hatóság,
@@ -125,7 +125,7 @@ az Európai Unió mesterséges intelligenciáról szóló rendeletének magyaror
 - k) a Kormány által rendeletben kijelölt, a Kormány tagja vagy a Kormány tagja irányítása vagy felügyelete alatt álló szervezet, személy vagy az állam tulajdonosi joggyakorlása alá tartozó gazdasági társaság,
 - l) a Magyar Tudományos Akadémia,
 - m) a Magyar Művészeti Akadémia,
-- n) a HUN-REN Magyar Kutatási Hálózat,
+- n) a Magyar Tudományos Akadémia Kutatóhálózat,
 - o) a Magyar Rektori Konferencia,
 - p) a Magyar Kereskedelmi és Iparkamara, és
 - q) a Vállalkozók és Munkáltatók Országos Szövetsége.

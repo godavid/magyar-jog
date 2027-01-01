@@ -28,7 +28,7 @@ Az Országgyűlés az Alaptörvényből és a nemzetközi szerződésekből ered
 
 (4) A hivatásos tűzoltóságok, az önkormányzati és a létesítményi tűzoltóságok és az önkéntes tűzoltó egyesületek a tűzvédelmi és műszaki mentési feladataik ellátása során kötelesek egymással együttműködni.
 
-3. § A hivatásos tűzoltóság, az önkormányzati tűzoltóság, a létesítményi tűzoltóság és a beavatkozó önkéntes tűzoltó egyesület (a továbbiakban együtt: tűzoltóság) a tűz oltása és a műszaki mentés érdekében a személyes szabadságra, a magánlakás sérthetetlenségére és a tulajdonra vonatkozó alkotmányos jogokat – az e törvényben meghatározottak szerint – olyan mértékben korlátozhatja, amely arányban áll az élet, a testi épség és anyagi javak védelmével.
+3. § A hivatásos tűzoltóság, az önkormányzati tűzoltóság, a létesítményi tűzoltóság és az önkéntes tűzoltóság (a továbbiakban együtt: tűzoltóság) a tűz oltása és a műszaki mentés érdekében a személyes szabadságra, a magánlakás sérthetetlenségére és a tulajdonra vonatkozó alkotmányos jogokat – az e törvényben meghatározottak szerint – olyan mértékben korlátozhatja, amely arányban áll az élet, a testi épség és anyagi javak védelmével.
 
 3/A. § (1) Az Országos Tűzvédelmi Szabályzat meghatározza az épületek, építmények létesítési és használati, valamint a tűzoltóságok beavatkozásával kapcsolatos tűzvédelmi követelményeket, az elérendő biztonsági szintet.
 
@@ -51,7 +51,7 @@ Az Országgyűlés az Alaptörvényből és a nemzetközi szerződésekből ered
 - e) tűzoltási feladat: a veszélyeztetett személyek mentése, a tűz terjedésének megakadályozása, az anyagi javak védelme, a tűz eloltása és a szükséges biztonsági intézkedések megtétele, továbbá a tűz közvetlen veszélyének elhárítása;
 - f) tűzvizsgálat: a tűz keletkezési idejének, helyének és okának felderítésére irányuló hatósági tevékenység, amelynek célja olyan tűzmegelőzési, tűzoltási beavatkozási tapasztalatok megszerzése, következtetések levonása, amelyek alkalmasak a tűzmegelőzési ismeretek bővítésére és a mentési beavatkozási feltételek javítására;
 - g) műszaki mentés: természeti csapás, baleset, káreset, rendellenes technológiai folyamat, műszaki meghibásodás, veszélyes anyag szabadba jutása vagy egyéb cselekmény által előidézett veszélyhelyzet során az emberélet, a testi épség és az anyagi javak védelme érdekében a tűzoltóság részéről – a rendelkezésére álló, illetőleg az általa igénybe vett eszközökkel – végzett elsődleges beavatkozói tevékenység;
-- h) tűzoltó-technikai termék: a tűz észlelésére, jelzésére, oltására, a beavatkozás megkönnyítésére, a tűzkár csökkentésére vagy a tűz terjedésének megakadályozására alkalmazott berendezés, eszköz, tűzoltó készülék, oltóanyag, amely nem tartozik a j) pont szerinti építési termék fogalmába, valamint a tűzoltóság által a tűzoltás, műszaki mentés során használt jármű, felszerelés, hírközlő eszköz, védőeszköz;
+- h) tűzoltó-technikai termék: a tűz észlelésére, jelzésére, oltására, a beavatkozás megkönnyítésére, a tűzkár csökkentésére vagy a tűz terjedésének megakadályozására alkalmazott berendezés, eszköz, tűzoltó készülék, oltóanyag, amely nem minősül építési terméknek, valamint a tűzoltóság által a tűzoltás, műszaki mentés során használt jármű, felszerelés, hírközlő eszköz, védőeszköz;
 - i) tűz- vagy robbanásveszélyes készülék, gép, berendezés: olyan szerkezet, amelyet az anyagok és keverékek osztályozásáról, címkézéséről és csomagolásáról, a 67/548/EGK és az 1999/45/EK irányelv módosításáról és hatályon kívül helyezéséről, valamint az 1907/2006/EK rendelet módosításáról szóló 2008. december 16-i 1272/2008/EK európai parlamenti és tanácsi rendelet (a továbbiakban: 1272/2008/EK európai parlamenti és tanácsi rendelet)
   - ia) tűzveszélyes gázok,
   - ib) tűzveszélyes aeroszolok,
@@ -67,27 +67,27 @@ Az Országgyűlés az Alaptörvényből és a nemzetközi szerződésekből ered
 
 veszélyességi osztályai és kategóriái egyikébe tartozó anyag vagy keverék előállítására, feldolgozására, használatára, tárolására vagy kimérésére terveztek és gyártottak;
 
-- j) építési termék: minden olyan termék vagy készlet, amelyet azért állítottak elő és hoztak forgalomba, hogy építményekbe vagy építmények részeibe állandó jelleggel beépítsék és amelynek teljesítménye befolyásolja az építménynek az építményekkel kapcsolatos alapvető követelmények tekintetében nyújtott teljesítményét;
+- j)
 - k) szabvány: egy elismert szabványügyi testület által ismételt vagy folyamatos alkalmazás céljára elfogadott műszaki előírás, amelynek betartása nem kötelező és amely a következő kategóriák valamelyikébe tartozik: nemzetközi szabvány, európai szabvány, harmonizált szabvány, nemzeti szabvány;
 - l) tűzvédelmi, biztonságossági követelmény: az építési termék, tűzoltó-technikai termék, tűz- vagy robbanásveszélyes készülék, gép, berendezés tűzvédelmi, biztonságossági tulajdonságát, jellemzőjét megállapító műszaki előírás;
-- m) teljesítménynyilatkozat: az építési termék gyártója által kiállított olyan dokumentum, amely az építési termék teljesítményét a termékre vonatkozó műszaki előírásnak megfelelően, hitelesen igazolja;
+- m)
 - n) hivatásos tűzoltóság: tűzoltási és műszaki mentési, tűzmegelőzési feladatok elvégzésére létrehozott, önálló működési területtel rendelkező hivatásos tűzoltóság;
-- o) katasztrófavédelmi őrs: a hivatásos tűzoltóság elsődleges tűzoltási és műszaki mentési, tűzmegelőzési feladatok elvégzésére létrehozott szervezeti egysége;
-- p) önkormányzati tűzoltóság: tűzoltási és műszaki mentési feladatok elvégzésére létrehozott, elsődleges műveleti körzettel rendelkező önkéntes tűzoltóság;
+- o)
+- p) önkormányzati tűzoltóság: tűzoltási és műszaki mentési feladatok elvégzésére létrehozott, elsődleges műveleti körzettel rendelkező tűzoltóság;
 - q) létesítményi tűzoltóság: tűzoltási és műszaki mentési feladatok elvégzésére, gazdálkodó szervezet által létrehozott, önálló működési területtel nem rendelkező tűzoltóság;
 - r) önkéntes tűzoltó egyesület: a tűzmegelőzési, valamint a tűzoltási és műszaki mentési feladatok ellátásában közreműködő vagy részt vevő olyan egyesület, amely alapszabályában ezt tevékenysége céljaként rögzítette;
 - s) tűzvédelmi tervezői tevékenység: a 21. § (1) bekezdésében meghatározott tűzvédelmi dokumentáció elkészítése, a beépített tűzjelző berendezés vagy tűzoltó berendezés tervezése;
 - t) műszaki előírás: műszaki tartalmú alapdokumentum, mely lehet európai uniós jogi aktus, jogszabály, harmonizált, európai vagy nemzeti szabvány, európai műszaki értékelés, nemzeti műszaki értékelés, hatályos építőipari műszaki engedély vagy műszaki irányelv;
 - u) építményszerkezet (épület- vagy műtárgyszerkezet): az építmény építési termékekből meghatározott céllal összeépített olyan eleme, amellyel szemben tűzvédelmi követelmény létezik;
 - v) közreműködő önkéntes tűzoltó egyesület: a vállalt tevékenységi területen tűzoltási, műszaki mentési feladatokban közreműködő egyesület;
-- w) beavatkozó önkéntes tűzoltó egyesület: a vállalt tevékenységi területen a hivatásos katasztrófavédelmi szervvel kötött megállapodás alapján tűzoltási, műszaki mentési feladatokat végző egyesület;
+- w) önkéntes tűzoltóság: a vállalt tevékenységi területen a hivatásos tűzoltó és polgári védelmi szerv területi szervével kötött megállapodás alapján tűzoltási, műszaki mentési feladatokat végző egyesület;
 - x) tűz- vagy robbanásveszélyes technológia: a tűz- vagy robbanásveszélyes készülék, gép, berendezés fogalmába nem tartozó, olyan anyag- vagy energiaátalakításra szolgáló szerkezetekből álló rendszer, amelyben az ia)-ik) alpontban meghatározott anyag vagy keverék előállítása, feldolgozása, használata, tárolása vagy kimérése történik;
 - y) megfelelőségi nyilatkozat: a termékek forgalomba hozatalának közös keretrendszeréről, valamint a 93/465/EGK tanácsi határozat hatályon kívül helyezéséről szóló 2008. július 9-i 2008/768/EK európai parlamenti és tanácsi határozat III. mellékletének tartalmán alapuló, a tűzoltó-technikai termékre, a tűz- vagy robbanásveszélyes készülékre, gépre, berendezésre vonatkozó tűzvédelmi, biztonságossági követelményeknek való megfelelőség igazolására alkalmas irat;
 - z)
 
 ### A tűzjelzés
 
-5. § (1) Aki tüzet vagy annak közvetlen veszélyét észleli, köteles azt haladéktalanul jelezni a hívásfogadó központnak, a katasztrófavédelmi igazgatóság műveletirányító ügyeletének vagy a tűzoltóságnak (a továbbiakban: jelzésfogadó), vagy ha erre nincs lehetősége, a rendőrségnek vagy a mentőszolgálatnak, illetőleg a települési önkormányzat polgármesteri hivatalának (közös önkormányzati hivatalnak).
+5. § (1) Aki tüzet vagy annak közvetlen veszélyét észleli, köteles azt haladéktalanul jelezni a hívásfogadó központnak, a hivatásos tűzoltó és polgári védelmi szerv területi szerve műveletirányító ügyeletének vagy a tűzoltóságnak (a továbbiakban: jelzésfogadó), vagy ha erre nincs lehetősége, a rendőrségnek vagy a mentőszolgálatnak, illetve a települési önkormányzat polgármesteri hivatalának (közös önkormányzati hivatalnak).
 
 (2) A törvény hatálya alá tartozók a tűz jelzéséhez, a segítségkéréshez híradási eszközüket kötelesek rendelkezésre bocsátani, szükség esetén járműveikkel segítséget nyújtani.
 
@@ -107,7 +107,7 @@ veszélyességi osztályai és kategóriái egyikébe tartozó anyag vagy kever�
 
 (2) Azokat a változásokat, amelyek a településen vagy a létesítményben a tűzoltást befolyásolhatják, a kezdeményező vagy az elhárításért felelős szerv haladéktalanul köteles az állandó készenléti jellegű szolgálatot ellátó hivatásos tűzoltóságnak vagy önkormányzati tűzoltóságnak, illetve az érintett létesítményi tűzoltóságnak szóban azonnal és írásban is bejelenteni.
 
-7. § (1) A tűz oltásának felelős vezetője a tűzoltásvezető, aki a tűzoltóság vagy a hivatásos katasztrófavédelmi szerv jogszabályban meghatározott feltételeknek megfelelő tagja lehet. A tűzoltás helyszínén más személy csak a tűzoltásvezető előzetes engedélyével intézkedhet.
+7. § (1) A tűz oltásának felelős vezetője a tűzoltásvezető, aki a tűzoltóság vagy a hivatásos tűzoltó és polgári védelmi szerv jogszabályban meghatározott feltételeknek megfelelő tagja lehet. A tűzoltás helyszínén más személy csak a tűzoltásvezető előzetes engedélyével intézkedhet.
 
 (2) A tűzoltásvezető a tűzoltáshoz
 
@@ -140,9 +140,9 @@ veszélyességi osztályai és kategóriái egyikébe tartozó anyag vagy kever�
 - b) a tűzoltásra vagy a műszaki mentésre vonatkozóan szándékosan megtévesztő jelzést adott;
 - c) gondatlansága miatt téves automatikus tűzátjelzés keletkezett.
 
-(7) A hivatásos katasztrófavédelmi szerv a költségek megtéríttetése céljából jogosult a (6) bekezdésben meghatározott személyek nevének, lakcímének kezelésére.
+(7) A hivatásos tűzoltó és polgári védelmi szerv a költségek megtéríttetése céljából jogosult a (6) bekezdésben meghatározott személyek nevének, lakcímének kezelésére.
 
-(8) A (7) bekezdésben meghatározott adatot a hivatásos katasztrófavédelmi szerv az adat rögzítésétől számított 5 évig kezeli.
+(8) A (7) bekezdésben meghatározott adatot a hivatásos tűzoltó és polgári védelmi szerv az adat rögzítésétől számított 5 évig kezeli.
 
 ### A műszaki mentés
 
@@ -174,11 +174,11 @@ veszélyességi osztályai és kategóriái egyikébe tartozó anyag vagy kever�
 
 (4) A (2) bekezdésben meghatározott személyes adatokat és a bejelentést rögzítő hangfelvételeket a tűzoltóság, a közreműködő önkéntes tűzoltó egyesület 5 évig kezeli.
 
-(5) Az (1) és (2) bekezdés szerint nyilvántartott adat a tűzvédelmi, iparbiztonsági hatósági hatáskörben eljáró szerv és a hivatásos katasztrófavédelmi szerv részére hatósági eljárás lefolytatása céljából továbbítható.
+(5) Az (1) és (2) bekezdés szerint nyilvántartott adat a tűzvédelmi, iparbiztonsági hatósági hatáskörben eljáró szerv és a hivatásos tűzoltó és polgári védelmi szerv részére hatósági eljárás lefolytatása céljából továbbítható.
 
-(6) A hivatásos katasztrófavédelmi szerv az (1) bekezdés e) pontjában meghatározott adatokat személyazonosításra alkalmatlan módon statisztikai célból is kezelheti.
+(6) A hivatásos tűzoltó és polgári védelmi szerv az (1) bekezdés e) pontjában meghatározott adatokat személyazonosításra alkalmatlan módon statisztikai célból is kezelheti.
 
-(7) A segélyhívásokat fogadó szerv hatásköréről, feladatairól, továbbá feladatai ellátásának részletes szabályairól szóló kormányrendelet szerint a hivatásos katasztrófavédelmi szerv mint készenléti szerv részére továbbított 112-es hívószámú fedélzeti e-segélyhívó rendszerből érkező segélyhívások vonatkozásában a hivatásos katasztrófavédelmi szerv az alapfeladataiba tartozó műszaki mentés hatékony és biztonságos végrehajtása érdekében jogosult a közúti közlekedési nyilvántartásból a műszaki mentéssel érintett, az M1, valamint az N1 kategóriába tartozó gépjármű típusának a megismerésére.
+(7) A segélyhívásokat fogadó szerv hatásköréről, feladatairól, továbbá feladatai ellátásának részletes szabályairól szóló kormányrendelet szerint a hivatásos tűzoltó és polgári védelmi szerv mint készenléti szerv részére továbbított 112-es hívószámú fedélzeti e-segélyhívó rendszerből érkező segélyhívások vonatkozásában a hivatásos tűzoltó és polgári védelmi szerv az alapfeladataiba tartozó műszaki mentés hatékony és biztonságos végrehajtása érdekében jogosult a közúti közlekedési nyilvántartásból a műszaki mentéssel érintett, az M1, valamint az N1 kategóriába tartozó gépjármű típusának a megismerésére.
 
 ### II. Fejezet — A TŰZVÉDELMI HATÓSÁGI FELADATOK
 
@@ -213,7 +213,7 @@ veszélyességi osztályai és kategóriái egyikébe tartozó anyag vagy kever�
 12. § (1) Aki
 
 - a) tűzoltó készülékek karbantartásával kapcsolatos,
-- b) a hivatásos katasztrófavédelmi szerv, önkormányzati tűzoltóság, létesítményi tűzoltóság vagy tűzoltósági szolgáltatást nyújtó vállalkozás által készenlétben tartott tűzvédelmi technika felülvizsgálatával, javításával összefüggő,
+- b) a hivatásos tűzoltó és polgári védelmi szerv, önkormányzati tűzoltóság, létesítményi tűzoltóság vagy tűzoltósági szolgáltatást nyújtó vállalkozás által készenlétben tartott tűzvédelmi technika felülvizsgálatával, javításával összefüggő,
 - c) tűzvédelmi szakvizsgával összefüggő oktatásszervezési,
 - d) tűzvédelmi szakvizsgáztatási
 
@@ -230,9 +230,9 @@ tevékenységet kíván folytatni, köteles az erre irányuló szándékát a sz
 
 (3a) A (3) bekezdésben meghatározott nyilvántartás – a természetes személyazonosító adatok, a tevékenység gyakorlására jogosult vagy képviselője telefonszámának, elektronikus levélcímének, a tűzoltó készülék karbantartó szervezet címének kivételével – közhiteles hatósági nyilvántartásnak minősül.
 
-(4) A tűzvédelmi hatóság a hivatásos katasztrófavédelmi szerv központi szerve részére a hivatásos katasztrófavédelmi szerv, önkormányzati tűzoltóság, létesítményi tűzoltóság vagy tűzoltósági szolgáltatást nyújtó vállalkozás által készenlétben tartott tűzvédelmi technika felülvizsgálatával, javításával összefüggő tevékenységet folytatókról a (3) bekezdés szerint vezetett nyilvántartás adatait átadja.
+(4) A tűzvédelmi hatóság a hivatásos tűzoltó és polgári védelmi szerv központi szerve részére a hivatásos tűzoltó és polgári védelmi szerv, önkormányzati tűzoltóság, létesítményi tűzoltóság vagy tűzoltósági szolgáltatást nyújtó vállalkozás által készenlétben tartott tűzvédelmi technika felülvizsgálatával, javításával összefüggő tevékenységet folytatókról a (3) bekezdés szerint vezetett nyilvántartás adatait átadja.
 
-(5) A hivatásos katasztrófavédelmi szerv központi szerve a (4) bekezdés szerint átvett adatok alapján honlapján naprakész tájékoztatást ad a (4) bekezdésben meghatározott tevékenységet folytatókról.
+(5) A hivatásos tűzoltó és polgári védelmi szerv központi szerve a (4) bekezdés szerint átvett adatok alapján honlapján naprakész tájékoztatást ad a (4) bekezdésben meghatározott tevékenységet folytatókról.
 
 13. § (1) Olyan építési termék hozható forgalomba – az egyedi, hagyományos, természetes, bontott vagy műemléki felhasználású építési termék kivételével –, amely rendelkezik az építési termék építménybe történő betervezésének és beépítésének, ennek során a teljesítmény igazolásának részletes szabályairól szóló jogszabályban meghatározott, beépítéshez szükséges iratokkal.
 
@@ -247,7 +247,7 @@ tevékenységet kíván folytatni, köteles az erre irányuló szándékát a sz
 - a) az rendelkezik tűzvédelmi megfelelőségi tanúsítvánnyal, amennyiben azt a tűzvédelmi megfelelőségi tanúsítvány beszerzésére vonatkozó szabályokról szóló jogszabály előírja, vagy
 - b) annak megfelelősége a termékre vonatkozó tűzvédelmi, biztonságossági követelményben meghatározott módon, annak hiányában a gyártó, forgalmazó, importőr vagy meghatalmazott képviselő vizsgálaton alapuló megfelelőségi nyilatkozatával igazolt.
 
-(4) A 305/2011/EU rendelet hatálya alá nem tartozó építményszerkezet műszaki előírásban meghatározott tűzvédelmi követelményeknek való megfelelőségét, az alábbi módok valamelyike szerint kell igazolni:
+(4) A 305/2011/EU rendelet vagy az (EU) 2024/3110 rendelet hatálya alá nem tartozó építményszerkezet műszaki előírásban meghatározott tűzvédelmi követelményeknek való megfelelőségét, az alábbi módok valamelyike szerint kell igazolni:
 
 - a) Magyarországon vagy az Európai Unióban akkreditált vizsgáló laboratórium által elvégzett vizsgálati jelentés vagy a vizsgáló laboratórium ez alapján kiadott nyilatkozata,
 - b) a vonatkozó Eurocode szabványok alapján elvégzett tűzállósági vagy tűzvédelmi méretezés, a méretezésnek megfelelő kivitelezést igazoló felelős műszaki vezető építési napló bejegyzése,
@@ -413,7 +413,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 ### A katasztrófák elleni védekezésért felelős miniszter irányító tevékenysége
 
-23. § (1) A tűzvédelem és a műszaki mentés, valamint a tűzoltóság tevékenységének központi irányítását – a 24. §-ban foglaltak kivételével – a katasztrófák elleni védekezésért felelős miniszter a központi katasztrófavédelmi szerv vezetője útján gyakorolja.
+23. § (1) A tűzvédelem és a műszaki mentés, valamint a tűzoltóság tevékenységének központi irányítását – a 24. §-ban foglaltak kivételével – a katasztrófák elleni védekezésért felelős miniszter a hivatásos tűzoltó és polgári védelmi szerv központi szervének vezetője útján gyakorolja.
 
 (2) A katasztrófák elleni védekezésért felelős miniszter (1) bekezdésben meghatározott irányító jogköre – a bányák föld alatti részei és a (3) bekezdésben meghatározottak kivételével – a tűzvédelmet és a műszaki mentést ellátó és az abban közreműködő valamennyi szervre, minden tűzvédelmi és műszaki mentési ügyre és tevékenységre kiterjed.
 
@@ -423,16 +423,16 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 - a) előkészíti a tűzvédelemre, a műszaki mentésre és a tűzoltóságra vonatkozó magasabb szintű jogszabályok, közjogi szervezetszabályozó eszközök, valamint a nemzetközi szerződések tervezeteit, és a hatáskörébe tartozó rendeletalkotás és normatív utasítás kiadása útján, az érdekelt miniszterekkel egyetértésben szabályozza a tűzvédelmet és a műszaki mentést,
 - b) egyetértési jogot gyakorol a más miniszter által tervezett – a tűzvédelmet, a műszaki mentést és a tűzoltóságot érintő – szabályozásokkal kapcsolatban;
-- c) a hivatásos katasztrófavédelmi szerv központi szerve vezetőjének javaslatára dönt a hivatásos tűzoltóság létrehozásáról és megszüntetéséről,
+- c) a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjének javaslatára dönt a hivatásos tűzoltóság létrehozásáról és megszüntetéséről,
 - d) meghatározza a tűzoltási, műszaki mentési és az ezekhez kapcsolódó tűzvédelmi technika tervezése, fejlesztése, rendszeresítése, ellenőrzése, felülvizsgálata és javítása követelményeit;
 - e) meghatározza a tűzoltóság tagjaira vonatkozó szakmai képesítési követelményeket, a képzés rendszerét és elveit;
 - f) gyakorolja a hivatásos tűzoltóság, valamint a tűzoltó szakiskolák hivatásos állományú tagjainak szolgálati viszonyával kapcsolatban, illetve társadalombiztosítási ellátásáról szóló jogszabályok alkalmazása során a feladatkörrel rendelkező minisztert megillető jogokat;
 - g)
 - h) meghatározza a tűzoltóság szakmai információs és adatszolgáltatási rendszerét.
 
-### A központi katasztrófavédelmi szerv vezetőjének irányító tevékenysége
+### A hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjének irányító tevékenysége
 
-24/A. § A hivatásos katasztrófavédelmi szerv központi szerve vezetője
+24/A. § A hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetője
 
 - a) irányítja a hivatásos tűzoltóság tevékenységét,
 - b) közvetlen utasítással irányítja a tűzoltóság egységeinek a tűzoltási és műszaki mentési feladatokban történő részvételét, az ezzel kapcsolatos felkészítést, jelentéstételt, működési területük elhagyását, továbbá rendkívüli készenléti szolgálatuk elrendelését,
@@ -440,10 +440,10 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 - d) kinevezi és felmenti a tűzoltó parancsnokot, gyakorolja a vele kapcsolatos – jogszabályban meghatározott – munkáltatói jogköröket,
 - e) kiadja a tűzoltóságok Szerelési Szabályzatát, a rendkívüli állapotban alkalmazandó Tűzoltási és Műszaki Mentési Szabályzatát, a tűzvédelmi műszaki irányelveket, és a tűzoltósport versenyszabályzatát,
 - f) koordinálja és ellenőrzi az önkormányzati tűzoltóságok költségvetés tervezésével kapcsolatos feladatait,
-- g) a hivatásos katasztrófavédelmi szerv területi szerve útján folyamatosan ellenőrzi az önkormányzati tűzoltóságok és az önkéntes tűzoltó egyesületek költségvetési és egyéb forrásból származó pénzeszközei felhasználását,
-- h) a hivatásos katasztrófavédelmi szerv területi szerve útján ellenőrzi az önkormányzati tűzoltóság, a létesítményi tűzoltóság és a tűzoltási és műszaki mentési feladatokat ellátó önkéntes tűzoltó egyesület tevékenységét,
-- i) meghatározza a tűzoltóság tűzoltási és műszaki mentési tevékenységének részletes szabályait, a hivatásos tűzoltóságok működési területét, a hivatásos tűzoltóságok készenlétben tartandó legkisebb gépjármű és technikai eszközállományát és műszaki megfelelőségük ellenőrzésének rendjét, a hivatásos tűzoltóságok létszámát és azokat a feltételeket, amelyek teljesítése esetén a beavatkozó önkéntes tűzoltó egyesület részére az önállóan végezhető tűzoltási, műszaki mentési feladatok végzésére megállapodás köthető,
-- j) jóváhagyja a beavatkozó önkéntes tűzoltó egyesülettel az önálló tűzoltási és műszaki mentési tevékenység tárgyában kötött megállapodást,
+- g) a hivatásos tűzoltó és polgári védelmi szerv területi szerve útján folyamatosan ellenőrzi az önkormányzati tűzoltóságok és az önkéntes tűzoltó egyesületek költségvetési és egyéb forrásból származó pénzeszközei felhasználását,
+- h) a hivatásos tűzoltó és polgári védelmi szerv területi szerve útján ellenőrzi az önkormányzati tűzoltóság, a létesítményi tűzoltóság és a tűzoltási és műszaki mentési feladatokat ellátó önkéntes tűzoltó egyesület tevékenységét,
+- i) meghatározza a tűzoltóság tűzoltási és műszaki mentési tevékenységének részletes szabályait, a hivatásos tűzoltóságok működési területét, a hivatásos tűzoltóságok készenlétben tartandó legkisebb gépjármű és technikai eszközállományát és műszaki megfelelőségük ellenőrzésének rendjét, a hivatásos tűzoltóságok létszámát és azokat a feltételeket, amelyek teljesítése esetén az önkéntes tűzoltóság részére az önállóan végezhető tűzoltási, műszaki mentési feladatok végzésére megállapodás köthető,
+- j) jóváhagyja az önkéntes tűzoltósággal az önálló tűzoltási és műszaki mentési tevékenység tárgyában kötött megállapodást,
 - k)
 
 #### 25. §
@@ -481,9 +481,9 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 ### A hivatásos tűzoltóság
 
-30. § (1) A hivatásos tűzoltóság a hivatásos katasztrófavédelmi szerv helyi szerve.
+30. § (1)
 
-(2) Hivatásos tűzoltóságot a hivatásos katasztrófavédelmi szerv központi szerve vezetőjének javaslatára a katasztrófák elleni védekezésért felelős miniszter alapíthat.
+(2) Hivatásos tűzoltóságot a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjének javaslatára a katasztrófák elleni védekezésért felelős miniszter alapíthat.
 
 (3) A hivatásos tűzoltóság vezetőjének kinevezését megelőzően a kinevezési jogkör gyakorlója kikéri a működési területen működő települési – Budapesten a fővárosi kerületi – önkormányzatok képviselő-testületének a véleményét. A szükségessé váló felmentésről az érintett önkormányzatokat – az érintettel történő közléssel egyidejűleg – tájékoztatni kell.
 
@@ -491,9 +491,9 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (5) A tűzoltó parancsnok vagy kijelölt helyettese évente beszámol a hivatásos tűzoltóság működési területén működő települési önkormányzat képviselő-testületének a település tűzvédelmi helyzetéről, a tűzvédelem érdekében tett intézkedésekről és az azzal kapcsolatos feladatokról.
 
-(6) Ha a beszámolót a települési önkormányzatok többsége, illetve a fővárosi önkormányzat nem fogadja el, három hónapon belül újabb beszámolót kell tartani. Ismételt elutasítás esetén a települési önkormányzatok többsége a hivatásos katasztrófavédelmi szerv területi szerve vezetőjéhez, a fővárosi önkormányzat közgyűlése a hivatásos katasztrófavédelmi szerv központi szerve vezetőjéhez fordulhat. A hivatásos katasztrófavédelmi szerv területi szerve, illetve a hivatásos katasztrófavédelmi szerv központi szerve vezetője köteles az önkormányzatok által meghatározott kérdésekre is kiterjedő átfogó vizsgálatot tartani, ennek keretében a tűzoltó parancsnok felelősségét, illetve alkalmasságát megvizsgálni. A vizsgálat eredményéről az önkormányzatokat tájékoztatni kell. A hivatásos katasztrófavédelmi szerv területi szerve, illetve a hivatásos katasztrófavédelmi szerv központi szerve vezetője köteles a tűzvédelmi feladatok ellátása érdekében a vizsgálat szerint szükséges szolgálatszervezési, szervezeti, személyi és belső irányítási intézkedéseket megtenni.
+(6) Ha a beszámolót a települési önkormányzatok többsége, illetve a fővárosi önkormányzat nem fogadja el, három hónapon belül újabb beszámolót kell tartani. Ismételt elutasítás esetén a települési önkormányzatok többsége a hivatásos tűzoltó és polgári védelmi szerv területi szerve vezetőjéhez, a fővárosi önkormányzat közgyűlése a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetőjéhez fordulhat. A hivatásos tűzoltó és polgári védelmi szerv területi szerve, illetve a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetője köteles az önkormányzatok által meghatározott kérdésekre is kiterjedő átfogó vizsgálatot tartani, ennek keretében a tűzoltó parancsnok felelősségét, illetve alkalmasságát megvizsgálni. A vizsgálat eredményéről az önkormányzatokat tájékoztatni kell. A hivatásos tűzoltó és polgári védelmi szerv területi szerve, illetve a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetője köteles a tűzvédelmi feladatok ellátása érdekében a vizsgálat szerint szükséges szolgálatszervezési, szervezeti, személyi és belső irányítási intézkedéseket megtenni.
 
-(7) A hivatásos katasztrófavédelmi szerv központi szerve a hivatásos katasztrófavédelmi szerv helyi szervei technikai eszköz állományának átszervezése során vagy a rendszerből kivonással felszabaduló gépjárműveket, eszközöket, felszereléseket pályázat útján, az önkéntes tűzoltó egyesületek támogatásaként részükre, további használatra átadja.
+(7) A hivatásos tűzoltó és polgári védelmi szerv központi szerve a hivatásos tűzoltó és polgári védelmi szerv helyi szervei technikai eszköz állományának átszervezése során vagy a rendszerből kivonással felszabaduló gépjárműveket, eszközöket, felszereléseket pályázat útján, az önkéntes tűzoltó egyesületek támogatásaként részükre, további használatra átadja.
 
 31. § A hivatásos tűzoltóság
 
@@ -512,19 +512,19 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (2) Az önkéntes tűzoltó egyesület szaktevékenysége során a tűzmegelőzés körében tájékoztathatja a lakosságot az időszerű tűzvédelmi feladatokról, a lakosság részére tűzvédelemmel kapcsolatos más információs tevékenységet végezhet.
 
-33/A. § (1) A hivatásos katasztrófavédelmi szerv területi szerve és a hivatásos tűzoltóság ellenőrzi az önkéntes tűzoltó egyesület szakmai tevékenységét. Ha az ellenőrzés során hiányosságot tapasztal, az önkéntes tűzoltó egyesületet a hiányosságok pótlására hívja fel.
+33/A. § (1) A hivatásos tűzoltó és polgári védelmi szerv területi szerve és a hivatásos tűzoltóság ellenőrzi az önkéntes tűzoltó egyesület szakmai tevékenységét. Ha az ellenőrzés során hiányosságot tapasztal, az önkéntes tűzoltó egyesületet a hiányosságok pótlására hívja fel.
 
-(2) A hivatásos katasztrófavédelmi szerv központi szerve és területi szervei az önkéntes tűzoltó egyesületek részére pályázati úton, valamint egyedi elbírálás alapján pénzbeli és nem pénzbeli juttatást biztosíthatnak.
+(2) A hivatásos tűzoltó és polgári védelmi szerv központi szerve és területi szervei az önkéntes tűzoltó egyesületek részére pályázati úton, valamint egyedi elbírálás alapján pénzbeli és nem pénzbeli juttatást biztosíthatnak.
 
-33/B. § (1) Szaktevékenységet az önkéntes tűzoltó egyesületnek csak olyan nagykorú, cselekvőképes, a hivatásos katasztrófavédelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben meghatározott szakmai képesítéssel rendelkező tagja végezhet, aki életkoránál, egészségi, fizikai állapotánál fogva alkalmas és erre önként vállalt kötelezettséget.
+33/B. § (1) Szaktevékenységet az önkéntes tűzoltó egyesületnek csak olyan nagykorú, cselekvőképes, a hivatásos tűzoltó és polgári védelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben meghatározott szakmai képesítéssel rendelkező tagja végezhet, aki életkoránál, egészségi, fizikai állapotánál fogva alkalmas és erre önként vállalt kötelezettséget.
 
 (2) A szaktevékenység végzésére vonatkozó kötelezettségvállalást teljes bizonyító erejű magánokiratba kell foglalni, és azt az önkéntes tűzoltó egyesület szaktevékenységet irányító tagjának át kell adni, aki azt visszavonásig őrzi. A kötelezettségvállalást tartalmazó nyilatkozat bármikor, határidő nélkül visszavonható.
 
 (3) Az önkéntes tűzoltó egyesületnek a szaktevékenységet végző tagja mentesíthető részben vagy teljesen a helyi adó megfizetése alól.
 
-(4) Az önkéntes tűzoltó egyesület szaktevékenységet irányító tagjaként azt lehet kijelölni, aki a hivatásos katasztrófavédelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben előírt képesítéssel rendelkezik.
+(4) Az önkéntes tűzoltó egyesület szaktevékenységet irányító tagjaként azt lehet kijelölni, aki a hivatásos tűzoltó és polgári védelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben előírt képesítéssel rendelkezik.
 
-(5) A hivatásos katasztrófavédelmi szerv hivatásos állományú tagja önkéntes tűzoltó egyesületben vezető tisztséget nem tölthet be. A hivatásos állomány tagja az önkéntes tűzoltó egyesületben tagsági jogviszonyt létesíthet, amelyet köteles szolgálati elöljárójának írásban bejelenteni. Amennyiben az egyesületi tevékenysége során bármilyen jogcímen díjazásban részesül, úgy a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvénynek a más keresőfoglalkozás folytatására vonatkozó szabályai szerint köteles eljárni.
+(5) A hivatásos állomány tagja az önkéntes tűzoltó egyesületben tagsági jogviszonyt létesíthet, amelyet köteles az állományilletékes parancsnoknak írásban bejelenteni. A hivatásos állomány tagja önkéntes tűzoltó egyesületben vezető tisztséget kizárólag az állományilletékes parancsnok előzetes írásos jóváhagyásával tölthet be. Amennyiben a hivatásos állomány tagja az egyesületi tevékenysége során bármilyen jogcímen díjazásban részesül, úgy a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvénynek a más keresőfoglalkozás folytatására vonatkozó szabályai szerint köteles eljárni.
 
 ### A közreműködő önkéntes tűzoltó egyesület
 
@@ -541,7 +541,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (2) Az együttműködési megállapodás megkötésének feltétele, hogy
 
-- a) a közreműködő önkéntes tűzoltó egyesület szaktevékenységet irányító tagja a hivatásos katasztrófavédelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben előírt képesítéssel rendelkezik, és
+- a) a közreműködő önkéntes tűzoltó egyesület szaktevékenységet irányító tagja a hivatásos tűzoltó és polgári védelmi szerveknél, a tűzoltóságoknál, valamint az ez irányú szakágazatban foglalkoztatottak szakmai képesítési követelményeiről és szakmai képzéseiről szóló miniszteri rendeletben előírt képesítéssel rendelkezik, és
 - b) az közreműködő önkéntes tűzoltó egyesület működése egyébként megfelel az e törvényben meghatározott feltételeknek.
 
 (3) Együttműködési megállapodás határozatlan időre köthető, és azt a közreműködő önkéntes tűzoltó egyesület az együttműködési megállapodásban meghatározott határidővel írásban indokolás nélkül felmondhatja.
@@ -553,7 +553,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (5) Az együttműködési megállapodást bármely fél megfelelő indokolással, írásban, azonnali hatállyal felmondhatja, ha a másik fél az együttműködési megállapodásból folyó kötelezettségeit ismételten vagy súlyosan megszegi.
 
-(6) A hivatásos tűzoltóság és a közreműködő önkéntes tűzoltó egyesület közötti együttműködési megállapodás megkötését, annak megszüntetését a hivatásos tűzoltóság székhelye szerint illetékes hivatásos katasztrófavédelmi szerv területi szervének kell jelenteni.
+(6) A hivatásos tűzoltóság és a közreműködő önkéntes tűzoltó egyesület közötti együttműködési megállapodás megkötését, annak megszüntetését a hivatásos tűzoltóság székhelye szerint illetékes hivatásos tűzoltó és polgári védelmi szerv területi szervének kell jelenteni.
 
 (7) Az együttműködési megállapodásra egyebekben a Ptk. az irányadó.
 
@@ -569,25 +569,25 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (4) A hivatásos tűzoltóság a vele megállapodást kötő közreműködő tűzoltó egyesületnek támogatást nyújthat.
 
-### A beavatkozó önkéntes tűzoltó egyesület
+### Az önkéntes tűzoltóság
 
-33/F. § (1) A beavatkozó önkéntes tűzoltó egyesületre a közreműködő önkéntes tűzoltó egyesületre vonatkozó szabályokat a (2) bekezdésben és a 33/G. §-ban foglalt eltérésekkel kell alkalmazni.
+33/F. § (1) Az önkéntes tűzoltóságra a közreműködő önkéntes tűzoltó egyesületre vonatkozó szabályokat a (2) bekezdésben és a 33/G. §-ban foglalt eltérésekkel kell alkalmazni.
 
-(2) A beavatkozó önkéntes tűzoltó egyesület a hivatásos katasztrófavédelmi szerv központi szerve vezetője jóváhagyásával a hivatásos katasztrófavédelmi szerv területi szerve vezetőjével kötött megállapodás alapján – az (1) bekezdés alapján gyakorolt tevékenységen túl – a vállalt tevékenységi területen önállóan végez tűzoltási, műszaki mentési feladatokat.
+(2) Az önkéntes tűzoltóság a hivatásos tűzoltó és polgári védelmi szerv központi szerve vezetője jóváhagyásával az illetékes hivatásos tűzoltó és polgári védelmi szerv területi szervével kötött megállapodás alapján – az (1) bekezdés alapján gyakorolt tevékenységen túl – a vállalt tevékenységi területen önállóan végez tűzoltási, műszaki mentési feladatokat.
 
-33/G. § (1) A beavatkozó önkéntes tűzoltó egyesülettel kötött együttműködési megállapodásban az önállóan ellátott szaktevékenység ellátásának módjáról külön kell rendelkezni.
+33/G. § (1) Az önkéntes tűzoltósággal kötött együttműködési megállapodásban az önállóan ellátott szaktevékenység ellátásának módjáról külön kell rendelkezni.
 
-(2) A rendvédelmi szervek kártérítési felelősségéről rendelkező jogszabályokat az önállóan beavatkozó tűzoltó egyesületekre is alkalmazni kell.
+(2) A rendvédelmi szervek kártérítési felelősségéről rendelkező jogszabályokat az önkéntes tűzoltóságra is alkalmazni kell.
 
 ### Az önkormányzati tűzoltóság
 
 34. § (1) Az önkormányzati tűzoltóság a települési önkormányzat vagy az önkormányzati társulás és az önkéntes tűzoltó egyesület által közösen vagy a települési önkormányzat vagy az önkormányzati társulás által önállóan alapított köztestület, amely a települési önkormányzat vagy az önkormányzati társulás közigazgatási területén, a hivatásos tűzoltósággal kötött együttműködési megállapodás alapján és annak szakmai iránymutatása alapján tűzoltási és műszaki mentési célokra folyamatosan igénybe vehető készenléti szolgálatot lát el és közreműködik közvetlen tűz- és robbanásveszély esetén a biztonsági intézkedések végrehajtásában. Az önkormányzati tűzoltóság kérheti közhasznúsági nyilvántartásba vételét.
 
-(2) Az önkormányzati tűzoltóság parancsnokát a hivatásos katasztrófavédelmi szerv területi szerve vezetője egyetértésével a köztestület nevezi ki.
+(2) Az önkormányzati tűzoltóság parancsnokát a hivatásos tűzoltó és polgári védelmi szerv területi szerve vezetője egyetértésével a köztestület nevezi ki.
 
 (3) Az önkormányzati tűzoltóságok részére, az általuk végzett feladattal arányos költségfedezetet a katasztrófák elleni védekezésért felelős miniszter az erre a célra rendelkezésre álló költségvetési keret mértékéig biztosítja.
 
-(4) A hivatásos katasztrófavédelmi szerv központi szerve és területi szervei az önkormányzati tűzoltóság részére pályázati úton, valamint egyedi elbírálás alapján pénzbeli és nem pénzbeli juttatást biztosíthatnak.
+(4) A hivatásos tűzoltó és polgári védelmi szerv központi szerve és területi szervei az önkormányzati tűzoltóság részére pályázati úton, valamint egyedi elbírálás alapján pénzbeli és nem pénzbeli juttatást biztosíthatnak.
 
 ### A létesítményi tűzoltóság
 
@@ -601,7 +601,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (5) A fenntartó szervezetén belüli létesítményi tűzoltóság főfoglalkozású, továbbá alkalomszerűen igénybe vehető létesítményi tűzoltókból is állhat. Készenléti szolgálatot a fenntartó által meghatározottak szerint lát el.
 
-35/A. § A hivatásos katasztrófavédelmi szerv a Magyar Honvédség tűzoltó szervezetei felett a létesítményi tűzoltóságra vonatkozóan e törvényben meghatározott irányítási és ellenőrzési jogkört nem gyakorolja.
+35/A. § A hivatásos tűzoltó és polgári védelmi szerv a Magyar Honvédség tűzoltó szervezetei felett a létesítményi tűzoltóságra vonatkozóan e törvényben meghatározott irányítási és ellenőrzési jogkört nem gyakorolja.
 
 ### Az önkormányzati és a létesítményi tűzoltóságra vonatkozó közös rendelkezések
 
@@ -609,11 +609,11 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (2) Az önkormányzati és a létesítményi tűzoltóság létrehozását és megszüntetését, továbbá a tűzoltói feladatok ellátására kötött megállapodást a működési terület szerinti hivatásos tűzoltóságnak be kell jelenteni.
 
-(3) Az önkormányzati és a létesítményi tűzoltóság esetében a hivatásos katasztrófavédelmi szerv központi, területi szerve és a hivatásos tűzoltóság ellenőrzi a tűz elleni védekezési, műszaki mentési tevékenység végrehajtását, az ehhez szükséges személyi, és technikai feltételek meglétét, a tűz elleni védekezési, műszaki mentési feladatokra való felkészültség és felkészülés helyzetét.
+(3) Az önkormányzati és a létesítményi tűzoltóság esetében a hivatásos tűzoltó és polgári védelmi szerv központi, területi szerve és a hivatásos tűzoltóság ellenőrzi a tűz elleni védekezési, műszaki mentési tevékenység végrehajtását, az ehhez szükséges személyi, és technikai feltételek meglétét, a tűz elleni védekezési, műszaki mentési feladatokra való felkészültség és felkészülés helyzetét.
 
-(4) Ha a hivatásos katasztrófavédelmi szerv területi szerve és a hivatásos tűzoltóság a (3) bekezdésben meghatározott ellenőrzés során hiányosságot tár fel, a mulasztót annak pótlására hívja fel.
+(4) Ha a hivatásos tűzoltó és polgári védelmi szerv területi szerve és a hivatásos tűzoltóság a (3) bekezdésben meghatározott ellenőrzés során hiányosságot tár fel, a mulasztót annak pótlására hívja fel.
 
-(5) Ha az önkormányzati tűzoltóság a hiányosság pótlása iránt nem, vagy nem megfelelően intézkedik, a hivatásos katasztrófavédelmi szerv központi szerve a 34. § (3) bekezdése szerinti költségfedezetet a hiányosságból eredő feladatellátási-képesség csökkenésével arányos módon csökkenti.
+(5) Ha az önkormányzati tűzoltóság a hiányosság pótlása iránt nem, vagy nem megfelelően intézkedik, a hivatásos tűzoltó és polgári védelmi szerv központi szerve a 34. § (3) bekezdése szerinti költségfedezetet a hiányosságból eredő feladatellátási-képesség csökkenésével arányos módon csökkenti.
 
 37. § (1) Az önkormányzati és a létesítményi tűzoltóknak a tűzoltás, műszaki mentés, az ezekre való felkészítés és a rendkívüli készenléti szolgálat időtartamára a munkahelyén történt munkavégzési kötelezettség alóli felmentés miatt kiesett jövedelmét az igénybe vevő téríti meg.
 
@@ -622,7 +622,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 (3) Az önkormányzati önkéntes és a létesítményi tűzoltó kiesett jövedelme, illetve az általa elszenvedett kár megtérítésére, illetve kártalanítására, ha az igénybevétel
 
 - a) a székhely szerinti vagy az alapító önkormányzati társulás településeinek közigazgatási határain belül történt, akkor a székhely szerinti települési önkormányzat, illetve a létesítmény fenntartója,
-- b) az a) pontban meghatározott területen kívül történt, akkor külön jogszabályban meghatározott módon a hivatásos katasztrófavédelmi szerv központi szerve köteles, amennyiben azok más jogviszonyból nem térülnek meg.
+- b) az a) pontban meghatározott területen kívül történt, akkor külön jogszabályban meghatározott módon a hivatásos tűzoltó és polgári védelmi szerv központi szerve köteles, amennyiben azok más jogviszonyból nem térülnek meg.
 
 38. § A készenlétet ellátó önkormányzati és létesítményi tűzoltó mentesíthető részben vagy teljesen a helyi adó megfizetése alól.
 
@@ -632,7 +632,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (3) Az önkormányzati és a létesítményi tűzoltó, valamint az önkéntes tűzoltó egyesület tagja a hatósági jellegre utaló, megtévesztésre alkalmas egyéb jelzést vagy címet, rangjelzést nem használhat, illetve gépjárművön csak az önkormányzati, illetve létesítményi tűzoltóság feliratot helyezheti el, az önkéntes vagy létesítményi tűzoltóság bejegyzett elnevezésével.
 
-(4) Az önkormányzati, a létesítményi tűzoltó és az önkéntes tűzoltó egyesület tagja részére – a képesítési követelmények megszerzését követően – a hivatásos katasztrófavédelmi szerv központi szerve egységes igazolványt ad ki.
+(4) Az önkormányzati, a létesítményi tűzoltó és az önkéntes tűzoltó egyesület tagja részére – a képesítési követelmények megszerzését követően – a hivatásos tűzoltó és polgári védelmi szerv központi szerve egységes igazolványt ad ki.
 
 (5) Az igazolvány adattartalma:
 
@@ -640,11 +640,11 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 - b) a tűzoltó, az önkéntes tűzoltó egyesület tagja arcfényképe,
 - c) a tűzoltó, az önkéntes tűzoltó egyesület tagja neve,
 - d) az igazolvány érvényességi ideje,
-- e) beavatkozó önkéntes tűzoltó egyesületi tag esetén a „beavatkozó önkéntes tűzoltó” megnevezés.
+- e) az önkéntes tűzoltóság tagja esetén az önkéntes tűzoltó megnevezés.
 
-(6) Az (5) bekezdésében meghatározott igazolványt a hivatásos katasztrófavédelmi szerv központi szerve a (7) bekezdés alapján vezetett nyilvántartás alapján állítja ki. Az igazolványt a hivatásos katasztrófavédelmi szerv központi szerve az érvényességi idő lejártakor visszavonja vagy megújítja.
+(6) Az (5) bekezdésében meghatározott igazolványt a hivatásos tűzoltó és polgári védelmi szerv központi szerve a (7) bekezdés alapján vezetett nyilvántartás alapján állítja ki. Az igazolványt a hivatásos tűzoltó és polgári védelmi szerv központi szerve az érvényességi idő lejártakor visszavonja vagy megújítja.
 
-(7) A hivatásos katasztrófavédelmi szerv központi szerve az önkormányzati, a létesítményi tűzoltó és az önkéntes tűzoltó egyesület tagja nyilvántartási számmal történő azonosítása, az önkormányzati, létesítményi tűzoltóság és az önkéntes tűzoltó egyesület tevékenysége jogszabályoknak megfelelő működése ellenőrzése érdekében az önkormányzati, létesítményi tűzoltók és az önkéntes tűzoltó egyesület tagjáról vezetett nyilvántartásban (a továbbiakban: nyilvántartás) rögzíti:
+(7) A hivatásos tűzoltó és polgári védelmi szerv központi szerve az önkormányzati, a létesítményi tűzoltó és az önkéntes tűzoltó egyesület tagja nyilvántartási számmal történő azonosítása, az önkormányzati, létesítményi tűzoltóság és az önkéntes tűzoltó egyesület tevékenysége jogszabályoknak megfelelő működése ellenőrzése érdekében az önkormányzati, létesítményi tűzoltók és az önkéntes tűzoltó egyesület tagjáról vezetett nyilvántartásban (a továbbiakban: nyilvántartás) rögzíti:
 
 - a) az önkormányzati, létesítményi tűzoltó, az önkéntes tűzoltó egyesület tagja családi és utónevét, születési családi és utónevét, születési helyét, idejét, anyja nevét, lakcímét, értesítési címét,
 - b) a képesítési követelményeknek való megfelelést igazoló okmány számát, a képző intézmény megnevezését, a kiállítás időpontját,
@@ -657,29 +657,29 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 (8) A (7) bekezdés szerinti adatokat és az azokban bekövetkezett változásokat az önkormányzati, létesítményi tűzoltóság vezetője, az önkéntes tűzoltó egyesület vezetője 15 napon belül szolgáltatja.
 
-(9) A hivatásos katasztrófavédelmi szerv központi szerve a nyilvántartásába kizárólag az e törvényben meghatározott esetben jogosult adatokat bejegyezni, valamint a nyilvántartásból adatot törölni.
+(9) A hivatásos tűzoltó és polgári védelmi szerv központi szerve a nyilvántartásába kizárólag az e törvényben meghatározott esetben jogosult adatokat bejegyezni, valamint a nyilvántartásból adatot törölni.
 
-(10) A nyilvántartásból – jogszabályban meghatározott módon – a (7) bekezdésben meghatározott célra a hivatásos katasztrófavédelmi szerv számára szolgáltatható adat.
+(10) A nyilvántartásból – jogszabályban meghatározott módon – a (7) bekezdésben meghatározott célra a hivatásos tűzoltó és polgári védelmi szerv számára szolgáltatható adat.
 
-(11) Az önkormányzati, létesítményi tűzoltói tevékenység, az önkéntes tűzoltó egyesületi tagság megszűnése, és az önkormányzati, létesítményi tűzoltó, az önkéntes tűzoltó egyesület tagjának halála esetén adatainak a nyilvántartásban történő kezelését meg kell szüntetni. Az adatokat a nyilvántartásban történő kezelés megszüntetésétől számított legfeljebb 5 évig a hivatásos katasztrófavédelmi szerv központi szerve az önkormányzati, létesítményi tűzoltó, az önkéntes tűzoltó egyesület tagja tevékenysége későbbi ellenőrzése céljából tovább tárolhatja.
+(11) Az önkormányzati, létesítményi tűzoltói tevékenység, az önkéntes tűzoltó egyesületi tagság megszűnése, és az önkormányzati, létesítményi tűzoltó, az önkéntes tűzoltó egyesület tagjának halála esetén adatainak a nyilvántartásban történő kezelését meg kell szüntetni. Az adatokat a nyilvántartásban történő kezelés megszüntetésétől számított legfeljebb 5 évig a hivatásos tűzoltó és polgári védelmi szerv központi szerve az önkormányzati, létesítményi tűzoltó, az önkéntes tűzoltó egyesület tagja tevékenysége későbbi ellenőrzése céljából tovább tárolhatja.
 
 40. § A rendvédelmi szervek kártérítési felelősségéről rendelkező jogszabályokat az önkormányzati és a létesítményi tűzoltókra is alkalmazni kell. Az ennek alapján járó összeget az igénybe vevő fizeti meg.
 
 ### A tűzoltóság anyagi, pénzügyi ellátása
 
-41. § (1) A hivatásos tűzoltóság létesítésének, működésének, fenntartásának, fejlesztésének költségeit a központi költségvetés a hivatásos katasztrófavédelmi szerv központi szerve költségvetésén keresztül biztosítja.
+41. § (1) A hivatásos tűzoltóság létesítésének, működésének, fenntartásának, fejlesztésének költségeit a központi költségvetés a hivatásos tűzoltó és polgári védelmi szerv központi szerve költségvetésén keresztül biztosítja.
 
-(2) A központi költségvetésből történő támogatás mértékének meghatározása során a hivatásos katasztrófavédelmi szerv központi szerve által meghatározott, és a katasztrófák elleni védekezésért felelős miniszter által jóváhagyott állománytáblázatban és gépjárműállomány-táblázatban rögzítetteket kell alapul venni.
+(2) A központi költségvetésből történő támogatás mértékének meghatározása során a hivatásos tűzoltó és polgári védelmi szerv központi szerve által meghatározott, és a katasztrófák elleni védekezésért felelős miniszter által jóváhagyott állománytáblázatban és gépjárműállomány-táblázatban rögzítetteket kell alapul venni.
 
-(3) A hivatásos tűzoltóság és az önkormányzati tűzoltóság fenntartásával és működésével kapcsolatos rendkívüli kiadások fedezetét a hivatásos katasztrófavédelmi szerv központi szerve költségvetésében kell biztosítani. Ebből kell gondoskodni a működési területen kívüli vonulások költségeiről. A szolgálati feladatok ellátása során súlyos munkabalesetet szenvedett tűzoltók kártérítésére és sérelemdíjának kifizetésére szolgáló fedezetet a munkáltató köteles biztosítani.
+(3) A hivatásos tűzoltóság és az önkormányzati tűzoltóság fenntartásával és működésével kapcsolatos rendkívüli kiadások fedezetét a hivatásos tűzoltó és polgári védelmi szerv központi szerve költségvetésében kell biztosítani. Ebből kell gondoskodni a működési területen kívüli vonulások költségeiről. A szolgálati feladatok ellátása során súlyos munkabalesetet szenvedett tűzoltók kártérítésére és sérelemdíjának kifizetésére szolgáló fedezetet a munkáltató köteles biztosítani.
 
 (4) A tűzoltóság fenntartója a tűzoltóság készenléti szolgálatot, és a tűzoltás irányítását ellátó tagjai részére szolgálati tevékenységükre vonatkozóan köteles élet- és balesetbiztosítást kötni.
 
 (5) Az önkormányzati tűzoltóságok létesítésével, fejlesztésével, fenntartásával és működésével kapcsolatos költségek fedezetéről a székhely szerinti települési önkormányzat, és az önkormányzati tűzoltóság elsődleges műveleti körzete szerinti települések önkormányzatai, valamint az általuk végzett feladattal arányosan a központi költségvetés gondoskodik.
 
-(6) A hivatásos katasztrófavédelmi szerv, valamint az önkormányzati tűzoltóság tagjai, továbbá az önkéntes tűzoltó egyesületek szaktevékenységet irányító tagja a külön jogszabályban előírt képesítés megszerzésére kötelezett.
+(6) A hivatásos tűzoltó és polgári védelmi szerv, valamint az önkormányzati tűzoltóság tagjai, továbbá az önkéntes tűzoltó egyesületek szaktevékenységet irányító tagja a külön jogszabályban előírt képesítés megszerzésére kötelezett.
 
-(7) A hivatásos katasztrófavédelmi szervek tagjai, az önkormányzati tűzoltóságok tisztségviselői, valamint az önkéntes tűzoltó egyesületek szaktevékenységet irányító tagjai a katasztrófák elleni védekezésért felelős miniszter által rendeletben előírt képesítés megszerzése során a képzés költségei tekintetében mentességet élveznek a hivatásos katasztrófavédelmi szervezet szakképző intézményében. A képzéshez kapcsolódó utazási, élelmezési, szállás-, tanszer-, tankönyv-, jegyzet-, bizonyítvány-, a vizsgabizottság működésével kapcsolatos költségeket, valamint a képzéshez szükséges foglalkozás-egészségügyi alkalmassági vizsgálatok költségeit a beiskolázó szerv vagy a képzésben résztvevő viseli.
+(7) A hivatásos tűzoltó és polgári védelmi szervek tagjai, az önkormányzati tűzoltóságok tisztségviselői, valamint az önkéntes tűzoltó egyesületek szaktevékenységet irányító tagjai a katasztrófák elleni védekezésért felelős miniszter által rendeletben előírt képesítés megszerzése során a képzés költségei tekintetében mentességet élveznek a hivatásos tűzoltó és polgári védelmi szerv szakképző intézményében. A képzéshez kapcsolódó utazási, élelmezési, szállás-, tanszer-, tankönyv-, jegyzet-, bizonyítvány-, a vizsgabizottság működésével kapcsolatos költségeket, valamint a képzéshez szükséges foglalkozás-egészségügyi alkalmassági vizsgálatok költségeit a beiskolázó szerv vagy a képzésben résztvevő viseli.
 
 42. § A létesítményi tűzoltóság létesítésével, fejlesztésével, fenntartásával és működésével kapcsolatos költségek fedezetéről a tűzoltóság létesítője gondoskodik.
 
@@ -697,7 +697,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 44. § (1) E törvénynek az állam működését érintő egyes törvények módosításáról szóló 2024. évi XXIX. törvénnyel megállapított 10/A. § (5) bekezdését a folyamatban lévő ügyekben is alkalmazni kell.
 
-(2) A hivatásos katasztrófavédelmi szervtől kormányzati igazgatási szervhez átkerülő hatósági hatáskör esetében a 2024. október 1-jén folyamatban lévő ügyek átadására 8 napon belül kerül sor. A folyamatban lévő ügyekben az ügyintézési határidő e törvény erejénél fogva 8 nappal meghosszabbodik.
+(2) A hivatásos tűzoltó és polgári védelmi szervtől kormányzati igazgatási szervhez átkerülő hatósági hatáskör esetében a 2024. október 1-jén folyamatban lévő ügyek átadására 8 napon belül kerül sor. A folyamatban lévő ügyekben az ügyintézési határidő e törvény erejénél fogva 8 nappal meghosszabbodik.
 
 (3) A folyamatban lévő ügyekben a hatósági hatáskört telepítő jogszabály hatályba lépése előtt végzett eljárási cselekmények hatályát nem érinti, hogy az eljárás lefolytatása más szerv feladat- és hatáskörébe kerül.
 
@@ -707,9 +707,9 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 
 #### 45. §
 
-46. § (1) A központi katasztrófavédelmi szerv és szervei, valamint a tűzoltó szakiskolák használatában lévő ingatlanok és ingóságok állami tulajdont képeznek.
+46. § (1) A hivatásos tűzoltó és polgári védelmi szerv, valamint a tűzoltó szakiskolák használatában lévő ingatlanok és ingóságok állami tulajdont képeznek.
 
-(2) A területi katasztrófavédelmi szervet, valamint a tűzoltó szakiskolát ingyenes használati jog illeti meg a használatukban lévő, de nem állami tulajdonban álló ingatlanok és ingóságok tekintetében.
+(2) A hivatásos tűzoltó és polgári védelmi szerv területi szervét, valamint a tűzoltó szakiskolát ingyenes használati jog illeti meg a használatukban lévő, de nem állami tulajdonban álló ingatlanok és ingóságok tekintetében.
 
 (3)
 
@@ -720,16 +720,16 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 - a) a tűzoltóságok beruházására, fejlesztésére szolgáló központi költségvetési előirányzat;
 - b) a rendkívüli események, ideértve a szolgálati feladatok során súlyos munkabalesetet szenvedett tűzoltó kártérítése, illetve sérelemdíj iránti igényének kielégítése folytán felmerülő többletköltségek, továbbá a tűzoltóságnak a működési területén kívüli igénybevételével keletkező költségek fedezetére szolgáló költségvetési előirányzat;
 - c) radiológiai, biológiai és vegyi védelmi eszközök, minősített időszaki készletek;
-- d) a területi katasztrófavédelmi szerv javítóműhelyeinek felszerelése, berendezése, alkatrészkészlete;
+- d) a hivatásos tűzoltó és polgári védelmi szerv területi szerve javítóműhelyeinek felszerelése, berendezése, alkatrészkészlete;
 - e) az országos és a megyei kiképzőbázisok működtetésével kapcsolatos költségvetési előirányzatok.
 
-(6) Az (5) bekezdés a)–b) és e) pontjában említett költségvetési eszközzel a központi katasztrófavédelmi szerv, a c)–d) pontokban foglaltakkal a területi katasztrófavédelmi szerv gazdálkodik.
+(6) Az (5) bekezdés a)–b) és e) pontjában említett költségvetési eszközzel a hivatásos tűzoltó és polgári védelmi szerv központi szerve, a c)–d) pontokban foglaltakkal a hivatásos tűzoltó és polgári védelmi szerv területi szerve gazdálkodik.
 
-(7) A hivatásos katasztrófavédelmi szerv központi és területi szervei a tűzmegelőzési célú tevékenységgel összefüggésben államháztartáson belüli és kívüli szervek, valamint háztartások részére reklám- és propagandacéllal kiadványokat, eszközöket biztosíthatnak, továbbá tűzmegelőzési célú, speciális készleteket és eszközöket adományozhatnak.
+(7) A hivatásos tűzoltó és polgári védelmi szerv központi és területi szervei a tűzmegelőzési célú tevékenységgel összefüggésben államháztartáson belüli és kívüli szervek, valamint háztartások részére reklám- és propagandacéllal kiadványokat, eszközöket biztosíthatnak, továbbá tűzmegelőzési célú, speciális készleteket és eszközöket adományozhatnak.
 
 46/A. § (1) Ha jogszabály tűzvédelmi szakterületen szakértő igénybevételét írja elő, vagy szakértő igénybevételéhez jogkövetkezményt állapít meg, – az igazságügyi szakértőkről szóló törvény szerint igazságügyi szakértői tevékenység végzésére jogosult szakértő kivételével – szakértőként kizárólag az a személy vehető igénybe, valamint a jogszabályban meghatározott jogkövetkezmények csak az olyan személy igénybevételéhez fűződnek, aki büntetlen előéletű, nem áll cselekvőképességet érintő gondnokság, támogatott döntéshozatal vagy közügyektől eltiltás hatálya alatt, nem áll a tűzvédelmi szakértői tevékenység folytatását kizáró foglalkozástól eltiltás hatálya alatt, valamint rendelkezik a katasztrófák elleni védekezésért felelős miniszter rendeletében meghatározott szakmai képesítéssel, és megfelel az ott meghatározott egyéb feltételeknek.
 
-(1a) A katasztrófák elleni védekezésért felelős miniszter rendeletében meghatározott egyéb feltételeknek történő megfelelés érdekében a hivatásos katasztrófavédelmi szerv központi szerve tűzvédelmi szakértői vizsgát és tanfolyamot szervez. A szakértői vizsgára és az ismétlő vizsgára történő jelentkezés kapcsán – a vizsga lefolytatása és a szakértőkre vonatkozó nyilvántartás vezetése érdekében – a hivatásos katasztrófavédelmi szerv központi szerve kezeli a tűzvédelmi szakértői vizsgára vagy ismétlő vizsgára jelentkező vizsgázó
+(1a) A katasztrófák elleni védekezésért felelős miniszter rendeletében meghatározott egyéb feltételeknek történő megfelelés érdekében a hivatásos tűzoltó és polgári védelmi szerv központi szerve tűzvédelmi szakértői vizsgát és tanfolyamot szervez. A szakértői vizsgára és az ismétlő vizsgára történő jelentkezés kapcsán – a vizsga lefolytatása és a szakértőkre vonatkozó nyilvántartás vezetése érdekében – a hivatásos tűzoltó és polgári védelmi szerv központi szerve kezeli a tűzvédelmi szakértői vizsgára vagy ismétlő vizsgára jelentkező vizsgázó
 
 - a) természetes személyazonosító adatait,
 - b) lakcímét,
@@ -742,7 +742,7 @@ a létesítménynél vagy a területen betöltött feladatkör, munkakör fenná
 - i) által folytatni kívánt tűzvédelmi szakterület megnevezését,
 - j) a tűzvédelmi szakértői tevékenység folytatásához meghatározott képesítését igazoló okirat hiteles másolatát (honosított okirat esetében a magyar nyelvű fordítás hiteles másolatát).
 
-(1b) Az (1a) bekezdés szerinti személyes adatok – jogszabály eltérő rendelkezése hiányában – más szerv vagy személy részére nem továbbíthatók és azokat a hivatásos katasztrófavédelmi szerv központi szerve
+(1b) Az (1a) bekezdés szerinti személyes adatok – jogszabály eltérő rendelkezése hiányában – más szerv vagy személy részére nem továbbíthatók és azokat a hivatásos tűzoltó és polgári védelmi szerv központi szerve
 
 - a) sikeres tűzvédelmi szakértői vizsga esetén a szakértői bizonyítvány érvényességi idejének lejártát követő hat hónapig,
 - b) sikertelen tűzvédelmi szakértői vizsga esetén a vizsga időpontját követő hat hónapig
@@ -766,17 +766,17 @@ kezeli.
 
 (5) A tűzvédelmi hatóság a nyilvántartásba vételről a nyilvántartásba vétellel egyidejűleg igazolást állít ki. Az igazolás tartalmazza a szakértő természetes személyazonosító adatait, a tűzvédelmi szakterület megnevezését, a szakértői bizonyítvány számát, érvényességi idejét és kiadásának időpontját.
 
-(6) A szakértő szakértői tevékenységének megszüntetése, illetőleg halála esetén adatainak a nyilvántartásban történő kezelését meg kell szüntetni. Az adatokat a nyilvántartásban történő kezelés megszüntetésétől számított legfeljebb tíz évig a központi katasztrófavédelmi szerv a szakértői vélemény jogszerűségének későbbi ellenőrzése céljából tovább tárolhatja.
+(6) A szakértő szakértői tevékenységének megszüntetése, illetve halála esetén adatainak a nyilvántartásban történő kezelését meg kell szüntetni. Az adatokat a nyilvántartásban történő kezelés megszüntetésétől számított legfeljebb tíz évig a hivatásos tűzoltó és polgári védelmi szerv központi szerve a szakértői vélemény jogszerűségének későbbi ellenőrzése céljából tovább tárolhatja.
 
-(7) A hivatásos katasztrófavédelmi szerv központi szerve az (1) bekezdésben meghatározott feltételek meglétét a vizsgára jelentkezéskor és a nyilvántartásba vételt követően ellenőrizheti, ennek körében a vizsgára jelentkezőtől és a feltételekre vonatkozó adatokat kezelő szervektől adatot igényelhet.
+(7) A hivatásos tűzoltó és polgári védelmi szerv központi szerve az (1) bekezdésben meghatározott feltételek meglétét a vizsgára jelentkezéskor és a nyilvántartásba vételt követően ellenőrizheti, ennek körében a vizsgára jelentkezőtől és a feltételekre vonatkozó adatokat kezelő szervektől adatot igényelhet.
 
 #### 46/B. §
 
 46/C. § (1)
 
-(2) A hivatásos katasztrófavédelmi szervezet kialakítása kapcsán 2012. január 1-től az önállóan működő hivatásos tűzoltóságok költségvetési előirányzatokkal, kincstári számlával nem rendelkeznek, kincstári és elemi költségvetést, továbbá elemi költségvetési beszámolót nem készítenek. A működési és fenntartatási előirányzataikat a területileg illetékes megyei hivatásos katasztrófavédelmi szervek költségvetése tartalmazza.
+(2) A hivatásos tűzoltó és polgári védelmi szerv kialakítása kapcsán 2012. január 1-től az önállóan működő hivatásos tűzoltóságok költségvetési előirányzatokkal, kincstári számlával nem rendelkeznek, kincstári és elemi költségvetést, továbbá elemi költségvetési beszámolót nem készítenek. A működési és fenntartatási előirányzataikat a hivatásos tűzoltó és polgári védelmi szerv területi szerve költségvetése tartalmazza.
 
-(3) katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló 2011. évi CXXVIII. törvény 84. § (2)–(5) bekezdés rendelkezéseinek végrehajtása során az önkormányzati vagyon a törvényben meghatározott szervezetre a törvény erejénél fogva száll át. Az önkormányzati tulajdonból állami tulajdonba kerülő vagyonelemek bekerülési értéke megegyezik az adott vagyonelemekre vonatkozó, átadó szervezet könyveiben szereplő nyilvántartási értékkel. A törvény alapján állami tulajdonba kerülő vagyon vagyonkezelője az állami tulajdon keletkezésével egyidejűleg e törvény erejénél fogva a hivatásos katasztrófavédelmi szerv központi szerve, amelynek vagyonkezelői jogviszonyára a továbbiakban az MNV Zrt. által kötött vagyonkezelési szerződésekre vonatkozó jogszabályi rendelkezéseket kell alkalmazni. A törvény alapján bejegyzésre kerülő vagyonkezelői jog ingatlan-nyilvántartásba történő bejegyzésére irányuló eljárás díj- és illetékmentes.
+(3) katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló 2011. évi CXXVIII. törvény 84. § (2)–(5) bekezdés rendelkezéseinek végrehajtása során az önkormányzati vagyon a törvényben meghatározott szervezetre a törvény erejénél fogva száll át. Az önkormányzati tulajdonból állami tulajdonba kerülő vagyonelemek bekerülési értéke megegyezik az adott vagyonelemekre vonatkozó, átadó szervezet könyveiben szereplő nyilvántartási értékkel. A törvény alapján állami tulajdonba kerülő vagyon vagyonkezelője az állami tulajdon keletkezésével egyidejűleg e törvény erejénél fogva a hivatásos tűzoltó és polgári védelmi szerv központi szerve, amelynek vagyonkezelői jogviszonyára a továbbiakban az MNV Zrt. által kötött vagyonkezelési szerződésekre vonatkozó jogszabályi rendelkezéseket kell alkalmazni. A törvény alapján bejegyzésre kerülő vagyonkezelői jog ingatlan-nyilvántartásba történő bejegyzésére irányuló eljárás díj- és illetékmentes.
 
 47. § (1) Felhatalmazást kap a Kormány, hogy rendeletben határozza meg:
 
@@ -787,7 +787,7 @@ kezeli.
 - e) az önkormányzati tűzoltóság létesítésének, működésének feltételeit, feladatát;
 - f) a tűzvédelmi bírság, befizetési és elszámolási rendjét,;
 - g) a tűzvédelemmel kapcsolatos piacfelügyeleti hatósági feladatokat ellátó szervet, a piacfelügyeleti bírság mértékét, továbbá a tűzvédelemmel kapcsolatos piacfelügyeleti hatósági eljárás és a piacfelügyeleti bírság részletes szabályait;
-- h) a központi és a területi katasztrófavédelmi szervet;
+- h)
 - i) a tűzvédelmi tervezői tevékenység folytatásának részletes feltételeit, a névjegyzék személyes adatot nem tartalmazó adattartalmát, továbbá a tevékenységre jogszabályban vagy hatósági határozatban előírt kötelezettségek be nem tartása esetén alkalmazandó jogkövetkezményeket;
 - j) a települési önkormányzat hivatásos tűzoltóság, önkormányzati tűzoltóság és önkéntes tűzoltó egyesület fenntartásához való hozzájárulásának részletes szabályait;
 - k) a tűzesetek vizsgálatára vonatkozó eljárási szabályokat.
@@ -798,7 +798,7 @@ kezeli.
 - 1. az Országos Tűzvédelmi Szabályzatot,
 - 2. a tűzvédelmi szakértői tevékenység folytatásának részletes feltételeit,
 - 3. a tűzesetek vizsgálatára vonatkozó szabályokat,
-- 4. a hivatásos katasztrófavédelmi szervek, a tűzvédelmi szakértők, az önkéntes tűzoltó egyesületek szaktevékenységet ellátó tagjainak, az önkormányzati és létesítményi tűzoltóságok állománya tagjainak, a gazdálkodó tevékenységet folytató magánszemélyeknél, jogi személyeknél, jogi és természetes személyek jogi személyiséggel nem rendelkező szervezeteinél a katasztrófavédelem, a polgári védelem és a tűzvédelem szakágazatokban foglalkoztatóknak és foglalkoztatottaknak, a katasztrófa- és tűzvédelmi szakmai képesítést nyújtó oktatási intézmények oktatást, képzést, vizsgáztatást végző tagjainak, illetve azok szakmai felügyeletét végző személyek képesítési követelményeit, képzési rendszerét.
+- 4. a hivatásos tűzoltó és polgári védelmi szerv, a tűzvédelmi szakértők, az önkéntes tűzoltó egyesületek szaktevékenységet ellátó tagjainak, az önkormányzati és létesítményi tűzoltóságok állománya tagjainak, a gazdálkodó tevékenységet folytató magánszemélyeknél, jogi személyeknél, jogi és természetes személyek jogi személyiséggel nem rendelkező szervezeteinél a katasztrófavédelem, a polgári védelem és a tűzvédelem szakágazatokban foglalkoztatóknak és foglalkoztatottaknak, a katasztrófa- és tűzvédelmi szakmai képesítést nyújtó oktatási intézmények oktatást, képzést, vizsgáztatást végző tagjainak, illetve azok szakmai felügyeletét végző személyek képesítési követelményeit, képzési rendszerét.
 - 5. a tűzvédelmi szakvizsgára kötelezett foglalkozási ágakat, munkaköröket és a szakvizsga részletes szabályait,
 - 6. a központi költségvetési előirányzat terhére igényelhető beruházási, fejlesztési támogatás pályázati rendszerét,
 - 7.
@@ -820,7 +820,7 @@ kezeli.
 - 23. a tűzvédelem műszaki követelményeinek megállapítását,
 - 24. az e törvény 12. § (1) bekezdésében meghatározott tevékenységek folytatásának részletes feltételeit,
 - 25. az önkormányzati tűzoltóság legkisebb létszámára, létesítményeinek és felszereléseinek minimális mennyiségére, minőségére, a szolgálat ellátására, az egyenruházatra és viselésére, az egyenruházaton viselt jelzések rendjére, ki- és továbbképzésekre, az egyes beosztásokhoz szükséges személyi és anyagi feltételekre, a kitüntetések viselésének rendjére, az önkormányzati tűzoltó foglalkozás egészségügyi vizsgálata szempontjaira vonatkozó szabályokat,
-- 26. a műszaki előírás által meghatározott tűzállósági vagy tűzvédelmi követelménnyel érintett, de a 305/2011/EU rendelet hatálya alá nem tartozó építményszerkezetek esetében a műszaki előírásban meghatározott követelményeknek való megfelelés tűzvédelmi szakértői vagy tűzvédelmi tervezői nyilatkozattal történő igazolhatóságának eseteit és módját,
+- 26. a műszaki előírás által meghatározott tűzállósági vagy tűzvédelmi követelménnyel érintett, de a 305/2011/EU rendelet vagy az (EU) 2024/3110 rendelet hatálya alá nem tartozó építményszerkezetek esetében a műszaki előírásban meghatározott követelményeknek való megfelelés tűzvédelmi szakértői vagy tűzvédelmi tervezői nyilatkozattal történő igazolhatóságának eseteit és módját,
 - 27. a tűzvédelmi műszaki irányelvek kidolgozásáért felelős bizottság létrehozására, összetételére, feladatkörére és működésére vonatkozó részletes szabályokat.
 
 (3)
@@ -849,7 +849,12 @@ kezeli.
 
 49. § A tűzvédelmi szabályzatokat az erről szóló miniszteri rendelet hatálybalépését követő hat hónapon belül kell kiadni.
 
-50. § Ez a törvény az építési termékek forgalmazására vonatkozó harmonizált feltételek megállapításáról és a 89/106/EGK tanácsi irányelv hatályon kívül helyezéséről szóló 2011. március 9-i 305/2011/EU európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
+50. § Ez a törvény
+
+- a) az építési termékek forgalmazására vonatkozó harmonizált feltételek megállapításáról és a 89/106/EGK tanácsi irányelv hatályon kívül helyezéséről szóló, 2011. március 9-i 305/2011/EU európai parlamenti és tanácsi rendelet, valamint
+- b) az építési termékek forgalmazására vonatkozó harmonizált szabályok megállapításáról és a 305/2011/EU rendelet hatályon kívül helyezéséről szóló, 2024. november 27-i (EU) 2024/3110 európai parlamenti és tanácsi rendelet
+
+végrehajtásához szükséges rendelkezéseket állapít meg.
 
 51. § E törvény 4. § i) pontja az anyagok és keverékek osztályozásáról, címkézéséről és csomagolásáról, a 67/548/EGK és az 1999/45/EK irányelv módosításáról és hatályon kívül helyezéséről, valamint az 1907/2006/EK rendelet módosításáról szóló 2008. december 16-i 1272/2008/EK európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
 

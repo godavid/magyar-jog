@@ -18,25 +18,19 @@ egyes magánjogi nyilvántartásokat érintő törvények módosításáról
 
 #### 3. Az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi végrehajtásáról és egyes kiberbiztonsági rendelkezések módosításáról szóló 2025. évi CXXXV. törvény módosítása
 
-3. § (1) Az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi végrehajtásáról és egyes kiberbiztonsági rendelkezések módosításáról szóló 2025. évi CXXXV. törvény 20. §-a a következő (5) bekezdéssel egészül ki:
-
-„(5) A 3. alcím 2029. január 1-jén lép hatályba.”
-
-(2) Az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi végrehajtásáról és egyes kiberbiztonsági rendelkezések módosításáról szóló 2025. évi CXXXV. törvény 20. § (1) bekezdésében a „(2)–(4) bekezdésben” szövegrész helyébe a „(2)–(5) bekezdésben” szöveg lép.
-
-(3) Hatályát veszti az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi végrehajtásáról és egyes kiberbiztonsági rendelkezések módosításáról szóló 2025. évi CXXXV. törvény 20. § (3) bekezdésében az „és a 3. alcím” szövegrész.
+#### 3. §
 
 #### 4. A sportról szóló 2004. évi I. törvény és egyéb törvények sporttal kapcsolatos módosításáról szóló 2025. évi CXXXVI. törvény módosítása
 
-4. § A sportról szóló 2004. évi I. törvény és egyéb törvények sporttal kapcsolatos módosításáról szóló 2025. évi CXXXVI. törvény 39. § (4) bekezdésében a „2027.” szövegrész helyébe a „2029.” szöveg lép.
+#### 4. §
 
 #### 5. A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi XXXIV. törvény módosítása
 
-5. § A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatalról szóló 2026. évi XXXIV. törvény 63. § (6) bekezdésében a „2027.” szövegrész helyébe a „2029.” szöveg lép.
+#### 5. §
 
 #### 6. A megye és a kormánymegbízott elnevezés alkalmazásával összefüggő egyes törvények módosításáról szóló 2026. évi XLIX. törvény módosítása
 
-6. § A megye és a kormánymegbízott elnevezés alkalmazásával összefüggő egyes törvények módosításáról szóló 2026. évi XLIX. törvény 185. § (3) bekezdésében a „2027.” szövegrész helyébe a „2029.” szöveg lép.
+#### 6. §
 
 #### 7. Záró rendelkezések
 

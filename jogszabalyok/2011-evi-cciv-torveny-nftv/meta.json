@@ -451,6 +451,15 @@
         "2023. évi LXXXV. törvény",
         "2026. évi CXVIII. törvény"
       ]
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 111,
+      "modositok": [
+        "2024. évi XLI. törvény",
+        "2025. évi LVII. törvény",
+        "2026. évi CI. törvény"
+      ]
     }
   ]
 }

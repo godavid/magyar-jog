@@ -1250,7 +1250,7 @@ okozta.
 
 ### A bíróságon foglalkoztatott ügyintézők és a bíróságon foglalkoztatott vezetők besorolása, illetmény megállapítása és érdemeik elismerése
 
-108. § (1) A bíróságon foglalkoztatott ügyintézők tekintetében – a (2) bekezdésben foglaltak kivételével – az alábbi álláshelyi besorolási kategóriákat kell alkalmazni:
+107. § (1) A bíróságon foglalkoztatott ügyintézők tekintetében – a (2) bekezdésben foglaltak kivételével – az alábbi álláshelyi besorolási kategóriákat kell alkalmazni:
 
 - a) ügyintéző, ezen belül:
   - aa) igazságügyi-tanácsos I.,
@@ -1269,13 +1269,15 @@ okozta.
   - ad) igazságügyi-főtanácsos V.,
 - b) vezető.
 
-109. § (1) A bíróságon foglalkoztatott ügyintézőt a munkáltatói jogkör gyakorlója sorolja be – a (2) bekezdésben foglaltak kivételével – a 8. mellékletben foglalt Illetménytábla igazságügyi-tanácsos I., igazságügyi-tanácsos II., igazságügyi-főtanácsos I., igazságügyi-főtanácsos II. vagy igazságügyi-főtanácsos III. besorolási kategóriába.
+108. § (1) A bíróságon foglalkoztatott ügyintézőt a munkáltatói jogkör gyakorlója sorolja be – a (2) bekezdésben foglaltak kivételével – a 8. mellékletben foglalt Illetménytábla igazságügyi-tanácsos I., igazságügyi-tanácsos II., igazságügyi-főtanácsos I., igazságügyi-főtanácsos II. vagy igazságügyi-főtanácsos III. besorolási kategóriába.
 
 (2) A Kúrián, az OBH-nál és az OBT-nél foglalkoztatott ügyintézőt a munkáltatói jogkör gyakorlója sorolja be a 9. mellékletben foglalt Illetménytábla igazságügyi-tanácsos III., igazságügyi-tanácsos IV., igazságügyi-főtanácsos IV. vagy igazságügyi-főtanácsos V. besorolási kategóriába.
 
 (3) A bíróságon foglalkoztatott vezetőt a munkáltatói jogkör gyakorlója – a (4) bekezdésben foglaltak kivételével – a 8. mellékletben foglalt Illetménytábla osztályvezető vagy főosztályvezető besorolási kategóriáiba sorolja be. A bíróságon foglalkoztatott magasabb vezetőt a főosztályvezető besorolási kategóriába kell sorolni.
 
 (4) A Kúrián, az OBH-nál és az OBT-nél foglalkoztatott vezetőt a munkáltatói jogkör gyakorlója a 9. mellékletben foglalt Illetménytábla osztályvezető vagy főosztályvezető besorolási kategóriába sorolja be. A Kúrián, az OBH-nál és az OBT-nél foglalkoztatott magasabb vezetőt a főosztályvezető besorolási kategóriába kell sorolni.
+
+(4a) A 8. és a 9. mellékletben az illetmény felső határának összegét az illetményalap és az adott besorolási kategória felső határának szorzószáma alapján kell meghatározni.
 
 (5) A jogviszonya alapján
 
@@ -1832,27 +1834,27 @@ Megjegyzés: A nyilvántartási szám az alkalmazott szolgálati helyére és be
 
 #### Illetménytábla a járásbíróságon, a törvényszéken és az ítélőtáblán foglalkoztatott ügyintézők és vezetők részére
 
-|  | A) | B) | C) |
+|  | A | B | C |
 | --- | --- | --- | --- |
-|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határa |
-| 1 | igazságügyi-tanácsos I. | a mindenkori garantált bérminimum | 500 000 Ft |
-| 2 | igazságügyi-tanácsos II. | 300 000 Ft | 650 000 Ft |
-| 3 | igazságügyi-főtanácsos I. | 400 000 Ft | 750 000 Ft |
-| 4 | igazságügyi-főtanácsos II. | 450 000 Ft | 1 000 000 Ft |
-| 5 | igazságügyi-főtanácsos III. | 500 000 Ft | 1 450 000 Ft |
-| 6 | osztályvezető | 400 000 Ft | 1 450 000 Ft |
-| 7 | főosztályvezető | 550 000 Ft | 2 000 000 Ft |
+|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határának szorzószáma |
+| 1 | igazságügyi-tanácsos I. | a mindenkori garantált bérminimum | 0,85 |
+| 2 | igazságügyi-tanácsos II. | a mindenkori garantált bérminimum | 1,05 |
+| 3 | igazságügyi-főtanácsos I. | 500 000 Ft | 1,25 |
+| 4 | igazságügyi-főtanácsos II. | 550 000 Ft | 1,5 |
+| 5 | igazságügyi-főtanácsos III. | 600 000 Ft | 2,1 |
+| 6 | osztályvezető | 600 000 Ft | 2,5 |
+| 7 | főosztályvezető | 700 000 Ft | 3 |
 
 ### 9. melléklet az 1997. évi LXVIII. törvényhez
 
 #### Illetménytábla a Kúrián, az OBH-nál és az OBT-nél foglalkoztatott ügyintézők és vezetők részére
 
-|  | A) | B) | C) |
+|  | A | B | C |
 | --- | --- | --- | --- |
-|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határa |
-| 1 | igazságügyi-tanácsos III. | a mindenkori garantált bérminimum | 750 000 Ft |
-| 2 | igazságügyi-tanácsos IV. | 350 000 Ft | 1 000 000 Ft |
-| 3 | igazságügyi-főtanácsos IV. | 400 000 Ft | 1 250 000 Ft |
-| 4 | igazságügyi-főtanácsos V. | 600 000 Ft | 1 800 000 Ft |
-| 5 | osztályvezető | 700 000 Ft | 1 600 000 Ft |
-| 6 | főosztályvezető | 800 000 Ft | 2 000 000 Ft |
+|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határának szorzószáma |
+| 1 | igazságügyi-tanácsos III. | a mindenkori garantált bérminimum | 1,25 |
+| 2 | igazságügyi-tanácsos IV. | 500 000 Ft | 1,65 |
+| 3 | igazságügyi-főtanácsos IV. | 600 000 Ft | 2,05 |
+| 4 | igazságügyi-főtanácsos V. | 700 000 Ft | 2,65 |
+| 5 | osztályvezető | 800 000 Ft | 3 |
+| 6 | főosztályvezető | 900 000 Ft | 4 |

@@ -814,8 +814,8 @@ köthető finanszírozási szerződés.
 - a) erre külön jogszabályban foglaltak szerint jogosult, valamint
 - b) megfelel a külön jogszabályban meghatározott személyi és tárgyi feltételeknek, így különösen a finanszírozással kapcsolatos adatkezeléssel, adatellenőrzéssel és a társadalombiztosítási támogatás elszámolásával kapcsolatos személyi és tárgyi feltételeknek,
 - c) nem rendelkezik olyan köztartozással vagy az E. Alap felé fennálló tartozással, amely esedékességének időpontja 60 napnál régebben lejárt.
-- d) nem áll semmilyen, egészségügyi tevékenység végzésére irányuló jogviszonyban olyan orvossal, aki a szolgáltatót működtető társaságban vezető tisztségviselő vagy abban ötven százalékot meghaladó tulajdoni hányaddal rendelkezik, és
-- e) nem rendelkezik járóbeteg-szakellátás nyújtására vonatkozó érvényes működési engedéllyel.
+- d) az egészségügyi szolgálati jogviszony kivételével nem áll semmilyen, egészségügyi tevékenység végzésére irányuló jogviszonyban olyan orvossal, aki a szolgáltatót működtető társaságban vezető tisztségviselő vagy abban ötven százalékot meghaladó tulajdoni hányaddal rendelkezik.
+- e)
 
 (2a) A (2) bekezdés szerinti szerződés nem köthető olyan szolgáltatóval, amelynek ugyanazon szolgáltatás árhoz nyújtott támogatással történő nyújtására korábban kötött szerződése legalább két alkalommal, a szolgáltató súlyos szerződésszegése miatt az egészségbiztosító által felmondásra került, a második alkalommal történő felmondástól számított 10 évig.
 
@@ -880,12 +880,16 @@ köthető finanszírozási szerződés.
 - a) a bevételeire,
 - b) a ráfordításaira,
 - c) a követeléseire,
-- d)
+- d) a kötelezettségei állományára, azok korosítására
 - e) a pénzeszközállományára,
 - f) a készletállományára és
-- g) a beruházásaira vonatkozó – az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdésében szerint üzleti titoknak nem minősülő – adatokat az egészségbiztosító számára megküldeni. Az egészségbiztosító köteles a beérkezett adatokat a beérkezést követő 15 napon belül továbbítani az egészségbiztosításért felelős miniszter részére.
+- g) a beruházásaira
+
+vonatkozó – az üzleti titok védelméről szóló 2018. évi LIV. törvény 1. § (1) bekezdése szerinti üzleti titoknak nem minősülő – adatokat az egészségbiztosító számára megküldeni, az egészségbiztosító által meghatározott formai követelmények és részletezettség szerint. Az egészségbiztosító köteles a beérkezett adatokat a beérkezést követő 15 napon belül továbbítani az egészségbiztosításért felelős miniszter részére.
 
 (9a) A fekvőbeteg-szakellátást és a heti 200 szakorvosi óránál magasabb óraszámmal rendelkező járóbeteg-szakellátást nyújtó, érvényes finanszírozási szerződéssel rendelkező egészségügyi szolgáltató a kötelezettségei állományára vonatkozó, üzleti titoknak nem minősülő adatokat – a fizetési határidő lejártától eltelt idő szerint csoportosított bontásban – havonta, a tárgyhónapot követő hónap ötödik napjáig megküldi az egészségbiztosító számára, az egészségbiztosító által meghatározott formai követelmények szerint. Az egészségbiztosító köteles a beérkezett adatokat a beérkezést követő 5 napon belül továbbítani az egészségbiztosításért felelős miniszter részére.
+
+(9b) Az egészségügyi szolgáltató a (9) és a (9a) bekezdés szerinti adatszolgáltatásokban feltüntetett értékeket alátámasztó tételes állományokat köteles az egészségbiztosító által meghatározott adattartalommal a (9) és a (9a) bekezdés szerinti adatszolgáltatások mellékleteként az egészségbiztosító részére benyújtani.
 
 (10) Amennyiben az egészségügyi szolgáltató a (9) és a (9a) bekezdés szerinti kötelezettségét határidőn belül nem teljesíti, az egészségbiztosító új határidő kitűzésével felszólítja az egészségügyi szolgáltatót a (9) és a (9a) bekezdés szerinti kötelezettsége teljesítésére. A felszólítással egyidejűleg – annak tényéről – értesíteni kell az egészségügyi szolgáltató fenntartóját is.
 
@@ -910,7 +914,7 @@ köthető finanszírozási szerződés.
 - a) az orvos szakorvosi szakképesítését,
 - b) azokat a jogcímeket, amelyek alapján az orvos támogatással történő rendelésre válik jogosulttá,
 - c) a szerződés hatályát, a módosítására és felmondására vonatkozó rendelkezéseket, a szerződés megszegése esetén követendő eljárást, ideértve a szerződésszegésen alapuló igények érvényesítési rendjét is,
-- d) gyógyszer, gyógyászati segédeszköz, valamint gyógyászati ellátás árhoz nyújtott támogatással történő rendeléséhez alkalmazott számítógépes rendszer minősítéséről szóló jóváhagyást.
+- d)
 
 (4)
 
@@ -939,6 +943,7 @@ köthető finanszírozási szerződés.
 - a) a forgalmazás és a kiszolgáltatás végzésére jogosító – külön jogszabály szerinti – engedély másolata,
 - b) a kiszolgáltató, forgalmazó nyilatkozata arról, hogy van-e a 30. § (2) bekezdésének c) pontja szerinti lejárt esedékességű köztartozása,
 - c) a kiszolgáltató, a forgalmazó, továbbá a 30. § (3) bekezdés szerinti szervezet, illetve a 30. § (3a) bekezdése szerinti gyártó nyilatkozata, amelyben vállalja, hogy a társadalombiztosítási támogatással történő kiszolgáltatás, forgalmazás, javítás és gyártás jogszabályban és szerződésben előírt feltételeit folyamatosan biztosítja.
+- d) a gyógyszertárban foglalkoztatott azon gyógyszerészek neve és alapnyilvántartási száma, akik az adott gyógyszertárban jogosultak vényírásra.
 
 (3) A gyógyszer kiszolgáltatójának és a gyógyászati segédeszköz forgalmazójának tekintetében a 31. § (7) és (8) bekezdésében foglaltakat értelemszerűen kell alkalmazni.
 
@@ -1014,11 +1019,11 @@ alapuló rendszerben történik.
 
 (2) Az egészségbiztosító jogosult a szolgáltatásokhoz szükséges személyi és tárgyi feltételek vizsgálatára – ideértve a helyszíni ellenőrzést is –, a biztosított ellátására vonatkozó dokumentumokba és az elszámolás alapjául szolgáló nyilvántartásokba való betekintésre, a külön jogszabályban foglaltak szerint a biztosított vizsgálatára, a biztosított ellátása orvosszakmai indokoltságának felülvizsgálatára, valamint a (3) bekezdésben foglaltak ellenőrzésére.
 
-(3) Az egészségbiztosító ellenőrzi a finanszírozott egészségügyi szolgáltatások elszámolási rendjét, az elszámolások valódiságát, a folyósított pénzeszközök felhasználásának pénzügyi szabályszerűségét és elkülönítését.
+(3) Az egészségbiztosító ellenőrzi a finanszírozott egészségügyi szolgáltatások elszámolási rendjét, az elszámolások valódiságát, a folyósított pénzeszközök felhasználásának pénzügyi szabályszerűségét és elkülönítését. Az egészségbiztosító ellenőrzése során kizárólag az egészségügyi szolgáltatóra vonatkozó elkülönítési kötelezettség teljesítésének ellenőrzése céljából és annak erejéig jogosult az egészségügyi szolgáltató nem egészségbiztosítási alapból finanszírozott tevékenységére vonatkozó gazdálkodási adatokat, dokumentumokat megismerni.
 
 (4) Az egészségbiztosító ellenőrzi az egészségügyi dokumentáció vezetésére, a beutalás rendjére, továbbá a támogatással rendelhető gyógyszer, gyógyászati segédeszköz rendelésére, készletben tartására, kiszolgáltatására és nyilvántartására, valamint gyógyszer, gyógyászati segédeszköz, gyógyászati ellátás támogatással történő rendelésére és nyújtására vonatkozó előírások megtartását, érvényesülését. A gyógyszer, gyógyászati segédeszköz és gyógyászati ellátás támogatással történő rendelésére a 32. § alapján jogosult orvos az ellenőrzést végző személy rendelkezésére bocsátja az érintett biztosítottra vonatkozó, az ellenőrzés lefolytatásához szükséges egészségügyi dokumentációt.
 
-(4a) A bértámogatások igénylésének és felhasználásának nyomon követése és jogszerűségének ellenőrzése érdekében az egészségbiztosító jogosult megismerni a jogosult nevét, születési idejét, adóazonosító jelét, TAJ-számát, valamint a foglalkoztatása teljesítésére vonatkozó adatokat.
+(4a) A bértámogatások igénylésének és felhasználásának nyomon követése és jogszerűségének ellenőrzése érdekében az egészségbiztosító jogosult megismerni a jogosult nevét, születési idejét, adóazonosító jelét, TAJ-számát, a részére kifizetett alap- és mozgóbér összegét, illetve egyéb bérelemeket, valamint a foglalkoztatása teljesítésére vonatkozó adatokat.
 
 (5) Az (1)–(4a) bekezdésben foglaltak során az ellenőrzéssel érintett személyes és egészségügyi adatok kezelésére az egészségügyi és a hozzájuk kapcsolódó személyes adatok kezeléséről és védelméről szóló 1997. évi XLVII. törvény vonatkozó rendelkezéseit kell alkalmazni.
 
@@ -1174,7 +1179,7 @@ PÉNZBELI ELLÁTÁSAI
 
 (1a) Az ügyfélnek az érdemi döntés véglegessé válását követő 30 napon belül benyújtott kérelme alapján – az (1) bekezdésben foglaltaktól eltérően – az egészségbiztosítás pénzbeli ellátásai és a baleseti táppénz összegének megállapításánál az ellátásra való jogosultság kezdő napját megelőzően megszűnt biztosítási jogviszonyban az adóelőleg megállapításához bevallott jövedelmet is figyelembe kell venni abban az esetben, ha ez az ügyfélre nézve magasabb összegű ellátás megállapítását eredményezi.
 
-(2) Az (1) bekezdés szerinti ellátások alapjának megállapításánál a jogosultság kezdőnapjának hónapjára járó, szerződés szerinti jövedelmet kell figyelembe venni, ha a tényleges jövedelem 30 naptári napnál kevesebb.
+(2) Az (1) bekezdés szerinti ellátások alapjának megállapításánál a jogosultság kezdőnapjának hónapjára járó, szerződés szerinti jövedelmet kell figyelembe venni, ha a tényleges jövedelem – a számítási időszakban – 30 naptári napnál rövidebb időtartamra vonatkozóan került bevallásra.
 
 (3) A biztosítás megszűnését követően járó pénzbeli ellátások összegének megállapítására és folyósítására a biztosítottakra vonatkozó rendelkezéseket kell alkalmazni.
 
@@ -1192,7 +1197,7 @@ PÉNZBELI ELLÁTÁSAI
 
 (6) Amennyiben az ellátást megállapító szerv megállapítja, hogy az igénylő részére az (1) bekezdés alapján korábban megállapított pénzbeli ellátás, baleseti táppénz összegénél alacsonyabb összeg jár és az a már megállapított ellátás összegébe nem számítható be, az igénylő köteles a különbözetet felróhatóságra való tekintet nélkül, a visszafizetésre kötelező határozat véglegessé válásától számított harminc napon belül visszafizetni.
 
-39/C. § Ha a korábban bevallott jövedelemadatok alapján a pénzbeli ellátás tárgyában érdemi döntés született, azonban az ellátásra való jogosultság kezdő napjától számított egy éven belül a jövedelemadatok az ellátás összegének megállapításakor figyelembe vett számítási időszakra vonatkozóan az állami adóhatóságnál módosításra kerülnek, a módosított jövedelemadatok alapján az ellátás összegét újra el kell bírálni. Az ellátás összegének ismételt elbírálása során az ellátást megállapító szerv – a módosulásról történő tudomásszerzésétől számított 30 napon belül, de legfeljebb az ellátásra való jogosultság lejártát követő naptól számított 18 hónapon belül – korábbi döntését módosíthatja vagy visszavonhatja.
+39/C. § Ha a korábban bevallott jövedelemadatok alapján a pénzbeli ellátás, illetve a baleseti táppénz tárgyában érdemi döntés született, azonban a jövedelemadatok az ellátás összegének megállapításakor figyelembe vett számítási időszakra vonatkozóan az állami adóhatóságnál módosításra kerülnek, a módosított jövedelemadatok alapján az ellátást megállapító döntést – legfeljebb annak véglegessé válásától számított 5 éven belül – vissza kell vonni vagy módosítani kell, és az ellátás összegét újra meg kell állapítani.
 
 ### Csecsemőgondozási díj
 
@@ -1494,7 +1499,7 @@ de legfeljebb havonta a mindenkori minimálbér kétszeresének 70%-a.
 (4) Biztosításának a tartamára tekintet nélkül jár a táppénz annak, aki
 
 - a) tizennyolc éves kora előtt válik keresőképtelenné, vagy
-- b) iskolai tanulmányai megszűnését követő 180 napon belül biztosítottá válik, és keresőképtelenségéig megszakítás nélkül biztosított.
+- b) nappali rendszerű iskolai tanulmányai folytatása alatt vagy annak megszűnését követő 180 napon belül biztosítottá válik, és keresőképtelenségéig – a tanulmányok folytatása alatt vagy annak megszűnését követő 180 napon belül első ízben létesített biztosítási jogviszony kezdetétől számítva – megszakítás nélkül biztosított.
 
 (5) Ha a biztosított a táppénzre való jogosultság első napját közvetlenül megelőző egy éven belül már táppénzben vagy a külképviseletekről és a tartós külszolgálatról szóló 2016. évi LXXIII. törvény 33. § (2) bekezdése szerinti díjazásban részesült, ennek időtartamát az újabb táppénz folyósításának időtartamába be kell számítani, kivéve, ha a biztosított a 44. § g) pontja alapján minősül keresőképtelennek.
 
@@ -1541,7 +1546,7 @@ de legfeljebb havonta a mindenkori minimálbér kétszeresének 70%-a.
 
 azzal, hogy táppénz egy napra járó összege nem haladhatja meg a jogosultság kezdő napján érvényes minimálbér kétszeresének harmincad részét.
 
-(8) Az (5) bekezdés csak akkor alkalmazható, ha az utolsóként megállapított ellátás alapja kizárólag a jogosultság kezdő napján fennálló jogviszonyban elért jövedelem figyelembevételével került megállapításra.
+(8) Az (5) bekezdés csak akkor alkalmazható, ha a jogosultság kezdő napján a biztosított ugyanazon foglalkoztatónál, ugyanazon – 48/A. § (2) bekezdése szerint folyamatos – biztosítási jogviszonyban áll, mint amelyből az utolsóként folyósított ellátás megállapításra került.
 
 48/A. § (1) A biztosításban töltött idő akkor folyamatos, ha abban 30 napnál hosszabb megszakítás nincs. A 30 napi megszakítás időtartamába nem számít be a táppénz, a baleseti táppénz, a csecsemőgondozási díj, az örökbefogadói díj, a gyermekgondozási díj – kivéve a 42/E. § alapján megállapított gyermekgondozási díj – és a gyermekgondozást segítő ellátás folyósításának az ideje.
 
@@ -1717,6 +1722,13 @@ történt.
 - a) olyan előkérdéstől függ, amelynek elbírálása más szerv hatáskörébe tartozik, vagy ugyanannak a hatóságnak az adott üggyel szorosan összefüggő más hatósági döntése nélkül megalapozottan nem dönthető el, és
 - b) aza) bekezdésben meghatározottak miatt a kérelem visszautasításra vagy az eljárás megszüntetésre került, úgy az ugyanazon ügyben az (1) bekezdésben meghatározott határidőn túl, de az előkérdés elbírálásában hozott döntés véglegessé válásának a napjától számított hat hónapon belül ismételten benyújtott pénzbeli ellátás, baleseti táppénz iránti igényt határidőben benyújtottnak kell tekinteni és érdemben el kell bírálni. Az ismételten benyújtott kérelem érdemi elbírálásának az első kérelem visszautasításáról vagy az eljárás megszüntetéséről szóló végzés véglegessé válását követő öt éven belül van helye. E határidő elmulasztása miatt igazolásnak helye nincs.
 
+(2b) Az egészségbiztosítási szerv az eljárását felfüggesztheti, ha az egészségbiztosítási pénzbeli ellátás, illetve a baleseti táppénz jogalapját vagy összegszerűségét érintően
+
+- a) hatósági vagy büntetőeljárás van folyamatban, vagy
+- b) olyan körülmény merül fel, ami alapján az egészségbiztosítási szerv hatósági vagy büntetőeljárást kezdeményez.
+
+(2c) A (2b) bekezdés szerint felfüggesztett eljárást kizárólag a felfüggesztés alapjául szolgáló hatósági- vagy büntetőeljárás lezárását követően, annak hiányában az eljárás megszüntetése céljából lehet folytatni.
+
 (3) Az igénybejelentés napja a kérelem benyújtásának – vagy ha a kérelmet posta útján terjesztették elő a kérelem postára adásának – igazolt napja.
 
 (4) Ha a korábban bevallott jövedelemadatok az állami adóhatóságnál módosításra kerültek, és ezért az egészségbiztosítás ellátásai közül a pénzbeli ellátás vagy a baleseti táppénz összege magasabb összegben kerül megállapításra, úgy a különbözet kiutalására akkor kerülhet sor, ha az meghaladja az ezer forintot.
@@ -1872,7 +1884,7 @@ folyósítja.
 
 (3) A 67–68. §-ok alapján megtérítésre kötelezettet a megtérítésre előírt összeg után kamatfizetési kötelezettség terheli. Nem kell a kamatot megfizetni, ha az érintett az eljárásról való tudomásszerzésével egyidejűleg a felelősségét írásban elismeri, és nyilatkozatát a követelés teljes kiegyenlítéséig fenntartja, továbbá a követelés összegét határidőben megfizeti.
 
-(4) Az egészségbiztosító jogosult a 67–68. §-ok szerinti megtérítési igényt megalapozó eseménnyel kapcsolatban a más hatóságnál, illetve egyéb szervnél indult eljárás során hozott, a megtérítési igény elbírálásához szükséges döntés megismerésére. Biztosítani kell az egészségbiztosító részére, hogy a döntés alapjául szolgáló iratokba betekinthessen és arról másolatot készíthessen. Az egészségbiztosító megkeresésére a kért iratok másolatát az érintett szerv harminc napon belül megküldi a megkereső részére.
+(4) Az egészségbiztosító jogosult a 67–68. §-ok szerinti megtérítési igényt megalapozó eseménnyel kapcsolatban a más hatóságnál, illetve egyéb szervnél indult eljárás során hozott, a megtérítési igény elbírálásához szükséges döntés megismerésére. Biztosítani kell az egészségbiztosító részére, hogy a döntés alapjául szolgáló iratokba betekinthessen és arról másolatot készíthessen.
 
 (5) Az Ákr. 125. § (1) bekezdésétől eltérően, ha a 68. § szerinti követelés érvényesítése a 18. § (8) bekezdésében foglaltakon alapul, akkor a megtérítésre irányuló eljárás során a szakhatóság közreműködésével felmerült költséget a 70. § (1) bekezdés b) pontja szerinti fizetési meghagyásban kötelezett személy viseli.
 
@@ -2045,7 +2057,7 @@ vonatkozó adatokról, továbbá minden olyan, törvényben előírt személyes 
 
 (2) Az egészségbiztosító felhívására a társadalombiztosítási feladatok ellátásához szükséges adatokat tizenöt napon belül kell közölni.
 
-(3) Az ellátásban részesülő – ha a jogszabály kivételt nem tesz – köteles 15 napon belül az egészségbiztosítónak bejelenteni minden olyan tényt, illetőleg adatot, amely az ellátásra jogosultságát vagy ellátása folyósítását érinti.
+(3) Az ellátásban részesülő – ha a jogszabály kivételt nem tesz – köteles 8 napon belül az egészségbiztosítónak, illetve a társadalombiztosítási kifizetőhelynek bejelenteni minden olyan tényt, illetőleg adatot, amely az ellátásra jogosultságát vagy ellátása folyósítását érinti, beleértve, ha az ellátásban részesülő vagy családtagja az EGT más tagállamába költözik, ott biztosítási jogviszonyt létesít, valamint, ha az EGT más tagállamában családi ellátás megállapítására kerül sor, vagy az ellátott, illetve családtagja ilyen ellátás megállapítását kérelmezi.
 
 (4) A társadalombiztosítási kifizetőhellyel rendelkező munkáltató a biztosítás megszűnését követően folyósított csecsemőgondozási díjról és a 42/A. §, illetve a 42/E. § alapján megállapított gyermekgondozási díjról, valamint a baleseti táppénzről az Art. 1. melléklet 3. pontjában meghatározott adatok feltüntetésével a folyósított ellátás kezdő és befejező időpontját követő 8 napon belül elektronikus úton köteles bejelentést tenni az egészségbiztosítónak.
 
@@ -2065,7 +2077,7 @@ vonatkozó adatokról, továbbá minden olyan, törvényben előírt személyes 
 
 81. § (1) Az egészségbiztosító szak- és pénzügyi ellenőrzése kiterjed az egészségbiztosítás pénzbeli, baleseti ellátásaival összefüggő nyilvántartási és adatszolgáltatási kötelezettség teljesítésére, a társadalombiztosítási kifizetőhelyek hatáskörébe tartozó ellátásoknak és szolgáltatásoknak a jogosultak részére történő megállapítására, folyósítására, továbbá az ezekkel összefüggő ügyviteli feladatok ellátására. Az ehhez szükséges nyilvántartásokat, egészségügyi szolgáltatói jelentéseket, könyvelési és egyéb okmányokat, illetve adatokat – elsősorban elektronikus formában – rendelkezésre kell bocsátani.
 
-(2) Az egészségbiztosító a pénzbeli ellátás és a baleseti táppénz iránti kérelem elbírálása, valamint ellenőrzési eljárása során kérheti annak igazolását, hogy a társadalombiztosítási járulékalapot képező jövedelem bevallására kötelezett ezen kötelezettségének eleget tett. Ha a kérelem elbírálása vagy az ellenőrzés során megállapítást nyer, hogy a bevallásra kötelezett nem teljesítette bevallási kötelezettségét, erről értesíti az állami adóhatóságot.
+(2) Ha az egészségbiztosító a pénzbeli ellátás és a baleseti táppénz iránti kérelem elbírálása, valamint ellenőrzési eljárása során megállapítja, hogy a bevallásra kötelezett nem teljesítette bevallási kötelezettségét, erről értesíti az állami adóhatóságot.
 
 81/A. § Az e törvény szerinti eljárások során az uniós rendeletek szerinti hozzáférési pontot működtető egészségügyért felelős miniszter az uniós rendeletek szerinti célból, az ahhoz szükséges mértékben és ideig kezeli az elektronikus adatcsere körébe tartozó, az egészségbiztosító által e törvény szerint kezelt személyes és különleges adatokat.
 
@@ -2227,7 +2239,7 @@ foglalt rendelkezések helyett a 2021. december 31-én hatályos 5/B. § f) pont
 
 (3) E törvénynek a Magyarország 2022. évi központi költségvetésének megalapozásáról szóló 2021. évi LXXXIX. törvénnyel megállapított 61. § (6) bekezdését 2022. július 1-jéig nem kell alkalmazni.
 
-82/T. § A kifizetőhellyel nem rendelkező foglalkoztató, az egyéni vállalkozó, a mezőgazdasági őstermelő és a Tbj. 87. § (3) bekezdése szerinti személy 2023. december 31. napjáig a csecsemőgondozási díj, az örökbefogadói díj, a gyermekgondozási díj, a táppénz és a baleseti táppénz iránti kérelmet elektronikus úton a 61. § (5) bekezdésének 2023. június 30. napján hatályos rendelkezése alapján is benyújthatja, ha 2023. június 30-ig az illetékes kormányhivatalnál kezdeményezte a regisztrációját.
+82/T. § Ha a kifizetőhellyel nem rendelkező foglalkoztató, az egyéni vállalkozó, a mezőgazdasági őstermelő és a Tbj. 87. § (3) bekezdése szerinti személy a 61. § (5) bekezdése szerinti kérelmet meghatalmazott útján kívánja benyújtani, azonban nem tud meghatalmazást tenni a Rendelkezési Nyilvántartásban, az egészségbiztosítónál kezdeményezi a meghatalmazás regisztrálását.
 
 82/U. § A 79/B. § (4)–(8) bekezdése szerinti adatszolgáltatást a kifizetőhellyel rendelkező foglalkoztató első alkalommal – a 2023. július hónapban folyósított ellátásokra vonatkozóan – 2023. augusztus 20. napjáig köteles teljesíteni.
 

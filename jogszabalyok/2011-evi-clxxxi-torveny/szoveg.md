@@ -1103,7 +1103,7 @@ is.
 
 #### 39. Az országos névjegyzék
 
-84. § (1) Az országos névjegyzék a törvényszéki nyilvántartások adatainak közhiteles gyűjteménye, amelynek felépítése – az (5) és (6) bekezdésben foglalt kivétellel – megegyezik a nyilvántartás felépítésével.
+84. § (1) Az országos névjegyzék a törvényszéki nyilvántartások adatainak gyűjteménye, amelynek felépítése – az (5) és a (6) bekezdésben foglalt kivétellel – megegyezik a nyilvántartás felépítésével. Az országos névjegyzék adatai közül azok az adatok közhitelesek, amelyeket a civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhitelesen tanúsít.
 
 (2) Az országos névjegyzék az OBH által működtetett internetes felületen azonosítás nélkül elérhető. Az országos névjegyzék adatai a honlapon keresőprogram segítségével is megismerhetőek. A nyilvántartást úgy kell kialakítani, hogy a nem részletezett, illetve az egyéb adatként bejegyzendő adatok kereshetősége az országos névjegyzékben keresőszavakkal biztosítható legyen, az OBH a nyilvántartás nem részletezett, illetve egyéb adatainak egységes bejegyzése érdekében a nyilvántartásban kódtárakat rendszeresít. Kódtárat kell rendszeresíteni különösen a 83. § (1) bekezdés i) pontjában, a 94. § (1) bekezdés e) pontjában és a 95. § a) pont ai) alpontjában meghatározott adatok kezelésére.
 
@@ -1123,7 +1123,26 @@ is.
 
 (2) Az OBH működteti az informatikai rendszert.
 
-86. § (1) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása és az országos névjegyzék közhiteles.
+86. § (1) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhiteles, a nyilvántartás az (1a)–(1e) bekezdésben foglaltak szerinti adatokat közhitelesen tanúsítja.
+
+(1a) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhitelesen tanúsítja, hogy a civil és egyéb cégnek nem minősülő szervezetek nyilvántartásába bejegyzett személy milyen jogviszony, illetve jogállás alapján került a civil és egyéb cégnek nem minősülő szervezetek nyilvántartásába bejegyzésre.
+
+(1b) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhitelesen tanúsítja
+
+- a) a 91. § (1) bekezdés a)–e) pontja, g) pontja, j) pontja,
+- b) a 92. § (1) bekezdés a)–d) pontja, g) pontja, h) pont ha)–hc) alpontja, i)–o) pontja,
+- c) a 93. § (1) bekezdése,
+- d) a 94. § (1) bekezdés a)–c) pontja, g) pontja, (3) bekezdése,
+- e) a 95. § a) pontja, c) pontja, d) pontja és
+- f) a 96. §
+
+szerinti adatokat.
+
+(1c) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhitelesen tanúsítja a 92. § (1) bekezdés p) pontja szerinti adatokat a más közhiteles nyilvántartásban közhiteles adatként szereplő adatok kivételével.
+
+(1d) A civil és egyéb cégnek nem minősülő szervezetek nyilvántartása közhitelesen tanúsítja a 94. § (2) bekezdésében foglalt esetben azt a tényt, hogy a kuratóriumot vagy kurátort az állami alapító jelölte ki.
+
+(1e) A 95/A. § alkalmazásában a civil és egyéb cégnek nem minősülő szervezetek nyilvántartása – az (1a)–(1c) bekezdésben foglalt rendelkezések figyelembevételével – közhitelesen tanúsítja az Ehtv.-ben meghatározott adatokat.
 
 (2) A nyilvántartás fennálló, illetve törölt adatai nyilvánosak, azok az országos névjegyzék útján az interneten azonosítás nélkül megtekinthetőek.
 

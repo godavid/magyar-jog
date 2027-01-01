@@ -39,7 +39,7 @@ Az Országgyűlés a kormányzati szervezetrendszer működésének hatékonyabb
 
 - a) a rendőrség,
 - b) a büntetés-végrehajtási szervezet és
-- c) a hivatásos katasztrófavédelmi szerv.
+- c) a hivatásos tűzoltó és polgári védelmi szerv.
 
 (6) Nemzetbiztonsági szolgálat
 

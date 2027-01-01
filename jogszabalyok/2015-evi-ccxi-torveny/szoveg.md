@@ -9,7 +9,7 @@ Az Országgyűlés a kéményseprő-ipari tevékenység hosszú távú, zavartal
 1. § E törvény alkalmazásában
 
 - 1. égéstermék: tüzelőanyagok elégetésekor keletkező termék, amely lehet gáznemű, folyékony, szilárd vagy ezek keveréke;
-- 2. égéstermék-elvezető: az épített kémény, az épített vagy szerelt, héjból vagy héjakból álló szerkezet, amely egy vagy több járatot képez, és a tüzelőberendezésben keletkezett égésterméket a tüzelőberendezés égéstermék kiléptetésre szolgáló kivezetésétől a szabadba vezetheti;
+- 2. égéstermék-elvezető: az épített kémény, az épített vagy szerelt, héjból vagy héjakból álló szerkezet, amely egy vagy több járatot képez, és a tüzelőberendezésben keletkezett égésterméket a külső szabad légtérbe vezetheti, függetlenül a tüzelőberendezés jellegétől, az égéstermék-elvezető típusától, forgalomba hozatali és tanúsítási módjától, ideértve az építési termékeket és a gázkészülék részeként tanúsított rendszereket is;
 - 3. gazdálkodó szervezet: a polgári perrendtartásról szóló törvény szerinti gazdálkodó szervezet, az állam, a helyi önkormányzat és a költségvetési szerv kivételével;
 - 4. használatban lévő égéstermék-elvezető: olyan égéstermék-elvezető, amelyre tüzelőberendezés csatlakozik;
 - 5. használaton kívüli égéstermék-elvezető: olyan égéstermék-elvezető, amelynek összes nyílását befalazták vagy nem éghető anyaggal tömören, vagy egyéb nem oldható szerelési technológiával (kötéssel) lezárták, valamint a lezárás megfelelőségét a kéményseprő-ipari szerv vagy a kéményseprő-ipari szolgáltató által kiállított dokumentum igazolja;
@@ -24,14 +24,9 @@ Az Országgyűlés a kéményseprő-ipari tevékenység hosszú távú, zavartal
 - 14. tartalék (biztonsági) égéstermék-elvezető: olyan égéstermék-elvezető, amely a tartalékfűtés célját szolgálja, üzemképes állapotban van, de nincs rácsatlakoztatva tüzelőberendezés;
 - 15. tüzelőberendezés: szilárd, cseppfolyós vagy légnemű energiatermelő anyaggal üzemelő berendezés, amelyben a működés során égéstermék keletkezik;
 - 16. egylakásos ingatlan: nem társasházként vagy szövetkezeti házként nyilvántartott lakóingatlan;
-- 17. ellátási terület: a megye (főváros) közigazgatási területének azon része, amelyen
-  - a) a kéményseprő-ipari szerv a 10. § (1) bekezdés b) pontja szerinti esetben a 2. § (1) bekezdés a) pontja szerinti ingatlanok körében, valamint a 2. § (11) bekezdés szerinti esetben a 2. § (1) bekezdés a) és b) pontja szerinti ingatlanok körében,
-  - b) a kéményseprő-ipari szolgáltató – a tűzvédelmi hatóság által a 7. § (4) bekezdése szerint vezetett nyilvántartásba történt felvételt követően – a 2. § (1) bekezdés b) pontja szerinti ingatlanok körében, vagy
-  - c) a 10. § (3) bekezdése szerinti szolgáltató a 10. § (1) bekezdés a) pontja szerinti esetben a 2. § (1) bekezdés a) és b) pontja szerinti ingatlanok körében
-
-kéményseprő-ipari tevékenységet végez.
-
+- 17. ellátási terület: a megye (főváros) közigazgatási területe;
 - 18. kiszállási díj: minden olyan kéményseprő-ipari tevékenység elvégzéséhez kapcsolódó, helyszíni megjelenésért fizetendő összeg, amely tevékenységet a kéményseprő-ipari szerv az égéstermék-elvezető helyszínén nem ütemezett sormunka keretein belül hajt végre, kivéve a 2. § (5) bekezdés h) pontjában – a kéményseprő-ipari tevékenység ellátásának szakmai szabályairól szóló miniszteri rendeletben szabályozott ciklusidőn belül – meghatározott feladatokat.
+- 19. közvetlen homlokzati kivezetés: olyan égéstermék-kivezetés, amelynek külső falsíkon kívülre vezetett nyomvonala nem tartalmaz egynél több iránytörést és a nyomvonal teljes hossza nem haladja meg az 1 folyómétert.
 
 #### 2. A kéményseprő-ipari tevékenységre vonatkozó szabályok
 
@@ -58,8 +53,10 @@ ellátandó feladatokból áll.
 (3) Nem tartozik a kéményseprő-ipari tevékenység körébe
 
 - a) az épített cserépkályha, kandalló, kemence csak bontással oldható összekötő eleme vagy annak bekötőnyílása,
-- b) a használaton kívüli égéstermék-elvezető, valamint
-- c) az az égéstermék-elvezető, amelynek elhelyezésére szolgáló épületrészt, épületet végleges hatósági döntéssel lezártak vagy életveszélyesnek nyilvánítottak, a döntés visszavonásáig.
+- b) a gáztüzelő berendezés közvetlen homlokzati kivezetése,
+- c) az egylakásos ingatlan esetében a 60kW-nál nem nagyobb névleges hőteljesítményű gáztüzelő berendezés részeként tanúsított (CEN/TR 1749 alapján C32, C33 típusú) szabadon szerelt égéstermék-elvezető, amely kizárólag tetőhéjazatot, lapostetőt tör át, iránytörést nem tartalmaz, a tisztítóidomon kívül maximálisan 2 darab tokos csatlakozással rendelkezik, nyomvonala nem vezet át idegen ingatlanon, albetéten és a hossza nem haladja meg a 3 folyómétert,
+- d) a használaton kívüli égéstermék-elvezető, valamint
+- e) az az égéstermék-elvezető, amelynek elhelyezésére szolgáló épületrészt, épületet végleges hatósági döntéssel lezártak vagy életveszélyesnek nyilvánítottak, a döntés visszavonásáig.
 
 (4) Sormunka keretében
 
@@ -96,11 +93,11 @@ kell elvégezni.
 
 (11) A kéményseprő-ipari szerv látja el a kéményseprő-ipari tevékenységet megrendelés alapján költségtérítés ellenében az (1) bekezdés b) pontja alá tartozó ingatlanok esetében is, ha a megyei ellátási területen nem működik kéményseprő-ipari szolgáltató.
 
-(12) A társasházi és lakásszövetkezeti lakóépületben lévő ingatlanok (6) bekezdés szerinti tulajdoni viszonyairól a tárgyév január elsejei állapot szerint a kéményseprő-ipari szerv, a 10. § (3) bekezdés szerinti szolgáltató felhívására a társasház közös képviselője, valamint a lakásszövetkezet elnöke nyilatkozik.
+(12) A társasházi és lakásszövetkezeti lakóépületben lévő ingatlanok (6) bekezdés szerinti tulajdoni viszonyairól a tárgyév január elsejei állapot szerint a kéményseprő-ipari szerv, a 10. § (3) bekezdés szerinti szolgáltató felhívására a társasház közös képviselője, valamint a lakásszövetkezet elnöke 15 napon belül írásban nyilatkozik.
 
 (13) A (11) bekezdés szerinti költségtérítés, valamint a (16) bekezdés szerinti kiszállási díj az államháztartás központi alrendszerének bevétele. A költségtérítés, valamint a (16) bekezdés szerinti kiszállási díj és az azzal összefüggésben megállapított késedelmi kamat, valamint a behajtás egyéb költségei adók módjára behajtandó köztartozásnak minősülnek. A költségtérítés, valamint a (16) bekezdés szerinti kiszállási díj megfizetése tekintetében a közös tulajdonban álló ingatlan esetén az egy háztartásban életvitelszerűen élő tulajdonosok, a közös használatban álló ingatlan esetén a használók, illetve birtokosok felelőssége egyetemleges.
 
-(14) A kéményseprő-ipari szerv a kéményseprő-ipari tevékenység elvégzéséről a társasház, lakásszövetkezeti lakóépület fekvése szerinti települési önkormányzatot (a fővárosban a fővárosi kerületet) a feladatvégzést követő nyolc napon belül értesíti a (6) bekezdés szerinti költségtérítés beszedése érdekében.
+(14)
 
 (15) A költségtérítés megfizetésének felszólítás ellenére történő elmaradása esetén a kéményseprő-ipari szerv az állami adóhatóságnál kezdeményezheti a költségtérítés adók módjára történő behajtását.
 
@@ -131,7 +128,7 @@ kell elvégezni.
 
 #### 3. Az ingatlan használójának kötelezettségei és jogai
 
-5. § (1) Az ingatlan használója köteles a kéményseprő-ipari szerv vagy kéményseprő-ipari szolgáltató e törvényben meghatározott ellenőrzését, vizsgálatát lehetővé tenni, ha
+5. § (1) Az ingatlan használója köteles a kéményseprő-ipari szerv vagy kéményseprő-ipari szolgáltató e törvényben meghatározott ellenőrzését, vizsgálatát lehetővé tenni, az e törvényben meghatározott esetekben megrendelni és a kéményseprő-ipari tevékenységet ellátó által feltárt hiányosságot megszüntetni, ha
 
 - a) olyan tüzelőberendezést üzemeltet, amely égéstermék-elvezetővel van felszerelve vagy ahhoz csatlakozik; vagy
 - b) tartalék égéstermék-elvezetőt tart fenn.
@@ -140,7 +137,7 @@ kell elvégezni.
 
 - a) a kéményseprő-ipari szerv vagy a kéményseprő-ipari szolgáltató 2. § (4) és (5) bekezdésében meghatározott feladatainak ellátását lehetővé tenni és az ehhez szükséges feltételeket biztosítani;
 - b) a kéményseprő-ipari szervnek, a kéményseprő-ipari szolgáltatónak azok tevékenysége során megadni
-  - ba) a családi és utónevét, lakóhelyének, tartózkodási és értesítési helyének címét, valamint, ha arról tudomása van, az ingatlan tulajdonosának családi és utónevét, lakóhelye, tartózkodási és értesítési helye címét,
+  - ba) a családi és utónevét, lakóhelyének, tartózkodási és értesítési helyének címét, valamint, ha arról tudomása van, az ingatlan tulajdonosának családi és utónevét, anyja nevét, születési helyét és idejét, lakóhelye, tartózkodási és értesítési helye címét,
   - bb) az ingatlan címadatait,
   - bc) ha az ingatlan gazdálkodó szervezet székhelye, telephelye vagy fióktelepe, ennek tényét, valamint a gazdálkodó szervezet elnevezését, székhelyét, cégjegyzékszámát vagy egyéb nyilvántartási számát, képviselőjét,
   - bd) az ingatlan jellegét, így különösen, hogy az ingatlan társasház, lakásszövetkezeti lakóépület vagy egylakásos ingatlan,
@@ -289,7 +286,7 @@ igényelni, továbbá kezelni.
 
 7/A. § (1) A kéményseprő-ipari műszaki irányelvek kidolgozásáért felelős bizottság kidolgozza az égéstermék-elvezető létesítésével, használatával, valamint tűz elleni védelmével kapcsolatos, az építésügyi, gázipari és tűzvédelmi tárgyú jogszabályokban meghatározott biztonsági szintnek megfelelő követelményeket (a továbbiakban: kéményseprő-ipari műszaki irányelv).
 
-(2) A hivatásos katasztrófavédelmi szerv központi szervének vezetője kiadja a kéményseprő-ipari műszaki irányelveket.
+(2) A hivatásos tűzoltó és polgári védelmi szerv központi szervének vezetője kiadja a kéményseprő-ipari műszaki irányelveket.
 
 (3) Az égéstermék-elvezető létesítésével, használatával, valamint tűz elleni védelmével kapcsolatos, az építésügyi, gázipari és tűzvédelmi tárgyú jogszabályokban meghatározott biztonsági szint elérhető
 
@@ -297,7 +294,7 @@ igényelni, továbbá kezelni.
 - b) a kéményseprő-ipari műszaki irányelvekben kidolgozott műszaki megoldások, számítási módszerek alkalmazásával, vagy
 - c) a kéményseprő-ipari műszaki irányelvektől vagy a nemzeti szabványtól részben vagy teljesen eltérő megoldással, ha az azonos biztonsági szintet a tervező igazolja.
 
-(4) Az (1) bekezdés szerinti bizottságot a hivatásos katasztrófavédelmi szerv központi szerve működteti.
+(4) Az (1) bekezdés szerinti bizottságot a hivatásos tűzoltó és polgári védelmi szerv központi szerve működteti.
 
 #### 6. Felhatalmazó rendelkezések
 
@@ -311,7 +308,7 @@ igényelni, továbbá kezelni.
 - f) a szén-monoxid-érzékelő berendezésekkel összefüggő piacfelügyeleti hatósági feladatokat ellátó szervet, valamint a szén-monoxid-érzékelő berendezéssel kapcsolatos piacfelügyeleti hatósági eljárások részletes szabályait;
 - g) az ingatlan használójának, tulajdonosának, vagyonkezelőjének, valamint a társasházak, lakásszövetkezetek képviseletét ellátónak – a kéményseprő-ipari feladatok ellátása érdekében az ingatlan azonosításának céljából – a kéményseprő-ipari szerv részére történő adatszolgáltatása és a kéményseprő-ipari szervvel történő együttműködése részletes szabályait.
 
-(2) Felhatalmazást kap a településüzemeltetésért, kéményseprő-ipari tevékenységért felelős miniszter, hogy rendeletben állapítsa meg
+(2) Felhatalmazást kap a kéményseprő-ipari tevékenységért felelős miniszter, hogy rendeletben állapítsa meg
 
 - a) a 2. § (4) és (5) bekezdésében meghatározott feladatok végzésének szakmai, tárgyi követelményeit, módszereit és a feladatvégzés eljárási rendjét;
 - b) az égéstermék-elvezetővel kapcsolatos szakmai, műszaki követelményeket;

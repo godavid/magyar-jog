@@ -166,6 +166,16 @@
     {
       "datum": "2025-03-01",
       "verzio": 50
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 51,
+      "modositok": [
+        "2013. évi XL. törvény",
+        "2023. évi XCI. törvény",
+        "2026. évi LXXXIX. törvény",
+        "2026. évi CVI. törvény"
+      ]
     }
   ]
 }

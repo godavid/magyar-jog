@@ -304,7 +304,7 @@ az egyes adótörvények módosításáról
 
 - 1.
 - 2.
-- 3.
+- 3. 264/A. §-a.
 
 #### 125. §
 

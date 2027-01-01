@@ -90,6 +90,14 @@
     {
       "datum": "2025-09-01",
       "verzio": 25
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 18,
+      "modositok": [
+        "2010. évi CXXX. törvény",
+        "2025. évi LIV. törvény"
+      ]
     }
   ]
 }

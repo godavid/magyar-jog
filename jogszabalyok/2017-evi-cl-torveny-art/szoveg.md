@@ -91,7 +91,7 @@ vonatkozó rendelkezéseket kell alkalmazni.
 
 E törvény és – ha törvény másként nem rendelkezik – az adóról és az adóigazgatási eljárásról szóló jogszabályok alkalmazásában
 
-- 1. adatbejelentés: az adózónak a kivetéssel történő helyi adó, települési adó, gépjárműadó megállapításához szükséges adatokról szóló bejelentése,
+- 1. adatbejelentés: az adózónak a kivetéssel történő helyi adó, gépjárműadó megállapításához szükséges adatokról szóló bejelentése,
 - 2. adóazonosító szám: az adószám, a csoportazonosító szám, a közösségi adószám, a természetes személy adóazonosító jele,
 - 3. adóév: az a naptári év, amelyre az adókötelezettség vonatkozik, továbbá a számvitelről szóló 2000. évi C. törvényben (a továbbiakban Számv. tv.) meghatározott beszámoló adataira épülő adó és adó jellegű kötelezettségek tekintetében a Számv. tv. szerinti üzleti év,
 - 4. adókülönbözet: a bevallott, bejelentett, bevallani, bejelenteni elmulasztott vagy az adatbejelentés, bevallás alapján kivetett, illetve kivethető és az adóhatóság által utólag megállapított adó, költségvetési támogatás különbözete, ide nem értve a következő időszakra átvihető követelés különbözetét,
@@ -487,7 +487,7 @@ Az állami adó- és vámhatóság hivatalból gondoskodik az adóigazolvány ki
 
 (1) A természetes személy az adóazonosító jelét közli a munkáltatóval, a kifizetővel, az állami foglalkoztatási szervvel, a hitelintézettel, a társadalombiztosítási igazgatási szervvel, ha az olyan kifizetést teljesít, amelynek alapján a természetes személynek adófizetési kötelezettsége keletkezik, vagy azzal összefüggésben a törvény adatszolgáltatási kötelezettséget ír elő. A természetes személy az adóazonosító jelét közli az ingatlanügyi hatósággal, a biztosítóintézettel, az adókedvezmény (adómentesség) igénybevételére jogosító igazolást kiállító szervvel, a költségvetési támogatás igénybevételére jogosító igazolás kiállítójával is, ha ezzel összefüggésben azt adatszolgáltatási kötelezettség terheli. Az adatszolgáltatásra kötelezettek felhívására a természetes személy bemutatja adóigazolványát.
 
-(2) Ha a természetes személy az adóazonosító jelét nem közli, a munkáltató és a kifizető a kifizetést, az adókedvezmény (adómentesség), a költségvetési támogatás igénybevételére jogosító igazolás kiállítója az igazolás kiadását – az adóazonosító jel közléséig – megtagadja. Az Szja tv. szerinti kamat kifizetését, jóváírását a kifizető a természetes személynek adóazonosító jel hiányában is teljesítheti.
+(2) Ha a természetes személy az adóazonosító jelét nem közli, a munkáltató és a kifizető a kifizetést, az adókedvezmény (adómentesség), a költségvetési támogatás igénybevételére jogosító igazolás kiállítója az igazolás kiadását – az adóazonosító jel közléséig – megtagadja. Az Szja tv. szerinti kamat és az Szja tv. 1/C. § szerint adóztatható bevétel kifizetését, jóváírását a kifizető a természetes személynek adóazonosító jel hiányában is teljesítheti. Ez a szabály alkalmazandó az Szja tv. 1/C. § szerinti esetben akkor is, ha az előadóművész vagy sportoló természetes személy adóazonosító jellel nem rendelkezik és a kifizetés az ott említett másik külföldi személy részére történik.
 
 (3) Az (1) bekezdés szerinti adatszolgáltatásra kötelezettek felhívására az adóazonosító jelét a természetes személy digitálisan előállított hiteles formában is igazolhatja, vagy – a technikai feltételek megléte esetén – a tárolóelemmel rendelkező érvényes állandó személyazonosító igazolványával elektronikusan is igazolhatja, ha a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvényben meghatározottak szerint a tárolóelem azt tartalmazza.
 
@@ -565,7 +565,7 @@ A készpénzfizetés napjától számított tizenöt napon belül az állami ad�
 - a) akinek – a tevékenység megkezdésekor ismert körülmények alapján – az adóévben az Szja tv., illetve a rá vonatkozó kettős adóztatás elkerüléséről szóló egyezmény vagy viszonosság értelmében várhatóan személyi jövedelemadó-kötelezettsége keletkezik,
 - b) akinek a tevékenysége megkezdésekor ismert körülmények változása következtében az adóévben az Szja tv., illetve a rá vonatkozó kettős adóztatás elkerüléséről szóló egyezmény értelmében személyi jövedelemadó-kötelezettsége keletkezik.
 
-(1a) A közfeladatot ellátó közérdekű vagyonkezelő alapítvány, a HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) és a felsőoktatási intézmény az állami adó- és vámhatósághoz bejelenti azt a külföldi illetőségű természetes személyt, akinek a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, a HUN-REN-nel vagy a felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszonya alapján várhatóan személyi jövedelemadó-fizetési kötelezettsége keletkezik.
+(1a) A közfeladatot ellátó közérdekű vagyonkezelő alapítvány, a Magyar Tudományos Akadémia Kutatóhálózat (a továbbiakban: MTA KH), annak jogi személy szervezeti egysége és a felsőoktatási intézmény az állami adó- és vámhatósághoz bejelenti azt a külföldi illetőségű természetes személyt, akinek a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, az MTA KH-val vagy jogi személy szervezeti egységével, vagy a felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszonya alapján várhatóan személyijövedelemadó-fizetési kötelezettsége keletkezik.
 
 (2) Az (1) bekezdés a) pontja és az (1a) bekezdés esetében a tevékenység megkezdésétől számított harminc napon belül, az (1) bekezdés b) pontja esetében pedig a személyi jövedelemadó-kötelezettség keletkezését követő harminc napon belül kell a bejelentési kötelezettséget teljesíteni.
 
@@ -575,7 +575,7 @@ A készpénzfizetés napjától számított tizenöt napon belül az állami ad�
 - b) a munkavégzés megkezdésének időpontját,
 - c) a munkavégzésre megbízást adó külföldi szervezet vagy természetes személy nevét, székhelyét, telephelyét, illetve lakóhelyét.
 
-(4) Az (1) bekezdésben, illetve az (1a) bekezdésben meghatározott személy az állami adó- és vámhatósághoz bejelenti a székhelyére, telephelyére nem önálló tevékenység végzésére kirendelt, illetve a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, a HUN-REN-nel vagy a felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszonyban álló külföldi illetőségű természetes személy munkavégzése befejezésének időpontját és – ha az adat a munkavégzéssel kapcsolatban rendelkezésére áll – Magyarország területe elhagyásának időpontját. A bejelentést a munkavégzés befejezése, illetve az ország területe elhagyása előtt harminc nappal kell megtenni. Ha a munkavégzés befejezésének időpontja a munkavégzésre irányuló jogviszony azonnali hatályú megszűnése miatt vagy más okból e határidőben nem áll a bejelentésre kötelezett rendelkezésére, akkor a bejelentést a munkavégzés befejezése napját követő napon az ok megjelölésével kell az állami adó- és vámhatósághoz teljesíteni.
+(4) Az (1) bekezdésben, illetve az (1a) bekezdésben meghatározott személy az állami adó- és vámhatósághoz bejelenti a székhelyére, telephelyére nem önálló tevékenység végzésére kirendelt, illetve a közfeladatot ellátó közérdekű vagyonkezelő alapítvánnyal, az MTA KH-val vagy jogi személy szervezeti egységével, vagy a felsőoktatási intézménnyel fennálló munkavégzésre irányuló jogviszonyban álló külföldi illetőségű természetes személy munkavégzése befejezésének időpontját és – ha az adat a munkavégzéssel kapcsolatban rendelkezésére áll – Magyarország területe elhagyásának időpontját. A bejelentést a munkavégzés befejezése, illetve az ország területe elhagyása előtt harminc nappal kell megtenni. Ha a munkavégzés befejezésének időpontja a munkavégzésre irányuló jogviszony azonnali hatályú megszűnése miatt vagy más okból e határidőben nem áll a bejelentésre kötelezett rendelkezésére, akkor a bejelentést a munkavégzés befejezése napját követő napon az ok megjelölésével kell az állami adó- és vámhatósághoz teljesíteni.
 
 #### 42. § [Kölcsönvevő bejelentési kötelezettsége munkaerő-kölcsönzésnél]
 
@@ -668,7 +668,7 @@ besorolási rendjét kell irányadónak tekinteni. A besorolási rend ezt követ
 
 #### 50. § [Havi adó- és járulékbevallás]
 
-(1) Havonként, a tárgyhót követő hónap tizenkettedik napjáig elektronikus úton bevallást tesz az adó- és/vagy társadalombiztosítási kötelezettségeket eredményező, természetes személyeknek teljesített kifizetésekkel, juttatásokkal összefüggő valamennyi adóról – ide nem értve a kamatjövedelem adót –, járulékokról és/vagy a (2) bekezdésben meghatározott adatokról
+(1) Havonként, a tárgyhót követő hónap tizenkettedik napjáig elektronikus úton bevallást tesz az adó- és/vagy társadalombiztosítási kötelezettségeket eredményező, természetes személyeknek teljesített kifizetésekkel, juttatásokkal összefüggő valamennyi adóról – ide nem értve a kamatjövedelem-adót, továbbá az Szja tv. 1/C. § szerint kiszámított jövedelem alapján megállapított és levont adót (abban az esetben is, ha nem természetes személynek történik a kifizetés, juttatás) –, járulékról, illetve a (2) bekezdésben meghatározott adatokról
 
 - a) a munkáltató;
 - b) a kifizető (ideértve az egyéni vállalkozónak nem minősülő természetes személy munkáltatót is);
@@ -684,45 +684,42 @@ besorolási rendjét kell irányadónak tekinteni. A besorolási rend ezt követ
 - 2. a munkáltató, kifizető jogelődjének adóazonosító számát,
 - 3. a természetes személy természetes személyazonosító adatait (ideértve az előző nevet és a titulust is), nemét, állampolgárságát,
 - 4. a természetes személy adóazonosító jelét, társadalombiztosítási azonosító jelét (a továbbiakban: TAJ szám),
-- 5. a biztosításban töltött idő tartamát, az alkalmazás minőségének, jogcímének kódját, valamint a természetes személy nyugdíjas státuszát, a gyermekgondozási díj, a gyermekgondozást segítő ellátás, a csecsemőgondozási díj vagy az örökbefogadói díj folyósítása melletti munkavégzésének tényét, illetve azt, hogy korhatár előtti ellátásban, szolgálati járandóságban, táncművészeti életjáradékban vagy átmeneti bányászjáradékban részesül-e, továbbá az arányos szolgálati idő számításának szükségességét,
-- 6. a természetes személy esetében az Szja tv. 29/A. § és 29/B. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
+- 5. a biztosításban töltött idő tartamát, az alkalmazás minőségének, jogcímének kódját, valamint a természetes személy nyugdíjas státuszát, a gyermekgondozási díj, a gyermekgondozást segítő ellátás, a csecsemőgondozási díj vagy az örökbefogadói díj folyósítása melletti munkavégzésének tényét, továbbá az arányos szolgálati idő számításának szükségességét,
+- 6. a természetes személy esetében az Szja tv. 36. § és 37. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
   - a) a kedvezmény közös érvényesítésének tényét, annak arányát,
   - b) a magzat kivételével minden eltartott, kedvezményezett eltartott nevét, adóazonosító jelét,
   - c) az arra vonatkozó adatot, hogy e személyek – ideértve a magzatot is – a tárgyhónapban eltartottnak, kedvezményezett eltartottnak vagy felváltva gondozott gyermeknek minősülnek-e,
   - d) az arra vonatkozó adatot, hogy a kedvezményezett eltartott a tárgyhónapban a családok támogatásáról szóló törvény szerint tartósan beteg vagy súlyosan fogyatékos személynek minősül-e,
-  - e) az Szja tv. 29/A. § (3) bekezdése szerinti jogcímet,
+  - e) az Szja tv. 36. § (4) bekezdése szerinti jogcímet,
   - f) a családi kedvezmény közös érvényesítése esetén a másik fél adóazonosító jelét,
-- 7. a természetes személy tekintetében az Szja. tv. 29/C. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
+- 7. a természetes személy tekintetében az Szja tv. 38. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
   - a) a házastárs nevét, adóazonosító jelét,
   - b) a kedvezmény igénybe vételének módjára (egyedül, megosztással) vonatkozó döntést,
-- 7a. a természetes személy tekintetében az Szja tv. 29/D. § szerinti kedvezmény, a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény szerinti kedvezmény és a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
+- 7a. a természetes személy tekintetében az Szja tv. 39. és 40. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
   - a) a kedvezményre jogosító valamennyi gyermek nevét, adóazonosító jelét (adóazonosító jel hiányában a természetes személyazonosító adatait),
-  - b) az Szja tv. 29/D. § (2) bekezdése szerint, a három gyermeket nevelő anyák kedvezményéről szóló 2025. évi XV. törvény 1. § (2) bekezdése szerint, a két gyermeket nevelő anyák kedvezményéről szóló 2025. évi XIV. törvény 1. § (2) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
-- 7b. a természetes személy tekintetében az Szja tv. 29/F. §-a szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
+  - b) az Szja tv. 39. § (2) bekezdése és 40. § (2) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
+- 7b. a természetes személy tekintetében az Szja tv. 43. §-a szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
   - a) a születési idejét,
-  - b) az Szja tv. 29/F. § (2) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
-- 7c. a természetes személy esetében a 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
+  - b) az Szja tv. 43. § (2) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
+- 7c. a természetes személy esetében az Szja tv. 41. § szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
   - a) a születési idejét,
-  - b) a természetes személy családi kedvezményre való jogosultságának az Szja tv. 29/A. § (3) bekezdés a) pontja vagy b) pontja szerinti jogcímét,
+  - b) a természetes személy családi kedvezményre való jogosultságának az Szja tv. 36. § (4) bekezdés a) pontja vagy b) pontja szerinti jogcímét,
   - c) – a magzat kivételével – a gyermek nevét, adóazonosító jelét,
   - d) várandósság esetén ennek tényét, valamint
-  - e) a 30 év alatti anyák kedvezményéről szóló 2025. évi XIII. törvény 1. § (3) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
-- 8. a 6–7b. pont szerinti kedvezmény esetében a változás bekövetkezésének időpontját, ha a természetes személy az adóelőleg-nyilatkozat tartalmát érintő változás miatt új nyilatkozatot ad a munkáltató, kifizető részére,
+  - e) az Szja tv. 41. § (2) bekezdése szerint a kedvezmény alapját képező jövedelmeket jogcímenként,
+- 8. a 6–7c. pont szerinti kedvezmény esetében a változás bekövetkezésének időpontját, ha a természetes személy az adóelőleg-nyilatkozat tartalmát érintő változás miatt új nyilatkozatot ad a munkáltató, kifizető részére,
 - 9. a társadalombiztosítási járulék alapját képező jövedelmet, a társadalombiztosítási járulék-köteles jutalom összegét, illetve a levont társadalombiztosítási járulék összegét,
 - 10. a társadalombiztosítási járulék levonása, illetve levonás elmaradásának okát,
 - 11. a tárgyhónaptól eltérő biztosítási jogviszony időtartamát, amelyre tekintettel a tárgyhónapban járulékalapot képező jövedelem kifizetésére került sor, illetve az ezen időtartamra vonatkozó levont társadalombiztosítási járulék alapját és összegét,
-- 12. a természetes személy tekintetében az Szja tv. 29/H. §-a szerinti kedvezmény érvényesítéséhez szükséges következő adatokat:
-  - a) a csecsemőgondozási díj (csed) folyósításának időtartamát, az ellátás összegét és az abból érvényesített kedvezmény összegét,
-  - b) a gyermekgondozási díj (gyed) folyósításának időtartamát, az ellátás összegét, az abból érvényesített kedvezmény összegét és a levont nyugdíjjárulék összegét, illetve a levonás elmaradásának okát,
-  - c) az örökbefogadói díj folyósításának időtartamát, az ellátás összegét, az abból érvényesített kedvezmény összegét,
-- 13. a gyermekgondozást segítő ellátás (gyes), gyermeknevelési támogatás (gyet), gyermekek otthongondozási díja, ápolási díj, álláskeresési ellátás folyósításának időtartamát, az ellátás összegét, és az abból levont nyugdíjjárulék összegét, illetve a levonás elmaradásának okát,
+- 12.
+- 13. a csecsemőgondozási díj, örökbefogadói díj, gyermekgondozási díj (gyed), gyermekgondozást segítő ellátás (gyes), gyermeknevelési támogatás (gyet), gyermekek otthongondozási díja, ápolási díj, álláskeresési ellátás folyósításának időtartamát, az ellátás összegét, és az abból levont nyugdíjjárulék összegét, illetve a levonás elmaradásának okát,
 - 14. a biztosítás szünetelését, vagy munkabérrel ellátatlanság idejét, ennek jogcímkódját,
 - 15. a foglalkozás FEOR számát, a heti munkaidő tartamát,
 - 16. az egészségügyi dolgozók heti negyvennyolc órát meghaladó önként vállalt többletmunkavégzésének idejét (munkaórában),
 - 17.
 - 18. a kifizetett (juttatott), az összevont adóalapba tartozó bevételt és az adóelőleg alapját (külön a bérről a jogosultsági hónapok feltüntetésével),
 - 19. a költségelszámolási módot és az adóelőleg megállapítása során figyelembe vett bevételt csökkentő tételeket,
-- 20. a megállapított adóelőleget,
+- 20. a megállapított adóelőleget, a figyelembe vett havi adójóváírás összegét a jogosultsági hónapok feltüntetésével,
 - 21. a ténylegesen levont adóelőleget, az adóelőleg-levonás elmaradásának okát,
 - 22. az egyes külön adózó jövedelmek címén a természetes személynek kifizetett (juttatott) bevételt, az adó alapját, a megállapított és levont, illetve le nem vont adót, kivéve azt a kifizetést (juttatást),
   - a) amelyet a jövedelem megállapításánál nem kell figyelembe venni,
@@ -755,7 +752,7 @@ besorolási rendjét kell irányadónak tekinteni. A besorolási rend ezt követ
 
 (5) A nyugdíjfolyósító szervet nem terheli havi adó- és járulék bevallási kötelezettség az általa kifizetett nyugdíj, rehabilitációs járadék, korhatár előtti ellátás, szolgálati járandóság, táncművészeti életjáradék, átmeneti bányászjáradék, illetve a nyugdíjast megillető baleseti járadék, és egyéb más folyósított ellátás tekintetében.
 
-(6) Az a munkáltató, aki vagy amely a tárgyhóban az egyszerűsített foglalkoztatásról szóló törvény rendelkezései szerint foglalkoztat munkavállalót, az (1) és a (2) bekezdés szerinti adatokból kizárólag a munkáltató adóazonosító számának, a természetes személy nevének, adóazonosító jelének, a természetes személy nyugdíjas státuszának, illetve az arra vonatkozó adatának, hogy a természetes személy korhatár előtti ellátásban, szolgálati járandóságban, táncművészeti életjáradékban vagy átmeneti bányászjáradékban részesül-e, valamint a (2) bekezdés 31. pontja szerinti adatok megadására köteles.
+(6) Az a munkáltató, aki vagy amely a tárgyhóban az egyszerűsített foglalkoztatásról szóló törvény rendelkezései szerint foglalkoztat munkavállalót, az (1) és a (2) bekezdés szerinti adatokból kizárólag a munkáltató adóazonosító számának, a természetes személy nevének, adóazonosító jelének, a természetes személy nyugdíjas státuszának, valamint a (2) bekezdés 31. pontja szerinti adatok megadására köteles.
 
 (7) Ha a belföldi illetőségű természetes személy a kifizetőtől kizárólag az Szja tv. szerinti osztalékjövedelmet szerez, akkor az (1) bekezdés szerinti bevallásban és adatszolgáltatásban a természetes személy tekintetében azonosító adatként
 
@@ -1159,7 +1156,7 @@ A kifizető a föld bérbeadásából (földjáradékból) származó jövedelem
 
 (1b) A földmérési és térinformatikai államigazgatási szerv a számítógépes ingatlan-nyilvántartási rendszerben elektronikus úton közvetlen hozzáférést biztosít az adóhatóságnak az (1a) bekezdés szerinti adatokhoz.
 
-(2) Az ingatlanügyi hatóság az önkormányzati adóhatóság megkeresésére évente egy alkalommal – kizárólag az építményadó, a telekadó, a természetes személy kommunális adója, a települési adó bevezetése, továbbá megállapítása (kivetése), ellenőrzése céljából –, térítésmentesen, elektronikusan feldolgozható formában, a megkeresés beérkezését követő harminc munkanapon belül adatot szolgáltat az önkormányzati adóhatóság illetékességi területén található, a nyilvántartásában szereplő valamennyi ingatlannak a megkeresés szerinti év január 1-jén hatályos adatairól. A megkeresésben meg kell jelölni a kért adatok felhasználásnak célját. A kapott adatok kizárólag a megjelölt célra használhatóak fel. Ha az önkormányzat adóbevezetés céljából kért adatot, de az adó bevezetéséről szóló önkormányzati rendelet legkésőbb a megkeresést követő év első napjáig nem lépett hatályba, akkor az adatszolgáltatásért egyébként járó díjat a megkeresést követő év január 31. napjáig meg kell fizetnie. Az adatszolgáltatás tartalmazza az önkormányzat illetékességi területén lévő, az ingatlan-nyilvántartásban önálló ingatlanként nyilvántartott ingatlan esetén
+(2) Az ingatlanügyi hatóság az önkormányzati adóhatóság megkeresésére évente egy alkalommal – kizárólag az építményadó, a telekadó, a természetes személy kommunális adója bevezetése, továbbá megállapítása (kivetése), ellenőrzése céljából –, térítésmentesen, elektronikusan feldolgozható formában, a megkeresés beérkezését követő harminc munkanapon belül adatot szolgáltat az önkormányzati adóhatóság illetékességi területén található, a nyilvántartásában szereplő valamennyi ingatlannak a megkeresés szerinti év január 1-jén hatályos adatairól. A megkeresésben meg kell jelölni a kért adatok felhasználásnak célját. A kapott adatok kizárólag a megjelölt célra használhatóak fel. Ha az önkormányzat adóbevezetés céljából kért adatot, de az adó bevezetéséről szóló önkormányzati rendelet legkésőbb a megkeresést követő év első napjáig nem lépett hatályba, akkor az adatszolgáltatásért egyébként járó díjat a megkeresést követő év január 31. napjáig meg kell fizetnie. Az adatszolgáltatás tartalmazza az önkormányzat illetékességi területén lévő, az ingatlan-nyilvántartásban önálló ingatlanként nyilvántartott ingatlan esetén
 
 - a) az ingatlan-nyilvántartásról szóló törvény végrehajtásáról szóló kormányrendelet szerinti, az ingatlanról nyilvántartott valamennyi adatot (így különösen az ingatlan címét, helyrajzi számát és terület nagyságát),
 - b) az ingatlan tulajdonosát és természetes személy tulajdonos esetén a tulajdonos természetes személy azonosító adatait, lakcímét, értesítési címét, jogi személy tulajdonos esetén a tulajdonos nevét, székhelyét és értesítési címét, több tulajdonos esetén a tulajdonosok tulajdoni hányadát,
@@ -1910,7 +1907,7 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 
 (3)
 
-(4) Az állami adó- és vámhatóság a bevallásra előírt határidőt követő hónap utolsó napjáig, a nyugdíjfolyósító szerv részére elektronikus úton hivatalból átadja a havi adó- és járulék bevallásban szereplő, korhatár előtti ellátásban, szolgálati járandóságban, táncművészeti életjáradékban vagy átmeneti bányászjáradékban részesülő természetes személyre vonatkozó tárgyévi társadalombiztosítási járulék-alapot képező összesített jövedelmi adatokat – a korhatár előtti öregségi nyugdíjak megszüntetéséről, a korhatár előtti ellátásról és a szolgálati járandóságról szóló 2011. évi CLXVII. törvény 11. § (2) bekezdésében meghatározottak kivételével – ahhoz az időponthoz igazodva, amikor a természetes személy tárgyévi társadalombiztosítási járulék-alapot képező jövedelme meghaladja a korhatár előtti öregségi nyugdíjak megszüntetéséről, a korhatár előtti ellátásról és a szolgálati járandóságról szóló 2011. évi CLXVII. törvény 11. §-ában meghatározott éves keretösszeget.
+(4)
 
 (5)
 
@@ -2112,8 +2109,9 @@ Ha az adózó adózásával összefüggésben olyan valótlan tényt, adatot vag
 - c) a kisadózó egyéni vállalkozó nevét, adószámát, biztosítási jogviszonyának kezdetét és végét, a biztosítási jogviszony szünetelésének kezdetét és végét, a fizetendő tételes adó havi összegét, fizetendő tételes adó havi egyenlegét,
 - d) a kisadózó vállalkozás nevét, adószámát, a főállású kisadózóként bejelentett tagjának nevét, biztosítási jogviszonyának kezdetét és végét, a kisadózó után fizetendő tételes adó havi összegét, a kisadózó után fizetendő tételes adó havi egyenlegét.
 - e) a kisadózó vállalkozók tételes adójáról szóló törvény szerinti adót alkalmazó egyéni vállalkozó nevét, adószámát, biztosítási jogviszonyának kezdetét és végét, a biztosítási jogviszony szünetelésének kezdetét és végét, a fizetendő tételes adó havi összegét, fizetendő tételes adó havi egyenlegét.
+- f) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti adót alkalmazó egyéni vállalkozó nevét, adószámát, biztosítási jogviszonyának kezdetét és végét, a biztosítási jogviszony szünetelésének kezdetét és végét, a fizetendő tételes adó havi összegét, fizetendő tételes adó havi egyenlegét.
 
-(2) Az állami adó- és vámhatóság a kincstár megkeresésére évenként a GINOP-ból származó támogatások kihelyezésével összefüggő feladatai ellátásához – az adóbevallás, a bevételi nyilatkozat benyújtására előírt határidőt követő harmadik hónap utolsó napjáig – elektronikus úton átadja a társasági adóbevallásban szereplő árbevétel, valamint a kisadózó vállalkozások tételes adójáról szóló bevételi nyilatkozatában, bevallásában szereplő bevétel adatait.
+(2) Az állami adó- és vámhatóság a kincstár megkeresésére évenként a GINOP-ból származó támogatások kihelyezésével összefüggő feladatai ellátásához – az adóbevallás, a bevételi nyilatkozat benyújtására előírt határidőt követő harmadik hónap utolsó napjáig – elektronikus úton átadja a társasági adóbevallásban szereplő árbevétel, valamint a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény szerinti, valamint a kisadózó vállalkozók tételes adójáról szóló törvény szerinti bevételi nyilatkozatban, továbbá a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti bevallásban szereplő bevétel adatait.
 
 #### 134. § [Külön megállapodás a nemzetbiztonsági szolgálattal]
 
@@ -2208,7 +2206,7 @@ A feltárt kockázat megszüntetése érdekében az adóhatóság
 - c) a Jöt.-ben meghatározott esetekben a jövedéki adót.
 - d) a belföldi gépjárművek adóját.
 
-(2) Az önkormányzati adóhatóság kivetéssel állapítja meg az építményadót, a telekadót, a magánszemély kommunális adóját, továbbá – ha az önkormányzati rendelet másként nem rendelkezik – a települési adót.
+(2) Az önkormányzati adóhatóság kivetéssel állapítja meg az építményadót, a telekadót, a magánszemély kommunális adóját.
 
 (3) A vagyonszerzési illetéket, továbbá az illetékekről szóló törvény szerint kiszabás alapján fizetendő eljárási illetéket az állami adó- és vámhatóság állapítja meg (kiszabás). A vagyonszerzési illeték kiszabására irányuló eljárás esetén a határozat meghozatalára nyitva álló határidő hatvan nap.
 
@@ -3692,9 +3690,7 @@ Az állami adó- és vámhatóság a bevallási adatok alapján, a bevallási ha
 
 (2) Az állami adó- és vámhatóság nyolc napon belül kérelemre törli az adózót az e § szerinti közzétételi listáról, ha az adózó a kérelem benyújtásának időpontjában fennálló, az állami adó- és vámhatóságnál nyilvántartott adótartozását hiánytalanul megfizeti.
 
-#### 264/A. § [Lekérdező felület biztosítása nagy összegű adóhiánnyal és nagy összegű adótartozással rendelkező adózók adataihoz]
-
-Az állami adó- és vámhatóság a honlapján lekérdezési lehetőséget biztosít a 263. § és 264. § szerinti, 2014. december 31-ét követően és 2021. június 10-ét megelőzően keletkezett adatokra vonatkozóan. A lekérdezési lehetőség biztosítása nem érinti a 263. § és 264. § szerinti közzétételi kötelezettséget.
+#### 264/A. §
 
 #### 265. § [Be nem jelentett foglalkoztatottat foglalkoztatók közzététele]
 
@@ -4180,7 +4176,7 @@ végrehajtásához szükséges rendelkezéseket állapít meg.
 - 1.12. a természetes személy adózó levelezési címét – ha az nem azonos székhelyével, telephelyével –, továbbá a Magyarországon lakóhellyel nem rendelkező külföldi személy esetében magyarországi kézbesítési meghatalmazottjának nevét és lakóhelyét, székhelyét;
 - 1.13. iratai, elektronikus alapon rendelkezésre álló bizonylatai és nyilvántartásai őrzésének helyét, ha az nem azonos az adózó székhelyével vagy lakóhelyével, valamint ha bizonylatot, könyvet, nyilvántartást online hozzáférést biztosítva, elektronikusan őrzi meg, ezt a tényt;
 - 1.14. jogelődjét és jogelődjének adóazonosító számát;
-- 1.15. az önálló tevékenységet folytató természetes személy tevékenysége gyakorlását, körülményét (fő-, mellékfoglalkozás, nyugdíj melletti kiegészítő tevékenység, korhatár előtti ellátás, szolgálati járandóság, táncművészeti életjáradék vagy átmeneti bányászjáradék mellett folytatott tevékenység);
+- 1.15. az önálló tevékenységet folytató természetes személy tevékenysége gyakorlását, körülményét (fő-, mellékfoglalkozás, nyugdíj melletti kiegészítő tevékenység);
 - 1.16. az általános forgalmi adóalanya részére előírt nyilatkozatot;
 - 1.17. átalányadó választását;
 - 1.18. választása szerint a naptári évtől eltérő üzleti év mérlegforduló napját;

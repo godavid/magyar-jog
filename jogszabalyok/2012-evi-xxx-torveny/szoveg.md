@@ -186,7 +186,7 @@ Az Országgyűlés mindezek érdekében a következő törvényt alkotja:
 
 - a) az Országgyűlés által delegált négy,
 - b) a MÁÉRT külhoni tagszervezetei által delegált három,
-- c) a nemzetpolitikáért felelős miniszter által delegált egy,
+- c) a magyarságpolitikáért felelős miniszter által delegált egy,
 - d) az igazságügyért felelős miniszter által delegált egy,
 - e) a helyi önkormányzatokért felelős miniszter által delegált egy,
 - f) a kultúráért felelős miniszter és a felsőoktatásért felelős miniszter által együttesen delegált egy,

@@ -44,7 +44,7 @@ reklám ellenszolgáltatás fejében történő közzététele.
 - b) a reklám közzétételének megrendelője
   - ba) a 3. § (1) bekezdés szerinti adóalanytól a 3. § (3) bekezdés szerinti nyilatkozat kiadását kérte, és ezt a tényt hitelt érdemlően igazolni tudja és
   - bb) a ba) pont szerint kért nyilatkozatot a reklám közzétételéről szóló számla, számviteli bizonylat kézhezvételétől számított 10 munkanapon belül nem kapta meg és
-  - bc) a ba) szerinti tényt, a közzétevő személyét, és a közzététel ellenértékét az állami adóhatósághoz bejelentette,
+  - bc) a ba) és bb) szerinti tényt, a közzétevő személyét, és a közzététel ellenértékét az állami adóhatósághoz bejelentette,
 - c) a 3. § (1) bekezdés szerinti adóalany a reklám-közzététel megrendelésének időpontjában szerepel az állami adóhatóság honlapján közzétett, a 7/A. § szerinti nyilvántartásban.
 
 (3) Nem adóköteles a reklám (1) bekezdés szerinti közzététele, ha azt a sportról szóló törvény szerinti
@@ -69,7 +69,7 @@ reklám ellenszolgáltatás fejében történő közzététele.
 
 (2) A 2. § (2) bekezdés szerinti adókötelezettség esetén az adó alanya – illetőségétől függetlenül – a reklám közzétételének megrendelője, ide nem értve az Szja tv. szerint egyéni vállalkozónak nem minősülő magánszemélyt.
 
-(3) Az (1) bekezdés szerinti adóalanynak a reklám közzétételének ellenértékéről szóló számlán vagy számviteli bizonylaton vagy más okiraton (így különösen a reklám közzétételére vonatkozó szerződésben) nyilatkoznia kell arról, hogy az adókötelezettség őt terheli és az adóbevallási, adófizetési kötelezettségének eleget tesz, vagy arról a tényről, hogy az adóévben, reklám közzététele után adófizetési kötelezettség nem terheli. Amennyiben az (1) bekezdés szerinti személy, szervezet a nyilatkozattételi kötelezettségének nem tesz eleget, akkor a (2) bekezdés szerinti adóalany havonta, a reklám közzétételéről szóló számla, számviteli bizonylat kézhezvételét követő hónap 20. napjáig köteles az általa megrendelt reklám-közzététel utáni adót összesítve bevallani és megfizetni. A (2) bekezdés szerinti adóalanynak nem kell alkalmaznia az adókötelezettség teljesítése során a 7. § (1)–(8) bekezdésében és a 9. §-ban foglaltakat.
+(3) Az (1) bekezdés szerinti adóalanynak a reklám közzétételének ellenértékéről szóló számlán vagy számviteli bizonylaton vagy más okiraton (így különösen a reklám közzétételére vonatkozó szerződésben) nyilatkoznia kell arról, hogy az adókötelezettség őt terheli és az adóbevallási, adófizetési kötelezettségének eleget tesz, vagy arról a tényről, hogy az adóévben, reklám közzététele után adófizetési kötelezettség nem terheli. Amennyiben az (1) bekezdés szerinti személy, szervezet a nyilatkozattételi kötelezettségének nem tesz eleget, akkor a (2) bekezdés szerinti adóalany havonta, a reklám közzétételéről szóló számla, számviteli bizonylat kézhezvételét követő hónap 20. napjáig köteles az általa megrendelt reklám-közzététel utáni adót összesítve bevallani és megfizetni.
 
 (4) Az (1) bekezdés szerinti adóalanynak a (3) bekezdés szerinti nyilatkozattételi kötelezettsége nem áll fenn, ha a megrendelés időpontjában szerepel a 7/A. § szerint közzétett nyilvántartásban.
 
@@ -81,33 +81,43 @@ reklám ellenszolgáltatás fejében történő közzététele.
 
 #### 4. Az adó mértéke
 
-5. § (1) Az adó mértéke a 4. § (1) bekezdés szerinti adóalap esetén 2017. január 1. és 2017. június 30. között 0%, 2017. július 1-jétől 7,5%.
+5. § (1) Az adó mértéke a 4. § (1) bekezdés szerinti adóalap esetén
 
-(2) Az adó mértéke a 4. § (2) bekezdés szerinti adóalap esetén az adóalap 5%-a.
+- a) az adóalap 500 millió forintot meg nem haladó része után 0%,
+- b) az adóalap 500 millió forintot meghaladó, de 10 milliárd forintot meg nem haladó része után 2,5%,
+- c) az adóalap 10 milliárd forintot meghaladó, de 40 milliárd forintot meg nem haladó része után 4,5%,
+- d) az adóalap 40 milliárd forintot meghaladó része után 7,5%.
 
-(3) Mentes az adó alól a 3. § (1) bekezdés szerinti adóalany adóköteles tevékenységből származó adóévi nettó árbevételéből 100 millió forint.
+(2) Az adó mértéke a 4. § (2) bekezdés szerinti adóalap esetén az adóalap 2,5%-a.
 
-(4) A (3) bekezdés szerinti mentesség csekély összegű (de minimis) támogatásnak minősül, amely az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló 2023. december 13-i (EU) 2023/2831 bizottsági rendelet szabályaival összhangban vehető igénybe.
+(3) Ha az adóév 365 napnál rövidebb, a fizetendő adó összege az adóévi 4. § (1) bekezdés szerinti adóalapnak az adóév naptári napjai alapján 365 napos időszakra számított összege alapján az (1) bekezdés szerinti adómértékkel megállapított adóösszegnek az adóév naptári napjaival arányos része.
 
-(5) Ha az adóév 365 napnál rövidebb, a fizetendő adó összege az adóévi 4. § (1) bekezdés szerinti adóalapnak az adóév naptári napjai alapján 365 napos időszakra számított összege alapján az (1) bekezdés szerinti adómértékkel megállapított adóösszegnek az adóév naptári napjaival arányos része.
+#### 5/A. §
 
-5/A. § Az 5. § (1)–(2) bekezdésekben foglaltaktól eltérően az adó mértéke 2019. július 1-jétől az adóalap 0%-a.
+#### 5. Kapcsolt vállalkozás adó- és adóelőleg-fizetési kötelezettségének megállapítása
 
-#### 5.
+6. § (1) A társasági adóról és az osztalékadóról szóló törvény szerint kapcsolt vállalkozásnak minősülő adóalanyok adóját úgy kell megállapítani, hogy az egymással kapcsolt vállalkozási viszonyban álló adóalanyok 4. § (1) bekezdés szerinti adóalapját össze kell adni, és az eredmény alapulvételével az 5. § szerinti adómértékkel kiszámított összeget az egyes adóalanyok között olyan arányban kell megosztani, mint amilyen arányt az adóalany 4. § (1) bekezdés szerinti adóalapja az egymással kapcsolt vállalkozási viszonyban álló adóalanyok által elért – 4. § (1) bekezdés szerinti – összes adóalapban képvisel.
 
-#### 6. §
+(2) Az (1) bekezdés szerinti adóalanyoknak – a 7. §-ban foglaltakra is figyelemmel – az (1) bekezdésben foglalt adószámítási mód szerint kell megállapítani az adóelőleget is.
+
+(3) Az (1)–(2) bekezdés szerinti számítások végrehajtása érdekében az egymással kapcsolt vállalkozási viszonyban álló adóalanyok kötelesek együttműködni. A számítások dokumentálását (ideértve az elkészítést és a megőrzést is) az egymással kapcsolt vállalkozási viszonyban álló adóalanyok mindegyike köteles elvégezni. A számítások dokumentációját az adóhatóság kérésére be kell mutatni.
+
+(4) Ha a társasági adóról és az osztalékadóról szóló törvény szerinti kapcsolt vállalkozási viszony nem áll fenn az adóév egészében,
+
+- a) az (1) bekezdés alkalmazása során csak a kapcsolt vállalkozási viszony fennállásának időtartamára jutó – napi időarányosítással számított – adóalapot kell figyelembe venni,
+- b) a (2) bekezdés alkalmazása során a 7. § szerinti adóelőleg alapjául szolgáló adóalapnak – a 7. § (3) bekezdés szerinti esetben várható adóalapnak – csak a kapcsolt vállalkozási viszony fennállásának időtartamára jutó, napi időarányosítással számított részét kell figyelembe venni.
 
 #### 6. Eljárási rendelkezések
 
-7. § (1) Az adó alanya adókötelezettségét – önadózás útján – az adóévet követő ötödik hónap utolsó napjáig állapítja meg és vallja be az e célra rendszeresített nyomtatványon az állami adóhatósághoz.
+7. § (1) A 3. § (1) bekezdése szerinti adóalany (a továbbiakban e § alkalmazásában: adóalany) adókötelezettségét – önadózás útján – az adóévet követő ötödik hónap utolsó napjáig állapítja meg és vallja be az e célra rendszeresített nyomtatványon az állami adóhatósághoz.
 
 (2) Az adóalany az adóévre a (3) bekezdés a)–b) pontja szerinti esetben az adóév ötödik hónapjának utolsó napjáig, a (3) bekezdés c)–d) pontja szerinti esetben az adóköteles tevékenység megkezdését követő 15 napon belül – az erre a célra rendszeresített nyomtatványon – az állami adóhatósághoz adóelőleget köteles bevallani.
 
 (3) Az adóelőleg összege
 
-- a) ha az adóalany adóévet megelőző adóéve 12 hónap, akkor az adóévet megelőző adóévben folytatott adóköteles tevékenységből származó adóalap alapulvételével az 5. § szerint számított összeg,
-- b) ha az adóalany adóévet megelőző adóéve 12 hónapnál rövidebb, akkor az adóévet megelőző adóévben folytatott adóköteles tevékenységből származó adóalap 12 hónapra számított összegének alapulvételével az 5. § szerint számított összeg,
-- c) az adóköteles tevékenységet az adóévben jogelőd nélkül kezdő adóalany esetében az adóévre várható adó összege,
+- a) ha az adóalany adóévet megelőző adóéve 12 hónap, akkor az adóévet megelőző adóévben folytatott adóköteles tevékenységből származó adóalap alapulvételével az 5. § szerinti adómértékkel számított összeg,
+- b) ha az adóalany adóévet megelőző adóéve 12 hónapnál rövidebb, akkor az adóévet megelőző adóévben folytatott adóköteles tevékenységből származó adóalap 12 hónapra számított összegének alapulvételével az 5. § szerinti adómértékkel számított összeg,
+- c) az adóköteles tevékenységet az adóévben jogelőd nélkül kezdő adóalany esetében az adóévre várható adóalap alapulvételével az 5. § szerinti adómértékkel számított összeg,
 - d) átalakulással, egyesüléssel, szétválással létrejött adóalany esetén a jogelőd által az adóévben az átalakulás, egyesülés, szétválás napjáig elért, adóköteles tevékenységből származó adóalap alapulvételével, az 5. § szerinti adómértékkel számított összeg olyan aránya, amilyen arányban az átalakulással, egyesüléssel, szétválással létrejött adóalany (ideértve kiválás esetén a fennmaradó társaságot is) a jogelőd vagyonából részesült.
 
 (4) Az adóalany az adófizetési kötelezettségét a bevallás benyújtására előírt határnapig, az adóelőleg-fizetési kötelezettségét a (3) bekezdés a)–b) pontja szerinti esetben két egyenlő részletben, az adóév hetedik hónapjának 20. napjáig és tizedik hónapjának 20. napjáig, a (3) bekezdés c)–d) pontja szerinti esetben két egyenlő részletben a tevékenység megkezdését követő 15 napon belül és az adóév utolsó hónapjának 20. napjáig teljesíti.
@@ -126,7 +136,29 @@ reklám ellenszolgáltatás fejében történő közzététele.
 
 (11) Az Szt. hatálya alá tartozó adóalany az e törvény alapján megállapított adót az adózás előtti eredmény terhére számolja el.
 
-7/A. § (1) Az a 3. § (1) bekezdése szerinti adóalany, amelyet az állami adóhatóság valamely adónem hatálya alá tartozó adózóként nem vett nyilvántartásba, a 2. § (1) bekezdése szerinti adóköteles tevékenység megkezdését követő 30 napon belül köteles bejelentkezni az állami adóhatóság által rendszeresített nyomtatványon. E rendelkezés nem alkalmazható az Szja tv. szerint egyéni vállalkozónak nem minősülő magánszemély esetén.
+7/A. § (1) Az állami adóhatóság a 3. § (1) bekezdés szerinti adóalany nevéről (elnevezéséről) és adóazonosító számáról a (2)–(6) bekezdés szerint nyilvántartást vezet, amelyet a honlapján közzétesz.
+
+(2) A 3. § (1) bekezdés szerinti adóalanyt – annak kérelmére – az állami adóhatóság akkor veszi nyilvántartásba, ha
+
+- a) adó-, adóelőleg-bevallási és adó-, adóelőleg-fizetési kötelezettségét határidőben teljesítette, vagy
+- b) nyilatkozik az állami adóhatóságnak arról, hogy az adóévben adófizetési kötelezettség nem terheli, vagy
+- c) bejelentkezik az adó hatálya alá az állami adóhatóság által rendszeresített nyomtatványon, a 7. § (2)–(4) bekezdése szerinti adóelőleg-bevallási és adóelőleg-fizetési kötelezettségét az adóévre teljesíti és ezzel egyidejűleg nyilatkozik arról, hogy az adóévre vonatkozó adóbevallási kötelezettségét teljesíti.
+
+(3) Az állami adóhatóság a nyilvántartásba vételt megelőzően ellenőrzéssel vizsgálhatja a (2) bekezdés b) pontja szerinti nyilatkozat megalapozottságát.
+
+(4) Ha a (2) bekezdés c) pontja szerinti adóalany az adóévre vonatkozó adóbevallási kötelezettségét – a (2) bekezdés c) pontja szerinti nyilatkozata ellenére – nem teljesíti, az állami adóhatóság 5 millió forintig terjedő mulasztási bírságot állapít meg.
+
+(5) Az állami adóhatóság törli az adóalanyt az (1) bekezdés szerinti, honlapján közzétett nyilvántartásból
+
+- a) az adóalany kérelmére,
+- b) ha az adóalany bevallásbenyújtási kötelezettségét elmulasztja vagy adófizetési kötelezettségét maradéktalanul nem teljesíti,
+- c) a (2) bekezdés b) pontja szerinti nyilatkozatot tevő adóalany esetén az adóév végével,
+- d) ha az adóalany megszűnik,
+- e) ha az adóalany ellen felszámolási, végelszámolási vagy kényszertörlési eljárás indult.
+
+(6) Az állami adóhatóság az adatváltozást az adatváltozásról való tudomásszerzés napján átvezeti az (1) bekezdés szerinti nyilvántartáson, és azt az átvezetést követő hónap első napján a honlapján közzéteszi.
+
+7/B. § (1) Az a 3. § (1) bekezdése szerinti adóalany, amelyet az állami adóhatóság valamely adónem hatálya alá tartozó adózóként nem vett nyilvántartásba, a 2. § (1) bekezdése szerinti adóköteles tevékenység megkezdését követő 30 napon belül köteles bejelentkezni az állami adóhatóság által rendszeresített nyomtatványon. E rendelkezés nem alkalmazható az Szja tv. szerint egyéni vállalkozónak nem minősülő magánszemély esetén.
 
 (2) Ha az (1) bekezdés szerinti adóalany a bejelentkezési kötelezettségét nem teljesíti, akkor az állami adóhatóság – a mulasztás jogkövetkezményeire történő figyelmeztetés mellett – 15 napos határidő tűzésével felhívja az adóalanyt az adókötelezettség jogszerű teljesítésére.
 
@@ -134,50 +166,28 @@ reklám ellenszolgáltatás fejében történő közzététele.
 
 (4) Ha az adóalany az állami adóhatóság felhívására a bejelentkezési kötelezettségét teljesíti, akkor az állami adóhatóság a (3) bekezdés szerint utoljára kiszabott mulasztási bírságot elengedi, a (3) bekezdés szerint korábban kiszabott mulasztási bírságot pedig az adózás rendjéről szóló 2017. évi CL. törvény (a továbbiakban: Art.) bírságmérséklésre vonatkozó szabályai szerint mérsékelheti vagy elengedheti.
 
-7/B. § (1) Ha a reklám közzétételének megrendelése időpontjában a 7/A. § szerint közzétett nyilvántartásban nem szereplő, 3. § (1) bekezdése szerinti adóalany a 3. § (3) bekezdése szerinti nyilatkozattételi kötelezettségét a reklám-közzététel megrendelője számára nem teljesíti, akkor az állami adóhatóság a 3. § (1) bekezdése szerinti adóalanyt felhívja a 3. § (3) bekezdése szerinti nyilatkozat állami adóhatósághoz történő teljesítésére. Ezzel egyidejűleg figyelmezteti arra, hogy amennyiben a 3. § (3) bekezdése szerinti nyilatkozatot a felhívás kézhezvételétől számított 15 napon belül nem teszi meg, 500 ezer forint mulasztási bírságot kell fizetnie. E rendelkezés nem alkalmazható, ha a 3. § (1) bekezdése szerinti adóalany az Szja tv. szerint egyéni vállalkozónak nem minősülő magánszemély.
+7/C. § (1) Ha a 7/A. § szerint közzétett nyilvántartásban a reklám közzétételének megrendelése időpontjában nem szereplő, 3. § (1) bekezdése szerinti adóalany a 3. § (3) bekezdése szerinti nyilatkozattételi kötelezettségét a reklámközzététel megrendelője számára nem teljesíti, akkor az állami adóhatóság a 3. § (1) bekezdése szerinti adóalanyt felhívja a 3. § (3) bekezdése szerinti nyilatkozat állami adóhatósághoz történő teljesítésére. Ezzel egyidejűleg figyelmezteti arra, hogy amennyiben a 3. § (3) bekezdése szerinti nyilatkozatot a felhívás kézhezvételétől számított 15 napon belül nem teszi meg, 500 ezer forint mulasztási bírságot kell fizetnie. E rendelkezés nem alkalmazható, ha a 3. § (1) bekezdése szerinti adóalany az Szja tv. szerint egyéni vállalkozónak nem minősülő magánszemély.
 
 (2) Ha a 3. § (1) bekezdése szerinti adóalany a 3. § (3) bekezdése szerinti nyilatkozattételi kötelezettsége teljesítését ugyanazon megrendelő számára ismételten elmulasztja, akkor az állami adóhatóság az (1) bekezdés szerint jár el azzal, hogy amennyiben a 3. § (1) bekezdése szerinti adóalany a 3. § (3) bekezdése szerinti nyilatkozatot a felhívás kézhezvételétől számított 15 napon belül nem teszi meg, 10 millió forintig terjedő mulasztási bírságot szab ki. A nyilatkozattételi kötelezettség minden további, ugyanazon megrendelő számára történő elmulasztása esetén az állami adóhatóság az előző alkalommal kiszabott mulasztási bírság kétszeresét kitevő mulasztási bírságot szab ki.
 
 (3) Ha az adóalany az állami adóhatóság felhívására a nyilatkozattételi kötelezettségét teljesíti, akkor az állami adóhatóság a (2) bekezdés szerint utoljára kiszabott mulasztási bírságot elengedi, az (1) és (2) bekezdés szerint korábban kiszabott mulasztási bírságot pedig az Art. bírságmérséklésre vonatkozó szabályai szerint mérsékelheti vagy elengedheti.
 
-7/C. § Ha a 3. § (1) bekezdése szerinti adóalany adóbevallás-benyújtási kötelezettségét nem teljesítette, akkor az állami adóhatóság az adóellenőrzést megindítja és az adót becsléssel állapítja meg.
-
-#### 7/D. §
+7/D. § Ha a 3. § (1) bekezdése szerinti adóalany adóbevallás-benyújtási kötelezettségét nem teljesítette, akkor az állami adóhatóság az adóellenőrzést megindítja és az adót becsléssel állapítja meg.
 
 #### 7/E. §
 
-#### 6/A. Az Európai Bizottság C(2016) 6929 final számú határozatának végrehajtását szolgáló rendelkezések
+#### 6/A.
 
-8. § (1) A 2017. június 30-ig lezárult adóévekre a 3. § (1) bekezdés szerinti adóalanyként bevallott és megfizetett adó az adózás rendjéről szóló törvény szerinti túlfizetésnek minősül, amelynek visszatérítésére az adózás rendjéről szóló törvény adó-visszatérítésre vonatkozó szabályait kell alkalmazni.
-
-(2) Az e § szerint adó-visszatérítésre jogosult, 3. § (1) bekezdés szerinti adóalanyokat az állami adóhatóság értesíti a reklámadó visszatérítésének lehetőségéről és feltételeiről.
+#### 8. §
 
 #### 7. Záró rendelkezések
 
-8/A. § (1) A 2017. június 30-ig lezárult adóévekre bevallott, de meg nem fizetett adót nem kell megfizetni.
+#### 8/A. §
 
-(2) A 2017-ben kezdődő és a reklámadóról szóló 2014. évi XXII. törvény módosításáról szóló 2017. évi XLVII. törvény (a továbbiakban: Mód. törvény) hatályba lépését magában foglaló adóévben esedékes adóelőleg 7. § (3) bekezdés szerinti összegét a 2016. évben kezdődő utolsó adóév, 12 hónapra arányosított, a Mód. törvénnyel megállapított 4. § (1) bekezdés szerint számított adóalapjának alapulvételével kell megállapítani, bevallani és megfizetni.
+9. § A 2019. július 1. és 2026. december 31. között megrendelt, de 2026. december 31-ét követően közzétett reklám esetében a 3. § (3) bekezdését alkalmazni kell, feltéve, hogy a reklámközzététel ellenértékét tartalmazó számlát, vagy számviteli bizonylatot 2026. december 31-ét követően állították ki.
 
-9. § A 2017. július 1-jét magában foglaló adóév esetén az adóalany az adóév adóalapjának azon hányadára (részére) alkalmazza a Mód. törvénnyel megállapított 5. § (1) bekezdése szerinti 0%-os adómértéket, amekkora
+#### 10. §
 
-- a) hányadot az adóév 2017. június 30-ig tartó naptári napjai az adóév egészének naptári napjaiban képviselnek, vagy az adóalany döntésétől függően
-- b) adóalap az adóév – a 2017. június 30. napjára készített könyvviteli zárlat alapján – 2017. június 30-ig tartó időszakában keletkezett,
-
-azzal, hogy a Mód. törvénnyel megállapított 5. § (1) bekezdés szerinti, 2017. július 1-jétől hatályos adómértéket az adóév 2017. június 30-át követő időszakára kell alkalmazni.
-
-10. § Az 5. § (3) bekezdése az Európai Unió működéséről szóló szerződés 107. és 108. cikkének a csekély összegű támogatásokra való alkalmazásáról szóló 2023. december 13-i (EU) 2023/2831 bizottsági rendelet hatálya alá tartozó támogatást tartalmaz.
-
-11. § (1) A 2019. július 1. napjától kezdődően keletkező adókötelezettségre nem kell alkalmazni a 3. § (3) és (4) bekezdését, a 7. § (4), (5) és (7) bekezdését, valamint a 7/A. §–7/C. §-t.
-
-(2) Az adóalany a 2019. július 1-jét magában foglaló adóév adóalapjának azon hányadára (részére) alkalmazza az egyes adótörvények és más kapcsolódó törvények módosításáról szóló 2019. évi LXXIII. törvénnyel megállapított 5/A. § szerinti adómértéket, amekkora
-
-- a) hányadot az adóévnek a 2019. július 1-től az adóév végéig tartó naptári napjai száma az adóév egészének naptári napjai számában képvisel, vagy az adóalany döntésétől függően
-- b) adóalap az adóév – a 2019. június 30. napjára készített könyvviteli zárlattal alátámasztottan – 2019. július 1-jétől az adóév végéig tartó időszakában keletkezett,
-
-azzal, hogy az 5. § (1) bekezdés szerinti adómértéket az adóévi adóalap – a) vagy b) pont szerinti számítás alapján – fennmaradó hányadára kell alkalmazni.
-
-(3) A 2019. július 1-jét magában foglaló adóévre a 7. § (3) bekezdés szerint megállapított adóelőleg felét kell megfizetni, a 7. § (4) bekezdésében szereplő – az adóalany választása szerinti, rá irányadó – egyik előlegfizetési időpontban.
-
-(4) Az (1)–(3) bekezdés rendelkezéseit a naptári évtől eltérő üzleti évet választó adóalany is alkalmazhatja.
+#### 11. §
 
 #### 12. §

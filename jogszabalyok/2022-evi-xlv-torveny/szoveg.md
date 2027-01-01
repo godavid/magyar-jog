@@ -128,11 +128,11 @@ egyes adótörvények módosításáról
 - 2.
 - 3.
 - 4.
-- 5.
+- 5. 142. § (9) bekezdése,
 - 6.
 - 7.
 - 8.
-- 9.
+- 9. 6/C. számú melléklete.
 
 #### 7. A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása
 

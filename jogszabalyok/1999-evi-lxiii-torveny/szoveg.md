@@ -57,7 +57,7 @@ Az Országgyűlés a közterületek rendjének és tisztaságának védelme, val
 
 #### 5. §
 
-6. § (1) A felügyelet a képviselő-testület által meghatározottak szerint együttműködik a rendőrséggel, a hivatásos katasztrófavédelmi szervvel (a továbbiakban: rendvédelmi szervek), a Nemzeti Adó- és Vámhivatallal, az egyéb állami ellenőrző és önkormányzati szervekkel, egyesülettel, így különösen a helyi polgárőr szervezettel, valamint a feladatai ellátásához segítséget nyújtó egyéb szervezettel.
+6. § (1) A felügyelet a képviselő-testület által meghatározottak szerint együttműködik a rendőrséggel, a hivatásos tűzoltó és polgári védelmi szervvel (a továbbiakban: rendvédelmi szervek), a Nemzeti Adó- és Vámhivatallal, az egyéb állami ellenőrző és önkormányzati szervekkel, egyesülettel, így különösen a helyi polgárőr szervezettel, valamint a feladatai ellátásához segítséget nyújtó egyéb szervezettel.
 
 (2) A rendvédelmi szervvel, a Nemzeti Adó- és Vámhivatallal együtt eljáró felügyelő a rendvédelmi szerv, a Nemzeti Adó- és Vámhivatal segítője.
 
@@ -66,6 +66,16 @@ Az Országgyűlés a közterületek rendjének és tisztaságának védelme, val
 (4) Ha a rendőrség a felügyelet illetékességi területét érintő fokozott ellenőrzést hajt végre, a fokozott ellenőrzés ideje alatt – a rendőrség kérésére – a felügyelet a feladatainak végrehajtását és szolgálatának szervezését egyezteti a rendőrséggel.
 
 7. § (1) A felügyelő a jogszabályban meghatározott feladatait a felügyelet illetékességi területén látja el.
+
+(1a) A 14. §-ban, a 15. §-ban és a 21. §-ban meghatározott felügyelői intézkedéseket – az általános közterület-felügyeleti feladatok tekintetében fennálló illetékességétől függetlenül –
+
+- a) a Fővárosi Közgyűlés által létrehozott közterület-felügyelet állományába tartozó felügyelő a Budapest közigazgatási területén fekvő minden közterületen,
+- b) a kerületi önkormányzat képviselő-testülete által létrehozott közterület-felügyelet állományába tartozó felügyelő
+  - ba) a kerület közigazgatási területén fekvő minden közterületen,
+  - bb) a Fővárosi Közgyűlés által meghatározott közterületen, valamint
+  - bc) abban az esetben, ha a kerülettel szomszédos kerület kerületi önkormányzat képviselő-testülete rendeletével meghatároz ilyen közterületet, a kerülettel szomszédos kerület közigazgatási területén fekvő, a szomszédos kerületi önkormányzat képviselő-testülete rendeletében meghatározott közterületeken
+
+is alkalmazhatja.
 
 (2) A felügyelő az intézkedésével érintett személyről, az intézkedése vagy az eljárása szempontjából lényeges környezetről és körülményről, tárgyról képfelvételt, hangfelvételt, kép- és hangfelvételt (a továbbiakban együtt: felvétel) készíthet.
 
@@ -114,7 +124,7 @@ haladéktalanul törli.
 
 (3) Közigazgatási hatósági eljárásban az eljáró hatóság megkeresésére a (2) bekezdés szerint rögzített felvétel továbbítható, ha a megkereső hatóság a megkeresésben az eljárás tárgyát, ügyszámát és a rögzített felvétellel bizonyítandó tényt megjelöli.
 
-(3a) A rögzített felvételt a felügyelő a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos katasztrófavédelmi szerv részére megkeresésük esetén továbbítja a 7. § (6a) bekezdésében meghatározott célból.
+(3a) A rögzített felvételt a felügyelő a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos tűzoltó és polgári védelmi szerv részére megkeresésük esetén továbbítja a 7. § (6a) bekezdésében meghatározott célból.
 
 (4) A rögzített felvétel továbbítására irányuló megkeresést meg kell tagadni akkor is, ha a felvétel a megkeresésben meghatározott tény bizonyítására alkalmatlan.
 
@@ -286,6 +296,13 @@ elszállíttathatja.
   - bd) a szolgálati igazolvány kiállítására, a felügyelői jelvénnyel és a felügyelőkkel kapcsolatos nyilvántartás vezetésének eljárási szabályait;
   - be) a felügyelők szakmai és vizsgáztatási követelményrendszerét;
   - bf) a közterület-felügyelet által üzemeltetett képfelvevő technikai követelményeit.
+
+29/A. § Felhatalmazást kap
+
+- a) a kerületi önkormányzat képviselő-testülete, hogy – az érintett kerületi önkormányzat képviselő-testületének egyetértésével – rendeletben határozza meg a kerület közigazgatási területén fekvő azon közterületet, ahol a kerülettel szomszédos kerületi önkormányzat képviselő-testülete által létrehozott közterület-felügyelet állományába tartozó felügyelő,
+- b) a Fővárosi Közgyűlés, hogy rendeletben határozza meg azon közterületet, ahol az ezen közterülettel szomszédos kerületi önkormányzat képviselő-testülete által létrehozott közterület-felügyelet állományába tartozó felügyelő
+
+a 7. § (1a) bekezdés b) pontja szerint eljárhat.
 
 ### Hatálybalépés
 

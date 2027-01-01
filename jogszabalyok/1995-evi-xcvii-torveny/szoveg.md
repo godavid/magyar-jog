@@ -173,7 +173,7 @@ hatósági eljárásokban.
 - a) a légiközlekedési, a légiközlekedés-védelmi hatósági felügyeletet ellátó és a légiközlekedés-védelmi, valamint biztonsági ellenőrzést végző, ellenőrzésre jogosító igazolvánnyal rendelkező személy,
 - b) a Magyar Honvédség és a honvédelemért felelős miniszter közvetlen irányítása alá tartozó, nem gazdasági társasági formában működő szervezet,
 - c) a Közlekedésbiztonsági Szervezet,
-- d) az általános rendőrségi feladatok ellátására létrehozott szerv és a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv (a továbbiakban együtt: rendőrség), a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet, a vámhatóság, a hivatásos katasztrófavédelmi szerv.
+- d) az általános rendőrségi feladatok ellátására létrehozott szerv és a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv (a továbbiakban együtt: rendőrség), a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet, a vámhatóság, a hivatásos tűzoltó és polgári védelmi szerv.
 
 (3b) A katonai légügyi hatóság eljárásáért jogszabályban meghatározott igazgatási szolgáltatási díjat kell fizetni.
 
@@ -182,7 +182,7 @@ hatósági eljárásokban.
 - a) a Magyar Állam;
 - b) a helyi önkormányzatok és azok társulásai;
 - c) a Magyar Honvédség és a honvédelemért felelős miniszter közvetlen irányítása és felügyelete alá tartozó szervezetek;
-- d) a rendőrség, a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet, a vámhatóság, a hivatásos katasztrófavédelmi szerv;
+- d) a rendőrség, a polgári nemzetbiztonsági szolgálatok, a büntetés-végrehajtási szervezet, a vámhatóság, a hivatásos tűzoltó és polgári védelmi szerv;
 - e) az állami (honvédelmi és rendvédelmi) szervezetek által – nemzetközi megállapodás alapján – bérelt, lízingelt légijárművek bérbeadója, lízingbeadója.
 
 (5) A jogszabályban meghatározott veszélyes áruk légi szállításra történő előkészítésének, valamint a légi úton beérkezett veszélyes áruk nem közvetlenül légi úton történő továbbításának ellenőrzését a Kormány rendeletében kijelölt hatóság (a továbbiakban: a Kormány rendeletében kijelölt hatóság) is végzi.
@@ -312,7 +312,7 @@ vonatkozó azon döntéseiről, amelyek a meglévő tanúsítványok és engedé
 
 (13) A földi kiszolgáló engedéllyel rendelkező szervezet, a magyar működési engedéllyel rendelkező légifuvarozó, a 37. § (1) bekezdés a) pont aa) alpontja szerinti repülőtér üzemben tartója, valamint a HungaroControl Magyar Légiforgalmi Szolgálat Zártkörűen Működő Részvénytársaság köteles a rendes működési tevékenységi körébe nem tartozó, illetve a rendes működést veszélyeztető eseményről, körülményről vagy információról haladéktalanul tájékoztatni a légiközlekedési hatóságot.
 
-(14) A Szabályozott Tevékenységek Felügyeleti Hatósága az (EU) 2023/203 bizottsági végrehajtási rendelet hatálya alá tartozó szervezetek vonatkozásában az Unió egész területén egységesen magas szintű kiberbiztonságot biztosító intézkedésekről, valamint a 910/2014/EU rendelet és az (EU) 2018/1972 irányelv módosításáról és az (EU) 2016/1148 irányelv hatályon kívül helyezéséről (NIS 2 irányelv) szóló 2022. december 14-i európai parlamenti és tanácsi irányelv alapján lefolytatott audit eredményeket megküldi a légiközlekedési hatóság részére.
+(14) A kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter az (EU) 2023/203 bizottsági végrehajtási rendelet hatálya alá tartozó szervezetek vonatkozásában az Unió egész területén egységesen magas szintű kiberbiztonságot biztosító intézkedésekről, valamint a 910/2014/EU rendelet és az (EU) 2018/1972 irányelv módosításáról és az (EU) 2016/1148 irányelv hatályon kívül helyezéséről (NIS 2 irányelv) szóló 2022. december 14-i (EU) 2022/2555 európai parlamenti és tanácsi irányelv alapján lefolytatott audit eredményeket megküldi a légiközlekedési hatóság részére.
 
 3/D. § (1) A légiközlekedési hatóság nemzetközi szerződésben meghatározott kötelezettség teljesítése alapján előírt követelmények alól mentesítést adhat az (EU) 2018/1139 európai parlamenti és tanácsi rendelet hatálya alá nem tartozó természetes vagy jogi személy részére, az e személyeket érintő, előre nem látható kényszerítő körülmények vagy e személyeknek az üzemben tartással kapcsolatos erre irányuló kérelme alapján, amennyiben az alábbi feltételek mindegyike teljesül:
 
@@ -1022,10 +1022,10 @@ kezelheti.
 
 (5) Az Alkotmányvédelmi Hivatal, az Információs Hivatal, valamint a Katonai Nemzetbiztonsági Szolgálat a megkeresés beérkezésétől számított négy munkanapon belül megküldi a vizsgálat eredményét tartalmazó szakvéleményét az általános rendőrségi feladatok ellátására létrehozott szervnek.
 
-(6) Az általános rendőrségi feladatok ellátására létrehozott szerv közbiztonsági kockázat, továbbá – az (5) bekezdés szerinti szakvélemények alapján – közbiztonsági, illetve terrorfenyegetettségi kockázat vagy a nemzetbiztonsági érdek sérelme esetén – az erről szóló döntés légiközlekedési hatóság részére történő megküldése mellett – az érintett személy számára
+(6) Az általános rendőrségi feladatok ellátására létrehozott szerv közbiztonsági vagy terrorfenyegetettségi kockázat, továbbá – az (5) bekezdés szerinti szakvélemények alapján – közbiztonsági, illetve terrorfenyegetettségi kockázat vagy a nemzetbiztonsági érdek sérelme esetén – az erről szóló döntés légiközlekedési hatóság részére történő megküldése mellett – az érintett személy számára
 
 - a) a komplex motoros meghajtású légijármű vezetésére vonatkozó típusképzésen való részvételt,
-- b) a vizsgáztatói tevékenységet, vagy
+- b) a vizsgáztatói tevékenységet, illetve
 - c) az oktatói tevékenységet
 
 megtiltja.

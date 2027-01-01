@@ -31,13 +31,16 @@ a kriptoeszközökre vonatkozó adatszolgáltatási keret alapján történő au
 - 1. Bahama-szigetek
 - 2. Barbados
 - 3. Brazília
+- 3a. Chile
 - 4. Costa Rica
 - 5. Dél-Afrika
+- 5a. Egyesült Arab Emírségek
 - 6. Egyesült Királyság
 - 7. Feröer-szigetek
 - 8. Gibraltár
 - 9. Guernsey
 - 10. Indonézia
+- 10a. Izland
 - 11. Izrael
 - 12. Japán
 - 13. Jersey
@@ -47,7 +50,9 @@ a kriptoeszközökre vonatkozó adatszolgáltatási keret alapján történő au
 - 17. Korea
 - 18. Liechtenstein
 - 19. Man-sziget
+- 19a. Mauritius
 - 20. Norvégia
+- 20a. Panama
 - 21. San Marino
 - 22. Svájc
 - 23. Szingapúr

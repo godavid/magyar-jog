@@ -232,6 +232,10 @@ személyes adatot nem tartalmazó adatkörökbe tartozó, a szálláshely-szolg�
 
 (5) Az Üzemeltető az (1) bekezdés e) pontja, (2) bekezdés e) pontja, valamint (3) bekezdés d) pontja szerinti hozzáférés céljából együttműködési megállapodást köt a rendőrséggel.
 
+(6) Az Üzemeltető a szálláshely-szolgáltatók, a vendéglátóüzlet-üzemeltetők és a turisztikaiattrakció-üzemeltetők által a Nemzeti Turisztikai Adatszolgáltató Központ részére szolgáltatott adatokat a 9/A. § szerinti adatelemzés céljából az általa meghatározott módon, adattartalommal – különös tekintettel térbeli, időbeli, valamint a turisztikai szolgáltatók típusa szerinti bontásokban a vendégforgalmi, látogatottsági, fogyasztási, küldőpiaci és bevételi adatokra – és legalább heti rendszerességgel, nyilvános, kereshető, aggregált adatbázisban teszi közzé.
+
+(7) A (6) bekezdés szerinti közzététel során olyan adat nem hozható nyilvánosságra, amely lehetővé teszi a szálláshely-szolgáltató, a vendéglátóüzlet-üzemeltető vagy a turisztikaiattrakció-üzemeltető közvetlen vagy közvetett azonosítását.
+
 9/F. § A Nemzeti Turisztikai Adatszolgáltató Központ részére, e alcím szerint történő adattovábbítás, valamint a Nemzeti Turisztikai Adatszolgáltató Központból történő adatátvétel térítésmentes.
 
 9/G. § (1) A vendéglátó üzlet üzemeltetője a Kormány rendeletében meghatározott műszaki előírásoknak megfelelő olyan vendéglátó szoftvert alkalmaz, amely alkalmas arra, hogy a 9/B. § (1) bekezdésében meghatározott adatokat a Nemzeti Turisztikai Adatszolgáltató Központ részére továbbítsa.

@@ -618,7 +618,7 @@ vonatkozó adatokkal való összehasonlítás útján állapítja meg az elíté
 - b) a bűncselekményt elkövető,
 - c) a rendkívüli haláleset miatt folyó közigazgatási hatósági eljárásban az ismeretlen személyazonosságú elhunyt,
 - d) a büntetés-végrehajtási intézetbe, valamint a rendőrségi fogdába befogadás során a befogadott,
-- e) a személyazonosság igazolásának megtagadása esetén az igazoltatott, valamint
+- e) a személyazonosság igazolásának megtagadása esetén az igazoltatott, továbbá a határforgalom-ellenőrzés során az ellenőrzött, valamint
 - f) a 33/A. § (6) bekezdésében meghatározott feltételek fennállása esetén a külföldi bíróság által elítélt
 
 személy azonosítása.
@@ -1542,7 +1542,7 @@ céljából jogosult.
 
 (5) A (4) bekezdésben meghatározott eseteken kívül a daktiloszkópiai nyilvántartásból az (1) bekezdés szerinti összehasonlítás kezdeményezésére és adatátvételre
 
-- a) a rendőrség a személyazonosság igazolásának megtagadása esetén az igazoltatott személy azonosítása,
+- a) a rendőrség a személyazonosság igazolásának megtagadása esetén az igazoltatott személy azonosítása, valamint a határforgalom-ellenőrzés során az ellenőrzött személy azonosítása,
 - b) a büntetés-végrehajtási intézet a befogadás során a befogadott személy azonosítása,
 - c) a bűnügyi nyilvántartó szerv a 33/A. § (6) bekezdésében meghatározott esetben, külföldi bíróság által elítélt személy személyazonosságának megállapítása
 

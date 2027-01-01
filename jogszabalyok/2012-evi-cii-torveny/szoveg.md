@@ -21,7 +21,7 @@ A társadalmi közös kiadások fedezete, valamint a biztosításokkal összefü
 
 2. § (1) Adóköteles a biztosítási szolgáltatás nyújtása, ha a kockázat felmerülésének helye a Bit. 4. § (1) bekezdés 62. pont b) alpontja alapján Magyarország.
 
-(2) A 2025-ben és 2026-ban kezdődő adóévben biztosítási pótadó köteles az (1) bekezdés szerinti biztosítási szolgáltatás nyújtása és a Bit. 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás (a továbbiakban: életági biztosítás), ha a kockázat felmerülésének helye a Bit. 4. § (1) bekezdés 62. pont a) alpontja alapján Magyarország.
+(2) A 2025-ben, 2026-ban és a 2027-ben kezdődő adóévben biztosítási pótadó köteles az (1) bekezdés szerinti biztosítási szolgáltatás nyújtása és a Bit. 2. melléklete szerinti biztosítási ágazatokba tartozó biztosítási szolgáltatás (a továbbiakban: életági biztosítás), ha a kockázat felmerülésének helye a Bit. 4. § (1) bekezdés 62. pont a) alpontja alapján Magyarország.
 
 3. § (1) Az adó alanya a biztosító. Adóalany az Európai Gazdasági Térség tagállamában székhellyel rendelkező vagy a Bit. szerinti harmadik országbeli biztosító magyarországi fióktelepe, továbbá a határon átnyúló biztosítási szolgáltatást nyújtó is a 2. § (1) bekezdése szerinti tevékenysége tekintetében.
 
@@ -41,13 +41,9 @@ A társadalmi közös kiadások fedezete, valamint a biztosításokkal összefü
 - b) vagyon- és balesetbiztosítási szolgáltatás nyújtása esetén az adóalap 10 százaléka,
 - c) kötelező gépjármű-felelősségbiztosítási szolgáltatás nyújtása esetén az adóalap 23 százaléka, de a biztosító kockázatviselésével érintett időtartam naptári napjaira naponta legfeljebb 83 forint/gépjármű.
 
-(2) Az (1) bekezdésben foglaltaktól eltérően azon adóalany esetében, amelynek az adóelszámolás hónapját közvetlenül megelőző naptári évben az (1) bekezdés a) és b) pontja szerinti adóköteles biztosítási szolgáltatás utáni összesített adóalapja a 20 milliárd forintot nem érte el, a biztosítási adó mértéke az adóelszámolás hónapja – (1) bekezdés a) és b) pontja szerinti adóköteles biztosítási szolgáltatás utáni – adóalapjának
+(2)
 
-- a) 250 millió forintot meg nem haladó része után az (1) bekezdés szerinti – az adóköteles biztosítási szolgáltatásra irányadó – adómérték 25 százaléka,
-- b) 250 millió forintot meghaladó, de 1 milliárd 750 millió forintot meg nem haladó része után az (1) bekezdés szerinti – az adóköteles biztosítási szolgáltatásra irányadó – adómérték 50 százaléka,
-- c) 1 milliárd 750 millió forintot meghaladó része után az (1) bekezdés szerinti – az adóköteles biztosítási szolgáltatásra irányadó – adómérték.
-
-(3) A 2025-ben és a 2026-ban kezdődő adóévben a biztosítási pótadó mértéke
+(3) A 2025-ben, a 2026-ban és a 2027-ben kezdődő adóévben a biztosítási pótadó mértéke
 
 - a) biztosítási szolgáltatás nyújtása esetén az e szolgáltatásokból származó adóalaprész 48 milliárd forintot meg nem haladó része után 3 százalék, az e feletti összegre 14 százalék,
 - b) életági biztosítási szolgáltatás nyújtása esetén az e szolgáltatásból származó adóalaprész 48 milliárd forintot meg nem haladó része után 2 százalék, az e feletti összegre 6 százalék.
@@ -85,6 +81,20 @@ A társadalmi közös kiadások fedezete, valamint a biztosításokkal összefü
 (19) A (18) bekezdés szerinti rendelkezést akkor kell alkalmazni, ha a kapcsolt vállalkozási viszony 2022. június 1-jét követő szétválással, kiválással jött létre, vagy ha a 2022. június 1-jét követően biztosítási adóköteles tevékenységet végző jogalany az e tevékenységet lehetővé tevő eszközeit 2022. június 1-jét követően más, vele kapcsolt vállalkozási viszonyban álló biztosító számára adta át vagy adta használatba.
 
 (20) Nem kell a (18) bekezdésben foglaltakat alkalmazni, ha az adóalany bizonyítja, hogy a (19) bekezdésben meghatározott ügyleteket nem a biztosítási pótadóra vonatkozó rendelkezések megkerülése céljából, hanem kizárólag gazdasági okok miatt hajtotta végre.
+
+(21) Amennyiben a biztosító a tulajdonában lévő, (22) bekezdés szerinti állampapíroknak a 2026. szeptember 1-je és 2026. november 30-a közötti napi átlagos állományához viszonyítva a 2027. január 1-je és 2027. november 30-a közötti időszakra vonatkozó napi átlagos állománya növekszik, akkor a biztosító a (3) bekezdés szerinti mértékkel megállapított 2027. adóévi biztosítási pótadó fizetési kötelezettségét a (22)–(27) bekezdésben foglaltak szerint csökkenti, azzal, hogy az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(22) A (21) bekezdés alkalmazásában állampapír alatt a 2032. január 1-jét követően lejáró, Magyar Államkötvény elnevezésű, forintban denominált, aukció keretében forgalomba hozott állampapírokat kell érteni, azzal, hogy a Tpt. szerint meghatározott fordított repóügyletek, az értékpapír-finanszírozási ügyletek, értékpapírkölcsön ügyletek és az (EU) 2015/2365 rendelet 3. cikk 8. pontjában meghatározott vétel-eladás (buy-sell back) ügyletek keretében megszerzett állampapírok nem tartoznak e rendelkezés hatálya alá.
+
+(23) A (21) bekezdés alapján alkalmazható csökkentés összege a (22) bekezdés szerinti állampapír állomány névérték-növekményének 60 százaléka, de legfeljebb a biztosítási pótadó (21) bekezdés alapján alkalmazható csökkentés figyelembevétele nélkül az adóévre vonatkozóan a (3) bekezdés a) pontja szerinti adómértékkel számított fizetendő adó 40 százaléka, illetve a (3) bekezdés b) pontja szerinti adómértékkel fizetendő adó összege, figyelemmel a (24) bekezdésre. Az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(24) A (21)–(23) bekezdés alkalmazása során a (22) bekezdés szerinti állampapír állomány névérték-növekménye legfeljebb azon összegben vehető figyelembe, amilyen összegben a biztosító a tulajdonában lévő valamennyi forintban denominált állampapírnak – ideértve a (22) bekezdés szerinti állampapírt és a (22) bekezdés szerinti állampapíron kívüli, magyar állam által nem a lakosság részére kibocsátott állampapírt, de ide nem értve a Tpt. szerint meghatározott fordított repóügyletek, értékpapír-finanszírozási ügyletek, értékpapírkölcsön ügyletek és az (EU) 2015/2365 rendelet 3. cikk 8. pontjában meghatározott vétel-eladás (buy-sell back) ügyletek keretében megszerzett állampapírt – a 2026. szeptember 1-je és 2026. november 30-a közötti napi átlagos állományához viszonyítottan a 2027. január 1-je és 2027. november 30-a közötti időszakra vonatkozó napi átlagos állománya növekszik. Az állampapírok e bekezdés szerinti napi átlagos állományának kiszámításához az állampapírok névértékét kell figyelembe venni.
+
+(25) A kapcsolt vállalkozási viszonyban álló adóalanyok a (21)–(24) bekezdést úgy alkalmazzák, hogy az adóalany által a (21)–(24) bekezdés szerinti adócsökkentésre jogosító állampapír állomány névérték-növekmény számításakor figyelembe nem vett adócsökkentésre jogosító állampapír állomány névérték-növekményt az adóalannyal kapcsolt vállalkozási viszonyban álló adóalany figyelembe veheti az e § szerinti adókötelezettsége megállapítása során olyan módon, hogy ugyanazon állampapír állomány névérték-növekmény összege csak egyszer kerüljön figyelembevételre a (21) és (22) bekezdés alkalmazásakor. A figyelembe vett állampapír állomány névérték-növekmény összegéről a kapcsolt vállalkozási viszonyban álló adóalanyok külön-külön nyilvántartást vezetnek.
+
+(26) A (21) bekezdés alkalmazásának feltétele, hogy a biztosító a (21) bekezdés szerinti csökkentésről az adóév tizenkettedik hónapjának 10 napjáig, a pótadóelőleg bevallással egyidejűleg bevallást nyújtson be.
+
+(27) Amennyiben a biztosító a (21) bekezdés szerinti időszakokban egyesüléssel érintett, akkor a (21)–(26) bekezdést a jogelődök és jogutódok adatainak figyelembevételével kell alkalmazni.
 
 ### Az adó megállapítása
 

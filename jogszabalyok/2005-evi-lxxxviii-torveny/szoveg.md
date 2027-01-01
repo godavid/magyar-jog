@@ -49,7 +49,7 @@ közérdekű önkéntes tevékenységre terjed ki.
 - a) a helyi önkormányzat, a helyi önkormányzatok társulása az általa biztosított közszolgáltatások és katasztrófavédelmi feladatai körében;
 - b) a nemzetiségi önkormányzat a jogszabályban meghatározott közfeladatai körében;
 - c) a költségvetési szerv az alaptevékenysége körében;
-- d) a magyarországi székhelyű civil szervezet, közhasznú szervezet a közhasznú és a működésével összefüggő tevékenysége körében, a HUN-REN Magyar Kutatási Hálózat a közfeladatával összefüggésben;
+- d) a magyarországi székhelyű civil szervezet, közhasznú szervezet a közhasznú és a működésével összefüggő tevékenysége körében, a Magyar Tudományos Akadémia Kutatóhálózat vagy jogi személy szervezeti egysége a közfeladatával összefüggésben;
 - e) a magyarországi székhelyű egyházi jogi személy vagy vallási egyesület a hitéleti, a közcélú és a működésével összefüggő tevékenysége körében;
 - f) a jogszabályban meghatározott közszolgáltatásai, vagy e közszolgáltatásokhoz kapcsolódóan a közszolgáltatásait igénybe vevőknek nyújtott többletszolgáltatások körében a magyarországi székhelyű, illetve magyar hatóság által kiadott működési engedéllyel rendelkező, jogképes
   - fa) szociális, gyermekjóléti, gyermekvédelmi szolgáltató, intézmény vagy hálózat,
@@ -200,7 +200,7 @@ az önkéntes jogviszonnyal összefüggésben következett be, a fogadó szervez
 (4) Ha a fogadó szervezet
 
 - a) civil szervezet vagy közalapítvány, a miniszter a civil és egyéb, bírósági bejegyzéssel létrejött, cégnek nem minősülő szervezetek országos névjegyzékéből beszerzi, illetve ellenőrzi a fogadó szervezet bírósági nyilvántartásba vett adatait,
-- b) egyházi jogi személy, a miniszter a bevett egyházak, illetve nyilvántartásba vett belső egyházi jogi személyeik vonatkozásában az egyházakkal való kapcsolattartás koordinációjáért felelős miniszter nyilvántartásából, a nyilvántartásba vett és a bejegyzett egyházak, illetve nyilvántartásba vett belső egyházi jogi személyeik vonatkozásában a bíróságtól beszerzi, illetve ellenőrzi a fogadó szervezet adatait, illetve nyilvántartásba nem vett belső egyházi jogi személy esetén a bevett egyház, a bejegyzett egyház, a nyilvántartásba vett egyház és a (3) bekezdés b) pontja szerinti nyilatkozatot kiállító belső egyházi jogi személy adatait,
+- b) egyházi jogi személy, a miniszter a bevett egyházak, illetve nyilvántartásba vett belső egyházi jogi személyeik vonatkozásában a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter nyilvántartásából, a nyilvántartásba vett és a bejegyzett egyházak, illetve nyilvántartásba vett belső egyházi jogi személyeik vonatkozásában a bíróságtól beszerzi, illetve ellenőrzi a fogadó szervezet adatait, illetve nyilvántartásba nem vett belső egyházi jogi személy esetén a bevett egyház, a bejegyzett egyház, a nyilvántartásba vett egyház és a (3) bekezdés b) pontja szerinti nyilatkozatot kiállító belső egyházi jogi személy adatait,
 - c) cég, a miniszter a cégnyilvántartásból elektronikus úton, közvetlen lekérdezéssel beszerzi a fogadó szervezet cégkivonatát,
 - d) egyéni vállalkozó, a miniszter az egyéni vállalkozók nyilvántartásából beszerzi, illetve ellenőrzi az egyéni vállalkozó adatait,
 - e) vagy a fogadó intézmény bejelentéshez vagy engedélyhez kötött tevékenység keretében kíván önkéntest foglalkoztatni, a miniszter a hatóságtól beszerzi a bejelentés, illetve az engedély adatait.

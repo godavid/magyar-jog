@@ -54,13 +54,29 @@ egyes törvények földügyi tárgyú módosításáról
 
 #### 15. §
 
-#### 16. §
+16. § A Földforgalmi tv. a következő 83/A. §-sal egészül ki:
 
-#### 17. §
+„83/A. § (1) A 13. § (2) bekezdés g) pontjának az egyes törvények földügyi tárgyú módosításáról szóló 2026. évi CII. törvénnyel történt hatályon kívül helyezése nem érinti – a 13. § (1) bekezdésének alkalmazása során a használat átengedése szempontjából – a 2025. december 24. és 2026. december 31. napja között megkötött haszonbérleti szerződést, ha
+
+- a) azt 2027. január 31. napjáig a mezőgazdasági igazgatási szerv részére jóváhagyás céljából benyújtják,
+- b) a jóváhagyás alól mentes szerződést 2027. január 31. napjáig a jegyző részére közzététel céljából megküldik, vagy
+- c) a szerződés mentes a hatósági jóváhagyás alól és előhaszonbérleti jog sem áll fenn, a szerződést 2027. január 31. napjáig nyilvántartásba vétel céljából az ingatlanügyi hatósághoz bejelentik.
+
+(2) Az (1) bekezdés szerinti időszakban megkötött haszonbérleti szerződés esetében az (1) bekezdés
+
+- a) a) pontjában foglalt határidőn túli benyújtás esetén a haszonbérleti szerződés hatósági jóváhagyását a mezőgazdasági igazgatási szerv megtagadja,
+- b) b) és c) pontjában foglalt határidő elmulasztása esetén az ingatlanügyi hatóság a földhasználat bejegyzését visszautasítja.”
+
+17. § A Földforgalmi tv.
+
+- a) 13. § (2) bekezdés e) pontjában a „használatot,” szövegrész helyébe a „használatot, vagy” szöveg,
+- b) 13. § (2) bekezdés f) pontjában a „részére, vagy” szövegrész helyébe a „részére.” szöveg
+
+lép.
 
 18. § Hatályát veszti a Földforgalmi tv.
 
-- a)
+- a) 13. § (2) bekezdés g) pontja,
 - b)
 - c)
 

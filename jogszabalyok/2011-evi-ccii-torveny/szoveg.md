@@ -66,16 +66,16 @@ a feladatuk ellátása során használnak, Magyarország zászlaját (a további
 
 #### 3. A címer és a zászló engedélyhez kötött használata
 
-9. § (1) Nemzetközi vásáron (különösen kiállításon, árubemutatón), nemzetközi kulturális vagy társadalmi jellegű rendezvényen az ilyen esemény rendezésére vagy azon hivatalos részvételre jogosultak részére a címer eseti használatát a nemzetpolitikáért felelős miniszter engedélyezheti, ha a jogosult az esemény rendezéséhez vagy azon való részvételhez állami támogatásban részesült, és a nemzetközi vásár, rendezvény, valamint a rendező vagy a részvételre jogosult tevékenységének jelentősége a címer használatát indokolja.
+9. § (1) Nemzetközi vásáron (különösen kiállításon, árubemutatón), nemzetközi kulturális vagy társadalmi jellegű rendezvényen az ilyen esemény rendezésére vagy azon hivatalos részvételre jogosultak részére a címer eseti használatát a magyarságpolitikáért felelős miniszter engedélyezheti, ha a jogosult az esemény rendezéséhez vagy azon való részvételhez állami támogatásban részesült, és a nemzetközi vásár, rendezvény, valamint a rendező vagy a részvételre jogosult tevékenységének jelentősége a címer használatát indokolja.
 
-(2) A nemzetpolitikáért felelős miniszter az (1) bekezdés szerinti engedély megadása előtt kikéri
+(2) A magyarságpolitikáért felelős miniszter az (1) bekezdés szerinti engedély megadása előtt kikéri
 
 - a) nemzetközi vásár (különösen kiállítás, árubemutató) esetén a külpolitikáért felelős miniszter,
 - b) nemzetközi kulturális vagy társadalmi rendezvény esetén a külpolitikáért felelős miniszter, valamint a rendezvény jellege szerint feladatkörrel rendelkező miniszter
 
 véleményét.
 
-10. § (1) A címert vagy a zászlót tartalmazó védjegy vagy ilyen formatervezési minta oltalmának megadásához szükséges engedély megadásáról – kérelemre, a védjegybejelentésben megjelölt árujegyzék szerinti áruk, szolgáltatások, illetve a minta szerinti termék tekintetében feladatkörrel rendelkező miniszter véleményének kikérése után – a nemzetpolitikáért felelős miniszter dönt. A kérelem elbírálása során a nemzetpolitikáért felelős miniszter mérlegeli, hogy az áru, szolgáltatás sajátos nemzeti jellege, a kérelmező tevékenységének nemzetgazdasági jelentősége és kiviteli nagyságrendje indokolttá teszi-e a címernek vagy a zászlónak a védjegy vagy formatervezési mintaoltalom részeként való használatát.
+10. § (1) A címert vagy a zászlót tartalmazó védjegy vagy ilyen formatervezési minta oltalmának megadásához szükséges engedély megadásáról – kérelemre, a védjegybejelentésben megjelölt árujegyzék szerinti áruk, szolgáltatások, illetve a minta szerinti termék tekintetében feladatkörrel rendelkező miniszter véleményének kikérése után – a magyarságpolitikáért felelős miniszter dönt. A kérelem elbírálása során a magyarságpolitikáért felelős miniszter mérlegeli, hogy az áru, szolgáltatás sajátos nemzeti jellege, a kérelmező tevékenységének nemzetgazdasági jelentősége és kiviteli nagyságrendje indokolttá teszi-e a címernek vagy a zászlónak a védjegy vagy formatervezési mintaoltalom részeként való használatát.
 
 (2) Az (1) bekezdés alkalmazásában a nemzeti színek használata engedélyhez nem kötött, ha az ábrázolás nem minősül címer- vagy zászlóhasználatnak.
 
@@ -117,7 +117,7 @@ véleményét.
 (3) A Magyar Érdemrend és a Magyar Érdemkereszt adományozására
 
 - a) – a b) pontban foglalt kivétellel – a feladatköre szerint illetékes miniszter,
-- b) külföldi állampolgár esetében a külpolitikáért felelős miniszter vagy – külhoni magyar állampolgárra vonatkozóan – a nemzetpolitikáért felelős miniszter
+- b) külföldi állampolgár esetében a külpolitikáért felelős miniszter vagy – külhoni magyar állampolgárra vonatkozóan – a magyarságpolitikáért felelős miniszter
 
 tesz javaslatot a miniszterelnöknek az előterjesztésre.
 
@@ -188,7 +188,7 @@ rendeletben szabályozza.
 - a) az 1. § (3) bekezdésében megjelölt költségvetési szervek címerhasználatát,
 - b) a nem állami szervek által feladatkörükben kiadott okiratokon a címer és a címeres körbélyegző kötelező használatát.
 
-(4) Felhatalmazást kap a nemzetpolitikáért felelős miniszter, hogy rendeletben szabályozza a címert vagy a zászlót tartalmazó védjegy és formatervezési minta oltalmának megadásához szükséges engedély megadásának részletes feltételeit és az engedélyezés különös eljárási szabályait.
+(4) Felhatalmazást kap a magyarságpolitikáért felelős miniszter, hogy rendeletben szabályozza a címert vagy a zászlót tartalmazó védjegy és formatervezési minta oltalmának megadásához szükséges engedély megadásának részletes feltételeit és az engedélyezés különös eljárási szabályait.
 
 (5) Felhatalmazást kap a települési önkormányzat – Budapesten a fővárosi önkormányzat – képviselő-testülete, hogy a közterületeknek a nemzeti ünnepeken történő fellobogózását rendeletben szabályozza.
 
@@ -206,9 +206,7 @@ rendeletben szabályozza.
 
 26. § Az e törvény hatálybalépését megelőzően adományozott kitüntetések és elismerések tovább viselhetők, kivéve a Munkás-Paraszt Hatalomért Érdemérmet, az 1956 után adományozott Szabadság Érdemrendet, valamint azokat a kitüntetéseket, amelyeknek viselését jogszabály megtiltotta.
 
-27. § (1) Az I. és II. Fejezet, a 24. § (1) bekezdése, a 24. § (2) bekezdés d) pontja, a 24. § (3)–(5) bekezdése, a 25. §, a 26. § és a 31. § az Alaptörvény I) cikk (4) bekezdése alapján sarkalatosnak minősül.
-
-(2) A 28. § (2) bekezdése az Alaptörvény 45. cikk (5) bekezdése alapján sarkalatosnak minősül.
+#### 27. §
 
 28. § (1)
 

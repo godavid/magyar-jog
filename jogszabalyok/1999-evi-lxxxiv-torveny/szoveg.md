@@ -567,7 +567,7 @@ A NYILVÁNTARTÁSBÓL
 - a) a 8. § (1) bekezdés a) pont ac)–ad) alpontjában meghatározott adatok kivételével
   - aa)
   - ab) a közúti közlekedés ellenőrzésére jogosult hatóságok a közúti közlekedési ellenőrzéssel kapcsolatos feladataik ellátásához;
-- b) a hivatásos katasztrófavédelmi szerv, a területi védelmi bizottság, a helyi védelmi bizottság és a polgármester törvényben meghatározott védelmi és biztonsági igazgatás központi, területi, helyi és települési feladatai ellátásához a 8. § (1) bekezdés a) pont ac), ad), ag), ah) alpontjában és a 9. § (1) bekezdés c) pontjában, és d) pont dc) alpontjában meghatározott adatok kivételével;
+- b) a hivatásos tűzoltó és polgári védelmi szerv, a területi védelmi bizottság, a helyi védelmi bizottság és a polgármester törvényben meghatározott védelmi és biztonsági igazgatás központi, területi, helyi és települési feladatai ellátásához a 8. § (1) bekezdés a) pont ac), ad), ag), ah) alpontjában és a 9. § (1) bekezdés c) pontjában, és d) pont dc) alpontjában meghatározott adatok kivételével;
 - c) a közlekedési hatóság a 9. § (1) bekezdés a) és b) pontjában, a 9/A. és 9/B. §-ban, a 9. § (2) bekezdés d) és e) pontjában meghatározott nyilvántartási adatok kivételével
   - ca) a közúti járművezető és közúti közlekedési szakember képzési, utánképzési, pályaalkalmassági és vizsgáztatási tevékenység ellenőrzésével és felügyeletével kapcsolatos feladatai ellátása tekintetében a 8. §-ban meghatározott adatokat,
   - cb) a jármű műszaki adatainak és alkalmasságának megállapításával kapcsolatos feladataik ellátásához a 9. §-ban meghatározott adatokat térítésmentesen;
@@ -582,7 +582,7 @@ A NYILVÁNTARTÁSBÓL
 - l) a nyilvántartó által megbízott megszemélyesítést végző szervezet ingyenesen az automatikus úton kiállított vezetői engedély, törzskönyv és forgalmi engedély megszemélyesítéséhez, kiállításához és jogszabályban meghatározott adatok kezeléséhez az okmányra kerülő adatok tekintetében,
 - m)
 - n) a közlekedési hatóság a digitális tachográf kártya kiadásához a 8. § (1) bekezdés a) pont aj) alpontjában, a 8. § (1) bekezdés b) pont ba)–bc) alpontjában lévő adatokat.
-- o) a hivatásos katasztrófavédelmi szerv, az alapfeladataiba tartozó gépjárművekkel kapcsolatos műszaki mentések biztonságos és hatékony végrehajtása érdekében az M1, valamint az N1 kategóriába tartozó gépjárművek típusára vonatkozóan.
+- o) a hivatásos tűzoltó és polgári védelmi szerv, az alapfeladataiba tartozó gépjárművekkel kapcsolatos műszaki mentések biztonságos és hatékony végrehajtása érdekében az M1, valamint az N1 kategóriába tartozó gépjárművek típusára vonatkozóan.
 
 (2a) A nyilvántartásból adatot, iratot igényelhet – a 8. § (1) bekezdés a) pont ac) és ad) alpontjában meghatározott adatok kivételével – a szabálysértési ügyekben eljáró hatóság a szabálysértési eljárás lefolytatásához, továbbá a Kkt. 21. §-a szerinti közigazgatási hatósági ügyekben eljáró hatóság a közigazgatási hatósági eljárás lefolytatásához.
 

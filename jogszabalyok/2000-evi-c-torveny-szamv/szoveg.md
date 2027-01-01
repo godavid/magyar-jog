@@ -299,9 +299,9 @@ Európai Gazdasági Térség állama: az Európai Unió tagállama és az Európ
 - b) az éves nettó árbevétel a 4000 millió forintot,
 - c) az üzleti évben átlagosan foglalkoztatottak száma az 50 főt.
 
-(3) A (2) bekezdés előírásait a nyilvánosan működő részvénytársaság, az anyavállalat, a közérdeklődésre számot tartó gazdálkodó, valamint az olyan vállalkozó, amelynek kibocsátott – a 3. § (6) bekezdés 2–3. pontja szerinti – értékpapírjai tőzsdei kereskedelme engedélyezett vagy az engedélyezést már kérelmezték, nem alkalmazhatja.
+(3) A (2) bekezdés előírásait a nyilvánosan működő részvénytársaság, az összevont (konszolidált) éves beszámolót készítő anyavállalat, a közérdeklődésre számot tartó gazdálkodó, valamint az olyan vállalkozó, amelynek kibocsátott – a 3. § (6) bekezdés 2–3. pontja szerinti – értékpapírjai tőzsdei kereskedelme engedélyezett vagy az engedélyezést már kérelmezték, nem alkalmazhatja.
 
-(4) Anyavállalatnak nem minősülő konszolidálásba bevont vállalkozás abban az esetben készíthet a (2) bekezdés szerint egyszerűsített éves beszámolót, ha nyilvántartásai alapján biztosítani tudja az összevont (konszolidált) éves beszámoló összeállításához szükséges információkat az anyavállalat részére.
+(4) A konszolidálásba bevont vállalkozás abban az esetben készíthet a (2) bekezdés szerint egyszerűsített éves beszámolót, ha nyilvántartásai alapján biztosítani tudja az összevont (konszolidált) éves beszámoló összeállításához szükséges információkat az anyavállalat részére.
 
 (5) Jogelőd nélkül alapított vállalkozónál – a (2) bekezdés b) pontjában foglaltak alkalmazásakor –, ha az üzleti évet megelőző két üzleti év egyikének vagy mindkettőnek az éves nettó árbevétel adatai hiányoznak vagy csak részben állnak rendelkezésre, akkor a tárgyévi várható éves nettó árbevételt és – ha van – a megelőző (első) üzleti év éves (éves szintre átszámított) nettó árbevételét kell figyelembe venni. Az előbbiekben foglaltak megfelelő alkalmazásával kell eljárni a (2) bekezdés a) és c) pontja tekintetében is.
 
@@ -2170,9 +2170,10 @@ a jelentősebb összegeit, azok időbeli alakulását.
 - 1. fenntarthatósági jelentés: a fenntarthatósági kérdésekre vonatkozó információkról szóló jelentés e fejezet, valamint a VI/C. Fejezet előírásaival összhangban;
 - 2. fenntarthatósági kérdések: a környezeti és a társadalmi kérdések, az emberi jogok, valamint az irányítási kérdések, ideértve az (EU) 2019/2088 rendelet 2. cikk 24. pontjában meghatározott fenntarthatósági kérdéseket is;
 - 3. fenntarthatósági beszámolási standardok [European Sustainability Reporting Standards (ESRS-ek)]: a 2013/34/EU irányelv alapján elfogadott, az Európai Unió Hivatalos Lapjában felhatalmazáson alapuló rendeleti formában kihirdetett fenntarthatósági beszámolási standardok;
-- 4. kis- és középvállalkozásokra vonatkozó fenntarthatósági beszámolási standardok: a 2013/34/EU irányelv alapján elfogadott, az Európai Unió Hivatalos Lapjában felhatalmazáson alapuló rendeleti formában kihirdetett, kis- és középvállalkozásokra vonatkozó fenntarthatósági beszámolási standardok;
+- 4. önkéntes használatra szánt fenntarthatósági beszámolási standardok: a 2013/34/EU irányelv alapján elfogadott, az Európai Unió Hivatalos Lapjában felhatalmazáson alapuló rendeleti formában kihirdetett, önkéntes használatra szánt fenntarthatósági beszámolási standardok;
 - 5. harmadik országbeli vállalkozásokra vonatkozó fenntarthatósági beszámolási standardok: a 2013/34/EU irányelv alapján elfogadott, az Európai Unió Hivatalos Lapjában felhatalmazáson alapuló rendeleti formában kihirdetett, harmadik országbeli vállalkozások számára előírt fenntarthatósági beszámolási standardok;
 - 6. bizonyossági vélemény: fenntarthatósági minősítéssel rendelkező kamarai tag könyvvizsgáló, könyvvizsgáló cég által a fenntarthatósági jelentésről vagy az összevont (konszolidált) fenntarthatósági jelentésről, korlátozott bizonyosságot nyújtó megbízás alapján adott vélemény.
+- 7. védett vállalkozó: olyan vállalkozó, amelynél a megelőző üzleti évben a mérleg fordulónapján az átlagosan foglalkoztatottak száma nem haladta meg az 1 000 főt és fenntarthatósági jelentéstételre kötelezett vállalkozó értékláncához tartozik.
 
 (2) E fejezet alkalmazásában az értékesítés nettó árbevételének tekintendő
 
@@ -2183,15 +2184,7 @@ a jelentősebb összegeit, azok időbeli alakulását.
 
 ### A fenntarthatósági jelentéstételre kötelezett vállalkozók és a fenntarthatósági jelentés tartalma
 
-95/E. § (1) Az a vállalkozó,
-
-- a) amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladta az alábbi határértéket:
-  - aa) a mérlegfőösszeg a 10 000 millió forintot,
-  - ab) az éves nettó árbevétel a 20 000 millió forintot,
-  - ac) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt, vagy
-- b) amely olyan, mikrogazdálkodónak nem minősülő vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták,
-
-üzleti jelentésének részeként, a fenntarthatósági jelentésében feltünteti a működése fenntarthatósági kérdésekre gyakorolt hatásainak megértéséhez szükséges információkat, valamint az annak megértéséhez szükséges információkat, hogy a fenntarthatósági kérdések hogyan befolyásolják a vállalkozó fejlődését, teljesítményét és helyzetét.
+95/E. § (1) Az a vállalkozó, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján az éves nettó árbevétel meghaladta a 180 000 millió forintot és az üzleti évben átlagosan foglalkoztatottak száma meghaladja az 1 000 főt, az üzleti jelentésének részeként, a fenntarthatósági jelentésében feltünteti a működése fenntarthatósági kérdésekre gyakorolt hatásainak megértéséhez szükséges információkat, valamint az annak megértéséhez szükséges információkat, hogy a fenntarthatósági kérdések hogyan befolyásolják a vállalkozó fejlődését, teljesítményét és helyzetét.
 
 (2) Jogelőd nélkül alapított vállalkozónál az (1) bekezdésben foglaltak alkalmazásakor, ha az üzleti évet megelőző két üzleti év egyikének vagy mindkettőnek az adatai hiányoznak vagy csak részben állnak rendelkezésre, akkor a tárgyévi várható adatokat és – ha van – a megelőző (első) üzleti évi (éves szintre átszámított) adatait kell figyelembe venni.
 
@@ -2221,27 +2214,43 @@ a jelentősebb összegeit, azok időbeli alakulását.
 
 (7) A fenntarthatósági jelentésnek tartalmaznia kell a vállalkozó saját műveleteire és értékláncára vonatkozó információkat, beleértve termékeit és szolgáltatásait, üzleti kapcsolatait és ellátási láncát.
 
-(8) A fenntarthatósági jelentési kötelezettség első három évében, és abban az esetben, ha az értékláncára vonatkozóan nem áll rendelkezésre minden szükséges információ, a vállalkozónak ismertetnie kell az értékláncára vonatkozó szükséges információk megszerzése érdekében tett erőfeszítéseket, annak okait, hogy miért nem lehetett minden szükséges információt beszerezni, valamint az összes szükséges információ jövőbeli beszerzésére vonatkozó terveit.
+(7a) A fenntarthatósági jelentéstételre kötelezett vállalkozó annak meghatározásakor, hogy az értékláncához tartozó vállalkozó védett vállalkozónak minősül-e, az érintett vállalkozótól származó nyilatkozatra is támaszkodhat, amelyben szereplő információkat nem köteles ellenőrizni. Nem vehető figyelembe a vállalkozó olyan nyilatkozata, amelyről ismert, vagy a körülmények alapján észszerűen megállapítható, hogy annak tartalma nem felel meg a valóságnak.
+
+(7b) A védett vállalkozó jogosult megtagadni a 2013/34/EU irányelvben előírt fenntarthatósági beszámolás céljából kért, de az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladó információ szolgáltatását. E rendelkezés alkalmazásában:
+
+- a) amikor szerződést vagy egyéb megállapodást kötnek a fenntarthatósági jelentéstételi követelmények teljesítése céljából, a fenntarthatósági jelentést készítő vállalkozó a védett vállalkozótól nem követelheti meg az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladó információ szolgáltatását;
+- b) az a) ponttal ellentétes szerződéses rendelkezések nem kötelező erejűek, de ez nem érinti a szerződés egyéb rendelkezéseinek kötelező jellegét;
+- c) amennyiben a fenntarthatósági jelentést készítő vállalkozó közvetlenül vagy közvetve információt kér a védett vállalkozótól a fenntarthatósági jelentés készítése céljából, és a kért információ részben vagy egészben meghaladja az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét, a fenntarthatósági jelentést készítő vállalkozó köteles a védett vállalkozót tájékoztatni a következőkről:
+  - ca) mely információk haladják meg az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét; és
+  - cb) a védett vállalkozó azon jogszabályban meghatározott jogáról, hogy az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladó információ szolgáltatását megtagadhatja;
+- d) az értékláncra vonatkozó, (7) bekezdés szerinti jelentéstételi kötelezettséget teljesítettnek kell tekinteni azon, fenntarthatósági jelentést készítő vállalkozó esetében, amely az értékláncra vonatkozóan előírt információkról anélkül ad számot, hogy fenntarthatósági jelentésében a védett vállalkozótól származó, az önkéntes fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladó információ szerepelne.
+
+(7c) A (7b) bekezdésben foglalt rendelkezések nem érintik a 2013/34/EU irányelvben előírt fenntarthatósági beszámolástól eltérő célból történő információkéréseket, ideértve a vállalkozóra vonatkozó átvilágítási eljárás lefolytatására irányuló uniós követelményeknek való megfelelést érintő kéréseket is; valamint nem írnak elő vagy vonnak maguk után kötelezettséget az értéklánchoz tartozó bármely vállalkozó számára fenntarthatósági információk szolgáltatására vonatkozóan.
+
+(8) A fenntarthatósági jelentéstételi kötelezettség első három évében és abban az esetben, ha az értékláncára vonatkozóan nem áll rendelkezésre minden szükséges információ, a vállalkozónak ismertetnie kell az értékláncára vonatkozó szükséges információk megszerzése érdekében tett erőfeszítéseket, annak okait, hogy miért nem lehetett minden szükséges információt beszerezni, valamint az összes szükséges információ jövőbeli beszerzésére vonatkozó terveit. A hároméves átmeneti időszakot követően a vállalkozó az értékláncához tartozó vállalkozóktól közvetlenül kapott információk vagy adott esetben az ezen információkra vonatkozó becslések felhasználásával teljesíti az értékláncra vonatkozó jelentéstételi követelményeket.
 
 (9) A fenntarthatósági jelentésben szereplő információknak adott esetben hivatkozásokat kell tartalmazniuk az üzleti jelentésben a 95. §-sal összhangban szereplő egyéb információkra és az éves beszámolóban közölt összegekre, és további magyarázatokkal kell szolgálniuk azokkal kapcsolatban.
 
-(10) A fenntarthatósági jelentésből kihagyhatók azon aktuális fejleményekre vagy tárgyalás alatt álló kérdésekre vonatkozó információk, amelyek közzététele a vállalkozó ügyviteli, ügyvezető szerveinek és felügyelő testületeinek megfelelő indokolást tartalmazó véleménye szerint súlyosan sértené a vállalkozó üzleti érdekét, feltéve, hogy e kihagyás nem befolyásolja a vállalkozó fejlődésének, teljesítményének és helyzetének, valamint tevékenységei hatásának helyes és elfogulatlan megértését.
+(10) A fenntarthatósági jelentésből kihagyható:
+
+- a) kivételes esetben azon információ, amelynek közzététele súlyosan sértené a vállalkozó üzleti érdekét, feltéve, hogy:
+  - aa) az információ elhagyása nem akadályozza a vállalkozó fejlődésének, teljesítményének és helyzetének, valamint fő kockázatainak vagy fő hatásainak helyes és tárgyilagos megértését;
+  - ab) a vállalkozó megállapította, hogy az információt nem lehet olyan módon – így különösen összesített szinten – közzétenni, amely biztosítaná a közzétételi követelmény céljainak elérését anélkül, hogy az üzleti érdekét súlyosan sértené;
+  - ac) a vállalkozó közzéteszi, hogy az e bekezdésben meghatározott mentességet alkalmazta; valamint
+  - ad) a vállalkozó minden mérlegfordulónapon felülvizsgálja, hogy az információ elhagyásának feltételei továbbra is fennállnak-e;
+- b) a szellemi tőkére, szellemi tulajdonra, know-how-ra, technológiai információra vagy innovációs tevékenységek eredményeire vonatkozó olyan információ, amely az (EU) 2016/943 európai parlamenti és tanácsi irányelv 2. cikk 1. pontjában meghatározott üzleti titoknak minősülhet, feltéve, hogy a vállalkozó közzéteszi, hogy az e bekezdésben meghatározott mentességet alkalmazta, valamint minden mérlegfordulónapon felülvizsgálja, hogy az információ elhagyásának feltételei továbbra is fennállnak-e;
+- c) az (EU) 2023/2418 európai parlamenti és tanácsi rendelet 2. cikk 7. pontjában meghatározott minősített adat, feltéve, hogy a vállalkozó közzéteszi, hogy az e bekezdésben meghatározott mentességet alkalmazta, valamint minden mérlegfordulónapon felülvizsgálja, hogy az információ elhagyásának feltételei továbbra is fennállnak-e;
+- d) olyan egyéb információ, amelyet védeni kell a jogosulatlan hozzáféréssel vagy közzététellel szemben más uniós jogi aktusok vagy a nemzeti jogban megállapított kötelezettségek miatt, vagy a természetes személyek magánéletének vagy biztonságának, illetve a jogi személyek biztonságának védelme érdekében, feltéve, hogy a vállalkozó közzéteszi, hogy az e bekezdésben meghatározott mentességet alkalmazta, valamint minden mérlegfordulónapon felülvizsgálja, hogy az információ elhagyásának feltételei továbbra is fennállnak-e.
 
 (11) A vállalkozónak a fenntarthatósági jelentést a fenntarthatósági beszámolási standardoknak megfelelően kell elkészítenie.
 
 (12) A vállalkozó vezetése tájékoztatja a munkavállalók képviselőit, és megvitatja velük a munkavállalókat érintő fenntarthatósági információkat, valamint ezen információk megszerzésének és ellenőrzésének módját. A munkavállalók képviselőinek véleményét közölni kell az érintett ügyviteli, ügyvezető szervvel vagy felügyelő testülettel.
 
-(13) Az (1) bekezdés a) pontjának hatálya alá nem tartozó azon vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták, valamint az 575/2013/EU rendelet 4. cikke (1) bekezdésének 145. pontjában meghatározott kis méretű és nem összetett intézmények, a 2009/138/EK európai parlamenti és tanácsi irányelv 13. cikk 2. pontjában meghatározott zárt biztosítók és az irányelv 13. cikk 5. pontjában meghatározott zárt viszontbiztosítók a (4)–(11) bekezdés előírásaitól eltérően fenntarthatósági jelentésüket a következő információkra korlátozhatják:
+(13)
 
-- a) a vállalkozó üzleti modelljének és stratégiájának rövid leírása;
-- b) a vállalkozó fenntarthatósági kérdésekkel kapcsolatos politikáinak ismertetése;
-- c) a vállalkozó működésének főbb tényleges vagy lehetséges káros hatásai a fenntarthatósági kérdések tekintetében, valamint az ezek azonosítása, nyomon követése, megelőzése, mérséklése vagy orvosolása érdekében hozott intézkedések;
-- d) a vállalkozót a fenntarthatósági kérdésekkel kapcsolatban érintő főbb kockázatok, valamint az, hogy a vállalkozó hogyan kezeli ezeket a kockázatokat; valamint
-- e) az a)–d) pontban említett információk közzététele szempontjából szükséges kulcsfontosságú mutatók.
+(14)
 
-(14) A (13) bekezdésben említett információkról a kis- és középvállalkozásokra vonatkozó fenntarthatósági beszámolási standardoknak megfelelően kell beszámolni.
-
-(15) Az (1)–(11) és a (13) bekezdésben meghatározott követelményeket teljesítő vállalkozót úgy kell tekinteni, hogy teljesítette a 95. § (3) bekezdésében foglalt követelményt.
+(15) Az (1)–(11) bekezdésben meghatározott követelményeket teljesítő vállalkozót úgy kell tekinteni, hogy teljesítette a 95. § (3) bekezdésében foglalt követelményt.
 
 95/F. § (1) Mentesül a 95/E. § (1)–(11) bekezdése szerinti kötelezettség alól a leányvállalat, ha az anyavállalat a VI/C. Fejezet szerint elkészített összevont (konszolidált) fenntarthatósági jelentésében a leányvállalat és annak leányvállalatai is szerepelnek.
 
@@ -2265,24 +2274,30 @@ a jelentősebb összegeit, azok időbeli alakulását.
 
 (9) Az (1)–(3) bekezdés alkalmazásában a 2013/34/EU európai parlamenti és tanácsi irányelv 1. cikk (3) bekezdés első albekezdés a) pontjában említett, a 2009/138/EK irányelv 212. cikk (1) bekezdés c) pont ii. alpontjában említett pénzügyi kapcsolat alapján egy csoport részét képező és a 2009/138/EK irányelv 213. cikk (2) bekezdés a)–c) pontjával összhangban csoportszintű felügyelet alatt álló biztosítókat az említett csoport anyavállalatának leányvállalataként kell kezelni.
 
-(10) Az (1)–(3) bekezdés szerinti mentesség nem alkalmazható azokra a 95/E. § (1) bekezdés a) pontja hatálya alá tartozó vállalkozókra, amelyek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták.
+(10) Az (1)–(3) bekezdés szerinti mentesség a 95/E. § (1) bekezdése hatálya alá tartozó azon vállalkozókra is alkalmazható, amelyek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták.
 
-(11) A VI/C. Fejezet szerinti összevont (konszolidált) fenntarthatósági jelentést készítő anyavállalatot úgy kell tekinteni, hogy teljesítette a 95/E. § (1)–(11) és (13) bekezdése szerinti fenntarthatósági jelentéstételi kötelezettségét, valamint a 95. § (3) bekezdésében foglalt követelményt.
+(11) A VI/C. Fejezet szerinti összevont (konszolidált) fenntarthatósági jelentést készítő anyavállalatot úgy kell tekinteni, hogy teljesítette a 95/E. § (1)–(11) bekezdése szerinti fenntarthatósági jelentéstételi kötelezettségét, valamint a 95. § (3) bekezdésében foglalt követelményt.
 
 (12) A (11) bekezdés akkor alkalmazható, ha a mentesülő anyavállalat üzleti jelentése tartalmazza
 
 - a) az általa készített összevont (konszolidált) fenntarthatósági jelentés és a 134/L. § (1) bekezdése szerinti bizonyossági vélemény közzétételének helyét, valamint
 - b) a (11) bekezdés szerinti mentesség tényét.
 
+(13) Mentesül a 95/E. § (1)–(11) bekezdése szerinti kötelezettség alól az uniós tagállam jogának hatálya alá tartozó vállalkozás magyarországi fióktelepe, ha az alapító vállalkozás vagy annak anyavállalata fenntarthatósági beszámolási standardokkal összhangban elkészített fenntarthatósági jelentésében a fióktelep tevékenysége is szerepel.
+
 ### Uniós tagállam jogának a hatálya alá nem tartozó vállalkozás fenntarthatósági jelentése
 
 95/G. § (1) Az olyan, 95/E. § (1) bekezdésének hatálya alá tartozó vállalkozó, amely valamely uniós tagállam jogának a hatálya alá nem tartozó legfelső szintű anyavállalat leányvállalata, fenntarthatósági jelentést tesz közzé és hozzáférhetővé, amely tartalmazza a 95/E. § (4) bekezdés a) pont ac)–ae) alpontja, b)–h) pontja és adott esetben j) pontja szerinti információkat az uniós tagállam jogának a hatálya alá nem tartozó legfelső szintű anyavállalat csoportszintjén.
 
+(1a) Az (1) bekezdés szerinti kötelezettség kizárólag akkor alkalmazandó a leányvállalatra, ha az éves nettó árbevétele a legutolsó üzleti évben meghaladta a 200 millió eurót.
+
 (2) Uniós tagállam jogának hatálya alá nem tartozó vállalkozás olyan fióktelepe, amely vagy nem tagja egy csoportnak, vagy végső soron egy uniós tagállam jogának a hatálya alá nem tartozó ország jogával összhangban létrehozott vállalkozás tulajdonában van, fenntarthatósági jelentést tesz közzé és hozzáférhetővé, amely tartalmazza a 95/E. § (4) bekezdés a) pont ac)–ae) alpontja, b)–h) pontja és adott esetben j) pontja szerinti információkat az uniós tagállam jogának a hatálya alá nem tartozó vállalkozás csoportszintjén, vagy ha ez nem alkalmazható, egyedi szintjén.
 
-(3) A (2) bekezdés szerinti kötelezettség kizárólag akkor alkalmazandó a fióktelepre, ha az uniós tagállam jogának hatálya alá nem tartozó vállalkozás nem rendelkezik az (1) bekezdés szerinti leányvállalattal, és ha a fióktelep éves nettó árbevétele a legutolsó üzleti évben meghaladta a 40 millió eurót.
+(3) A (2) bekezdés szerinti kötelezettség kizárólag akkor alkalmazandó a fióktelepre, ha az uniós tagállam jogának hatálya alá nem tartozó vállalkozás nem rendelkezik az (1) bekezdés szerinti leányvállalattal, és ha a fióktelep éves nettó árbevétele a legutolsó üzleti évben meghaladta a 200 millió eurót.
 
-(4) Az (1) és (2) bekezdésben előírtak csak akkor alkalmazandók az (1) bekezdés szerinti leányvállalatra és a (2) bekezdés szerinti fióktelepre, ha az uniós tagállam jogának hatálya alá nem tartozó vállalkozás éves nettó árbevétele az utolsó két egymást követő üzleti év mindegyikében meghaladta a 150 millió eurót az Európai Unió területén csoportszinten, vagy ha ez nem alkalmazható, egyedi szinten.
+(4) Az (1) és (2) bekezdésben előírtak csak akkor alkalmazandók az (1) bekezdés szerinti leányvállalatra és a (2) bekezdés szerinti fióktelepre, ha az uniós tagállam jogának hatálya alá nem tartozó vállalkozás éves nettó árbevétele az utolsó két egymást követő üzleti év mindegyikében meghaladta a 450 millió eurót az Európai Unió területén csoportszinten, vagy ha ez nem alkalmazható, egyedi szinten.
+
+(4a) Az (1) és (2) bekezdéstől eltérően, ha az uniós tagállam jogának hatálya alá nem tartozó vállalkozás a 2013/34/EU európai parlamenti és tanácsi irányelv 2. cikk 15. pontja szerinti pénzügyi holdingvállalkozás, amely egymástól független üzleti modellel és működéssel rendelkező leányvállalatokat foglal magába, a leányvállalat és a fióktelep dönthet úgy, hogy nem teszi közzé és nem teszi hozzáférhetővé az (1) és (2) bekezdés szerinti fenntarthatósági jelentést.
 
 (5) Az (1) és (2) bekezdés szerinti fenntarthatósági jelentést a harmadik országbeli vállalkozásokra vonatkozó fenntarthatósági beszámolási standardok szerint kell összeállítani.
 
@@ -2304,6 +2319,8 @@ a jelentősebb összegeit, azok időbeli alakulását.
 
 95/H. § (1) A fenntarthatósági minősítéssel rendelkező kamarai tag könyvvizsgáló, könyvvizsgáló cég korlátozott bizonyosságot nyújtó megbízás alapján véleményt ad arról, hogy a fenntarthatósági jelentés teljesíti-e az e fejezet fenntarthatósági jelentésre vonatkozó előírásait, beleértve a fenntarthatósági jelentés fenntarthatósági beszámolási standardoknak való megfelelését, a vállalkozó által az említett fenntarthatósági beszámolási standardoknak megfelelően jelentett információk azonosítására szolgáló folyamatot és a fenntarthatósági jelentés megjelölésére vonatkozó követelmény teljesítését a 95/I. § (1) bekezdésével összhangban, valamint, hogy teljesíti-e az (EU) 2020/852 rendelet 8. cikkében szereplő beszámolási követelményeket.
 
+(1a) Az (1) bekezdés szerinti véleményt annak figyelembevételével kell elkészíteni, hogy a védett vállalkozó jogosult megtagadni a fenntarthatósági jelentést készítő vállalkozó részére olyan információ szolgáltatását, amely az önkéntes használatra szánt fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladja.
+
 (2) Az (1) bekezdés szerinti bizonyossági vélemény nyújtásával az éves beszámoló jogszabályi kötelezettségen alapuló könyvvizsgálatával megbízott kamarai tag könyvvizsgálótól, könyvvizsgáló cégtől eltérő kamarai tag könyvvizsgáló, könyvvizsgáló cég is megbízható.
 
 (3) Ha az éves beszámoló jogszabályi kötelezettségen alapuló könyvvizsgálatát és a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtását egyazon kamarai tag könyvvizsgáló, könyvvizsgáló cég végzi, a kamarai tag könyvvizsgáló, könyvvizsgáló cég fenntarthatósági jelentéssel kapcsolatos véleménye belefoglalható az éves beszámolóhoz kapcsolódó független könyvvizsgálói jelentésébe.
@@ -2311,6 +2328,8 @@ a jelentősebb összegeit, azok időbeli alakulását.
 ### Nyilvánosságra hozatal, közzététel és hozzáférhetőség
 
 95/I. § (1) A 95/E. § (1) bekezdésének hatálya alá tartozó vállalkozónak az (EU) 2019/815 felhatalmazáson alapuló bizottsági rendelet 3. cikkében meghatározott elektronikus beszámolási formátumban kell elkészítenie az üzleti jelentését és az elektronikus beszámolási formátumnak megfelelően meg kell jelölnie a fenntarthatósági jelentését, beleértve az (EU) 2020/852 rendelet 8. cikkében előírt közzétételeket is.
+
+(1a) A fenntarthatósági jelentés megjelölésére vonatkozó kötelezettséget az (EU) 2019/815 felhatalmazáson alapuló bizottsági rendeletben meghatározott jelölési követelmények elfogadását követően kell alkalmazni.
 
 (2) A vállalkozó az (1) bekezdés szerinti fenntarthatósági jelentést tartalmazó üzleti jelentést az (1) bekezdés szerinti elektronikus beszámolási formátumban, a könyvvizsgáló bizonyossági véleményével (a bizonyossági jelentéssel) együtt az éves beszámolóval egyidejűleg a 153–154/B. § szerint köteles letétbe helyezni és közzétenni.
 
@@ -3259,13 +3278,7 @@ kivéve, ha valamely konszolidálásba bevont vállalkozása közérdeklődésre
 
 ### VI/C. Fejezet — AZ ÖSSZEVONT (KONSZOLIDÁLT) FENNTARTHATÓSÁGI JELENTÉS
 
-134/I. § (1) Az az összevont (konszolidált) éves beszámolót készítő anyavállalat, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladja az alábbi határértékeket:
-
-- a) a mérlegfőösszeg a 10 000 millió forintot,
-- b) az éves nettó árbevétel a 20 000 millió forintot,
-- c) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt,
-
-összevont (konszolidált) üzleti jelentésében a konszolidálásba bevont vállalkozásokra vonatkozóan összevont (konszolidált) fenntarthatósági jelentést készít és tesz közzé.
+134/I. § (1) Az az összevont (konszolidált) éves beszámolót készítő anyavállalat, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján az éves nettó árbevétel meghaladta a 180 000 millió forintot és az üzleti évben átlagosan foglalkoztatottak száma meghaladja az 1 000 főt, összevont (konszolidált) üzleti jelentésében a konszolidálásba bevont vállalkozásokra vonatkozóan összevont (konszolidált) fenntarthatósági jelentést készít és tesz közzé.
 
 (2) Az (1) bekezdés szerinti mutatóértékeket a 117. § (2) és (3) bekezdése szerint kell meghatározni.
 
@@ -3273,15 +3286,25 @@ kivéve, ha valamely konszolidálásba bevont vállalkozása közérdeklődésre
 
 (4) Az összevont (konszolidált) fenntarthatósági jelentésben külön be kell mutatni, hogy a konszolidálásba bevont leányvállalatok közül melyek mentesülnek a 95/F. § alapján a fenntarthatósági jelentési kötelezettség alól.
 
-(5) Az összevont (konszolidált) fenntarthatósági jelentés összeállítása során a 95/E. § (13) bekezdése szerinti lehetőség nem alkalmazható.
+(5)
 
 (6) Amennyiben az összevont (konszolidált) fenntarthatósági jelentést készítő anyavállalat jelentős különbségeket állapít meg a csoport kockázatai vagy hatásai, valamint egy vagy több leányvállalatának kockázatai vagy hatásai között, az összevont (konszolidált) fenntarthatósági jelentésben pontos magyarázatot kell adnia az érintett leányvállalat vagy leányvállalatok kockázatairól és hatásairól.
 
 (7) Mentesül az (1) bekezdés szerinti kötelezettség alól a leányvállalatnak minősülő anyavállalat (mentesíthető anyavállalat), amely maga is leányvállalata egy vállalatnak (a továbbiakban: fölérendelt anyavállalat), a 95/F. §-ban foglalt előírások megfelelő alkalmazásával, amennyiben a fölérendelt anyavállalat e fejezettel, a fenntarthatósági beszámolási standardokkal összhangban, vagy azokkal egyenértékű – a 2004/109/EK európai parlamenti és tanácsi irányelv 23. cikk (4) bekezdés harmadik albekezdése értelmében elfogadott, a fenntarthatósági beszámolási standardok egyenértékűségéről szóló végrehajtási jogi aktussal összhangban meghatározott – módon elkészített összevont (konszolidált) fenntarthatósági jelentésében a mentesíthető anyavállalat és annak leányvállalatai is szerepelnek.
 
-(8) A (7) bekezdés szerinti mentesség nem alkalmazható azokra az (1) bekezdés hatálya alá tartozó anyavállalatokra, amelyek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták.
+(8) A (7) bekezdés szerinti mentesség az (1) bekezdés hatálya alá tartozó azon anyavállalatokra is alkalmazható, amelyek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták.
+
+(9) Az (1) bekezdésben foglaltaktól eltérően, ha a vállalatcsoport összetétele az üzleti év során vállalkozások felvásárlása vagy egyesülése következtében megváltozik, az anyavállalat dönthet úgy, hogy az adott üzleti évre vonatkozó összevont (konszolidált) fenntarthatósági jelentésében nem szerepelteti az (1) bekezdésben meghatározott információkat a felvásárlással vagy egyesüléssel érintett vállalkozások tekintetében.
+
+(10) Az (1) bekezdésben foglaltaktól eltérően az anyavállalat dönthet úgy, hogy az összevont (konszolidált) fenntarthatósági jelentésében nem szerepelteti az (1) bekezdésben meghatározott információkat azon leányvállalat tekintetében, amely az üzleti évben elhagyja a vállalatcsoportot.
+
+(11) Az az anyavállalat, amely a (9) vagy (10) bekezdésben meghatározott lehetőséget alkalmazza, köteles bemutatni minden olyan, az üzleti évben bekövetkezett jelentős eseményt, amely a leányvállalatot érinti, és amely hatással lehet a vállalatcsoport fenntarthatósági kérdésekkel összefüggő hatásaira, kockázataira vagy lehetőségeire.
+
+(12) Az (1) bekezdésben foglaltaktól eltérően, ha az anyavállalat a 2013/34/EU európai parlamenti és tanácsi irányelv 2. cikk 15. pontja szerinti pénzügyi holdingvállalkozás, amely egymástól független üzleti modellel és működéssel rendelkező leányvállalatokat foglal magába, dönthet úgy, hogy az összevont (konszolidált) fenntarthatósági jelentésében nem szerepelteti az (1) bekezdésben meghatározott információkat.
 
 134/J. § (1) A 134/I. § (1) bekezdésének hatálya alá tartozó anyavállalatnak az (EU) 2019/815 felhatalmazáson alapuló bizottsági rendelet 3. cikkében meghatározott elektronikus beszámolási formátumban kell elkészítenie az összevont (konszolidált) üzleti jelentését és az elektronikus beszámolási formátumnak megfelelően meg kell jelölnie az összevont (konszolidált) fenntarthatósági jelentését, beleértve az (EU) 2020/852 rendelet 8. cikkében előírt közzétételeket is.
+
+(1a) Az összevont (konszolidált) fenntarthatósági jelentés (1) bekezdés szerinti megjelölésére vonatkozó kötelezettséget az (EU) 2019/815 felhatalmazáson alapuló bizottsági rendeletben meghatározott jelölési követelmények elfogadását követően kell alkalmazni.
 
 (2) A 134/I. § (1) bekezdésének hatálya alá tartozó anyavállalat az összevont (konszolidált) fenntarthatósági jelentést tartalmazó összevont (konszolidált) üzleti jelentését, az (1) bekezdés szerinti elektronikus beszámolási formátumban, a könyvvizsgáló bizonyossági véleményével (a bizonyossági jelentéssel) együtt, az összevont (konszolidált) éves beszámolóval egyidejűleg a 153–154/B. § szerint köteles letétbe helyezni és közzétenni.
 
@@ -3298,6 +3321,8 @@ kivéve, ha valamely konszolidálásba bevont vállalkozása közérdeklődésre
 (5) A 95/F. § (1)–(3) bekezdése és a 134/I. § (7) bekezdése szerinti mentesség alkalmazásában az (1) bekezdés szerinti összevont (konszolidált) fenntarthatósági jelentést az anyavállalat csoportszintű jelentésének kell tekinteni a konszolidációba bevont vállalkozások tekintetében. A (2) bekezdés szerinti összevont (konszolidált) fenntarthatósági jelentés összeállításával teljesül a 95/F. § (6) bekezdése szerinti feltétel.
 
 134/L. § (1) A fenntarthatósági minősítéssel rendelkező kamarai tag könyvvizsgáló, könyvvizsgáló cég korlátozott bizonyosságot nyújtó megbízás alapján, véleményt ad arról, hogy az összevont (konszolidált) fenntarthatósági jelentés teljesíti-e az e fejezet összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait, beleértve a fenntarthatósági jelentés fenntarthatósági beszámolási standardoknak való megfelelését, a vállalkozó által az említett fenntarthatósági beszámolási standardoknak megfelelően jelentett információk azonosítására szolgáló folyamatot és a fenntarthatósági jelentés megjelölésére vonatkozó követelmény teljesítését a 134/J. § (1) bekezdésével összhangban, valamint, hogy teljesíti-e az (EU) 2020/852 rendelet 8. cikkében szereplő beszámolási követelményeket.
+
+(1a) Az (1) bekezdés szerinti véleményt annak figyelembevételével kell elkészíteni, hogy az értéklánchoz tartozó azon vállalkozó, amelynél a megelőző üzleti évben a mérleg fordulónapján az átlagosan foglalkoztatottak száma nem haladta meg az 1 000 főt, jogosult megtagadni a fenntarthatósági jelentést készítő vállalkozó részére olyan információ szolgáltatását, amely az önkéntes használatra szánt fenntarthatósági beszámolási standardokban meghatározott információk körét meghaladja.
 
 (2) Az összevont (konszolidált) fenntarthatósági jelentés könyvvizsgálója viseli a felelősséget az összevont (konszolidált) fenntarthatósági jelentésre vonatkozó bizonyossági jelentésért.
 
@@ -3829,7 +3854,7 @@ kezeli.
 
 (3) Az (1)–(2) bekezdésben említett kötelezettségek teljesítése alól mentesülő fióktelepet kizárólag a külföldi székhelyű vállalkozás által a székhely szerinti állam jogszabályai alapján összeállított éves beszámoló, illetve összevont (konszolidált) éves beszámoló tekintetében terheli közzétételi és letétbe helyezési kötelezettség, azzal a feltétellel, hogy ezen beszámolóknak az összeállítása, ellenőrzése, közzététele és letétbe helyezése az Európai Unió vonatkozó irányelveivel összhangban történt.
 
-(4) A (3) bekezdésben meghatározott közzétételi és letétbe helyezési kötelezettségének a fióktelep magyar nyelven köteles eleget tenni.
+(4) A (3) bekezdésben meghatározott közzétételi és letétbe helyezési kötelezettségének a fióktelep a külföldi vállalkozás éves beszámolójának, illetve összevont (konszolidált) éves beszámolójának elfogadásától számított 60 napon belül, magyar nyelven köteles eleget tenni.
 
 (5) A közzétételi, letétbe helyezési és könyvvizsgálati kötelezettség alól az (1)–(2) bekezdés alapján mentesülő fióktelep köteles a fióktelep működéséről készített éves beszámoló, egyszerűsített éves beszámoló és adózási célú kimutatások megtekintését, valamint azokról másolat készítését a fióktelep székhelyén az érintett felek részére lehetővé tenni.
 
@@ -3984,7 +4009,7 @@ kezeli.
 
 (2) A vállalkozó az ok megjelölésével közli a könyvvizsgálói közfelügyeleti feladatokat ellátó hatósággal, ha a kamarai tag könyvvizsgáló, a könyvvizsgáló cég a bizonyosság nyújtására irányuló megbízásának időtartama alatt lemondott, vagy ha visszahívták.
 
-158/C. § A fenntarthatósági jelentés, valamint az összevont (konszolidált) fenntarthatósági jelentés készítésére kötelezett, a 95/E. § (1) bekezdés a) pontja vagy a 134/I. § (1) bekezdésének hatálya alá tartozó vállalkozó – kivéve az a vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták – azon tagja (részvényese) vagy tagjai (részvényesei), akik egyénileg vagy együttesen eljárva a vállalkozó szavazati jogainak vagy jegyzett tőkéjének több mint öt százalékát képviselik, jogosultak arra, hogy a legfőbb szerv által elfogadandó olyan határozattervezetet terjesszenek elő, amely előírja, hogy a fenntarthatósági jelentésre, összevont (konszolidált) fenntarthatósági jelentésre vonatkozó bizonyosságot nyújtó kamarai tag könyvvizsgálótól vagy könyvvizsgáló cégtől eltérő kamarai tag könyvvizsgáló vagy könyvvizsgáló cég készítsen jelentést a fenntarthatósági jelentés vagy az összevont (konszolidált) fenntarthatósági jelentés egyes elemeiről, és e jelentést a legfőbb szerv elé terjessze.
+158/C. § A fenntarthatósági jelentés, valamint az összevont (konszolidált) fenntarthatósági jelentés készítésére kötelezett, a 95/E. § (1) bekezdésének vagy a 134/I. § (1) bekezdésének hatálya alá tartozó vállalkozó – kivéve az a vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták – azon tagja (részvényese) vagy tagjai (részvényesei), akik egyénileg vagy együttesen eljárva a vállalkozó szavazati jogainak vagy jegyzett tőkéjének több mint öt százalékát képviselik, jogosultak arra, hogy a legfőbb szerv által elfogadandó olyan határozattervezetet terjesszenek elő, amely előírja, hogy a fenntarthatósági jelentésre, összevont (konszolidált) fenntarthatósági jelentésre vonatkozó bizonyosságot nyújtó kamarai tag könyvvizsgálótól vagy könyvvizsgáló cégtől eltérő kamarai tag könyvvizsgáló vagy könyvvizsgáló cég készítsen jelentést a fenntarthatósági jelentés vagy az összevont (konszolidált) fenntarthatósági jelentés egyes elemeiről, és e jelentést a legfőbb szerv elé terjessze.
 
 ### XI. Fejezet — KÖNYVVEZETÉS, BIZONYLATOLÁS
 
@@ -4222,6 +4247,7 @@ kezeli.
 - i) a 2013/34/EU európai parlamenti és tanácsi irányelvnek a mikro-, kis-, közép- és nagyvállalkozásokra vagy csoportokra vonatkozó méretkritériumok kiigazítása tekintetében történő módosításáról szóló, 2023. október 17-i (EU) 2023/2775 felhatalmazáson alapuló bizottsági irányelv.
 - j) az (EU) 2022/2464 és az (EU) 2024/1760 irányelvnek az egyes fenntarthatósággal kapcsolatos vállalati beszámolási és átvilágítási követelmények tagállamok általi alkalmazásának kezdőnapjai tekintetében történő módosításáról szóló, 2025. április 14-i (EU) 2025/794 európai parlamenti és tanácsi irányelv.
 - k) az egyes irányelveknek az egységes európai hozzáférési pont létrehozása és működése tekintetében történő módosításáról szóló, 2023. december 13-ai (EU) 2023/2864 európai parlamenti és tanácsi irányelv.
+- l) a 2006/43/EK, a 2013/34/EU, az (EU) 2022/2464 és az (EU) 2024/1760 irányelvnek a fenntarthatósággal kapcsolatos egyes vállalati beszámolási követelmények és a fenntarthatósággal kapcsolatos egyes vállalati átvilágítási követelmények tekintetében történő módosításáról szóló, 2026. február 24-ei (EU) 2026/470 európai parlamenti és tanácsi irányelv.
 
 (3) E törvény a 2004/109/EK európai parlamenti és tanácsi irányelvnek az egységes elektronikus beszámolási formátumot meghatározó szabályozástechnikai standardok tekintetében történő kiegészítéséről szóló 2018. december 17-i 2019/815 bizottsági felhatalmazáson alapuló rendeletének végrehajtásához szükséges rendelkezéseket állapít meg.
 
@@ -4440,7 +4466,7 @@ a képesítés megszerzését megelőző számviteli, pénzügyi, ellenőrzési 
   - ac) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt, és
 - b) az adott üzleti évben átlagosan foglalkoztatottak száma meghaladja az 500 főt,
 
-e törvénynek a fenntartható finanszírozás és az egységes vállalati felelősségvállalás ösztönzését szolgáló környezettudatos, társadalmi és szociális szempontokat is figyelembe vevő, vállalati társadalmi felelősségvállalás szabályairól és azzal összefüggő egyéb törvények módosításáról szóló 2023. évi CVIII. törvény (a továbbiakban: Mód2. törvény) által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2024. évben induló üzleti évre alkalmazza.
+e törvénynek a fenntartható finanszírozás és az egységes vállalati felelősségvállalás ösztönzését szolgáló környezettudatos, társadalmi és szociális szempontokat is figyelembe vevő, vállalati társadalmi felelősségvállalás szabályairól és azzal összefüggő egyéb törvények módosításáról szóló 2023. évi CVIII. törvény (a továbbiakban: Mód2. törvény) által megállapított fenntarthatósági jelentésre vonatkozó előírásait a 2024. és a 2025. évben induló üzleti évre alkalmazza.
 
 (97) Az az összevont (konszolidált) éves beszámolót készítő, közérdeklődésre számot tartó gazdálkodónak minősülő anyavállalat, amelynél
 
@@ -4450,49 +4476,25 @@ e törvénynek a fenntartható finanszírozás és az egységes vállalati felel
   - ac) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt, és
 - b) az adott üzleti évben átlagosan foglalkoztatottak száma meghaladja az 500 főt,
 
-e törvénynek a Mód2. törvény által megállapított összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait először a 2024. évben induló üzleti évre alkalmazza.
+e törvénynek a Mód2. törvény által megállapított összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait a 2024. és a 2025. évben induló üzleti évre alkalmazza.
 
-(98) Az a vállalkozó, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladta az alábbi határértéket:
+(98) Az a vállalkozó, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján az éves nettó árbevétel meghaladta a 180 000 millió forintot, és az üzleti évben átlagosan foglalkoztatottak száma meghaladja az 1 000 főt, e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2027. évben induló üzleti évre alkalmazza.
 
-- a) a mérlegfőösszeg a 10 000 millió forintot,
-- b) az éves nettó árbevétel a 20 000 millió forintot,
-- c) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt,
+(98a) Az a (96) bekezdés szerinti vállalkozó, amely megfelel a (98) bekezdésben meghatározott feltételeknek, az e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait a 2026. évben induló üzleti évre is alkalmazza.
 
-e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2027. évben induló üzleti évre alkalmazza.
+(99) Az az összevont (konszolidált) éves beszámolót készítő anyavállalat, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján az éves nettó árbevétel meghaladta a 180 000 millió forintot, és az üzleti évben átlagosan foglalkoztatottak száma meghaladja az 1 000 főt, e törvénynek a Mód2. törvény által megállapított összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait először a 2027. évben induló üzleti évre alkalmazza.
 
-(99) Az az összevont (konszolidált) éves beszámolót készítő anyavállalat, amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladja az alábbi határértékeket:
+(99a) Az a (97) bekezdés szerinti anyavállalat, amely megfelel a (99) bekezdésben foglalt feltételeknek, az e törvénynek a Mód2. törvény által megállapított összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait a 2026. évben induló üzleti évre is alkalmazza.
 
-- a) a mérlegfőösszeg a 10 000 millió forintot,
-- b) az éves nettó árbevétel a 20 000 millió forintot,
-- c) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt,
+(100)
 
-e törvénynek a Mód2. törvény által megállapított összevont (konszolidált) fenntarthatósági jelentésre vonatkozó előírásait először a 2027. évben induló üzleti évre alkalmazza.
+(101)
 
-(100) Az a mikrogazdálkodónak nem minősülő vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták, e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2028. évben induló üzleti évre alkalmazza.
-
-(101) Az az (EU) 575/2013 rendelet 4. cikke (1) bekezdésének 145. pontjában meghatározott kisméretű és nem összetett intézmény,
-
-- a) amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladta az alábbi határértéket:
-  - aa) a mérlegfőösszeg a 10 000 millió forintot,
-  - ab) az éves nettó árbevétel a 20 000 millió forintot,
-  - ac) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt, vagy
-- b) olyan, mikrogazdálkodónak nem minősülő vállalkozás, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták,
-
-e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2028. évben induló üzleti évre alkalmazza.
-
-(102) Az a 2009/138/EK európai parlamenti és tanácsi irányelv 13. cikkének 2. pontjában meghatározott zárt biztosító, és a 2009/138/EK európai parlamenti és tanácsi irányelv 13. cikkének 5. pontjában meghatározott zárt viszontbiztosító,
-
-- a) amelynél az üzleti évet megelőző két – egymást követő – üzleti évben a mérleg fordulónapján a következő három mutatóérték közül bármelyik kettő meghaladta az alábbi határértéket:
-  - aa) a mérlegfőösszeg a 10 000 millió forintot,
-  - ab) az éves nettó árbevétel a 20 000 millió forintot,
-  - ac) az üzleti évben átlagosan foglalkoztatottak száma a 250 főt, vagy
-- b) olyan, mikrogazdálkodónak nem minősülő vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták,
-
-e törvénynek a Mód2. törvény által megállapított fenntarthatósági jelentésre vonatkozó előírásait először a 2028. évben induló üzleti évre alkalmazza.
+(102)
 
 (103) Az uniós tagállam jogának a hatálya alá nem tartozó vállalkozó 95/G. § szerinti leányvállalata, illetve fióktelepe e törvénynek a Mód2. törvény által megállapított 95/G. §-át először a 2028. évben induló üzleti évre alkalmazza.
 
-(104) E törvénynek a Mód2. törvény által megállapított 95/E. § (1) bekezdés a) pontja hatálya alá nem tartozó azon vállalkozó, amelynek átruházható értékpapírjait az Európai Gazdasági Térség valamely államának szabályozott piacán kereskedésre befogadták, dönthet úgy, hogy a 2028. január 1-je előtt kezdődő üzleti évekre vonatkozó üzleti jelentésében nem szerepeltet fenntarthatósági jelentést. Ebben az esetben a vállalkozó az üzleti jelentésében röviden ismerteti, hogy miért nem készített fenntarthatósági jelentést.
+(104)
 
 (105) E törvénynek a Mód2. törvény által megállapított 134/K. §-a a 2030. január 7-e előtt végződő üzleti évre alkalmazható.
 
@@ -4517,6 +4519,10 @@ e törvénynek a Mód2. törvény által megállapított fenntarthatósági jele
 (115) E törvénynek az egyes adótörvények adminisztrációt csökkentő és jogharmonizációs célú módosításáról szóló 2025. évi LXXXIII. törvénnyel megállapított 47. § (10) bekezdését, 73. § (4) bekezdését, 78. § (8) bekezdését a 2025. évben induló üzleti évről készített beszámolóra is alkalmazni lehet.
 
 (116) A pénzügyi közvetítőrendszert érintő törvények módosításáról szóló 2025. évi C. törvénnyel megállapított 154/C. § (1) bekezdése szerinti információknak az egységes európai hozzáférési ponton való hozzáférhetőségét 2028. január 10-étől kell biztosítani.
+
+(117) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 9. § (3) és (4) bekezdését, 95/D. § (1) bekezdés 4. és 7. pontját, 95/E. § (1), (7a)–(7c), (8), (10) és (15) bekezdését, 95/F. § (10), (11) és (13) bekezdését, 95/G. § (1a), (3), (4) és (4a) bekezdését, 95/H. § (1a) bekezdését, 95/I. § (1a) bekezdését, 134/I. § (1) és (8)–(12) bekezdését, 134/J. § (1a) bekezdését, 134/L. § (1a) bekezdését, 154/A. § (4) bekezdését először a 2027. évben induló üzleti évre kell alkalmazni.
+
+(118) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 9. § (3) és (4) bekezdését, 95/D. § (1) bekezdés 4. és 7. pontját, 95/E. § (1), (7a)–(7c), (8), (10) és (15) bekezdését, 95/F. § (10), (11) és (13) bekezdését, 95/G. § (1a), (3), (4) és (4a) bekezdését, 95/H. § (1a) bekezdését, 95/I. § (1a) bekezdését, 134/I. § (1) és (8)–(12) bekezdését, 134/J. § (1a) bekezdését, 134/L. § (1a) bekezdését, 154/A. § (4) bekezdését a 2026. évben induló üzleti évre is alkalmazni lehet.
 
 (119) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 151. § (3) bekezdése hatálybalépését megelőzően kiadott könyvviteli szolgáltatás végzésére jogosító hatósági igazolványok a törvény erejénél fogva érvénytelenné válnak.
 

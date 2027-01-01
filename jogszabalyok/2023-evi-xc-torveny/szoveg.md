@@ -65,9 +65,7 @@ szempontok szerint korlátozható.
 
 6. § (1) Harmadik országbeli állampolgár Magyarországon tartósan
 
-- a) vállalkozási vagy befektetési célból
-  - aa) vendég-önfoglalkoztatóként,
-  - ab) vendégbefektetőként,
+- a) vállalkozási célból vendég-önfoglalkoztatóként,
 - b) munkavégzési célból, mint vendégmunkás
   - ba) szezonális munkavállalás célú tartózkodási engedéllyel,
   - bb) beruházás megvalósítása céljából kiállított munkavállalási célú tartózkodási engedéllyel,
@@ -187,28 +185,9 @@ szabályait kell alkalmazni.
 
 (2) A tartózkodási engedély átvételére jogosító vízum érvénytelen, ha a kiadása alapjául szolgáló tartózkodási engedélyt visszavonták vagy visszavonásának lenne helye.
 
-#### 8. A vendégbefektetői vízum
+#### 8.
 
-16. § (1) A vendégbefektetői vízum száznyolcvan napon belül kilencven napot meghaladó tartózkodásra és többszöri beutazásra, a vendégbefektetői tartózkodási engedély igénylésére jogosít Magyarország területén.
-
-(2) Vendégbefektetői vízumot az a harmadik országbeli állampolgár kaphat,
-
-- a) akinek beutazásához és tartózkodásához magyarországi befektetéseire tekintettel nemzetgazdasági érdek fűződik,
-- b) aki eleget tesz a 17. § (1) bekezdés a), c), d), valamint f)–i) pontjában foglalt feltételeknek, és
-- c) aki úgy nyilatkozik, hogy a (3) bekezdés szerinti befektetések legalább egyikével rendelkezik vagy tervez rendelkezni, a tervezett befektetés esetén pedig
-  - ca) igazolja, hogy a (3) bekezdés szerinti befektetések legalább egyikének megfelelő, törvényes eredetű összeggel rendelkezik, amelynek Magyarország területén rendelkezésre állónak vagy átutalhatónak kell lennie, és
-  - cb) írásbeli kötelezettségvállalást nyújt be arról, hogy vállalja legalább az egyik, a (3) bekezdésben meghatározott összegű és típusú befektetés megvalósítását a vendégbefektetői vízum érvényességi ideje alatt.
-
-(3) A (2) bekezdés a) pontjában és a 22. § (3) bekezdés a) pontjában foglaltak alkalmazásában nemzetgazdasági érdeknek kell tekinteni az alábbi befektetések megvalósítását:
-
-- a) a Magyar Nemzeti Bank által nyilvántartásba vett ingatlanalap által kibocsátott, legalább 250 000 euró összegű befektetési jegy megszerzése, vagy
-- b) legalább 1 000 000 euró értékben, oktatási, tudományos kutatási, művészeti alkotótevékenység támogatása céljából pénzbeli adomány nyújtása valamely közfeladatot ellátó közérdekű vagyonkezelő alapítvány által fenntartott felsőoktatási intézmény részére.
-
-(4) Az idegenrendészeti hatóság a vendégbefektetői vízum iránti kérelemről Magyarország közrendje, közbiztonsága, nemzetbiztonsága védelme érdekében Magyarország rendvédelmi szerveinek és nemzetbiztonsági szolgálatainak véleményét kéri.
-
-(5) A vendégbefektetői vízum érvényességi ideje hat hónap. Ha az úti okmány érvényességi ideje rövidebb mint 6 hónap, akkor az engedélyezett tartózkodás időtartamát úgy kell megállapítani, hogy a harmadik országbeli állampolgár úti okmánya az engedélyezett tartózkodás lejártakor még legalább 30 napig érvényes legyen.
-
-(6) A vendégbefektetői vízum érvénytelen, ha a vendégbefektetői tartózkodási engedélyt kiadták.
+#### 16. §
 
 ### II. Fejezet — ÁLTALÁNOS SZABÁLYOK
 
@@ -246,13 +225,13 @@ szabályait kell alkalmazni.
 
 18. § (1) Az érvényes tartózkodási vízummal rendelkező harmadik országbeli állampolgár a vízumban foglalt tartózkodási idő lejártát követően Magyarország területén történő tartózkodásra – ha törvény másként nem rendelkezik – tartózkodási engedéllyel jogosult.
 
-(2) A vendégbefektetői tartózkodási engedély és a vendégbefektetői tartózkodási engedélyhez kapcsolódó családi együttélés biztosítása célú tartózkodási engedély kivételével a tartózkodási engedély érvénytelen, ha a harmadik országbeli állampolgár a tartózkodási engedély kiadásának engedélyezését követő három hónapon belül nem utazik be Magyarországra és az engedélyezett tartózkodását nem kezdi meg.
+(2) A tartózkodási engedély érvénytelen, ha a harmadik országbeli állampolgár a tartózkodási engedély kiadásának engedélyezését követő három hónapon belül nem utazik be Magyarországra és az engedélyezett tartózkodását nem kezdi meg.
 
 19. § (1) Tartózkodási engedélyt – ha törvény másként nem rendelkezik – az a harmadik országbeli állampolgár kaphat, aki eleget tesz a 17. § (1) bekezdés a) pontjában, valamint c)–i) pontjában foglalt feltételeknek.
 
 (2) A tartózkodási engedély meghosszabbítása, továbbá ismételt kiadása iránti kérelem esetén tartózkodási engedélyt az a harmadik országbeli állampolgár kaphat, aki az (1) bekezdésben foglaltakon túl rendelkezik érvényes tartózkodási engedéllyel, és – jogszabályban meghatározott esetben és módon – teljesíti a társadalmi együttélési feltételeket.
 
-(3) A tartózkodási engedély meghosszabbítása – a vendégbefektetői tartózkodási engedély és a vendégbefektetői tartózkodási engedélyhez kapcsolódó családi együttélés biztosítása célú tartózkodási engedély meghosszabbítása kivételével – az e törvényben meghatározott feltételek teljesítése esetén is kizárólag akkor engedélyezhető, amennyiben a tartózkodási engedély meghosszabbítása iránti kérelem benyújtását megelőzően a harmadik országbeli állampolgár tartózkodási engedéllyel történő magyarországi tartózkodása a bármely száznyolcvan napon belül a kilencven napot meghaladta.
+(3) A tartózkodási engedély meghosszabbítása az e törvényben meghatározott feltételek teljesítése esetén is kizárólag akkor engedélyezhető, amennyiben a tartózkodási engedély meghosszabbítása iránti kérelem benyújtását megelőzően a harmadik országbeli állampolgár tartózkodási engedéllyel történő magyarországi tartózkodása a bármely száznyolcvan napon belül a kilencven napot meghaladta.
 
 (4) A (2) bekezdés alkalmazása során a tartózkodási engedély akkor tekinthető érvényesnek, ha a visszavonására irányuló eljárás nincs folyamatban.
 
@@ -315,56 +294,9 @@ szabályait kell alkalmazni.
 
 (8) A vendég-önfoglalkoztató nemzeti tartózkodási kártyát nem kaphat.
 
-#### 13. A vendégbefektető
+#### 13.
 
-22. § (1) A vendégbefektetői tartózkodási engedély olyan tartózkodási engedély, amely a birtokosát feljogosítja a Magyarország területén történő tartózkodásra és arra, hogy jogszabály szerint önállóan, ellenérték fejében végezhető tevékenységet folytasson vagy gazdasági társaság, szövetkezet vagy egyéb – jövedelemszerzési céllal létrejött – jogi személy vezető tisztségviselőjeként végezze tevékenységét.
-
-(2) A vendégbefektetői tartózkodási engedély, valamint az ahhoz kapcsolódó családi együttélés céljából kiadott tartózkodási engedély a birtokosát a foglalkoztatásra irányuló jogviszonya alapján, ellenérték fejében, más részére, illetve irányítása alatt történő tényleges munkavégzésre jogosítja fel, a harmadik országbeli állampolgár korlátozás nélkül jogosult a magyarországi munkavégzésre.
-
-(3) Vendégbefektetői tartózkodási engedélyt az a harmadik országbeli állampolgár kaphat,
-
-- a) akinek beutazásához és tartózkodásához magyarországi befektetéseire tekintettel nemzetgazdasági érdek fűződik,
-- b) aki eleget tesz a 17. § (1) bekezdés a), c)–e), h) és i) pontjában foglalt feltételeknek, és
-- c) aki – a (4) bekezdésben foglaltak kivételével – rendelkezik érvényes vendégbefektetői vízummal.
-
-(4) Vendégbefektetői tartózkodási engedélyt az a (3) bekezdés a) és b) pontjában foglaltakat teljesítő harmadik országbeli állampolgár is kaphat, aki az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő harmadik ország állampolgáraként jogszerűen tartózkodik Magyarország területén, valamint igazolja a 16. § (2) és (3) bekezdésében foglalt feltételeket.
-
-(5) A vendégbefektetői tartózkodási engedély iránti kérelmet a harmadik országbeli állampolgár a vendégbefektetői vízummal vagy az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő harmadik ország állampolgáraként jogszerűen Magyarország területére történő első belépését követően, legkésőbb 30 napon belül az illetékes idegenrendészeti hatóságnál vagy az idegenrendészeti ügyindítási elektronikus felületen keresztül terjeszti elő a (7) bekezdésben foglaltak figyelembevételével.
-
-(6) A vendégbefektetői tartózkodási engedély érvényességi ideje legfeljebb tíz év, amely kizárólag ugyanezen célból legfeljebb tíz évvel hosszabbítható meg. A vendégbefektetői tartózkodási engedély érvényességi ideje meghaladhatja a kérelmező úti okmányának az érvényességi idejét.
-
-(7) A harmadik országbeli állampolgár a vendégbefektetői tartózkodási engedély kiadása iránti kérelmének (5) bekezdés szerinti benyújtását követően erre vonatkozó hiánypótlásra történő külön felhívás nélkül, a vendégbefektetői vízum érvényességének ideje alatt vagy az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő harmadik ország állampolgáraként jogszerűen Magyarország területére történő első belépését követő hat hónapon belül – az idegenrendészeti ügyindítási elektronikus felületen keresztül a vendégbefektetői tartózkodási engedély iránti kérelemhez hiánypótlásként mellékelve – köteles igazolni, hogy a 16. § (2) bekezdés c) pontja szerinti nyilatkozata alapján vállalt valamely befektetést teljesítette. Az idegenrendészeti hatóság a befektetéssel kapcsolatos igazolás elmulasztására való tekintettel az eljárást a vendégbefektetői vízum érvényességének ideje alatt nem szüntetheti meg.
-
-(8) A 16. § (2) bekezdés c) pontjában meghatározott befektetés (7) bekezdés szerinti határidőn belüli teljesítésének igazolását az idegenrendészeti hatóság külön feladat- és hatáskörrel rendelkező szervezeti egysége vizsgálja.
-
-(9) A harmadik országbeli állampolgárnak legalább öt évig a 16. § (3) bekezdés a) pontjában foglaltak teljesítéséhez olyan ingatlanalap által kibocsátott befektetési jegyet kell közvetlenül jegyeznie és azzal folyamatosan rendelkeznie, amely ingatlanalapnak
-
-- a) nettó eszközértéke legalább 40%-át Magyarországon megvalósuló, lakás funkciójú ingatlanba történő befektetések teszik ki, és
-- b) ingatlan-alapkezelője a védelmi és biztonsági célú beszerzésekről szóló 2016. évi XXX. törvény (a továbbiakban: Vbt.) szerinti minősített piaci szereplők jegyzékén szerepel.
-
-(9a) Az ingatlan-alapkezelőnek a minősített piaci szereplők jegyzékére történő felvételekor rendelkeznie kell olyan ingatlanalappal, amelyben a lakás funkciójú ingatlanok tekintetében az ingatlanalap nettó eszközértékét – a (9b) bekezdésben foglaltak kivételével – legalább 40%-ban kizárólag használatbavételi engedéllyel rendelkező lakás funkciójú ingatlanok teszik ki.
-
-(9b) A (9a) bekezdésben foglalt feltételeknek már megfelelt ingatlan-alapkezelő a 40%-os nettó eszközértékre vetített minimum limitbe a (9a) bekezdésben meghatározottakon túl egyéb, a Kormány rendeletében meghatározott lakás funkciójú ingatlanba történő befektetéseket is beszámíthat.
-
-(10) Az ingatlan-alapkezelő a Vbt. 118. §-a szerint kezdeményezheti előzetes minősítését. A minősítésre, valamint a jegyzékkel kapcsolatos eljárásra a Vbt. szabályait kell alkalmazni azzal, hogy ebben az esetben az Alkotmányvédelmi Hivatal jár el.
-
-(10a) A (9) és (10) bekezdés alapján olyan ingatlan-alapkezelő járhat el, amely a kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi tárgyú törvények módosításáról szóló 2014. évi XVI. törvény (a továbbiakban: Kbftv.) szerinti alternatív befektetési alapkezelőnek minősül (ABAK), és amely olyan alternatív befektetési alapot (a továbbiakban: ABA) jogosult kezelni, amelyben a kezelt eszközök értéke
-
-- a) meghaladja összesen a 100 millió euró küszöbértéket (beleértve a tőkeáttétel útján létrejött eszközöket is), vagy
-- b) meghaladja összesen az 500 millió euró küszöbértéket, amennyiben az ABA portfóliói olyan ABA-kból állnak, amelyek nem tőkeáttétellel finanszírozottak, és amelyek esetében az egyes ABA-kba történő eredeti befektetés időpontját követő öt éven belül nem gyakorolhatók visszaváltási jogok.
-
-(10b) A (10a) bekezdésben foglaltakon túl olyan alapkezelő is eljárhat, amely a Kbftv. szerinti befektetési alapkezelőnek minősülve olyan ingatlanalapot is kezel, amelyben a kezelt eszközök értéke összesen meghaladja a 600 millió euró küszöbértéket.
-
-(11)
-
-(12) A vendégbefektetői tartózkodási engedéllyel rendelkező harmadik országbeli állampolgár, ha a (7) bekezdés szerinti igazolásának alapjául szolgáló adataiban a vendégbefektetői tartózkodási engedély érvényességi ideje alatt változás áll be, köteles azt a változás bekövetkezésétől számított öt napon belül az idegenrendészeti ügyindítási elektronikus felületen keresztül bejelenteni.
-
-(13) A vendégbefektetői tartózkodási engedély (6) bekezdés szerinti meghosszabbítása – a 19. § (3) bekezdésében foglaltak kivételével a törvényben meghatározott egyéb feltételek teljesítése esetén – akkor engedélyezhető, ha
-
-- a) a harmadik országbeli állampolgár a 16. § (3) bekezdés a) pontja szerinti befektetéssel a kérelem benyújtásának időpontjában rendelkezik, vagy
-- b) a vendégbefektetői tartózkodási engedély kiadásának alapját a 16. § (3) bekezdés b) pontja szerinti befektetés képezte.
-
-(14) A vendégbefektetői tartózkodási engedéllyel rendelkező harmadik országbeli állampolgár 71. § (2) bekezdése szerinti családtagja e törvény szerint utazhat be és tartózkodhat Magyarországon.
+#### 22. §
 
 ### IV. Fejezet — A VENDÉGMUNKÁS
 
@@ -948,7 +880,7 @@ kíván Magyarország területén tartózkodni.
 
 (3) Nem kaphat Fehér Kártyát
 
-- a) az a harmadik országbeli állampolgár, aki megfelel a vendég-önfoglalkoztatás célú tartózkodási engedély, a vendégbefektetői tartózkodási engedély, a beruházás megvalósítása céljából kiállított munkavállalási célú tartózkodási engedély, a foglalkoztatási célú tartózkodási engedély, a vendégmunkás-tartózkodási engedély, a Nemzeti Kártya, a Magyar Kártya vagy a Vállalati Kártya kiadására vonatkozó feltételeknek,
+- a) az a harmadik országbeli állampolgár, aki megfelel a vendég-önfoglalkoztatás célú tartózkodási engedély, a beruházás megvalósítása céljából kiállított munkavállalási célú tartózkodási engedély, a foglalkoztatási célú tartózkodási engedély, a vendégmunkás-tartózkodási engedély, a Nemzeti Kártya, a Magyar Kártya vagy a Vállalati Kártya kiadására vonatkozó feltételeknek,
 - b) az, aki tanulmányok folytatása célú tartózkodási engedéllyel rendelkezik vagy a tanulmányai részeként rövid távú, felügyelt szakmai gyakorlaton vesz részt,
 - c) a 96/71/EK európai parlamenti és tanácsi irányelv hatálya alá tartozó az a harmadik országbeli állampolgár, aki Magyarország területén kiküldetésben tartózkodik,
 - d) az a harmadik országbeli állampolgár, aki a menekültügyi hatóságtól menekültkénti elismerését kérte, vagy a menekültügyi hatóságtól ideiglenes vagy kiegészítő védelmet kért,
@@ -1033,9 +965,9 @@ kíván Magyarország területén tartózkodni.
 
 (2) Az idegenrendészetért és menekültügyért felelős miniszter nemzeti érdekből tartózkodási engedélyt adhat annak a harmadik országbeli állampolgárnak is, akinek célja, hogy a foglalkoztatásra irányuló jogviszonya alapján, ellenérték fejében, más részére, illetve irányítása alatt tényleges munkát végezzen.
 
-(3) Az idegenrendészetért és menekültügyért felelős miniszter a nemzeti érdekből kiállított tartózkodási engedély kiállítására irányuló eljárása során Magyarország gazdasági, nemzetpolitikai, tudományos, kulturális és sport érdekét veheti figyelembe.
+(3) Az idegenrendészetért és menekültügyért felelős miniszter a nemzeti érdekből kiállított tartózkodási engedély kiállítására irányuló eljárása során Magyarország gazdasági, magyarságpolitikai, tudományos, kulturális és sport érdekét veheti figyelembe.
 
-(4) A nemzetpolitikai érdek fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter a Kormány rendeletében meghatározott szakhatóság bevonásával dönt.
+(4) A magyarságpolitikai érdek fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter a Kormány rendeletében meghatározott szakhatóság bevonásával dönt.
 
 (5) Magyarország gazdasági, tudományos, kulturális és sport érdekének fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter kormányhatározatban kijelölt testület véleményét kéri ki. A testület véleménye az idegenrendészetért és menekültügyért felelős minisztert nem köti.
 
@@ -1174,7 +1106,7 @@ rendelkezik.
 - a) – a b)–d) pontban meghatározott esetek kivételével – legfeljebb három év, amely alkalmanként legfeljebb három évvel meghosszabbítható,
 - b) legfeljebb négy év, amely alkalmanként legfeljebb négy évvel meghosszabbítható, ha a családegyesítő EU Kék Kártyával vagy Vállalati Kártyával rendelkezik,
 - c) legfeljebb öt év, amely alkalmanként legfeljebb öt évvel meghosszabbítható, ha a családegyesítő magyar állampolgár vagy a 87. § (1) bekezdés b) pontja alapján kiadott EK letelepedési engedéllyel vagy EU tartózkodási kártyával rendelkezik,
-- d) legfeljebb 10 év, amely alkalmanként legfeljebb 10 évvel meghosszabbítható, ha a családegyesítő vendégbefektetői tartózkodási engedéllyel rendelkezik.
+- d)
 
 (2) A családi együttélés biztosítása céljából kiadott tartózkodási engedély érvényességi ideje nem haladhatja meg a családegyesítő tartózkodási engedélyének az érvényességi idejét. Ha a családegyesítő EU Kék Kártyával rendelkezik, a családi együttélés biztosítása céljából kiadott tartózkodási engedély érvényességi ideje megegyezik a családegyesítő EU Kék Kártyájának az érvényességi idejével.
 
@@ -1358,9 +1290,9 @@ rendelkezik.
 
 85. § (1) Nemzeti érdek fennállása esetén a harmadik országbeli állampolgár az idegenrendészetért és menekültügyért felelős miniszter döntése alapján a 75. § (1) bekezdésében foglalt feltételek hiányában, valamint az e Fejezetben meghatározott feltételek hiányában is kaphat nemzeti tartózkodási kártyát.
 
-(2) Az idegenrendészetért és menekültügyért felelős miniszter nemzeti érdekből kiállított nemzeti tartózkodási kártya kiállítására irányuló eljárása során Magyarország gazdasági, nemzetpolitikai, tudományos, kulturális és sport érdekét veheti figyelembe.
+(2) Az idegenrendészetért és menekültügyért felelős miniszter nemzeti érdekből kiállított nemzeti tartózkodási kártya kiállítására irányuló eljárása során Magyarország gazdasági, magyarságpolitikai, tudományos, kulturális és sport érdekét veheti figyelembe.
 
-(3) A nemzetpolitikai érdek fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter a Kormány rendeletében meghatározott szakhatóság bevonásával dönt.
+(3) A magyarságpolitikai érdek fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter a Kormány rendeletében meghatározott szakhatóság bevonásával dönt.
 
 (4) Magyarország gazdasági, tudományos, kulturális és sport érdekének fennállása tekintetében az idegenrendészetért és menekültügyért felelős miniszter kormányhatározatban kijelölt testület véleményét kéri ki. A testület véleménye az idegenrendészetért és menekültügyért felelős minisztert nem köti.
 
@@ -2631,7 +2563,7 @@ az eljáró idegenrendészeti hatóság legfeljebb negyvenöt napos határidőve
 - g) a szakértői vélemény elkészítésének időtartama,
 - h) az előállítási vagy visszatartási időben küldött megkeresés kivételével a hatósági megkeresés vagy a döntés postára adásának napjától annak kézbesítéséig terjedő időtartam, valamint a hirdetményi közlés időtartama,
 - i) a tényállás tisztázása érdekében más szerv vagy szervezeti egység megkeresése esetén az ellenőrzés lefolytatása iránti kérelem megküldésének napjától az ellenőrzés eredményéről történő tájékoztatásnak az idegenrendészeti hatóság részére történő megérkezéséig tartó időtartam.
-- j) a vendégbefektetői tartózkodási engedély kiadása esetén a kérelem benyújtása és a 16. § (2) bekezdés c) pontja szerinti nyilatkozat alapján vállalt befektetés teljesítéséről szóló igazolás 22. § (7) bekezdése szerinti benyújtása, illetve ennek elmaradása esetén a 22. § (7) bekezdés szerinti igazolás benyújtásra nyitva álló határidő között eltelt időtartam.
+- j)
 
 (4) A fellebbezés elbírálására jogosult idegenrendészeti hatóság és a felügyeleti szerv eljárása esetén, valamint a megismételt eljárásban az ügyintézési határidő az ügy összes iratának az eljárásra jogosult hatósághoz érkezését követő napon kezdődik. Az idegenrendészeti hatóság a felügyeleti szerv erre irányuló felhívására köteles az iratokat felterjeszteni.
 
@@ -3291,19 +3223,11 @@ a végrehajtási kifogás elbírálására jogosult hatóság a döntést megsem
 
 (2) A vízumkiadásra feljogosított magyar diplomáciai vagy konzuli képviselet más schengeni állam nevében is kiadhat vízumot.
 
-#### 144/A. A vendégbefektetői vízummal kapcsolatos különös eljárási szabályok
+#### 144/A.
 
-224/A. § A vendégbefektetői vízumot vissza kell vonni, ha a harmadik országbeli állampolgár
+#### 224/A. §
 
-- a) esetében megállapítható a 17. § (1) bekezdés h)–i) pontjában foglalt valamely feltétel fennállása,
-- b) a vízum megszerzése érdekében az eljáró hatósággal hamis adatot, valótlan tényt közölt, vagy az eljáró hatóságot megtévesztette.
-
-224/B. § A vendégbefektetői vízum kiadását – ha e törvény másként nem rendelkezik – meg kell tagadni, ha
-
-- a) a harmadik országbeli állampolgár nem felel meg a 17. § (1) bekezdés a), c), d) pontjában, valamint f)–i) pontjában foglalt valamely feltételnek,
-- b) a harmadik országbeli állampolgár a vízum megszerzése érdekében az eljáró hatósággal hamis adatot, valótlan tényt közölt, vagy az eljáró hatóságot megtévesztette,
-- c) a rendelkezésre álló adatok és tények alapján valószínűsíthető, hogy a harmadik országbeli állampolgár nem valósítja meg a 16. § (2) bekezdés c) pontjában vállalt befektetést, vagy
-- d) a rendelkezésre álló adatok alapján a 16. § (2) bekezdés c) pontjában vállalt befektetés megvalósításának jogi akadálya van.
+#### 224/B. §
 
 #### 145. Tartózkodási engedély iránti kérelem benyújtása Magyarország területén
 
@@ -3314,7 +3238,7 @@ a végrehajtási kifogás elbírálására jogosult hatóság a döntést megsem
 - c) a vendég-önfoglalkoztatás célú tartózkodási engedély kiadása iránti kérelmet
   - ca) az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő állam állampolgáraként első alkalommal nyújtja be, vagy
   - cb) az érvényes vendég-önfoglalkoztatás célú tartózkodási engedélye birtokában – amivel az e törvény által engedett, meghosszabbítással együtt számított maximális tartózkodási idő lejárna –, a tartózkodási engedély érvényességi idejének lejártát megelőzően legfeljebb negyven nappal nyújtja be,
-- d) a Magyarország területén jogszerűen tartózkodó harmadik országbeli állampolgár vendégbefektetői tartózkodási engedély kiadása iránti kérelmet nyújt be,
+- d)
 - e) a foglalkoztatási célú tartózkodási engedély kiadása iránti kérelmet
   - ea) az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő állam állampolgáraként első alkalommal nyújtja be, vagy
   - eb) az érvényes foglalkoztatási célú tartózkodási engedélye birtokában – amivel az e törvény által engedett, meghosszabbítással együtt számított maximális tartózkodási idő lejárna –, a tartózkodási engedély érvényességi idejének lejártát megelőzően legfeljebb negyven nappal nyújtja be,
@@ -3347,23 +3271,7 @@ a végrehajtási kifogás elbírálására jogosult hatóság a döntést megsem
 
 (2) Az (1) bekezdésben foglaltaktól eltérően, nemzetközi kötelezettség teljesítése céljából, halaszthatatlan humanitárius okból vagy nemzeti érdekből a SIS figyelmeztető jelzés hatálya alatt álló harmadik országbeli állampolgár tartózkodási engedélyt kaphat, illetve a részére kiadott tartózkodási engedélyt nem kell visszavonni.
 
-227. § (1) A vendégbefektetői tartózkodási engedély kiadását, illetve a meghosszabbítását meg kell tagadni a 226. § (1) bekezdés b), c) és e) pontjában meghatározott eseteken túl akkor is, ha
-
-- a) a harmadik országbeli állampolgár nem teljesíti a 17. § (1) bekezdés a), c), d), f)–i) pontjában foglalt feltételeket,
-- b) a harmadik országbeli állampolgár a vendégbefektetői vízum kiadását követően úgy nyilatkozik, hogy a 16. § (2) bekezdés c) pontja szerint vállalt befektetést nem valósítja meg, vagy a rendelkezésre álló adatok és tények alapján valószínűsíthető, hogy nem valósítja meg,
-- c) a 16. § (2) bekezdés c) pontja szerint vállalt befektetés teljesítésére meghatározott 22. § (7) bekezdése szerinti határidő eredménytelenül telt el,
-- d) meghosszabbítás esetén a harmadik országbeli állampolgár nem teljesítette a 22. § (13) bekezdésében foglaltakat.
-
-(2)
-
-(2a)
-
-(3) A vendégbefektetői tartózkodási engedélyt vissza kell vonni
-
-- a) az (1) bekezdés a)–c) pontjában meghatározott esetekben, vagy
-- b) ha a rendelkezésre álló adatok és tények alapján valószínűsíthető, hogy a 16. § (2) bekezdés c) pontja szerint vállalt befektetés az e törvényben meghatározott időtartamban nem áll fenn.
-
-(4)
+#### 227. §
 
 228. § (1) Szezonális munkavállalás céljából a tartózkodási engedély kiadását meg kell tagadni a 226. § (1) bekezdés a)–c) és e) pontjában meghatározott eseteken túl akkor is, ha a harmadik országbeli állampolgár
 
@@ -3695,7 +3603,7 @@ szerinti állam vonatkozásában.
   - ce) nem;
   - cf) anyja születési családi és utóneve (utónevei);
   - cg) állampolgárság (állampolgárságok) vagy hontalan státusz;
-- d)
+- d) uniós információs rendszerek: az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja szerinti információs rendszerek;
 - e) Vízuminformációs Rendszer: a 2004/512/EK tanácsi határozattal létrehozott vízuminformációs rendszer;
 - f) Vízumkódex: a 810/2009/EK európai parlamenti és tanácsi rendelet.
 
@@ -3962,7 +3870,16 @@ vonatkozásában közhiteles nyilvántartásnak minősül.
 
 #### 265. §
 
-#### 266. §
+266. § (1) Az idegenrendészeti hatóság az uniós információs rendszerekben tárolt adatokkal történő összevetés céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából a harmadik országbeli állampolgár arcképmását és ujjnyomatát rögzítheti.
+
+(2) Az idegenrendészeti hatóság az (1) bekezdésben meghatározott célból rögzített arcképmást és ujjnyomatadatot kizárólag az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a keresés elvégzéséhez, annak befejezéséig kezelheti, ezt követően haladéktalanul törli.
+
+(3) Az idegenrendészeti hatóság a vízum és tartózkodási engedély iránti kérelmek vizsgálata során a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 11. pontja szerinti biometrikus adatok közül
+
+- a) az arcképmásnak az arcképelemző tevékenységet végző szerv, illetve
+- b) az ujjnyomatnak a bűnügyi nyilvántartási rendszerről, az Európai Unió tagállamainak bíróságai által magyar állampolgárokkal szemben hozott ítéletek nyilvántartásáról, valamint a bűnügyi és rendészeti biometrikus adatok nyilvántartásáról szóló törvény szerinti szakértői nyilvántartó szerv
+
+részére történő megküldésével összehasonlítást kezdeményezhet a biometrikus adatok elemzése érdekében.
 
 267. § (1) Az idegenrendészeti hatóság a nemzetközi szerződésekben vállalt kötelezettségek teljesítése céljából a Magyarországon őrizetbe vett vagy személyi szabadságában bármely más módon korlátozott, továbbá a rendkívüli eseményekben (haláleset, súlyos sérüléssel járó baleset stb.) érintett harmadik országbeli állampolgár következő adatait kezeli:
 
@@ -4200,11 +4117,7 @@ részére adatot szolgáltat.
 
 (4) Felhatalmazást kap a Kormány, hogy rendeletben szabályozza az uniós információs rendszerek és az Europol-adatok interoperabilitását biztosító keretek alkalmazásának részletes szabályait, beleértve az interoperabilitás során eljáró idegenrendészeti és vízumkiadó hatóságokat és azok interoperabilitással érintett egyes feladatait.
 
-(5) Felhatalmazást kap a Kormány, hogy rendeletben
-
-- a) szabályozza a vendégbefektetői vízum igénylésének eljárási szabályait,
-- b) meghatározza a vendégbefektetői vízumra és vendégbefektetői tartózkodási engedélyre való jogosultsághoz megvalósítandó befektetések teljesítésének, valamint ezen befektetések teljesítése igazolásának feltételeit és eljárási szabályait.
-- c) meghatározza az ingatlanalap nettó eszközértékébe beszámítható lakás funkciójú ingatlanba történő befektetések részletszabályait.
+(5)
 
 (6) Felhatalmazást kap a Kormány, hogy a nemzeti tartózkodási kártya és az EU tartózkodási kártya kiadásával, továbbá a tartózkodási engedély meghosszabbításával és ismételt kiadásával összefüggésben a társadalmi együttélési feltételek fennállásának igazolására szolgáló kulturális ismereti vizsga, a kulturális ismereti vizsgával kapcsolatban fizetendő díj, valamint a vizsgakötelezettség keletkezésének és a vizsgakötelezettség alóli mentességnek a részletszabályait rendeletben állapítsa meg, továbbá a társadalmi együttélési feltételek teljesítésének vizsgálatára jogosult szervet rendeletben jelölje ki.
 
@@ -4361,9 +4274,42 @@ nem nyújtható be.
 
 290. § Az e törvény hatálybalépése időpontjában a nyilvántartásban szereplő minősített munkaerő-kölcsönző a kormányhivatal felhívására köteles a 34. § (2) bekezdése szerinti regisztrációs díj befizetésére. Ezt követően a foglalkoztatási díj fizetési kötelezettségre a 34. § (4) bekezdésében foglaltak alkalmazandók.
 
-290/A. § (1) A kritikus szervezetek ellenálló képességéről szóló 2024. évi LXXXIV. törvény (a továbbiakban: Módtv.) hatálybalépése előtt véglegesen el nem bírált vendégbefektetői vízum és vendégbefektetői tartózkodási engedély iránti kérelemmel kapcsolatos eljárásban a Módtv. rendelkezéseit kell alkalmazni.
+290/A. § (1) A 2026. december 31-ig véglegesen el nem bírált
 
-(2) A Módtv. hatályba lépése előtt benyújtottnak minősül a vendégbefektetői tartózkodási engedély iránti kérelem, ha a kérelem díját a harmadik országbeli állampolgár megfizette.
+- a) vendégbefektetői vízum kiadása,
+- b) vendégbefektetői tartózkodási engedély kiadása vagy meghosszabbítása
+
+iránti kérelemmel kapcsolatos eljárásban a 2026. december 31-én hatályos szabályokat kell alkalmazni.
+
+(2) Az (1) bekezdés szerinti kérelem akkor minősül benyújtott kérelemnek, ha a kérelem igazgatási szolgáltatási díját a harmadik országbeli állampolgár 2026. december 31-ig megfizette.
+
+(3) A 2027. január 1. előtt kiadott vendégbefektetői vízum és a 2027. január 1. előtt kiadott vendégbefektetői tartózkodási engedély az érvényességi idején belül a benne foglaltak szerint tartózkodásra jogosít azzal, hogy
+
+- a) a vendégbefektetői tartózkodási engedély nem hosszabbítható meg,
+- b) a vendégbefektetői tartózkodási engedélyhez kapcsolódó családi együttélés biztosítása célú tartózkodási engedély legfeljebb 10 évig érvényes, ezen túl nem hosszabbítható meg.
+
+(4) 2027. január 1-től vendégbefektetői tartózkodási engedély iránti kérelmet érvényes vendégbefektetői vízum birtokában a 2026. december 31-én hatályos 22. § (5) bekezdése alapján lehet benyújtani, és a kérelemmel kapcsolatos eljárásban a 2026. december 31-én hatályos szabályokat kell alkalmazni.
+
+(5) Az (1) bekezdés b) pontja vagy (4) bekezdés alapján kiadott vendégbefektetői tartózkodási engedély nem hosszabbítható meg.
+
+(6) Az (1) bekezdés b) pontja vagy a (4) bekezdés alapján kiadott vendégbefektetői tartózkodási engedélyhez kapcsolódó családi együttélés biztosítása célú tartózkodási engedély legfeljebb 10 évig érvényes, ezen túl nem hosszabbítható meg.
+
+(7) Az (1) bekezdés a) pontja alapján kérelmezett vendégbefektetői vízum iránti kérelem elbírálása során a 2026. december 31-én hatályos 16. §-t alkalmazni kell.
+
+(8) Az (1) bekezdés b) pontja vagy a (4) bekezdés alapján kérelmezett vendégbefektetői tartózkodási engedély iránti kérelem elbírálása során a 2026. december 31-én hatályos 22. §-t alkalmazni kell.
+
+(9) 2027. január 1-től a Magyarország területén jogszerűen tartózkodó, az (EU) 2018/1806 európai parlamenti és tanácsi rendelet II. mellékletében szereplő harmadik ország állampolgára nem nyújthat be vendégbefektetői tartózkodási engedély iránti kérelmet.
+
+(10) A vendégbefektetői vízumot vissza kell vonni, ha a harmadik országbeli állampolgár
+
+- a) nem teljesíti a 17. § (1) bekezdés h)–i) pontjában foglalt valamely feltételt,
+- b) a vízum megszerzése érdekében az eljáró hatósággal hamis adatot, valótlan tényt közölt, vagy az eljáró hatóságot megtévesztette.
+
+(11) A vendégbefektetői tartózkodási engedély visszavonására a 2026. december 31-én hatályos szabályokat kell alkalmazni.
+
+(12) A vendégbefektetői tartózkodási engedélyhez kapcsolódó családi együttélés biztosítása célú tartózkodási engedélyt a 226. § (1) bekezdés a)–d) pontjában meghatározott esetben vissza kell vonni.
+
+(13) A 2027. január 1. előtt kiadott, valamint az (1) bekezdés b) pontja vagy a (4) bekezdés alapján kiadott vagy meghosszabbított vendégbefektetői tartózkodási engedély, továbbá az ezekhez kapcsolódó – 2027. január 1. előtt vagy azt követően kiadott, illetve meghosszabbított – családi együttélés biztosítása célú tartózkodási engedély birtokosa az engedély érvényességi ideje alatt jogosult a magyarországi munkavégzésre. E jogosultságra a 2026. december 31-én hatályos 22. § (2) bekezdését kell alkalmazni.
 
 #### 156. Sarkalatossági záradék
 
@@ -4787,9 +4733,9 @@ végrehajtásához szükséges rendelkezéseket állapít meg.
 
 #### 393. §
 
-#### 227.
+#### 227. A határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény módosítása
 
-#### 394. §
+394. § Nem lép hatályba a határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény 21–24. §-a.
 
 #### 228.
 

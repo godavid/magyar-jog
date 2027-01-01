@@ -404,13 +404,7 @@ Magyarország kiegyensúlyozott területi fejlődése, az ország térségeit je
 
 (3) A támogatások adataira vonatkozó nyilvántartás és a minisztériumok területi értékelései alapján a területfejlesztésért felelős miniszter – a kormányzati területfejlesztési feladatokért felelős szerv előkészítése mellett – jelentést nyújt be a Kormánynak arról, hogy a központi támogatások a területfejlesztési politika céljaival mennyire voltak összhangban.
 
-17. § (1) Az átfogó területfejlesztési politika megvalósításának érvényesítésére a területi kohézió erősítése, a fejlettségben mutatkozó területi különbségek mérséklése, a térségi versenyképesség javítása, a fenntartható fejlődés feltételeinek megteremtése, az innováció térbeli terjedése, valamint a közszolgáltatásokhoz való egyenlő hozzáférés elősegítése érdekében Területfejlesztési Alap (a továbbiakban: Alap) jön létre, amely pénzügyi támogatást biztosít a 2. §-ban rögzített célkitűzések megvalósításához.
-
-(2) Ha a Kormány a területi felzárkózás elősegítése céljából a Területfejlesztési Alap elnevezésű fejezeti kezelésű előirányzat terhére támogatást nyújt, a fejezetet irányító szerv vezetője az államháztartásról szóló törvényben meghatározott tárgyévi és költségvetési éven túli kötelezettségvállalási szabályoktól eltérően – a Kormány egyedi határozatában adott felhatalmazása alapján – kötelezettséget vállalhat.
-
-(3) A Kormány (2) bekezdés szerinti felhatalmazása a tárgyévi és a költségvetési éven túli kötelezettségek együttes összegét tartalmazza.
-
-(4) A Kormány által adott felhatalmazás kiterjedhet az Alappal érintett feladatok előkészítésére is.
+#### 17. §
 
 #### 12. Szabad vállalkozási zónák és ipari parkok működése
 
@@ -660,7 +654,7 @@ rendeletben állapítsa meg.
 (3) Felhatalmazást kap a területfejlesztésért felelős miniszter, hogy
 
 - a) a területfejlesztési tervezési tevékenység szabályait, valamint
-- b) az Alapból finanszírozott programok végrehajtási rendszerének kialakítását
+- b)
 
 rendeletben állapítsa meg.
 

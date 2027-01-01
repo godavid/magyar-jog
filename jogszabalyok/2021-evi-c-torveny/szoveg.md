@@ -1184,7 +1184,7 @@ bejegyzésére, módosítására, törlésére irányul;
 - 4a. az általános rendőrségi feladatok ellátására létrehozott szerv a Rendőrségről szóló 1994. évi XXXIV. törvény 1. § (2) bekezdés 15a. pontjában meghatározott feladata, valamint személyvédelmi és létesítménybiztosítási feladatai ellátása érdekében kéri,
 - 5. a helyi önkormányzatok vagy társulásaik közszolgáltatásait érintő beruházások megvalósítása érdekében benyújtandó közösségi, illetve nemzeti forrásból nyújtott támogatással megvalósuló pályázatok dokumentációjának elkészítéséhez kérik,
 - 6. a vízügyi igazgatási szerv törvényben meghatározott közfeladatainak teljesítése céljából kéri,
-- 7. a vízügyi hatóság és a vízvédelmi hatóság a vízgazdálkodási és vízvédelmi hatósági eljárással összefüggő feladatai ellátásához, valamint a hivatásos katasztrófavédelmi szerv az integrált hatósági ügyviteli rendszerhez kapcsolódó feladatai ellátása érdekében kéri,
+- 7. a vízügyi hatóság és a vízvédelmi hatóság a vízgazdálkodási és vízvédelmi hatósági eljárással összefüggő feladatai ellátásához, valamint a hivatásos tűzoltó és polgári védelmi szerv az integrált hatósági ügyviteli rendszerhez kapcsolódó feladatai ellátása érdekében kéri,
 - 8. az ügyfél öntözési beruházáshoz kapcsolódóan kéri,
 - 9. az ügyfél a földeken fennálló osztatlan közös tulajdon felszámolásáról és a földnek minősülő ingatlanok jogosultjai adatainak ingatlan-nyilvántartási rendezéséről szóló törvényben meghatározott, osztatlan közös tulajdon megszüntetésére irányuló eljáráshoz kéri,
 - 10. a földmérési és térképészeti tevékenységről szóló törvényben meghatározott állami alapmunkák végzéséhez kérik,

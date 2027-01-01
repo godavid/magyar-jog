@@ -78,19 +78,21 @@ egyes állami és önkormányzati ingatlanok ingyenes tulajdonba adásáról, va
 
 e törvény erejénél fogva ingyenesen az állam tulajdonába kerülnek az aktív kikapcsolódás lehetőségeit ötvöző közösségi tér megteremtése és működtetése, valamint törvényben meghatározott egyéb közfeladatok ellátása érdekében. Az Erzsébet tér, mint közpark üzemeltetése állami feladat.
 
-(2) Az Erzsébet tér, mint közpark üzemeltetése körében, az (1) bekezdés szerinti ingatlanok részét képező zöldfelületek és az egységes kezelésű közösségi tér fejlesztését és karbantartását az állam a Belváros-Lipótvárosi Budapest Főváros V. kerület Önkormányzata útján, az erre a célra nevesített támogatások biztosítása mellett látja el. A zöldfelületek és az egységes kezelésű közösségi tér fejlesztésére és karbantartására vonatkozó üzemeltetési szerződéseket az állam nevében az MNV Zrt. köti meg.
+(2)
 
-10/A. § E törvénynek az egyes állami és önkormányzati tulajdonú ingatlanok ingyenes átadásáról szóló 2016. évi CLXX. törvény 3. §-ával módosított 10. § (2) bekezdése szerinti fejlesztésre és karbantartásra vonatkozó üzemeltetési szerződést legkésőbb 2017. január 31-ig meg kell kötni.
+#### 10/A. §
 
 #### 5. A hitelszerződésből eredő kötelezettségeiknek eleget tenni nem tudó természetes személyek lakhatásának biztosításáról szóló 2011. évi CLXX. törvény módosítása
 
-11–18. §
+#### 11–18. §
 
 #### 6. Záró rendelkezés
 
 19. § Ez a törvény a kihirdetését követő napon lép hatályba.
 
 ### 1. melléklet a 2013. évi CXVIII. törvényhez
+
+0X03743M_0
 
 | Sorszám | Megye | Önkormányzat | Település | Helyrajzi szám | Tulajdoni hányad |
 | --- | --- | --- | --- | --- | --- |

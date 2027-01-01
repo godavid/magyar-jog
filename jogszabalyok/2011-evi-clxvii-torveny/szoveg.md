@@ -82,7 +82,7 @@ ha a jogosult 2011 decemberére járó szolgálati nyugdíjának havi összege e
 - a) a szolgálati viszony megszüntetésére egészségi, pszichikai, fizikai alkalmatlanság miatt került sor és az alkalmatlanság megállapítását megalapozó baleset, betegség szolgálati kötelmekkel összefüggő jellegét a jogviszony megszüntetésekor minősítő határozattal megállapították,
 - b) a jogosult 2011 decemberére járó szolgálati nyugdíjának összege – a 2012. január 1-jét megelőzően hatályos szabályok alapján csökkentett mértékben folyósított szolgálati nyugdíj esetén a jogosult 2011 decemberére járó szolgálati nyugdíjának a 2012. január 1-jét megelőzően hatályos szabályok szerinti csökkentések nélküli havi összege – nem haladta meg a 2011. december 31-én hatályos kötelező legkisebb munkabér havi összegének 150 százalékát,
 - c) a jogosult önkéntes tartalékos szerződést kötött, a szerződés megkötését követő hónap első napjától a szerződés megszűnése hónapjának utolsó napjáig,
-- d) a jogosult a személyi jövedelemadóról szóló 1995. évi CXVII. törvény 29/D. § (3) bekezdése alapján négy vagy több gyermeket nevelő anyának minősül, vagy
+- d) a jogosult a személyi jövedelemadóról szóló 1995. évi CXVII. törvény 39. § (3) bekezdése alapján három vagy több gyermeket nevelő anyának minősül, vagy
 - e) a jogosult a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló 2015. évi XLII. törvény szerinti szerződéses határvadász vagy iskolaőri feladat ellátására irányuló jogviszonyt létesít, a jogviszony létesítését követő hónap első napjától a jogviszony megszűnése hónapjának utolsó napjáig.
 
 (4) Ha a személyi jövedelemadó mértéke megváltozik, a (2) bekezdés szerint csökkentett szolgálati járandóság folyósított összegét módosítani kell.
@@ -160,22 +160,9 @@ kell érteni.
 
 #### 5. A korhatár előtti ellátás és a szolgálati járandóság folyósításának szüneteltetése
 
-11. § (1) Ha a korhatár előtti ellátásban vagy szolgálati járandóságban részesülő személy a tárgyévben biztosítással járó jogviszonyban áll, és az általa fizetendő társadalombiztosítási járulék alapja meghaladja a tárgyév első napján érvényes kötelező legkisebb munkabér havi összegének tizennyolcszorosát (a továbbiakban: éves keretösszeg), az éves keretösszeg elérését követő hónap első napjától az adott tárgyév december 31-éig, de legfeljebb az öregségi nyugdíjkorhatár betöltéséig a korhatár előtti ellátás, illetve a szolgálati járandóság folyósítását szüneteltetni kell. Ha a fizetendő társadalombiztosítási járulék alapja az éves keretösszeget a tárgyév decemberében haladja meg, a folyósítás szüneteltetésére nem kerül sor, de a tárgyév december havi korhatár előtti ellátást, illetve szolgálati járandóságot vissza kell fizetni. Az éves keretösszeg elérésének vizsgálatakor a kifizetett társadalombiztosítási járulékalapot képező keresetet, jövedelmet arra az időszakra kell figyelembe venni, amely időszakra vonatkozóan azt kifizették. E § alkalmazása során a fizetendő társadalombiztosítási járulék alapjába nem számít bele a Tny. 83/C. § (1) bekezdése szerinti jogviszonyból származó kereset, jövedelem.
+#### 11. §
 
-(1a) Ha a kötelező legkisebb munkabér havi összege a tárgyévben emelkedik, az éves keretösszeget a megemelt összeg alapján kell meghatározni, és az (1) bekezdés szerint már elrendelt szüneteltetést ennek figyelembevételével – a kötelező legkisebb munkabér megemelt havi összegének hatálybalépését követő 30 napon belül – felül kell vizsgálni.
-
-(2) Szolgálati járandóság esetén az éves keretösszeg számítása során figyelmen kívül kell hagyni
-
-- a) az önkéntes tartalékos szolgálati viszonyban álló személynek a honvédelemről és a Magyar Honvédségről szóló 2021. évi CXL. törvény 59. § (1) bekezdés i) pontja vagy (2) bekezdés a) pontja szerinti feladatban történő részvétellel teljesített tényleges szolgálatára tekintettel kifizetett juttatásait, valamint a honvédek jogállásáról szóló kormányrendelet szerinti katona oktató állomány önkéntes tartalékos szolgálati viszonyban álló tagjának e szolgálati viszonyból származó jövedelmét, és
-- b) a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló 2015. évi XLII. törvény szerinti szerződéses határvadásznak és iskolaőrnek az e jogviszonyából származó jövedelmét.
-
-(3) A nyugdíjbiztosítási igazgatási szerv a folyósítás szüneteltetéséről, újbóli folyósításáról, valamint a jogalap nélkül felvett korhatár előtti ellátás, illetve szolgálati járandóság visszafizettetéséről – a korhatár előtti ellátásban, illetve szolgálati járandóságban részesülő személynek a Tny. 97. § (5) bekezdése szerint tett bejelentése, illetve az állami adóhatóság által közölt, az éves keretösszegre vonatkozó összesített adatok alapján – hivatalból dönt.
-
-(4) Az újbóli folyósítás során a jogosultat a korhatár előtti ellátás, illetve a szolgálati járandóság szüneteltetést megelőző összegének az időközben végrehajtott emelésekkel megemelt összege illeti meg.
-
-(5) Az e §-ban foglalt rendelkezések nem alkalmazhatók arra a személyre, aki a korhatár előtti ellátásának, illetve szolgálati járandóságának folyósítását a 12. § alapján teljes naptári évre szünetelteti.
-
-11/A. § A korhatár előtti ellátás és a szolgálati járandóság keresőtevékenység miatti szüneteltetésére – a 11. §-ban meghatározottakon túl – a Tny. 83/C. § (1), (2) és (4) bekezdését, valamint a Tny. 83/C. §-a szerinti szüneteltetés alóli kivételekre vonatkozó szabályokat is alkalmazni kell azzal, hogy öregségi nyugdíj és nyugellátás alatt korhatár előtti ellátást és szolgálati járandóságot kell érteni.
+#### 11/A. §
 
 12. § (1) A korhatár előtti ellátás és a szolgálati járandóság folyósítását szüneteltetni kell, ha a jogosult
 
@@ -255,14 +242,12 @@ kérelmezi.
 
 (2) Az Európai Unió tisztviselőinek és más alkalmazottainak nyugdíjbiztosítási átutalásáról és visszautalásáról, valamint egyes nyugdíjbiztosítási tárgyú és más kapcsolódó törvények módosításáról szóló 2012. évi CXII. törvénnyel megállapított 5. § (6) bekezdése alapján az arra 2012. január 1-je és 2012. július 31-e között jogosultságot szerzők szolgálati járandóságának összegét 2012. szeptember 1-jétől hivatalból meg kell emelni, és a jogosultság megszerzésétől 2012. augusztus 31-éig terjedő időre járó különbözetet egy összegben, 2012. szeptember 30-áig kell folyósítani.
 
-25. § (1)
+25. § (1) Azt a személyt, akinek esetében a 2026. évben a korhatár előtti ellátás, a szolgálati járandóság, az átmeneti bányászjáradék vagy a táncművészeti életjáradék folyósítása a 2026. december 31-én hatályos 11. § vagy 11/A. § alapján szünetelt, úgy kell tekinteni, mint aki a 2026. év legalább egy napjára az ellátásban részesült.
 
-(2) A 2013. január 1-jén a Tny. 83/C. § (1) bekezdése szerinti jogviszonyban álló személy korhatár előtti ellátását, szolgálati járandóságát, – az előadó-művészeti szervezetek támogatásáról és sajátos foglalkoztatási szabályairól szóló 2008. évi XCIX. törvény 43/B. § (2) bekezdésében foglaltakra tekintettel – balettművészeti életjáradékát és – a bányászatról szóló 1993. évi XLVIII. törvény 49/C. § (2) bekezdésében foglaltakra tekintettel – átmeneti bányászjáradékát – ha a Tny. 83/C. § (1) bekezdése szerinti jogviszonya továbbra is fennáll – 2013. július 1-jétől kell szüneteltetni.
+(2) Ha a korhatár előtti ellátást, a szolgálati járandóságot, az átmeneti bányászjáradékot vagy a táncművészeti életjáradékot 2027. január 1-jét megelőző kezdő időponttól állapítják meg, nem folyósítható az ellátás arra az időszakra, amely alatt a folyósítást az akkor hatályos 11. § vagy 11/A. § alapján szüneteltetni kellett volna.
 
-26. § (1)
+#### 26. §
 
-(2) Az (1) bekezdés szerinti személy korhatár előtti ellátását, szolgálati járandóságát, – az előadó-művészeti szervezetek támogatásáról és sajátos foglalkoztatási szabályairól szóló 2008. évi XCIX. törvény 43/B. § (2) bekezdésében foglaltakra tekintettel – balettművészeti életjáradékát és – a bányászatról szóló 1993. évi XLVIII. törvény 49/C. § (2) bekezdésében foglaltakra tekintettel – átmeneti bányászjáradékát – ha közalkalmazotti jogviszonya továbbra is fennáll – 2013. július 1-jétől kell a Tny. 83/C. §-a szerint szüneteltetni.
+#### 27. §
 
-27. § 2020. évben a Tbj.-vel megállapított 11. § (1) bekezdése szerinti éves keretösszegbe be kell számítani a Tny. 2020. június 30-án hatályos 83/B. §-a szerinti szüneteléshez a 2020. január–június hónapokra figyelembe vett keresetet, jövedelmet is.
-
-28. § A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények módosításáról szóló 2021. évi LIII. törvénnyel megállapított 11. § (1a) bekezdése alapján a szüneteltetés felülvizsgálatát a kötelező legkisebb munkabér 2021. február 1-jétől hatályos emelésére tekintettel 2021. július 30-áig kell elvégezni.
+#### 28. §

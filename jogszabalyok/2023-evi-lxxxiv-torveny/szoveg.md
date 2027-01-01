@@ -399,9 +399,9 @@ feltéve, hogy a szállítás nem ugyanazon államon belüli belvízi szállít�
 
 (8) Ha a multinacionális vállalatcsoport és a nagyméretű belföldi vállalatcsoport minden belföldi csoporttagja olyan helyi pénzügyi számviteli standard alapján vezeti a könyvviteli nyilvántartásait, amely alapján a társasági adókötelezettségét is meghatározza, vagy társasági adókötelezettség hiányában a könyvviteli nyilvántartásait független könyvvizsgáló ellenőrizte, akkor a (4) bekezdés alkalmazásakor az alacsony adóterhelésű csoporttagok belföldi többletnyereségét ezen helyi pénzügyi számviteli standard alapján kell meghatározni. Társasági adókötelezettség hiányában, ha a belföldi csoporttag több helyi pénzügyi számviteli standard alapján is vezet független könyvvizsgáló által ellenőrzött könyvviteli nyilvántartást, akkor a belföldi csoporttag többletnyereségét az IFRS-ek szerint kell meghatározni.
 
-(9) Amennyiben a (8) bekezdéstől eltérően nem minden belföldi csoporttag helyi pénzügyi számviteli standard alapján vezeti könyvviteli nyilvántartásait vagy a helyi pénzügyi számviteli standard szerint meghatározott adóév eltér a multinacionális vállalatcsoport által alkalmazott adóévtől, akkor a belföldi többletnyereséget a 15. § (1) és (2) bekezdése szerinti számviteli standard alkalmazásával kell meghatározni.
+(9) Amennyiben a (8) bekezdéstől eltérően nem minden belföldi csoporttag a helyi pénzügyi számviteli standard alapján vezeti könyvviteli nyilvántartásait vagy a helyi pénzügyi számviteli standard szerint meghatározott üzleti év eltér attól az adóévtől, amelyet a belföldi csoporttagra, illetve a közös vállalkozás leányvállalatára az összevont (konszolidált) pénzügyi beszámoló elkészítésekor alkalmaztak, akkor a belföldi többletnyereséget a 15. § (1) és (2) bekezdése szerinti számviteli standard alkalmazásával kell meghatározni.
 
-(10) Amennyiben az elismert belföldi kiegészítő adót a helyi pénzügyi számviteli standard alapján kell meghatározni és minden csoporttag a helyi számviteli standard szerint teszi közzé beszámolóját, akkor a 2. § (3)–(5) bekezdésétől eltérően az elismert belföldi kiegészítő adót is a helyi számviteli standard szerinti beszámoló elkészítésénél alkalmazott devizanem alapul-vételével kell meghatározni.
+(10) Amennyiben az elismert belföldi kiegészítő adót a helyi pénzügyi számviteli standard alapján kell meghatározni és minden csoporttag a helyi pénzügyi számviteli standard szerint teszi közzé beszámolóját, akkor a 2. § (3)–(5) bekezdésétől eltérően az elismert belföldi kiegészítő adót is a helyi pénzügyi számviteli standard szerinti beszámoló elkészítésénél alkalmazott devizanem alapulvételével kell meghatározni. Amennyiben a helyi pénzügyi számviteli standard szerinti beszámoló elkészítésénél alkalmazott devizanem a belföldi csoporttagok között eltér, akkor az elismert belföldi kiegészítő adót – a vállalatcsoport öt adóévre vonatkozó választása alapján – a végső anyavállalat összevont (konszolidált) beszámolója elkészítésénél alkalmazott devizanem, vagy bármely a helyi pénzügyi számviteli standard szerinti devizanem alapulvételével kell meghatározni.
 
 (11) A (4) bekezdés alkalmazásakor a belföldi csoporttagok lefedett adójának meghatározása során a 24. § (1), (3)–(9) bekezdése nem vehető figyelembe, azzal, hogy a belföldi csoporttag által fizetett osztalékra kivetett, 24. § (5) bekezdése szerinti forrásadót a belföldi csoporttagnál kell figyelembe venni.
 
@@ -411,8 +411,8 @@ feltéve, hogy a szállítás nem ugyanazon államon belüli belvízi szállít�
 
 - a) a 27. § (6) bekezdése szerint számítja ki az adott csoporttagra jutó adóévi elismert belföldi kiegészítő adót,
 - b) a 27. § (5) bekezdése szerinti többletnyereség arányában határozza meg az adott csoporttagra jutó adóévi elismert kiegészítő adót,
-- c) az összes belföldi csoporttagra meghatározott, a 27. § (4) bekezdése szerinti kiegészítő adó azon csoporttagok között kerül felosztásra az a) vagy b) pontban meghatározott módszer alapján, amelyekben az anyavállalat 100 százalékos tulajdoni részesedéssel rendelkezik, vagy
-- d) az összes belföldi csoporttagra meghatározott, a 27. § (4) bekezdése szerinti kiegészítő adót egy kijelölt csoporttag fizeti meg.
+- c) az összes belföldi csoporttagra meghatározott, a 27. § (4) bekezdése szerinti kiegészítő adó azon csoporttagok adókötelezettsége, amelyekben a jövedelem-hozzászámítási szabály alkalmazására kötelezett anyavállalat (vagy több anyavállalat együttesen) 100 százalékos tulajdoni részesedéssel rendelkezik, vagy
+- d) az összes belföldi csoporttagra meghatározott, a 27. § (4) bekezdése szerinti kiegészítő adó a kijelölt helyi szervezet adókötelezettsége.
 
 (14) Amennyiben az alacsony adóterhelésű belföldi csoporttagra jutó elismert belföldi kiegészítő adó az esedékessége adóévét követő négy adóévben nem került megfizetésre, akkor a be nem fizetett elismert belföldi kiegészítő adó összegét hozzá kell adni a kiegészítő adónak a 27. § (4) bekezdése szerint kiszámított összegéhez.
 
@@ -494,7 +494,7 @@ feltéve, hogy a szállítás nem ugyanazon államon belüli belvízi szállít�
 
 16. § (1) Egy csoporttag számviteli nettó nyereségét vagy veszteségét az elismert nyereség vagy veszteség meghatározása céljából a következő tételekkel kell módosítani:
 
-- a) nettó adóráfordítások,
+- a) nettó adóráfordítás,
 - b) adómentes osztalék és egyéb juttatás,
 - c) adómentes tőkenyereség vagy tőkeveszteség, kivéve, ha a csoporttag a 2023. februári Adminisztratív Iránymutatások 2.9. fejezetének megfelelő tőkenyereségre vagy tőkeveszteségre vonatkozó választást tesz,
 - d) átértékelési módszer szerinti adóköteles nyereség vagy veszteség,
@@ -968,7 +968,7 @@ korlátozza.
 
 37. § (1) Amennyiben két vagy több vállalatcsoport szervezetei és csoporttagjai több anyavállalattal rendelkező multinacionális vállalatcsoport vagy nagyméretű belföldi vállalatcsoport részét képezik, az egyes vállalatcsoportokhoz tartozó szervezeteket és csoporttagokat egyetlen, több anyavállalattal rendelkező multinacionális vállalatcsoport vagy nagyméretű belföldi vállalatcsoport tagjainak kell tekinteni.
 
-(2) E § alkalmazásában csoporttagként kell kezelni azt a kizárt szervezettől eltérő szervezetet, amelyet a több anyavállalattal rendelkező multinacionális vállalatcsoport vagy nagyméretű belföldi vállalatcsoport tételes jelleggel összevont alapon kezel, vagy ha abban ellenőrző részesedéssel a több anyavállalattal rendelkező multinacionális vállalatcsoporthoz vagy nagyméretű belföldi vállalatcsoporthoz tartozó szervezetek rendelkeznek.
+(2) E § alkalmazásában csoporttagként kell kezelni azt a kizárt szervezettől eltérő szervezetet, amelyet a több anyavállalattal rendelkező multinacionális vállalatcsoport vagy nagyméretű belföldi vállalatcsoport soronként szerepelteti összevont (konszolidált) pénzügyi beszámolójában, vagy ha abban ellenőrző részesedéssel a több anyavállalattal rendelkező multinacionális vállalatcsoporthoz vagy nagyméretű belföldi vállalatcsoporthoz tartozó szervezetek rendelkeznek.
 
 (3) A több anyavállalattal rendelkező multinacionális vállalatcsoport vagy nagyméretű belföldi vállalatcsoport összevont (konszolidált) pénzügyi beszámolója a kombinált struktúra és a legalább két államot érintő együttműködés együttes összevont (konszolidált) pénzügyi beszámoló, amelyet elfogadható pénzügyibeszámoló-készítési standardnak – a végső anyavállalat számviteli standardjának – megfelelően készítenek el.
 
@@ -1113,12 +1113,14 @@ korlátozza.
 
 (2) A belföldi csoporttag – vagy a nevében eljáró kijelölt helyi szervezet – a kiegészítő adóval (ideértve az elismert belföldi kiegészítő adót is) kapcsolatosan adatszolgáltatás, adóbevallás benyújtására köteles, amelyet az állami adó- és vámhatóság által a kiegészítő adóbevallására és az adatszolgáltatásra rendszeresített nyomtatványon kell teljesítenie.
 
+(2a) A (2) bekezdéstől eltérően, ha valamely nagyméretű belföldi vállalatcsoport anyavállalata nem rendelkezik közvetlen vagy közvetett tulajdonosi érdekeltséggel olyan közös vállalkozásban vagy valamely közös vállalkozás kapcsolt vállalkozásában, amely Magyarországtól eltérő tagállamban tartozik elismert belföldi kiegészítő adó hatálya alá, akkor a belföldi csoporttag a (2) bekezdés szerinti bevallás benyújtásával teljesíti az adatszolgáltatási kötelezettségét.
+
 (3) A (2) bekezdéstől eltérően a belföldi csoporttag nem köteles kiegészítő adóval kapcsolatos adatszolgáltatást benyújtani, ha kiegészítő adóval kapcsolatos adatszolgáltatási kötelezettségét már teljesítette
 
 - a) egy olyan államban található végső anyavállalat, amely az adatszolgáltatással érintett adóévre vonatkozóan az illetékes hatóságok közötti elismert megállapodással rendelkezik Magyarországgal, vagy
 - b) egy olyan államban található adatszolgáltatásra kijelölt csoporttag, amely az adatszolgáltatással érintett adóévre vonatkozóan az illetékes hatóságok közötti elismert megállapodással rendelkezik Magyarországgal.
 
-(4) A (3) bekezdésben foglaltak alkalmazása esetén a belföldi csoporttag vagy a nevében eljáró kijelölt helyi szervezet az állami adó- és vámhatóság részére a kiegészítő adóval kapcsolatos adatszolgáltatást teljesítő vagy az adatszolgáltatásra kijelölt csoporttag azonosító adatairól és a benyújtás helyéről a adatszolgáltatás benyújtását követő hat hónapon belül adatot szolgáltat.
+(4) A (3) bekezdésben foglaltak alkalmazása esetén a belföldi csoporttag vagy a nevében eljáró kijelölt helyi szervezet az állami adó- és vámhatóság részére a kiegészítő adóval kapcsolatos adatszolgáltatást teljesítő vagy az adatszolgáltatásra kijelölt csoporttag azonosító adatairól és a benyújtás helyéről az adatszolgáltatás benyújtását követő hat hónapon belül adatot szolgáltat.
 
 (5) A kiegészítő adóval kapcsolatos adatszolgáltatásnak a multinacionális vállalatcsoport vagy a nagyméretű belföldi vállalatcsoport tekintetében a következő adatokat kell tartalmaznia:
 
@@ -1240,7 +1242,9 @@ korlátozza.
 
 #### 41. Az adatszolgáltatási, bevallási kötelezettségekre vonatkozó átmeneti mentesség
 
-49. § A 44. § (9) bekezdéstől eltérően a kiegészítő adóval kapcsolatos adóbevallást, adatszolgáltatást legkésőbb azon adóév utolsó napját követő 18 hónapon belül kell benyújtani az állami adó- és vámhatósághoz, amely az átmeneti év.
+49. § (1) A 44. § (9) bekezdésétől eltérően a kiegészítő adóval kapcsolatos adóbevallást, adatszolgáltatást legkésőbb azon adóév utolsó napját követő 18 hónapon belül kell benyújtani az állami adó- és vámhatósághoz, amely az átmeneti év.
+
+(2) A 44. § (10) bekezdésétől eltérően a belföldi csoporttag a kiegészítő adót legkésőbb azon adóév utolsó napját követő 18 hónapon belül köteles megfizetni, amely az átmeneti év.
 
 ### XII. Fejezet — AZ EGYENÉRTÉKŰSÉG ÉRTÉKELÉSE
 

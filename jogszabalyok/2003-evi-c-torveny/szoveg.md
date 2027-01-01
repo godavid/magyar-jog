@@ -1736,7 +1736,7 @@ nem kell alkalmazni.
 
 86/A. § Az elektronikus hírközlő hálózat üzemeltetője vagy az elektronikus hírközlési szolgáltató nem írhat elő a végfelhasználó számára az állampolgársága, lakóhelye vagy székhelye helye szerinti tagállamra tekintettel eltérő követelményeket vagy az érintett hálózathoz, illetve szolgáltatáshoz való csatlakozás feltételeként különböző általános hozzáférési, szerződési vagy használati követelményeket, kivéve, ha ez az eltérő bánásmód objektív módon alátámasztható.
 
-86/B. § (1) Az elektronikus hírközlő hálózat üzemeltetője a Szabályozott Tevékenységek Felügyeleti Hatósága (a továbbiakban: SZTFH) elnöke által kiadott rendeletben meghatározott kiberbiztonsági követelmények betartásával és alkalmazásával köteles végezni az üzemeltetési tevékenységet.
+86/B. § (1) Az elektronikus hírközlő hálózat üzemeltetője a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter által kiadott rendeletben meghatározott kiberbiztonsági követelmények betartásával és alkalmazásával köteles végezni az üzemeltetési tevékenységet.
 
 (2) Az elektronikus hírközlési szolgáltató által az elektronikus hírközlési szolgáltatáshoz használt rendszernek rendelkeznie kell a Magyarország kiberbiztonságáról szóló törvény alapján kiállított nemzeti vagy európai kiberbiztonsági tanúsítvánnyal, ha az adott, hírközlési szolgáltatáshoz használt rendszerre vonatkozóan nemzeti vagy európai kiberbiztonsági tanúsítási rendszer meghatározásra került.
 
@@ -1904,11 +1904,11 @@ nem kell alkalmazni.
 
 (4) Az az adatkezelő szerv, amely a nemzeti kiberbiztonsági incidenskezelő központ részére kiberbiztonsági érdekből adatszolgáltatást teljesített, adatbetekintést biztosított, az információs önrendelkezési jogról és információszabadságról szóló 2011. évi CXII. törvény 16. § (3) bekezdés a), b) d)–f) pontjában és 17. § (3) bekezdésében biztosított feltételek fennállása esetén ezek tényéről, tartalmáról, a megtett intézkedésekről az érintettet, illetve harmadik felet nem tájékoztathat.
 
-### Együttműködés a hivatásos katasztrófavédelmi szervvel
+### Együttműködés a hivatásos tűzoltó és polgári védelmi szervvel
 
-92/C. § (1) A mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltató köteles együttműködni a hivatásos katasztrófavédelmi szerv központi szervével a katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló törvényben foglalt, a lakosság riasztásának és veszélyhelyzeti tájékoztatásának céljából.
+92/C. § (1) A mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltató köteles együttműködni a hivatásos tűzoltó és polgári védelmi szerv központi szervével a katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló törvényben foglalt, a lakosság riasztásának és veszélyhelyzeti tájékoztatásának céljából.
 
-(2) A mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltató köteles az elektronikus hírközlési szolgáltatáshoz az (1) bekezdésben szereplő feladat végrehajtásához megfelelő műszaki rendszert létesíteni, és ennek elérhetőségét hálózatában az összekapcsolási pontig biztosítani a hivatásos katasztrófavédelmi szerv központi szerve részére.
+(2) A mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltató köteles az elektronikus hírközlési szolgáltatáshoz az (1) bekezdésben szereplő feladat végrehajtásához megfelelő műszaki rendszert létesíteni, és ennek elérhetőségét hálózatában az összekapcsolási pontig biztosítani a hivatásos tűzoltó és polgári védelmi szerv központi szerve részére.
 
 (3) A mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltató köteles a (2) bekezdésben meghatározott műszaki rendszeren ingyenesen biztosítani a lakosság riasztását és veszélyhelyzeti tájékoztatását.
 
@@ -3702,7 +3702,7 @@ esetében.
 - e) az e törvény szerinti egyablakos információs pontot működtető szervet, valamint az egyablakos információs pont működésére vonatkozó szabályokat;
 - f) a fizikai infrastruktúrához a rendkívül nagy kapacitású hálózatok kiépítéséhez kapcsolódóan biztosítandó hozzáférési kötelezettség alól mentesülő fizikai infrastruktúrák körét vagy az ilyen fizikai infrastruktúrák kategóriát, rendkívül nagy kapacitású hálózati elemek építési munkáinak összehangolási kötelezettsége alól mentesülő építési munkák körét, valamint a fizikai infrastruktúrával és a tervezett építési munkákkal kapcsolatos átláthatóságra, a közműhálózatok fejlesztésének átláthatóságára, és az épületen belüli optikai kábelezés és fizikai infrastruktúra kiépítésére vonatkozó rendelkezések alkalmazása alóli kivételeket;
 - g) a 127. § (2d) bekezdésében meghatározott szervet;
-- h) a mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltatók és a hivatásos katasztrófavédelmi szerv központi szerve közötti együttműködés rendjét;
+- h) a mobil rádiótelefon szolgáltatást nyújtó elektronikus hírközlési szolgáltatók és a hivatásos tűzoltó és polgári védelmi szerv központi szerve közötti együttműködés rendjét;
 - i) az alapvető felhasználók elektronikus hírközlési szolgáltatással történő ellátásának sorrendjét összehangolt védelmi tevékenység idején vagy váratlan támadás esetén.
 - j) a védelmi és biztonsági célú lakossági riasztás eljárási rendjét és részletes szabályait.
 
@@ -3758,9 +3758,9 @@ rendeletben állapítsa meg.
 
 (4) Az Elnök (3) bekezdés szerinti jogalkotási hatáskörébe tartozó, 2011. augusztus 1. napját megelőzően kibocsátott jogszabályok az Elnök által azonos tárgykörben kibocsátott jogszabályok hatálybalépésének napjáig maradnak hatályban, e napig alkalmazhatók.
 
-(5) Felhatalmazást kap az SZTFH elnöke, hogy rendeletben határozza meg az elektronikus hírközlő hálózat üzemeltetője által teljesítendő kiberbiztonsági követelményeket.
+(5) Felhatalmazást kap a kiberbiztonságért és az elektronikus információs rendszerek védelméért felelős miniszter, hogy rendeletben határozza meg az elektronikus hírközlő hálózat üzemeltetője által teljesítendő kiberbiztonsági követelményeket.
 
-(6) Felhatalmazást kap az SZTFH elnöke, hogy – az Elnök véleményének kikérésével – rendeletben határozza meg az elektronikus hírközlési szolgáltatáshoz használt rendszerek vonatkozásában alkalmazandó európai vagy nemzeti kiberbiztonsági tanúsítási rendszert.
+(6) Felhatalmazást kap a Kormány, hogy – az Elnök véleményének kikérésével – rendeletben határozza meg az elektronikus hírközlési szolgáltatáshoz használt rendszerek vonatkozásában alkalmazandó európai vagy nemzeti kiberbiztonsági tanúsítási rendszert.
 
 ### Módosuló jogszabályok
 

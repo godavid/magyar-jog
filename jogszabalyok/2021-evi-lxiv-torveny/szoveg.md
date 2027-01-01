@@ -372,7 +372,7 @@ megindítása tárgyában jogerős határozatot közzétették,
 
 (7) A (6) bekezdés szerinti közérdekből nyilvános adatokat az OBH honlapján bárki számára elérhető módon, ingyenesen, keresőprogram igénybevétele útján elérhetővé kell tenni.
 
-(8) A nyilvántartó szervezet a szerkezetátalakítási szakértői feladatra kijelölt természetes személy részére e minőségének igazolására szerkezetátalakítási szakértői igazolványt állít ki. A szerkezetátalakítási szakértői igazolványra vonatkozó részletes szabályokat, valamint az igazolvány személyes adatot nem tartalmazó adattartalmát a Szabályozott Tevékenységek Felügyeleti Hatósága (a továbbiakban: Hatóság) elnöke rendeletben állapítja meg. A szerkezetátalakítási szakértői feladatra kijelölt természetes személy az igazolványát szerkezetátalakítási szakértők listájára történő felvételét követően veheti át.
+(8) A nyilvántartó szervezet a szerkezetátalakítási szakértői feladatra kijelölt természetes személy részére e minőségének igazolására szerkezetátalakítási szakértői igazolványt állít ki. A szerkezetátalakítási szakértői igazolványra vonatkozó részletes szabályokat, valamint az igazolvány személyes adatot nem tartalmazó adattartalmát az államháztartásért felelős miniszter rendeletben állapítja meg. A szerkezetátalakítási szakértői feladatra kijelölt természetes személy az igazolványát szerkezetátalakítási szakértők listájára történő felvételét követően veheti át.
 
 (9) A szerkezetátalakítási szakértői igazolvány a következő személyes adatokat tartalmazza:
 
@@ -1023,7 +1023,7 @@ megindítása tárgyában jogerős határozatot közzétették,
 
 (2) Felhatalmazást kap az igazságügyért felelős miniszter, hogy – az OBH Elnöke véleményének kikérésével – a szerkezetátalakítással összefüggő polgári nemperes eljárás sajátos bírósági ügyviteli és igazgatási szabályaira vonatkozó részletes szabályokat rendeletben állapítsa meg.
 
-(3) Felhatalmazást kap a Hatóság elnöke, hogy rendeletben szabályozza
+(3) Felhatalmazást kap a az államháztartásért felelős miniszter, hogy rendeletben szabályozza
 
 - a) a szerkezetátalakítási szakértő elektronikus kiválasztás igénybevételével történő bírósági kijelölésének és kirendelésének; az elektronikus kijelölést támogató számítógépes rendszer működésének, üzemeltetésének és ellenőrzésének, valamint a kijelölés és a kirendelés megszüntetésének részletes szabályait,
 - b) a szerkezetátalakítási szakértők szerkezetátalakítási alap- és továbbképzésének szabályait,

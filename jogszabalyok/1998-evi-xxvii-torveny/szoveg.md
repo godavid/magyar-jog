@@ -100,7 +100,7 @@ engedélyezi, amennyiben az engedélyezés nemzeti hatáskörbe tartozik.
 
 (2) A Géntechnológiai Bizottságba
 
-- a) a Magyar Tudományos Akadémia és a HUN-REN Kutatási Hálózat közösen a genetika, a környezettudományok, az orvostudományok, az agrártudományok, a jogtudományok és az állatorvostudományok területéről egy-egy, összesen hat,
+- a) a Magyar Tudományos Akadémia és a Magyar Tudományos Akadémia Kutatóhálózat közösen a genetika, a környezettudományok, az orvostudományok, az agrártudományok, a jogtudományok és az állatorvostudományok területéről egy-egy, összesen hat,
 - b) az agrárpolitikáért felelős miniszter a mezőgazdaság területéről egy,
 - c) a természetvédelemért felelős miniszter a környezetvédelem, a természetvédelem és az ipar területéről egy-egy,
 - d) az egészségügyért felelős miniszter az egészségügy területéről egy,
@@ -521,10 +521,8 @@ esetén.
 26. § (1) A géntechnológiai tevékenységre vonatkozó jogszabályi előírásoknak a lakosság széles körét érintő, az emberek életét, egészségét veszélyeztető, továbbá a nagy nemzetgazdasági, illetve környezeti kárral fenyegető, valamint a gazdasági haszonállat-állomány széles körét érintő, az állatok egészségét veszélyeztető megsértése (a továbbiakban: rendkívüli GM-esemény) esetén
 
 - a) a mezőgazdasági géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az agrárpolitikáért,
-- b) az egészségügyi géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az egészségügyért
+- b) az egészségügyi géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél az egészségügyért felelős miniszter közérdekű közleményben tájékoztatást ad a lakosság számára a veszély elhárítása érdekében szükséges információkról.
 - c) a környezetvédelmi és ipari géntechnológiai hatóság hatáskörébe tartozó GM-eseménynél a természetvédelemért
-
-felelős miniszter közérdekű közleményben tájékoztatást ad a lakosság számára a veszély elhárítása érdekében szükséges információkról.
 
 (2) Az (1) bekezdésben foglalt feladatkörében a természetvédelemért, az agrárpolitikáért, illetve az egészségügyért felelős miniszter a rendkívüli GM-esemény bekövetkeztekor
 

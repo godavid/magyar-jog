@@ -241,7 +241,7 @@ termék felhasználása gazdasági tevékenységének folytatásához, feltéve,
 
 (3) Ha a (2) bekezdésben felsorolt esetekben az ott meghatározott feltételek bármelyike nem teljesül, a feltétel nem teljesülésekor az (1) bekezdéshez fűződő joghatás haladéktalanul beáll.
 
-12/A. § (1) A 12. § (1) bekezdéséhez fűződő joghatás nem áll be, ha a 12. § (1) bekezdésében említett adóalany a terméket a Közösség más tagállamában fenntartott vevői készlete céljára továbbítja.
+12/A. § (1) A 12. § (1) bekezdéséhez fűződő joghatás nem áll be, ha a 12. § (1) bekezdés szerinti adóalany a terméket a Közösség más tagállamában fenntartott vevői készlete céljára 2028. június 30-án vagy azt megelőzően továbbítja.
 
 (2) A termék Közösség más tagállamában fenntartott vevői készlet céljára történő továbbítása valósul meg a következő feltételek együttes teljesülése esetén:
 
@@ -291,7 +291,12 @@ termék felhasználása gazdasági tevékenységének folytatásához, feltéve,
 
 12/C. § (1) Ha egy adóalany elektronikus felület, különösen piactér, platform, portál vagy más hasonló eszköz használata által harmadik államból 150 eurónak megfelelő pénzösszeget meg nem haladó belső értékű küldeményként importált termék távértékesítését segíti elő, úgy kell tekinteni, mint aki (amely) ennek a terméknek a beszerzője és értékesítője is egyben.
 
-(2) Ha egy adóalany elektronikus felület, különösen piactér, platform, portál vagy más hasonló eszköz használata által termék Közösség területén történő – a Közösségben nem letelepedett adóalany által nem adóalany részére történő – értékesítését segíti elő, úgy kell tekinteni, mint aki (amely) ennek a terméknek a beszerzője és értékesítője is egyben.
+(2) Ha egy adóalany elektronikus felület (így különösen piactér, platform, portál vagy más hasonló eszköz) használata által termék Közösség területén történő olyan értékesítését segíti elő, amelyet egy, a Közösségben nem letelepedett másik adóalany teljesít
+
+- a) olyan adóalany vagy nem adóalany jogi személy részére, aki (amely) azon tagállami szabályozás szerint, amelyben ilyen minőségében eljár, tartalmában megfelel a közös hozzáadottértékadó-rendszerről szóló 2006/112/EK tanácsi irányelv (a továbbiakban: Héa-irányelv) 3. cikk (1) bekezdésének és a termékek Közösségen belüli beszerzése után egyébként adófizetésre nem kötelezett, vagy
+- b) bármely más nem adóalany részére,
+
+akkor a termékértékesítést elősegítő adóalanyt úgy kell tekinteni, mint aki (amely) ennek a terméknek a beszerzője és értékesítője is egyben.
 
 ### Szolgáltatás nyújtása
 
@@ -399,7 +404,7 @@ azon e törvényben szabályozott kötelezettségek teljesítéséért, amelyek 
 
 19. § A 2. § b) pontja a következő eseteket foglalja magában:
 
-- a) terméknek adóalany vagy nem adóalany jogi személy általi beszerzése, feltéve, hogy az értékesítő olyan adóalanyként jár el, aki (amely) a Közösség érintett tagállamában nem részesül e tagállam azon joga szerinti adómentességben, amely tartalmában a közös hozzáadottértékadó-rendszerről szóló 2006/112/EK tanácsi irányelv (a továbbiakban: Héa-irányelv) 284. cikkének felel meg, és akinek (amelynek) ez a termékértékesítése nem tartozik a 29. és 32. § alkalmazása alá;
+- a) terméknek adóalany vagy nem adóalany jogi személy általi beszerzése, feltéve, hogy az értékesítő olyan adóalanyként jár el, aki (amely) a Közösség érintett tagállamában nem részesül e tagállam azon joga szerinti adómentességben, amely tartalmában a Héa-irányelv 284. cikkének felel meg, és akinek (amelynek) ez a termékértékesítése nem tartozik a 29. és 32. § alkalmazása alá;
 - b) új közlekedési eszköz beszerzése;
 - c) jövedéki terméknek adóalany vagy nem adóalany jogi személy általi beszerzése, feltéve, hogy a beszerzés után jövedékiadó-fizetési kötelezettség keletkezik
 
@@ -649,17 +654,17 @@ napot meg nem haladó használatát jelenti.
 
 ### 2a. alfejezet
 
-### Termék Közösségen belüli távértékesítését és a 45/A. § hatálya alá tartozó szolgáltatásnyújtást teljesítő adóalanyokra vonatkozó értékhatár
+### Egyes, termék Közösségen belüli távértékesítését és a 45/A. § hatálya alá tartozó szolgáltatásnyújtást teljesítő adóalanyokra vonatkozó értékhatár
 
 49/A. § (1) A 29. § a) pontja és a 45/A. § nem alkalmazandó a terméket értékesítő vagy szolgáltatást nyújtó adóalanyra vonatkozó következő feltételek együttes teljesülése esetén:
 
 - a) kizárólag a Közösség egy tagállamában telepedett le gazdasági céllal, gazdasági célú letelepedés hiányában kizárólag a Közösség egy tagállamában van lakóhelye vagy szokásos tartózkodási helye,
-- b) a szolgáltatást olyan nem adóalany részére nyújtja, aki (amely) a Közösségnek az a) pontban meghatározottaktól eltérő tagállamában telepedett le gazdasági céllal, gazdasági célú letelepedés hiányában rendelkezik ott lakóhellyel vagy szokásos tartózkodási hellyel, vagy a terméket az a) pontban említett tagállamtól eltérő tagállamba szóló rendeltetéssel adja fel küldeményként vagy fuvarozza el,
+- b) a szolgáltatást olyan nem adóalany részére nyújtja, aki (amely) a Közösségnek az a) pontban meghatározottaktól eltérő tagállamában telepedett le gazdasági céllal, gazdasági célú letelepedés hiányában rendelkezik ott lakóhellyel vagy szokásos tartózkodási hellyel, vagy a terméket az a) pontban említett tagállamból ezen tagállamtól eltérő tagállamba szóló rendeltetéssel adja fel küldeményként vagy fuvarozza el;
 - c) az adott naptári évben, valamint – feltéve, hogy ilyen termékértékesítést vagy szolgáltatásnyújtást teljesített – az adott naptári évet megelőző naptári évben a b) pontban meghatározott termékértékesítés és szolgáltatásnyújtás ellenértékének – adó nélkül számított és éves szinten göngyölített – összege nem haladja meg a 10 000 eurónak megfelelő pénzösszeget.
 
 (2) Az (1) bekezdés alkalmazhatósága megszűnik és nem alkalmazható az olyan termékértékesítésre, illetve szolgáltatásnyújtásra sem, amelynek – adó nélkül számított ellenértékével – a terméket értékesítő, szolgáltatást nyújtó először meghaladja az (1) bekezdés c) pontja szerinti felső értékhatárt. Az értékhatár meghaladását az adóalany az Adóig. vhr. változásbejelentésre vonatkozó rendelkezései szerint az állami adó- és vámhatóságnak bejelenti.
 
-(3) Az (1) bekezdés szerinti feltételeknek megfelelő azon adóalany, aki (amely) a 45/A. § szerinti szolgáltatásokat nyújt és belföldön telepedett le gazdasági céllal, gazdasági célú letelepedés hiányában belföldön van lakóhelye vagy szokásos tartózkodási helye, vagy terméket belföldről ad fel küldeményként vagy fuvaroz el a Közösség másik tagállamába szóló rendeltetéssel, vagy a belföldön található termék küldeménykénti feladását, fuvarozását a Közösség másik tagállamába szóló rendeltetéssel a javára más végzi, az állami adó- és vámhatóságnak tett előzetes bejelentése alapján dönthet úgy is, hogy nem az (1) bekezdést, hanem a 29. § a) pontját és a 45/A. §-t alkalmazza.
+(3) Az (1) bekezdés szerinti feltételeknek megfelelő azon adóalany, aki (amely) belföldön telepedett le gazdasági céllal, gazdasági célú letelepedés hiányában belföldön van lakóhelye vagy szokásos tartózkodási helye, 45/A. § szerinti szolgáltatásokat nyújt vagy terméket belföldről ad fel küldeményként vagy fuvaroz el a Közösség másik tagállamába szóló rendeltetéssel, vagy a belföldön található termék küldeménykénti feladását, fuvarozását a Közösség másik tagállamába szóló rendeltetéssel a javára más végzi, az állami adó- és vámhatóságnak tett előzetes bejelentése alapján dönthet úgy is, hogy nem az (1) bekezdést, hanem a 29. § a) pontját és a 45/A. §-t alkalmazza.
 
 (4) Az az adóalany, aki (amely) élt a (3) bekezdés szerinti választási jogával, attól a választása évét követő második naptári év végéig nem térhet el.
 
@@ -744,6 +749,8 @@ a termék importjának teljesítési helye a Közösség azon tagállama, ahol a
 
 (5) Ha e § szerinti teljesítést megelőzően a terméket értékesítő vagy szolgáltatást nyújtó adóalany jogutód nélkül szűnik meg, az (1) és (1a) bekezdéstől eltérően teljesítés a jogutód nélküli megszűnést megelőző nap.
 
+(6) Az (1a) bekezdés nem alkalmazható arra a termékértékesítésre, szolgáltatásnyújtásra, amely tekintetében az adóalany adófizetési kötelezettségének azon tagállami szabályozás szerint tesz eleget, amely tartalmában megfelel a Héa-irányelv XII. cím 6. fejezet 2. vagy 3. szakaszában meghatározott különös szabályozásnak.
+
 #### 58/A. §
 
 59. § (1) Termék értékesítése, szolgáltatás nyújtása esetében, ha a teljesítést megelőzően ellenértékbe beszámítható vagyoni előnyt juttatnak (a továbbiakban: előleg), a fizetendő adót pénz vagy készpénz-helyettesítő fizetési eszköz formájában juttatott előleg esetében annak jóváírásakor, kézhezvételekor, egyéb esetben annak megszerzésekor kell megállapítani.
@@ -795,6 +802,8 @@ a fizetendő adót legkésőbb az ellenérték megfizetésekor állapíthatja me
 a fizetendő adót – az (1)–(3) bekezdésektől eltérően – az a) pontban említett esetben a jogállásváltozást megelőző napon, a b) pontban említett esetben a követelés engedményezésekor, a c) pontban említett esetben pedig a nyitómérleg fordulónapján kell megállapítani.
 
 (5) Annak a teljesítésre kötelezett adóalanynak, aki (amely) a kettős könyvvezetés szabályairól tér át az (1) bekezdésben említett nyilvántartási módok valamelyikére, azon termékértékesítése, szolgáltatásnyújtása esetében, amelynél a teljesítés megelőzi a mérleg fordulónapját, fizetendő adót újólag nem kell megállapítania, még abban az esetben sem, ha az ellenértéket egészben vagy részben a mérleg fordulónapján vagy azt követően fizették meg.
+
+(6) E § nem alkalmazható arra a termékértékesítésre, szolgáltatásnyújtásra, amely tekintetében az adóalany adófizetési kötelezettségének azon tagállami szabályozás szerint tesz eleget, amely tartalmában megfelel a Héa-irányelv XII. cím 6. fejezet 2. vagy 3. szakaszában meghatározott különös szabályozásnak.
 
 61/A. § Az 55–61. §-tól eltérően, ha az adóalanyt a 12/C. § szerint úgy kell tekinteni, mint aki (amely) a terméket egyúttal beszerzi és értékesíti, az általa, valamint a részére történő termékértékesítés esetében a teljesítés a fizetés elfogadásának időpontja. Ebben az esetben a fizetendő adót is ekkor kell megállapítani.
 
@@ -1948,7 +1957,7 @@ fizeti, feltéve, hogy a szolgáltatást nyújtó adóalany belföldön gazdasá
 
 (8) Az (1) bekezdés i) pontja nem alkalmazható a XIV. Fejezetben szabályozott jogállású, mezőgazdasági tevékenységet folytató adóalanynak e tevékenysége körébe tartozó termékértékesítésére és termékbeszerzésére.
 
-(9) Az adóalany az (1) bekezdés i)–k) pontja alá tartozó termékértékesítéséről, illetve az (1) bekezdés i)–k) pontja alá tartozó termékértékesítésnek megfelelő termékbeszerzéséről a 6/C. számú melléklet szerinti nyilatkozattételre kötelezett.
+(9)
 
 ### Adófizetésre kötelezett termék Közösségen belüli beszerzése esetében
 
@@ -2277,6 +2286,7 @@ számlakibocsátási kötelezettséget jelent.
 - a) sajtóterméket értékesít;
 - b) a szerencsejáték szervezéséről szóló törvény hatálya alá tartozó szerencsejáték szolgáltatást nyújt;
 - c) az Art. szerinti automataberendezés használatával térítik meg részére az ellenérték adót is tartalmazó összegét.
+- d) a személyszállítási szolgáltatásokról szóló törvény hatálya alá tartozó személyszállítási közszolgáltatást, vagy a vasúti közlekedésről szóló törvény hatálya alá tartozó pályahálózat-működtetőként személyszállítási szolgáltatást nyújt.
 
 ### Számla fogalma
 
@@ -2606,7 +2616,7 @@ nem haladja meg a (2) bekezdésben meghatározott felső értékhatárt.
 
 (1a) A 12. § szerinti termékértékesítés esetén – amennyiben az adóalany annak kapcsán alanyi adómentes minőségében jár el – az (1) bekezdés szerinti értékhatár számítása szempontjából a 68. § szerinti adóalapot kell figyelembe venni.
 
-(2) Az alanyi adómentesség választására jogosító felső értékhatár: 20 000 000 forintnak megfelelő pénzösszeg.
+(2) Az alanyi adómentesség választására jogosító felső értékhatár: 22 000 000 forintnak megfelelő pénzösszeg.
 
 (3) Az alanyi adómentesség választására jogosító felső értékhatárba nem számítandó be:
 
@@ -3525,7 +3535,7 @@ meghatározott jogával élt.
 
 ### A Közösség területén nem letelepedett adóalany által nyújtott szolgáltatásra vonatkozó nem uniós különös szabályozás
 
-253/D. § (1) A Közösség területén nem letelepedett adóalany választhatja, hogy a Közösség területén gazdasági céllal letelepedett, gazdasági célú letelepedés hiányában ott lakóhellyel vagy szokásos tartózkodási hellyel rendelkező nem adóalany részére történő szolgáltatásnyújtása utáni adófizetési és adóbevallási kötelezettségének az állami adó- és vámhatóság útján tesz eleget.
+253/D. § (1) A Közösség területén nem letelepedett adóalany választhatja, hogy nem adóalany részére történő szolgáltatásnyújtása utáni adófizetési és adóbevallási kötelezettségének az állami adó- és vámhatóság útján tesz eleget.
 
 (2) Az (1) bekezdés szerinti esetben az adóalany szolgáltatásnyújtása megkezdését megelőzően kérelmezi, hogy őt az állami adó- és vámhatóság ilyen minőségében nyilvántartásba vegye.
 
@@ -3538,7 +3548,7 @@ meghatározott jogával élt.
 253/E. § (1) Az adóalany a nem uniós különös szabályozás választásakor az azonosítószám megállapítása céljából az állami adó- és vámhatósághoz elektronikus úton bejelenti:
 
 - a) a vállalkozás nevét, kereskedelmi nevét (neveit), ha eltér(nek) a vállalkozás nevétől,
-- b) a teljes postai címét, e-mail-címét, a cég elektronikus elérhetőségét (honlapját),
+- b) a teljes postai címét, e-mail-címét, és – amennyiben rendelkezésre áll – a cég elektronikus elérhetőségét (honlapját),
 - c) a székhelye szerinti adóazonosító számát, ha ilyennel rendelkezik,
 - d) az adóalany székhelye szerinti ország megnevezését,
 - e) az IBAN vagy OBAN bankszámlaszámot,
@@ -3612,6 +3622,11 @@ minden egyes olyan teljesítési hely szerinti tagállam tekintetében, amelyben
 
 (8) Ezen alfejezet alkalmazásában a Közösségen belüli távértékesítéssel esik egy tekintet alá, ha az adóalany a 12/C. § (2) bekezdése vagy azon tagállami szabályozás szerint, amely tartalmában megfelel a Héa-irányelv 14a. cikk (2) bekezdésében foglaltaknak, minősül a termék értékesítőjének és a termék küldeménykénti feladásának, elfuvarozásának, valamint beszerző nevére szóló rendeltetésének helye ugyanazon tagállam.
 
+(9) Ezen alfejezet alkalmazásában a Közösségen belüli távértékesítéssel esik egy tekintet alá a 34. § (1) bekezdésében meghatározott termékek 35. § szerinti feltételek melletti értékesítése, feltéve, hogy az értékesítés
+
+- a) olyan adóalany vagy nem adóalany jogi személy részére történik, aki (amely) azon tagállami szabályozás szerint, amelyben ilyen minőségében eljár, tartalmában megfelel a Héa-irányelv 3. cikk (1) bekezdésének és a termékek Közösségen belüli beszerzése után egyébként adófizetésre nem kötelezett, vagy
+- b) bármely más nem adóalany részére.
+
 253/I. § (1) Az az adóalany, aki (amely) gazdasági tevékenységének székhelye belföldön van, vagy gazdasági tevékenységének székhelye a Közösség területén kívül van, azonban belföldön rendelkezik állandó telephellyel, választhatja, hogy adófizetési és adóbevallási kötelezettségének az állami adó- és vámhatóság útján tesz eleget a Közösség azon tagállamában teljesített nem adóalany részére nyújtott szolgáltatása után, ahol nem telepedett le gazdasági céllal, valamint termék Közösségen belüli távértékesítése után.
 
 (2) Az (1) bekezdés szerinti esetben az adóalany termék Közösségen belüli távértékesítése vagy szolgáltatásnyújtása megkezdését megelőzően kérelmezi, hogy őt az állami adó- és vámhatóság ilyen minőségében nyilvántartásba vegye.
@@ -3627,6 +3642,11 @@ minden egyes olyan teljesítési hely szerinti tagállam tekintetében, amelyben
 (7) Ha az adóalanyt az állami adó- és vámhatóság ilyen minőségében nyilvántartásba vette, az adóalany köteles az uniós különös szabályozást alkalmazni minden (1) bekezdés szerinti termékértékesítésre és szolgáltatásnyújtásra vonatkozó adókötelezettsége teljesítésére.
 
 (8) Ezen alfejezet alkalmazásában a Közösségen belüli távértékesítéssel esik egy tekintet alá, ha az adóalany a 12/C. § (2) bekezdése vagy azon tagállami szabályozás szerint, amely tartalmában megfelel a Héa-irányelv 14a. cikk (2) bekezdésében foglaltaknak, minősül a termék értékesítőjének és a termék küldeménykénti feladásának, elfuvarozásának, valamint beszerző nevére szóló rendeltetésének helye ugyanazon tagállam.
+
+(9) Ezen alfejezet alkalmazásában a Közösségen belüli távértékesítéssel esik egy tekintet alá a 34. § (1) bekezdésében meghatározott termékek 35. § szerinti feltételek melletti értékesítése, feltéve, hogy az értékesítés
+
+- a) olyan adóalany vagy nem adóalany jogi személy részére történik, aki (amely) azon tagállami szabályozás szerint, amelyben ilyen minőségében eljár, tartalmában megfelel a Héa-irányelv 3. cikk (1) bekezdésének, termék Közösségen belüli beszerzése után adófizetésre nem kötelezett, vagy
+- b) bármely más nem adóalany részére.
 
 253/J. § (1) A 253/H. § (1) bekezdése szerinti adóalany az uniós különös szabályozás választásakor az azonosítószám megállapítása céljából az állami adó- és vámhatósághoz elektronikus úton bejelenti:
 
@@ -3809,7 +3829,7 @@ ezen különös szabályozás hatálya alá tartozó termékértékesítéshez �
 253/T. § (1) A közvetítő nélkül eljáró, belföldön gazdasági céllal letelepedett adóalany az import különös szabályozás alkalmazásához szükséges azonosítószám megállapítása céljából az állami adó- és vámhatósághoz elektronikus úton bejelenti:
 
 - a) a vállalkozás nevét, kereskedelmi nevét (neveit), ha eltér(nek) a vállalkozás nevétől,
-- b) a teljes postai címét, e-mail-címét, a cég elektronikus elérhetőségét (honlapját),
+- b) a teljes postai címét, e-mail-címét, és – amennyiben rendelkezésre áll – a cég elektronikus elérhetőségét (honlapját),
 - c) a belföldi adóazonosító számát,
 - d) az adóalany székhelye szerinti ország megnevezését, ha a székhely nem Magyarországon található,
 - e) az adóhatósággal történő kapcsolattartásra feljogosított személy (kapcsolattartó) nevét, telefonszámát,
@@ -3823,7 +3843,7 @@ ezen különös szabályozás hatálya alá tartozó termékértékesítéshez �
 (2) A közvetítő nélkül eljáró, a Közösség területén nem letelepedett adóalany az import különös szabályozás alkalmazásához szükséges azonosítószám megállapítása céljából az állami adó- és vámhatósághoz elektronikus úton bejelenti
 
 - a) a vállalkozás nevét, kereskedelmi nevét (neveit), ha eltér(nek) a vállalkozás nevétől,
-- b) a teljes postai címét, e-mail-címét, a cég elektronikus elérhetőségét (honlapját),
+- b) a teljes postai címét, e-mail-címét, és – amennyiben rendelkezésre áll – a cég elektronikus elérhetőségét (honlapját),
 - c) az adóalany székhelye szerinti ország megnevezését,
 - d) az adóhatósággal történő kapcsolattartásra feljogosított személy (kapcsolattartó) nevét, telefonszámát,
 - e) az IBAN bankszámlaszámot,
@@ -3836,7 +3856,7 @@ ezen különös szabályozás hatálya alá tartozó termékértékesítéshez �
 (3) A közvetítő azt megelőzően, hogy az általa képviselt adóalany az import különös szabályozás alkalmazását megkezdi, az állami adó- és vámhatósághoz elektronikus úton bejelenti:
 
 - a) a vállalkozás nevét, kereskedelmi nevét (neveit), ha eltér(nek) a vállalkozás nevétől,
-- b) a teljes postai címét, e-mail-címét, a cég elektronikus elérhetőségét (honlapját),
+- b) a teljes postai címét, e-mail-címét,
 - c) a belföldi adóazonosító számát,
 - d) az adóhatósággal történő kapcsolattartásra feljogosított személy (kapcsolattartó) nevét, telefonszámát,
 - e) az IBAN bankszámlaszámot,
@@ -3847,7 +3867,7 @@ ezen különös szabályozás hatálya alá tartozó termékértékesítéshez �
 (4) A közvetítő az általa képviselt minden egyes adóalany tekintetében az import különös szabályozás alkalmazásának megkezdését megelőzően az állami adó- és vámhatósághoz elektronikus úton bejelenti:
 
 - a) az adóalany nevét, kereskedelmi nevét (neveit), ha eltér(nek) az adóalany nevétől,
-- b) az adóalany teljes postai címét, e-mail-címét, az adóalany elektronikus elérhetőségét (honlapját),
+- b) az adóalany teljes postai címét, e-mail-címét, és – amennyiben rendelkezésre áll – az adóalany elektronikus elérhetőségét (honlapját),
 - c) az adóalany belföldi adóazonosító számát, a Közösség más tagállamában megállapított adóazonosító számát, vagy ennek hiányában adónyilvántartási számát,
 - d) a közvetítő részére az (7) bekezdés b) pontja alapján megállapított közvetítői azonosító számot,
 - e) az adóhatósággal történő kapcsolattartásra feljogosított személy (kapcsolattartó) nevét, telefonszámát,
@@ -4384,6 +4404,7 @@ hatályukat vesztik azzal, hogy rendelkezéseit – a 269. §-ban foglaltak figy
 - j) a Tanács (EU) 2019/475 irányelve (2019. február 18.) a 2006/112/EK és a 2008/118/EK irányelvnek az olasz Campione d'Italia településnek és a Luganói-tó olaszországi vizeinek az Unió vámterületébe, valamint a 2008/118/EK irányelv területi hatálya alá történő bevonása érdekében történő módosításáról.
 - k) a Tanács (EU) 2020/1109 határozata (2020. július 20.) az (EU) 2017/2455 és az (EU) 2019/1995 irányelvnek a Covid19-világjárvány miatt szükségessé vált, az átültetési határidő és az alkalmazás kezdőnapja tekintetében történő módosításáról.
 - l) a Tanács (EU) 2019/2235 irányelve (2019. december 16.) a közös hozzáadottértékadó-rendszerről szóló 2006/112/EK irányelvnek és a jövedéki adóra vonatkozó általános rendelkezésekről szóló 2008/118/EK irányelvnek az uniós keretben végzett védelmi feladatok tekintetében történő módosításáról.
+- m) a Tanács (EU) 2025/516 irányelve (2025. március 11.) a 2006/112/EK irányelvnek a digitális korhoz igazodó héaszabályok tekintetében történő módosításáról.
 
 ### Átmeneti rendelkezések
 
@@ -4821,7 +4842,22 @@ nem haladja meg a 22 000 000 forintnak megfelelő pénzösszeget.
 
 (2) Az (1) bekezdésben foglalt feltételek fennállása esetén az adóalany az alanyi adómentességet 2027. naptári évre abban az esetben is választhatja, ha a 191. § (3) bekezdésében vagy a 195/K. § (6) bekezdésében rögzített időtartam még nem telt el.
 
+379. § (1) Az adóalany – az egyéb törvényi feltételek fennállása esetén – az alanyi adómentességet 2028. naptári évre abban az esetben választhatja, ha az adóalany 2. § a) pontja szerinti összes termékértékesítése, szolgáltatásnyújtása fejében megtérített vagy megtérítendő ellenértéknek – forintban kifejezett és éves szinten göngyölített – összege
+
+- a) sem a 2027. naptári évben ténylegesen,
+- b) sem a 2028. naptári évben észszerűen várhatóan, illetve ténylegesen
+
+nem haladja meg a 24 000 000 forintnak megfelelő pénzösszeget.
+
+(2) Az (1) bekezdésben foglalt feltételek fennállása esetén az adóalany az alanyi adómentességet 2028. naptári évre abban az esetben is választhatja, ha a 191. § (3) bekezdésében vagy a 195/K. § (6) bekezdésében rögzített időtartam még nem telt el.
+
 380. § E törvénynek a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében szükséges adóintézkedésekről, valamint egyéb törvények módosításáról szóló 2026. évi XXXV. törvénnyel módosított 10. számú melléklet Számla befogadása című alcíme a 2026. július 1-jét magában foglaló adómegállapítási időszakról teljesítendő bevallások tekintetében is alkalmazható.
+
+381. § (1) Az e törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 58. § (6) bekezdését azon ügyletek esetében kell először alkalmazni, amelyek esetében az elszámolással vagy fizetéssel érintett időszak első napja 2026. december 31-ét követő időpont.
+
+(2) Az (1) bekezdéstől eltérően e törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 58. § (6) bekezdése nem alkalmazandó, ha az ügylet teljesítési időpontja az 58. § (1a) bekezdése alapján 2027. január 1-jét megelőző időpontra esik.
+
+(3) E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 61. § (6) bekezdését abban az esetben kell először alkalmazni, ha mind a teljesítési időpont, mind az ellenérték megfizetése 2026. december 31-ét követő időpont.
 
 382. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel módosított 153/A. § (1) bekezdése a hatálybalépését megelőzően, de elévülési időn belül keletkezett levonható előzetesen felszámított adóra is alkalmazható.
 
@@ -4838,6 +4874,8 @@ nem haladja meg a 22 000 000 forintnak megfelelő pénzösszeget.
 (3) A (2) bekezdés hatálya alá nem tartozó adóalanyok bevallási kötelezettségüket – az (1) bekezdéstől eltérően – e törvénynek a 2027. június 30-án hatályos 184. § (2), (5)–(8) bekezdése szerint teljesíthetik, és e törvénynek a 2027. július 1-jétől hatályos 184. § (2), (2a), (5)–(8) bekezdését a 2028. január 1-jét magában foglaló és azt követő adómegállapítási időszakról teljesítendő bevallási kötelezettségre kötelesek alkalmazni.
 
 (4) Amennyiben az adóalany a 184. § (2) bekezdés b) vagy c) pontja szerint benyújtott bevallásban szereplő adóalapot, adót az erre a célra rendszeresített nyomtatványon helyesbítette önellenőrzéssel, a bevallásban szereplő adóalapot, adót a továbbiakban kizárólag az erre a célra rendszeresített nyomtatványon helyesbítheti önellenőrzéssel.
+
+384. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvénnyel megállapított 4/A. számú melléklet I. pont 6/A. pontja a 2027. január 1-jét magában foglaló összesítő nyilatkozatadási időszak során alkalmazandó először.
 
 ### 1. számú melléklet a 2007. évi CXXVII. törvényhez
 
@@ -5162,6 +5200,8 @@ tárgynegyedévre vonatkozó, adó nélkül számított összesített ellenért�
 
 6. Az 1. pontban meghatározott ügyletekről (összegekről) arra az időszakra vonatkozóan kell összesítő nyilatkozatot tenni, amelynek során az adófizetési kötelezettség keletkezett. Az 1. pont h) pontjában meghatározott összeget arra az időszakra vonatkozó összesítő nyilatkozatban kell szerepeltetni, amelyben a terméket beszerző, illetve szolgáltatást igénybe vevő a 77. § szerinti utólagos adóalap-csökkenés esetén a korrekció összegéről értesítést kapott. Az 1. pont e) pontjában meghatározott szolgáltatás ellenértékének utólagos módosítása esetén a korrekció összegét arra az időszakra vonatkozó összesítő nyilatkozatban kell szerepeltetni, amelyben a szolgáltatást igénybevevő a korrekció összegéről értesítést kapott.
 
+6/A. Az az adóalany, aki (amely) bevallási kötelezettségét a 184. § (2) bekezdés b) vagy c) pontja szerint teljesíti – választása szerint – az 1. pontban meghatározott ügyletekről ügyletenként is szolgáltathat adatot.
+
 7. Ha az adóalany évesről negyedéves vagy havi, illetve negyedévesről havi bevallásra tér át, és az 1. pontban meghatározott ügylet teljesítési időpontja az áttéréssel érintett bevallással le nem fedett időszakra esik, az összesítő nyilatkozatot az adóalany a bevallással egyidejűleg nyújtja be.
 
 8. Nem kell összesítő nyilatkozatot tenni arra az időszakra, amelyben az adóalany az 1. pontban meghatározott termékértékesítést, Közösségen belüli termékbeszerzést, szolgáltatásnyújtást nem teljesített, és a részére ilyen szolgáltatást nem nyújtottak.
@@ -5284,14 +5324,6 @@ c) a számla kiállításának időpontja, illetve az első forgalomba helyezés
 | 13 | Rács, sodronyfonat, és kerítésfonat a keresztezéseknél hegesztve, legalább 3 mm keresztmetszetű huzalból, és lyukmérete legalább 100 cm2 | 7314 20 |
 
 ### 6/C. számú melléklet a 2007. évi CXXVII. törvényhez
-
-#### Nyilatkozat a fordított adózás alá tartozó ügyletekről
-
-- 1. Az adóalany bevallásában nyilatkozik az adómegállapítási időszakban teljesített, a 142. § (1) bekezdés i) és j) pontja alá tartozó termékértékesítése tekintetében a termék beszerzőjének adószámáról, a termékértékesítés teljesítésének időpontjáról, valamint – a 6/A. és 6/B. számú mellékletben meghatározott vámtarifaszám szerinti bontásban – az értékesített termék forintban meghatározott adóalapjáról és kilogrammban meghatározott mennyiségéről.
-- 1a. Az adóalany bevallásában nyilatkozik az adómegállapítási időszakban teljesített, a 142. § (1) bekezdés k) pontja alá tartozó termékértékesítése tekintetében a termék beszerzőjének adószámáról, a termékértékesítés teljesítésének időpontjáról, valamint az értékesített termék forintban meghatározott adóalapjáról és MWh-ban meghatározott mennyiségéről.
-- 2. Az adóalany bevallásában azon, a 142. § (1) bekezdés i) és j) pontja alá tartozó termékértékesítésnek megfelelő termékbeszerzései tekintetében, amelyek után termékbeszerzőként az adott adómegállapítási időszakban adófizetési kötelezettsége keletkezett, nyilatkozik a termékértékesítő adószámáról, a termékértékesítés teljesítésének időpontjáról, valamint – a 6/A. és 6/B. számú mellékletben meghatározott vámtarifaszám szerinti bontásban – a beszerzett termék forintban meghatározott adóalapjáról és kilogrammban meghatározott mennyiségéről.
-- 2a. Az adóalany bevallásában azon, a 142. § (1) bekezdés k) pontja alá tartozó termékértékesítésnek megfelelő termékbeszerzései tekintetében, amelyek után termékbeszerzőként az adott adómegállapítási időszakban adófizetési kötelezettsége keletkezett, nyilatkozik a termékértékesítő adószámáról, a termékértékesítés teljesítésének időpontjáról, valamint a beszerzett termék forintban meghatározott adóalapjáról és MWh-ban meghatározott mennyiségéről.
-- 3. Az 1. és 2. pont alkalmazásában nem kell nyilatkozni a kilogrammban meghatározott mennyiségről, ha a termék külön jogszabály szerint hibrid vetőmagnak minősül és erről a tényről a terméket értékesítő nyilatkozik.
 
 ### 7. számú melléklet a 2007. évi CXXVII. törvényhez
 
@@ -5444,7 +5476,7 @@ Az adóalany az e-nyugták és az e-pénztárgéppel kiállított nyugtával egy
 
 #### B) Adatszolgáltatás egyéb nyugtákról, nyugtával egy tekintet alá eső okiratokról
 
-- 1. Az adóalany a nyugta, nyugtával egy tekintet alá eső okirat, kivéve a pénztárgéppel kiállított nyugtákat, az e-nyugtákat, és az e-pénztárgéppel kiállított nyugtával egy tekintet alá eső okiratokat, e törvény szerinti adattartalmáról a kibocsátást követő 3 naptári napon belül köteles adatot szolgáltatni. Az adatszolgáltatást napi szinten összesítve, adómértékek szerinti bontásban kell teljesíteni.
+- 1. Az adóalany a nyugta, nyugtával egy tekintet alá eső okirat, kivéve a pénztárgéppel kiállított nyugtákat, az e-nyugtákat, és az e-pénztárgéppel kiállított nyugtával egy tekintet alá eső okiratokat, e törvény szerinti adattartalmáról a kibocsátást követő 7 naptári napon belül köteles adatot szolgáltatni. Az adatszolgáltatást napi szinten összesítve, adómértékek szerinti bontásban kell teljesíteni.
 
 Az adatszolgáltatást az állami adó- és vámhatóság által erre a célra biztosított elektronikus felületen kell teljesíteni. Az elektronikus felület az adóalany egyedi azonosítására szolgáló adatok igénylését követően használható. Az azonosító adatokat az adóalany vagy annak Air. szerinti állandó meghatalmazottja igényli.
 

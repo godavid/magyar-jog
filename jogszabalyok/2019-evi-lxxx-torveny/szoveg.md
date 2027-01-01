@@ -502,13 +502,18 @@ Az alapító az intézkedés tervezett végrehajtása éve májusának utolsó m
 
 (1) Ha e törvény vagy a Kormány e törvény végrehajtására kiadott rendelete eltérően nem rendelkezik, az állami szakképző intézmény a szakképzésért felelős miniszter által az állam nevében alapított szakképzési centrum részeként működik.
 
-(2) A szakképzési centrum részeként működő szakképző intézményt az igazgató a főigazgató irányítása mellett vezeti, ennek keretében ellátja mindazokat a feladatokat és gyakorolja mindazokat a hatásköröket, amiket e törvény, a Kormány rendelete, a szakképzési centrum szervezeti és működési szabályzata vagy gazdálkodási szabályzata nem utal a főigazgató vagy a kancellár feladat- és hatáskörébe.
+(2) A szakképzési centrum részeként működő szakképző intézményt az igazgató a főigazgató irányítása mellett vezeti, ennek keretében ellátja mindazokat a feladatokat és gyakorolja mindazokat a hatásköröket, amiket e törvény, a Kormány rendelete, a szakképzési centrum szervezeti és működési szabályzata vagy gazdálkodási szabályzata nem utal a főigazgató feladat- és hatáskörébe.
 
-(3) A szakképzési centrumot a főigazgató és a kancellár önállóan vezeti és képviseli.
+(3) A szakképzési centrumot a főigazgató önállóan vezeti és képviseli.
 
-(4) A főigazgató felel a szakképzési centrum részeként működő szakképző intézmények szakképzési alapfeladatainak ellátásáért.
+(4) A főigazgató felel a szakképzési centrum
 
-(5) A kancellár felel a szakképzési centrum törvényes és szakszerű működéséért. A gazdasági vezető megbízására és a megbízás visszavonására a kancellár a szakképzési intézményfenntartó központ vezetőjének egyetértésével jogosult.
+- a) részeként működő szakképző intézmények szakképzési alapfeladatainak ellátásáért, valamint
+- b) törvényes és szakszerű működéséért.
+
+(4a) A főigazgató a (4) bekezdés a) pontjával összefüggő feladatainak támogatásáért felelős szakmai főigazgató-helyettest a szakképzésért felelős miniszter egyetértésével bízza meg. A szakképzésért felelős miniszter az egyetértéséről a megbízásra vonatkozó megkeresés kézhezvételétől számított 30 napon belül nyilatkozik azzal, hogy az egyetértést csak jogszabálysértés esetén tagadhatja meg.
+
+(5) A gazdasági vezető megbízására és a megbízás visszavonására a főigazgató a szakképzési intézményfenntartó központ vezetőjének egyetértésével jogosult.
 
 (6) A szakképzési centrum vezető állású munkavállalója a szakképzési centrummal munkaviszonyban, más foglalkoztatottja a szakképzési centrummal munkaviszonyban vagy megbízási jogviszonyban áll.
 
@@ -563,7 +568,7 @@ A szakképző intézmény helyiségeiben, területén párt, politikai célú mo
 
 (3) Az egyházi jogi személy, illetve a vallási egyesület által alapított, illetve fenntartott szakképző intézmény szervezeti és működési szabályzatában és házirendjében az adott vallás hitelveivel összefüggő viselkedési és megjelenési szabály, jog és kötelesség, valamint hitéleti tevékenység is előírható, amelynek vétkes megszegése miatt a tanulóval, illetve a képzésben részt vevő személlyel az e törvényben, a szakképző intézmény alkalmazottjával szemben a munka törvénykönyvéről szóló 2012. évi I. törvényben (a továbbiakban: Mt.) foglaltak szerint fegyelmi eljárás indítható, illetve hátrányos jogkövetkezmény állapítható meg.
 
-(4) A szakképző intézmény szervezeti és működési szabályzatát és házirendjét, továbbá azok módosítását az oktatói testület a fenntartó, a szakképzési centrum részeként működő szakképző intézmény esetében a főigazgató és a kancellár egyetértésével fogadja el, az egyházi jogi személy, illetve a vallási egyesület által alapított, illetve fenntartott szakképző intézmény esetében a fenntartó jóváhagyásával válik érvényessé. A szakképző intézmény szervezeti és működési szabályzatának és házirendjének elfogadása és módosítása előtt ki kell kérni a képzési tanács és a diákönkormányzat véleményét. A szakképző intézmény szervezeti és működési szabályzata és házirendje nyilvános.
+(4) A szakképző intézmény szervezeti és működési szabályzatát és házirendjét, továbbá azok módosítását az oktatói testület a fenntartó, a szakképzési centrum részeként működő szakképző intézmény esetében a főigazgató egyetértésével fogadja el, az egyházi jogi személy, illetve a vallási egyesület által alapított, illetve fenntartott szakképző intézmény esetében a fenntartó jóváhagyásával válik érvényessé. A szakképző intézmény szervezeti és működési szabályzatának és házirendjének elfogadása és módosítása előtt ki kell kérni a képzési tanács és a diákönkormányzat véleményét. A szakképző intézmény szervezeti és működési szabályzata és házirendje nyilvános.
 
 (5) A szakképző intézmény az iratkezelés rendjéről iratkezelési szabályzatot ad ki.
 
@@ -743,7 +748,7 @@ Az igazgató feladatai ellátásának segítésére és helyettesítésére igaz
 
 (3) Az állami szakképző intézményben az igazgató kiválasztása nyilvános pályázat útján történik. A pályázat mellőzhető, ha az igazgató ismételt megbízásával a fenntartó és az oktatói testület legalább kétharmada egyetért vagy újonnan létesített szakképző intézmény esetén a szervezési feladatok ellátása érdekében ez indokolt. Egyetértés hiányában, illetve az igazgató harmadik és további megbízási ciklusát megelőzően a pályázat kiírása kötelező. A szervezési feladatok ellátására adott megbízás legfeljebb a következő tanév utolsó napjáig terjedő időszakra szólhat.
 
-(4) Az igazgatót a fenntartó – a szakképzési centrum részeként működő szakképző intézmény esetében a szakképzési intézményfenntartó központ vezetője – a szakképzésért felelős miniszter egyetértésével bízza meg. A szakképzésért felelős miniszter az egyetértést csak jogszabálysértés esetén tagadhatja meg. Az igazgatóhelyettest az igazgató a fenntartó – a szakképzési centrum részeként működő szakképző intézmény esetében a főigazgató az igazgató – egyetértésével bízza meg.
+(4) Az igazgatót a fenntartó – a szakképzési centrum részeként működő szakképző intézmény esetében a szakképzési intézményfenntartó központ vezetője – a szakképzésért felelős miniszter egyetértésével bízza meg. A szakképzésért felelős miniszter az egyetértéséről a megbízásra vonatkozó megkeresés kézhezvételétől számított 30 napon belül nyilatkozik azzal, hogy az egyetértést csak jogszabálysértés esetén tagadhatja meg. Az igazgatóhelyettest az igazgató a fenntartó – a szakképzési centrum részeként működő szakképző intézmény esetében a főigazgató az igazgató – egyetértésével bízza meg.
 
 #### 10. A szakképző intézmény oktatói
 
@@ -809,6 +814,8 @@ Az oktatót feladatának ellátásával összefüggésben megilleti az a jog, ho
 - 7. a tanulók magasabb évfolyamba lépésének megállapításáról, a tanulók osztályozóvizsgára bocsátásáról, valamint a képzésben részt vevő személyek szakmai vizsgára, illetve képesítő vizsgára bocsáthatóságáról,
 - 8. a tanulók, illetve a képzésben részt vevő személyek fegyelmi ügyeiben,
 - 9. jogszabályban meghatározott más ügyekben.
+
+(2a) Az oktatói testület véleményt nyilvánít az igazgatói pályázathoz készített vezetési programról.
 
 (3) Az oktatói testület véleményt nyilváníthat vagy javaslatot tehet a szakképző intézmény működésével kapcsolatos valamennyi kérdésben. Jogszabályban meghatározott ügyben kötelező az oktatói testület véleményének kikérése.
 
@@ -1538,7 +1545,7 @@ A szakképzés ellenőrzési rendszere
 
 (3) Együttműködési megállapodás
 
-- a) az állammal a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI. törvény 9. § (2) bekezdése szerinti átfogó megállapodást kötött jogi személyiséggel rendelkező vallási közösséggel – az egyházakkal való kapcsolattartás koordinációjáért felelős miniszter egyetértésével –,
+- a) az állammal a lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási közösségek jogállásáról szóló 2011. évi CCVI. törvény 9. § (2) bekezdése szerinti átfogó megállapodást kötött jogi személyiséggel rendelkező vallási közösséggel – a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter egyetértésével –,
 - b) a nemzetiségi önkormányzattal – a nemzetiségpolitikáért felelős miniszter egyetértésével – és
 - c) társadalmi támogatottsága vagy kiemelkedő jelentőségű közfeladatellátása alapján más fenntartóval
 
@@ -1794,10 +1801,10 @@ A szakképzési közokirat külföldön történő felhasználásához – ha ne
 - 8. a szakképzés szakképző intézményben és duális képzőhelyen történő folytatásának rendjét,
 - 9. az együttműködési megállapodás tartalmát és megkötésének részletes szabályait,
 - 10. a szakképzés megkezdésének és folytatásának feltételeit, ideértve az előkészítő évfolyam, a két tanítási nyelvű oktatás és a műhelyiskola megszervezésének eseteit és feltételeit, valamint a térítési díj, illetve a tandíj ellenében nyújtható szolgáltatásokat,
-- 11. a szakképzési centrum működésének szabályait, a főigazgató, az igazgató és a kancellár feladat- és hatásköreit,
+- 11. a szakképzési centrum működésének szabályait, a főigazgató, a szakmai főigazgató-helyettes és az igazgató feladat- és hatásköreit,
 - 12. a honvédségi szakképző intézményre, a rendvédelmi szakképző intézményre és a nemzetbiztonsági szakképző intézményre vonatkozó sajátos szabályokat,
 - 13. a fenntartó feladatait és irányítási hatásköreit, valamint a nemzetiségi önkormányzat által alapított szakképző intézménnyel kapcsolatosan az érintett nemzetiségi önkormányzat egyetértése vagy véleményének kikérése esetköreit,
-- 14. az intézményvezető megbízási feltételeit és a megbízással kapcsolatos eljárást,
+- 14. a főigazgató, a szakmai főigazgató-helyettes és az intézményvezető megbízási feltételeit és a megbízással kapcsolatos eljárást,
 - 15. a szakképző intézmény alkalmazottjának végzettségi és szakképzettségi, illetve gyakorlati követelményeit, munkaidő-beosztásának és szabadsága kiadásának részletes szabályait, havi alapbére kötelező legkisebb összegét,
 - 16. az oktató kötelességének részletes szabályait és továbbképzési kötelezettsége teljesítésének rendjét,
 - 17. az oktatói testület és a szakmai munkaközösség döntési jogköreit,

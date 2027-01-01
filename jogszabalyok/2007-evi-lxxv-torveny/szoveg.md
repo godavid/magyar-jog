@@ -930,7 +930,7 @@ ha annak hatására a kamarai tag könyvvizsgáló, a könyvvizsgáló cég nem 
 
 - a) rendelkezik-e a könyvvizsgálat elvégzéséhez szükséges megfelelő szaktudással és megfelelő minősítéssel rendelkező taggal, munkavállalóval, vagy munkaviszony jellegű jogviszonyban foglalkoztatott más személlyel;
 - b) rendelkezik-e a könyvvizsgálat elvégzéséhez szükséges idővel és erőforrással;
-- c) a fő könyvvizsgáló partner szerepel-e a kamarai tag könyvvizsgálók nyilvántartásában.
+- c) a fő könyvvizsgáló partner, illetve – fenntarthatósági jelentésre vonatkozó bizonyosságot nyújtó könyvvizsgáló cég esetén – a fő fenntarthatósági partner szerepel-e a kamarai tag könyvvizsgálók nyilvántartásában.
 
 63. § (1) A 62. § (3) bekezdésének alkalmazásában a kamarai tag könyvvizsgáló, a könyvvizsgáló cég függetlenségét veszélyeztetheti, ha
 
@@ -1062,14 +1062,24 @@ a megfelelő indokok fennállása esetén az illetékes bíróságnál keresetet
 - c) a könyvvizsgálói tevékenység és adott esetben a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység során a függetlenség, az objektivitás, a pártatlanság, továbbá a könyvvizsgálat díja és adott esetben a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység díja tekintetében az e törvényben foglaltakkal egyenértékű szabályok szerint jár el,
 - d) honlapján éves átláthatósági jelentést tesz közzé az e törvényben szabályozott módon és esetben, vagy ezzel egyenértékű közzétételi követelményeknek tesz eleget.
 
+(1a) A harmadik országbeli könyvvizsgálóra a fenntarthatósági jelentésre vonatkozó bizonyossági jelentések tekintetében nem kell alkalmazni az e törvényben meghatározott felügyeleti, minőségbiztosítási, valamint vizsgálati és szankciós rendelkezéseket, továbbá nem köteles teljesíteni a 68. § (1) bekezdése szerinti engedély megszerzéséhez e törvényben előírt engedélyezési feltételeket, amennyiben a közfelügyeleti hatóság részére az alábbi adatokat megküldi:
+
+- a) az érintett harmadik országbeli könyvvizsgáló nevét és címét;
+- b) nyilatkozatot arról, hogy a bizonyossági jelentést aláíró harmadik országbeli könyvvizsgáló rendelkezik a fenntarthatósági jelentés és az arra vonatkozó bizonyosságnyújtás területén szükséges ismeretekkel, valamint az ilyen ismeretek szintjére vonatkozó információkat;
+- c) amennyiben a harmadik országbeli könyvvizsgáló hálózathoz tartozik, a hálózat leírását;
+- d) az érintett fenntarthatósági jelentésre vonatkozó bizonyosság tekintetében alkalmazott bizonyossági standardokat és a függetlenséggel kapcsolatos követelményeket; és
+- e) annak jelzését, hogy a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtásával megbízott harmadik országbeli könyvvizsgálónál sor került-e minőségbiztosítási ellenőrzésre, ha igen, annak időpontját, valamint az ellenőrzés eredményére vonatkozó információkat.
+
+(1b) A közfelügyeleti hatóság az (1a) bekezdés szerinti adatszolgáltatás hiánytalan teljesítése esetén a harmadik országbeli könyvvizsgáló részére a fenntarthatósági jelentésre vonatkozó bizonyosságnyújtás céljából a 68. § (1) bekezdése szerinti engedélyt ad. A kamara az engedély alapján a harmadik országbeli könyvvizsgálót jegyzékbe veszi, és a jegyzékben feltünteti, hogy az engedély kiadására az (1a) bekezdés szerinti átmeneti rendszer alapján került sor.
+
 (2) A közfelügyeleti hatóság a harmadik országbeli könyvvizsgáló részére kibocsátott, 68. § (1) bekezdés szerinti engedélyt visszavonja, ha:
 
 - a) azt a könyvvizsgáló kéri,
 - b) a jegyzékből való törlését rendelték el,
-- c) a könyvvizsgáló a továbbiakban már nem felel meg az (1) bekezdésben foglalt követelményeknek,
+- c) a könyvvizsgáló a továbbiakban már nem felel meg az (1) bekezdésben vagy az (1a) bekezdésben foglalt követelményeknek,
 - d) a könyvvizsgáló elhalálozott.
 
-(3) Az engedély visszavonásáról szóló, (2) bekezdés szerinti véglegessé vált döntéséről a közfelügyeleti hatóság haladéktalanul tájékoztatja a kamara felvételi bizottságát.
+(3) Az engedély (1) és (1b) bekezdés szerinti kibocsátásáról, valamint (2) bekezdés szerinti visszavonásáról szóló, véglegessé vált döntéséről a közfelügyeleti hatóság – a döntés véglegessé válását követő 30 napon belül – tájékoztatja a kamarát.
 
 69/A. § (1) A kamara – közhiteles hatósági nyilvántartásnak minősülő – elkülönített jegyzéket vezet a harmadik országbeli könyvvizsgálókról.
 
@@ -1105,14 +1115,25 @@ a megfelelő indokok fennállása esetén az illetékes bíróságnál keresetet
 - d) a könyvvizsgálói tevékenység és adott esetben a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtására irányuló tevékenység során a függetlenség, az objektivitás, a pártatlanság és a könyvvizsgálat díja tekintetében az e törvényben foglaltakkal egyenértékű szabályok szerint jár el,
 - e) honlapján éves átláthatósági jelentést tesz közzé az e törvényben szabályozott módon és esetben, vagy ezzel egyenértékű közzétételi követelményeknek tesz eleget.
 
+(1a) A harmadik országbeli könyvvizsgáló gazdálkodóra a fenntarthatósági jelentésre vonatkozó bizonyossági jelentések tekintetében nem kell alkalmazni az e törvényben meghatározott felügyeleti, minőségbiztosítási, valamint vizsgálati és szankciós rendelkezéseket, továbbá nem köteles teljesíteni a 68. § (1) bekezdése szerinti engedély megszerzéséhez e törvényben előírt engedélyezési feltételeket, amennyiben a közfelügyeleti hatóság részére az alábbi adatokat megküldi:
+
+- a) az érintett harmadik országbeli könyvvizsgáló gazdálkodó nevét és címét, valamint a jogi formájára vonatkozó információkat;
+- b) nyilatkozatot arról, hogy a bizonyossági jelentést aláíró harmadik országbeli könyvvizsgáló gazdálkodó rendelkezik a fenntarthatósági jelentés és az arra vonatkozó bizonyosságnyújtás területén szükséges ismeretekkel, valamint az ilyen ismeretek szintjére vonatkozó információkat;
+- c) amennyiben a harmadik országbeli könyvvizsgáló gazdálkodó hálózathoz tartozik, a hálózat leírását;
+- d) az érintett fenntarthatósági jelentésre vonatkozó bizonyosság tekintetében alkalmazott bizonyossági standardokat és függetlenséggel kapcsolatos követelményeket;
+- e) a fenntarthatósági jelentésre vonatkozó bizonyosságot nyújtó harmadik országbeli könyvvizsgáló gazdálkodó belső minőségellenőrzési rendszerének leírását; és
+- f) annak jelzését, hogy a fenntarthatósági jelentésre vonatkozó bizonyosság nyújtásával megbízott harmadik országbeli könyvvizsgáló gazdálkodónál sor került-e minőségbiztosítási ellenőrzésre, ha igen, annak időpontját, valamint az ellenőrzés eredményére vonatkozó információkat.
+
+(1b) A közfelügyeleti hatóság az (1a) bekezdés szerinti adatszolgáltatás hiánytalan teljesítése esetén a harmadik országbeli könyvvizsgáló gazdálkodó részére a fenntarthatósági jelentésre vonatkozó bizonyosságnyújtás céljából a 68. § (1) bekezdése szerinti engedélyt ad. A kamara az engedély alapján a harmadik országbeli könyvvizsgáló gazdálkodót jegyzékbe veszi, és a jegyzékben feltünteti, hogy az engedély kiadására az (1a) bekezdés szerinti átmeneti rendszer alapján került sor.
+
 (2) A közfelügyeleti hatóság a harmadik országbeli könyvvizsgáló gazdálkodó 68. § (1) bekezdés szerinti engedélyét visszavonja, amennyiben:
 
 - a) azt a harmadik országbeli könyvvizsgáló gazdálkodó kéri,
 - b) fegyelmi eljárás keretében a harmadik országbeli könyvvizsgáló gazdálkodó jegyzékből való törlését rendelték el,
-- c) a harmadik országbeli könyvvizsgáló gazdálkodó továbbiakban már nem felel meg az (1) bekezdésben foglalt követelményeknek,
+- c) a harmadik országbeli könyvvizsgáló gazdálkodó továbbiakban már nem felel meg az (1) bekezdésben vagy az (1a) bekezdésben foglalt követelményeknek,
 - d) a harmadik országbeli könyvvizsgáló gazdálkodó megszűnt.
 
-(3) Az engedély visszavonásáról szóló (2) bekezdés szerinti véglegessé vált döntéséről a közfelügyeleti hatóság haladéktalanul tájékoztatja a kamara felvételi bizottságát
+(3) Az engedély (1) és (1b) bekezdés szerinti kibocsátásáról, valamint (2) bekezdés szerinti visszavonásáról szóló véglegessé vált döntéséről a közfelügyeleti hatóság – a döntés véglegessé válását követő 30 napon belül – tájékoztatja a kamarát.
 
 71/A. § (1) A kamara – közhiteles hatósági nyilvántartásnak minősülő – elkülönített jegyzéket vezet a harmadik országbeli könyvvizsgáló gazdálkodókról.
 
@@ -2766,6 +2787,8 @@ foglalt kötelezettségeinek teljesítését (e §-ban a továbbiakban: ellenőr
 
 208/Y. § E törvénynek az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvény (a továbbiakban: Mód4. törvény) által módosított 90. § f) pontjában foglalt rendelkezése a Mód4. törvény hatálybalépésekor folyamatban lévő okleves könyvvizsgálói képzések tekintetében is alkalmazható.
 
+208/Z. § E törvénynek a Mód4. törvény által megállapított 69. § (1a) és (1b) bekezdése, valamint 71. § (1a) és (1b) bekezdése a 2025. január 1. és 2030. december 31. között kezdődő üzleti évekre vonatkozó fenntarthatósági jelentésre vonatkozó bizonyossági jelentések tekintetében alkalmazható.
+
 ### Az Európai Unió jogának való megfelelés
 
 209. § (1) E törvény
@@ -2774,6 +2797,7 @@ foglalt kötelezettségeinek teljesítését (e §-ban a továbbiakban: ellenőr
 - b) az Európai Parlament és Tanács 2014. április 16-i, éves és összevont (konszolidált) éves beszámolók jog szerinti könyvvizsgálatáról szóló 2006/43/EK irányelv módosításáról szóló 2014/56/EU irányelvének
 - c) az Európai Parlament és a Tanács 2022. december 14-i, az 537/2014/EU rendeletnek, a 2004/109/EK irányelvnek, a 2006/43/EK irányelvnek és 2013/34/EU irányelvnek a fenntarthatósággal kapcsolatos vállalati beszámolás tekintetében történő módosításáról szóló 2022/2464/EU irányelvének
 - d) az Európai Parlament és a Tanács 2023. december 13-i, az egyes irányelveknek az egységes európai hozzáférési pont létrehozása és működése tekintetében történő módosításáról szóló (EU) 2023/2864 irányelvének
+- e) az Európai Parlament és a Tanács 2026. február 24-i, a 2006/43/EK, a 2013/34/EU, az (EU) 2022/2464 és az (EU) 2024/1760 irányelvnek a fenntarthatósággal kapcsolatos egyes vállalati beszámolási követelmények és a fenntarthatósággal kapcsolatos egyes vállalati átvilágítási követelmények tekintetében történő módosításáról szóló (EU) 2026/470 irányelvének
 
 való megfelelést szolgálja.
 

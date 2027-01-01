@@ -69,7 +69,7 @@ szabályai szerint kell alkalmazni.
   - 4.10. a 4.1. ponttól eltérően az Mt. szerinti munkaszerződéstől eltérő foglalkoztatás keretében más munkáltatónál történő foglalkoztatás, vezénylés esetén – kivéve, ha a foglalkoztatott személy a tevékenységet egyidejűleg más biztosítási kötelezettséggel járó jogviszony alapján látja el – az eredeti munkáltató (szerződő), akkor is, ha az érintettek úgy állapodnak meg, hogy a biztosított munkabérét, egyéb juttatásait az teljesíti, ahol a biztosított ideiglenesen foglalkoztatva van, azzal, hogy a felek egymás között olyan adatátadási, elszámolási módszert működtetnek, amely lehetővé teszi, hogy az eredeti munkáltató (szerződő) a járulékkal összefüggő adókötelezettségét teljesítse.
 - 5. Foglalkoztatott: aki nem minősül egyéni, illetve társas vállalkozónak és foglalkoztatója biztosítással járó jogviszony keretében foglalkoztatja.
 - 6. Fogvatartott: akinek őrizetét rendelték el, az a személy, aki olyan bűnügyi felügyelet alatt áll, amelynek során a bíróság előírta számára, hogy lakást, egyéb helyiséget, intézményt, vagy ahhoz tartozó bekerített helyet engedély nélkül nem hagyhat el, továbbá a letartóztatott, a szabadságvesztést vagy elzárást töltő, valamint a kényszergyógykezelés vagy előzetes kényszergyógykezelés alatt álló személy.
-- 7. Harmadik állam: az Európai Gazdasági Térség és Magyarország által kötött kétoldalú szociális biztonságról szóló egyezmény hatálya alá nem tartozó állam.
+- 7. Harmadik állam: a szociális biztonsági rendszerek koordinálásáról és annak végrehajtásáról szóló uniós rendeletek, az Európai Gazdasági Térség és Magyarország által kötött kétoldalú szociális biztonságról szóló egyezmény és a Kereskedelmi és Együttműködési Megállapodás hatálya alá nem tartozó állam.
 - 8. Igazgatási szerv:
   - 8.1. a biztosítási kötelezettség megállapításával, a bejelentési, nyilvántartási, adatszolgáltatási kötelezettséggel, a járulék bevallásával, megfizetésével, e kötelezettségek megsértésével kapcsolatos jogkövetkezmények megállapításával, a tartozás beszedésével, behajtásával, a bevallás ellenőrzésével kapcsolatos hatósági ügyben – a 48–52. §, a 41. § (4) és (5) bekezdése, a 60. és 61. § kivételével – az állami adó- és vámhatóság,
   - 8.2. a 48. § (1), (4), (7) bekezdésének, az 52. §, 55. §, az 59. § (3) bekezdése, valamint a 60. és 61. § alkalmazásában a központi nyugdíjbiztosítási szerv, a nyugdíjfolyósító szerv és a nyugdíjbiztosítási igazgatási szerv,
@@ -175,6 +175,7 @@ abban az esetben is, ha a nyugellátás folyósítása szünetel.
 - j) állami projektértékelői jogviszonyban álló személy, ha az e tevékenységéből származó, tárgyhavi járulékalapot képező jövedelme eléri a minimálbér harminc százalékát, vagy naptári napokra annak harmincad részét,
 - k) a köztársasági elnök saját jogú nyugdíjasnak nem minősülő házastársa arra az időre, amelyre a fennálló biztosítással járó jogviszonyában a biztosítása szünetel, vagy nem rendelkezik más biztosítással járó jogviszonnyal.
 - l) tartós megbízási jogviszony keretében munkát végző személy.
+- m) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó.
 
 (2) Az (1) bekezdés f) pontjában foglaltakon túl, munkavégzésre irányuló egyéb jogviszony keretében munkát végző személynek kell tekinteni azt is, aki gazdasági társaság társas vállalkozónak nem minősülő vezető tisztségviselője, alapítvány, egyesület, egyesületek szövetsége, társasház közösség, köztestület, kamara, európai részvénytársaság, egyesülés, európai gazdasági egyesülés, európai területi társulás, vízgazdálkodási társulat, erdőbirtokossági társulat, egyéb állami gazdálkodó szerv, egyes jogi személyek vállalata, közös vállalat, egyéni cég, szövetkezet, lakásszövetkezet, európai szövetkezet, állami vállalat, egyes jogi személyek vállalata, vállalatcsoport, Munkavállalói Résztulajdonosi Program szervezeteinek, önkéntes kölcsönös biztosító pénztárak, magánnyugdíjpénztárak tisztségviselője, vezető tisztségviselője, vagy e szervezetek felügyelőbizottságának, illetve a Kormány egyéb javaslattevő, véleményező vagy tanácsadói tevékenységet végző testületének a tagja, a helyi önkormányzati választásokon választott képviselő és tisztségviselők, társadalmi megbízatású polgármester, feltéve, hogy járulékalapot képező jövedelemnek minősülő tiszteletdíja (díjazása) eléri az (1) bekezdés f) pontjában meghatározott összeget, és a munkát Magyarországon vagy a szociális biztonsági rendszerek koordinálásáról szóló közösségi rendelet hatálya alá tartozó másik tagállam, vagy Magyarország által kötött kétoldalú szociális biztonságról szóló egyezményben részes másik állam területén végzi.
 
@@ -252,7 +253,7 @@ tart.
 - a) külföldi állam Magyarországra akkreditált diplomáciai és konzuli képviselete személyzetének külföldi állampolgárságú tagjára (a továbbiakban: képviselet tagja), a külföldi állampolgárságú háztartási alkalmazottra, aki kizárólag a képviselet tagjának alkalmazásában áll, a képviselet tagjával közös háztartásban élő külföldi állampolgárságú családtagra (házastárs, gyermek), feltéve, hogy az alkalmazottra, illetve a családtagra kiterjed a küldő állam vagy más állam társadalombiztosítási rendszere;
 - b) a nemzetközi szervezet nemzetközi szerződés alapján mentességet élvező tisztviselőjére (alkalmazottjára) és vele közös háztartásban élő családtagjára (házastárs, gyermek), feltéve, hogy kiterjed rájuk a nemzetközi szervezet szociális biztonsági rendszere;
 - c) az európai parlamenti képviselőre;
-- d) az Szja tv. 1/B. §-ának hatálya alá tartozó természetes személyre.
+- d) az Szja tv. 1/B. §-ának és 1/C. §-ának hatálya alá tartozó természetes személyre.
 
 (2) A biztosítás nem terjed ki a következő jogviszonyokra:
 
@@ -299,7 +300,7 @@ tart.
   - ib) a szakképzésről szóló törvény szerint szakképző intézményben nappali rendszerű szakmai oktatásban tanulmányokat folytató nagykorú magyar állampolgár, menekült, oltalmazott,
   - ic) a nemzeti felsőoktatásról szóló törvény hatálya alá tartozó felsőoktatási intézményben nappali rendszerű oktatás keretében tanulmányokat folytató nagykorú magyar állampolgár, menekült, oltalmazott,
   - id) az a külföldi állampolgár, aki nemzetközi szerződés vagy a köznevelésért, felsőoktatásért, a külpolitikáért felelős miniszter által adományozott ösztöndíj alapján létesített tanulói, hallgatói jogviszonyban áll,
-  - ie) az a szomszédos államokban élő magyarokról szóló törvény hatálya alá tartozó személy, aki a nemzeti felsőoktatásról szóló törvény hatálya alá tartozó felsőoktatási intézményben nappali rendszerű oktatás keretében államilag támogatott, vagy magyar állami (rész)ösztöndíjjal támogatott képzési formában hallgatói jogviszonyban áll, vagy közfeladatot ellátó közérdekű vagyonkezelő alapítvány, vagy általa fenntartott intézmény, vagy a HUN-REN Magyar Kutatási Hálózat által alapított ösztöndíjban részesül.
+  - ie) az a szomszédos államokban élő magyarokról szóló törvény hatálya alá tartozó személy, aki a nemzeti felsőoktatásról szóló törvény hatálya alá tartozó felsőoktatási intézményben nappali rendszerű oktatás keretében államilag támogatott, vagy magyar állami (rész)ösztöndíjjal támogatott képzési formában hallgatói jogviszonyban áll, vagy közfeladatot ellátó közérdekű vagyonkezelő alapítvány, vagy általa fenntartott intézmény, vagy a Magyar Tudományos Akadémia Kutatóhálózat vagy jogi személy szervezeti egysége által alapított ösztöndíjban részesül.
 - j) megváltozott munkaképességű, illetve egészségkárosodást szenvedett és munkaképesség-változásának mértéke az 50 százalékot, illetve egészségkárosodásának mértéke a 40 százalékot eléri, vagy egészségi állapota 50 százalékos vagy ennél kisebb mértékű, és az illetékes hatóság erre vonatkozó igazolásával rendelkezik,
 - k) az öregségi nyugdíjkorhatárt betöltötte és jövedelme nem éri el a minimálbér 30 százalékát,
 - l) kiskorú, magyar állampolgársággal, menekült vagy oltalmazott jogállással és Magyarország területén lakóhellyel vagy tartózkodási hellyel rendelkezik, továbbá az a nem magyar állampolgárságú kiskorú, aki Magyarország területén lakóhellyel rendelkezik,
@@ -444,13 +445,13 @@ együttesen kell figyelembe venni.
 - c) a biztosított és a családi kedvezményt megosztással érvényesítő biztosított házastársa, élettársa által együttesen vagy
 - d) a b) és c) pont szerinti biztosítottak által együttesen
 
-ténylegesen érvényesített családi kedvezménnyel csökkentett összeg 15 százaléka, de legfeljebb a társadalombiztosítási járulék vagy nyugdíjjárulék összege.
+ténylegesen érvényesített családi kedvezménnyel csökkentett összeg, de legfeljebb a társadalombiztosítási járulék vagy nyugdíjjárulék összege.
 
 (4) A családi járulékkedvezményt a (3) bekezdés b)–d) pontjában meghatározott személyek döntésük szerint együtt is, de csak egyszeresen érvényesíthetik. A családi járulékkedvezmény együttes igénybevételének feltétele az érintett magánszemélyek – adóbevallásban közösen tett, egymás adóazonosító jelét is feltüntető – nyilatkozata, amely tartalmazza a kedvezmény összegének felosztására vonatkozó döntésüket.
 
 (5) A családi járulékkedvezmény (3) bekezdés szerinti összegét a biztosított az éves bevallásában feltünteti.
 
-(6) A családi járulékkedvezmény nem csökkenti azt a járulékkötelezettséget, amelyet az Szja tv. szerint adómentes vagy bevételnek nem minősülő járulékalap után kell megfizetni (ide nem értve a munkavállalói érdekképviseletet ellátó szervezet részére az adóévben levont, befizetett tagdíj összegét és az Szja tv. 7. § (1) bekezdés m) pontja szerinti jövedelmet). Egyéni és társas vállalkozó esetén a családi járulékkedvezményt a kivétet, a 40. § (2) bekezdése szerint megállapított járulékalapot vagy a személyes közreműködői díjat terhelő társadalombiztosítási járulék erejéig lehet érvényesíteni, azzal, hogy járulékkedvezmény az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó e tevékenységéből származó jövedelme adómentes részével egyező nagyságú járulékalap után fizetendő járulék terhére is érvényesíthető. Ha az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó járulékalapjaként a minimálbért köteles figyelembe venni, a járulékkedvezmény az e járulékalapnak az átalányban megállapított jövedelmet (akkor is, ha az adómentes) meg nem haladó nagyságú része után fizetendő járulék terhére is érvényesíthető.
+(6) A családi járulékkedvezmény nem csökkenti azt a járulékkötelezettséget, amelyet az Szja tv. szerint adómentes vagy bevételnek nem minősülő járulékalap után kell megfizetni (ide nem értve a gyermekgondozási díjat, a munkavállalói érdekképviseletet ellátó szervezet részére az adóévben levont, befizetett tagdíj összegét és az Szja tv. 7. § (1) bekezdés m) pontja szerinti jövedelmet). Egyéni és társas vállalkozó esetén a családi járulékkedvezményt a kivétet, a 40. § (2) bekezdése szerint megállapított járulékalapot vagy a személyes közreműködői díjat terhelő társadalombiztosítási járulék erejéig lehet érvényesíteni, azzal, hogy járulékkedvezmény az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó e tevékenységéből származó jövedelme adómentes részével egyező nagyságú járulékalap után fizetendő járulék terhére is érvényesíthető. Ha az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó járulékalapjaként a minimálbért köteles figyelembe venni, a járulékkedvezmény az e járulékalapnak az átalányban megállapított jövedelmet (akkor is, ha az adómentes) meg nem haladó nagyságú része után fizetendő járulék terhére is érvényesíthető.
 
 (7) A biztosítottnak nem minősülő gyermekgondozási díjban részesülő személy a családi járulékkedvezményre e § szabályai szerint jogosult.
 
@@ -470,7 +471,7 @@ ténylegesen érvényesített családi kedvezménnyel csökkentett összeg 15 sz
 
 38. § (1) Az egyszerűsített közteherviselési hozzájárulás fizetését megalapozó jogviszonyból származó jövedelem után a biztosított az e törvény szerinti társadalombiztosítási járulék-fizetési kötelezettségét az egyszerűsített közteherviselési hozzájárulásról szóló törvényben meghatározottak szerint teljesíti.
 
-(2) A kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint bejelentett személyek után fizetendő, társadalombiztosítási járulékfizetési kötelezettséget is kiváltó közteherfizetést a kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint kell teljesíteni.
+(2) A kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint bejelentett személyek után és a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó után fizetendő, társadalombiztosítási járulékfizetési kötelezettséget is kiváltó közteherfizetést a kisadózó vállalkozók tételes adójáról szóló törvényben, illetve a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerint kell teljesíteni.
 
 (3) Az egyszerűsített foglalkoztatásra e törvény rendelkezéseit az egyszerűsített foglalkoztatásról szóló törvényben foglalt eltérések figyelembevételével kell alkalmazni.
 
@@ -941,7 +942,7 @@ jelenti be az egészségbiztosítási szervnek.
 
 (4) Az (1)–(3) bekezdésben meghatározott eljárás során felhasználható minden olyan közokirat és teljes bizonyító erejű magánokirat, valamint minden más, erre alkalmas további bizonyítási eszköz, amely a biztosítással járó jogviszony fennállását, illetve az egészségügyi szolgáltatásra való jogosultságot valószínűsíti.
 
-70. § A kisadózó vállalkozók tételes adójának alanya a biztosítási kötelezettségének bejelentését a kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint a kisadózói adóalanyiság választásának bejelentésével teljesíti.
+70. § A kisadózó vállalkozók tételes adójának alanya a biztosítási kötelezettségének bejelentését a kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint a kisadózói adóalanyiság választásának bejelentésével, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó a biztosítási kötelezettségének bejelentését a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerint teljesíti.
 
 71. § (1) A 43. § (1) bekezdés a) pontja szerinti egészségügyi szolgáltatási járulékfizetési kötelezettségről a biztosítási jogviszony megszűnésének, a 22. § (1) bekezdés a)–u) pontja, vagy a 3. §-a szerint fennálló jogosultság megszűnésének bejelentését követően a biztosítottak nyilvántartásáért felelős szerv adatátadásától számított 8 napon belül az állami adó- és vámhatóság tájékoztatást küld a fizetésre kötelezett természetes személynek. A tájékoztatás tartalmazza a 43–46. § szerinti fizetési kötelezettségre, továbbá az Ebtv. szerinti egészségügyi szolgáltatásra való jogosultságra vonatkozó szabályokat. Az állami adó- és vámhatóság az e törvény szerinti járulékfizetési kötelezettséget az adószámlán elkülönítetten előírja, a befizetéseket nyilvántartja, és az e törvényben, vagy más törvényben meghatározott esetben a járulékfizetési kötelezettséget törli.
 
@@ -998,9 +999,9 @@ Az állami adó- és vámhatóság a visszamenőleges hatályú törlésről, an
 
 73. § (1) A települési önkormányzat jegyzője, a fővárosban a kerületi jegyző, a Fővárosi Önkormányzat által közvetlenül igazgatott terület tekintetében pedig a fővárosi főjegyző, valamint a fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatala a 67. § (2) bekezdése szerinti ellátásban részesülő, vagy szociálisan rászorult személyeket az egészségbiztosítási szervnek jelenti be.
 
-(2) A bejelentésre kötelezett a 67. § (3) bekezdés szerinti személyeket a Nemzeti Egészségbiztosítási Alapkezelőnek (a továbbiakban: NEAK) jelenti be.
+(2) A bejelentésre kötelezett a 67. § (3) bekezdés szerinti személyeket az egészségbiztosítónak jelenti be.
 
-(3) A 22. § (1) bekezdés a) pontja szerinti személyeket – ha az ellátást nem kifizetőhely folyósítja –, az egészségbiztosítási pénztári feladatkörében eljáró Kincstár központi szerve a NEAK-nak jelenti be. A bejelentést elektronikus úton a NEAK által rendszeresített programmal kell teljesíteni.
+(3) A 22. § (1) bekezdés a) pontja szerinti személyeket – ha az ellátást nem kifizetőhely folyósítja –, az egészségbiztosítási pénztári feladatkörében eljáró Kincstár központi szerve az egészségbiztosítónak jelenti be. A bejelentést elektronikus úton az egészségbiztosító által rendszeresített programmal kell teljesíteni.
 
 (4) A 22. § (1) bekezdés j) pontja szerinti személy a 67. § (6) bekezdésében meghatározott bejelentést az egészségbiztosítási szervnek teljesíti, egyidejűleg az orvosszakértői szerv szakvéleményével, szakhatósági állásfoglalásával igazolja jogosultságát. A jogosultság a szakvélemény, szakhatósági állásfoglalás kiállítása napjától áll fenn.
 
@@ -1008,17 +1009,17 @@ Az állami adó- és vámhatóság a visszamenőleges hatályú törlésről, an
 
 (6) Az állami adó- és vámhatóság az Art.-ban előírt bejelentés teljesítésére a Magyar Honvédséggel, a rendvédelmi szervekkel a szolgálati viszonyban állók vonatkozásában, valamint a polgári nemzetbiztonsági szolgálattal megállapodást köt.
 
-(7) A 67. § (5) bekezdésében meghatározott ellátásban részesülő személyekre vonatkozó bejelentés teljesítésének módjáról a Kincstár és a NEAK megállapodást köt.
+(7) A 67. § (5) bekezdésében meghatározott ellátásban részesülő személyekre vonatkozó bejelentés teljesítésének módjáról a Kincstár és az egészségbiztosító megállapodást köt.
 
-(8) Az (1) és (2) bekezdés szerinti bejelentést elektronikus úton vagy gépi adathordozón a NEAK által rendszeresített programmal, a (4) bekezdés szerinti bejelentést az erre a célra rendszeresített nyomtatványon kell teljesíteni. A 67. § (11) bekezdése szerinti bejelentést elektronikus úton vagy gépi adathordozón a NEAK által rendszeresített programmal, vagy az erre a célra rendszeresített nyomtatványon kell teljesíteni.
+(8) Az (1) és (2) bekezdés szerinti bejelentést elektronikus úton vagy gépi adathordozón az egészségbiztosító által rendszeresített programmal, a (4) bekezdés szerinti bejelentést az erre a célra rendszeresített nyomtatványon kell teljesíteni. A 67. § (11) bekezdése szerinti bejelentést elektronikus úton vagy gépi adathordozón az egészségbiztosító által rendszeresített programmal, vagy az erre a célra rendszeresített nyomtatványon kell teljesíteni.
 
-(9) A Kincstár – az egészségbiztosítási szervek jogszabályban rögzített feladatai ellátása érdekében – a NEAK számára folyamatos online kapcsolattal biztosítja a nyilvántartása szerint TAJ számmal rendelkező személyek adatváltozása esetében az automatikus adatátadást.
+(9) A Kincstár – az egészségbiztosítási szervek jogszabályban rögzített feladatai ellátása érdekében – az egészségbiztosító számára folyamatos online kapcsolattal biztosítja a nyilvántartása szerint TAJ számmal rendelkező személyek adatváltozása esetében az automatikus adatátadást.
 
-(10) A Kincstár megszakítás nélkül működteti a TAJ szám képző és nyilvántartó rendszerét, és a NEAK központi egészségbiztosítási nyilvántartási informatikai rendszerén keresztül az egészségbiztosítási szerv által rögzített és a TAJ interfészen átadott adatok alapján haladéktalanul TAJ számot képez, rögzíti azt a TAJ szám nyilvántartásában, és online megküldi az egészségbiztosítás biztosítotti nyilvántartása részére.
+(10) A Kincstár megszakítás nélkül működteti a TAJ szám képző és nyilvántartó rendszerét, és az egészségbiztosító központi egészségbiztosítási nyilvántartási informatikai rendszerén keresztül az egészségbiztosítási szerv által rögzített és a TAJ interfészen átadott adatok alapján haladéktalanul TAJ számot képez, rögzíti azt a TAJ szám nyilvántartásában, és online megküldi az egészségbiztosítás biztosítotti nyilvántartása részére.
 
-(11) Az egészségügyi szolgáltatásra való jogosultság megállapítása érdekében a 43. § szerint járulékfizetésre kötelezett személyekre vonatkozó adatok átadásának módjáról a nemzeti adó- és vámhatóság és a NEAK megállapodást köt.
+(11) Az egészségügyi szolgáltatásra való jogosultság megállapítása érdekében a 43. § szerint járulékfizetésre kötelezett személyekre vonatkozó adatok átadásának módjáról a nemzeti adó- és vámhatóság és az egészségbiztosító megállapodást köt.
 
-(12) Az egészségügyi szolgáltatásra való jogosultság megállapítása érdekében a 43. § szerint járulékfizetésre kötelezett személyekre vonatkozóan a NEAK adatszolgáltatást teljesít az állami adó- és vámhatóságnak a következő adatokról:
+(12) Az egészségügyi szolgáltatásra való jogosultság megállapítása érdekében a 43. § szerint járulékfizetésre kötelezett személyekre vonatkozóan az egészségbiztosító adatszolgáltatást teljesít az állami adó- és vámhatóságnak a következő adatokról:
 
 - a) a természetes személy családi és utóneve, születési családi és utóneve, születési helye, születési ideje, anyja születési családi és utóneve,
 - b) a nem magyar állampolgárságú természetes személy állampolgársága,
@@ -1026,7 +1027,7 @@ Az állami adó- és vámhatóság a visszamenőleges hatályú törlésről, an
 - d) az egészségügyi szolgáltatási járulékfizetési kötelezettség kezdő, illetve záró napja, valamint
 - e) az egészségügyi szolgáltatási járulékfizetési kötelezettség keletkezésének és megszűnésének jogcíme.
 
-(13) A 71. § (2) bekezdés szerint a természetes személy által teljesített bejelentés esetén a NEAK a (12) bekezdésben meghatározottakon túl arról is adatot szolgáltat, hogy a természetes személy belföldinek minősül és az egészségbiztosítási nyilvántartásban szerepel.
+(13) A 71. § (2) bekezdés szerint a természetes személy által teljesített bejelentés esetén az egészségbiztosító a (12) bekezdésben meghatározottakon túl arról is adatot szolgáltat, hogy a természetes személy belföldinek minősül és az egészségbiztosítási nyilvántartásban szerepel.
 
 (14) Az egészségbiztosítási szerv a 84. § (2) bekezdés a) pontja és (3) bekezdése szerinti ellenőrzése során a biztosítási jogviszony utólagos megállapításáról vagy törléséről határozatot hoz, ha a járulék utólagos megállapítására elévülés miatt részben vagy egészben már nincs lehetőség.
 
@@ -1100,7 +1101,7 @@ Az állami adó- és vámhatóság a visszamenőleges hatályú törlésről, an
 
 79. § (1) A foglalkoztató köteles a családi járulékkedvezmény havi összegének megállapítására, ha az Szja tv. szerint adóelőleget megállapító munkáltatónak vagy olyan kifizetőnek minősül, amely a magánszemély részére az összevont adóalapba tartozó rendszeres jövedelmet juttat.
 
-(2) A családi járulékkedvezmény havi összege az Szja tv. szerinti családi kedvezmény adóelőleg-nyilatkozat szerinti havi összege és a tárgyhavi személyi jövedelemadó adóelőleg-alap különbözetének – ha az pozitív – 15 százaléka, de legfeljebb a biztosítottat a tárgyhónapban terhelő társadalombiztosítási járulék vagy nyugdíjjárulék összege.
+(2) A családi járulékkedvezmény havi összege az Szja tv. szerinti családi kedvezmény adóelőleg-nyilatkozat szerinti havi összege és a tárgyhavi személyi jövedelemadó-előleg pozitív különbözete, de legfeljebb a biztosítottat a tárgyhónapban terhelő társadalombiztosítási járulék vagy nyugdíjjárulék összege.
 
 (3) A foglalkoztató a családi járulékkedvezmény havi összegét úgy érvényesíti, hogy az annak megfelelő összeget társadalombiztosítási járulékként, vagy nyugdíjjárulékként nem vonja le, és nem fizeti meg az állami adóhatóságnak. A családi járulékkedvezmény havi összegét a foglalkoztató az Art. szerinti havi adó- és járulékbevallásban vallja be.
 
@@ -1110,9 +1111,9 @@ Az állami adó- és vámhatóság a visszamenőleges hatályú törlésről, an
 
 80. § (1) A biztosított egyéni vállalkozó és mezőgazdasági őstermelő a családi járulékkedvezmény havi, illetve negyedéves összegét saját maga állapítja meg.
 
-(2) A biztosított egyéni vállalkozó által érvényesíthető családi járulékkedvezmény havi összege a családi kedvezmény havi összege (közös igénybevétel esetén a biztosított egyéni vállalkozóra jutó összege) és a vállalkozói kivét vagy az átalányban megállapított jövedelem havi összege után megállapított személyi jövedelemadó adóelőleg-alap különbözetének – ha az pozitív – 15 százaléka, de legfeljebb a kivétre vagy a 40. § (2) bekezdése szerint megállapított járulékalap után fizetendő járulék. Ha az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó az adott havi járulékalapjaként a minimálbért köteles figyelembe venni, a járulékkedvezmény az e járulékalapnak az átalányban megállapított havi jövedelmet (akkor is, ha az adómentes) meg nem haladó nagyságú része után fizetendő járulék terhére érvényesíthető.
+(2) A biztosított egyéni vállalkozó által érvényesíthető családi járulékkedvezmény havi összege a családi kedvezmény havi összege (közös igénybevétel esetén a biztosított egyéni vállalkozóra jutó összege) és a vállalkozói kivét vagy az átalányban megállapított jövedelem havi összege után megállapított személyi jövedelemadó-előleg pozitív különbözete, de legfeljebb a kivétre vagy a 40. § (2) bekezdése szerint megállapított járulékalap után fizetendő járulék. Ha az átalányadózást alkalmazó, a 42. § (2) bekezdés a)–b) pontjában nem említett egyéni vállalkozó az adott havi járulékalapjaként a minimálbért köteles figyelembe venni, a járulékkedvezmény az e járulékalapnak az átalányban megállapított havi jövedelmet (akkor is, ha az adómentes) meg nem haladó nagyságú része után fizetendő járulék terhére érvényesíthető.
 
-(3) A biztosított őstermelő által érvényesíthető családi járulékkedvezmény negyedéves összege a családi kedvezmény negyedévre eső összege (közös igénybevétel esetén a biztosított mezőgazdasági őstermelőre jutó összege) és a mezőgazdasági őstermelésből származó jövedelem vagy az átalányban megállapított jövedelem negyedéves összege után megállapított személyi jövedelemadó adóelőleg-alap különbözetének – ha az pozitív – 15 százaléka, de legfeljebb a biztosítottat a tárgyhónapban terhelő társadalombiztosítási járulék összege.
+(3) A biztosított őstermelő által érvényesíthető családi járulékkedvezmény negyedéves összege a családi kedvezmény negyedévre eső összege (közös igénybevétel esetén a biztosított mezőgazdasági őstermelőre jutó összege) és a mezőgazdasági őstermelésből származó jövedelem vagy az átalányban megállapított jövedelem negyedéves összege után megállapított személyi jövedelemadó-előleg pozitív különbözete, de legfeljebb a biztosítottat a tárgyhónapban terhelő társadalombiztosítási járulék összege.
 
 (4) A biztosított egyéni vállalkozó a havi, a mezőgazdasági őstermelő a negyedéves családi járulékkedvezményét úgy érvényesíti, hogy az annak megfelelő összeget társadalombiztosítási járulékként nem fizeti meg az állami adóhatóságnak. A biztosított egyéni vállalkozó és mezőgazdasági őstermelő a családi járulékkedvezmény havi, illetve negyedéves összegét a járulékokról szóló bevallásában vallja be.
 
@@ -1234,7 +1235,7 @@ e foglalkoztatással összefüggésben a bejelentés és nyilvántartás, valami
 - c) munkáltató: az a) pont szerinti személy foglalkoztatója,
 - d) önálló vállalkozó: az e törvény szerinti egyéni vállalkozó, a 6. § (1) bekezdés h) pontja szerinti mezőgazdasági őstermelő, és a külföldi jog szerint annak megfelelő személy.
 
-90. § A koordinációs rendeletek és az egyezmény rendelkezései szerinti kiküldetés (a továbbiakban: kiküldetés) esetén az alkalmazandó jog meghatározása érdekében a munkáltató – a NEAK által erre a célra rendszeresített és honlapján közzétett nyomtatványon – a székhelye szerint illetékes egészségbiztosítási szervnek a 3. melléklet 1–3. pontja szerinti adatokat és nyilatkozatokat szolgáltatja.
+90. § A koordinációs rendeletek és az egyezmény rendelkezései szerinti kiküldetés (a továbbiakban: kiküldetés) esetén az alkalmazandó jog meghatározása érdekében a munkáltató – az egészségbiztosító által erre a célra rendszeresített és honlapján közzétett nyomtatványon – a székhelye szerint illetékes egészségbiztosítási szervnek a 3. melléklet 1–3. pontja szerinti adatokat és nyilatkozatokat szolgáltatja.
 
 91. § (1) Kiküldetésnél a magyar jog alkalmazandó jogként való meghatározásának feltétele, hogy a kiküldő munkáltató jelentős gazdasági tevékenységet folytasson belföldön.
 
@@ -1265,13 +1266,13 @@ a 25 százalékot.
   - bc) korábban ugyanabban az államban volt – a koordinációs rendeletekben, illetve egyezményben – a kiküldetésre meghatározott leghosszabb időtartamig kiküldött, és a korábbi kiküldetés lejártától nem telt el 60 nap, vagy
   - bd) kiküldetésére azért kerül sor, hogy a kiküldetés helye szerinti vállalkozás a munkavállalót egy másik vállalkozás rendelkezésére bocsássa, vagy másik tagállamba küldje tovább.
 
-92. § (1) Ha az önálló vállalkozó belföldön folytatott vállalkozói tevékenységét átmenetileg a koordinációs rendeletek hatálya alá tartozó másik tagállamban vagy egyezményben részes másik államban (a továbbiakban együtt: másik állam) folytatja, a magyar jog alkalmazásának meghatározása érdekében választása szerint a lakóhelye, tartózkodási helye vagy vállalkozásának székhelye szerint illetékes egészségbiztosítási szervnek a NEAK által erre a célra rendszeresített és honlapján közzétett nyomtatványon a 3. melléklet 4. pontja szerinti adatokat szolgáltatja.
+92. § (1) Ha az önálló vállalkozó belföldön folytatott vállalkozói tevékenységét átmenetileg a koordinációs rendeletek hatálya alá tartozó másik tagállamban vagy egyezményben részes másik államban (a továbbiakban együtt: másik állam) folytatja, a magyar jog alkalmazásának meghatározása érdekében választása szerint a lakóhelye, tartózkodási helye vagy vállalkozásának székhelye szerint illetékes egészségbiztosítási szervnek az egészségbiztosító által erre a célra rendszeresített és honlapján közzétett nyomtatványon a 3. melléklet 4. pontja szerinti adatokat szolgáltatja.
 
 (2) A koordinációs rendeletekben, illetve egyezményben előírt feltételek teljesítése esetén az egészségbiztosítási szerv alkalmazandó jogként meghatározza a magyar jogot és ezt igazolja.
 
 (3) Nem alkalmazható a magyar jog az önálló vállalkozó másik államban folytatott tevékenységének időtartama alatt, ha e tevékenységéhez – a 3. melléklet 4. pont b) alpontja szerint – hasonló belföldi tevékenységet az önálló vállalkozó a másik tagállami munkavégzés megkezdése előtt kevesebb mint 60 napig folytatott.
 
-93. § (1) Ha a munkavállaló, az önálló vállalkozó belföldi munkavégzése mellett, azzal egyidejűleg munkavállalóként vagy önálló vállalkozóként másik államban is végez munkát, a koordinációs rendeletek vagy az egyezmény rendelkezései alapján a magyar jog alkalmazásának meghatározása érdekében választása szerint a lakóhelye, tartózkodási helye vagy munkáltatójának székhelye szerint illetékes egészségbiztosítási szervnek a NEAK által erre a célra rendszeresített és honlapján közzétett nyomtatványon a 3. melléklet 5. pontja szerinti adatokat szolgáltatja.
+93. § (1) Ha a munkavállaló, az önálló vállalkozó belföldi munkavégzése mellett, azzal egyidejűleg munkavállalóként vagy önálló vállalkozóként másik államban is végez munkát, a koordinációs rendeletek vagy az egyezmény rendelkezései alapján a magyar jog alkalmazásának meghatározása érdekében választása szerint a lakóhelye, tartózkodási helye vagy munkáltatójának székhelye szerint illetékes egészségbiztosítási szervnek az egészségbiztosító által erre a célra rendszeresített és honlapján közzétett nyomtatványon a 3. melléklet 5. pontja szerinti adatokat szolgáltatja.
 
 (2) Ha a munkavállaló, az önálló vállalkozó belföldön és a másik államban is munkavállaló, illetve önálló vállalkozó, a magyar jog alkalmazásának megállapítására a belföldön fennálló lakóhely alapján akkor kerülhet sor, ha
 
@@ -1294,7 +1295,7 @@ a 25 százalékot.
 
 (7) Ha más EU-tagállami hatóság megkeresése alapján az egészségbiztosítási szerv a kiküldetés fennállását igazoló tények vonatkozásában adatszolgáltatásra, illetve hiánypótlásra szólítja fel a kiküldő munkáltatót, és ennek a kiküldő munkáltató határidőben nem tesz eleget és kimentésre nem kerül sor az egészségbiztosítási szerv jogosult az igazolás visszavonására.
 
-95. § (1) A koordinációs rendeletekben és az egyezményben meghatározott szabályok alóli kivétel megállapítását a munkáltató és a munkavállaló, illetve az önálló vállalkozó a NEAK-tól kérheti.
+95. § (1) A koordinációs rendeletekben és az egyezményben meghatározott szabályok alóli kivétel megállapítását a munkáltató és a munkavállaló, illetve az önálló vállalkozó az egészségbiztosítótól kérheti.
 
 (2) A kivétel megállapításának akkor lehet helye, ha
 

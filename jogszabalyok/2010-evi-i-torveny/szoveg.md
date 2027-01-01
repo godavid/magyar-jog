@@ -292,7 +292,7 @@ az irányadó.
 
 (2) A házasulók a házasságkötési szándékukat – a (3) bekezdésben foglaltak kivételével – együttesen, személyesen jelentik be, amelyről az anyakönyvvezető a kormányrendeletben meghatározott adattartalmú jegyzőkönyvet vesz fel, amelyet a házasulók, az anyakönyvvezető és – ha közreműködött – a tolmács aláírnak. A tolmácsról az anyakönyvvezető gondoskodik. Kérelmükre tolmácsról a házasulók is gondoskodhatnak.
 
-(2b) Az elektronikus úton történő szándékbejelentéssel egyidejűleg a házasulóknak közölniük kell a hivatalos statisztikáról szóló törvény végrehajtásáról szóló rendeletben meghatározott adatokat is.
+(2b)
 
 (3) A magyarországi lakcímmel nem rendelkező házasuló vagy – ha a házasulók egyike sem rendelkezik magyarországi lakcímmel – az egyikük a házassági szándékát személyesen hivatásos konzuli tisztviselőnél is bejelentheti, amelyről a konzuli tisztviselő jegyzőkönyvet vesz fel, és azt a házasságkötés tervezett helye szerinti anyakönyvvezetőnek továbbítja.
 
@@ -1791,9 +1791,9 @@ részletes szabályait rendeletben állapítsa meg.
 
 101/A. § (1) E törvénynek az anyakönyvi eljárásról szóló 2010. évi I. törvény módosításáról szóló 2016. évi CIX. törvénnyel (a továbbiakban: Módtv.) módosított rendelkezéseit a Módtv. hatálybalépésekor folyamatban lévő ügyekben és a megismételt eljárásokban is alkalmazni kell.
 
-(2) E törvénynek az egyes törvényeknek a közigazgatás fejlesztésével összefüggő módosításáról szóló 2023. évi XXI. törvénnyel megállapított 69/D. § (1) bekezdés i) pontjára figyelemmel az elektronikus anyakönyvbe, valamint a személyiadat- és lakcímnyilvántartásba bejegyzett adatokat 2026. június 1-jéig a házasságot nyilvántartó anyakönyvvezető köteles felülvizsgálni és a házasság megszűnését követő adatváltozást hivatalból bejegyezni.
+(2) E törvénynek az egyes törvényeknek a közigazgatás fejlesztésével összefüggő módosításáról szóló 2023. évi XXI. törvénnyel megállapított 69/D. § (1) bekezdés i) pontjára figyelemmel az elektronikus anyakönyvbe, valamint a személyiadat- és lakcímnyilvántartásba bejegyzett adatokat 2027. december 31-ig a házasságot nyilvántartó anyakönyvvezető köteles felülvizsgálni és a házasság megszűnését követő adatváltozást hivatalból bejegyezni.
 
-(3)
+(3) Minden 2026. június 1. és az innovatív és digitális államot érintő egyes törvények módosításáról szóló 2026. évi CVII. törvénnyel módosított (2) bekezdés hatálybalépése között a (2) bekezdésben foglaltak szerint elvégzett felülvizsgálat és a hivatalból megtett adatbejegyzés határidőben teljesítettnek minősül.
 
 101/B. § (1) A kultúráért felelős miniszter az anyakönyvezhető utónevekkel összefüggésben egyes törvények módosításáról szóló 2025. évi LXV. törvény (a továbbiakban: Módtv2.) hatálybalépését követő tizenötödik napig rendeletben közzéteszi a magyar utónévjegyzéket a HUN-REN Nyelvtudományi Kutatóközpont honlapján közzétett utónévjegyzéknek a Módtv2. hatálybalépése napja szerinti tartalmával megegyezően.
 

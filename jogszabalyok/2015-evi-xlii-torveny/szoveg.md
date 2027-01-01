@@ -14,7 +14,7 @@ Magyarország a rendvédelmi feladatokat ellátó szervektől alkotmányos köte
 - b) a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv,
 - c)
 - d) az idegenrendészeti szerv [az a)–d) pontban felsorolt szervek a továbbiakban együtt: rendőrség],
-- e) a hivatásos katasztrófavédelmi szerv,
+- e) a hivatásos tűzoltó és polgári védelmi szerv,
 - f) a büntetés-végrehajtási szervezet,
 - g)
 - h)
@@ -79,9 +79,9 @@ is alkalmazni kell.
 - 17. miniszter: a Kormánynak a rendvédelmi szervet irányító tagja;
 - 17a. nemzetközi közigazgatási szakértői tevékenység: a nemzetközi színvonalú hazai állami digitális megoldások exportjával és programjának fejlesztésével összefüggő – külföldön történő feladatvégzéssel járó, ellentételezés fejében ellátott szakértői – tevékenység;
 - 18. országos főigazgató: a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv, valamint az idegenrendészeti szerv főigazgatója;
-- 19. országos parancsnok: az országos rendőr-főkapitány, a hivatásos katasztrófavédelmi szerv központi szervének vezetője, a büntetés-végrehajtás országos parancsnoka;
+- 19. országos parancsnok: az országos rendőr-főkapitány, a hivatásos tűzoltó és polgári védelmi szerv központi szervének vezetője, a büntetés-végrehajtás országos parancsnoka;
 - 20. pályakezdő: az a személy, aki a besorolása alapjául szolgáló iskolai végzettségének megszerzése után első foglalkoztatási jogviszonyként szolgálati viszonyt létesít, a véglegesítéséig;
-- 21. preferált település: olyan település vagy településrész, amelynek sajátosságai miatt – figyelemmel a rendvédelmi szerv vagy annak szervezeti egysége által ellátott feladatok jellegére – az adott településen vagy településrészen való szolgálatteljesítés ösztönzése indokolt;
+- 21. preferált szervezet: a rendvédelmi szerv azon szervezeti egysége, amelynek valamely szervezeti eleménél ellátandó feladat jellegéből és a szervezeti egység meghatározott településhez kötöttségéből következő sajátosságai miatt az adott szakterületen és településen való szolgálatteljesítés ösztönzése indokolt;
 - 22. rendvédelmi oktatási intézmény: rendvédelmi szakképző intézmény, valamint a rendészeti felsőoktatást folytató felsőoktatási intézmény;
 - 22a. rendvédelmi tisztjelölt: a rendvédelmi alapképzésre felvételt nyert személy, aki a képzés időtartama alatt hallgatói jogviszonyban és a XXVII. Fejezetben meghatározottak szerinti szerződéses jogviszonyban áll;
 - 23. szervezeti állománytáblázat: a rendvédelmi szerv önálló jogi személynek minősülő egységeihez tartozó szervezeti egységek állománytáblázatát összesítő állománytáblázat, valamint a rendvédelmi szerv egészére vonatkozó, valamennyi, a rendvédelmi szervhez tartozó szervezeti egység állománytáblázatát összesítő állománytáblázat;
@@ -501,7 +501,12 @@ kézbesítettnek kell tekinteni.
 - a) korábban szolgálati viszonyban állt, és
 - b) megfelel a 33. § (1)–(6) bekezdésében a szolgálati viszony létesítéséhez meghatározott feltételeknek.
 
-(2) A hivatásos állományba visszavételre a hivatásos szolgálat felső korhatárát megelőző tíz évig, egészségkárosodási ellátásra jogosult esetében a hivatásos szolgálat felső korhatáráig kerülhet sor.
+(2) A hivatásos állományba visszavételre
+
+- a) a hivatásos szolgálat felső korhatárát megelőző tíz évig, vagy
+- b) ha a visszavételre jelentkező legalább tíz év tényleges szolgálati idővel rendelkezik vagy egészségkárosodási ellátásra jogosult, a hivatásos szolgálat felső korhatáráig
+
+kerülhet sor.
 
 (3) A hivatásos állományba visszavételkor nem kell próbaidőt kikötni, ha a szolgálati viszony megszűnése és a hivatásos állományba visszavételre irányuló kérelem benyújtása között öt évnél kevesebb idő telt el. Legfeljebb hat hónap időtartamú próbaidőt lehet kikötni, ha a szolgálati viszony megszűnése és a hivatásos állományba visszavétel kérelmezése között öt évnél több idő telt el.
 
@@ -518,12 +523,14 @@ kézbesítettnek kell tekinteni.
 - a) szolgálati viszonya megszűnésekor a rendvédelmi szervnél legalább öt év tényleges szolgálati idővel rendelkezett,
 - b) a hivatásos szolgálatra a szolgálati viszony megszűnésekor egészségi, pszichológiai és fizikai szempontból alkalmas volt,
 - c) megfelel a szolgálati viszony megszűnése előtt betöltött utolsó szolgálati beosztásához előírt képesítési követelményeknek,
-- d) a szolgálati viszony megszűnésekor az ötvenötödik életévét még nem töltötte be, és
+- d) a szolgálati viszony megszűnésekor a rá irányadó társadalombiztosítási öregségi nyugdíjkorhatárt még nem töltötte be, és
 - e) szolgálati viszonya nem a 80. § (1) bekezdés a), f), g) pontjában, a 80. § (2) bekezdés b), c) pontjában vagy a 86. § (2) bekezdés a)–d) és h) pontjában meghatározott okból szűnt meg.
 
 (3) A tartalékos-nyilvántartásba vételt a rendvédelmi szerv és a hivatásos állomány volt tagja is kezdeményezheti. A nyilvántartásba vételhez szükséges a hivatásos állomány volt tagjának hozzájárulása.
 
 (4) A tartalékos-nyilvántartásban tíz évig tartható nyilván a hivatásos állomány volt tagja, ez az időtartam egy alkalommal öt évvel meghosszabbítható. A tartalékos-nyilvántartásból a hivatásos állomány volt tagját kérelmére törölni kell.
+
+(4a) A tartalékos-nyilvántartásból a hivatásos állomány volt tagját a rá irányadó társadalombiztosítási öregségi nyugdíjkorhatár betöltésekor törölni kell.
 
 (5) A tartalékos-nyilvántartásban szereplők részére a rendvédelmi szerv – évente legfeljebb tíz nap időtartamban – továbbképzési programokat szervezhet.
 
@@ -598,16 +605,11 @@ is alkalmazni kell azzal, hogy esetükben a szolgálati viszonyon a hallgatói, 
 
 (6a) A rendvédelmi szervnek átadott 3. melléklet szerinti adatlapot a rendvédelmi szerv zárt borítékban továbbítja a kifogástalan életvitel ellenőrzését lefolytató szervnek.
 
-(7) A (4) bekezdésben írt feltételek ellenőrzését
-
-- a) a Nemzeti Adó- és Vámhivatal esetében az Alkotmányvédelmi Hivatal,
-- b) a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv irányításáért felelős miniszter irányítása alá tartozó rendvédelmi szerv esetében a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv
-
-[az a) és b) pont ezen alcím alkalmazásában a továbbiakban együtt: kifogástalan életvitelt ellenőrző szerv] végzi.
+(7) A (4) bekezdésben írt feltételek ellenőrzését a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv végzi.
 
 (8) A (4) bekezdés b) pontjában meghatározott büntetésről vagy kényszergyógykezelés elrendeléséről a jogerős ügydöntő határozatot hozó bíróság haladéktalanul értesíti az állományilletékes parancsnokot, aki – a kifogástalan életvitel-ellenőrzés lefolytatása nélkül – a bíróság ügydöntő határozatának jogerőre emelkedését követő nappal megállapítja, hogy a hivatásos állomány tagjának életvitele kifogásolható, és e törvény szerint intézkedik a szolgálati viszony megszüntetése érdekében.
 
-(9) A kifogástalan életvitelt ellenőrző szerv annak ellenőrzése érdekében, hogy a (4) bekezdésben foglalt, az életvitel kifogásolhatóságát megalapozó körülmények fennállnak-e, a kifogástalan életvitel ellenőrzése során
+(9) A belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv annak ellenőrzése érdekében, hogy a (4) bekezdésben foglalt, az életvitel kifogásolhatóságát megalapozó körülmények fennállnak-e, a kifogástalan életvitel ellenőrzése során
 
 - a) adatot igényelhet a hivatásos állományba jelentkezőről, a rendvédelmi oktatási intézménybe jelentkezőről, a tanulóról, a rendvédelmi tisztjelöltről, valamint a hivatásos állomány tagjáról, továbbá a vele közös háztartásban élő közeli hozzátartozóról a bűnügyi nyilvántartó szerv valamennyi bűnügyi nyilvántartásából, továbbá a rendvédelmi szervek nyilvántartásaiból, és betekinthet az e szerveknél folyamatban lévő vagy befejezett fegyelmi eljárás irataiba,
 - b) lakóhelyén, tartózkodási helyén, munkahelyén nyíltan vagy a rendőri jelleg leplezésével környezettanulmányt készíthet a hivatásos állományba jelentkezőről, a rendvédelmi oktatási intézménybe jelentkezőről, a tanulóról, a rendvédelmi tisztjelöltről vagy a hivatásos állomány tagjáról.
@@ -618,7 +620,7 @@ is alkalmazni kell azzal, hogy esetükben a szolgálati viszonyon a hallgatói, 
 
 - a) a hivatásos állomány tagja esetében az állományilletékes parancsnok,
 - b) a tanuló esetében a rendvédelmi oktatási intézmény vezetője,
-- c) a hivatásos állományba vagy rendvédelmi oktatási intézménybe jelentkező esetében a kifogástalan életvitelt ellenőrző szerv
+- c) a hivatásos állományba vagy rendvédelmi oktatási intézménybe jelentkező esetében a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv
 - d) a rendvédelmi tisztjelölt esetében a vele rendvédelmi tisztjelölti jogviszonyt létesítő rendvédelmi szerv országos parancsnoka
 
 állapítja meg.
@@ -629,7 +631,7 @@ is alkalmazni kell azzal, hogy esetükben a szolgálati viszonyon a hallgatói, 
 
 (5)
 
-(6) A kifogástalan életvitelt ellenőrző szervet a kifogástalan életvitel ellenőrzését kezdeményező rendvédelmi szerv az erről szóló döntés meghozatalától számított nyolc napon belül tájékoztatja arról, hogy a jelentkezővel létesült-e szolgálati viszony, tanulói jogviszony vagy rendvédelmi tisztjelölti jogviszony. A keletkezett iratokat, adatokat – a kifogástalan életvitel ellenőrzését elrendelő és befejező határozatot kivéve – meg kell semmisíteni, ha
+(6) A belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet a kifogástalan életvitel ellenőrzését kezdeményező rendvédelmi szerv az erről szóló döntés meghozatalától számított nyolc napon belül tájékoztatja arról, hogy a jelentkezővel létesült-e szolgálati viszony, tanulói jogviszony vagy rendvédelmi tisztjelölti jogviszony. A keletkezett iratokat, adatokat – a kifogástalan életvitel ellenőrzését elrendelő és befejező határozatot kivéve – meg kell semmisíteni, ha
 
 - a) nem létesül szolgálati viszony, tanulói jogviszony vagy rendvédelmi tisztjelölti jogviszony, az erről szóló tájékoztatás kézhezvételétől számított nyolc napon belül, vagy
 - b) a szolgálati viszony, tanulói jogviszony vagy rendvédelmi tisztjelölti jogviszony fennállása alatti ellenőrzés kifogásolható életvitelt nem állapít meg, az ellenőrzés befejezésétől számított nyolc napon belül.
@@ -691,7 +693,7 @@ kerülhet sor.
 
 (2) A hivatásos állomány tagját a feltételek biztosítása mellett, megfelelő határidő kitűzésével kötelezni kell az (1) bekezdés szerinti képzettség megszerzésére. Ha ennek az előírt határidőben önhibájából nem tesz eleget, a szolgálati viszonya a 82. § (1) bekezdés a) pontja alapján a törvény erejénél fogva megszűnik.
 
-48. § Az öregségi nyugdíjban, korhatár előtti ellátásban vagy szolgálati járandóságban részesülő személy hivatásos állományba való visszavételéről, valamint a szolgálati járandóságban részesülő személy szenior állományba vételéről az állományilletékes parancsnok – az öregségi nyugdíjnak, a korhatár előtti ellátásnak vagy a szolgálati járandóságnak a Tny. 83/C. § (1) bekezdése, valamint a Knytv. 11/A. §-a szerinti szüneteltetése érdekében, az érintett személy nevének és társadalombiztosítási azonosító jelének megküldésével – haladéktalanul értesíti a nyugdíjfolyósító szervet.
+#### 48. §
 
 #### 31. Próbaidő
 
@@ -873,9 +875,9 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 (4) Kiemelt vezetői beosztásba a hivatásos állomány azon tagja nevezhető ki, aki középvezetői beosztásban legalább három évet eltöltött. Középvezetői beosztásba a hivatásos állomány azon tagja nevezhető ki, aki beosztott vezetői beosztásban legalább három évet eltöltött.
 
-(5) A területi és a helyi szerv vezetője öt évre nevezhető ki vezetői beosztásába. A kinevezés azonos szolgálati helyen egy alkalommal öt évvel hosszabbítható meg, ha a vezető egyéni teljesítményértékelése, valamint az általa irányított területi vagy helyi szerv szervezeti teljesítményértékelésének öt évi átlaga legalább jó teljesítményfokozatú.
+(5)
 
-(6) A vezetői beosztásnak az (5) bekezdésben foglalt határozott idő lejártával történő megszűnése esetén a vezetői kinevezés visszavonására vonatkozó szabályok irányadóak.
+(6)
 
 59. § (1) A hivatásos állomány tagjának vezetői kinevezése azonnali hatállyal, indokolás nélkül visszavonható vagy arról az érintett harmincnapos határidővel bármikor, indokolás nélkül lemondhat.
 
@@ -903,7 +905,7 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 60. § (1) A hivatásos állomány tagja szolgálati érdekből eredeti szolgálati beosztásában való meghagyása mellett, beleegyezése nélkül a rendvédelmi szerv bármely szervezeti egységéhez és bármely helységbe meghatározott szolgálati feladat teljesítésére átrendelhető.
 
-(2) A más helységbe való átrendelések együttes időtartama naptári évenként a négy hónapot nem haladhatja meg. A négy hónap leteltétől számított hat hónapon belül újabb átrendelésre nem kerülhet sor. Méltánylást érdemlő személyi vagy családi érdekből azonban e korlátoktól el lehet tekinteni. E korlátoktól a hivatásos állomány tagjának kérelmére is el lehet térni.
+(2) A rendvédelmi szerv más szervezeti egységéhez és a más helységbe való átrendelések együttes időtartama naptári évenként a négy hónapot nem haladhatja meg. A négy hónap leteltétől számított hat hónapon belül újabb átrendelésre nem kerülhet sor. Méltánylást érdemlő személyi vagy családi érdekből azonban e korlátoktól el lehet tekinteni. E korlátoktól a hivatásos állomány tagjának kérelmére is el lehet térni.
 
 (3) A hivatásos állomány tagjának nem tanulmányi szerződés keretében végzett oktatása, képzése az oktatás időtartamára átrendeléssel történik. Ezen átrendelés időtartama nem számít be a (2) bekezdésben meghatározott időtartamba.
 
@@ -911,7 +913,7 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 (2) Az ideiglenes átrendelést a munkáltatói jogkör gyakorlója írásban rendeli el.
 
-(3) Az ideiglenes átrendelésre egy naptári éven belül összesen harminc nap időtartamban kerülhet sor, amely időtartam egy alkalommal harminc nappal meghosszabbítható.
+(3) Az ideiglenes átrendelések együttes időtartama naptári évenként a négy hónapot nem haladhatja meg. A négy hónap leteltétől számított hat hónapon belül újabb ideiglenes átrendelésre nem kerülhet sor. Méltánylást érdemlő személyi vagy családi érdekből azonban e korlátoktól el lehet tekinteni. E korlátoktól a hivatásos állomány tagjának kérelmére is el lehet térni.
 
 (4) Az ideiglenes átrendelés időtartamára a hivatásos állomány tagját nem illeti meg az illetményen felüli további díjazás.
 
@@ -921,7 +923,7 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 (2) A más szervhez vezénylés – az (5) és (6) bekezdésben foglaltak kivételével – legfeljebb öt évre szól. A más szervhez vezénylés leteltét követően újabb más szervhez vezénylésre akkor kerülhet sor, ha a hivatásos állomány tagja a más szervhez vezénylés megszűnése után legalább a vezénylésével megegyező időtartamban a rendvédelmi szervnél szolgálatot teljesített.
 
-(3) A vezényelt a más szervhez vezénylés ideje alatt a más szervhez vezénylést megelőzően viselt rendfokozatának viselésére jogosult.
+(3) A vezényelt – a 63. § (8) bekezdésében meghatározott kivétellel – a más szervhez vezénylés ideje alatt a más szervhez vezénylést megelőzően viselt rendfokozatának viselésére jogosult.
 
 (4) Ha a hivatásos állomány tagjának más szervhez vezénylése előzetes felkészítéshez kötött, a vezénylést megelőző szolgálati beosztásából történő felmentését követően a felkészítés időtartamára, de legfeljebb hat hónapig részére a más szervhez vezénylés előtt megállapított illetményt kell folyósítani.
 
@@ -942,7 +944,7 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 (2) A hivatásos állomány más szervhez vezényelt tagjának tevékenységére, munkarendjére, teljesítményértékelésére, minősítésére, pihenőidejére, a kártérítésre, a személyiségi jogi jogsértés jogkövetkezményeire, a más szervnél rendszeresített címek és egyéb elismerések elnyerésére és viselésére – a (6) és (7) bekezdés kivételével – a más szervnek az ellátott munkakör, szolgálati beosztás szerinti foglalkoztatottaira vonatkozó szabályok irányadóak.
 
-(3) A hivatásos állomány más szervhez vezényelt tagja
+(3) A hivatásos állomány más szervhez vezényelt tagja – a (8) bekezdésében meghatározott kivétellel –
 
 - a) illetményére, illetményjellegű juttatásaira – a (4a) bekezdésben foglalt korlátozás figyelembevétele mellett – a más szervnek az ellátott munkakör vagy szolgálati beosztás szerinti foglalkoztatottaira vonatkozó szabályok az irányadók,
 - b) keresőképtelensége esetén a 147. és 148. § szerinti szabályok alkalmazásával jogosult a 168. § szerinti távolléti díjra,
@@ -967,12 +969,19 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 (7) A hivatásos állomány más szervhez vezényelt tagjának fegyelmi felelősségre vonására a rendvédelmi szervnél szolgálatot teljesítő hivatásos állomány tagjára vonatkozó szabályok az irányadók.
 
-(8) A hivatásos állomány polgári nemzetbiztonsági szolgálathoz vezényelt tagja vonatkozásában a (4a) bekezdés szerinti egy év leteltét követően vagy a (4c) bekezdés szerinti felmentés esetében a vezénylés kezdetétől
+(8) A hivatásos állomány tagjának a polgári nemzetbiztonsági szolgálathoz a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszonyban betölthető szolgálati beosztásba, nemzetbiztonsági alkalmazotti munkakörbe vagy meghatározott feladat ellátására történő más szervhez vezénylése során
 
-- a) a (3) bekezdés b) pontjától eltérően a keresőképtelenség idejére járó díjazás tekintetében is kiköthető a polgári nemzetbiztonsági szolgálatnál ellátott szolgálati beosztás szerinti foglalkoztatottra vonatkozó szabályok alkalmazása,
-- b) a (3) bekezdés d) pontjában foglalt hivatásos pótlékra a szolgálati beosztásba vezényelt nem jogosult.
+- a) a (4a) bekezdés szerinti egy év leteltét követően vagy a (4c) bekezdés szerinti felmentés esetében a vezénylés kezdetétől illetményére, illetményjellegű juttatásaira,
+- b) a keresőképtelenség idejére járó díjazására,
+- c) a költségtérítéseire – ideértve a ruházati ellátmányt –, kedvezményeire, támogatásaira,
+- d) a vezetői pótszabadságára,
+- e) a rendfokozat viselésére,
+- f) a képzésére, továbbképzésére és
+- g) az előmenetelére
 
-(9) A hivatásos állomány polgári nemzetbiztonsági szolgálathoz vezényelt tagja vonatkozásában az (5) bekezdésben foglaltaktól eltérően a ruházati ellátmányt erre irányuló megállapodás esetén a rendvédelmi szerv helyett a polgári nemzetbiztonsági szolgálat is biztosíthatja a saját költségvetési forrása terhére.
+a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szabályait kell alkalmazni azzal, hogy a hivatásos állomány tagjának foglalkoztatásával kapcsolatos költségek a polgári nemzetbiztonsági szolgálatot terhelik.
+
+(9)
 
 63/A. § A hivatásos állomány más rendvédelmi szervhez vezényelt tagja a 65. § szerinti vezénylése megszüntetése nélkül is más szervhez vezényelhető a 62. § alapján a külképviseletekről és a tartós külszolgálatról szóló törvény szerinti szakdiplomataként történő kihelyezése érdekében. Ebben az esetben a továbbvezénylés időtartamára a hivatásos állomány tagja annak a szervnek a rendelkezési állományába kerül, amely szervtől a továbbvezénylésére sor kerül. E célból a 77. § (1) bekezdésében megjelöltek mellett az a rendvédelmi szerv is működtet rendelkezési állományt, amelynél kizárólag vezényelt hivatásos állomány teljesít szolgálatot.
 
@@ -992,14 +1001,24 @@ a hivatásos állomány tagját az állományilletékes parancsnok – mérlegel
 
 65. § (1) A hivatásos állomány tagját a miniszter az 51. § (2) bekezdésében meghatározott szervhez – beleegyezésével – határozott vagy határozatlan időre vezényelheti.
 
-(2) A miniszter az 51. § (2) bekezdésében meghatározott szervhez vezénylés elrendelésekor meghatározza, hogy a vezényelt szolgálati beosztást, közalkalmazotti, egészségügyi szolgálati, köznevelési foglalkoztatotti jogviszonyban betölthető, rendvédelmi igazgatási alkalmazotti, kormánytisztviselői vagy – az 51. § (2) bekezdés d) pontja szerinti esetben – munkavállalói munkakört, illetve álláshelyet tölt be.
+(2) A miniszter az 51. § (2) bekezdésében meghatározott szervhez vezénylés elrendelésekor meghatározza, hogy a vezényelt
+
+- a) e törvény szerinti szolgálati beosztást,
+- b) a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszonyban betölthető szolgálati beosztást,
+- c) közalkalmazotti, egészségügyi szolgálati, köznevelési foglalkoztatotti jogviszonyban betölthető vagy kormánytisztviselői munkakört illetve álláshelyet,
+- d) rendvédelmi igazgatási alkalmazotti munkakört,
+- e) nemzetbiztonsági alkalmazotti munkakört, vagy
+- f) – az 51. § (2) bekezdés d) pontja szerinti esetben – munkavállalói munkakört, illetve álláshelyet
+
+tölt be.
 
 (2a) Az (1) bekezdéstől eltérően a büntetés-végrehajtási szervezet hivatásos állományának tagját az 51. § (2) bekezdés c) pontjában meghatározott szervhez – beleegyezésével – az állományilletékes parancsnok vezényli, határozatlan időre. A (2) bekezdéstől eltérően a vezénylés csak szolgálati beosztás betöltésére történhet.
 
 (3) Az 51. § (2) bekezdésében meghatározott szervhez
 
-- a) kormánytisztviselői, közalkalmazotti, egészségügyi szolgálati, köznevelési foglalkoztatotti jogviszonyban betölthető, rendvédelmi igazgatási alkalmazotti vagy munkavállalói munkakörbe, álláshelyre történő vezénylésre a más szervhez vezénylésre vonatkozó rendelkezéseket az e §-ban meghatározott eltéréssel,
-- b) szolgálati beosztás betöltésére vezénylésre az e §-ban és a 66. §-ban foglalt eltérésekkel
+- a) közalkalmazotti, egészségügyi szolgálati, köznevelési foglalkoztatotti jogviszonyban betölthető, kormánytisztviselői, rendvédelmi igazgatási alkalmazotti vagy munkavállalói munkakörbe, álláshelyre történő vezénylésre a más szervhez vezénylésre vonatkozó rendelkezéseket az e §-ban meghatározott eltéréssel,
+- b) a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszonyban betölthető szolgálati beosztás betöltésére, meghatározott feladat ellátására vagy nemzetbiztonsági alkalmazotti munkakörbe történő vezénylésre a más szervhez vezénylésre vonatkozó rendelkezéseket az e §-ban és a 65/A. §-ban meghatározott eltéréssel,
+- c) e törvény szerinti szolgálati beosztás betöltésére vezénylésre a más szervhez vezénylésre vonatkozó rendelkezéseket az e §-ban és a 66. §-ban foglalt eltérésekkel
 
 kell alkalmazni.
 
@@ -1011,6 +1030,23 @@ kell alkalmazni.
 - b) a vezénylésre a rendvédelmi szervnél történő ismételt szolgálatteljesítés hiányában vagy a 62. § (2) bekezdésében meghatározott időtartam letelte előtt is sor kerülhet.
 
 (5) A miniszter a vezénylés fenntartásával a hivatásos állomány tagját meghatározott szolgálati feladat ellátására az irányítása alatt álló más szervhez továbbvezényelheti.
+
+65/A. § A hivatásos állomány tagjának az 51. § (2) bekezdése szerinti polgári nemzetbiztonsági szolgálathoz a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszonyban betölthető szolgálati beosztásba, nemzetbiztonsági alkalmazotti munkakörbe vagy meghatározott feladat ellátására történő vezénylése során
+
+- a) az illetményére, illetményjellegű juttatásaira,
+- b) a keresőképtelenség idejére járó díjazására,
+- c) a költségtérítéseire – ideértve a ruházati ellátmányt –, kedvezményeire, támogatásaira,
+- d) a teljesítményértékelésére, minősítésére,
+- e) a pihenőidejére,
+- f) a vezetői pótszabadságára,
+- g) a rendfokozat viselésére,
+- h) a kártérítésre,
+- i) a személyiségi jogi jogsértés jogkövetkezményeire,
+- j) az elismerések elnyerésére és viselésére,
+- k) a képzésére, továbbképzésére és
+- l) az előmenetelére
+
+a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szabályait kell alkalmazni azzal, hogy a hivatásos állomány tagjának foglalkoztatásával kapcsolatos költségek a polgári nemzetbiztonsági szolgálatot terhelik.
 
 66. § (1) A hivatásos állománynak az 51. § (2) bekezdésében meghatározott szervhez szolgálati beosztás betöltésére vezényelt tagja
 
@@ -2024,27 +2060,22 @@ megállapodhatnak a hivatásos állomány tagjának kormányzati szolgálati, k�
 
 - a) az alkalmasság felmérése és a hivatásos állomány tagja alkalmasságának minősítése,
 - b) a szolgálati viszony létesítéséhez, fenntartásához, módosításához, megszüntetéséhez az egészségi, pszichológiai vagy fizikai alkalmassági feltételek fennállásának megállapítása,
-- c) rangsor állítása,
+- c)
 - d) fejlesztés.
 - e) adatelemzéshez és statisztikai lekérdezésekhez szükséges adatszolgáltatás biztosítása.
 
 (2) Ezen alcím tekintetében
 
 - a) fejlesztés: az alkalmasságvizsgálati eljárásban vizsgált minimumfeltételek mint alapkritériumok eredménye alapján a hivatásos állomány tagjának az egyéni továbbképzési rendszer keretében megvalósított célzott, egyénre szabott kompetenciafejlesztése,
-- b) rangsor állítása: az adott szolgálati beosztásra vagy vezetői szolgálati beosztásra több alkalmas jelölt között
-  - ba) a hivatásos állományba kinevezést megelőző,
-  - bb) az alkalmasságvizsgálati kategória-váltáshoz kapcsolódó, vagy
-  - bc) a vezetői szolgálati beosztásba kinevezést megelőző
+- b)
 
-alkalmasságvizsgálat során felállított, a kiválasztási döntést támogató sorrend.
-
-(3) Az (1) bekezdés alapján kezelhető adatnak minősül az alkalmasság felméréséhez és az alkalmassági minősítéshez felhasznált egészségi, pszichológiai és fizikai állapotra vonatkozó, az alkalmasság minősítését, valamint a rangsort tartalmazó adat.
+(3) Az (1) bekezdés alapján kezelhető adatnak minősül az alkalmasság felméréséhez és az alkalmassági minősítéshez felhasznált egészségi, pszichológiai és fizikai állapotra vonatkozó, valamint az alkalmasság minősítését tartalmazó adat.
 
 (4) Az (1) bekezdésben meghatározott célból az egészségi vagy pszichológiai állapotra vonatkozó vizsgálati adatokat, a vizsgálatok teljes egészségügyi és pszichológiai dokumentációját az alkalmasság megállapításában részt vevő orvos vagy pszichológus, az orvosi bizottság, vagy a pszichológusokból álló háromfős bizottság kezeli, az kizárólag részükre továbbítható. Az (1) bekezdésben meghatározott célból a fizikai alkalmasságra vonatkozó adatokat a felmérésben közreműködő, az alkalmasság megállapításában részt vevő orvos, az orvosi bizottság, valamint a jogszabály szerinti sportszakemberekből álló háromfős bizottság kezeli.
 
 (5) A hivatásos állomány tagja jogosult az egészségi vagy pszichológiai állapotára vonatkozó vizsgálat teljes dokumentációját megismerni, és kérelmére annak másolatát a természetes személyeknek a személyes adatok kezelése tekintetében történő védelméről és az ilyen adatok szabad áramlásáról, valamint a 95/46/EK irányelv hatályon kívül helyezéséről (általános adatvédelmi rendelet) szóló, 2016. április 27-i (EU) 2016/679 európai parlamenti és tanácsi rendelet (a továbbiakban: általános adatvédelmi rendelet) 15. cikk (3) bekezdésében foglaltak szerint rendelkezésére kell bocsátani.
 
-(6) Az állományilletékes parancsnoknak és a személyügyi szervnek az alkalmasság minősítésére vonatkozó adat, továbbá a rangsor továbbítható. Ha az alkalmassági vizsgálatot az állományilletékes parancsnok kezdeményezi, akkor az alkalmassági vizsgálat megindulása előtt tudomására jutott egészségügyi, pszichológiai adatot is jogosult kezelni, és az egészségügyi valamint a pszichológiai adatot az eljárásban részt vevő orvos és pszichológus, az orvosi bizottság, valamint pszichológusokból álló háromfős bizottság részére továbbíthatja.
+(6) Az állományilletékes parancsnoknak és a személyügyi szervnek az alkalmasság minősítésére vonatkozó adat továbbítható. Ha az alkalmassági vizsgálatot az állományilletékes parancsnok kezdeményezi, akkor az alkalmassági vizsgálat megindulása előtt tudomására jutott egészségügyi, pszichológiai adatot is jogosult kezelni, és az egészségügyi valamint a pszichológiai adatot az eljárásban részt vevő orvos és pszichológus, az orvosi bizottság, valamint pszichológusokból álló háromfős bizottság részére továbbíthatja.
 
 (7) A (2) bekezdésben meghatározott adat szolgálati viszonnyal összefüggő jogvitában, valamint büntetőeljárásban az eljáró bíróság, ügyészség, az NVVH vagy nyomozó hatóság részére,
 
@@ -2069,7 +2100,7 @@ továbbítható.
 
 108. § (1) A rendőrség hivatásos állományának tagja pártnak vagy pártpolitikai célokat szolgáló egyesületnek nem lehet tagja, ilyen célú alapítvánnyal nem létesíthet jogviszonyt, munkájában nem vehet részt, politikai tartalmú közszereplést szolgálaton kívül – az országgyűlési képviselők, az Európai Parlament tagjainak, a helyi önkormányzati képviselők és polgármesterek, valamint a nemzetiségi önkormányzati képviselők választásán jelöltként való részvételt kivéve – sem vállalhat.
 
-(2) A hivatásos katasztrófavédelmi szerv és a büntetés-végrehajtási szervezet hivatásos állományának tagja pártban tisztséget nem viselhet, párt nevében vagy érdekében – az országgyűlési képviselők, az Európai Parlament tagjainak, a helyi önkormányzati képviselők és polgármesterek, valamint a nemzetiségi önkormányzati képviselők választásán jelöltként való részvételt kivéve – közszereplést nem vállalhat, a szolgálati helyen vagy a szolgálati feladat teljesítése közben a hivatásos állomány tagja politikai tevékenységet nem folytathat.
+(2) A hivatásos tűzoltó és polgári védelmi szerv és a büntetés-végrehajtási szervezet hivatásos állományának tagja pártban tisztséget nem viselhet, párt nevében vagy érdekében – az országgyűlési képviselők, az Európai Parlament tagjainak, a helyi önkormányzati képviselők és polgármesterek, valamint a nemzetiségi önkormányzati képviselők választásán jelöltként való részvételt kivéve – közszereplést nem vállalhat, a szolgálati helyen vagy a szolgálati feladat teljesítése közben a hivatásos állomány tagja politikai tevékenységet nem folytathat.
 
 (3) E § alkalmazásában politikai tevékenységnek kell tekinteni minden olyan, mások előtti megnyilvánulást, amely kifejezetten valamely párt vagy politikai mozgalom céljának megvalósulása érdekében a párt vagy politikai mozgalom segítésére vagy támogatására szólít fel.
 
@@ -2114,7 +2145,7 @@ továbbítható.
 
 (3) Az egyéni teljesítményértékelés kötelező és ajánlott elemekből áll.
 
-(4) Az egyéni teljesítményértékelés szintjének meghatározásakor figyelembe kell venni a szolgálati hely szervezeti teljesítményének – a miniszter által meghatározott rendben és szempontok alapján végrehajtott – tárgyévi értékelését. A teljesítményfokozat a teljesítményértékelés szintjéhez kapcsolódóan lehet kivételes, jó, megfelelő, átlag alatti vagy elfogadhatatlan teljesítmény.
+(4) Az egyéni teljesítményértékelés teljesítményfokozata a teljesítményértékelés szintjéhez kapcsolódóan lehet kivételes, jó, megfelelő, átlag alatti vagy elfogadhatatlan teljesítmény.
 
 112. § (1) A tárgyévet lezáró egyéni teljesítményértékelés – az értékelt képességeinek és szolgálatteljesítéssel összefüggő személyes tulajdonságainak értékelését, valamint a szolgálati beosztás ellátására való alkalmasságára, további fejleszthetőségére és előmenetelre vonatkozó következtetést is tartalmazó – szöveges indokolással kiegészítve adja az értékelt tárgyévre szóló minősítését. A minősítés értékelési szintje megegyezik az egyéni teljesítményértékelés szintjével.
 
@@ -2171,9 +2202,9 @@ besorolási osztályba tartoznak.
 
 (3) A tiszti besorolási osztályba és a tiszthelyettesi besorolási osztályba tartozó,
 
-- a) az általános rendőrségi feladatok ellátására létrehozott szervnél a c) pontban meghatározott kivétellel, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos katasztrófavédelmi szervnél a c) pontban meghatározott kivétellel rendszeresített szolgálati beosztásokat öt-öt, „A”, „B”, „C”, „D”, „E” jelölésű,
+- a) az általános rendőrségi feladatok ellátására létrehozott szervnél a c) pontban meghatározott kivétellel, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos tűzoltó és polgári védelmi szervnél a c) pontban meghatározott kivétellel rendszeresített szolgálati beosztásokat öt-öt, „A”, „B”, „C”, „D”, „E” jelölésű,
 - b) a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervnél rendszeresített szolgálati beosztásokat négy-négy, „A”, „B”, „C”, „D” jelölésű,
-- c) rendszeresített szolgálati beosztásokat az általános rendőrségi feladatok ellátására létrehozott szervnek a 318/A. § hatálya alá tartozó hivatásos állománya és a hivatásos katasztrófavédelmi szervnek a 327/A. § hatálya alá tartozó hivatásos állománya tekintetében a négy-négy, „A”, „B”, „C”, „D” jelölésű
+- c) rendszeresített szolgálati beosztásokat az általános rendőrségi feladatok ellátására létrehozott szervnek a 318/A. § hatálya alá tartozó hivatásos állománya és a hivatásos tűzoltó és polgári védelmi szervnek a 327/A. § hatálya alá tartozó hivatásos állománya tekintetében a négy-négy, „A”, „B”, „C”, „D” jelölésű
 
 besorolási kategóriába kell besorolni.
 
@@ -2197,7 +2228,7 @@ tartalmazza.
 
 115. § (1) A tervezett szolgálati beosztásba történő kinevezés előtt az állományilletékes parancsok megvizsgálja, hogy a hivatásos állomány tagja rendelkezik-e a szolgálati beosztás ellátásához szükséges képzettséggel, megfelel-e az alkalmassági követelményeknek, és megállapítja a fizetési fokozat megállapításakor figyelembe vehető szolgálati idejét, valamint a besorolás alapján viselhető rendfokozatot. A szolgálati beosztásba kinevezni – jogszabály eltérő rendelkezése hiányában – csak azt lehet, aki megfelel a szolgálati beosztás betöltésére előírt feltételeknek és a szolgálati beosztás besorolási osztályához rendelt követelményeknek.
 
-(2) Az állományilletékes parancsnok a szolgálati beosztásba kinevezéskor az (1) bekezdésben meghatározottak alapján besorolja a hivatásos állomány tagját, megállapítja a fizetési fokozatát és rendfokozatát. Ha a hivatásos állomány tagjának viselt rendfokozata alacsonyabb a besorolás szerintinél, a hivatásos állomány tagját rendfokozatban kinevezi vagy előlépteti, vagy kinevezésre, előléptetésre terjeszti elő az arra jogosult elöljáróhoz.
+(2) Az állományilletékes parancsnok a szolgálati beosztásba kinevezéskor az (1) bekezdésben meghatározottak alapján besorolja a hivatásos állomány tagját, megállapítja a fizetési fokozatát és rendfokozatát. Ha a hivatásos állomány tagjának viselt rendfokozata alacsonyabb a besorolás szerintinél, a hivatásos állomány tagját rendfokozatban kinevezi vagy előlépteti, vagy kinevezésre, előléptetésre terjeszti elő az arra jogosult elöljáróhoz. Ha a hivatásos állomány tagjának viselt rendfokozata a besorolás szerinti rendfokozattal megegyezik vagy annál magasabb, a hivatásos állomány tagja – a minősítésből következő alacsonyabb szolgálati beosztásba helyezés kivételével – a szolgálati beosztásba kinevezését megelőzően meglévő rendfokozatát viseli tovább.
 
 116. § A hivatásos állomány tagját a fizetési fokozatba a fizetési várakozási idő alapján kell besorolni.
 
@@ -2251,13 +2282,13 @@ tartalmazza.
 
 121. § (1) A besorolás szerinti besorolási kategóriához tartozó fizetési fokozatban előre kell sorolni a hivatásos állomány tagját, ha a fizetési várakozási idő eltelt, a jogszabályban meghatározott továbbképzési kötelezettségét teljesítette és a várakozási idő éves egyéni teljesítményértékeléseinek átlaga legalább megfelelő teljesítményfokozatú.
 
-(2) A hivatásos állomány tagja a magasabb rendfokozatba és az ahhoz rendelt fizetési fokozatba az (1) bekezdésben meghatározott feltételeken felül akkor léptethető elő, ha a magasabb rendfokozathoz előírt rendfokozati vizsgát teljesítette vagy a rendfokozati vizsga teljesítésének kötelezettsége alól mentesült. A rendfokozati vizsga alóli mentességi okokat a miniszter rendeletben állapítja meg, a hivatásos állomány tagjának rendvédelmi szakmai képesítésére, szolgálati tapasztalatára, valamint korábbi szakmai életútjára figyelemmel.
+(2)
 
-(3) Ha a hivatásos állomány tagja az (1) vagy (2) bekezdésben meghatározott feltételek valamelyikét nem teljesítette, akkor magasabb fizetési fokozatba vagy rendfokozatba nem sorolható vagy léptethető elő. Az előmenetelhez szükséges feltételek meglétét a munkáltatói jogkör gyakorlója az esedékességet követően évenként felülvizsgálja, és a feltételek teljesülésekor a hivatásos állomány tagját előresorolja vagy előlépteti.
+(3) Ha a hivatásos állomány tagja az (1) bekezdésben meghatározott feltételek valamelyikét nem teljesítette, akkor magasabb fizetési fokozatba vagy rendfokozatba nem sorolható vagy léptethető elő. Az előmenetelhez szükséges feltételek meglétét a munkáltatói jogkör gyakorlója az esedékességet követően évenként felülvizsgálja, és a feltételek teljesülésekor a hivatásos állomány tagját előresorolja vagy előlépteti.
 
 (4) Középvezetői és beosztott vezetői szolgálati beosztás esetében a besorolási kategóriához tartozó fizetési fokozatban előre kell sorolni a hivatásos állomány tagját, ha a vezetői fizetési várakozási idő eltelt, a jogszabályban meghatározott, az előresorolást megelőző továbbképzési kötelezettségét teljesítette és a vezetői szolgálati beosztásban eltöltött időben teljesítményértékelései átlaga legalább jó teljesítményfokozatú.
 
-122. § Magasabb besorolási kategóriába tartozó szolgálati beosztásba vagy vezetői beosztásba a hivatásos állomány tagja akkor nevezhető ki, ha teljesíti az annak ellátásához előírt képzettségi és alkalmassági feltételeket, és az utolsó négy év egyéni teljesítményértékelésének átlaga legalább jó teljesítményfokozatú. Ha a magasabb szolgálati beosztásba kerülés rendfokozati előmenetellel is jár, a magasabb szolgálati beosztásba helyezéshez a 121. § (2) bekezdésének rendelkezéseit is figyelembe kell venni.
+122. § Magasabb besorolási kategóriába tartozó szolgálati beosztásba vagy vezetői beosztásba a hivatásos állomány tagja akkor nevezhető ki, ha teljesíti az annak ellátásához előírt képzettségi és alkalmassági feltételeket, és az utolsó négy év egyéni teljesítményértékelésének átlaga legalább jó teljesítményfokozatú.
 
 123. § (1) Fizetési fokozatban nem sorolható előre, illetve rendfokozatban nem léptethető elő a hivatásos állomány tagja a 121. §-ban meghatározott feltételek megléte esetén sem,
 
@@ -2278,7 +2309,7 @@ tartalmazza.
 
 (2) Az (1) bekezdés szerinti soron kívüli fizetési fokozatban előresorolásra viselt rendfokozatonként legfeljebb egy alkalommal kerülhet sor.
 
-(3) A hivatásos állomány tagja soron kívül eggyel magasabb rendfokozatba kinevezhető, előléptethető, ha a rendfokozatban történő előléptetés, kinevezés legfeljebb egy fizetési fokozatban történő előresorolással jár együtt, és a magasabb rendfokozathoz szükséges képzettséggel, továbbá az előző négy év átlagában jó vagy kivételes teljesítményfokozattal rendelkezik. Ebben az esetben a hivatásos állomány tagjának a rendfokozati vizsgát – ha a rendfokozati vizsga teljesítésének kötelezettsége alól nem mentesült – utólag teljesítenie kell.
+(3) A hivatásos állomány tagja soron kívül eggyel magasabb rendfokozatba kinevezhető, előléptethető, ha a rendfokozatban történő előléptetés, kinevezés legfeljebb egy fizetési fokozatban történő előresorolással jár együtt, és a magasabb rendfokozathoz szükséges képzettséggel, továbbá az előző négy év átlagában jó vagy kivételes teljesítményfokozattal rendelkezik.
 
 (4) A (3) bekezdés szerinti magasabb rendfokozatba kinevezésére, előléptetésre a besorolási kategórián belül legfeljebb egy alkalommal kerülhet sor.
 
@@ -2286,7 +2317,9 @@ tartalmazza.
 
 (6) A soron kívül eggyel magasabb fizetési fokozatba előresoroláskor és a soron kívül eggyel magasabb rendfokozatba kinevezéskor, előléptetéskor a hivatásos állomány tagjának új fizetési fokozatában a korábbi fizetési fokozatban már eltelt időtartamot továbbra is figyelembe kell venni.
 
-126. § Ha a hivatásos állomány tagját alacsonyabb szolgálati beosztásba helyezik, akkor az új szolgálati beosztás besorolási kategóriájához rendelt, – a hivatásos állomány tagjának fizetési fokozata szerinti – rendfokozatot kell részére megállapítani.
+126. § (1) Ha – a minősítésből következő alacsonyabb szolgálati beosztásba helyezés kivételével – a hivatásos állomány tagját alacsonyabb szolgálati beosztásba helyezik, és az új szolgálati beosztás besorolási kategóriájához rendelt, a hivatásos állomány tagjának fizetési fokozata szerinti rendfokozat alacsonyabb a korábban viselt rendfokozatnál, akkor a 15. § (1) bekezdésében foglaltaktól eltérően a hivatásos állomány tagja a szolgálati viszony módosítását megelőzően viselt rendfokozatát viseli tovább.
+
+(2) Ha a hivatásos állomány tagját a minősítésből következően helyezik alacsonyabb szolgálati beosztásba, akkor az új szolgálati beosztás besorolási kategóriájához rendelt, a hivatásos állomány tagjának fizetési fokozata szerinti rendfokozatot kell részére megállapítani.
 
 127. § (1) A szolgálati viszony megszűnésével egyidejűleg eggyel magasabb rendfokozatba lehet kinevezni, előléptetni a hivatásos állomány tagját, ha a nyugállományba helyezésére
 
@@ -2398,7 +2431,7 @@ elő kell írni. Ha a hivatásos állomány tagja az előírt képzési kötelez
 137. § (1) Munkaszüneti nap a munka törvénykönyvéről szóló 2012. évi I. törvényben (a továbbiakban: Mt.) meghatározott munkaszüneti nap, valamint az egyes rendvédelmi szervek ünnepnapja:
 
 - a) a rendőrség ünnepnapja április 24-e, Szent György napja,
-- b) a hivatásos katasztrófavédelmi szerv ünnepnapja május 4-e, Szent Flórián napja, a tűzoltóság napja,
+- b) a hivatásos tűzoltó és polgári védelmi szerv ünnepnapja május 4-e, Szent Flórián napja, a tűzoltóság napja,
 - c) a büntetés-végrehajtási szervezet ünnepnapja szeptember 8-a, Szent Adorján napja,
 - d)
 
@@ -2471,11 +2504,15 @@ céljából.
 
 140. § (1) A túlszolgálatot az állományilletékes parancsnoknak vagy az általa felhatalmazott szolgálati elöljárónak írásban kell elrendelnie. A teljesített túlszolgálatról nyilvántartást kell vezetni.
 
-(2) A rendvédelmi szerv vezetőjének és helyetteseinek, valamint a szervezeti egység vezetőjének és helyetteseinek nem jár a túlszolgálatért ellentételezés, ha a tárgyévben teljesített túlszolgálat ideje nem haladta meg a háromszázötven órát.
+(2)
 
-(3) A hivatásos állomány (2) bekezdés hatálya alá nem tartozó tagjának a túlszolgálattal azonos tartamú szabadidőt kell biztosítani. Ha a túlszolgálatot heti pihenőnapon, munkaszüneti napon, illetve húsvét- vagy pünkösdvasárnapon teljesítették, a túlszolgálat kétszeresének megfelelő szabadidő jár.
+(3) A túlszolgálat ellentételezéseként a hivatásos állomány tagját – választása szerint – szabadidő vagy díjazás illeti meg.
 
-(4) A túlszolgálatért járó szabadidőt lehetőség szerint harminc napon belül kell kiadni. Ha a szabadidő kiadása veszélyezteti a szolgálatellátást, a szabadidő kiadását hat hónapon belül kell biztosítani. Ha a túlszolgálat havi vagy többhavi szolgálatteljesítési idő keretében történt, a szabadidő kiadása történhet hat hónapon túl is, de legkésőbb a következő év első félévében ki kell adni.
+(4) A túlszolgálatért annak időtartamával megegyező, ha pedig a túlszolgálatot heti pihenőnapon, munkaszüneti napon, illetve húsvét- vagy pünkösdvasárnapon teljesítették, a túlszolgálat kétszeresének megfelelő szabadidő vagy díjazás jár. A túlszolgálatért díjazásként annak idejére távolléti díj jár.
+
+(4a) A túlszolgálatért járó szabadidőt harminc napon belül kell kiadni. Ha a szabadidő harminc napon belül történő kiadása veszélyezteti a szolgálatellátást, a szabadidő kiadását hat hónapon belül kell biztosítani. Ha a túlszolgálat havi vagy többhavi szolgálatteljesítési idő keretében történt, a szabadidő kiadása történhet hat hónapon túl is, de a szabadidőt legkésőbb a következő év első félévében ki kell adni.
+
+(4b) A túlszolgálatért járó díjazást legkésőbb a tárgyhónapot követő második hónapban kell kifizetni. Ha a túlszolgálat havi vagy többhavi szolgálatteljesítési idő keretében történt, a díjazás kifizetése történhet hat hónapon túl is, de a díjazást legkésőbb a következő év első félévében ki kell fizetni.
 
 (5) A túlszolgálat elrendelésének és elszámolásának, valamint a túlszolgálatért járó szabadidő kiadásának rendjét a miniszter állapítja meg.
 
@@ -2833,7 +2870,7 @@ teljesíti szolgálatát.
 
 (2) Az (1) bekezdés alkalmazásában nem minősül szolgálatban eltöltött időnek a szolgálatból történő felfüggesztés és a szolgálati viszony szünetelésének időtartama, valamint az illetmény nélkül szabadság három évet meghaladó időtartama.
 
-157. § (1) A hivatásos pótlék a hivatásos állomány esküjében vállalt többletkötelezettségek és a szolgálati beosztással járó többlet-igénybevétel és -terhelés ellentételezését szolgálja. Mértékét a miniszter a rendvédelmi illetményalap 50–1070%-a közötti értékben állapítja meg.
+157. § (1) A hivatásos pótlék a hivatásos állomány esküjében vállalt többletkötelezettségek és a szolgálati beosztással járó többlet-igénybevétel és -terhelés ellentételezését szolgálja. Mértékét a miniszter a rendvédelmi illetményalap 50–1170%-a közötti értékben állapítja meg.
 
 (2) A hivatásos pótlék mértékének megállapításánál
 
@@ -2895,13 +2932,15 @@ kell figyelembe venni.
 161. § (1) A hivatásos állomány tagja a szolgálatteljesítési helyétől, idejétől és körülményeitől függően, a miniszteri rendeletben meghatározott feltételekkel a következő pótlékra jogosult:
 
 - a) a nagyfrekvenciás és ionizáló sugárzásnak, mérgezésnek vagy biológiai kóroki tényezők jelenléte miatt fertőzés veszélyének kitett beosztásban szolgálatot teljesítők pótléka havonta a rendvédelmi illetményalap 25%-a,
-- b) a preferált településen szolgálatot teljesítők pótléka havonta a rendvédelmi illetményalap 50%-a,
+- b) a preferált szervezeti pótlék havonta a rendvédelmi illetményalap 50–200%-a,
 - c) az éjszakai pótlék teljesített óránként a rendvédelmi illetményalap 0,5%-a, valamint
 - d) a készenléti pótlék teljesített óránként a rendvédelmi illetményalap 0,25%-a, kiemelt készenlét esetén 1%-a.
 
 (2) Az (1) bekezdés a) és b) pontja szerinti pótlék a szolgálati beosztás betöltésének idejére, az (1) bekezdés c) és d) pontja szerinti pótlék a hivatásos állomány tagjának a pótlékkal elismert tevékenység tényleges kifejtésének idejére jár.
 
 (3) Az egyéb pótlékokra jogosító szolgálati beosztásokat és a pótlékok folyósításának feltételeit a miniszter rendeletben állapítja meg.
+
+(4) A preferált szervezeti pótlék a preferált szervezet által ellátott feladatok jellegéből és azok meghatározott működési, illetékességi területhez, településhez kötöttségéből következő, a preferált szervezet adott szervezeti eleménél betöltött szolgálati beosztás ellátásával járó többlet-igénybevétel és -terhelés ellentételezését szolgálja. A preferált szervezeti pótlékra a hivatásos állománynak a preferált szervezet állományában kinevezés vagy eredeti szolgálati beosztás ellátása alóli mentesítéssel a 71. §-a szerinti, helyettesítésre irányuló megbízás alapján szolgálatot teljesítő tagja részesíthető, ha a miniszteri rendeletben meghatározott jogosultsági feltételeknek megfelel. A preferált szervezeti pótlék havi mértékét a miniszter rendeletben állapítja meg az (1) bekezdés b) pontja szerinti keretek között.
 
 162. § Az egészségügyi tevékenységet végzők ügyeleti feladatellátásának, egészségügyi ügyeletének, készenlétének díjazására az egészségügyi tevékenység végzésének egyes kérdéseiről szóló 2003. évi LXXXIV. törvény 13/B. §-ában foglalt rendelkezés irányadó.
 
@@ -3074,7 +3113,7 @@ költséget.
 
 174. § A hitelintézet a negyedévet követő hónap tizenötödik napjáig tájékoztatja a kincstárt a hivatásos állomány tagjainak nyújtott kölcsönök állami kezességvállalással érintett részének negyedév végén fennálló állományáról, továbbá e kölcsönök számáról. Az adatgyűjtés és adatszolgáltatás egyedi azonosításra alkalmatlan módon történhet.
 
-174/A. § Ha az 58. § (5) bekezdése szerint kinevezett területi vagy helyi szerv vezetőjének a 171. § (1) bekezdés a) pontja szerinti elhelyezésének biztosításához különös szolgálati érdek fűződik, a rendvédelmi szerv az állam nevében eljárva kizárólag az ingatlan zártvégű pénzügyi lízing útján történő megszerzése céljából adósságot keletkeztető ügyletet köthet.
+174/A. § Ha a területi vagy helyi szerv vezetőjének a 171. § (1) bekezdés a) pontja szerinti elhelyezésének biztosításához különös szolgálati érdek fűződik, a rendvédelmi szerv az állam nevében eljárva kizárólag az ingatlan zártvégű pénzügyi lízing útján történő megszerzése céljából adósságot keletkeztető ügyletet köthet.
 
 #### 92. Természetbeni ellátás
 
@@ -3110,7 +3149,7 @@ költséget.
 
 177. § Az országos parancsnok és az országos főigazgató, valamint helyettesei részére biztosítható juttatásokat a Kormány rendeletben határozza meg.
 
-177/A. § Az 58. § (5) bekezdése szerinti, területi és helyi szerv vezetője részére biztosítható vezetői lakhatási juttatásokat a miniszter rendeletben határozza meg.
+177/A. § A területi és helyi szerv vezetője részére biztosítható vezetői lakhatási juttatásokat a miniszter rendeletben határozza meg.
 
 #### 95. A kifizetés módjai, adatkezelés
 
@@ -4282,11 +4321,14 @@ annak rendvédelmi tisztjelölti jogviszonya a törvény erejénél fogva megsz�
 
 (10) A felek megállapodása vagy kollektív szerződés a (9) bekezdésben foglalt rendelkezésektől nem térhet el.
 
-(11) A (9) bekezdés alkalmazásában rendvédelmi szervnek kell tekinteni azt a kizárólagos állami tulajdonban lévő gazdasági társaságot is, amely gazdasági társaság tekintetében a tulajdonosi jogokat a hivatásos katasztrófavédelmi szerv vagy a büntetés-végrehajtási szervezet gyakorolja.
+(11) A (9) bekezdés alkalmazásában rendvédelmi szervnek kell tekinteni azt a kizárólagos állami tulajdonban lévő gazdasági társaságot is, amely gazdasági társaság tekintetében a tulajdonosi jogokat a hivatásos tűzoltó és polgári védelmi szerv vagy a büntetés-végrehajtási szervezet gyakorolja.
 
 (11a) A rendvédelmi szervnél foglalkoztatott munkavállalóra a XIX. Fejezet rendelkezései közül a 228–255. § szabályait megfelelően alkalmazni kell. A 239. §-t azzal az eltéréssel kell alkalmazni, hogy a kártérítésre kötelezett a kártérítési eljárásban hozott elsőfokú határozattal szemben bírósághoz fordulhat. Ha a kártérítésre kötelezett nem él jogorvoslati jogával, a kártérítésre vonatkozó határozat végrehajtható.
 
-(11b)
+(11b) A rendvédelmi szervnél foglalkoztatott munkavállalóra a XII. Fejezet rendelkezései közül a 137. §-t azzal az eltéréssel kell alkalmazni, hogy
+
+- a) a munkavállalót megilleti az a munkaszüneti nap, amely az őt foglalkoztató rendvédelmi szerv ünnepnapja,
+- b) a hivatásos állomány tagján a munkavállalót, az illetményen pedig a munkabért kell érteni.
 
 (12) Az általános rendőrségi feladatok ellátására létrehozott szerv az általa a nevelési-oktatási intézmény, a technikum, a szakképző iskola, a gyermekotthon, a napközbeni gyermekfelügyelet, a 18 év alatti személyek csoportos, többnapos táboroztatása, üdültetése és egyéb szabadidős foglalkoztatása (e § alkalmazásában a továbbiakban együtt: nevelési-oktatási intézmény) rendjének fenntartása érdekében foglalkoztatott munkavállalói (a továbbiakban: iskolaőr) vonatkozásában
 
@@ -5042,12 +5084,7 @@ távolléti díjnak megfelelő összeg.
 
 (4) A „C”, „D” és „E” munkaköri kategóriába sorolt rendvédelmi alkalmazottat a szolgálati ideje alapján meghatározott fizetési fokozatba kell besorolni.
 
-(4a) Az „A” munkaköri kategóriába sorolt rendvédelmi alkalmazott alapilletményét úgy kell megállapítani, hogy
-
-- a) 24 év elismerhető szolgálati idő után 300 000 forintnál,
-- b) 35 év elismerhető szolgálati idő után 330 000 forintnál
-
-nem lehet kevesebb.
+(4a)
 
 (5) A felsőfokú iskolai végzettségű és az érettségi végzettségű rendvédelmi alkalmazott külön jogszabály szerinti rendészeti alapvizsga letételére kötelezett a kinevezését követő két éven belül. A vizsgakötelezettség önhibából történő nem teljesítése esetén a rendvédelmi igazgatási szolgálati viszony megszűnik.
 
@@ -5111,6 +5148,8 @@ nem lehet kevesebb.
 - g) a munkakör ellátásához kapcsolódó fizikai, pszichés és munkakörnyezetből adódó terhelést.
 
 (4) Az alapilletmény felülvizsgálatának feltétele a teljesítményértékelés elvégzése. Ha a munkáltatói jogkör gyakorlója a (2) bekezdés szerinti felülvizsgálatot nem végzi el, vagy annak során a rendvédelmi alkalmazott alapilletményének összegét nem módosítja, a rendvédelmi alkalmazott a korábban megállapított alapilletményre jogosult.
+
+(5) A (2) bekezdésben foglaltakon túl évente további egy alkalommal jogosult a munkáltatói jogkör gyakorlója – a (3) és (4) bekezdésben foglalt feltételek alkalmazása nélkül – a rendvédelmi alkalmazott alapilletményét legfeljebb a rendvédelmi alkalmazott besorolása szerinti fizetési fokozathoz tartozó alapilletmény felső határáig megemelni, ha a rendvédelmi szerv vagy valamely szervezeti egységének egészénél a rendvédelmi alkalmazottak illetményét érintő általános emelésre kerül sor.
 
 289/B. § (1) A munkáltatói jogkör gyakorlója rendkívüli, célhoz köthető feladatot állapíthat meg a munkáltatói jogkör gyakorlója és a rendvédelmi alkalmazott megállapodása alapján a rendvédelmi alkalmazott részére, amelynek teljesítése a munkakör ellátásából adódó általános munkaterhet jelentősen és tartósan meghaladja (a továbbiakban: célfeladat).
 
@@ -5416,7 +5455,7 @@ megfelelő mértékű szabadidő jár.
 - e) a tényleges önkéntes tartalékos katonai szolgálatteljesítés három hónapot meg nem haladó időtartamára,
 - f) minden olyan munkában nem töltött időre, amelyre a rendvédelmi alkalmazott illetményre jogosult.
 
-289/P. § (1) A rendvédelmi alkalmazottat évi húsz munkanap alapszabadság illeti meg.
+289/P. § (1) A rendvédelmi alkalmazottat évi huszonöt munkanap alapszabadság illeti meg.
 
 (2) A rendvédelmi alkalmazottnak az alapszabadságon felül besorolásától függően pótszabadság jár.
 
@@ -5535,7 +5574,7 @@ adja ki, ha az esedékesség éve eltelt.
 
 289/R. § (1) A munkáltató a rendvédelmi alkalmazott számára a betegség miatti keresőképtelenség időtartamára naptári évenként tizenöt munkanap betegszabadságot ad ki.
 
-(1a) A betegszabadság tartamára a távolléti díj 70%-a jár.
+(1a) A betegszabadság tartamára a távolléti díj 100%-a jár.
 
 (2) Az (1) bekezdésben foglaltaktól eltérően nem jár betegszabadság a társadalombiztosítási szabályok szerinti üzemi baleset és foglalkozási betegség miatti keresőképtelenség, valamint a várandósság miatti keresőképtelenség időtartamára.
 
@@ -5660,7 +5699,7 @@ is alkalmazni kell.
 - a) a rendőrség,
 - b) a büntetés-végrehajtási szervezet,
 - c) a Nemzeti Adó- és Vámhivatal, valamint
-- d) a hivatásos katasztrófavédelmi szerv
+- d) a hivatásos tűzoltó és polgári védelmi szerv
 - e)
 
 hivatásos állománya tagjainak és rendvédelmi igazgatási alkalmazottainak, illetve a Nemzeti Adó- és Vámhivatal pénzügyőri státuszú foglalkoztatottainak a)–d) pont szerint elkülönülő résztestülete.
@@ -6071,6 +6110,8 @@ kell figyelembe venni.
 
 alapfeladatokat ellátó hivatásos állomány tekintetében a 114. § (6) bekezdés b) pontja szerinti 7. és 8. mellékletben meghatározott besorolási szabályokat kell alkalmazni.
 
+318/B. § A megyei (fővárosi) rendőr-főkapitányságok vezetői részére biztosítható személyes gépjárműhasználatot a Kormány rendeletben határozza meg.
+
 319. § A hivatásos állomány azon tagja részére, aki nemzetközi kötelezettség teljesítése vagy megállapodás alapján közös határ menti járőrszolgálati tevékenységet lát el, és ennek keretében külföldi szolgálati helyen teljesít szolgálatot, az állományilletékes parancsnok változó szolgálatteljesítési helyet állapít meg, azzal, hogy a szolgálatteljesítési hely külföldi szolgálatteljesítési hely is lehet.
 
 #### 124/A. A szerződéses határvadász jogviszonya
@@ -6203,9 +6244,9 @@ kell érteni.
 (11) A 319/D. § (1) bekezdése szerinti szerződés
 
 - a) (3) bekezdés a) és b) pontja szerinti felbontása esetén, vagy
-- b) (3) bekezdés c) pontja szerinti felbontása esetén, ha az alkalmatlanság nem a határvadásznak felróható okból következett be,
+- b) (3) bekezdés c) pontja szerinti felbontása esetén, feltéve, hogy az alkalmatlanság nem a határvadásznak felróható okból következett be,
 
-az általános rendőrségi feladatok ellátására létrehozott szerv a hátralévő időtartamra járó alapilletmény 50%-át köteles kifizetni a határvadász részére.
+abban az esetben, ha a határvadásznak az általános rendőrségi feladatok ellátására létrehozott szerv állományában más jogviszonyban történő továbbfoglalkoztatása nem valósul meg, az általános rendőrségi feladatok ellátására létrehozott szerv a hátralévő időtartamra járó alapilletmény 50%-át köteles kifizetni a határvadász részére.
 
 319/G. § (1) A határvadász a határvadász feladatai ellátását akkor kezdheti meg, ha – az általános rendőrségi feladatok ellátására létrehozott szerv által meghatározott határidőn, de legfeljebb a szerződéses jogviszony létesítésétől számított kilencven napon belül – sikeres határvadász vizsgát tett
 
@@ -6385,17 +6426,17 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 
 326. § A szenior állomány tekintetében a 46. és 47. §, a 49. és 50. §, a 67. §, a 70. és 71. §, a 74–95. §, a 111–141. §, 154. §, a 158–162. §, a 177. §, valamint a 280–283. § nem alkalmazható.
 
-#### 126. A hivatásos katasztrófavédelmi szerv hivatásos állományára vonatkozó szabályok
+#### 126. A hivatásos tűzoltó és polgári védelmi szerv hivatásos állományára vonatkozó szabályok
 
-327. § A hivatásos katasztrófavédelmi szerv hivatásos állományának tagjai szolgálatot teljesíthetnek a megyei, fővárosi és települési önkormányzatoknál, valamint a védelmi bizottságoknál is. A hivatásos állománynak a védelmi bizottsághoz vezényelt tagja esetében a 62. § (2) bekezdésében foglalt korlátozás nem alkalmazható.
+327. § A hivatásos tűzoltó és polgári védelmi szerv hivatásos állományának tagjai szolgálatot teljesíthetnek a megyei, fővárosi és települési önkormányzatoknál, valamint a védelmi bizottságoknál is. A hivatásos állománynak a védelmi bizottsághoz vezényelt tagja esetében a 62. § (2) bekezdésében foglalt korlátozás nem alkalmazható.
 
-327/A. § A hivatásos katasztrófavédelmi szerv szervezeti egységének az Országház tűzbiztonsági feladatait ellátó elkülönített szervezeti eleménél alapfeladatokat ellátó hivatásos állomány tekintetében a 114. § (6) bekezdés b) pontja szerinti 7. és 8. mellékletben meghatározott besorolási szabályokat kell alkalmazni.
+327/A. § A hivatásos tűzoltó és polgári védelmi szerv szervezeti egységének az Országház tűzbiztonsági feladatait ellátó elkülönített szervezeti eleménél alapfeladatokat ellátó hivatásos állomány tekintetében a 114. § (6) bekezdés b) pontja szerinti 7. és 8. mellékletben meghatározott besorolási szabályokat kell alkalmazni.
 
-328. § (1) A hivatásos katasztrófavédelmi szerv hivatásos állományának tagja tűzvédelmi szakértői jogosultsághoz kötött tevékenységet csak igazságszolgáltatási szerv vagy nyomozó hatóság felkérésére végezhet.
+328. § (1) A hivatásos tűzoltó és polgári védelmi szerv hivatásos állományának tagja tűzvédelmi szakértői jogosultsághoz kötött tevékenységet csak igazságszolgáltatási szerv vagy nyomozó hatóság felkérésére végezhet.
 
 (2)
 
-(3) Nem kell engedélyeztetni a szolgálati időn kívül végzett, a hivatásos katasztrófavédelmi szerv hivatásos állománya tagjának kéményseprő-ipari közszolgáltatási tevékenység végzésére irányuló jogviszonyának létesítését, fenntartását.
+(3) Nem kell engedélyeztetni a szolgálati időn kívül végzett, a hivatásos tűzoltó és polgári védelmi szerv hivatásos állománya tagjának kéményseprő-ipari közszolgáltatási tevékenység végzésére irányuló jogviszonyának létesítését, fenntartását.
 
 #### 126/A. A büntetés-végrehajtási szervezet állományára vonatkozó szabályok
 
@@ -6464,7 +6505,7 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 
 - 1. meghatározza a rendvédelmi szerv e törvény szempontjából központi, területi vagy helyi szervnek minősülő szerveit, szervezeti egységeit, az önálló állománytáblázattal rendelkező szervezeti egységeit és az állományilletékes parancsnokok felsorolását, továbbá a rendvédelmi szervhez tartozásra utaló rendfokozati jelzőket és azok használatára vonatkozó szabályokat,
 - 2. megállapítsa a miniszter, az országos parancsnok, az országos főigazgató, valamint az állományilletékes parancsnok alárendeltségébe tartozó vezető munkáltatói jogköreit,
-- 3. meghatározza a kormányzati szolgálati, közszolgálati, közalkalmazotti, egészségügyi szolgálati, rendvédelmi igazgatási, adó- és vámhatósági szolgálati, igazságügyi alkalmazotti szolgálati jogviszonyba történő áthelyezésre, a más rendvédelmi szervhez történő áthelyezésre, valamint a rendvédelmi szervek és a Magyar Honvédség közötti áthelyezésre vonatkozó eljárási szabályokat és az áthelyezett foglalkoztatásával, jogaival és kötelezettségeivel összefüggő kérdéseket,
+- 3. meghatározza a kormányzati szolgálati, közszolgálati, közalkalmazotti, egészségügyi szolgálati, rendvédelmi igazgatási, igazságügyi alkalmazotti szolgálati jogviszonyba történő áthelyezésre, a más rendvédelmi szervhez történő áthelyezésre, valamint a rendvédelmi szervtől a Magyar Honvédséghez, a Nemzeti Adó- és Vámhivatalhoz vagy a polgári nemzetbiztonsági szolgálathoz történő áthelyezésre vonatkozó eljárási szabályokat és az áthelyezett foglalkoztatásával, jogaival és kötelezettségeivel összefüggő kérdéseket,
 - 4. meghatározza a kifogástalan életvitel ellenőrzése végrehajtásának szabályait,
 - 5. megállapítsa a más szervhez vezénylésre, a miniszter által vezetett minisztériumba vagy a miniszter által irányított szervhez vezénylésre, a hatósági vezénylésre, a hatósági kirendelésre, az ügyészi szervezethez vezénylésre, a Nemzeti Közszolgálati Egyetemre vezénylésre, valamint az NVVH-hoz vezénylésre vonatkozó szabályokat, továbbá a vezényelt foglalkoztatásával, jogaival és kötelezettségeivel összefüggő kérdéseket, és a rendészeti felsőoktatási illetménykiegészítésre, valamint az illetménypótlékra jogosultság és megállapításának általános feltételeit,
 - 6. megállapítsa a külföldre vezénylésre vonatkozó szabályokat, a külföldre vezényelt juttatásaira, többletjuttatásaira, költségtérítésére, ellátmányára vonatkozó rendelkezéseket, valamint a külföldre vezényelt közeli hozzátartozóira tekintettel e törvényben nem szabályozott pénzbeli és természetbeni ellátást,
@@ -6479,7 +6520,7 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 - 14. meghatározza az előzetes véleményalkotási eljárás részletes szabályait,
 - 15. meghatározza a hivatásos állomány tagjának lakástulajdon megszerzéséhez nyújtott hitelintézeti kölcsön igénybevételének támogatása esetén a kölcsön feltételeit és az igénybevételre vonatkozó rendelkezéseket,
 - 16. meghatározza a hivatásos állomány tagja által felvett kölcsönhöz nyújtott, az állami készfizető kezességvállalásra vonatkozó további szabályokat,
-- 17. megállapítsa az országos parancsnok és helyettese, valamint az országos főigazgató és helyettese számára adható, valamint őket megillető juttatások fajtáit, mértékét, a jogosultság feltételeit, a megállapítás és a kifizetés részletes rendjét,
+- 17. megállapítsa az országos parancsnok és helyettese, az országos főigazgató és helyettese számára adható, valamint az őket megillető juttatások fajtáit, és ezek, továbbá a megyei (fővárosi) rendőr-főkapitányságok vezetői részére biztosítható személyes gépjárműhasználat mértékét, a jogosultság feltételeit, a megállapítás és a kifizetés részletes rendjét,
 - 18. meghatározza a személyi állomány kártalanítására vonatkozó esetköröket, valamint a kártalanítással kapcsolatos további feladatokat,
 - 19. megállapítsa a nemzetközi közigazgatási szakértői tevékenység tartalmát, típusát, ellátásának feltételrendszerét, a nemzetközi közigazgatási szakértői tevékenység engedélyezésére és a célfeladattal kapcsolatos megállapodásra vonatkozó részletszabályokat.
 - 20. meghatározza az árvák kiegészítő támogatásával és a kiegészítő hozzátartozói támogatás megállapításával kapcsolatos közigazgatási hatósági ügyekben a közigazgatási hatósági eljáráshoz kapcsolódó kiegészítő eljárási rendelkezéseket.
@@ -6532,7 +6573,7 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
   - e) az egészségügyi szabadság, a szolgálatmentesség, valamint a csökkentett napi szolgálati idő megállapításának, engedélyezésének és kiadásának szabályait, a szolgálatképtelenség igazolására vonatkozó szabályokat,
   - f) a rendvédelmi egészségügyi és pszichológiai alapellátás igénybevételének módját és az igénybe vevők körét, továbbá a társadalombiztosítási szabályok szerinti ellátáson kívüli kiegészítő, térítéses egészségügyi szolgáltatás, valamint a szolgáltatás térítésének módját,
   - g) az egyes szolgálati beosztások okozta egészségi, pszichológiai és fizikai megterhelés alapján az alkalmasságvizsgálati kategóriákat,
-  - h) a pszichológiai kompetenciavizsgálat részletes szabályait, ennek keretében különösen a rangsor állítására és a fejlesztésre vonatkozó szabályokat,
+  - h) a pszichológiai kompetenciavizsgálat részletes szabályait, ennek keretében különösen a fejlesztésre vonatkozó szabályokat,
 - 14. megállapítsa a más keresőfoglalkozást nem folytatható vezetői beosztást betöltők körét, a más keresőfoglalkozás bejelentésével, engedélyezésével, az összeférhetetlenség megszüntetésével és tilalma megszegése következményeivel kapcsolatos eljárást,
 - 15. meghatározza
   - a) az egyéni teljesítményértékelés ajánlott elemeit, valamint az ajánlott elemek alkalmazásához kapcsolódó részletes eljárási szabályokat,
@@ -6540,11 +6581,11 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 - 16. meghatározza a minősítés tartalmi és eljárási szabályait, továbbá a minősítés alapján kezdeményezhető, e törvényben nem szabályozott munkáltatói intézkedéseket,
 - 17. meghatározza a szolgálati beosztások besorolásához szükséges munkakör-értékelés végrehajtásának módszertanát és eljárási rendjét,
 - 18. meghatározza
-  - a) a rendfokozati vizsgával kapcsolatos részletes szabályokat, valamint a rendfokozati vizsga teljesítésének kötelezettsége alóli mentességek eseteit,
+  - a)
   - b) a vezetővé képzéssel és magasabb vezetővé képzéssel kapcsolatos részletes szabályokat, a rendvédelmi szerv hivatásos állományát érintő vezetőképzési rendszert,
   - c) a rendvédelmi szerv hivatásos állományát érintő szakmai képzési és átképzési rendszert,
   - d) a rendvédelmi szerv hivatásos állományát érintő továbbképzési rendszert,
-  - e) az utánpótlási és vezetői adatbank vezetésének és az adatkezelésének, valamint a vezetőkiválasztási eljárásnak a részletes szabályait, a kezelt adatoknak a vezetői beosztást betöltők kiválasztása során történő felhasználásának szabályait,
+  - e) az utánpótlási és vezetői adatbank vezetésének és az adatkezelésének, a kezelt adatoknak a vezetői beosztást betöltők kiválasztása során történő felhasználásának szabályait,
 - 19. megállapítsa a vezetői és a tiszti besorolási osztályba tartozó szolgálati beosztások betöltéséhez elismerhető felsőfokú végzettségeket, továbbá az egyes szolgálati beosztások ellátásához felsőfokú szakképzettségeket, szakképzettségeket, szakképesítéseket, egyéb szakmai képesítéseket, valamint az egyéb képzettségi feltételeket,
 - 20. meghatározza
   - a) a szolgálatteljesítési idő és a túlszolgálat szolgálatszervezéssel összefüggő szabályait, az alkalmazható szolgálati időrendszereket és azok kereteit,
@@ -6555,7 +6596,7 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
   - a) az illetmény, illetményjellegű juttatások, pótlékok és egyéb juttatások megállapításának és folyósításának rendjét, a költségek viselésének szabályait, a végkielégítés kifizetésének rendjét,
   - b) az egyes vezetői besorolási osztályba tartozó szolgálati beosztásoknál alkalmazandó hivatásos pótléksávokat és az egyes szolgálati beosztásokban a hivatásos pótlék mértékét,
   - c) a teljesítményjuttatásra jogosultság feltételeit és megállapításának rendjét,
-  - d) az egyéb pótlékokra jogosító szolgálati beosztásokat és tevékenységeket, a pótlékok folyósításának feltételeit és rendjét, valamint a preferált településeket,
+  - d) az egyéb pótlékokra jogosító szolgálati beosztásokat és tevékenységeket, a pótlékok folyósításának feltételeit és rendjét, valamint a preferált szervezeteket, a preferált szervezeti pótlék havi mértékét és az arra jogosító jogosultsági feltételeket,
   - e) az idegennyelv-tudási pótlékra jogosító nyelveket, továbbá azokat a szolgálati beosztásokat, amelyekben az idegen nyelv használata szükséges, valamint, ahol az idegen nyelv ismerete a szolgálati beosztással járó feladat,
   - f) a juttatások, költségtérítések, kedvezmények, támogatások fajtáit, mértékét, a jogosultság feltételeit, az azokban való részesítés, a megállapítás, a kifizetés, az elszámolás, a visszatérítés és visszatérítési kötelezettség esetén az elengedés részletes rendjét, a kedvezményes üdültetésben, az üdülési hozzájárulásban részesítés rendjét, feltételeit,
   - g) a természetbeni ellátás mértékét és feltételeit, az abban való részesítés, a megállapítás, a kifizetés, valamint a kiadás, az elszámolás, a visszatérítés rendjét,
@@ -6670,25 +6711,30 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 
 346. § (1) A 13. § (6) bekezdésében foglalt korlátozást a hivatásos állománynak az e törvény hatálybalépését követően nem hivatásos munkakörré minősített munkakörben foglalkoztatott tagja esetében kell alkalmazni.
 
-(2) A hivatásos állomány azon tagja, aki e törvény hatálybalépésének napján történő besorolása alapján a 2015. június 30-án viselt rendfokozatánál alacsonyabb rendfokozatba kerül besorolásra, a korábbi rendfokozatát címzetes jelzővel viseli, amelynek rövidítése: „c.”.
+(2) 2027. január 1-jén a hivatásos állomány tagja által címzetes jelzővel viselt rendfokozat címzetes jelző nélküli rendfokozattá alakul át.
 
-(3) A címzetes rendfokozatot a hivatásos állomány tagja mindaddig viseli, amíg a besorolás szerinti rendfokozata meg nem egyezik a címzetes rendfokozottal. Ezen időpontot követően a hivatásos állomány tagja a besorolás szerinti rendfokozatot viseli tovább akkor is, ha szolgálati beosztásának megváltozása miatt a besorolás szerinti rendfokozata alacsonyabb a korábbi címzetes rendfokozatnál.
+(3) 2027. január 1-jétől a szolgálati nyugdíjas – amennyiben nyugállományba helyezésekor címzetes rendfokozattal rendelkezett – a korábbi címzetes rendfokozatát „nyugállományú” jelzővel, a címzetes jelző nélkül viseli tovább.
 
-(3a) A (2) bekezdésben foglaltakon túl a 2015. június 30-án viselt rendfokozatát címzetes jelzővel viseli a hivatásos állomány azon tagja is, aki e törvény hatálybalépésének napját követő besorolása alapján a 2015. június 30-án viselt rendfokozatánál alacsonyabb rendfokozatba kerül besorolásra. Ebben az esetben a címzetes rendfokozatot a hivatásos állomány tagja addig viseli, amíg a besorolás szerinti rendfokozata meg nem egyezik a címzetes rendfokozattal.
+(3a)
 
-(3b) A (3a) bekezdést kell alkalmazni a hivatásos állomány azon tagja esetében is, akinek szolgálati viszonya 2015. július 2. és 2017. december 31. között az 52. § (2) bekezdése alapján módosításra került és ez alapján az e törvény hatálybalépésének napját megelőző napon viselt rendfokozatánál alacsonyabb rendfokozatba került.
+(3b)
 
-(4) A munkáltatói intézkedéseken a címzetes és a besorolás szerinti rendfokozatot egyaránt fel kell tüntetni.
+(4) Az e törvény hatálybalépése óta
 
-(5) A rendfokozatban visszavetés fenyítés alkalmazása esetén a hivatásos állomány címzetes rendfokozatot viselő tagja esetében a címzetes rendfokozat tekintetében kell a fenyítést végrehajtani. A szolgálati viszony megszüntetése fenyítés alkalmazása esetén a hivatásos állomány címzetes rendfokozatot viselő tagja a címzetes rendfokozatát is elveszíti.
+- a) a hivatásos állománynak – a minősítésből következő alacsonyabb szolgálati beosztásba helyezés és a szolgálati beosztást érintő fegyelmi fenyítés kivételével – alacsonyabb szolgálati beosztásba és ezzel egyidejűleg alacsonyabb rendfokozatba került tagja és
+- b) a hivatásos állománynak a nyugállományba helyezésének időpontjáig – a minősítésből következő alacsonyabb szolgálati beosztásba helyezés és a szolgálati beosztást érintő fegyelmi fenyítés kivételével – alacsonyabb szolgálati beosztásba és ezzel egyidejűleg alacsonyabb rendfokozatba került volt tagja szolgálati nyugdíjasként viselhető
 
-(6) A hivatásos állomány címzetes rendfokozatot viselő tagja esetében a rendfokozatban soron kívüli előléptetés, kinevezés esetében a tényleges rendfokozatban lehet előléptetni, előresorolni.
+rendfokozatát a 2027. február 28-ig benyújtott kérelmére a korábban elért legmagasabb rendfokozatnak megfelelően kell megállapítani. A határidő elmulasztása jogvesztő.
+
+(5)
+
+(6)
 
 (7) Az 1996. évi XLIII. törvény alapján, e törvény hatálybalépését megelőzően kiadott szolgálati igazolvány érvényességét e törvény hatálybalépése nem érinti, a szolgálati igazolvány 18. § (3) bekezdése szerinti adattartalmat a 2015. július 1-jét követően kiadásra kerülő szolgálati igazolványok vonatkozásában kell alkalmazni.
 
 (8) Az 1996. évi XLIII. törvény alapján, e törvény hatálybalépését megelőzően elrendelt szolgálati beosztásból felfüggesztés esetében a 199. § (3) bekezdése és a 221. § (1) bekezdése szerinti időtartamot e törvény hatálybalépésének napjától kell számítani.
 
-(9) A szolgálati nyugdíjas – amennyiben nyugállományba helyezésekor címzetes rendfokozattal rendelkezett – „nyugállományú” jelzővel a címzetes rendfokozatát használhatja.
+(9)
 
 347. § (1) A 33. § (7) bekezdésében meghatározott feltételt az e törvény hatálybalépését követően létesítendő szolgálati viszony esetében kell alkalmazni.
 
@@ -6700,9 +6746,9 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 
 348. § (1) Az 58. § (4) bekezdését az e törvény hatálybalépését követően történő vezetői kinevezésekre kell alkalmazni. Az 58. § (4) bekezdése szempontjából a három év számításánál a korábban megfelelő vezetői beosztásban eltöltött időt a 351. § szerinti besorolás alapján kell figyelembe venni.
 
-(2) Az 58. § (5) bekezdését – a (3) bekezdésben foglalt kivétellel – az e törvény hatálybalépését követően kinevezett vezetők esetében kell alkalmazni.
+(2)
 
-(3) A hivatásos állomány azon tagja esetében, aki e törvény hatálybalépését megelőzően az 1996. évi XLIII. törvény 258. §-ának alkalmazásával került vezetői beosztásba kinevezésre, az 58. § (5) bekezdésében meghatározott időtartamot a vezetői beosztásba történő kinevezésétől kezdődően kell számítani.
+(3)
 
 (4) A 60. § (2) bekezdésében meghatározott négy hónapos időbeli korlátozás alkalmazása szempontjából a korlátozást 2015. július 1-jétől kezdődően időarányosan kell figyelembe venni.
 
@@ -6731,11 +6777,11 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 
 (3) A 139. § (2) bekezdésében meghatározott éves korlátot az e törvény hatálybalépéskor szolgálati viszonyban álló hivatásos állomány esetében a 2015. tárgyévre vonatkozóan alkalmazni kell, a 2015. évi teljesíthető túlszolgálat esetében a 2015. január 1. és 2015. június 30. között teljesített túlszolgálatot is figyelembe kell venni.
 
-(4) A 140. § (2) és (3) bekezdésétől eltérően 2026. december 31-ig a túlszolgálat ellentételezéseként a hivatásos állomány tagját – az állományilletékes és annál magasabb parancsnok kivételével – szabadidő vagy díjazás illeti meg. Az ellentételezés formájáról – a szolgálatszervezés érdekeire figyelemmel, a hivatásos állomány tagja igényének, a pihenéshez való jog, a szolgálatteljesítés és a pihenőidő egyensúlya biztosításának, valamint a költségvetési forrásokkal való felelős gazdálkodás követelményének figyelembevétele mellett – az állományilletékes parancsnok dönt. A túlszolgálatért annak időtartamával megegyező, ha pedig a túlszolgálatot a heti pihenőnapon, munkaszüneti napon, illetve húsvét- vagy pünkösdvasárnapon teljesítették, a túlszolgálat kétszeresének megfelelő szabadidő vagy díjazás jár. A túlszolgálatért díjazásként annak idejére távolléti díj jár, amelyet legkésőbb a tárgyhónapot követő második hónapban kell kifizetni.
+(4)
 
 (4a)
 
-(4b) A 140. § (6)–(24) bekezdése szerinti önként vállalt túlszolgálat és a 289/L. § (10)–(28) bekezdése szerinti önként vállalt túlmunka elrendelésére 2026. december 31-ig van lehetőség.
+(4b)
 
 (5) Ha a hivatásos állomány vezetői beosztást betöltő tagját megillető vezetői pótszabadság mértéke e törvény hatálybalépésére tekintettel megváltozik, a 2015. tárgyévre vonatkozóan a 143. § (4) bekezdésében meghatározott mértéket időarányosan kell figyelembe venni.
 
@@ -6761,7 +6807,7 @@ kérelmére – függetlenül attól, hogy melyik rendvédelmi szervnél vagy a 
 - c) hatályos rendszeres díjazás: a 2015. július 1-jén a hivatásos állomány tagjának besorolása alapján a 1.) 155. § szerinti beosztási illetmény, 2.) 156. § szerinti szolgálati időpótlék, 3.) 157. § szerinti hivatásos pótlék, 4.) 161. § (1) bekezdés a) és b) pontja szerinti, egy hónapra számított pótlék együttes összege,
 - d) a rendvédelmi szerv alapfeladatának ellátására létrehozott szolgálati beosztás: az a szolgálati beosztás, amely alapján a hivatásos állomány tagja olyan tevékenységet végez, amely
   - da) a Rendőrségről szóló 1994. évi XXXIV. törvény 1. § (2) bekezdésében meghatározott,
-  - db) a hivatásos katasztrófavédelmi szerv állománya esetében a tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról szóló 1996. évi XXXI. törvény szerinti tűzvédelmi, tűzoltási és műszaki mentési feladatok, valamint a katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló 2011. évi CXXVIII. törvény szerinti katasztrófavédelmi, polgári védelmi, valamint iparbiztonsági,
+  - db) a hivatásos tűzoltó és polgári védelmi szerv állománya esetében a tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról szóló 1996. évi XXXI. törvény szerinti tűzvédelmi, tűzoltási és műszaki mentési feladatok, valamint a katasztrófavédelemről és a hozzá kapcsolódó egyes törvények módosításáról szóló 2011. évi CXXVIII. törvény szerinti katasztrófavédelmi, polgári védelmi, valamint iparbiztonsági,
   - dc) a büntetés-végrehajtási szervezetről szóló 1995. évi CVII. törvény 1. § (1) bekezdésében meghatározott, illetve
   - dd) az Országgyűlésről szóló 2012. évi XXXVI. törvény 125. § (2) bekezdésében meghatározott
 
@@ -7364,6 +7410,18 @@ szolgálati beosztást kell felajánlani.
 
 2026. december 31-ig külön erre irányuló munkáltatói intézkedés nélkül, a törvény erejénél fogva meghosszabbodik. E tényről a rendvédelmi szerv írásban tájékoztatja a hatósági vezénylés vagy hatósági kirendelés hatálya alatt álló személyt.
 
+382. § A hivatásos állomány tagjának a polgári nemzetbiztonsági szolgálathoz történő vezénylését 2027. február 28-ig felül kell vizsgálni, és e törvény szerint a vezénylési megállapodást újra meg kell kötni vagy azt módosítani kell. A vezénylésre a vezénylési megállapodás felülvizsgálatának időpontjától függetlenül 2027. január 1-jétől kezdődően a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról szóló 2026. évi CXIV. törvénnyel megállapított rendelkezéseket kell alkalmazni.
+
+383. § A 158. §-ban foglaltaktól eltérően 2027. évben a teljesítményjuttatás kifizetésére
+
+- a) a 2026. évre vonatkozó egyéni teljesítményértékelés eredményétől függetlenül,
+- b) a fejezeti kezelésű előirányzaton biztosított költségvetési forrás terhére, a szervezeti teljesítményértékelés eredményétől függetlenül,
+- c) a hivatásos állomány valamennyi tagja részére azonos mértékben,
+- d) a miniszter által meghatározott időpontban, és
+- e) egy összegben, egyszeri kifizetésként
+
+kerül sor azzal, hogy a 158. § (3) és (3a) bekezdése nem alkalmazható.
+
 ### 1. melléklet a 2015. évi XLII. törvényhez
 
 #### A SZEMÉLYÜGYI NYILVÁNTARTÁS ADATKÖRE
@@ -7693,7 +7751,7 @@ V.
 
 ### 5. melléklet a 2015. évi XLII. törvényhez
 
-Tiszthelyettesi besorolási osztályba tartozó szolgálati beosztások besorolása az általános rendőrségi feladatok ellátására létrehozott szervnél, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos katasztrófavédelmi szervnél
+Tiszthelyettesi besorolási osztályba tartozó szolgálati beosztások besorolása az általános rendőrségi feladatok ellátására létrehozott szervnél, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos tűzoltó és polgári védelmi szervnél
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7737,7 +7795,7 @@ f) ftzls. – főtörzszászlós
 
 ### 6. melléklet a 2015. évi XLII. törvényhez
 
-Tiszti beosztási osztályba tartozó szolgálati beosztások besorolása az általános rendőrségi feladatok ellátására létrehozott szervnél, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos katasztrófavédelmi szervnél
+Tiszti beosztási osztályba tartozó szolgálati beosztások besorolása az általános rendőrségi feladatok ellátására létrehozott szervnél, az idegenrendészeti szervnél, a büntetés-végrehajtási szervezetnél, valamint a hivatásos tűzoltó és polgári védelmi szervnél
 
 |  | A | B | C | D | E | F |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7940,14 +7998,14 @@ B) Területi szerv vezetője
 |  | A | B |
 | --- | --- | --- |
 | 1 | Alsó határ (Ft) | Felső határ (Ft) |
-| 2 | garantált bérminimum | 627 000 |
+| 2 | garantált bérminimum | 722 000 |
 
 - 1.2. „B” munkaköri kategória
 
 |  | A | B |
 | --- | --- | --- |
 | 1 | Alsó határ (Ft) | Felső határ (Ft) |
-| 2 | 350 000 | 706 000 |
+| 2 | garantált bérminimum | 812 000 |
 
 - 2. Felsőfokú munkaköri osztályba tartozó munkaköri kategóriák fizetési fokozatai és az azokhoz tartozó alapilletmények alsó és felső határai
 - 2.1. „C” munkaköri kategória
@@ -7955,36 +8013,36 @@ B) Területi szerv vezetője
 |  | A | B | C | D | E |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Fizetési fokozat | Szolgálati idő (év) |  | A fizetési fokozat szerinti alapilletmény alsó határa (Ft) | A fizetési fokozat szerinti alapilletmény felső határa (Ft) |
-| 2 | 1 | 0 | 3 | garantált bérminimum | 530 000 |
-| 3 | 2 | 4 | 7 | garantált bérminimum | 565 000 |
-| 4 | 3 | 8 | 14 | garantált bérminimum | 601 000 |
-| 5 | 4 | 15 | 23 | garantált bérminimum | 631 000 |
-| 6 | 5 | 24 | 34 | garantált bérminimum | 661 000 |
-| 7 | 6 | 35 |  | garantált bérminimum | 697 000 |
+| 2 | 1 | 0 | 3 | garantált bérminimum | 610 000 |
+| 3 | 2 | 4 | 7 | garantált bérminimum | 650 000 |
+| 4 | 3 | 8 | 14 | garantált bérminimum | 692 000 |
+| 5 | 4 | 15 | 23 | garantált bérminimum | 726 000 |
+| 6 | 5 | 24 | 34 | garantált bérminimum | 761 000 |
+| 7 | 6 | 35 |  | garantált bérminimum | 802 000 |
 
 - 2.2. „D” munkaköri kategória
 
 |  | A | B | C | D | E |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Fizetési fokozat | Szolgálati idő (év) |  | A fizetési fokozat szerinti alapilletmény alsó határa (Ft) | A fizetési fokozat szerinti alapilletmény felső határa (Ft) |
-| 2 | 1 | 0 | 3 | garantált bérminimum | 581 000 |
-| 3 | 2 | 4 | 7 | garantált bérminimum | 611 000 |
-| 4 | 3 | 8 | 14 | garantált bérminimum | 629 000 |
-| 5 | 4 | 15 | 23 | garantált bérminimum | 665 000 |
-| 6 | 5 | 24 | 34 | 340 000 | 701 000 |
-| 7 | 6 | 35 |  | 370 000 | 761 000 |
+| 2 | 1 | 0 | 3 | garantált bérminimum | 669 000 |
+| 3 | 2 | 4 | 7 | garantált bérminimum | 703 000 |
+| 4 | 3 | 8 | 14 | garantált bérminimum | 724 000 |
+| 5 | 4 | 15 | 23 | garantált bérminimum | 765 000 |
+| 6 | 5 | 24 | 34 | garantált bérminimum | 807 000 |
+| 7 | 6 | 35 |  | garantált bérminimum | 876 000 |
 
 - 2.3. „E” munkaköri kategória
 
 |  | A | B | C | D | E |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Fizetési fokozat | Szolgálati idő (év) |  | A fizetési fokozat szerinti alapilletmény alsó határa (Ft) | A fizetési fokozat szerinti alapilletmény felső határa (Ft) |
-| 2 | 1 | 0 | 3 | garantált bérminimum | 622 000 |
-| 3 | 2 | 4 | 7 | garantált bérminimum | 664 000 |
-| 4 | 3 | 8 | 14 | 350 000 | 706 000 |
-| 5 | 4 | 15 | 23 | 380 000 | 742 000 |
-| 6 | 5 | 24 | 34 | 410 000 | 784 000 |
-| 7 | 6 | 35 |  | 420 000 | 826 000 |
+| 2 | 1 | 0 | 3 | garantált bérminimum | 716 000 |
+| 3 | 2 | 4 | 7 | garantált bérminimum | 764 000 |
+| 4 | 3 | 8 | 14 | garantált bérminimum | 812 000 |
+| 5 | 4 | 15 | 23 | 380 000 | 854 000 |
+| 6 | 5 | 24 | 34 | 410 000 | 902 000 |
+| 7 | 6 | 35 |  | 420 000 | 950 000 |
 
 - 3. Felsőfokú tábla a felsőfokú végzettséget igénylő kiemelt munkaköri kategóriához tartozó alapilletmények alsó és felső határaihoz
 - 3.1. „F” munkaköri kategória
@@ -7999,9 +8057,9 @@ B) Területi szerv vezetője
 |  | A | B | C |
 | --- | --- | --- | --- |
 | 1 | A vezetői munkaköri kategória megnevezése | A vezetői munkaköri kategória szerinti alapilletmény alsó határa (Ft) | A vezetői munkaköri kategória szerinti alapilletmény felső határa (Ft) |
-| 2 | Főigazgató | 850 000 | 1 462 000 |
-| 3 | Igazgató, főosztályvezető | 530 000 | 1 165 000 |
-| 4 | Osztályvezető | 420 000 | 1 026 000 |
+| 2 | Főigazgató | 850 000 | 1 682 000 |
+| 3 | Igazgató, főosztályvezető | 530 000 | 1 340 000 |
+| 4 | Osztályvezető | 420 000 | 1 180 000 |
 
 ### 13. melléklet a 2015. évi XLII. törvényhez
 

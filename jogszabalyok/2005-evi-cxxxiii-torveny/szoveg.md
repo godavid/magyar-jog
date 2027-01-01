@@ -141,7 +141,7 @@ ellenőrzése
 
 (5) Az e törvény hatálya alá tartozó tevékenység hatósági ellenőrzését a rendőrség végzi, amely a tevékenység gyakorlásának jogszerűségére, a felelősségbiztosítási szerződés meglétére, a rendőrség által nyilvántartott adatok valódiságára, a rendőrség által hitelesített naplóba (a továbbiakban: napló) bejegyzett adatokra, és az engedélyezés vagy a tevékenység végzésének feltételeiben beállott változások vizsgálatára terjed ki.
 
-(6) A rendőrség a hatósági ellenőrzés során – a 6. § (3) és (4) bekezdésében meghatározott közbiztonsági feltételek fennállásának ellenőrzése céljából – a bűntettesek nyilvántartásából, a hátrányos jogkövetkezmények alatt álló, büntetlen előéletű személyek nyilvántartásából, valamint a büntetőeljárás hatálya alatt állók nyilvántartásából jogosult a 6. § (3) és (4) bekezdésében meghatározott feltételekre vonatkozó adatokat közvetlen hozzáféréssel átvenni, és azokat az ellenőrzés befejezéséig kezelni. Ha a hatósági ellenőrzés során a rendőrség a tevékenység gyakorlását kizáró okot tár fel és az igazolvány visszavonására vagy a tevékenység folytatásának megtiltására eljárást indít, az átvett adatokat az eljárás jogerős befejezéséig kezelheti.
+(6) A rendőrség a hatósági ellenőrzés során – a 6. § (3) és (4) bekezdésében, továbbá az Erfesztv. 5. § (2) és (3) bekezdésében meghatározott közbiztonsági feltételek fennállásának ellenőrzése céljából – a bűntettesek nyilvántartásából, a hátrányos jogkövetkezmények alatt álló, büntetlen előéletű személyek nyilvántartásából, valamint a büntetőeljárás hatálya alatt állók nyilvántartásából jogosult a 6. § (3) és (4) bekezdésében, valamint az Erfesztv. 5. § (2) és (3) bekezdésében meghatározott feltételekre vonatkozó adatokat közvetlen hozzáféréssel átvenni, és azokat az ellenőrzés befejezéséig kezelni. Ha a hatósági ellenőrzés során a rendőrség a tevékenység gyakorlását kizáró okot tár fel és az igazolvány visszavonására vagy a tevékenység folytatásának megtiltására eljárást indít, az átvett adatokat az eljárást befejező döntés véglegessé válásáig kezelheti.
 
 (7) A rendőrség a hatósági ellenőrzést évenként lefolytatja. Ha az ellenőrzés során a rendőrség megállapítja, hogy a tevékenység gyakorlását kizáró feltétel áll fenn, a működési engedélyt, illetve az igazolványt visszavonja, a vállalkozás keretében végzett tervező-szerelő vagy magánnyomozói tevékenység esetén a tevékenység folytatását megtiltja.
 
@@ -372,7 +372,7 @@ nem áll fenn.
 
 is felhasználható.
 
-(5) Felhasználásnak minősül, ha az (1) bekezdésben meghatározott kép-, hang-, valamint kép- és hangfelvételt a vagyonőr a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos katasztrófavédelmi szerv részére megkeresésük esetén továbbítja a (4) bekezdésben meghatározott célból.
+(5) Felhasználásnak minősül, ha az (1) bekezdésben meghatározott kép-, hang-, valamint kép- és hangfelvételt a vagyonőr a rendőrség, a nemzetbiztonsági szolgálat, a hivatásos tűzoltó és polgári védelmi szerv részére megkeresésük esetén továbbítja a (4) bekezdésben meghatározott célból.
 
 32. § Elektronikus beléptető rendszer az erre vonatkozó megbízási szerződés alapján és akkor alkalmazható, ha jogszabály vagy a terület használatára jogosult rendelkezése szerint a védett területre csak az arra jogosultak léphetnek be.
 

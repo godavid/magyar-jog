@@ -13,7 +13,7 @@ Az Országgyűlés az Európai Unió által megfogalmazott társadalmi és gazda
 (2) Állami projektértékelői jogviszony létesíthető azzal, aki
 
 - a) központi államigazgatási szervnél, illetve annak területi és helyi szervénél [ideértve a fővárosi és megyei kormányhivatalt, valamint a járási (fővárosi kerületi) hivatalt] kormánytisztviselőként, köztisztviselőként, munkavállalóként, a Nemzeti Adó- és Vámhivatalnál foglalkoztatottként vagy munkavállalóként,
-- b) az a) pontba nem sorolt központi költségvetési szervnél közalkalmazottként, kormánytisztviselőként, köztisztviselőként vagy munkavállalóként, a HUN-REN Magyar Kutatási Hálózatnál munkavállalóként, valamint állami vagy vagyonkezelő alapítvány fenntartásában működő felsőoktatási intézményben közalkalmazottként vagy munkavállalóként,
+- b) az a) pontba nem sorolt központi költségvetési szervnél közalkalmazottként, kormánytisztviselőként, köztisztviselőként vagy munkavállalóként, a Magyar Tudományos Akadémia Kutatóhálózatnál vagy jogi személy szervezeti egységénél munkavállalóként, valamint állami vagy vagyonkezelő alapítvány fenntartásában működő felsőoktatási intézményben közalkalmazottként vagy munkavállalóként,
 - c) az államháztartás központi alrendszerébe sorolt köztestületnél köztisztviselőként, közalkalmazottként vagy munkavállalóként,
 - d) többségi állami befolyás alatt álló gazdasági társaságnál munkavállalóként,
 - e) az egészségügyi szolgálati jogviszonyról szóló törvény szerint állami fenntartású egészségügyi szolgáltatónál egészségügyi szolgálati jogviszonyban álló személyként,

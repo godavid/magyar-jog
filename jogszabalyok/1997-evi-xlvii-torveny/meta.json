@@ -262,6 +262,16 @@
     {
       "datum": "2026-10-01",
       "verzio": 85
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 86,
+      "modositok": [
+        "2006. évi CXVI. törvény",
+        "2021. évi CXLVIII. törvény",
+        "2025. évi LXVII. törvény",
+        "2026. évi CXVII. törvény"
+      ]
     }
   ]
 }

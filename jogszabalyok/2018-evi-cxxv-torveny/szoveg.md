@@ -10,7 +10,9 @@ Az Országgyűlés a korszerű és hatékony kormányzati igazgatási szervezetr
 
 #### 1. § [Hatály]
 
-(1) E törvény hatálya a kormányzati igazgatás szerveinek (a továbbiakban: kormányzati igazgatási szerv) jogállására és szervezetére, továbbá a kormányzati igazgatási szervek tisztségviselőinek szolgálati jogviszonyára terjed ki.
+(1) E törvény hatálya a kormányzati igazgatás szerveinek (a továbbiakban: kormányzati igazgatási szerv) – az (1a) bekezdésben foglalt kivétellel – jogállására és szervezetére, továbbá a kormányzati igazgatási szervek tisztségviselőinek szolgálati jogviszonyára terjed ki.
+
+(1a) A fővárosi és megyei kormányhivatalok (a továbbiakban együtt: kormányhivatal) jogállásáról, szervezetéről, irányításáról, vezetéséről és működéséről önálló törvény rendelkezik.
 
 (2) A Kilencedik Rész hatálya kiterjed a kormányzati igazgatási szervek munkavállalóira és azok munkaviszonyára.
 
@@ -86,7 +88,7 @@ Az Országgyűlés a korszerű és hatékony kormányzati igazgatási szervezetr
 - c) a Szellemi Tulajdon Nemzeti Hivatala, és
 - d)
 
-(4) Területi kormányzati igazgatási szervek a fővárosi és megyei kormányhivatalok (a továbbiakban együtt: kormányhivatal).
+(4) Területi kormányzati igazgatási szervek a kormányhivatalok.
 
 #### 3. § [A kormányzati igazgatás tisztségviselői]
 
@@ -132,7 +134,7 @@ Az Országgyűlés a korszerű és hatékony kormányzati igazgatási szervezetr
 - a) a Miniszterelnöki Kormányiroda és a minisztérium közigazgatási államtitkára,
 - b) a Miniszterelnöki Kormányiroda, a Nemzeti Fejlesztési Központ és a minisztérium helyettes államtitkára,
 - c) a kormányzati főhivatal és a központi hivatal vezetője és vezetőjének helyettese,
-- d) a kormányhivatal főigazgatója (a továbbiakban: főigazgató),
+- d) a kormányhivatal hivatalvezetője (a továbbiakban: hivatalvezető),
 - e) a Nemzeti Fejlesztési Központon belül működő főigazgatóságot vezető főigazgató, és
 - f) a Belső Ellenőrzési és Integritási Igazgatóság vezetője.
 - g) a 13/C. § (1) bekezdése szerinti igazgató.
@@ -494,7 +496,7 @@ helyettesíti.
 
 - a) vezetésére hivatásos szolgálati jogviszonyban álló, a honvédek jogállásáról szóló kormányrendelet szerint a minisztériumba vezényelt személy, illetve a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerint a minisztériumba vezényelt személy nevezhető ki,
 - b) vezetőjét a miniszter javaslatára a miniszterelnök nevezi ki és menti fel,
-- c) vezetője a Magyar Honvédség vezetőjére, rendvédelmi szerv esetében az országos parancsnokra vagy polgári nemzetbiztonsági szolgálat esetében a főigazgatóra vonatkozó rendelkezések szerinti juttatásban részesül.
+- c) vezetője a Magyar Honvédség vezetőjére, rendvédelmi szerv esetében az országos parancsnokra vagy polgári nemzetbiztonsági szolgálat esetében a hivatalvezetőre vonatkozó rendelkezések szerinti juttatásban részesül.
 
 (3)
 
@@ -887,7 +889,7 @@ típusokba sorolható.
 
 #### 40. § [A kormányhivatal irányítása]
 
-(1) A kormányhivatalt az e fejezetben meghatározott eltérésekkel a Kormány a kormányhivatal irányítására kormányrendeletben kijelölt miniszter útján irányítja.
+(1)
 
 (2) Kormányrendeletben foglaltak szerint a kormányhivatal tekintetében a szakmai irányításban közreműködhet az a miniszter, aki – törvény vagy kormányrendelet eltérő rendelkezése hiányában – a Kormány tagjainak feladat- és hatásköréről szóló kormányrendelet alapján az adott feladatkörrel rendelkezik (a továbbiakban: szakmai irányító miniszter).
 
@@ -905,27 +907,9 @@ gyakorolja.
 
 (5) A kormányhivatal, illetve a járási hivatal irányítására, a törvényességi, szakszerűségi és hatékonysági ellenőrzésre, továbbá a szakmai irányító miniszter és a (4) bekezdés b) pontja szerinti központi államigazgatási szerv közreműködésére vonatkozó részletes szabályokat a Kormány rendeletben állapítja meg.
 
-#### 41. § [A kormányhivatal vezetése]
+#### 41. §
 
-(1) A kormányhivatalt kormánymegbízott vezeti.
-
-(2) A kormánymegbízott a feladatainak ellátásáért és hatáskörének gyakorlásáért a miniszterelnöknek politikai, a kormányhivatalok irányítására kormányrendeletben kijelölt miniszternek szakmai felelősséggel tartozik.
-
-(3) A kormányhivatal hivatali szervezetét főigazgató vezeti. A főigazgató a kormánymegbízott általános helyettese.
-
-(4) A főigazgató munkáját általános helyettesként igazgató segíti.
-
-#### 42. § [A területi államigazgatási feladatok összehangolása]
-
-(1) A kormányhivatal a jogszabályoknak és a Kormány döntéseinek megfelelően összehangolja és elősegíti a kormányzati feladatok területi végrehajtását.
-
-(2) A központi államigazgatási szervek területi szervei, valamint a rendvédelmi szervek feladataik ellátása során kötelesek egymással és a kormányhivatallal együttműködni. A kormányhivatal a feladatainak teljesítése érdekében jogosult a központi államigazgatási szervek területi szervei vezetőitől adatokat, felvilágosítást kérni.
-
-(3) A központi államigazgatási szervek területi szervei – az állami adó- és vámhatóság kivételével –, továbbá a területi illetékességgel államigazgatási feladatot ellátó más szervek és személyek államigazgatási jogkörükben eljárva, illetve az általuk ellátott államigazgatási feladatokat érintően – szervezeti és szakmai önállóságuk megtartásával – a kormányhivatal koordinációs jogkörébe tartoznak.
-
-(4) Ha jogszabály kivételt nem tesz, a központi államigazgatási szervek területi szervei, továbbá a területi illetékességgel államigazgatási feladatot ellátó más szervek és személyek államigazgatási jogkörükben eljárva, illetve az általuk ellátott államigazgatási feladatokat érintően – a rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok, valamint az állami adó- és vámhatóság kivételével – a kormányhivatal ellenőrzési jogkörébe tartoznak.
-
-(5) Ha a (2)–(4) bekezdése szerinti területi szerv illetékessége a kormányhivatal illetékességi területétől eltérő területre terjed ki, a kormányhivatal jogköreit a területi szerv székhelye szerinti kormányhivatal gyakorolja.
+#### 42. §
 
 #### 43. § [Az államigazgatási kollégium]
 
@@ -935,27 +919,11 @@ gyakorolja.
 
 (3) A kormánymegbízott a kormányhivatal koordinációs feladatainak elősegítésére szükség esetén fővárosi, megyei koordinációs értekezletet hívhat össze.
 
-#### 44. § [A jogorvoslati jogkör]
+#### 44. §
 
-(1) A kormányhivatal jogosult az Ákr.-ben a felügyeleti szervre ruházott jogkörök gyakorlására, ha a járási hivatal vagy a települési önkormányzat jegyzője, fővárosban a kerületi önkormányzat jegyzője, a Fővárosi Önkormányzat által közvetlenül igazgatott terület tekintetében a fővárosi főjegyző, a polgármesteri hivatal és a közös önkormányzati hivatal ügyintézője (a továbbiakban együtt: jegyző), valamint a polgármester, a főpolgármester, a megyei közgyűlés elnöke (a továbbiakban együtt: polgármester) államigazgatási hatáskörben jár el.
+#### 45. §
 
-(2) A járási hivatal, a jegyző vagy a polgármester államigazgatási hatáskörébe tartozó döntés tekintetében az (1) bekezdéstől eltérően törvény vagy kormányrendelet más hatóságot jelölhet ki a felügyeleti jogkör gyakorlására.
-
-#### 45. § [A véleményezés]
-
-A kormányhivatal véleményezi – a rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok, valamint az állami adó- és vámhatóság kivételével – a központi államigazgatási szervek területi szervei, valamint a területi illetékességgel kizárólag államigazgatási feladatot ellátó más szervek
-
-- a) vezetőinek kinevezését és felmentését,
-- b) létrehozására, átszervezésére, valamint jogállásuk és illetékességi területük módosítására vonatkozó előterjesztést,
-- c) foglalkoztatottjai létszámára és költségvetésének a megállapítására vonatkozó előterjesztést, javaslatokat.
-
-#### 46. § [A tájékozódás]
-
-(1) A kormányhivatal – a rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok, valamint az állami adó- és vámhatóság kivételével – a Kormánynak alárendelt szervek bármely területi szervétől, valamint a polgármestertől és a jegyzőtől az általuk ellátott államigazgatási feladatokat érintően, valamint a területi illetékességgel államigazgatási feladatot ellátó más szervtől és személytől bármely döntést bekérhet, a szerv intézkedéséről tájékoztatást kérhet, illetve – jogszabály eltérő rendelkezése hiányában – az iratokba betekinthet.
-
-(2) A kormányhivatal az (1) bekezdésben meghatározott szervnél – törvénysértés észlelése esetén – egyeztető eljárást kezdeményez, ennek eredménytelensége esetén a szerv felügyeleti szervénél felügyeleti eljárást kezdeményez, ennek eredménytelensége esetén a feladatkörrel rendelkező miniszter eljárását kezdeményezi.
-
-(3) A kormányhivatal az általa megismerhető iratokban foglalt, valamint a részére nyújtott tájékoztatás alapján tudomására jutott személyes adatok kezelésére az (1)–(2) bekezdésben meghatározott eljárás lefolytatása céljából addig az időpontig jogosult, amíg az a feladata ellátásához szükséges.
+#### 46. §
 
 #### 47. § [Az ellenőrzés]
 
@@ -969,19 +937,7 @@ A kormányhivatal véleményezi – a rendvédelmi szervek, a polgári nemzetbiz
 
 (5)
 
-#### 48. § [Egyéb feladat- és hatáskörök]
-
-A kormányhivatal
-
-- a) döntés-előkészítő és javaslattevő szervként közreműködik a Kormánynak az Alaptörvény 35. cikk (5) bekezdése szerinti indítványtételi jogosultsága, a helyi önkormányzatokért felelős miniszternek a Magyarország helyi önkormányzatairól szóló 2011. évi CLXXXIX. törvény (a továbbiakban: Mötv.) 128. § a) és c) pontjában, a helyi önkormányzatok törvényességi felügyeletéért felelős miniszternek az Mötv. 129. § b) és c) pontjában, valamint a szakmai irányító miniszternek az Mötv. 130. §-ában meghatározott feladatai ellátásában, a Kormánynak a nemzetiségek jogairól szóló 2011. évi CLXXIX. törvény (a továbbiakban: Njtv.) 150. § d)–e) pontjában, a nemzetiségpolitikáért felelős miniszternek az Njtv. 151. § a) pontjában, a feladat- és hatáskör szerinti miniszternek az Njtv. 152. § a) pontjában meghatározott feladatai ellátásában,
-- b) – a rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok, valamint az állami adó- és vámhatóság kivételével – ellenőrzési feladatokat lát el, különös tekintettel az Ákr. végrehajtásának és a hatósági tevékenység jogszerűségének ellenőrzésére,
-- c) – a rendvédelmi szervek, a polgári nemzetbiztonsági szolgálatok, valamint az állami adó- és vámhatóság kivételével – gondoskodik a területi államigazgatási szervek ellenőrzési tevékenységének összehangolásáról,
-- d) közigazgatási informatikai közreműködői tevékenységet lát el,
-- e) ügyfélszolgálatot működtethet,
-- f) jogszabályban meghatározottak szerint nyilvántartást vezet,
-- g) – jogszabályban meghatározott szolgáltató feladatkörébe tartozó informatikai szolgáltatások kivételével – ügyintézéshez kapcsolódó informatikai szolgáltatást biztosít,
-- h) ellátja a védelmi és biztonsági tevékenységek összehangolásáról szóló törvényben meghatározott feladatokat, és
-- i) ellátja a jogszabályban meghatározott egyéb feladatait.
+#### 48. §
 
 #### 49. § [A járási hivatal szervezete]
 
@@ -991,11 +947,7 @@ A kormányhivatal
 
 (3) A Kormány rendeletben jelöli ki Pest megyében a megyeszékhely járási hivatalának feladatait ellátó járási hivatalt, illetve a fővárosban a megyeszékhely járási hivatalának feladatait ellátó kerületi hivatalt.
 
-#### 50. § [A járási hivatal vezetése]
-
-(1) A járási hivatalt a hivatalvezető vezeti.
-
-(2) A hivatalvezetőt hivatalvezető-helyettes helyettesíti.
+#### 50. §
 
 ## HARMADIK RÉSZ — A KORMÁNYZATI IGAZGATÁSI LÉTSZÁMGAZDÁLKODÁS
 
@@ -1613,7 +1565,7 @@ kézbesítettnek kell tekinteni.
 
 (1) A kormányzati igazgatási szerv a kormányzati szolgálati jogviszony létesítéséről és megszűnéséről a (6) bekezdésben meghatározott módon tájékoztatja az MKK kijelölt szervét.
 
-(2) Az MKK tagja a nyilvántartásba vétel, annak elmulasztása, illetve a nyilvántartásból való törlés ellen a kijelölt szervhez fellebbezéssel élhet. A nyilvántartással kapcsolatos döntésekkel, illetve mulasztással szembeni jogorvoslatra az Ákr. rendelkezéseit kell alkalmazni.
+(2) Az MKK tagja a nyilvántartásba vétel, annak elmulasztása, illetve a nyilvántartásból való törlés ellen a kijelölt szervhez fellebbezéssel élhet. A nyilvántartással kapcsolatos döntésekkel, illetve mulasztással szembeni jogorvoslatra az általános közigazgatási rendtartásról szóló törvény rendelkezéseit kell alkalmazni.
 
 (3) Az MKK a 77. § (3) bekezdés b) pontjában meghatározott etikai eljárások eredményéről nyilvántartást vezet.
 
@@ -2124,7 +2076,7 @@ ha a kormánytisztviselő álláshelyi feladatai körébe az adott nemzetiségi 
 
 (11a)
 
-(11b) Nem keletkeztet összeférhetetlenséget a HUN-REN Magyar Kutatási Hálózat Irányító Testületében vagy felügyelőbizottságában betöltött tagság, azzal, hogy az érintettnek meg kell felelnie a HUN-REN Magyar Kutatási Hálózatról szóló 2024. évi XCI. törvény 9. § és 10. §-ában foglaltaknak.
+(11b) Nem keletkeztet összeférhetetlenséget a Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületében és felügyelőbizottságában betöltött tagság azzal, hogy az érintettnek meg kell felelnie a Magyar Tudományos Akadémia Kutatóhálózatra vonatkozó törvényi megbízatási feltételeknek.
 
 (12) Nem keletkeztet összeférhetetlenséget a nemzetközi közigazgatási szakértői tevékenység, ha a kormánytisztviselő és a digitális megoldások exportjával és programjának fejlesztésével összefüggő feladatok koordinációját ellátó szervezet közötti, erre irányuló megállapodást a munkáltatói jogkör gyakorlója előzetesen engedélyezi és a tevékenység időtartama tárgyévenként a hat hónapot nem haladja meg.
 
@@ -4462,11 +4414,19 @@ kapcsolatos rendelkezéseit – az e törvény felhatalmazása alapján kiadott 
 
 #### 208. § [A kormánymegbízott összeférhetetlensége]
 
-(1) A kormánymegbízott további munkavégzésre irányuló jogviszonyt nem létesíthet, nem lehet országgyűlési képviselő, európai parlamenti képviselő, helyi önkormányzati képviselő, fővárosi, megyei közgyűlés tagja, polgármester, megyei közgyűlés elnöke, főpolgármester, alpolgármester, megyei közgyűlés alelnöke, főpolgármester-helyettes, nemzetiségi önkormányzat elnöke és nemzetiségi önkormányzati képviselő.
+(1) A kormánymegbízott további munkavégzésre irányuló jogviszonyt nem létesíthet, nem lehet polgármester, megyei közgyűlés elnöke, főpolgármester (a továbbiakban együtt: polgármester), alpolgármester, megyei közgyűlés alelnöke, főpolgármester-helyettes, nemzetiségi önkormányzat elnöke, nemzetiségi önkormányzati képviselő, országgyűlési képviselő, európai parlamenti képviselő, helyi önkormányzati képviselő, fővárosi és megyei közgyűlés tagja.
 
 (2) Az (1) bekezdésben meghatározott rendelkezés nem akadálya annak, hogy a kormánymegbízott – a munkáltatói jogkör gyakorlójának engedélye nélkül – tudományos, oktatói, művészeti, lektori, szerkesztői, jogi oltalom alá eső szellemi tevékenységet végezzen és nevelőszülői foglalkoztatási jogviszonyt létesítsen.
 
 (3) Az (1) bekezdésben meghatározott rendelkezés nem akadálya annak, hogy a kormánymegbízott közjegyzői szolgálata a politikai vezetői kinevezés időtartamára a közjegyzőkről szóló törvény szerint szüneteljen.
+
+#### 208/A. § [A kormánymegbízott kiválasztási eljárása]
+
+(1) A 207. és 208. §-ban meghatározott feltételeknek való megfelelés biztosítása és a legjobb jelölt kiválasztása érdekében a kormánymegbízott pályázat útján kerül kiválasztásra.
+
+(2) A pályázatok elbírálásáról szakmai pályázati bizottság dönt.
+
+(3) A pályázati eljárásról és a pályázati bizottság összetételéről az e törvény felhatalmazása alapján kiadott miniszteri rendelet rendelkezik.
 
 #### 209. § [A kormánymegbízott megbízatásának megszűnése és megszüntetése]
 
@@ -4984,25 +4944,25 @@ A központi hivatal vezetője és a központi hivatal vezetőjének helyettese k
 
 (2b) Törvény vagy kormányrendelet az (1a) bekezdés szerinti központi hivatal vezetőjének helyettese javadalmazására a (2a) bekezdés helyett a (2) bekezdés alkalmazását rendelheti el.
 
-#### 248. § [A főigazgatóra alkalmazandó szabály, a főigazgató kinevezése]
+#### 248. § [A hivatalvezetőre alkalmazandó szabály, a hivatalvezető kinevezése]
 
-(1) A főigazgató kormányzati szolgálati jogviszonyára – az e fejezetben foglalt eltérésekkel – a főosztályvezetőre vonatkozó szabályokat kell alkalmazni.
+(1) A hivatalvezető kormányzati szolgálati jogviszonyára – az e fejezetben foglalt eltérésekkel – a főosztályvezetőre vonatkozó szabályokat kell alkalmazni.
 
-(2) A kormányhivatal hivatali szervezetét vezető főigazgatót a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter nevezi ki és menti fel.
+(2) A kormányhivatal hivatali szervezetét vezető hivatalvezetőt a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter nevezi ki és menti fel.
 
-(3) A főigazgató kinevezésének a 82. §-ban meghatározottakon felüli – szakmai és képesítési – feltételeit a kormányhivatal irányítására kormányrendeletben kijelölt miniszter határozza meg.
+(3) A hivatalvezető kinevezésének a 82. §-ban meghatározottakon felüli – szakmai és képesítési – feltételeit a kormányhivatal irányítására kormányrendeletben kijelölt miniszter határozza meg.
 
-(4) A főigazgató vonatkozásában nem alkalmazandó az 58. § (2) bekezdése.
+(4) A hivatalvezető vonatkozásában nem alkalmazandó az 58. § (2) bekezdése.
 
-#### 249. § [A főigazgató feletti munkáltatói jogkör gyakorlása]
+#### 249. § [A hivatalvezető feletti munkáltatói jogkör gyakorlása]
 
-A főigazgató felett – a kinevezés, a felmentés, a fegyelmi eljárás megindítása, valamint a fegyelmi büntetés kiszabása kivételével – a munkáltatói jogokat a kormánymegbízott gyakorolja.
+A hivatalvezető felett – a kinevezés, a felmentés, a fegyelmi eljárás megindítása, valamint a fegyelmi büntetés kiszabása kivételével – a munkáltatói jogokat a kormánymegbízott gyakorolja.
 
-#### 250. § [A főigazgató illetménye és egyéb juttatásai]
+#### 250. § [A hivatalvezető illetménye és egyéb juttatásai]
 
-(1) A főigazgató illetményét a munkáltatói jogkör gyakorlója állapítja meg akként, hogy a havi illetmény megegyezik a helyettes államtitkári illetménnyel.
+(1) A hivatalvezető illetményét a munkáltatói jogkör gyakorlója állapítja meg akként, hogy a havi illetmény megegyezik a helyettes államtitkári illetménnyel.
 
-(2) A főigazgató vezetői pótszabadsága megegyezik a helyettes államtitkár vezetői pótszabadságával.
+(2) A hivatalvezető vezetői pótszabadsága megegyezik a helyettes államtitkár vezetői pótszabadságával.
 
 ### XXXIII. Fejezet — A SZAKMAI VEZETŐ
 
@@ -5028,70 +4988,70 @@ A kormányhivatal igazgatója felett – a fegyelmi eljárás megindítása, val
 
 (2) A kormányhivatal igazgatójának vezetői pótszabadsága megegyezik a főosztályvezető vezetői pótszabadságával.
 
-#### 254. § [A hivatalvezetőre alkalmazandó szabályok]
+#### 254. § [A járási megbízottra alkalmazandó szabályok]
 
-A hivatalvezetőre a főosztályvezetőre vonatkozó rendelkezéseket megfelelően kell alkalmazni.
+A járási megbízottra a főosztályvezetőre vonatkozó rendelkezéseket megfelelően kell alkalmazni.
 
-#### 255. § [A hivatalvezető kinevezése]
+#### 255. § [A járási megbízott kinevezése]
 
-(1) A hivatalvezetőt a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter nevezi ki és menti fel.
+(1) A járási megbízottat a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter nevezi ki és menti fel.
 
 (2)
 
-(3) A hivatalvezető a kinevezésében megjelölt időpontban lép hivatalba. A kinevezett hivatalvezető a kormányhivatal irányítására kormányrendeletben kijelölt miniszter előtt az egyes közjogi tisztségviselők esküjéről és fogadalmáról szóló törvény szerinti szöveggel esküt tesz.
+(3) A járási megbízott a kinevezésében megjelölt időpontban lép hivatalba. A kinevezett járási megbízott a kormányhivatal irányítására kormányrendeletben kijelölt miniszter előtt az egyes közjogi tisztségviselők esküjéről és fogadalmáról szóló törvény szerinti szöveggel esküt tesz.
 
-#### 256. § [A hivatalvezető összeférhetetlensége]
+#### 256. § [A járási megbízott összeférhetetlensége]
 
-(1) A hivatalvezető munkavégzésre irányuló további jogviszonyt – a tudományos, oktatói, művészeti, lektori, szerkesztői, valamint jogi oltalom alá eső szellemi tevékenység, a nevelőszülői foglalkoztatási jogviszony, továbbá a közérdekű önkéntes tevékenység kivételével – kizárólag a munkáltatói jogkör gyakorlójának előzetes engedélyével létesíthet, továbbá, nem lehet országgyűlési képviselő, helyi önkormányzati képviselő, képviselő-testület bizottságának nem képviselő tagja, fővárosi, megyei közgyűlés tagja, polgármester, megyei közgyűlés elnöke, főpolgármester, alpolgármester, megyei közgyűlés alelnöke, főpolgármester-helyettes, nemzetiségi önkormányzat elnöke és nemzetiségi önkormányzati képviselő.
+(1) A járási megbízott munkavégzésre irányuló további jogviszonyt – a tudományos, oktatói, művészeti, lektori, szerkesztői, valamint jogi oltalom alá eső szellemi tevékenység, a nevelőszülői foglalkoztatási jogviszony, továbbá a közérdekű önkéntes tevékenység kivételével – kizárólag a munkáltatói jogkör gyakorlójának előzetes engedélyével létesíthet, továbbá, nem lehet országgyűlési képviselő, helyi önkormányzati képviselő, képviselő-testület bizottságának nem képviselő tagja, fővárosi, megyei közgyűlés tagja, polgármester alpolgármester, megyei közgyűlés alelnöke, főpolgármester-helyettes, nemzetiségi önkormányzat elnöke és nemzetiségi önkormányzati képviselő.
 
 (2) A tudományos, oktatói, művészeti, lektori, szerkesztői, valamint jogi oltalom alá eső szellemi tevékenység, a nevelőszülői foglalkoztatási jogviszony, továbbá a közérdekű önkéntes tevékenység tekintetében a 95. § (6)–(9) bekezdését alkalmazni kell.
 
-(3) Az (1) bekezdésben meghatározott rendelkezés nem akadálya annak, hogy a hivatalvezető közjegyzői szolgálata a szakmai vezetői kinevezés időtartamára a közjegyzőkről szóló törvény szerint szüneteljen.
+(3) Az (1) bekezdésben meghatározott rendelkezés nem akadálya annak, hogy a járási megbízott közjegyzői szolgálata a szakmai vezetői kinevezés időtartamára a közjegyzőkről szóló törvény szerint szüneteljen.
 
-(4) A hivatalvezető gazdasági társaságnál betöltött vezető tisztségviselői, vagy felügyelőbizottsági tagságára a 95. § (10) bekezdés b) pontját kell alkalmazni.
+(4) A járási megbízott gazdasági társaságnál betöltött vezető tisztségviselői, vagy felügyelőbizottsági tagságára a 95. § (10) bekezdés b) pontját kell alkalmazni.
 
-#### 257. § [A hivatalvezető feletti munkáltatói jogkör gyakorlása]
+#### 257. § [A járási megbízott feletti munkáltatói jogkör gyakorlása]
 
-(1) A hivatalvezető felett – a kinevezés és a felmentés kivételével – a munkáltatói jogokat a kormánymegbízott gyakorolja.
+(1) A járási megbízott felett – a kinevezés és a felmentés kivételével – a munkáltatói jogokat a kormánymegbízott gyakorolja.
 
-(2) Ha a hivatalvezetővel szemben fegyelmi büntetésként hivatalvesztés büntetés kiszabása indokolt, a kormánymegbízott erre irányuló javaslatáról a kormányhivatal irányítására kormányrendeletben kijelölt miniszter dönt. A kormánymegbízott javaslatában tájékoztatja a kormányhivatal irányítására kormányrendeletben kijelölt minisztert a lefolytatott fegyelmi eljárás megállapításairól, eredményéről, valamint a fegyelmi vétség egyéb releváns körülményeiről.
+(2) Ha a járási megbízottal szemben fegyelmi büntetésként hivatalvesztés büntetés kiszabása indokolt, a kormánymegbízott erre irányuló javaslatáról a kormányhivatal irányítására kormányrendeletben kijelölt miniszter dönt. A kormánymegbízott javaslatában tájékoztatja a kormányhivatal irányítására kormányrendeletben kijelölt minisztert a lefolytatott fegyelmi eljárás megállapításairól, eredményéről, valamint a fegyelmi vétség egyéb releváns körülményeiről.
 
-#### 258. § [A hivatalvezető kormányzati szolgálati jogviszonyának megszűnése és megszüntetése]
+#### 258. § [A járási megbízott kormányzati szolgálati jogviszonyának megszűnése és megszüntetése]
 
-(1) A hivatalvezető kormányzati szolgálati jogviszonya megszűnik:
+(1) A járási megbízott kormányzati szolgálati jogviszonya megszűnik:
 
-- a) a hivatalvezető halálával,
-- b) ha a hivatalvezető az országgyűlési képviselők választásán már nem választható,
-- c) a hivatalvezető összeférhetetlenségének megállapításával,
-- d) a hivatalvezető álláshelyének elvonásával, visszavonásával vagy megszüntetésével.
+- a) a járási megbízott halálával,
+- b) ha a járási megbízott az országgyűlési képviselők választásán már nem választható,
+- c) a járási megbízott összeférhetetlenségének megállapításával,
+- d) a járási megbízott álláshelyének elvonásával, visszavonásával vagy megszüntetésével.
 
-(2) A hivatalvezető kormányzati szolgálati jogviszonya megszüntethető:
+(2) A járási megbízott kormányzati szolgálati jogviszonya megszüntethető:
 
-- a) a hivatalvezető lemondásával,
-- b) a hivatalvezető felmentésével,
+- a) a járási megbízott lemondásával,
+- b) a járási megbízott felmentésével,
 - c) a felek közös megegyezésével.
 
-#### 259. § [A hivatalvezető illetménye]
+#### 259. § [A járási megbízott illetménye]
 
-A hivatalvezető illetményét a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter – tekintettel az adott járás, járási hivatal adottságaira, így különösen a járás lakosságszámára, a járási hivatal szervezetére, feladatára és állományára – állapítja meg azzal, hogy a havi illetmény megegyezik a minisztériumi főosztályvezetői illetménnyel.
+A járási megbízott illetményét a kormánymegbízott javaslatára a kormányhivatal irányítására kormányrendeletben kijelölt miniszter – tekintettel az adott járás, járási hivatal adottságaira, így különösen a járás lakosságszámára, a járási hivatal szervezetére, feladatára és állományára – állapítja meg azzal, hogy a havi illetmény megegyezik a minisztériumi főosztályvezetői illetménnyel.
 
-#### 260. § [A hivatalvezető-helyettes kinevezése]
+#### 260. § [A járásimegbízott-helyettes kinevezése]
 
-(1) A hivatalvezető-helyettest a hivatalvezető javaslatára a kormánymegbízott nevezi ki és szünteti meg a jogviszonyát.
+(1) A járásimegbízott-helyettest a járási megbízott javaslatára a kormánymegbízott nevezi ki és szünteti meg a jogviszonyát.
 
 (2)
 
-#### 261. § [A hivatalvezető-helyettes feletti munkáltatói jogok gyakorlása]
+#### 261. § [A járásimegbízott-helyettes feletti munkáltatói jogok gyakorlása]
 
-A hivatalvezető-helyettes felett – a kinevezés, a jogviszony-megszüntetés, a fegyelmi eljárás megindítása, valamint a fegyelmi büntetés kiszabása kivételével – a munkáltatói jogokat a hivatalvezető gyakorolja.
+A járásimegbízott-helyettes felett – a kinevezés, a jogviszony-megszüntetés, a fegyelmi eljárás megindítása, valamint a fegyelmi büntetés kiszabása kivételével – a munkáltatói jogokat a járási megbízott gyakorolja.
 
-#### 262. § [A hivatalvezető-helyettes illetménye]
+#### 262. § [A járásimegbízott-helyettes illetménye]
 
-A hivatalvezető-helyettes illetményét a hivatalvezető javaslatára a kormánymegbízott – tekintettel az adott járás, járási hivatal adottságaira, így különösen a járás lakosságszámára, a járási hivatal szervezetére, feladatára és állományára – minisztériumi osztályvezető illetményének megfelelő összegben állapítja meg.
+A járásimegbízott-helyettes illetményét a járási megbízott javaslatára a kormánymegbízott – tekintettel az adott járás, járási hivatal adottságaira, így különösen a járás lakosságszámára, a járási hivatal szervezetére, feladatára és állományára – minisztériumi osztályvezető illetményének megfelelő összegben állapítja meg.
 
-#### 262/A. § [A hivatalvezető-helyettes szabadsága]
+#### 262/A. § [A járásimegbízott-helyettes szabadsága]
 
-A hivatalvezető-helyettes vezetői pótszabadsága megegyezik az osztályvezető vezetői pótszabadságával.
+A járásimegbízott-helyettes vezetői pótszabadsága megegyezik az osztályvezető vezetői pótszabadságával.
 
 #### 263. § [A főosztályvezető és az osztályvezető kinevezése]
 
@@ -5358,13 +5318,13 @@ illetménynek megfelelő összeg.
 
 (2) Felhatalmazást kap a Kormány, hogy rendeletben határozza meg
 
-- 1. a kormányhivatalok feladat- és hatáskörére, szervezetére, működésére és ellenőrzésére vonatkozó részletes szabályokat;
+- 1.
 - 2. a kormányhivatal, valamint a járási hivatalok irányításának, a szakmai irányító miniszter, a Kormány tagjainak feladat- és hatásköréről szóló kormányrendeletben meghatározott rendelkezéstől eltérő szakmai irányító miniszter, valamint más szervek irányításban való közreműködésének részletes szabályait;
-- 3. a kormányhivatalra vonatkozó gazdálkodási szabályokat;
+- 3.
 - 4. a járási hivatalok – kivéve a fővárosi kerületi hivatalok – székhelyeit, illetékességi területét, Pest megyében a megyeszékhely járási hivatal feladatait ellátó járási hivatalt, a fővárosban a megyeszékhely járási hivatal feladatait ellátó kerületi hivatalt;
 - 5. a járási hivatalok feladat- és hatásköreit, a kormányablakok illetékességi területét és működésük szabályait;
-- 6. a kormányablakkal összefüggő feladatokat ellátó személyek kiválasztásának és képzésének szabályait;
-- 7. a járási hivatal egyszerűsített hatósági ellenőrzésére vonatkozó eljárási szabályokat.
+- 6.
+- 7.
 
 (3) Felhatalmazást kap a Kormány, hogy rendeletben határozza meg
 
@@ -5434,7 +5394,7 @@ illetménynek megfelelő összeg.
 
 (9) Felhatalmazást kap a miniszterelnök, illetve az ügyvezető miniszterelnök, hogy rendeletben jelölje ki a miniszter hatáskörét gyakorló más minisztert, valamint irányítási jogkörrel ruházza fel a miniszterelnöki biztost.
 
-(10) Felhatalmazást kap a kormányhivatal irányítására rendeletben kijelölt miniszter, hogy rendeletben határozza meg a kormányablakok és az okmányirodák működésének személyi és technikai feltételeit.
+(10)
 
 (11) Felhatalmazást kap az igazságügyért felelős miniszter, hogy a pártfogó felügyelői, jogi segítségnyújtó és áldozatsegítő szolgálatként, valamint kárpótlási hatóságként kijelölt szervnél működő pártfogó felügyelő, kormánytisztviselő ügyviteli vizsgájának szabályait rendeletben állapítsa meg.
 
@@ -5444,7 +5404,7 @@ illetménynek megfelelő összeg.
 
 (14) Felhatalmazást kap a Kormány, hogy rendeletben határozza meg a 296. § (8) bekezdése szerinti jövedelem számításának módját.
 
-(15) Felhatalmazást kap a Kormány, hogy rendeletben határozza meg a hatóság egészeként kizárt járási (fővárosi kerületi) hivatal helyett eljáró másik járási (fővárosi kerületi) hivatalt, illetve a hatóság egészeként kizárt fővárosi és megyei kormányhivatal helyett eljáró másik fővárosi és megyei kormányhivatalt.
+(15)
 
 (16) Felhatalmazást kap az igazságügyért felelős miniszter, hogy rendeletben határozza meg a pártfogó felügyelői feladatokat ellátó kormánytisztviselők igazolványa kiadására vonatkozó részletes szabályokat.
 

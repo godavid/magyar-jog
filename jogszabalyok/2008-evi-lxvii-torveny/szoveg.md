@@ -26,6 +26,8 @@ a távhőszolgáltatás versenyképesebbé tételéről
 
 (2) A jövedelemadó-kötelezettséget a külföldi vállalkozó kizárólag a belföldi telephelye útján végzett tevékenysége alapján állapítja meg.
 
+(3) A jövedelemadó kötelezettség a jövedelemadó-köteles tevékenység megkezdésétől annak befejezéséig tart.
+
 ### Az adókötelezettség
 
 5. § (1) A jövedelemadóból származó bevétel a központi költségvetést illeti meg.
@@ -46,6 +48,8 @@ a távhőszolgáltatás versenyképesebbé tételéről
 - f) a forintról devizára, devizáról forintra vagy devizáról más devizára való áttérés során a tőketartalék növeléseként elszámolt átszámítási különbözetek összege az áttérést követő adóévben,
 - g) az adóellenőrzés, önellenőrzés során megállapított, adóévi költségként, ráfordításként vagy adóévi nettó árbevétel, bevétel, aktivált saját teljesítmény csökkentéseként elszámolt összeg,
 - h) a várható kötelezettségekre és a jövőbeni költségekre képzett céltartalék, céltartalékot növelő összeg következtében az adóévben elszámolt ráfordítás.
+- i) az adóévben a tulajdoni részesedésre az adóévi adózás előtti eredmény terhére elszámolt értékvesztés összege, feltéve, hogy az elszámolt értékvesztés e § más rendelkezése szerint nem növelte az adóalapot,
+- j) annak az összegnek az üzemi (üzleti) tevékenység eredményének 10 százaléka és az 1 milliárd forint közül a nagyobbat meghaladó része, amellyel a kapott kölcsönre, a zárt körben forgalomba hozott hitelviszonyt megtestesítő értékpapír miatt fennálló tartozásra és a váltótartozásra (kivéve a szállítói tartozás kiegyenlítése miatt fennálló váltótartozást), valamint minden más, a mérlegben kimutatott kölcsönnek, hitelviszonyt megtestesítő értékpapírnak, illetve váltótartozásnak nem minősülő kötelezettségre tekintettel az adózás előtti eredmény terhére fizetendő (fizetett) kamat és kamatjellegű ráfordítás – ráfordításként, eszköz bekerülési értéke részeként elszámolt – összege, ideértve az említett kötelezettségek kapcsán a (8) bekezdés alapján adóalap-módosító tételként elszámolt összeget is, meghaladja az adott kölcsönre, a zárt körben forgalomba hozott hitelviszonyt megtestesítő értékpapír miatt fennálló követelésre és a váltókövetelésre (kivéve a vevői tartozás kiegyenlítése miatt fennálló váltókövetelést), valamint minden más, a mérlegben kimutatott kölcsönnek, hitelviszonyt megtestesítő értékpapírnak, illetve váltótartozásnak nem minősülő eszközre tekintettel az adózás előtti eredmény javára kapott (járó) kamat és kamatjellegű bevétel összegét, ideértve az említett eszközök kapcsán a (8) bekezdés alapján adóalap-módosító tételként elszámolt összeget is.
 
 (3) Csökkentő tételek:
 
@@ -62,6 +66,8 @@ a távhőszolgáltatás versenyképesebbé tételéről
 - k) a kisajátítás, valamint a kisajátítási tervben szereplő ingatlanra megkötött adásvétel során kapott ellenérték és az érintett eszköz könyv szerinti értéke közötti pozitív különbözet az adózás előtti eredményben való megjelenése adóévében,
 - l) az adózó választása szerint az elektromos töltőállomás bekerülési értéke a beruházás befejezésének adóévében, figyelemmel a (14)–(16) bekezdésekre.
 - m) a korábbi adóévek negatív adóalapjából – a (18) és (19) bekezdésben foglaltakat figyelembe véve – az adózó döntése szerinti összeg.
+- n) az adóévben a tulajdoni részesedésre visszaírt értékvesztés, ha azt az adózó korábban a (2) bekezdés i) pontja alapján adózás előtti eredményt növelő tételként vette számításba, amelyet az erre vonatkozó adóbevallással és az azt alátámasztó kimutatásokkal igazol,
+- o) a tulajdoni részesedésnek a könyvekből történő kivezetésekor a megelőző adóévekben a (2) bekezdés i) pontja alapján az adózás előtti eredmény növeléseként elszámolt – az adóbevallásokkal és az azt alátámasztó kimutatásokkal igazolt – összegből az a rész, amellyel az adózó még nem csökkentette az adózás előtti eredményét.
 
 (4) Kedvezményezett átalakulás esetén a jogelőd, illetve a jogutód – választása szerint – nem alkalmazza a (2) bekezdés c) pontját, feltéve, hogy a jogutód létesítő okirata tartalmazza a (6) bekezdésben foglaltak alkalmazására vonatkozó kötelezettségvállalást.
 
@@ -77,7 +83,7 @@ a távhőszolgáltatás versenyképesebbé tételéről
 
 (10) A (9) bekezdés szerinti összeget a jövedelem jogcíme szerint és forrásállamonként külön-külön kell meghatározni. Az egyes jövedelmek alapján levont jövedelemadó nem haladhatja meg az adott jövedelemre jutó jövedelemadót, de legfeljebb a külföldön fizetett (fizetendő), illetve a nemzetközi szerződés alapján külföldön érvényesíthető adó közül a kisebb összeget.
 
-(11) A több engedéllyel rendelkező, illetve a jövedelemadó-köteles tevékenységen kívüli tevékenységet végző adóalanynál az adóalap az e § alapján meghatározott összegnek az arányos része figyelemmel a (11a)–(11b) bekezdésben foglaltakra. Az arányt a jövedelemadó-köteles tevékenységek beszámolóban kimutatott vagy a könyvviteli zárlat alapján megállapított árbevételének az adóalany összes árbevételének százalékában (két tizedesjegyre) számítva kell meghatározni.
+(11) A több engedéllyel rendelkező, illetve a jövedelemadó-köteles tevékenységen kívüli tevékenységet végző adóalanynál az adóalap az e § alapján meghatározott összegnek az arányos része figyelemmel a (11a)–(11c) bekezdésben foglaltakra. Az arányt a jövedelemadó-köteles tevékenységek beszámolóban kimutatott vagy a könyvviteli zárlat alapján megállapított árbevételének az adóalany összes árbevételének százalékában (két tizedesjegyre) számítva kell meghatározni.
 
 (11a) Az a kőolajterméket értékesítő kereskedő, amely általa külföldről beszerzett kőolajterméket értékesít Magyarországon, a vásárolt kőolajtermék értékesítésének árbevételét a (11) bekezdés alkalmazásában olyan arányban osztja meg a belföldről és a külföldről beszerzett kőolajtermék értékesítéséből származó árbevételre, amilyen arányt az összes, áruként beszerzett kőolajtermék beszerzési értékén belül a belföldről és a külföldről áruként beszerzett, és Magyarországon értékesített kőolajtermék értéke képvisel.
 
@@ -87,6 +93,8 @@ a távhőszolgáltatás versenyképesebbé tételéről
 - b) az áruként beszerzett összes kőolajtermék beszerzési értékét,
 - c) a belföldről áruként beszerzett kőolajtermékek beszerzési értékét és
 - d) a külföldről áruként beszerzett kőolajtermékek beszerzési értékét.
+
+(11c) A jövedelemadó-köteles tevékenységet az adóév során kezdő vagy befejező adóalanynak a (11) bekezdés szerinti arányt a jövedelemadó-köteles árbevételének az összes árbevétele százalékában (két tizedesjegyre) számítva, a jövedelemadó-köteles tevékenység időszakára vonatkozóan, könyvviteli zárlat alapján kell meghatároznia.
 
 (12) Abban az esetben, ha a részesedés nyilvántartásból történő kivezetése újabb kedvezményezett átalakulás vagy kedvezményezett részesedéscsere következtében történő részesedésszerzés miatt következik be, az adózónak nem kell a (2) bekezdés d) és e) pontjában foglaltakat alkalmaznia. Az utóbbi részesedés szerzésére tekintettel adózás előtti eredmény csökkentésként számításba vett összegként kell azonban figyelembe vennie a korábbi kedvezményezett átalakulás vagy kedvezményezett részesedéscsere alapján érvényesített adózás előtti eredménycsökkentésből azt a részt, amelyet növelésként még nem vett számításba.
 
@@ -155,7 +163,9 @@ a távhőszolgáltatás versenyképesebbé tételéről
 
 ### A jövedelemadó, jövedelemadó-előleg bevallása, megfizetése
 
-8. § (1) A fizetendő jövedelemadót – az adóévben megfizetett jövedelemadó-előlegek beszámításával –, valamint a jövedelemadó-előleget az adóigazgatási rendtartásról szóló törvényben és az adózás rendjéről szóló törvényben a társasági adóra előírt határidőben kell megállapítani, bevallani és megfizetni, illetve ettől az időponttól lehet visszaigényelni.
+8. § (1) A fizetendő jövedelemadót – az adóévben megfizetett jövedelemadó-előlegek beszámításával –, valamint a jövedelemadó-előleget az adóigazgatási rendtartásról szóló törvényben és az adózás rendjéről szóló törvényben a társasági adóra előírt határidőben kell megállapítani, bevallani és megfizetni, illetve ettől az időponttól lehet visszaigényelni figyelemmel az (1a)–(8) bekezdésben foglaltakra is.
+
+(1a) A jövedelemadó-köteles tevékenységét az adóév közben befejező adóalanynak a fizetendő jövedelemadót – az (1) bekezdéstől eltérően – a jövedelemadó-köteles tevékenység befejezésének napjától számított 30 napon belül kell megállapítania, bevallania és megfizetnie, illetve ettől az időponttól lehet visszaigényelnie.
 
 (2) Az adóalanynak – a (4)–(5) bekezdésben foglaltak kivételével – az adóbevallással egyidejűleg az adóbevallás esedékességét követő második naptári hónap első napjával kezdődő 12 hónapos időszakra jövedelemadó-előleget kell bevallania az esedékességi időre eső összeg feltüntetésével. Nem lehet jövedelemadó-előleget bevallani arra a naptári hónapra, negyedévre, a negyedév azon naptári hónapjára, amelyre az adóalany már vallott be adóelőleget.
 
@@ -177,7 +187,7 @@ a távhőszolgáltatás versenyképesebbé tételéről
 
 (7a)
 
-(8) Nem kell a (2)–(6) bekezdés rendelkezéseit alkalmaznia az adóalanynak megszűnésekor, valamint, ha adóbevallást a cégbejegyzési eljárás befejezése miatt ad be.
+(8) Nem kell a (2)–(6) bekezdés rendelkezéseit alkalmaznia az adóalanynak megszűnésekor, a jövedelemadó-köteles tevékenysége befejezésekor, valamint, ha adóbevallást a cégbejegyzési eljárás befejezése miatt ad be.
 
 ### Vegyes rendelkezések
 
@@ -194,6 +204,10 @@ a távhőszolgáltatás versenyképesebbé tételéről
 (6) Felhatalmazást kap az energiapolitikáért felelős miniszter, hogy a Hivatal javaslatának figyelembevételével rendeletben szabályozza az energetikai fejlesztésre irányuló beruházás vonatkozásában teljesítendő szakmai indikátorokat.
 
 (7) Felhatalmazást kap a Hivatal elnöke, hogy rendeletben határozza meg az energetikai fejlesztésre irányuló beruházás vonatkozásában teljesítendő szakmai indikátorok teljesülésének ellenőrzéséhez szükséges adatszolgáltatás tartalmát, formáját.
+
+(8) A Tao. tv. szerinti nagyvállalat az adókötelezettsége megállapításakor köteles a Tao. tv. II/B. Fejezetében és 23/A. §-ában foglaltakat megfelelően alkalmazni.
+
+(9) A Tao. tv. szerinti nagyvállalat az adókötelezettsége megállapításakor a Tao. tv. 23/A. §-a szerinti korlátot úgy alkalmazza, hogy a 6. § (3) bekezdés l) pontja és a 7. § szerinti kedvezményekre, valamint a Tao. tv. 23/A. § (1) bekezdésében felsorolt kedvezményekre együttesen veszi figyelembe.
 
 ### Fogalmak
 
@@ -401,3 +415,5 @@ e) az 57. § (3) bekezdése szerinti eljárásban kötelezően benyújtandó ada
 (20) E törvénynek a légitársaságok hozzájárulásáról és egyes adótörvények módosításáról szóló 2023. évi LIX. törvénnyel megállapított 6. § (11a) és (11b) bekezdését az adóalany első alkalommal a 2023. adóévi adókötelezettségére alkalmazza.
 
 (21) A vállalkozások adóterheit csökkentő intézkedésekről szóló 2025. évi LXXXIV. törvénnyel megállapított 7/A. § szerinti adókedvezmény első alkalommal a 2026. adóévre és a 2025. december 31-ét követően megkezdett beruházásokra alkalmazható.
+
+(22) A 8. § (3) bekezdésében foglaltaktól eltérően az adóalany 2027. adóévre vonatkozó adóelőleg-kötelezettsége a 8. § (3) bekezdés szerint meghatározott összeg, de legalább a 2027. adóévi várható adó összege. A 2027. adóévi várható adó összegét az adóalanynak hitelt érdemlő módon alá kell támasztania. Amennyiben a 2027. adóév adott negyedévére eső jövedelemadó-előleg nem éri el a 2027. adóévi várható adó 25 százalékát, a különbözetet negyedévente a 2027. adóév negyedik hónapjának 20., hetedik hónapjának 20., tizedik hónapjának 20. és tizenkettedik hónapjának 20. napjáig kell megállapítani, külön nyomtatványon bevallani és megfizetni.

@@ -22,6 +22,14 @@
     {
       "datum": "2025-10-28",
       "verzio": 24
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 25,
+      "modositok": [
+        "2024. évi XCI. törvény",
+        "2026. évi CI. törvény"
+      ]
     }
   ]
 }

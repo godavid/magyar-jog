@@ -12,15 +12,31 @@ egyes társadalmi és kulturális tárgyú törvények módosításáról
 
 [5] A fenti célok érdekében az Országgyűlés a következő törvényt alkotja:
 
-#### 1.
+#### 1. A Nemzeti Kulturális Alapról szóló 1993. évi XXIII. törvény módosítása
 
-#### 1. §
+1. § A Nemzeti Kulturális Alapról szóló 1993. évi XXIII. törvény (a továbbiakban: NKA tv.) 1. § (3) bekezdése helyébe a következő rendelkezés lép:
 
-#### 2. §
+„(3) Az Alap alelnökét a miniszter nevezi ki legfeljebb négyévi időtartamra.”
 
-#### 3. §
+2. § Az NKA tv. 2. § (1)–(4b) bekezdése helyébe a következő rendelkezések lépnek:
 
-#### 4. §
+„(1) Az Alap céljainak megvalósulása érdekében a miniszter elvi, irányító és koordináló döntések meghozatalára Nemzeti Kulturális Alap Bizottságot (a továbbiakban: Bizottság) létesít. A Bizottság az Alap elnökéből, az Alap alelnökéből és tagokból áll. A Bizottság tagjainak felét a miniszter saját hatáskörében, másik felét pedig az érintett szakmai szervezetek javaslata alapján bízza meg.
+
+(2) A Bizottság a miniszter által jóváhagyott éves munkaterv alapján látja el feladatát.
+
+(3) A miniszter az Alap forrásainak felhasználására állandó szakmai kollégiumokat hoz létre és kinevezi azok tagjait és vezetőit. Az állandó szakmai kollégiumok hatáskörébe nem tartozó igények elbírálására a miniszter ideiglenes szakmai kollégiumot is létrehozhat.
+
+(4) A miniszter az előadó-művészeti, ismeretterjesztési, könyvkiadási és szépirodalmi főtematikájú, valamint a vizuális művészetekkel foglalkozó állandó szakmai kollégiumok tagjainak negyedét saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, negyedét az érintett jogkezelők, felét pedig az érintett szakmai szervezetek delegálják.
+
+(4a) A (4) bekezdésben meghatározott állandó szakmai kollégiumokon túl a további állandó szakmai kollégiumok tagjainak felét a miniszter saját hatáskörben kéri fel az érintett szakmai szervezetek véleményének meghallgatása után, másik felét pedig az érintett szakmai szervezetek delegálják. Az ideiglenes szakmai kollégium tagjainak kinevezésénél a miniszter – Nemzeti Kulturális Alapról szóló 1993. évi XXIII. törvény végrehajtásáról szóló miniszteri rendeletben meghatározottak szerint – ezektől a feltételektől eltérhet.
+
+(4b) A (4) bekezdésben meghatározott jogkezelőkön a szerzői jogok és a szerzői joghoz kapcsolódó jogok közös kezeléséről szóló 2016. évi XCIII. törvény szerinti közös jogkezelő szervezetet, továbbá független jogkezelő szervezetet kell érteni.”
+
+3. § Az NKA tv. 9. § (3) bekezdése helyébe a következő rendelkezés lép:
+
+„(3) Az (1) és (2) bekezdés szerinti megosztás arányairól, valamint a támogatás összegének a kollégiumok közötti felosztásáról a Bizottság a miniszter egyetértésével dönt.”
+
+4. § Hatályát veszti az NKA tv. 9/A. §-a.
 
 #### 2. Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról szóló 2011. évi CLXXV. törvény módosítása
 

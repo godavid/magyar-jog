@@ -396,7 +396,7 @@ figyelemfelhívás.
 
 (5) A közérdekű közlemény közzétételéért a médiaszolgáltató ellenszolgáltatást nem kérhet.
 
-(6) A közszolgálati, a közösségi és a jelentős befolyásoló erejű médiaszolgáltató köteles közzétenni a hivatásos katasztrófavédelmi szerv közérdekű közleményét, amennyiben az az emberi életet vagy vagyonbiztonságot veszélyeztető vagy károsító események várható bekövetkezéséről, a már bekövetkezett ilyen események következményeinek enyhítéséről, elvégzendő feladatokról tájékoztat. A közzétételre a médiaszolgáltató legnagyobb éves átlagos közönségaránnyal rendelkező médiaszolgáltatásában, és – a 36. § (6) bekezdésben foglalt esetet kivéve – a médiaszolgáltató által meghatározott módon kerül sor. A közzétételi kötelezettség ezen események helyszíne szerinti vételkörzetben működő helyi médiaszolgáltatás médiaszolgáltatóját is terheli.
+(6) A közszolgálati, a közösségi és a jelentős befolyásoló erejű médiaszolgáltató köteles közzétenni a hivatásos tűzoltó és polgári védelmi szerv közérdekű közleményét, amennyiben az az emberi életet vagy vagyonbiztonságot veszélyeztető vagy károsító események várható bekövetkezéséről, a már bekövetkezett ilyen események következményeinek enyhítéséről, elvégzendő feladatokról tájékoztat. A közzétételre a médiaszolgáltató legnagyobb éves átlagos közönségaránnyal rendelkező médiaszolgáltatásában, és – a 36. § (6) bekezdésben foglalt esetet kivéve – a médiaszolgáltató által meghatározott módon kerül sor. A közzétételi kötelezettség ezen események helyszíne szerinti vételkörzetben működő helyi médiaszolgáltatás médiaszolgáltatóját is terheli.
 
 (7) A közérdekű közlemény időtartama az egy percet nem haladhatja meg. E korlátozás nem vonatkozik a 15. §, illetve a (6) bekezdés szerinti közérdekű közleményre.
 
@@ -3510,7 +3510,7 @@ e) azon mű, amely az Európai Unió és harmadik országok között az audioviz
 
 15. Helyi médiaszolgáltatás: az a médiaszolgáltatás, amelynek vételkörzetében éves átlagban legfeljebb százezer lakos vagy egy városon belül legfeljebb ötszázezer lakos él.
 
-16. Hivatásos katasztrófavédelmi szerv: a katasztrófavédelem megvalósításában részt vevő, államigazgatási feladatot is ellátó rendvédelmi szerv.
+16. Hivatásos tűzoltó és polgári védelmi szerv: a katasztrófák elleni védekezés megvalósításában részt vevő, államigazgatási feladatot is ellátó rendvédelmi szerv.
 
 17. Hírműsorszám: időtartamának legalább kilencven százalékában a magyarországi és a nemzetközi közélet aktuális eseményeivel – ide nem értve a közlekedési híreket, az időjárás-jelentést és a sporthíreket – foglalkozó műsorszám.
 

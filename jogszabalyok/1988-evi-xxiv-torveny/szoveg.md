@@ -31,7 +31,7 @@ A nemzetközi gazdasági együttműködés fejlesztése, különösen a külföl
 
 (2) Az (1) bekezdést nem kell alkalmazni a következő gazdasági tevékenységekre, ha a külföldi a tevékenység végzéséhez belföldön alkalmazottat nem foglalkoztat, ideértve a külföldön foglalkoztatott alkalmazott vagy megbízott Magyarországra történő kirendelését vagy kiküldését is:
 
-- a) nevelési-oktatási intézménynél, szakképzési intézménynél, felsőoktatási intézménynél, valamint a HUN-REN Magyar Kutatási Hálózatnál oktatási, kutatási tevékenység,
+- a) nevelési-oktatási intézménynél, szakképzési intézménynél, felsőoktatási intézménynél, valamint a Magyar Tudományos Akadémia Kutatóhálózatnál oktatási, kutatási tevékenység,
 - b) előadó-művészi tevékenység,
 - c) hivatásos sportolói tevékenység,
 - d) olyan tevékenység, amely a külföldi által külföldön megszerzett belföldön lévő termék értékesítésére, illetve szolgáltatás nyújtására korlátozódik, ha ez személyes jelenlét nélkül, és az általa külföldön kibocsátott kereskedelmi kártya felhasználásával történik, és

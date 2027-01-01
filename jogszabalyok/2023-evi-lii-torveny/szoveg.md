@@ -81,7 +81,7 @@ hozzátartozójának, vagy a foglalkoztatotti jogviszonyban álló személlyel k
 - 14. kötelező orvosi vizsgálat: az az orvosi vizsgálat, amelyen a köznevelési foglalkoztatotti jogviszonyban állónak jogszabály előírása alapján részt kell vennie, továbbá a várandós állapotra tekintettel előírt orvosi vizsgálat,
 - 15. köznevelési dolgozó: a köznevelési foglalkoztatotti jogviszony hatálya alá nem tartozó nevelést-oktatást, óvodában nevelést közvetlenül segítő munkakörben foglalkoztatott munkavállaló és a gazdasági, ügyviteli, műszaki, kisegítő munkakörben foglalkoztatott munkavállaló,
 - 16. köznevelésben foglalkoztatott: a köznevelési foglalkoztatotti jogviszonyban álló és a köznevelési dolgozó;
-- 16a. köznevelésért felelős miniszter által előírt képzés: az Nkt. szerinti, a pedagógus továbbképzésen kívül a köznevelésért felelős miniszter rendeletében előírt képzés,
+- 16a.
 - 17. köznevelési foglalkoztatotti jogviszonyban álló: a pedagógus és a nevelést és oktatást, óvodában a nevelést közvetlenül segítő, a 25. pont a)–j) alpontjában meghatározott munkakört betöltő személy,
 - 18. levonásmentes munkabérrész: a bírósági végrehajtásról szóló törvény alapján teljesíthető levonások után fennmaradó munkabérrész,
 - 19. megváltozott munkaképességű személy: a rehabilitációs hatóság vagy jogelődjei által végzett hatályos minősítés alapján az
@@ -114,7 +114,7 @@ hozzátartozójának, vagy a foglalkoztatotti jogviszonyban álló személlyel k
   - c) egyházi jogi személytől egyházi, felekezeti nyugdíjban részesül,
   - d) öregségi, munkaképtelenségi járadékban részesül, vagy
   - e) növelt összegű öregségi, munkaképtelenségi járadékban részesül,
-- 27. oktatási központ: a köznevelésért felelős miniszter egyes köznevelési fenntartói feladatkörébe tartozó feladatainak ellátására kijelölt szerv,
+- 27.
 - 28. óraadó: az Nkt.-ban ekként meghatározott pedagógus, oktató,
 - 29. pedagógus: ha jogszabály eltérően nem rendelkezik, a Kormány rendeletében meghatározott pedagógus-munkakört betöltő személy,
 - 29a. pedagógus továbbképzés: a pedagógus továbbképzés rendszeréről szóló jogszabályban meghatározott továbbképzés,
@@ -133,11 +133,11 @@ hozzátartozójának, vagy a foglalkoztatotti jogviszonyban álló személlyel k
 
 látható el.
 
-(2) Idegen nyelven folytatott nevelő-oktató munka ellátása érdekében anyanyelvi tanár, lektor nemzetközi szerződés vagy tárcaközi megállapodás alapján, Magyarországon tevékenykedő szervezettel létesített munkaviszonyban történő kirendeléssel is foglalkoztatható.
+(2) Idegen nyelven folytatott nevelő-oktató munka ellátása érdekében anyanyelvi közismereti, szakmai tanár, tanító, lektor (a továbbiakban együtt: anyanyelvi tanár) nemzetközi szerződés vagy tárcaközi megállapodás alapján, Magyarországon tevékenykedő szervezettel létesített munkaviszonyban történő kirendeléssel is foglalkoztatható.
 
 (3) A köznevelésért felelős miniszter kérelemre igazolást állít ki arról, hogy a kérelmező törvénnyel vagy kormányrendelettel kihirdetett nemzetközi szerződés vagy a külföldi társtárcákkal kötött megállapodás keretében idegen nyelven folytatott nevelési, oktatási tevékenység ellátására anyanyelvi tanárként érkezik Magyarországra, és ezért mentesül a külföldi bizonyítványok és oklevelek elismeréséről szóló 2001. évi C. törvényben szabályozott elismerési eljárás alól. Az elismerési eljárás alóli mentesítés a miniszter által kiállított igazolásban megjelölt időtartamra, összesen legfeljebb öt tanévre szól.
 
-(4) A (3) bekezdés szerinti anyanyelvi tanárral létesített óraadói megbízási jogviszonyra nem kell alkalmazni az Nkt. 4. § 21. pontjában az óraszámra vonatkozóan meghatározott korlátozást.
+(4) A (2) bekezdés szerinti anyanyelvi tanárral létesített óraadói megbízási jogviszonyra nem kell alkalmazni az Nkt. 4. § 21. pontjában az óraszámra vonatkozóan meghatározott korlátozást.
 
 (5) Az anyanyelvi tanárt küldő állam, vagy a külföldi társtárcákkal kötött megállapodás alapján nevesített közvetítő szervezet igazolást állít ki arról, hogy az anyanyelvi tanár a küldő országban, az alap- és középfokú oktatásban pedagógus-munkakör betöltésére jogosító felsőfokú oklevéllel rendelkezik.
 
@@ -160,6 +160,8 @@ látható el.
 (2) A jogok gyakorlása és a kötelezettségek teljesítése során a jóhiszeműség és a tisztesség elvének megfelelően kell eljárni, továbbá kölcsönösen együtt kell működni, és nem lehet olyan magatartást tanúsítani, amely a másik fél jogát, jogos érdekét sérti. A jóhiszeműség és tisztesség követelményét sérti az is, akinek joggyakorlása szemben áll olyan korábbi magatartásával, amelyben a másik fél okkal bízhatott.
 
 (3) Az e törvény hatálya alá tartozó szervek és személyek kötelesek egymást minden olyan tényről, adatról, körülményről vagy ezek változásáról tájékoztatni, amely a köznevelési foglalkoztatotti jogviszony létesítése, valamint az e törvényben meghatározott jogok gyakorlása és a kötelezettségek teljesítése szempontjából lényeges.
+
+(4) A munkáltató a pedagógus- vagy a nevelő-oktató munkát közvetlenül segítő munkakörben foglalkoztatott személy érdekeit a köznevelés folyamatos biztosításával összefüggő érdekre is tekintettel, a méltányos mérlegelés alapján köteles figyelembe venni, a teljesítés módjának egyoldalú meghatározása a köznevelésben foglalkoztatottnak aránytalan sérelmet nem okozhat.
 
 #### 7. § [Joggal való visszaélés tilalma]
 
@@ -185,7 +187,7 @@ látható el.
 
 #### 9. § [Személyes adatok kezelése]
 
-(1) A munkáltató a köznevelési foglalkoztatotti jogviszonyban állótól olyan a foglalkoztatotti alapnyilvántartás adatkörébe tartozó nyilatkozat megtételét vagy személyes adat közlését követelheti, amely a köznevelési foglalkoztatotti jogviszony létesítése, teljesítése, megszűnése, megszüntetése vagy e törvényből származó igény érvényesítése szempontjából szükséges.
+(1) A munkáltató a köznevelési foglalkoztatotti jogviszonyban állótól olyan a foglalkoztatotti alapnyilvántartás adatkörébe tartozó vagy egyébként jogszabály által előírt nyilatkozat megtételét vagy személyes adat közlését követelheti, amely a köznevelési foglalkoztatotti jogviszony létesítése, teljesítése, megszűnése, megszüntetése vagy e törvényből származó igény érvényesítése szempontjából szükséges.
 
 (2) Az (1) bekezdés alapján közokirat vagy teljes bizonyító erejű magánokirat bemutatása követelhető.
 
@@ -489,6 +491,24 @@ személlyel létesíthető.
 
 (15) A vezetői programmal kapcsolatosan – az e törvény alapján véleményezésre jogosultak által – kialakított vélemény és a vélemény kialakításával kapcsolatos szavazás eredménye – ha a Magyarország helyi önkormányzatairól szóló törvény eltérően nem rendelkezik – közérdekből nyilvános adat, amelyet a köznevelési intézmény a honlapján, ennek hiányában a helyben szokásos módon nyilvánosságra hoz.
 
+(16) A fenntartó a köznevelési intézmény igazgatójának megbízásával és megbízásának nem azonnali hatályú visszavonásával összefüggő döntése vagy véleményének kialakítása előtt – amennyiben a megbízás pályázat útján kerül vagy került betöltésre – kikéri
+
+- a) az óvodaszék, az iskolaszék,
+- b) a szülői szervezet,
+- c) az iskolai diákönkormányzat,
+- d) a nemzetiségi nevelés-oktatásban részt vevő intézmény esetén – ha nem rendelkezik egyetértési joggal – a települési nemzetiségi önkormányzat, ennek hiányában az érintett országos nemzetiségi önkormányzat, valamint
+- e) – kizárólag állami fenntartású intézmény esetében – a települési önkormányzat
+
+véleményét.
+
+(17) Ha egy településen egyetlen nevelési-oktatási intézmény lát el köznevelési alapfeladatot, a nevelési-oktatási intézmény igazgatójának megbízásakor a fenntartó biztosítja a (16) bekezdés szerinti véleményezési jogot a települési önkormányzat részére is.
+
+(18) A (16) bekezdés szerinti igazgatói megbízással kapcsolatos vélemény kialakításához, a pályázó beleegyezése esetén a véleményezési joggal rendelkezőket tájékoztatni kell a pályázó
+
+- a) nevéről,
+- b) korábbi szakmai és vezetői gyakorlatáról, az általa kiemelni kért szakmai eredményeiről,
+- c) által benyújtott vezetői program fő célkitűzéseinek összefoglalójáról.
+
 #### 38. § [Egyházi intézményeknél foglalkoztatottakra vonatkozó sajátos szabályok]
 
 Ha a nevelési-oktatási intézményt egyházi jogi személy vagy a vallási egyesület tartja fenn
@@ -558,10 +578,10 @@ esetén.
 - g) a havi illetményen túli illetményelemekről és az egyéb juttatásról,
 - h) a szabadságnapok számáról, számítási módjáról és kiadásának szabályairól,
 - i) a köznevelési foglalkoztatotti jogviszony megszüntetésével összefüggő szabályokról, különösen a felmentési idő megállapításának szabályairól,
-- j) a kötelező pedagógus továbbképzés és a köznevelésért felelős miniszter által előírt képzés kivételével a munkáltató képzési politikájáról, a munkavállaló által igénybe vehető képzésre fordítható idő tartamáról,
+- j) a kötelező pedagógus továbbképzés kivételével a munkáltató képzési politikájáról, a munkavállaló által igénybe vehető képzésre fordítható idő tartamáról,
 - k) a hatóság megnevezéséről, amely részére a munkáltató a köznevelési foglalkoztatotti jogviszonnyal kapcsolatos közterhet megfizeti,
-- l) arról, hogy a munkáltató kollektív szerződés hatálya alá tartozik-e,
-- m) arról, hogy a köznevelési foglalkoztatotti jogviszonyban álló kötelezően tagja-e a Karnak és
+- l) arról, hogy a munkáltató kollektív szerződés hatálya alá tartozik-e és,
+- m)
 - n) a közlés helyben szokásos módjáról.
 
 (2) Nem terheli a munkáltatót tájékoztatási kötelezettség olyan munkafeltételről, amelyben a felek írásban kifejezetten megállapodtak.
@@ -784,7 +804,7 @@ meghosszabbodik.
 
 (2) A munkáltató köteles a rendkívüli felmentést megindokolni. Az indokolásból a rendkívüli felmentés okának világosan ki kell tűnnie. Vita esetén a rendkívüli felmentés indokának valóságát és okszerűségét a munkáltatónak kell bizonyítania.
 
-(3) A rendkívüli felmentés jogát a munkáltató az annak alapjául szolgáló okról való tudomásszerzéstől számított tizenöt napon belül, bűncselekmény elkövetése esetén a büntethetőség elévüléséig gyakorolhatja. A tudomásszerzés időpontjának – ha a rendkívüli felmentés jogát testület jogosult gyakorolni – azt kell tekinteni, amikor a rendkívüli felmentés okáról a testületet – mint a munkáltatói jogkört gyakorló szervet – tájékoztatják.
+(3) A rendkívüli felmentés jogát a munkáltató az annak alapjául szolgáló okról való tudomásszerzéstől számított tizenöt napon belül, legfeljebb azonban az ok bekövetkeztétől számított egy éven belül, bűncselekmény elkövetése esetén a büntethetőség elévüléséig gyakorolhatja. A tudomásszerzés időpontjának – ha a rendkívüli felmentés jogát testület jogosult gyakorolni – azt kell tekinteni, amikor a rendkívüli felmentés okáról a testületet – mint a munkáltatói jogkört gyakorló szervet – tájékoztatják.
 
 (4) Rendkívüli felmentés esetén
 
@@ -854,7 +874,7 @@ következtében szűnik meg.
 
 időtartamát nem lehet figyelembe venni.
 
-(6) A végkielégítésre való jogosultság szempontjából figyelmen kívül kell hagyni azt az egybefüggően legalább harminc napot meghaladó tartamot, amelyre a köznevelési foglalkoztatotti jogviszonyban állót havi illetmény nem illette meg, kivéve
+(6) A végkielégítésre való jogosultság szempontjából figyelmen kívül kell hagyni azt az egybefüggően harminc napot meghaladó tartamot, amelyre a köznevelési foglalkoztatotti jogviszonyban állót havi illetmény nem illette meg, kivéve
 
 - a) a szülési szabadság, a szülői szabadság és a gyermek ápolása, gondozása céljából igénybe vett fizetés nélküli szabadság,
 - b) a tényleges önkéntes tartalékos katonai szolgálatteljesítés céljából igénybe vett fizetés nélküli szabadság három hónapot meg nem haladó
@@ -884,7 +904,7 @@ távolléti díjának megfelelő összeg.
 - c) a korábbi határozatlan idejű helyett határozott idejű köznevelési foglalkoztatotti jogviszonyt ajánlanak fel, vagy
 - d) az új munkahely és a lakóhely között – tömegközlekedési eszközzel – történő oda- és visszautazás ideje naponta a két órát, vagy 10 éven aluli gyermeket nevelő köznevelési foglalkoztatotti jogviszonyban álló esetében a másfél órát meghaladja, kivéve, ha az utazási idő mértéke a köznevelési foglalkoztatotti jogviszonyában az említett időtartamot elérte.
 
-(11) Ha a köznevelési foglalkoztatotti jogviszonyban állót végkielégítés illeti meg, és a köznevelési foglalkoztatotti jogviszony megszűnését vagy megszüntetését követő 30 napon belül újabb köznevelési foglalkoztatotti jogviszonyt létesít, egyhavi végkielégítésre jogosult, azzal, hogy a részére kifizetett végkielégítés összegének az egyhavi mértéken felüli részét az új köznevelési foglalkoztatotti jogviszony létesítésétől számított 30 napon belül a korábban őt foglalkoztató munkáltató részére köteles visszafizetni.
+(11) Ha a köznevelési foglalkoztatotti jogviszonyban állót végkielégítés illeti meg, és a köznevelési foglalkoztatotti jogviszony megszűnését vagy megszüntetését követő 30 napon belül újabb köznevelési foglalkoztatotti jogviszonyt létesít, egyhavi – vagy a (10) bekezdésben foglaltak alkalmazása esetén ennél kevesebb – végkielégítésre jogosult, azzal, hogy a részére kifizetett végkielégítés összegének az egyhavi mértéken felüli részét az új köznevelési foglalkoztatotti jogviszony létesítésétől számított 30 napon belül a korábban őt foglalkoztató munkáltató részére köteles visszafizetni.
 
 (12) Kollektív szerződés a (7) bekezdésben meghatározott végkielégítés mértékénél magasabb mértékű végkielégítést állapíthat meg, valamint a (10) bekezdésben foglaltaktól a köznevelési foglalkoztatotti jogviszonyban álló javára eltérhet.
 
@@ -994,10 +1014,10 @@ kell tekinteni.
 - a) a megszüntetés a joggal való visszaélés tilalmába, illetve az egyenlő bánásmód követelményébe ütközött,
 - b) a megszüntetés az 51. §-ban meghatározott felmentési védelembe ütközött,
 - c) a munkáltató a választott szakszervezeti tisztségviselő, illetve a munkavédelmi képviselőnek (munkavédelmi bizottság tagjainak) köznevelési foglalkoztatotti jogviszonyát a 147. § (1) bekezdésébe, vagy a munkavédelemről szóló 1993. évi XCIII. törvény 76. § (3) bekezdésébe ütköző módon szüntette meg,
-- d) az elbocsátás fegyelmi büntetés esetén a fegyelmi felelősség nem áll fenn vagy a büntetés nem áll arányban az elkövetett fegyelmi vétség súlyával, vagy
+- d) a köznevelési foglalkoztatotti jogviszony rendkívüli felmentéssel szűnt meg, vagy az elbocsátás fegyelmi büntetés esetén a fegyelmi felelősség nem áll fenn vagy a büntetés nem áll arányban az elkövetett fegyelmi vétség súlyával, vagy
 - e) a köznevelési foglalkoztatotti jogviszonyban álló a jogviszony közös megegyezéssel történő megszüntetését, vagy az erre irányuló saját jognyilatkozatát sikerrel támadta meg.
 
-(2) A köznevelési foglalkoztatotti jogviszony jogellenes megszüntetése esetén, ha a jogviszonyt a munkáltató rendkívüli felmentéssel szüntette meg, a köznevelési foglalkoztatotti jogviszonyban álló továbbfoglalkoztatását nem kérheti.
+(2)
 
 (3) A munkáltató kérelmére a bíróság mellőzi a köznevelési foglalkoztatotti jogviszonyban álló eredeti munkakörben történő továbbfoglalkoztatását, ha az a munkáltatótól nem várható el.
 
@@ -1005,12 +1025,14 @@ kell tekinteni.
 
 (5) A köznevelési foglalkoztatotti jogviszony körében elmaradt jövedelem címén igényelt kártérítés nem haladhatja meg a köznevelési foglalkoztatotti jogviszonyban álló huszonnégy havi távolléti díjának összegét.
 
-(6) A köznevelési foglalkoztatotti jogviszonyban álló az (1) bekezdésben foglaltakon túlmenően jogosult a végkielégítés összegére, ha köznevelési foglalkoztatotti jogviszonya
+(6) A köznevelési foglalkoztatotti jogviszonyban álló a (4) bekezdésben foglaltakon túlmenően jogosult a végkielégítés összegére, ha köznevelési foglalkoztatotti jogviszonya
 
 - a) jogellenesen nem felmentéssel szűnt meg, vagy
-- b) nem megfelelő munkavégzésre jogellenesen alapított felmentése miatt szűnt meg és végkielégítésben nem részesült.
+- b) nem megfelelő munkavégzésre jogellenesen alapított felmentése miatt szűnt meg és végkielégítésben nem részesült,
 
-(7) A köznevelési foglalkoztatotti jogviszonyban álló az (1)–(3) bekezdésben foglaltak helyett követelheti a felmentés esetén irányadó felmentési időre járó távolléti díjnak megfelelő összeget.
+feltéve, hogy nem kerül sor a köznevelési foglalkoztatotti jogviszonya helyreállítására, és ezzel az eredeti munkakörében történő továbbfoglalkoztatására.
+
+(7) A köznevelési foglalkoztatotti jogviszonyban álló az (1)–(3) bekezdésben foglaltak helyett átalányként követelheti a felmentés esetén irányadó felmentési időre járó távolléti díjnak megfelelő összeget.
 
 #### 65. § [A köznevelési foglalkoztatotti jogviszonyban álló részéről történő jogellenes jogviszony-megszüntetés jogkövetkezményei]
 
@@ -1028,7 +1050,7 @@ kell tekinteni.
 
 (1) A munkáltató köteles a köznevelési foglalkoztatotti jogviszonyban állót a kinevezés és a köznevelési foglalkoztatotti jogviszonyra vonatkozó szabályok szerint foglalkoztatni, továbbá – a felek eltérő megállapodása hiányában – a munkavégzéshez szükséges feltételeket biztosítani.
 
-(2) A munkáltató köteles a köznevelési foglalkoztatotti jogviszonyban állónak a köznevelési foglalkoztatotti jogviszonyból származó kötelezettsége teljesítése során indokoltan felmerült költségét megtéríteni. Köteles továbbá megtéríteni annak a képzésnek a költségét, amelyre a köznevelési foglalkoztatotti jogviszonyban állót a kötelező pedagógus továbbképzésről szóló, illetve a köznevelésért felelős miniszter által előírt képzésről szóló jogszabályban foglaltakon kívül kötelezte.
+(2) A munkáltató köteles a köznevelési foglalkoztatotti jogviszonyban állónak a köznevelési foglalkoztatotti jogviszonyból származó kötelezettsége teljesítése során indokoltan felmerült költségét megtéríteni. Köteles továbbá megtéríteni annak a képzésnek a költségét, amelyre a köznevelési foglalkoztatotti jogviszonyban állót a kötelező pedagógus továbbképzésről szóló jogszabályban foglaltakon kívül kötelezte.
 
 (3) A munkáltató biztosítja az egészséget nem veszélyeztető és biztonságos munkavégzés követelményeit. A munkavédelemről szóló törvény felhatalmazása alapján kiadott miniszteri rendeletben meghatározott esetben a munkáltató a munkába lépést megelőzően és a köznevelési foglalkoztatotti jogviszony fennállása alatt rendszeres időközönként köteles ingyenesen biztosítani a köznevelési foglalkoztatotti jogviszonyban álló munkaköri alkalmassági vizsgálatát.
 
@@ -1050,7 +1072,7 @@ kell tekinteni.
 - 8. a gyermekek, a tanulók és a szülők, valamint a munkatársak emberi méltóságát és jogait maradéktalanul tiszteletben tartsa, javaslataikra, kérdéseikre érdemi választ adjon,
 - 9. iskolában az ismereteket tárgyilagosan, sokoldalúan és változatos módszerekkel közvetítse, oktatómunkáját éves és tanórai szinten, tanulócsoporthoz igazítva, szakszerűen megtervezve végezze, irányítsa a tanulók tevékenységét,
 - 10. iskolában a kerettantervben és a pedagógiai programban meghatározottak szerint érdemjegyekkel vagy szövegesen, sokoldalúan, a követelményekhez igazodóan értékelje a tanulók munkáját,
-- 11. részt vegyen a számára előírt pedagógus-továbbképzéseken és a köznevelésért felelős miniszter által előírt képzéseken, valamint folyamatosan képezze magát,
+- 11. részt vegyen a számára előírt pedagógus-továbbképzéseken, valamint folyamatosan képezze magát,
 - 12. tanítványai pályaorientációját, aktív szakmai életútra történő felkészítését folyamatosan irányítsa,
 - 13. a pedagógiai programban és a köznevelési intézmény szervezeti és működési szabályzatában előírt pedagógiai és adminisztratív feladatait teljesítse,
 - 14. pontosan és aktívan részt vegyen a nevelőtestület értekezletein, a fogadóórákon, az intézményi ünnepségeken és az éves munkaterv szerinti rendezvényeken,
@@ -1058,7 +1080,7 @@ kell tekinteni.
 - 16. megőrizze a köznevelési foglalkoztatotti jogviszonya során tudomására jutó titkot,
 - 17. hivatásához méltó magatartást tanúsítson,
 - 18. a gyermek, tanuló érdekében működjön együtt munkatársaival és más intézményekkel.
-- 19. a nevelő-oktató munka során az ismeretek átadását a tankönyvjegyzéken szereplő tankönyvek, továbbá az Alaptörvényben, valamint a Nemzeti Alaptantervben szereplő érvényes értékeknek megfelelő tansegédletek használatával közvetítse.
+- 19. a nevelő-oktató munka során az ismeretek átadását a tankönyvjegyzéken szereplő tankönyvek, továbbá az Alaptörvényben, valamint a Nemzeti Alaptantervben és az Óvodai nevelés országos alapprogramjában szereplő érvényes értékeknek megfelelő tansegédletek használatával közvetítse.
 
 (2) A nevelő-oktató munkát közvetlenül segítő munkakörben foglalkoztatott az (1) bekezdés 1., 4., 5., 7., 8., 13–18. pontjaiban foglalt feladatokat köteles ellátni.
 
@@ -1081,7 +1103,7 @@ kell tekinteni.
 
 (3) Az (1) és (2) bekezdés szerinti foglalkoztatás tartama naptári évenként összesen a negyvennégy beosztás szerinti munkanapot vagy háromszázötvenkét órát nem haladhatja meg. Ezt arányosan kell alkalmazni, ha a köznevelési foglalkoztatotti jogviszony év közben kezdődött, határozott időre vagy az általánostól eltérő teljes napi vagy részmunkaidőre, csökkentett munkaidőre jött létre. A kinevezéstől eltérő foglalkoztatás várható tartamáról a köznevelési foglalkoztatotti jogviszonyban állót legalább öt munkanappal korábban tájékoztatni kell.
 
-(4) A tankerületi központ munkáltató a köznevelési foglalkoztatotti jogviszonyban állót a saját szervezeti egységeként működő – a kinevezési okmányban meghatározott munkavégzési helytől eltérően, de egy járáson belül – más nevelési-oktatási intézmény feladatellátási helyén történő munkavégzésre utasíthatja. Az utasítás akkor rendelhető el, ha az új feladatellátási hely és a lakóhely között − tömegközlekedési eszközzel − történő oda- és visszautazás ideje naponta a három órát nem haladja meg. Az utasítás feltétele, hogy a munkáltató írásban ajánlatot tett a foglalkoztatottaknak, azonban az ilyen módon, megállapodás alapján történő munkavégzésre vonatkozó ajánlatot kettő munkanapon belül egyetlen érintett sem fogadta el. Az utasítás legfeljebb miniszteri rendeletben meghatározott tanítási félév végéig szólhat. Az utasítás nem minősül kiküldetésnek.
+(4) A tankerületi központ munkáltató a köznevelési foglalkoztatotti jogviszonyban állót a saját szervezeti egységeként működő – a kinevezési okmányban meghatározott munkavégzési helytől eltérően, de egy járáson belül – más nevelési-oktatási intézmény feladatellátási helyén történő munkavégzésre utasíthatja. Az utasítás akkor rendelhető el, ha az új feladatellátási hely és a lakóhely, vagy tartózkodási hely között − tömegközlekedési eszközzel − történő oda- és visszautazás ideje naponta a három órát nem haladja meg. Az utasítás feltétele, hogy a munkáltató írásban ajánlatot tett a foglalkoztatottaknak, azonban az ilyen módon, megállapodás alapján történő munkavégzésre vonatkozó ajánlatot kettő munkanapon belül egyetlen érintett sem fogadta el. Az utasítás legfeljebb miniszteri rendeletben meghatározott tanítási félév végéig szólhat. Az utasítás nem minősül kiküldetésnek.
 
 (5) A köznevelési foglalkoztatotti jogviszonyban álló hozzájárulása nélkül nem kötelezhető más helységben végzendő munkára
 
@@ -1120,7 +1142,7 @@ A pedagógus munkakörben foglalkoztatott végrehajtási jogszabályban meghatá
 - d) a véradáshoz szükséges, legalább négy óra időtartamra,
 - e) a szoptató anya a szoptatás első hat hónapjában naponta kétszer egy, ikergyermekek esetén kétszer két órára, a kilencedik hónap végéig naponta egy, ikergyermekek esetén naponta két órára,
 - f) hozzátartozója halálakor két munkanapra,
-- g) a felek megállapodása szerinti képzés, a köznevelésért felelős miniszter által előírt képzés, valamint pedagógus továbbképzés esetén, a képzésben való részvételhez szükséges időre,
+- g) a felek megállapodása szerinti képzés, valamint pedagógus továbbképzés esetén, a képzésben való részvételhez szükséges időre,
 - h) önkéntes vagy létesítményi tűzoltói szolgálat ellátása tartamára,
 - i) bíróság vagy hatóság felhívására, vagy az eljárásban való személyes részvételhez szükséges időtartamra,
 - j) a jogszabály szerinti örökbefogadás előkészítése időszakában – az örökbe fogadható gyermekkel történő személyes találkozás céljából – évente legfeljebb tíz munkanapra,
@@ -1150,7 +1172,7 @@ A pedagógus munkakörben foglalkoztatott végrehajtási jogszabályban meghatá
 
 (5) A munkáltató megrovás fegyelmi büntetést fegyelmi eljárás lefolytatása nélkül is kiszabhat, ha a tényállás megítélése egyszerű és a kötelezettségszegést a köznevelési foglalkoztatotti jogviszonyban álló elismeri.
 
-(6) Fegyelmi vétség elkövetésének alapos gyanúja esetén a munkáltatói jogkör gyakorlója – ha a rendkívüli felmentést nem alkalmazza – köteles az eljárást megindítani. A fegyelmi eljárást az annak alapjául szolgáló okról való tudomásszerzéstől számított tizenöt napon belül, legfeljebb azonban az ok bekövetkeztétől számított egy éven belül, bűncselekmény elkövetése esetén a büntethetőség elévüléséig lehet megindítani. A tudomásszerzés időpontjának – ha az elbocsátás jogát testület jogosult gyakorolni – azt kell tekinteni, amikor a fegyelmi eljárást megindításának okáról a testületet mint a munkáltatói jogkört gyakorló szervet tájékoztatják. Ha a fegyelmi eljárás megindítására a Kar tesz javaslatot, a munkáltató a fegyelmi eljárás megindításáról szóló döntéséről tizenöt napon belül tájékoztatja a Kart.
+(6) Fegyelmi vétség elkövetésének alapos gyanúja esetén a munkáltatói jogkör gyakorlója – ha a rendkívüli felmentést nem alkalmazza – köteles az eljárást megindítani. A fegyelmi eljárást az annak alapjául szolgáló okról való tudomásszerzéstől számított tizenöt napon belül, legfeljebb azonban az ok bekövetkeztétől számított egy éven belül, bűncselekmény elkövetése esetén a büntethetőség elévüléséig lehet megindítani. A tudomásszerzés időpontjának – ha az elbocsátás jogát testület jogosult gyakorolni – azt kell tekinteni, amikor a fegyelmi eljárást megindításának okáról a testületet mint a munkáltatói jogkört gyakorló szervet tájékoztatják.
 
 (7) A fegyelmi jogkör gyakorlója a fegyelmi eljárás megindításával egyidejűleg írásban értesíti a köznevelési foglalkoztatotti jogviszonyban foglalkoztatottat, valamint három munkanapon belül kijelöli a vizsgálóbiztost. Az írásbeli értesítésnek tartalmaznia kell a kötelezettségszegést, az annak alapjául szolgáló magatartást és az elkövetési időpontot.
 
@@ -1161,6 +1183,10 @@ A pedagógus munkakörben foglalkoztatott végrehajtási jogszabályban meghatá
 - c) akitől egyébként az ügy elfogulatlan elbírálása nem várható el.
 
 (9) A fegyelmi vétséget fegyelmi tanács bírálja el, amelynek elnöke a fegyelmi jogkör gyakorlója, két tagja a (8) bekezdésben megjelölt feltételeknek megfelelő személy. Nem lehet a fegyelmi tanács tagja – a (8) bekezdésben foglaltakon túlmenően – a vizsgálóbiztos, valamint a vizsgálóbiztos hozzátartozója.
+
+(9a) Ha a munkáltatóijogkör-gyakorló testület, a fegyelmi tanács feladatait a testület látja el. A testület döntésében nem vehet részt a (8)–(9) bekezdésben szereplő összeférhetetlenségi okkal érintett személy.
+
+(9b) Ha a fegyelmi eljárásban a vizsgálóbiztos, illetve a fegyelmi tanács három tagja az összeférhetetlenségi ok miatt nem jelölhető ki, a munkáltatóijogkör gyakorlója a munkáltató fenntartójához fordul, hogy saját tagjai, alkalmazottai, vagy az általa fenntartott más nevelési-oktatási intézmény foglalkoztatottjai közül vizsgálóbiztosként, fegyelmi tanács tagjaként eljáró személyt jelöljön ki, illetve kérjen fel. Ha a vizsgálóbiztosi, illetve a fegyelmi tanácsi feladatok ellátása ilyen módon sem biztosítható, a helyi önkormányzat által fenntartott munkáltatónál a munkáltatói jogkörgyakorló az illetékes kormányhivatalt keresi meg a megfelelő személy kijelölése, delegálása céljából. A feladat ellátásáról a fenntartó illetve a kormányhivatal a delegált személlyel – kivéve, ha saját foglalkoztatottja – megállapodást köt, amely alapján a feladat ellátásáért díjazásban nem részesíthető, de felmerült költségei megtérítésére jogosult.
 
 (10) A fegyelmi eljárás alá vont személy érdekében az eljárás során jogi képviselő, illetve a szakszervezet képviselője járhat el.
 
@@ -1243,7 +1269,7 @@ gyakorolja.
 
 (2) A nevelési-oktatási intézmény igazgatója felel
 
-- a) a pedagógiai munkáért, valamint a nevelő-oktató munka során a tankönyvjegyzéken szereplő tankönyvek, továbbá az Alaptörvényben, valamint a Nemzeti Alaptantervben szereplő érvényes értékeknek megfelelő tansegédletek használatáért,
+- a) a pedagógiai munkáért,
 - b) a nevelőtestület vezetéséért,
 - c) a nevelőtestület jogkörébe tartozó döntések előkészítéséért, végrehajtásuk szakszerű megszervezéséért és ellenőrzéséért,
 - d) önálló költségvetéssel rendelkező intézmény esetében a rendelkezésre álló költségvetés alapján a nevelési-oktatási intézmény működéséhez szükséges személyi és tárgyi feltételek biztosításáért,
@@ -1254,7 +1280,7 @@ gyakorolja.
 - i) a tanuló- és gyermekbaleset megelőzéséért,
 - j) a gyermekek, tanulók rendszeres egészségügyi vizsgálatának megszervezéséért,
 - k) a köznevelési foglalkoztatotti jogviszonyban álló éves teljesítményértékeléséért és
-- l) a Kar által elfogadott Etikai Kódex betartásáért és betartatásáért.
+- l) a tankönyvrendelés megalapozottságáért, a megrendelt tankönyvek és taneszközök tényleges pedagógiai felhasználásának intézményi ellenőrzéséért, valamint a tartós tankönyvek ismételt felhasználásának megszervezéséért.
 
 (3) A köznevelési intézmény igazgatója a pedagógiai munkáért való felelőssége körében szakmai ellenőrzést indíthat az intézményben végzett nevelő és oktató munka, egyes alkalmazott munkája színvonalának külső szakértővel történő értékelése céljából.
 
@@ -1526,12 +1552,14 @@ nem osztható be.
 
 (5) Éjszakai munka
 
-- a) a nő számára gyermeke hároméves korától tízéves koráig, vagy
-- b) a gyermekét egyedül nevelő köznevelési foglalkoztatotti jogviszonyban álló számára gyermeke hároméves korától tízéves koráig
+- a) a köznevelési foglalkoztatotti jogviszonyban álló számára gyermeke hároméves korától tízéves koráig, vagy
+- b)
 
 csak írásbeli hozzájárulásával osztható be.
 
 (6) Éjszakai munka elrendelése esetén a beosztás szerinti napi munkaidő a munkáltató által a munkakörre vagy a köznevelési foglalkoztatotti jogviszonyban állóra megállapított egészségkárosító kockázat fennállásakor a nyolc órát nem haladhatja meg.
+
+(7) A 68. § (2) bekezdése szerinti kiküldetés – amennyiben az ezzel összefüggő, a munkavállaló tartózkodási helye és a munkavégzés helye közötti oda- és visszautazás időtartama naptári naponként a 3 órát meghaladja – a köznevelési foglalkoztatotti jogviszonyban álló számára a (4) bekezdésben foglalt esetben nem, az (5) bekezdésben foglalt esetben csak írásbeli hozzájárulásával rendelhető el.
 
 #### 90. § [A szabadság mértéke]
 
@@ -1558,7 +1586,7 @@ tartama.
 (3) Az alapszabadság mértéke évi ötven munkanap, amelyből a munkáltató legfeljebb tizenöt munkanapot igénybe vehet
 
 - a) a nevelési-oktatási intézmény tevékenységi körébe tartozó nevelés, oktatás, gyermekfelügyelet, a pedagógiai szakszolgálati intézmény tevékenységi körébe tartozó pedagógiai szakszolgálati tevékenység céljára,
-- b) továbbképzés, a köznevelésért felelős miniszter által előírt képzés, továbbá foglalkoztatást elősegítő képzés céljából, vagy
+- b) továbbképzés, továbbá foglalkoztatást elősegítő képzés céljából, vagy
 - c) ha a pedagógus szabadságát részben vagy egészben a szorgalmi időben, óvodapedagógus esetében – a július 1-jétől augusztus 31-éig tartó időszak kivételével – a nevelési évben adják ki.
 
 (4) A köznevelési foglalkoztatotti jogviszonyban állót gyermeke hároméves koráig összesen negyvennégy munkanap szülői szabadság illeti meg. A szülői szabadság igénybevételének feltétele, hogy a köznevelési foglalkoztatotti jogviszony egy éve fennálljon.
@@ -1595,7 +1623,7 @@ munkanap pótszabadság jár.
 
 #### 91. § [A szabadság kiadása]
 
-(1) A szabadságot természetben kell kiadni. Ettől eltérően, a köznevelési foglalkoztatotti jogviszony megszűnésekor, ha a munkáltató az arányos szabadságot nem adta ki, azt – az áthelyezés esetét, az apasági szabadság és a szülői szabadság kivételével – meg kell váltani.
+(1) A szabadságot természetben kell kiadni. Ettől eltérően, a köznevelési foglalkoztatotti jogviszony megszűnésekor, ha a munkáltató az arányos szabadságot nem adta ki, azt – az áthelyezés esete, az apasági szabadság és a szülői szabadság kivételével – meg kell váltani.
 
 (2) A szabadságot – a köznevelési foglalkoztatotti jogviszonyban álló előzetes meghallgatása után – a munkáltató az iskolai szünetben, óvodában július 1-jétől augusztus 31-éig tartó időszakban adja ki.
 
@@ -1608,6 +1636,8 @@ munkanap pótszabadság jár.
 - a) az apasági szabadságot legkésőbb a gyermek születését követő, vagy gyermek örökbefogadása esetén legkésőbb az örökbefogadást engedélyező határozat véglegessé válását követő negyedik hónap végéig a köznevelési foglalkoztatotti jogviszonyban álló kérésének megfelelő időpontban, legfeljebb két részletben kell kiadni,
 - b) szülői szabadságot a köznevelési foglalkoztatotti jogviszonyban álló gyermeke hároméves koráig terjedő időszakban, kérésének megfelelő időpontban kell kiadni.
 - c) a 90. § (11)–(12) bekezdése szerinti pótszabadságot a köznevelési foglalkoztatotti jogviszonyban álló – legalább tizenöt nappal a szabadság kezdete előtt közölt – kérésének megfelelő időpontban kell kiadni.
+
+(5a) A szabadságot, ha a köznevelési foglalkoztatotti jogviszonyban álló oldalán felmerült ok miatt nem lehetett a (4) bekezdésben meghatározottak szerint kiadni, az ok megszűnésétől számított hatvan napon belül ki kell adni.
 
 (6) A munkáltató kivételesen fontos köznevelési érdek vagy a működését közvetlenül és súlyosan érintő ok esetén
 
@@ -1792,7 +1822,7 @@ a havi illetményének pótlék és egyes köznevelési feladatokért járó meg
 
 #### 100. § [Havi illetmény a kinevezéstől eltérő foglalkoztatás esetén]
 
-(1) A köznevelési foglalkoztatotti jogviszonyban álló a kinevezéstől eltérő munkakörben, munkahelyen vagy más munkáltatónál foglalkoztatás esetén az ellátott munkakörre előírt, de legalább a havi illetményre jogosult.
+(1) A köznevelési foglalkoztatotti jogviszonyban álló a kinevezéstől eltérő munkakörben, munkahelyen vagy más munkáltatónál foglalkoztatás esetén az ellátott munkakörre előírt, de legalább a havi illetményére jogosult.
 
 (2) A 68. § (4) bekezdése szerinti munkáltatói utasításon alapuló feladatellátás idejére a köznevelési foglalkoztatotti jogviszonyban álló kormányrendeletben meghatározott mértékű illetményrészre jogosult.
 
@@ -1930,6 +1960,7 @@ a kifizetés esedékességekor érvényes, pótlék és megbízási díj nélkü
 - m) az állami tisztviselőkről szóló törvény hatálya alá tartozó munkáltatónál állami szolgálati jogviszonyban, ösztöndíjas foglalkoztatási jogviszonyban, illetve munkaviszonyban
 - n) egészségügyi szolgálati jogviszonyban
 - o) a polgári nemzetbiztonsági szolgálatok személyi állományának jogállásáról szóló törvény szerinti nemzetbiztonsági szolgálati jogviszonyban, valamint nemzetbiztonsági alkalmazotti jogviszonyban
+- p) a végrehajtási rendeletben szabályozott további szakmai gyakorlatban
 
 töltött időt.
 
@@ -1948,7 +1979,7 @@ töltött időt.
 - c) a véradáshoz szükséges, legalább négy óra időtartamra,
 - d) a szoptató anya a szoptatás első hat hónapjában naponta kétszer egy, ikergyermekek esetén kétszer két órára, a kilencedik hónap végéig naponta egy, ikergyermekek esetén naponta két órára,
 - e) hozzátartozója halálakor két munkanapra,
-- f) kötelező pedagógus továbbképzés, a köznevelésért felelős miniszter által előírt képzés, továbbá a felek megállapodása szerinti képzés, továbbképzés esetén, a képzésben való részvételhez szükséges időre,
+- f) kötelező pedagógus továbbképzés, továbbá a felek megállapodása szerinti képzés, továbbképzés esetén, a képzésben való részvételhez szükséges időre,
 - g) bíróság vagy hatóság felhívására, vagy az eljárásban tanúként való személyes részvételhez szükséges időtartamra,
 - h) ha a munkáltató foglalkoztatási kötelezettségének – az elháríthatatlan külső ok esetét kivéve – a beosztás szerinti munkaidőben nem tesz eleget (állásidő),
 - i) a munkáltatói utasítás megtagadása esetén előírt rendelkezésre állási kötelezettség teljesítésének ideje alatt.
@@ -2503,7 +2534,7 @@ Az Országos Közszolgálati Érdekegyeztető Tanács a köznevelésben foglalko
 
 #### 142. § [Fenntartói szintű érdekegyeztetés]
 
-(1) Az oktatási központ elnöke a tankerületi központoknál a köznevelésben foglalkoztatottak köznevelési foglalkoztatotti jogviszonyát vagy munkaviszonyát érintő – az ágazati érdekegyeztető fórum hatáskörébe nem tartozó – kérdésekben a 144. § (1) bekezdés b) pontja szerinti szakszervezetek elnökeivel kialakított országos egyeztető fórum keretei között egyeztet.
+(1) A köznevelésért felelős miniszter a tankerületi központoknál a köznevelésben foglalkoztatottak köznevelési foglalkoztatotti jogviszonyát vagy munkaviszonyát érintő – az ágazati érdekegyeztető fórum hatáskörébe nem tartozó – kérdésekben a 144. § (1) bekezdés b) pontja szerinti szakszervezetek elnökeivel kialakított országos egyeztető fórum keretei között egyeztet.
 
 (2) A tankerületi központ vezetője a járási és megyei jelentőségű, a köznevelésben foglalkoztatottak köznevelési foglalkoztatotti jogviszonyát vagy munkaviszonyát érintő kérdésekben az érintett, járási, valamint megyei szinten a szakszervezetekkel a járási, valamint a megyei szintű érdekegyeztető fórum keretei között egyeztet.
 
@@ -2511,7 +2542,7 @@ Az Országos Közszolgálati Érdekegyeztető Tanács a köznevelésben foglalko
 
 #### 143. § [Az érdekegyeztetés eljárása és működtetése]
 
-A köznevelési ágazati, fenntartói, valamint tankerületi központi szintű érdekegyeztető fórumok létrehozása, működtetése, továbbá személyi, tárgyi és anyagi feltételeinek biztosítása a köznevelésért felelős miniszter, az oktatási központ, a tankerületi központ, vagy a fenntartó kötelessége. Az érdekegyeztető fórumok a működésükre vonatkozó szabályokat – megállapodás útján – maguk alakítják ki.
+A köznevelési ágazati, fenntartói, valamint tankerületi központi szintű érdekegyeztető fórumok létrehozása, működtetése, továbbá személyi, tárgyi és anyagi feltételeinek biztosítása a köznevelésért felelős miniszter, a tankerületi központ, vagy a fenntartó kötelessége. Az érdekegyeztető fórumok a működésükre vonatkozó szabályokat – megállapodás útján – maguk alakítják ki.
 
 #### 144. § [Szakszervezet]
 

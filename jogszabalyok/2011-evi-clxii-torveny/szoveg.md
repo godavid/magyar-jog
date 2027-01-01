@@ -1597,10 +1597,9 @@ jogosult.
 
 (2) A beosztási pótlék összege a bírói illetményalap összegének
 
-- a) a járásbírósági bírónál 20,
-- b) a törvényszéki bírónál 40,
-- c) az ítélőtábla bírájánál 70,
-- d)
+- a) a járásbírósági bírónál 40,
+- b) a törvényszéki bírónál 70,
+- c) az ítélőtábla bírájánál 100
 
 százaléka.
 
@@ -1618,7 +1617,7 @@ százaléka.
 - c) az ítélőtábla bírája részére „címzetes kúriai bíró”,
 - d)
 
-(3) Az (1) és (2) bekezdés szerinti cím adományozásával címpótlékként a címzetes törvényszéki bíró a bírói illetményalap összegének a 30 százalékát, a címzetes táblabíró az 50 százalékát, a címzetes kúriai bíró a 80 százalékát kitevő összegre jogosult. Egyidejűleg a tényleges beosztással járó beosztási pótlékra való jogosultság megszűnik.
+(3) Az (1) és (2) bekezdés szerinti cím adományozásával címpótlékként a címzetes törvényszéki bíró a bírói illetményalap összegének az 55 százalékát, a címzetes táblabíró a 85 százalékát, a címzetes kúriai bíró a 115 százalékát kitevő összegre jogosult. Egyidejűleg a tényleges beosztással járó beosztási pótlékra való jogosultság megszűnik.
 
 175. § Ha a bírót – a fegyelmi okot kivéve – szolgálati érdekből alacsonyabb szintű bíróságra helyezik át, vagy alacsonyabb szintű bíróságra rendelik ki, korábbi beosztási pótlékára, illetve címére és a címmel járó pótlékra továbbra is jogosult. Ha a Kúria bíráját – a fegyelmi okot kivéve – szolgálati érdekből alacsonyabb szintű bíróságra helyezik át, vagy alacsonyabb szintű bíróságra rendelik ki, kúriai bírói illetményre továbbra is jogosult. Szolgálati érdeknek minősül az is, ha a bírót alacsonyabb szintű bíróságon vezetőnek nevezik ki, vagy újabb beosztására pályázat nélkül került sor.
 

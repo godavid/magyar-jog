@@ -186,7 +186,7 @@ hívja össze.
 (2) Az (1) bekezdésben foglalt feltételeken túl az a személy nevezhető ki ügyésszé, aki a jogi szakvizsga letételét követően
 
 - a) alügyészként, bírósági titkárként, közjegyzőként, ügyvédként, jogtanácsosként, az OKRI-ban kutatóként, nyomozó hatóságnál nyomozóként legalább egy évig ténylegesen dolgozott,
-- b) a kormányzati igazgatásról szóló 2018. évi CXXV. törvény 2. §-ában meghatározott szervnél közigazgatási, illetve jogi szakvizsgához kötött álláshelyen, valamint a közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény (a továbbiakban: Kttv.) 2. §-a szerinti szervnél, az Állami Számvevőszéknél, valamint a rendőrség, a büntetés-végrehajtás és a hivatásos katasztrófavédelmi szerv központi, területi és helyi szervénél közigazgatási, illetve jogi szakvizsgához kötött munkakörben legalább egy évig ténylegesen dolgozott,
+- b) a kormányzati igazgatásról szóló 2018. évi CXXV. törvény 2. §-ában meghatározott szervnél közigazgatási, illetve jogi szakvizsgához kötött álláshelyen, valamint a közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény (a továbbiakban: Kttv.) 2. §-a szerinti szervnél, az Állami Számvevőszéknél, valamint a rendőrség, a büntetés-végrehajtás és a hivatásos tűzoltó és polgári védelmi szerv központi, területi és helyi szervénél közigazgatási, illetve jogi szakvizsgához kötött munkakörben legalább egy évig ténylegesen dolgozott,
 - c) ügyészként, alkotmánybíróként, bíróként működött,
 - d) nemzetközi szervezetnél, az Európai Unió valamely szervénél ítélkezett, az igazságszolgáltatással összefüggő tevékenységet legalább egy évig ténylegesen folytatott.
 
@@ -418,7 +418,7 @@ véleményét a pályázóról.
 
 25/A. § (1) A főtitkár és a főtitkár-helyettes vezetői kinevezése az őt kinevező legfőbb ügyész megbízatási idejére szól. Ha a legfőbb ügyész megbízatása a megbízatási időtartam letelte előtt szűnik meg, a főtitkárnak és a főtitkár-helyettesnek a vezetői megbízatása is megszűnik. A legfőbb ügyész újraválasztása esetén a főtitkár és a főtitkár-helyettes vezetői kinevezése az őt kinevező legfőbb ügyész megbízatási idejére meghosszabbodik.
 
-(2) A legfőbb ügyész a megválasztott legfőbb ügyésszel egyeztetve a megbízatási ideje lejártát legalább 20, de legfeljebb 30 nappal megelőzően kiírja a főtitkári és főtitkár-helyettesi tisztségre vonatkozó pályázatot. A megválasztott legfőbb ügyész a pályázatokat hivatalba lépését követően haladéktalanul elbírálja. Ha a legfőbb ügyész megbízatása a megbízatási időtartam letelte előtt szűnik meg, a pályázatot a megválasztott legfőbb ügyész hivatalba lépését követően haladéktalanul kiírja. A legfőbb ügyész újraválasztása esetén pályázat kiírására nem kerül sor.
+(2)
 
 (3) A főtitkár és a főtitkár-helyettes vezetői kinevezésének visszavonása, megszűnése vagy vezetői tisztségéről való lemondása esetében a 25. § rendelkezéseit azzal az eltéréssel kell alkalmazni, hogy a volt főtitkárt áthelyezése esetén – amennyiben legalább egy évig a főtitkári tisztséget betöltötte – legalább főosztályvezető-helyettes ügyészi illetmény, a volt főtitkár-helyettest áthelyezése esetén – amennyiben legalább egy évig a főtitkár-helyettesi tisztséget betöltötte – legalább legfőbb ügyészségi osztályvezető ügyészi illetmény illeti meg.
 
@@ -960,10 +960,9 @@ jogosult.
 
 64. § (1) A legfőbb ügyészségi ügyész kivételével az ügyészt havonta beosztási pótlék illeti meg, amelynek összege az illetményalap
 
-- a) húsz százaléka a járási ügyészség ügyésze esetében,
-- b) negyven százaléka a főügyészség ügyésze esetében,
-- c) hetven százaléka a fellebbviteli főügyészség ügyésze esetében,
-- d)
+- a) negyven százaléka a járási ügyészség ügyésze esetében,
+- b) hetven százaléka a főügyészség ügyésze esetében,
+- c) száz százaléka a fellebbviteli főügyészség ügyésze esetében.
 
 (2) Kiváló, magasabb ügyészi beosztásra alkalmas, illetve kiválóan alkalmas minősítés esetén és az adott szintű ügyészségen, ügyészként eltöltött legalább hat év után – beszámítva a magasabb szintű ügyészségen ügyészként teljesített időt is –
 
@@ -983,18 +982,19 @@ cím jár.
 
 (4) A (2) bekezdés alapján adományozott vagy a (3) bekezdés alapján megállapított (a továbbiakban együtt: adományozott) címmel címpótlék jár havonta, amelynek összege az illetményalap
 
-- a) harminc százaléka a „Címzetes főügyészségi ügyész”,
-- b) ötven százaléka a „Címzetes fellebbviteli főügyészségi ügyész”,
-- c) nyolcvan százaléka a „Címzetes legfőbb ügyészségi ügyész”,
-- d)
+- a) ötvenöt százaléka a „Címzetes főügyészségi ügyész”,
+- b) nyolcvanöt százaléka a „Címzetes fellebbviteli főügyészségi ügyész”,
+- c) száztizenöt százaléka a „Címzetes legfőbb ügyészségi ügyész”
 
 cím esetén.
 
 (4a) A címpótlékban részesülő ügyészt beosztási pótlék nem illeti meg.
 
-(5) Ha az ügyészt ügyészségi érdekből alacsonyabb szintű ügyészséghez helyezik át, korábbi beosztási pótlékára, illetve címére és a címmel járó pótlékra továbbra is jogosult, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Ha a legfőbb ügyészségi ügyészt ügyészségi érdekből alacsonyabb szintű ügyészséghez helyezik át, legfőbb ügyészségi ügyészi illetményre továbbra is jogosult, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Ügyészségi érdeknek minősül különösen, ha az ügyészt alacsonyabb szintű ügyészségen vezetőnek nevezik ki, valamint ha a 25. § (2) vagy (4) bekezdésében, illetve 36. § (1) bekezdés a)–b) pontjában vagy a 47. § (5) bekezdésében említett okból alacsonyabb szintű ügyészségre helyezik át.
+(5) Ha az ügyészt ügyészségi érdekből alacsonyabb szintű ügyészséghez helyezik át, korábbi beosztási pótlékára, illetve címére és a címmel járó pótlékra továbbra is jogosult, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Ha a legfőbb ügyészségi ügyészt ügyészségi érdekből alacsonyabb szintű ügyészséghez helyezik át „Címzetes legfőbb ügyészségi ügyész” cím és az azzal járó (4) bekezdés c) pontja szerinti címpótlék illeti meg. Ebben az esetben az áthelyezéssel érintett legfőbb ügyészségi ügyész illetményének megállapítása során megfelelően alkalmazni kell a 60–63. § és a 65–68. § rendelkezéseit. Ügyészségi érdeknek minősül különösen, ha az ügyészt alacsonyabb szintű ügyészségen vezetőnek nevezik ki, valamint ha a 25. § (2) vagy (4) bekezdésében, illetve 36. § (1) bekezdés a) és b) pontjában vagy a 47. § (5) bekezdésében említett okból alacsonyabb szintű ügyészségre helyezik át.
 
-(6) Alacsonyabb szintű ügyészségre történő kirendelés esetén az ügyész beosztási pótléka nem változik, illetve címét és a címmel járó pótlékát megtartja, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Alacsonyabb szintű ügyészségre történő kirendelés esetén a legfőbb ügyészségi ügyész legfőbb ügyészségi ügyészi illetményére továbbra is jogosult, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Magasabb szintű ügyészségre történő kirendelés esetében az ügyész a kirendelés helyének megfelelő beosztási pótlékra jogosult; a kirendelés időtartamára az ügyészt a címpótlék nem illeti meg.
+(6) Alacsonyabb szintű ügyészségre történő kirendelés esetén az ügyész beosztási pótléka nem változik, illetve címét és a címmel járó pótlékát megtartja, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja. Alacsonyabb szintű ügyészségre történő kirendelés esetén a legfőbb ügyészségi ügyész legfőbb ügyészségi ügyészi illetményére továbbra is jogosult, valamint a korábbi szolgálati helye szintjének megfelelő munkaköri elnevezést a továbbiakban is használhatja.
+
+(7) Magasabb szintű ügyészségre történő kirendelés esetében az ügyész a kirendelés helyének megfelelő beosztási pótlékra jogosult; a kirendelés időtartamára az ügyészt a címpótlék nem illeti meg. Az alacsonyabb szintű ügyészségről a Legfőbb Ügyészségre történő kirendelés esetén az ügyész a legfőbb ügyészségi ügyészi illetményre jogosult. Amennyiben a kirendelés legfőbb ügyészségi vezetői munkakörbe történik, úgy a vezetői munkakör szerinti legfőbb ügyészségi ügyészi illetményre jogosult az ügyész.
 
 65. § (1) A 2. mellékletben meghatározott vezetői tisztséget kinevezéssel vagy megbízással betöltő ügyészt, a legfőbb ügyészségi ügyész kivételével havonta vezetői pótlék illeti meg.
 
@@ -1005,6 +1005,8 @@ cím esetén.
 (4) A vezetői pótlékra való jogosultság szempontjából kiemelt járási ügyészségnek minősül az a járási ügyészség, ahol december 31-én a helyettesítésre kinevezettek kivételével az ügyészségi alkalmazottak munkaügyi statisztikában meghatározott munkajogi állományi létszáma a részmunkaidő teljes munkaidőre átszámításával (a továbbiakban: foglalkoztatottak létszáma) a harmincöt főt meghaladja, nagyobb járási ügyészségnek minősül az a járási ügyészség, ahol december 31-én a foglalkoztatottak létszáma a nyolc főt meghaladja.
 
 (5) A vezetői pótlék csak egy jogcímen, a magasabb vezetői tisztség után jár.
+
+65/A. § A kizárólagos ügyészségi nyomozást végző ügyészség büntetőeljárási feladatokat ellátó ügyészét havonta nyomozói pótlék illeti meg. A nyomozói pótlék összege az illetményalap harminc százaléka.
 
 66. § (1) A munkáltatói jogkör gyakorlója – a központi költségvetésről szóló törvény ügyészségre vonatkozó költségvetési fejezetében meghatározott személyi juttatások kiemelt előirányzata terhére – a legfőbb ügyészségi ügyész kivételével az ügyész részére határozott időre, illetve a feladat ellátásának idejére kiegészítő pótlékot állapíthat meg, ha az ügyészség alaptevékenységébe tartozó munkaköri feladatai mellett sajtószóvivői, instruktori vagy más, a működéshez szükséges feladatokat rendszeresen teljesít.
 
@@ -1818,6 +1820,8 @@ lehet gyakorolni.
 
 (4) A Legfőbb Ügyészségen és az OKRI-nál foglalkoztatott vezetőt a munkáltatói jogkör gyakorlója a 6/A. mellékletben foglalt Illetménytábla osztályvezető vagy főosztályvezető besorolási kategóriába sorolja be. A Legfőbb Ügyészségen és az OKRI-nál foglalkoztatott magasabb vezetőt a főosztályvezető besorolási kategóriába kell sorolni.
 
+(4a) Az (1)–(4) bekezdés szerinti besorolási kategóriákhoz tartozó illetmény felső határának összege az illetményalap, valamint a 6. és 6/A. mellékletben az egyes besorolási kategóriákhoz megállapított szorzószámok szorzata.
+
 (5) A jogviszonya alapján
 
 - a) az (1) bekezdés szerinti tisztviselő, írnok és fizikai alkalmazott az (1) bekezdés,
@@ -2409,34 +2413,34 @@ A vezetői pótlék az illetményalap százalékábanA vezetői munkakörök %
 | 3. | 2. | 2 | 3 | 0,9 | 1,12 |
 | 4. | 3. | 4 |  | 0,93 | 1,16 |
 
-### 6. melléklet az 2011. évi CLXIV. törvényhez
+### 6. melléklet a 2011. évi CLXIV. törvényhez
 
 #### Illetménytábla az alsóbb szintű ügyészségeken foglalkoztatott tisztviselők, írnokok, fizikai alkalmazottak és vezetők részére
 
-|  | A) | B) | C) |
+|  | A | B | C |
 | --- | --- | --- | --- |
-|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határa |
-| 1 | ügyészségi-tanácsos I. | a mindenkori garantált bérminimum | 500 000 Ft |
-| 2 | ügyészségi-tanácsos II. | a mindenkori garantált bérminimum | 650 000 Ft |
-| 3 | ügyészségi-főtanácsos I. | 400 000 Ft | 750 000 Ft |
-| 4 | ügyészségi-főtanácsos II. | 450 000 Ft | 1 000 000 Ft |
-| 5 | ügyészségi-főtanácsos III. | 500 000 Ft | 1 450 000 Ft |
-| 6 | csoportvezető | 400 000 Ft | 1 450 000 Ft |
-| 7 | osztályvezető | 550 000 Ft | 2 000 000 Ft |
+|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határának szorzószáma |
+| 1 | ügyészségi-tanácsos I. | a mindenkori garantált bérminimum | 0,85 |
+| 2 | ügyészségi-tanácsos II. | a mindenkori garantált bérminimum | 1,05 |
+| 3 | ügyészségi-főtanácsos I. | 500 000 Ft | 1,25 |
+| 4 | ügyészségi-főtanácsos II. | 550 000 Ft | 1,5 |
+| 5 | ügyészségi-főtanácsos III. | 600 000 Ft | 2,1 |
+| 6 | csoportvezető | 600 000 Ft | 2,5 |
+| 7 | osztályvezető | 700 000 Ft | 3 |
 
-### 6/A. melléklet az 2011. évi CLXIV. törvényhez
+### 6/A. melléklet a 2011. évi CLXIV. törvényhez
 
 #### Illetménytábla a Legfőbb Ügyészségen és az OKRI-nál foglalkoztatott tisztviselők, írnokok, fizikai alkalmazottak és vezetők részére
 
-|  | A) | B) | C) |
+|  | A | B | C |
 | --- | --- | --- | --- |
-|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határa |
-| 1 | ügyészségi-tanácsos III. | a mindenkori garantált bérminimum | 750 000 Ft |
-| 2 | ügyészségi-tanácsos IV. | a mindenkori garantált bérminimum | 1 000 000 Ft |
-| 3 | ügyészségi-főtanácsos IV. | 400 000 Ft | 1 250 000 Ft |
-| 4 | ügyészségi-főtanácsos V. | 600 000 Ft | 1 800 000 Ft |
-| 5 | osztályvezető | 700 000 Ft | 1 600 000 Ft |
-| 6 | főosztályvezető | 800 000 Ft | 2 000 000 Ft |
+|  | besorolási kategória megnevezése | illetmény alsó határa | illetmény felső határának szorzószáma |
+| 1 | ügyészségi-tanácsos III. | a mindenkori garantált bérminimum | 1,25 |
+| 2 | ügyészségi-tanácsos IV. | 500 000 Ft | 1,65 |
+| 3 | ügyészségi-főtanácsos IV. | 600 000 Ft | 2,05 |
+| 4 | ügyészségi-főtanácsos V. | 700 000 Ft | 2,65 |
+| 5 | osztályvezető | 800 000 Ft | 3 |
+| 6 | főosztályvezető | 900 000 Ft | 4 |
 
 ### 6/B. melléklet az 2011. évi CLXIV. törvényhez
 

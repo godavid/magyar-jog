@@ -29,10 +29,7 @@ Az Országgyűlés az Alaptörvénynek és Magyarország nemzetközi jogi kötel
 - 12. irányítja a határesemények kivizsgálásával megbízott magyar szervek tevékenységét, felügyeli az államhatár felmérésével, megjelölésével, a határjelek felújításával kapcsolatos munkák végzését,
 - 13. megteszi az államhatár rendjét közvetlenül veszélyeztető konfliktushelyzet és a tömeges méretű migráció kezeléséhez szükséges intézkedéseket, továbbá elhárítja az államhatár rendje ellen irányuló erőszakos cselekményeket,
 - 14. elvégzi az e törvényben meghatározott belső bűnmegelőzési és bűnfelderítési célú ellenőrzést,
-- 15. Magyarország területén
-  - a) felderíti a terrorszervezeteket,
-  - b) megelőzi, felderíti, illetve elhárítja magánszemélyek, csoportok, szervezetek terrorcselekmény elkövetésére irányuló törekvéseit és megakadályozza azt, hogy bűncselekményt kövessenek el,
-  - c) megakadályozza, hogy magánszemélyek, csoportok, szervezetek terrorszervezet működését anyagi források biztosításával vagy más módon elősegítsék.
+- 15. Magyarország területén megelőzi, felderíti, illetve elhárítja a terrorcselekmény elkövetésére irányuló törekvéseket és megakadályozza az ilyen bűncselekmények elkövetését, továbbá felderíti a terrorszervezeteket, valamint megakadályozza azt, hogy magánszemélyek, csoportok, szervezetek ezek működését anyagi források biztosításával vagy más módon elősegítsék,
 - 15a. ellátja
   - a) a 2013. június 30-ig hatályban volt a Büntető Törvénykönyvről szóló 1978. évi IV. törvény (a továbbiakban: 1978. évi IV. törvény) szerinti terrorcselekmény (1978. évi IV. törvény 261. §), a légijármű, vasúti, vízi, közúti tömegközlekedési vagy tömeges áruszállításra alkalmas jármű hatalomba kerítése (1978. évi IV. törvény 262. §), a Büntető Törvénykönyvről szóló 2012. évi C. törvény (a továbbiakban: Btk.) szerinti terrorcselekmény (Btk. 314–316/A. §), a terrorcselekmény feljelentésének elmulasztása (Btk. 317. §), a terrorizmus finanszírozása (Btk. 318–318/A. §), a háborús uszítás (Btk. 331. §), a jármű hatalomba kerítése (Btk. 320. §), az 1978. évi IV. törvény szerinti emberrablás (1978. évi IV. törvény 175/A. §), az emberrablás (Btk. 190. §), az emberrablás feljelentésének elmulasztása (Btk. 191. §), valamint az ezen bűncselekményekkel összefüggő más bűncselekmények megszakítását és az elkövetők elfogását,
   - b) a jogszabályban meghatározottak szerint kizárólagos hatáskörrel – a Nemzeti Adó- és Vámhivatal esetében annak felkérésére – egyes veszélyes személyek elfogását,
@@ -54,14 +51,14 @@ Az Országgyűlés az Alaptörvénynek és Magyarország nemzetközi jogi kötel
 - 27. az Országház területén vagy az Országgyűlés működésével összefüggésben protokolláris díszelgési feladatokat lát el,
 - 28. a kiemelt nemzeti emlékhely méltóságának megőrzése, valamint a kiemelt nemzeti emlékhely részét képező közterület rendjének fenntartása érdekében járőr- és őrszolgálatot lát el, valamint jogszabályban meghatározottak szerint közreműködik a kiemelt nemzeti emlékhely és környezete megóvásával kapcsolatos egyes feladatok ellátása során.
 
-(3) Ha a rendőrségnek a (2) bekezdés 15. pont b) alpontjában és 15b. pontjában meghatározott feladata, 6a. pontjában meghatározott személyvédelmi feladata vagy 24. pontjában meghatározott feladata ellátásához külföldre vonatkozó, valamint külföldi eredetű információk megszerzése szükséges – a miniszter erre irányuló döntése esetén –, azok beszerzése érdekében
+(3) Ha a rendőrségnek a (2) bekezdés 15., 15b., 24. vagy 25. pontjában meghatározott feladata ellátásához külföldre vonatkozó, valamint külföldi eredetű információk megszerzése szükséges – a miniszter erre irányuló döntése esetén –, azok beszerzése érdekében
 
 - a) az információkat saját hatáskörben megszerezheti, vagy
 - b) a hatáskörrel rendelkező nemzetbiztonsági szolgálattal együttműködve végezheti tevékenységét.
 
 (4) A (3) bekezdés b) pontjában foglaltak végrehajtásának rendjét a rendőrség és a hatáskörrel rendelkező nemzetbiztonsági szolgálat megállapodásban rögzítheti.
 
-(5) A rendőrség a (2) bekezdés 15. pont b) alpontjában és 15b. pontjában meghatározott tevékenységére, 6a. pontjában meghatározott személyvédelmi tevékenységére vagy 24. pontjában meghatározott tevékenységére a nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény (a továbbiakban: Nbtv.) 11. § (5) bekezdését, 14. § (1) és (2) bekezdését, 14. § (4) bekezdés a)–f) pontját, 14. § (5) bekezdését, 15. § (3) bekezdését, 16. §-át, 18. §-át, valamint 27. § (4) bekezdését kell alkalmazni azzal, hogy ahol az Nbtv.
+(5) A rendőrségnek a (2) bekezdés 15., 15b., 24., valamint 25. pontjában meghatározott tevékenységére a nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény (a továbbiakban: Nbtv.) 11. § (5) bekezdését, 14. § (1) és (2) bekezdését, 14. § (4) bekezdés a)–f) pontját, 14. § (5) bekezdését, 15. § (3) bekezdését, 16. §-át, 18. §-át, valamint 27. § (4) bekezdését kell alkalmazni azzal, hogy ahol az Nbtv.
 
 - a) minisztert említ, azon az e törvény szerinti minisztert,
 - b) nemzetbiztonsági szolgálatot említ, azon az általános rendőrségi feladatok ellátására létrehozott szervet,
@@ -69,9 +66,9 @@ Az Országgyűlés az Alaptörvénynek és Magyarország nemzetközi jogi kötel
 
 kell érteni.
 
-(6) A rendőrség nem köteles büntetőeljárást megindítani vagy a büntetőeljárás megindítását kezdeményezni és átadni az adatokat, ha azzal veszélyeztetné a (2) bekezdés 15. pont b) alpontjában, 15b. pontjában, valamint 25. pontjában meghatározott feladata ellátását.
+(6) A rendőrség nem köteles a büntetőeljárást megindítani vagy a büntetőeljárás megindítását kezdeményezni és átadni az adatokat, ha azzal veszélyeztetné a (2) bekezdés 15., 15b., 24., illetve 25. pontjában meghatározott feladata ellátását.
 
-(7) A rendőrség (2) bekezdés 24. pontjában meghatározott tevékenységében, a Kormány döntése alapján meghatározott időtartamra – a hatályos nemzetközi normák betartásával – a Magyar Honvédség közreműködhet.
+(7) A rendőrségnek a (2) bekezdés 24. és 25. pontjában meghatározott tevékenységében, a Kormány döntése alapján meghatározott időtartamra – a hatályos nemzetközi normák betartásával – a Magyar Honvédség közreműködhet.
 
 2. § (1) A rendőrség védelmet nyújt az életet, a testi épséget, a vagyonbiztonságot közvetlenül fenyegető vagy sértő cselekménnyel szemben, felvilágosítást és segítséget ad a rászorulónak. A rendőrség tiszteletben tartja és védelmezi az emberi méltóságot, óvja az ember jogait.
 
@@ -232,12 +229,12 @@ kell érteni.
 
 (13) Az Ügynökség igazgatótanácsának Magyarország képviseletét ellátó tagját és póttagját az országos rendőrfőkapitány jelöli ki.
 
-6/A. § Az általános rendőrségi feladatok ellátására létrehozott szerv az 1. § (2) bekezdés 10–11. és 13. pontjában meghatározott feladatok, valamint az 1. § (2) bekezdés 6a. pontjában meghatározott létesítménybiztosítási feladatok ellátásáról a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerinti, szerződéses határvadász jogviszonyban foglalkoztatott tagja (a továbbiakban: határvadász) útján is gondoskodhat.
+6/A. § Az általános rendőrségi feladatok ellátására létrehozott szerv az 1. § (2) bekezdés 4., 5., 8., 10., 11. és 13. pontjában meghatározott feladatok, valamint az 1. § (2) bekezdés 6a. pontjában meghatározott létesítménybiztosítási feladatok ellátásáról a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvény szerinti, szerződéses határvadász jogviszonyban foglalkoztatott tagja (a továbbiakban: határvadász) útján is gondoskodhat.
 
 6/B. § (1) A határvadász az e törvény szerinti feladatai ellátása során
 
 - a) a IV. Fejezetben foglaltak szerint jár el, ide nem értve a szolgálati időn kívüli intézkedési kötelezettségét,
-- b) – a 34. § és 34/A. §-ban, a 38–40. §-ban, a 45–45/A. §-ban, a 46. § (1) bekezdés b) és c) pontjában, valamint a 46/A. és 46/B. §-ban meghatározott intézkedések kivételével – az V. Fejezet szerinti rendőri intézkedéseket foganatosítja, valamint azon rendőri intézkedések során, amelyek foganatosítására nem jogosult, a végrehajtó rendőr tevékenységét biztosíthatja,
+- b) – a 34. §-ban, a 34/A. §-ban, a 38–40. §-ban, a 44. § (1) bekezdés a) és c)–e) pontjában, a 45. §-ban, a 45/A. §-ban, a 46. § (1) bekezdés b) és c) pontjában, valamint a 46/A. és 46/B. §-ban meghatározott intézkedések kivételével – az V. Fejezet szerinti rendőri intézkedéseket foganatosíthatja, valamint azon rendőri intézkedések során, amelyek foganatosítására nem jogosult, a végrehajtó rendőr tevékenységét biztosíthatja,
 - c) jogosult a VI. Fejezet szerinti kényszerítő eszközök alkalmazására.
 
 (2) A határvadász intézkedése vagy annak elmulasztása, illetve a kényszerítő eszköz alkalmazása elleni jogorvoslatra a IX. Fejezet rendelkezéseit kell alkalmazni.
@@ -253,19 +250,21 @@ kell érteni.
 7. § (1) A belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv ellátja az 1. § (2) bekezdés 14. pontjában meghatározott feladatokat. Ennek keretében:
 
 - a) ellátja
-  - aa) a vonatkozó jogszabályok alapján a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvényben, valamint
-  - ab) a javítóintézet, – fenntartótól függetlenül – a gyermekotthont működtető intézmény, a gyermekotthon és a nevelőszülői hálózat által foglalkoztatott személynek vagy ilyen foglalkoztatásra pályázónak a gyermekek védelméről és a gyámügyi igazgatásról szóló törvényben
+  - aa) a vonatkozó jogszabályok alapján a rendvédelmi feladatokat ellátó szervek hivatásos állományának szolgálati jogviszonyáról szóló törvényben,
+  - ab) a javítóintézet, – fenntartótól függetlenül – a gyermekotthont működtető intézmény, a gyermekotthon és a nevelőszülői hálózat által foglalkoztatott személynek vagy ilyen foglalkoztatásra pályázónak a gyermekek védelméről és a gyámügyi igazgatásról szóló törvényben,
+  - ac) a Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló törvényben
 
 meghatározott kifogástalan életvitel ellenőrzését,
 
 - b) elvégzi
   - ba) az (1c) bekezdésben foglalt kivétellel a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által vezetett minisztérium vagy munkaszervezet, a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szervet irányító miniszter által irányított vagy felügyelt költségvetési szervek, valamint a Nemzeti Közszolgálati Egyetem valamennyi foglalkoztatottjának,
-  - bb) az egészségügyi tevékenység végzésében tanulói jogviszony alapján közreműködő személyek, az egyházi jogi személy fenntartásában vagy tulajdonában álló egészségügyi szolgáltatónál foglalkoztatottak, valamint az önkormányzattal kötött szerződés alapján a feladatokat gazdálkodó szervezeti formában vagy magánorvosként végző háziorvosok kivételével az egészségügyi szolgálati jogviszonyról szóló törvény hatálya alá tartozó egészségügyi szolgáltatónál bármilyen jogviszony keretében foglalkoztatott – ideértve a közreműködőt is – egészségügyi dolgozó, egészségügyben dolgozó, a nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény szerinti felsőoktatási intézmény által fenntartott klinikai központban (a továbbiakban: klinikai központ) foglalkoztatott egészségügyi dolgozó, a honvédelemért felelős miniszter irányítása alá tartozó honvédelmi egészségügyi szolgáltató tekintetében a honvédelmi egészségügyi szolgáltató személyi állományának a honvédelmi szervezetek személyi állományába és a személyi állomány okán ellátásra jogosult hozzátartozók közé nem tartozók egészségügyi ellátásában részt vevő tagjainak, valamint a honvédelmi egészségügyi szolgáltató személyi állományának a más állami fenntartású egészségügyi szolgáltatónál vagy a klinikai központnál szolgálatot teljesítő állományának,
-  - bc)
-  - bd) a területi kormányzati igazgatási szervek foglalkoztatottjának
-  - be) az a) pont ab) alpontja szerinti személyek, a területi gyermekvédelmi szakszolgálatok örökbefogadási tanácsadó és pszichológus munkakörben foglalkoztatottjainak, valamint a nyílt örökbefogadást elősegítő tevékenységre működési engedéllyel rendelkező közhasznú szervezetek foglalkoztatottjainak
+  - bb) az (1c) bekezdésben foglalt kivétellel a kötelező egészségbiztosítás ellátásairól szóló 1997. évi LXXXIII. törvény szerinti finanszírozott egészségügyi szolgáltatónál kizárólag a finanszírozott ellátással összefüggő kötelezettségei tekintetében az egészségügyi dolgozónak vagy egészségügyben dolgozónak,
+  - bc) a Nemzeti Adó- és Vámhivatal személyi állományának,
+  - bd) a területi kormányzati igazgatási szervek foglalkoztatottjának,
+  - be) az a) pont ab) alpontja szerinti személyek, a területi gyermekvédelmi szakszolgálatok örökbefogadási tanácsadó és pszichológus munkakörben foglalkoztatottjainak, valamint a nyílt örökbefogadást elősegítő tevékenységre működési engedéllyel rendelkező közhasznú szervezetek foglalkoztatottjainak,
+  - bf) az egészségügyért felelős miniszter által irányított költségvetési szerv foglalkoztatottjának
 
-[a ba)–be) alpontban foglaltak a továbbiakban együtt: védett állomány] megbízhatósági vizsgálatát,
+[a ba)–bf) alpontban foglaltak a továbbiakban együtt: védett állomány] megbízhatósági vizsgálatát,
 
 - c) végzi a védett állománnyal összefüggő, jogszabályban meghatározott bűncselekmények megelőzését, továbbá a büntetőeljárásról szóló törvényben meghatározottak szerint végzi e bűncselekmények felderítését.
 
@@ -278,19 +277,19 @@ meghatározott kifogástalan életvitel ellenőrzését,
 - e) a rendvédelmi igazgatási szolgálati jogviszonyban,
 - f) a rendvédelmi feladatokat ellátó szervnél fennálló tisztjelölti szolgálati jogviszonyban,
 - g) az egészségügyi szolgálati jogviszonyban,
-- h) a munkaviszonyban, és
-- i) a szerződéses határvadász jogviszonyban
+- h) a munkaviszonyban,
+- i) a szerződéses határvadász jogviszonyban,
+- j) a nemzetbiztonsági szolgálati jogviszonyban, valamint
+- k) a nemzetbiztonsági alkalmazotti jogviszonyban
 
 foglalkoztatott.
 
-(1b) Az (1) bekezdés b) pontja alkalmazásában a hivatásos katasztrófavédelmi szerv és a büntetés-végrehajtási szervezet munkavállalójának kell tekinteni annak a kizárólagos állami tulajdonban lévő gazdasági társaságnak a munkavállalóját is, amely gazdasági társaság tekintetében a tulajdonosi jogokat a hivatásos katasztrófavédelmi szerv vagy a büntetés-végrehajtási szervezet gyakorolja.
+(1b) Az (1) bekezdés b) pontja alkalmazásában a hivatásos tűzoltó és polgári védelmi szerv és a büntetés-végrehajtási szervezet munkavállalójának kell tekinteni annak a kizárólagos állami tulajdonban lévő gazdasági társaságnak a munkavállalóját is, amely gazdasági társaság tekintetében a tulajdonosi jogokat a hivatásos tűzoltó és polgári védelmi szerv vagy a büntetés-végrehajtási szervezet gyakorolja.
 
-(1c) Az (1) bekezdés b) pont ba) alpontjától eltérően nem tartozik a védett állomány körébe
+(1c) Az (1) bekezdés b) pont ba) és bb) alpontjától eltérően nem tartozik a védett állomány körébe
 
-- a) – a kormányzati szolgálati jogviszonyban állók kivételével – a nemzeti köznevelésről szóló törvényben meghatározott intézménnyel munkavégzésre irányuló jogviszonyban álló személy,
-- b) a szociális intézménnyel munkavégzésre irányuló jogviszonyban álló személy,
-- c) a honvédelmi szervezetek foglalkoztatottja, ez a kivétel azonban nem terjed ki az (1) bekezdés b) pont bb) alpontja szerint megbízhatósági vizsgálat alá vonható, a honvédelemért felelős miniszter irányítása alá tartozó honvédelmi egészségügyi szolgáltató személyi állományára, továbbá
-- d) a Kormány rendeletében a feladat- és tevekénységi kör mérlegelése alapján a megbízhatósági vizsgálat elvégzésének lehetősége alól mentesített szerv foglalkoztatottja.
+- a) a honvédelmi egészségügyi szolgáltatónál foglalkoztatott azon egészségügyi dolgozó és egészségügyben dolgozó, aki kizárólag a honvédelmi szervezetek személyi állományába tartozók és a személyi állomány okán ellátásra jogosult hozzátartozók egészségügyi ellátásában vesz részt, továbbá
+- b) a Kormány rendeletében a feladat- és tevékenységi kör mérlegelése alapján a megbízhatósági vizsgálat elvégzésének lehetősége alól mentesített szerv foglalkoztatottja.
 
 (2) A belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv nyomozóhatósági jogkört nem gyakorol.
 
@@ -368,9 +367,9 @@ foglalkoztatott.
 
 7/F. § (1) Az általános rendőri feladatok ellátására létrehozott szerv nyilvántartásaiból a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv és az idegenrendészeti szerv – feladatainak teljesítéséhez – a VIII. Fejezet szerint kérhet adatot. Az adattovábbítás jogszerűségéért és pontosságáért az a szerv felel, amelyik az adatot továbbította.
 
-(2) Ha az általános rendőrségi feladatok ellátására létrehozott szerv vagy a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv feladatellátása során hatáskörébe nem tartozó bűncselekményre utaló, vagy személyi védelem ellátásával, Védelmi Program előkészítésével és végrehajtásával, illetve személyvédelmi és létesítménybiztosítási feladattal összefüggő információ birtokába jut, azt haladéktalanul köteles átadni a hatáskörrel rendelkező szervnek. Az általános rendőrségi feladatok ellátására létrehozott szerv nem köteles átadni az információt, ha azzal veszélyeztetné az 1. § (2) bekezdés 15. pont b) alpontjában, 15b. pontjában vagy 25. pontjában meghatározott feladata ellátását.
+(2) Ha az általános rendőrségi feladatok ellátására létrehozott szerv vagy a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv feladatellátása során hatáskörébe nem tartozó bűncselekményre utaló, vagy személyi védelem ellátásával, Védelmi Program előkészítésével és végrehajtásával, illetve személyvédelmi és létesítménybiztosítási feladattal összefüggő információ birtokába jut, azt haladéktalanul köteles átadni a hatáskörrel rendelkező szervnek. Az általános rendőrségi feladatok ellátására létrehozott szerv nem köteles átadni az információt, ha azzal veszélyeztetné az 1. § (2) bekezdés 15., 15b., 24., illetve 25. pontjában meghatározott feladata ellátását.
 
-(3) Az általános rendőrségi feladatok ellátására létrehozott szerv részére az 1. § (2) bekezdés 15. pont b) alpontjában, 15b. pontjában vagy 25. pontjában meghatározott feladata ellátásával összefüggésben a külföldi titkosszolgálatok által továbbított adatok, információk kizárólag azon külföldi titkosszolgálat előzetes hozzájárulásával továbbíthatók más adatkezelő részére, amelytől az információ származik.
+(3) Az általános rendőrségi feladatok ellátására létrehozott szerv részére az 1. § (2) bekezdés 15., 15b., 24., illetve 25. pontjában meghatározott feladata ellátásával összefüggésben a külföldi titkosszolgálatok által továbbított adatok, információk kizárólag azon külföldi titkosszolgálat előzetes hozzájárulásával továbbíthatók más adatkezelő részére, amelytől az információ származik.
 
 7/G. § (1) A központi szerv vagy a rendőrség nemzetközi bűnügyi együttműködési központja képviseli a rendőrséget a nemzetközi rendvédelmi szervezetekben, különösen a Bűnügyi Rendőrség Nemzetközi Szervezetében (a továbbiakban: Interpol), a Bűnüldözési Együttműködés Európai Uniós Ügynökségében (a továbbiakban: Europol), az Ügynökségben, valamint – ha a miniszter másként nem rendelkezik – a két- és többoldalú nemzetközi szerződéseken alapuló rendészeti tárgyú nemzetközi kapcsolatokban.
 
@@ -409,18 +408,18 @@ foglalkoztatott.
 
 (3) Ha a települési önkormányzatok többsége, illetve a megyei (fővárosi) önkormányzat a kinevezéssel szemben foglal állást, és a kinevezési jogkör gyakorlója nem állít újabb jelöltet, döntése szakmai indokairól az érintett önkormányzatokat állásfoglalásban tájékoztatja.
 
-(4) A rendőrkapitány vagy kijelölt helyettese évente beszámol a rendőrkapitányság illetékességi területén működő települési önkormányzat képviselő-testületének a település közbiztonságának helyzetéről, a közbiztonság érdekében tett intézkedésekről és az azzal kapcsolatos feladatokról. A megyei (fővárosi) önkormányzat felkérésére évente a rendőrfőkapitány vagy kijelölt helyettese számol be.
+(4) A rendőrkapitány vagy kijelölt helyettese a rendőrkapitányság illetékességi területén működő települési önkormányzat képviselő-testületét – annak felkérésére – évente tájékoztatja a település közbiztonságának helyzetéről, a közbiztonság érdekében tett intézkedésekről és az azzal kapcsolatos feladatokról, továbbá a határrend és a határőrizet helyzetéről, valamint a határforgalom alakulásáról.
 
-(5) Ha a beszámolót a települési önkormányzatok többsége, illetőleg a megyei (fővárosi) önkormányzat nem fogadja el, három hónapon belül újabb beszámolót kell tartani. Ismételt elutasítás esetén a települési önkormányzatok többsége a megyei (fővárosi) rendőrfőkapitányhoz, a megyei (fővárosi) önkormányzat közgyűlése az országos rendőrfőkapitányhoz fordulhat. A megyei (fővárosi) rendőrfőkapitány, illetőleg az országos rendőrfőkapitány köteles az önkormányzatok által meghatározott kérdésekre is kiterjedő átfogó vizsgálatot tartani, ennek keretében a rendőri vezető felelősségét, illetőleg alkalmasságát megvizsgálni. A vizsgálat eredményéről az önkormányzatokat tájékoztatni kell. A megyei (fővárosi) rendőrfőkapitány, az országos rendőrfőkapitány köteles a közbiztonsági feladatok ellátása érdekében a vizsgálat szerint szükséges szolgálatszervezési, szervezeti, személyi és belső irányítási intézkedéseket megtenni.
+(5) A határrendészeti kirendeltség vezetője vagy kijelölt helyettese a határrendészeti kirendeltség illetékességi területén működő települési önkormányzat képviselő-testületét – annak felkérésére – évente tájékoztatja a határrend és a határőrizet helyzetéről, valamint a határforgalom alakulásáról.
 
-(6) Az általános rendőrségi feladatok ellátására létrehozott szerv a (4) bekezdésben foglaltakon kívül is tájékoztatja az önkormányzatot, ha a lakosság széles körét érintő rendőri intézkedést tervez végrehajtani, feltéve, hogy ezzel nem veszélyezteti az intézkedés eredményességét.
+(6) A rendőrfőkapitány vagy kijelölt helyettese
 
-(7) A (4) bekezdésben foglaltakon kívül a határrend és határőrizet helyzetéről, valamint a határforgalom alakulásáról
+- a) a megyei (fővárosi) rendőr-főkapitányság illetékességi területén működő megyei (fővárosi) önkormányzat képviselő-testületét – annak felkérésére – évente tájékoztatja a megye (főváros) közbiztonságának helyzetéről, a közbiztonság érdekében tett intézkedésekről és az azzal kapcsolatos feladatokról;
+- b) a határterülettel érintett területi önkormányzatok és megyei jogú városok közgyűlését – annak felkérésére – évente tájékoztatja a határrend és a határőrizet helyzetéről, valamint a határforgalom alakulásáról.
 
-- a) a határterülettel érintett területi önkormányzatok és megyei jogú városok közgyűlését a rendőrfőkapitány vagy kijelölt helyettese évente,
-- b) az illetékességi területén lévő települési önkormányzat képviselő-testületét a rendőrkapitány, a határrendészeti kirendeltség vezetője vagy kijelölt helyettese felkérésre tájékoztatja.
+(7) Az általános rendőrségi feladatok ellátására létrehozott szerv a (4)–(6) bekezdésben foglaltakon kívül is tájékoztatja az önkormányzatot, ha a lakosság széles körét érintő rendőri intézkedést tervez végrehajtani, feltéve, hogy ezzel nem veszélyezteti az intézkedés eredményességét.
 
-(8) A rendőrfőkapitány a fővárosi és megyei kormányhivatal vezetőjét, a fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatala vezetőjét, a területi önkormányzat közgyűlésének elnökét (főpolgármestert), a területi katasztrófavédelmi szerv vezetőjét, az Alkotmányvédelmi Hivatal területi szervének vezetőjét; a rendőrkapitány vagy a határrendészeti kirendeltség vezetője a települési önkormányzat polgármesterét tájékoztatja
+(8) A rendőrfőkapitány a fővárosi és megyei kormányhivatal vezetőjét, a fővárosi és megyei kormányhivatal járási (fővárosi kerületi) hivatala vezetőjét, a területi önkormányzat közgyűlésének elnökét (főpolgármestert), a területi hivatásos tűzoltó és polgári védelmi szerv vezetőjét, az Alkotmányvédelmi Hivatal területi szervének vezetőjét; a rendőrkapitány vagy a határrendészeti kirendeltség vezetője a települési önkormányzat polgármesterét tájékoztatja
 
 - a) a lakosságot a szomszédos állam területéről fenyegető veszélyről;
 - b) a tömegesen menekülő, illetve ideiglenes menedéket kérő személyek várható érkezéséről;
@@ -531,6 +530,8 @@ alkalmazhat, illetve használhat.
 - c) az (EU) 2019/1896 európai parlamenti és tanácsi rendelet 13. cikke szerinti nemzeti kapcsolattartó pont feladatainak ellátása során történő kapcsolattartás;
 - d) a közös művelet, a gyorsreagálású határvédelmi intervenció, a visszaküldési művelet vagy visszaküldési intervenció végrehajtása során történő feladatmegosztás;
 - e) az (EU) 2019/1896 európai parlamenti és tanácsi rendelet 121. cikke szerinti jelentések elkészítésével kapcsolatos együttműködés.
+
+10/F. § A rendőrség az 1. § (2) bekezdés 15a. pontjában felsorolt bűncselekmények megelőzésével és felderítésével kapcsolatos feladatai ellátása céljából jogosult a közös személyazonosítóadat-tárban (a továbbiakban: CIR) tárolt adatok lekérdezésére az (EU) 2019/817 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében foglaltaknak megfelelően.
 
 ### IV. Fejezet — A RENDŐRSÉG MŰKÖDÉSÉNEK ÁLTALÁNOS ELVEI ÉS SZABÁLYAI
 
@@ -703,6 +704,20 @@ igazolja.
 
 (8) E § alkalmazásában személyazonosító adaton az érintett személy nevét, születési helyét, születési idejét és anyja születési családi és utónevét kell érteni.
 
+(9) Ha az igazoltatott személyazonossága a (2) bekezdés alapján nem állapítható meg, – a (4) és (4a) bekezdésben meghatározottakon túl – a személyazonosság megállapítása céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (1) bekezdésében és az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (1) bekezdésében meghatározott esetekben a CIR-ben tárolt adatokat a rendőrség (12) bekezdés szerinti szervei az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (2) és (3) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (2) és (3) bekezdésében foglaltaknak megfelelően lekérdezhetik.
+
+(10) A CIR-ben tárolt adatokkal történő összevetéshez az igazoltatottól ujjnyomat vehető, róla fényképfelvétel készíthető.
+
+(11) A (9) bekezdés szerinti lekérdezés célja – az (EU) 2019/817 európai parlamenti és tanácsi rendelet 2. cikk (1) bekezdés b) és c) pontjában, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 2. cikk (1) bekezdés b) és c) pontjában meghatározott célkitűzéseknek megfelelően – az igazoltatott személy személyazonosságának megállapítása a közrend, a közbiztonság védelme érdekében, bűnmegelőzési vagy bűnüldözési célból, vagy a tartózkodás jogszerűségének megállapítása céljából.
+
+(12) A CIR lekérdezésére a rendőrség 4. § (2) bekezdésében meghatározott szervei a (11) bekezdésben meghatározott célból jogosultak az igazoltatás helyszínén vagy az előállítás során az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (3) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (3) bekezdése szerinti adatok megadásával.
+
+(13) Természeti katasztrófa vagy baleset esetén a rendőrség 4. § (2) bekezdésében meghatározott szervei – az idegenrendészeti szerv és a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv kivételével – az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdése alapján a CIR-ben tárolt adatokkal történő összevetés érdekében lekérdezheti a CIR-t a személyazonosságukat igazolni nem tudó ismeretlen személyek vagy az ismeretlen személyazonosságú holttest vagy holttestrész azonosítása céljából e személyek biometrikus adataival.
+
+(14) A rendőri szerv a (13) bekezdésben foglalt ellenőrzés elvégzéséhez rögzítheti a személyazonosságukat igazolni nem tudó ismeretlen személyek vagy az ismeretlen személyazonosságú holttest vagy holttestrész biometrikus adatait.
+
+(15) A (10) és (14) bekezdésben meghatározottak szerint rögzített biometrikus adat – a (7) bekezdéstől eltérően – kizárólag az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (1) és (4) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (1) és (4) bekezdése szerinti lekérdezés elvégzéséhez, annak befejezéséig kezelhető, ezt követően haladéktalanul törölni kell.
+
 29/A. § (1) Ha az igazoltatott személyazonossága a 29. § (2), illetve (2a) bekezdése alapján nem állapítható meg, – a 29. § (4) és (4a) bekezdésében meghatározottakon túl – a 2004/512/EK tanácsi határozattal létrehozott vízuminformációs rendszerben (a továbbiakban: Vízuminformációs Rendszer) tárolt adatokkal történő összevetés céljából a vízuminformációs rendszerről (VIS) és a rövid távú tartózkodásra jogosító vízumokra vonatkozó adatok tagállamok közötti cseréjéről (VIS-rendelet) szóló, 2008. július 9-i 767/2008/EK európai parlamenti és tanácsi rendelet (a továbbiakban: VIS rendelet) 20. cikke alapján történő ellenőrzés céljából az igazoltatottól ujjnyomat vehető.
 
 (2) Az (1) bekezdésben meghatározott célból rögzített ujjnyomat-adat – a 29. § (7) bekezdésétől eltérően – kizárólag a VIS rendelet 20. cikke szerinti keresés elvégzéséhez, annak befejezéséig kezelhető, ezt követően haladéktalanul törölni kell.
@@ -798,7 +813,7 @@ igazolja.
 
 (3) A rendőrség a határforgalom ellenőrzése során engedélyezi a határátlépés jogszabályban meghatározott feltételeivel rendelkező személyek határátlépését, illetve megtagadja a határátlépés feltételeivel nem rendelkező személyek határátléptetését.
 
-(3a) Az (EU) 2016/399 európai parlamenti és tanácsi rendelet 11. cikk (1) bekezdésében szereplő okmányokkal rendelkező személyek úti okmányait bélyegzőlenyomattal kell ellátni.
+(3a)
 
 (4) Az utasadat-információs egységnek az elemző-értékelő tevékenysége alapján az Nbtv. 52/H. § (7) bekezdése vagy az Nbtv. 52/N. §-a szerint feltárt információról szóló tájékoztatása alapján a rendőrség az (1)–(3) bekezdés szerinti intézkedések alá vonhatja azt a személyt, akire a feltárt információ vonatkozik. Az ennek során megállapított adatokról és beszerzett információkról a rendőrség az utasadat-információs egységet kérésére visszatájékoztathatja.
 
@@ -843,8 +858,13 @@ igazolja.
 - f) a közforgalom számára nyitva álló létesítmény működésére, vagy bármely rendezvény biztonságára vonatkozó feltételek megtartását ellenőrizheti, a létesítmény üzemeltetőjét a közforgalom számára nyitva álló létesítmény működésének felfüggesztésére, a rendezvény szervezőjét a rendezvény félbeszakítására kötelezheti,
 - g) a hatásterület egészét vagy annak meghatározott részét – ideértve a hatásterületen lévő épületet is – lezárhatja, az ott tartózkodókat távozásra kötelezheti,
 - h) a közúti forgalmat irányíthatja, korlátozhatja, illetve szüneteltetheti,
-- i) a tömegközlekedést korlátozhatja, szüneteltetheti, valamint
-- j) járművet elszállíthat, vagy egyéb módon eltávolíthat.
+- i) a tömegközlekedést korlátozhatja, szüneteltetheti,
+- j) járművet elszállíthat, vagy egyéb módon eltávolíthat, valamint
+- k) az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdésében foglaltak szerint lekérdezheti a CIR-t.
+
+(1a) A CIR-ben történő, (1) bekezdés k) pontja szerinti lekérdezéshez a rendőri szerv rögzítheti a személyazonosságukat igazolni nem tudó ismeretlen személyek vagy az ismeretlen személyazonosságú holttest vagy holttestrész biometrikus adatait.
+
+(1b) A CIR-ben történő lekérdezéshez rögzített biometrikus adat a lekérdezés befejezéséig kezelhető, ezt követően haladéktalanul törölni kell.
 
 (2) E § alkalmazásában a terrorcselekmény hatásterülete az a település vagy a település pontosan meghatározott és körbehatárolt területe, főváros esetében a kerület vagy annak pontosan meghatározott és körbehatárolt területe, ahol
 
@@ -966,7 +986,7 @@ használható fel.
 
 (7) Ha a (6) bekezdésben megjelölt eljárás lefolytatásához vagy az ott meghatározott egyéb célból azokra nincs szükség,
 
-- a) az (1) és (5e) bekezdés alapján rögzített felvételt a rögzítést követő harminc nap elteltével,
+- a) az (1) és (5e) bekezdés alapján rögzített felvételt a rögzítést követő hatvan nap elteltével,
 - b) a (2) bekezdés alapján rögzített felvételt a rögzítést követő 30 nap elteltével,
 - c) az (5), (5a) és (5c) bekezdés alapján rögzített felvételt a rögzítést követő három munkanap elteltével,
 - d) az (5b) bekezdés alapján rögzített felvételt a rögzítést követő egy év elteltével
@@ -992,7 +1012,7 @@ készített felvételt.
 
 igényelhet adatot.
 
-(1a) A rendőrség a segélyhívást követő intézkedés lefolytatása céljából az intézkedés lefolytatására feladat- és hatáskörrel rendelkező egészségügyi szervet, hivatásos katasztrófavédelmi szervet a segélyhívásokkal kapcsolatban a rendőrség által kezelt adatok továbbításával értesíti.
+(1a) A rendőrség a segélyhívást követő intézkedés lefolytatása céljából az intézkedés lefolytatására feladat- és hatáskörrel rendelkező egészségügyi szervet, hivatásos tűzoltó és polgári védelmi szervet a segélyhívásokkal kapcsolatban a rendőrség által kezelt adatok továbbításával értesíti.
 
 (2) A rendőrség a felvétel kezelése során köteles megtenni az ahhoz szükséges szervezési, technikai és egyéb adatbiztonsági intézkedéseket, hogy az érintett személy személyes adatait, így különösen magántitkait és magánéletének körülményeit illetéktelen személy tudomására jutásától megóvja.
 
@@ -1482,7 +1502,7 @@ alkalmazhatja.
 
 (6) A rendőrség az 1. § (2) bekezdés 15a. pont a) alpontjában felsorolt bűncselekmények megelőzésével kapcsolatos feladatai ellátása érdekében titkos információgyűjtést kizárólag az e törvényben meghatározott szabályok alapján folytathat.
 
-(7) A rendőrség az 1. § (2) bekezdés 15. pont b) alpontjában és 15b. pontjában meghatározott feladata, 6a. pontjában meghatározott személyvédelmi feladata vagy 24. pontjában meghatározott feladata ellátása érdekében az Nbtv. 53–60. §-a alkalmazásával folytathat titkos információgyűjtést, amelynek ellátása során az Nbtv. 38–51. §-a szerint jogosult adatok igénylésére és kezelésére. A rendőrség e feladatkörében folytatott, az Nbtv. 56. §-ában meghatározott titkos információgyűjtését az igazságügyért felelős miniszter engedélyezi, továbbá
+(7) A rendőrség az 1. § (2) bekezdés 15. pontjában, 15b. pontjában, 24. pontjában vagy 25. pontjában meghatározott feladata ellátása érdekében az Nbtv. 53–60. §-a alkalmazásával folytathat titkos információgyűjtést, amelynek ellátása során az Nbtv. 38–51. §-a szerint jogosult adatok igénylésére és kezelésére. A rendőrség e feladatkörében folytatott, az Nbtv. 56. §-ában meghatározott titkos információgyűjtését az igazságügyért felelős miniszter engedélyezi, továbbá
 
 - a) ahol az Nbtv. nemzetbiztonsági szolgálatot említ – az Nbtv. 54. § (2) bekezdésében szereplő rendelkezés kivételével –, azon az általános rendőrségi feladatok ellátására létrehozott szervet kell érteni,
 - b) az Nbtv. 53. § (1) bekezdésében és 58. § (1) bekezdésében meghatározott feladatokon az e rendelkezésben megjelölt rendőrségi feladatokat kell érteni,
@@ -1798,7 +1818,7 @@ egyértelmű azonosítására szolgáló adatokat.
 
 75/H. § (1) A bírói engedélyhez kötött eszközök alkalmazása során beszerzett, a titkos információgyűjtés alapjául szolgáló eljárásban nyilvánvalóan nem érintett személyre vonatkozó adatot haladéktalanul törölni kell, az a továbbiakban nem használható fel.
 
-(2) A bírói engedélyhez kötött eszköz alkalmazásának befejezését követő nyolc napon belül törölni kell a bírói engedélyhez kötött eszköz alkalmazásának célja szempontjából érdektelen adatot vagy az ügyben nem érintett személy adatait.
+(2) A bírói engedélyhez kötött eszköz alkalmazásának befejezését követő harminc napon belül törölni kell a bírói engedélyhez kötött eszköz alkalmazásának célja szempontjából érdektelen adatot vagy az ügyben nem érintett személy adatait.
 
 (3) Ha a titkos információgyűjtéssel érintett személyek adatait és a titkos információgyűjtés eredményeként keletkezett adatokat a büntetőeljárásban bizonyítékként kívánják felhasználni, az (1) és (2) bekezdés alapján a bizonyítékként történő felhasználásról szóló döntést követően kell az adatokat törölni.
 
@@ -1806,9 +1826,9 @@ egyértelmű azonosítására szolgáló adatokat.
 
 ### A titkos információgyűjtés és a büntetőeljárás kapcsolata
 
-75/I. § (1) Ha a bírói engedélyhez kötött eszköz alkalmazása során olyan adat keletkezik, amely alapján büntetőeljárás megindításának lehet helye, a titkos információgyűjtést folytató szerv vezetője a büntetőeljárásban felhasználni kívánt adat megszerzését követő nyolc napon belül kezdeményezi a büntetőeljárás megindítását.
+75/I. § (1) Ha a bírói engedélyhez kötött eszköz alkalmazása során olyan adat keletkezik, amely alapján büntetőeljárás megindításának lehet helye, a titkos információgyűjtést folytató szerv vezetője a büntetőeljárásban felhasználni kívánt adat megszerzését követő harminc napon belül kezdeményezi a büntetőeljárás megindítását.
 
-(1a) Ha a bírói engedélyhez kötött eszköz alkalmazása során olyan adat keletkezik, amely alapján a büntetőeljárásról szóló 2017. évi XC. törvény (a továbbiakban: Be.) 817/A. § (1) bekezdése szerinti, közhatalom gyakorlásával vagy közvagyon kezelésével kapcsolatos kiemelt bűncselekmény miatt büntetőeljárás megindításának lehet helye, a titkos információgyűjtést folytató szerv vezetője a büntetőeljárásban felhasználni kívánt adat megszerzését követő nyolc napon belül az NVVH-nál kezdeményezi a büntetőeljárás megindítását.
+(1a) Ha a bírói engedélyhez kötött eszköz alkalmazása során olyan adat keletkezik, amely alapján a büntetőeljárásról szóló 2017. évi XC. törvény (a továbbiakban: Be.) 817/A. § (1) bekezdése szerinti, közhatalom gyakorlásával vagy közvagyon kezelésével kapcsolatos kiemelt bűncselekmény miatt büntetőeljárás megindításának lehet helye, a titkos információgyűjtést folytató szerv vezetője a büntetőeljárásban felhasználni kívánt adat megszerzését követő harminc napon belül az NVVH-nál kezdeményezi a büntetőeljárás megindítását.
 
 (2) Ha a bírói engedélyhez kötött eszköz alkalmazását nem maga a titkos információgyűjtést folytató szerv hajtotta végre, az (1) bekezdésben meghatározott határidőt attól a naptól kell számítani, amikor a titkos információgyűjtésnek az (1) bekezdés szerint felhasználni kívánt eredményét tartalmazó adathordozó, irat vagy annak kivonata a titkos információgyűjtést folytató szervhez megérkezett.
 
@@ -1883,7 +1903,7 @@ kezeli.
 
 (3) A rendőrség szervei a hatáskörükbe és illetékességükbe tartozó bűnüldözési, rendészeti, határrendészeti és közigazgatási ügyekben adatkezelést végeznek.
 
-79. § A bűnüldözési, a rendészeti, a határrendészeti és a közigazgatási, valamint a belső igazgatási feladatokhoz kapcsolódó adatokat elkülönítetten kell kezelni, illetőleg feldolgozni.
+79. § A bűnüldözési, a rendészeti, a határrendészeti és a közigazgatási, valamint a belső igazgatási feladatokhoz kapcsolódó adatokat – a 91/H. §-ban és a 91/J. § (7) bekezdésében foglaltak kivételével – elkülönítetten kell kezelni és feldolgozni.
 
 80. § (1) A rendőrségi adatkezelő szerv, illetőleg a megbízási szerződés keretei között az adatfeldolgozó szerv [91/A. § (2) bekezdés] vezetője felelős a személyes adatok körében a jogosulatlan hozzáférés, adattovábbítás, nyilvánosságra hozatal, megváltoztatás vagy törlés megelőzését, illetőleg megakadályozását biztosító személyi és technikai védelem biztosításáért.
 
@@ -1930,6 +1950,8 @@ adatok köre
 81. § A rendőrség az intézkedéssel érintett természetes személy személyazonosító adatait – nem magyar állampolgár esetében állampolgárságát is –, lakcímét, értesítési címét, az üggyel összefüggő adatait, továbbá a bűnüldözési célú adatkezelésekben a bűncselekményhez kapcsolódó kriminalisztikai jellegű adatokat kezeli. A Rendőrség törvény rendelkezése alapján azonosító kódokat használhat.
 
 81/A. § A rendőrség kezeli az általa fogadott segélyhívások esetén a hívó fél által megadott adatokat és a hívó fél által használt telefonállomás azonosított adatait a segélyhívás fogadásától számított egy évig.
+
+81/B. § Az általános rendőrségi feladatok ellátására létrehozott szerv állandó ügyeleti szolgálata a 91/J. § (7) bekezdése szerinti egyedi adatkezelés során tudomására jutott adatokat az összekapcsolástól számított 30 napig kezeli.
 
 82. § (1) A rendőrség a különleges adatok közül kezeli
 
@@ -2171,6 +2193,8 @@ bűnüldözési adatállományban kezelheti.
 
 (12) A betekintés céljából történő hozzáférés kezdeményezésére csak az a személy jogosult, akinek a feladatköre alapján az országos rendőr-főkapitány erre felhatalmazást adott, és erről a VIS nemzeti központi hatóságot értesítette. A (9) bekezdés b) pontja szerinti azonosító kódot az értesítést követően a VIS nemzeti központi hatóság bocsátja a kezdeményezésre jogosult személy rendelkezésére. Vissza kell vonni a felhatalmazását annak – és erről a VIS nemzeti központi hatóságot értesíteni kell –, akinek a felhatalmazás alapjául szolgáló feladatköre megszűnt.
 
+(13) Az általános rendőrségi feladatok ellátására létrehozott szerv – illetve e szerv felkérésére a szakértői nyilvántartó szerv – a Btk. szerinti terrorcselekmény és az Európai Unió tagállamaival folytatott bűnügyi együttműködésről szóló 2012. évi CLXXX. 1. számú melléklete által meghatározott bűncselekmények megelőzése, felderítése és nyomozása céljából jogosult a CIR-ben tárolt adatok lekérdezésére az (EU) 2019/817 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében foglaltaknak megfelelően.
+
 91/D. § A rendőrség bűnüldözési adatállományába csak a rendőrség hozzáférési jogosultsággal rendelkező munkatársa, a rendőrség működését ellenőrző szerv erre felhatalmazott tagja, az irányító minisztériumnak a miniszter által kijelölt munkatársa, a Nemzeti Adatvédelmi és Információszabadság Hatóság elnöke, elnökhelyettese és köztisztviselője, az ügyész, továbbá törvény által feljogosított más szerv képviselője tekinthet be, kérhet felvilágosítást vagy értesítést.
 
 91/E. § (1) A bűnüldözési adatállományból más bűnüldöző szerv részére – kérelemre – az adatigénylő hatáskörébe és illetékességébe tartozó feladatai ellátásához szükséges és törvény alapján általa kezelhető adatok továbbíthatók.
@@ -2263,9 +2287,11 @@ részére.
 
 (6) A bűnügyi felügyelet, a távoltartás, a pártfogó felügyelet, valamint a reintegrációs őrizet keretében előírt magatartási szabályok megtartásának, továbbá a külföldi embercsempész elleni büntetőeljárásban alkalmazott feltételes ügyészi felfüggesztés ellenőrzése során keletkezett adatállományból a rendőrség a 91/E. § (1)–(5) bekezdése alapján továbbíthat adatokat.
 
+(7) Az általános rendőrségi feladatok ellátására létrehozott szerv állandó ügyeleti szolgálata a jogszabályban meghatározott feladatainak teljesítése, a szükséges intézkedések megtétele érdekében az állandó ügyeleti szolgálat számára jogszerűen hozzáférhető adatállományt összekapcsolva egyedi adatkezelést végezhet. Az egyedi adatkezelés során tudomásra jutott információt kizárólag az érintett esettel összefüggő rendőrségi eljárásban lehet felhasználni.
+
 ### A határrendészeti adatkezelés
 
-91/K. § (1) A rendőrség a határforgalom ellenőrzése során, az Európai Unió kötelező jogi aktusaival összhangban az államhatáron átlépők által bemutatott okmányok, valamint a határátlépés során használt gépjármű adatait különösen az alábbi nyilvántartások adataival veti össze:
+91/K. § (1) A rendőrség a határforgalom ellenőrzése során, az Európai Unió kötelező jogi aktusaival összhangban az államhatáron átlépők által bemutatott okmányok, biometrikus adataik, valamint a határátlépés során használt gépjármű adatait különösen az alábbi nyilvántartások adataival veti össze:
 
 - a) a központi idegenrendészeti nyilvántartás,
 - b) a körözési nyilvántartási rendszer,
@@ -2278,9 +2304,16 @@ részére.
 - i) az Európai Határregisztrációs Rendszer,
 - k) a 91/J. § (5a) bekezdése szerinti adatbázis.
 
-(2)
+(2) Az (1) bekezdésben meghatározott összevetés az (EU) 2019/817 európai parlamenti és tanácsi rendelet 1. cikk (2) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 1. cikk (2) bekezdése szerinti interoperabilitást biztosító keret elemeinek felhasználásával is végrehajtható.
 
 (3) A Rendőrség a határforgalom ellenőrzése során az államhatáron átlépő vízumkötelezett harmadik országbeli állampolgár által bemutatott okmányok adatait és e személy ujjnyomatát összeveti a Vízuminformációs Rendszerrel.
+
+(4) A rendőrség az (1) bekezdés szerinti határforgalom-ellenőrzés során az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 11. pontja szerinti biometrikus adatok közül
+
+- a) az arcképmásnak az arcképelemző tevékenységet végző szerv, illetve
+- b) az ujjnyomatnak a bűnügyi nyilvántartási rendszerről, az Európai Unió tagállamainak bíróságai által magyar állampolgárokkal szemben hozott ítéletek nyilvántartásáról, valamint a bűnügyi és rendészeti biometrikus adatok nyilvántartásáról szóló törvény szerinti szakértői nyilvántartó szerv
+
+részére történő megküldésével összehasonlítást kezdeményezhet a biometrikus adatok elemzése érdekében.
 
 91/L. § (1) A rendőrség a Magyarország területén történő jogszerű tartózkodás szabályainak ellenőrzése, bűnüldözési és bűnmegelőzési célból az (EU) 2017/2226 európai parlamenti és tanácsi rendelet 34. cikkében meghatározott adatmegőrzési ideig a határrendészeti adatállományban kezeli a határon átlépő, a harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról szóló törvény szerinti harmadik országbeli állampolgárok
 
@@ -2298,7 +2331,16 @@ részére.
 - a) Magyarország államhatárát nem határátkelőhelyen vagy határátlépési ponton lépték át, vagy
 - b) személyazonosságukat hitelt érdemlően nem tudják igazolni.
 
-(2) A rendőrség az (1) és (1a) bekezdés szerinti nyilvántartásból törvényben meghatározott feladat teljesítése érdekében adatot szolgáltat a bíróságnak, az ügyészségnek, az NVVH-nak, a nyomozó hatóságnak, az idegenrendészeti hatóságnak, a menekültügyi hatóságnak, a nemzetbiztonsági szolgálatoknak, továbbá az állami adó- és vámhatóságnak.
+(1b) A rendőrség a Magyarország területén történő jogszerű beutazás szabályainak ellenőrzése céljából, valamint bűnüldözési és bűnmegelőzési célból a határátlépéstől számított 180 napig a határrendészeti adatállományban kezeli a határon átlépő, a szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és tartózkodásáról szóló törvény alapján a szabad mozgás uniós jogával rendelkező személyek
+
+- a) családi és utónevét,
+- b) születési idejét (év, hó, nap),
+- c) nemére vonatkozó adatot,
+- d) állampolgárságára vonatkozó adatot,
+- e) útiokmányának számát, típusát,
+- f) beutazásának, illetve kiutazásának pontos időpontját, az igénybe vett határátkelőhelyet, a határátlépés során használt gépjárműve rendszámát.
+
+(2) A rendőrség az (1)–(1b) bekezdés szerinti nyilvántartásból törvényben meghatározott feladat teljesítése érdekében adatot szolgáltat a bíróságnak, az ügyészségnek, az NVVH-nak, a nyomozó hatóságnak, az idegenrendészeti hatóságnak, a menekültügyi hatóságnak, a nemzetbiztonsági szolgálatoknak, továbbá az állami adó- és vámhatóságnak.
 
 (2a) A rendőrség (1) bekezdésben meghatározott nyilvántartásából az (1) bekezdésben meghatározott adatokat az idegenrendészeti hatóság – a huzamos tartózkodás jogszerűségének ellenőrzése céljából – a konkrét cél megjelölésével átveheti.
 
@@ -2324,6 +2366,8 @@ részére.
 - c) a büntetőügyben eljáró nyomozó hatóság, ügyészség, az NVVH és bíróság
 
 az Európai Határregisztrációs Rendszerből adatot igényelhet a központi hozzáférési ponthoz benyújtott, indokolással ellátott kérelem útján.
+
+(11) A rendőrség végrehajtja az (EU) 2019/817 európai parlamenti és tanácsi rendeletben, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendeletben a határforgalom-ellenőrzést végrehajtó hatóságok számára meghatározott feladatokat.
 
 91/M. § (1) A rendőrség a határforgalom-ellenőrzés során – az illegális bevándorlás elleni intézkedések elősegítése céljából – az utasok repülésre történő bejelentkezése befejezésének időpontjától jogosult a személyszállítást végző légi fuvarozótól a (2) bekezdésben felsorolt adatokat kérni azokról az utasokról, akiket nem az Európai Unió valamely tagállamának vagy a schengeni vívmányoknak az Európai Unió keretében történő beillesztéséről szóló jegyzőkönyv 6. cikke alapján az Európai Unió Tanácsával kötött, a schengeni vívmányok végrehajtásában, alkalmazásában és fejlesztésében való részvételről szóló megállapodásban részes állam területéről szállít a személyszállítást végző légi fuvarozó Magyarország területére.
 
@@ -2444,7 +2488,7 @@ a rendőrség a gyorsított átléptetésre való jogosultság a)–d) pontban m
 - b) a pártfogó felügyelet alatt állók és a bíróság által kitiltottak adatait, továbbá a foglalkozástól, a járművezetéstől eltiltottak adatait azokban az esetekben, amikor a foglalkozás gyakorlásához szükséges engedély kiadása a rendőrség hatáskörébe tartozik öt évig, illetőleg ezek hatályának lejártáig,
 - c) külön jogszabályban meghatározottak szerint a rendőrség által kiadott engedély alapján, illetve a rendőrség hatósági ellenőrzési jogkörébe tartozó tevékenységet folytató személyek azonosításához szükséges, továbbá az engedély tárgyával, illetve az ellenőrizendő tevékenységgel összefüggő adatokat az engedély időtartamának lejártától, illetve visszavonásától számított tíz évig, illetőleg a külön jogszabályban meghatározott ideig,
 - d) a rendkívüli halálesetek jellemzőit a holttest azonosításáig, illetve a holttest megtalálásától vagy a haláleset bekövetkezésétől számított húsz évig,
-- e) a szakhatósági és engedélyezési nyilvántartási rendszerben a kiadott engedély és szakhatósági hozzájárulás alapján az engedéllyel és szakhatósági hozzájárulással érintett személy személyazonosító és lakcímadatát, értesítési címét, továbbá az engedély tárgyával, illetve a szakhatósági hozzájárulással folytatott tevékenységgel összefüggő adatokat az engedély időtartamának lejártától, illetve a visszavonástól számított két évig,
+- e) a szakhatósági és engedélyezési nyilvántartási rendszerben a kiadott engedély és szakhatósági hozzájárulás alapján az engedéllyel és szakhatósági hozzájárulással, valamint az állampolgársági eljárásban végrehajtandó rendőrségi véleményezéssel érintett személy személyazonosító és lakcímadatát, értesítési címét, az ügyviteli rendszerben kezelt – a véleményezés szempontjából releváns – bűnügyi személyes adatait, továbbá az engedély tárgyával, illetve a szakhatósági hozzájárulással folytatott tevékenységgel összefüggő adatokat az engedély időtartamának lejártától, illetve az engedély visszavonásától számított két évig,
 - f) a hozzátartozók közötti erőszak alapján hozott ideiglenes megelőző távoltartó határozattal érintett személyek természetes személyazonosító adatait, lakcímadatait, értesítési címét, a hozzátartozók közötti erőszakot megvalósító cselekmény jellemzőit, a hozzátartozók közötti erőszak megállapítását igazoló adatokat, az erre utaló bizonyítékokat, eszközöket az ideiglenes megelőző távoltartó határozat hatályának megszűnésétől számított egy évig.
 
 (2) A rendőrség az (1) bekezdés a) pontja alapján vezetett nyilvántartásban szereplő személyek személyazonosító és lakcímadatainak, továbbá értesítési címének megállapításához, illetőleg egyeztetéséhez a polgárok személyi adatainak és lakcímének nyilvántartásáról szóló törvényben meghatározott adatokat – a személyi azonosító használatával – igényelheti a személyi adat- és lakcímnyilvántartás szervétől, valamint a személyi azonosítót e nyilvántartásaiban belső azonosítóként használhatja.
@@ -2515,7 +2559,7 @@ bírálja el.
 
 93/B. § (1) Az intézkedést foganatosító szervhez benyújtott panaszt az intézkedést foganatosító szerv vezetője közigazgatási hatósági eljárásban bírálja el.
 
-(2) A panaszt az intézkedést követő harminc napon belül lehet előterjeszteni, és a beérkezéstől, illetve az áttételtől számított harmincöt napon belül kell elbírálni.
+(2) A panaszt az intézkedést követő harminc napon belül lehet előterjeszteni, és a beérkezéstől, illetve az áttételtől számított hatvan napon belül kell elbírálni.
 
 (3) Az intézkedést foganatosító szerv vezetőjének a panasz elbírálása tárgyában hozott határozata ellen fellebbezésnek van helye. A fellebbezést az intézkedést foganatosító rendőri szerv vezetője felett irányítási jogkört gyakorló személy bírálja el. Ha a panaszt első fokon az országos rendőrfőkapitány, a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv főigazgatója vagy az idegenrendészeti szerv főigazgatója bírálta el, a határozat ellen a közigazgatási eljárásban fellebbezésnek helye nincs.
 
@@ -2687,7 +2731,12 @@ az Alaptörvény 46. cikk (6) bekezdése alapján sarkalatosnak minősül.
 
 végrehajtásához szükséges rendelkezéseket állapít meg.
 
-#### 106. §
+106. § A 7/E. § (8) bekezdése, a 29. § (9)–(15) bekezdése, a 37/A. § (1) bekezdés k) pontja, a 37/A. § (1a) és (1b) bekezdése, a 91/K. § (2) és (4) bekezdése, valamint a 91/L. § (11) bekezdése
+
+- a) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a határok és a vízumügy területén, továbbá a 767/2008/EK, az (EU) 2016/399, az (EU) 2017/2226, az (EU) 2018/1240, az (EU) 2018/1726 és az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, valamint a 2004/512/EK és a 2008/633/IB tanácsi határozat módosításáról szóló, 2019. május 20-i (EU) 2019/817 európai parlamenti és tanácsi rendelet,
+- b) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a rendőrségi és igazságügyi együttműködés, a menekültügy és a migráció területén, valamint az (EU) 2018/1726, az (EU) 2018/1862 és az (EU) 2019/816 rendelet módosításáról szóló, 2019. május 20-i (EU) 2019/818 európai parlamenti és tanácsi rendelet
+
+végrehajtásához szükséges rendelkezéseket állapít meg.
 
 107. § A 46/L. §
 

@@ -837,9 +837,9 @@ vonatkozó rendelkezések megsértői bírság fizetésére kötelezhetők.
 
 (1c) Nem alkalmazható közigazgatási szankcióként figyelmeztetés az (1) bekezdés k), m), o) és p) pontjában felsorolt ügycsoportba tartozó, valamint a megengedett legnagyobb össztömeget, tengelyterhelést és méretet meghaladó járművek közúti közlekedésére vonatkozó rendelkezések megsértése miatt az e törvény végrehajtására kiadott kormányrendeletben meghatározott egyes jogsértések miatt indult közigazgatási hatósági eljárásokban.
 
-(2) A bírságolással kapcsolatos eljárás lefolytatására – a (11) és (11c) bekezdésben meghatározott ellenőrzési jogosultsághoz igazodóan – a közlekedési hatóság, a rendőrség, a vámhatóság, a Kormány rendeletében kijelölt hatóság, a foglalkoztatás-felügyeleti hatóság és a közterület-felügyelet (a továbbiakban együtt: eljáró hatóság) jogosult.
+(2) A bírságolással kapcsolatos eljárás lefolytatására – a (11) bekezdésben meghatározott ellenőrzési jogosultsághoz igazodóan – a közlekedési hatóság, a rendőrség, a vámhatóság, a Kormány rendeletében kijelölt hatóság, a foglalkoztatás-felügyeleti hatóság és a közterület-felügyelet (a továbbiakban együtt: eljáró hatóság) jogosult.
 
-(2a) A 20. § (1) bekezdés p) pontja szerinti bírságolással kapcsolatos eljárás lefolytatására – a (11) és (11c) bekezdésben meghatározott ellenőrzési jogosultsághoz igazodóan – a közlekedési hatóság, a rendőrség, a vámhatóság, a Kormány rendeletében kijelölt hatóság jogosult.
+(2a) A 20. § (1) bekezdés p) pontja szerinti bírságolással kapcsolatos eljárás lefolytatására – a (11) bekezdésben meghatározott ellenőrzési jogosultsághoz igazodóan – a közlekedési hatóság, a rendőrség, a vámhatóság, a Kormány rendeletében kijelölt hatóság jogosult.
 
 (2b) A rendőrség, a Kormány rendeletében kijelölt hatóság és a vámhatóság közigazgatási hatósági eljárásban hozott határozata ellen fellebbezésnek van helye.
 
@@ -887,11 +887,11 @@ vonatkozó rendelkezések megsértői bírság fizetésére kötelezhetők.
   - ca) a közlekedési hatóság, a rendőrség, és a vámhatóság,
   - cb) az (1) bekezdés c) és d) pontja tekintetében külön jogszabály alapján a foglalkoztatás-felügyeleti hatóság is,
   - cc) az (1) bekezdés a) pontja tekintetében az erdőirtásmentes terméklánc hatósági felügyeletéért felelős erdészeti hatóság,
-- d) az (1) bekezdés e) pontja tekintetében – a veszélyes áru szállítójának (fuvarozójának), feladójának, csomagolójának, be- és kirakójának, töltő- és ürítőjének, címzettjének telephelyén is – külön jogszabály alapján a vámhatóság is,
+- d) az (1) bekezdés e) pontja tekintetében – a veszélyes áru szállítójának (fuvarozójának), feladójának, csomagolójának, be- és kirakójának, töltő- és ürítőjének, címzettjének telephelyén is – külön jogszabály alapján a vámhatóság és a Kormány rendeletében kijelölt hatóság is,
 - e) az (1) bekezdés k) pontja tekintetében a rendőrség
 - f) az (1) bekezdés kg) pontja tekintetében a közlekedési hatóság, valamint a közterület-felügyelet is,
 - g) az (1) bekezdés m) pontja tekintetében a rendőrség, a közlekedési hatóság és a Kormány rendeletében kijelölt, útdíjszolgáltatási tevékenységet ellátó állami tulajdonú gazdasági társaság (a továbbiakban: útdíjszolgáltatási gazdasági társaság),
-- h) az (1) bekezdés n) pontja tekintetében a közlekedési hatóság, a rendőrség, a vámhatóság, az (1) bekezdés o) pontja tekintetében a közlekedési hatóság
+- h) az (1) bekezdés n) pontja tekintetében a közlekedési hatóság, a rendőrség, a vámhatóság, a Kormány rendeletében kijelölt hatóság, az (1) bekezdés o) pontja tekintetében a közlekedési hatóság
 
 jogosult együtt vagy önállóan ellenőrizni. A közúti forgalomban közlekedő járműnek az (1) bekezdés c), d) és q) pontjában meghatározott ellenőrzésébe a foglalkoztatás-felügyeleti hatóság is bevonható.
 
@@ -899,7 +899,7 @@ jogosult együtt vagy önállóan ellenőrizni. A közúti forgalomban közleked
 
 (11b) Az (1) bekezdés c) és d) pontjában meghatározottak ellenőrzését a tachográfokra vonatkozó uniós rendeletben meghatározott ellenőrző tisztviselő (a továbbiakban: menetíró ellenőr) végzi.
 
-(11c) Az (1) bekezdés e) és n) pontja tekintetében – az (1) bekezdés e) pontja esetében a veszélyes áru szállítójának (fuvarozójának), feladójának, csomagolójának, be- és kirakójának, töltő- és ürítőjének, címzettjének telephelyén is – a Kormány rendeletében kijelölt hatóság jogosult a (11) bekezdésben meghatározott hatóságokkal együtt vagy önállóan ellenőrizni.
+(11c)
 
 (12) Amennyiben a közúti járművel végzett tevékenység az (1) bekezdésben megjelölt rendelkezéseknek a határon történő belépés alkalmával nem felel meg, a vámhatóság vagy a rendőrség a közúti jármű belépését – a közlekedési hatóság haladéktalan értesítése mellett – megtagadhatja.
 
@@ -1475,6 +1475,12 @@ adatokat.
 (2) A járműműszaki előírásokat a nemzetközi és uniós jogi aktusok, valamint a hazai jogszabályok alapulvételével, azokkal összhangban, a tudomány, a technika és a technológia mindenkori állásának megfelelően, közlekedési szakértői vélemények mérlegelésével, valamint az európai és nemzeti szabályokra és szabványokra is figyelemmel kell kidolgozni.
 
 (3) Az e törvény felhatalmazása alapján kiadott miniszteri rendeletben kijelölt felelős szakértői testület dolgozza ki a járműműszaki előírásokat, technológiai folyamatokat, eljárásrendeket. A járműműszaki előírásokat a szakértői testület javaslata alapján a közlekedési hatóság közzéteszi a honlapján.
+
+24/D. § (1) A fejlesztési célú autonóm járművel végzett kísérleti személyszállítás a közlekedési hatóság engedélyével végezhető.
+
+(2) A közlekedési hatóság az (1) bekezdés szerinti engedélyt az e törvény végrehajtására kiadott kormányrendeletben meghatározott esetekben felfüggeszti vagy visszavonja, a tevékenység végzését megtiltja, a járműfejlesztőt a tevékenység végzésétől eltiltja, amennyiben a járműfejlesztő az engedélyben foglaltakat megsérti.
+
+(3) A közlekedési hatóság a járműfejlesztő tevékenység végzésétől eltiltja, ha a járműfejlesztő a kísérleti személyszállítást engedély nélkül végzi.
 
 25. § E törvénynek
 
@@ -2545,6 +2551,7 @@ során – adatrögzítés nélkül – elektronikus berendezéssel távoli kép
 
 - 1. gazdálkodó szervezet: a polgári perrendtartásról szóló törvény szerinti gazdálkodó szervezet;
 - 2. közúti jármű: közúti szállító vagy vontatóeszköz (ideértve az önjáró és vontatott munkagépet is); az egyes járműfajták meghatározására a közúti közlekedés szabályairól szóló jogszabályban (KRESZ) foglaltak az irányadók;
+- 2a. fejlesztési célú autonóm jármű: olyan fejlesztési célú jármű, amely részben vagy teljesen automatizált működések fejlesztésére szolgál;
 - 3. közösségi közlekedés: menetrend alapján közlekedő gépjárművekkel végzett közforgalmú személyszállítás;
 - 4. közúti személyszállítás: a közúti járművel végzett személyszállítás, valamint a személyszállító gépjármű gépjárművezetővel együtt történő rendelkezésre bocsátása;
 - 5. közúti árufuvarozás: a közúti járművel végzett árufuvarozás, valamint az áruszállító gépjármű gépjárművezetővel együtt történő rendelkezésre bocsátása;

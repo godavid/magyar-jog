@@ -240,7 +240,7 @@ létre.
 
 16. § (1) Az Országgyűlés a megalakulását követően létrehozza állandó bizottságait. Az állandó bizottságok feladatköre a kormányzati feladatokhoz igazodik.
 
-(2) Kötelező létrehozni a Mentelmi, Összeférhetetlenségi, Fegyelmi és Mandátumvizsgáló Bizottságot (a továbbiakban: Mentelmi Bizottság), valamint alkotmányügyi kérdésekkel, költségvetéssel, külügyekkel, európai uniós ügyekkel, honvédelemmel, nemzetbiztonsággal, nemzetpolitikával foglalkozó állandó bizottságot.
+(2) Kötelező létrehozni a Mentelmi, Összeférhetetlenségi, Fegyelmi és Mandátumvizsgáló Bizottságot (a továbbiakban: Mentelmi Bizottság), valamint alkotmányügyi kérdésekkel, költségvetéssel, külügyekkel, európai uniós ügyekkel, honvédelemmel, nemzetbiztonsággal, magyarságpolitikával foglalkozó állandó bizottságot.
 
 (3) Az Országgyűlés állandó bizottságot egyébként bármikor létrehozhat, átalakíthat és megszüntethet.
 
@@ -1482,7 +1482,9 @@ az Országgyűlés határozathozataláig terjedő időszakra vonatkozóan rész�
 
 (2) A családtag vagyonnyilatkozata kivételével a vagyonnyilatkozat – illetve az ahhoz esetlegesen kapcsolódó helyesbítést tartalmazó kiegészítő nyilatkozat – nyilvános másolatát a Mentelmi Bizottság a vagyonnyilatkozat-tétel határidejének lejártát követően az Országgyűlés honlapján haladéktalanul közzéteszi, amelyhez bárki ingyenesen és korlátozás – így különösen regisztrációs kötelezettség – nélkül hozzáférhet. A vagyonnyilatkozat a honlapról a képviselő megbízatásának megszűnését követő három év elteltével távolítható el. A 2022. augusztus 1-jén vagy azt követően tett vagyonnyilatkozatok esetében a hozzáférést kereshető módon is biztosítani kell az egyes országgyűlési képviselők, valamint törvény szerint az országgyűlési képviselők vagyonnyilatkozatára vonatkozó szabályok szerint vagyonnyilatkozat-tételre kötelezett más személyek vonatkozásában.
 
-(3) A családtag vagyonnyilatkozatába csak az Integritás Hatóság és a Mentelmi Bizottság tagjai tekinthetnek be a képviselő vagyonnyilatkozatával kapcsolatos eljárás során.
+(3) A családtag vagyonnyilatkozatába – a (3a) bekezdésben meghatározottakon túl – csak az Integritás Hatóság és a Mentelmi Bizottság tagjai tekinthetnek be a képviselő vagyonnyilatkozatával kapcsolatos eljárás során.
+
+(3a) Az állami adó- és vámhatóság a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről szóló törvényben meghatározott egyedi kockázatelemzési eljárás tekintetében a vizsgálat alanyának minősülő, egyben törvény alapján az országgyűlési képviselők vagyonnyilatkozatára vonatkozó szabályok szerint vagyonnyilatkozat-tételre kötelezett személy (a továbbiakban: kötelezett) családtagjának vagyonnyilatkozatába betekinthet a kötelezettel szemben lefolytatott egyedi kockázatelemzési eljárás, valamint adóellenőrzés során.
 
 (4) A volt képviselő és családtagja vagyonnyilatkozatát a Mentelmi Bizottság a képviselő megbízatásának megszűnését követő három évig őrzi.
 
@@ -2550,22 +2552,7 @@ céljából, az országgyűlési képviselői megbízatás keletkezésétől kez
 
 145/I. § Az Országgyűlés vizsgálóbizottságai munkájának hatékonyabbá tételével összefüggésben egyes törvények módosításáról szóló 2026. évi XXIII. törvénnyel (a továbbiakban: Módtv.7.) megállapított rendelkezéseket az azok hatálybalépésekor folyamatban lévő ügyekre és már felállított vizsgálóbizottságokra is alkalmazni kell.
 
-145/J. § (1) 2026. október 1. napjával az Országgyűlési Őrség
-
-- a) tűzbiztonsági feladatokat ellátó szervezeti eleme a Fővárosi Katasztrófavédelmi Igazgatóságba,
-- b) személyvédelmi feladatokat ellátó szervezeti eleme a rendőrség személyvédelmi feladatait ellátó területi szervébe,
-- c) az a) és b) pontba nem tartozó körben a Készenléti Rendőrségbe
-
-történő beolvadással megszűnik.
-
-(2) Az Országgyűlési Őrség által 2026. szeptember 30. napján ellátott közfeladatok közül
-
-- a) e törvény 2026. szeptember 30-án hatályos 125. § (2) bekezdés a)–c), valamint f)–i) pontjában meghatározott feladatot az általános rendőrségi feladatok ellátására létrehozott szerv 2026. október 1. napjától az általános rendőrségi feladatok ellátására létrehozott szerv szerveinek feladat- és hatáskörét megállapító kormányrendelet szerint,
-- b) e törvény 2026. szeptember 30-án hatályos 125. § (2) bekezdés d) pontjában meghatározott feladatot 2026. október 1. napjától a Fővárosi Katasztrófavédelmi Igazgatóság
-
-látja el.
-
-(3) Az Országgyűlési Őrség 2026. szeptember 30-ig vállalhat kötelezettséget. Ezen időtartamban kötelezettséget saját hatáskörben az Országgyűlési Őrség kizárólag a 2026. év tekintetében, a működéséhez kapcsolódó, elengedhetetlen feladatok vonatkozásában vállalhat. Az Országgyűlési Őrség a felhalmozási kiadások kiemelt előirányzatai terhére kötelezettséget vagy éven túli kötelezettséget – a jogszabályban meghatározott mértékig – az Országgyűlés Elnökének előzetes jóváhagyásával vállalhat.
+#### 145/J. §
 
 145/K. § (1) Az egyes törvényeknek a rendészeti feladatellátás racionalizálásával összefüggő módosításáról szóló 2026. évi XLVI. törvénnyel módosított 23. § (4) bekezdését az eseti bizottság létrehozására irányuló, e § hatálybalépésekor folyamatban lévő határozati javaslatra is alkalmazni kell.
 
@@ -2581,7 +2568,7 @@ látja el.
 
 (4) A 10. és a 10/A. alcím, a 145/I. §, valamint a 147. § (1) bekezdése az Alaptörvény 7. cikk (3) bekezdése alapján sarkalatosnak minősül.
 
-(5) Az I–III. Fejezet, a 11. alcím, a 13. alcím, a 14/A–16. alcím, a 44. §, a 18–19. alcím, a IV–V/A. Fejezet, a VI/A. Fejezet, az 50. alcím, a 145. § (1)–(3), (9), (11), (12) és (16) bekezdése, a 145/I. §, a 145/J. §, valamint a 145/K. § az Alaptörvény 5. cikk (4) és (7) bekezdése alapján a jelen lévő országgyűlési képviselők kétharmadának szavazatával elfogadandó házszabályi rendelkezésnek minősül.
+(5) Az I–III. Fejezet, a 11. alcím, a 13. alcím, a 14/A–16. alcím, a 44. §, a 18–19. alcím, a IV–V/A. Fejezet, a VI/A. Fejezet, az 50. alcím, a 145. § (1)–(3), (9), (11), (12) és (16) bekezdése, a 145/I. §, valamint a 145/K. § az Alaptörvény 5. cikk (4) és (7) bekezdése alapján a jelen lévő országgyűlési képviselők kétharmadának szavazatával elfogadandó házszabályi rendelkezésnek minősül.
 
 (6) E törvény
 

@@ -352,7 +352,7 @@ kezeli a gyermekvédelmi intézményben foglalkoztatottnak és a pályázónak a
 
 (3a) A gyermekjogi képviselő jogosult az általa kezdeményezett időpontban a gyermekkel személyesen, a gyermekjóléti és gyermekvédelmi szolgáltató vezetőjének, illetve munkatársának – ideértve a nevelőszülőt is – jelenléte nélkül találkozni. A gyermek gondozási helyének biztosítania kell a gyermek és a gyermekjogi képviselő zavartalan kapcsolattartásának körülményeit.
 
-(4) A gyermekjogi képviselőt a minisztérium foglalkoztatja. A gyermekjogi képviselő jogállására és eljárására vonatkozó részletes szabályokat külön jogszabály rendezi.
+(4) A gyermekjogi képviselőt a Kormány rendeletében kijelölt szerv foglalkoztatja.
 
 (5) A gyermekjóléti és gyermekvédelmi szolgáltató tevékenységet végző biztosítja, hogy a gyermek és hozzátartozói a gyermekjogi képviselő személyét és a vele való kapcsolat felvételének módját megismerhessék.
 
@@ -366,23 +366,25 @@ kezeli a gyermekvédelmi intézményben foglalkoztatottnak és a pályázónak a
 
 (10) A gyermekjogi képviselő a gyermekjogi képviselői feladatainak ellátása során hivatalból jár el, és e tevékenységével kapcsolatban a Büntető Törvénykönyvről szóló törvény szempontjából közfeladatot ellátó személynek minősül.
 
-11/B. § (1) A gyermekjogi képviselői feladatok ellátására pályázó személy a jelentkezéskor a miniszter részére
+11/B. § (1) A gyermekjogi képviselői feladatok ellátására pályázó személy a jelentkezéskor a gyermekjogi képviselőt foglalkoztató szerv vezetője részére
 
 - a) hatósági bizonyítvánnyal igazolja azt a tényt, hogy a 10/A. § (1) bekezdés a)–d) pontjában meghatározott kizáró ok vele szemben nem áll fenn, valamint
 - b) nyilatkozik arról, hogy a 10/A. § (1) bekezdés e) pontjában meghatározott kizáró ok vele szemben nem áll fenn.
 
 (2) Ha a pályázó az (1) bekezdésben meghatározott tényeket nem igazolja, gyermekjogi képviselő nem lehet.
 
-(3) A miniszter a gyermekjogi képviselőt – a képviselet ellátásának időtartama alatt – írásban, a mulasztás jogkövetkezményeinek ismertetésével felhívhatja annak hatósági bizonyítvánnyal való igazolására, hogy a gyermekjogi képviselővel szemben nem állnak fenn a 10/A. § (1) bekezdés a)–d) pontjában meghatározott kizáró okok.
+(3) A gyermekjogi képviselőt foglalkoztató szerv vezetője a gyermekjogi képviselőt – a képviselet ellátásának időtartama alatt – írásban, a mulasztás jogkövetkezményeinek ismertetésével felhívhatja annak hatósági bizonyítvánnyal való igazolására, hogy a gyermekjogi képviselővel szemben nem állnak fenn a 10/A. § (1) bekezdés a)–d) pontjában meghatározott kizáró okok.
 
 (4)
 
-(5) A miniszter a 10/A. § (1) bekezdés a)–d) pontjában meghatározott körülmények igazolása céljából kezeli
+(5) A gyermekjogi képviselőt foglalkoztató szerv vezetője a 10/A. § (1) bekezdés a)–d) pontjában meghatározott körülmények igazolása céljából kezeli
 
 - a) gyermekjogi képviselői feladatok ellátására pályázó személy,
 - b) a gyermekjogi képviselő azon személyes adatait, amelyeket az e célból a bűnügyi nyilvántartó szerv által kiállított hatósági bizonyítvány tartalmaz.
 
-(6) Az (5) bekezdésben meghatározott személyes adatokat a miniszter az ellenőrzés lefolytatásáig vagy ha az ellenőrzés következtében a gyermekjogi képviselő megbízatása megszűnik, a megbízatás megszűnésének időpontjáig kezeli.
+(6) Az (5) bekezdésben meghatározott személyes adatokat a gyermekjogi képviselőt foglalkoztató szerv vezetője az ellenőrzés lefolytatásáig vagy ha az ellenőrzés következtében a gyermekjogi képviselő megbízatása megszűnik, a megbízatás megszűnésének időpontjáig kezeli.
+
+(7) A gyermekjogi képviselőt foglalkoztató szerv – a gyermekjogi képviselő foglalkoztatásával és a jogvédelmi tevékenység végzésére jogosult személyekkel kapcsolatos feladatok ellátása céljából – nyilvántartást vezet a gyermekjogi képviselőkről. A nyilvántartás tartalmazza a gyermekjogi képviselő családi és utónevét, születési nevét, születési helyét és idejét, az anyja születési családi és utónevét, működési területét és a képesítésére vonatkozó adatot. A nyilvántartásban külön kell feltüntetni azokat a gyermekjogi képviselőket, akik e tevékenységet végzik és azokat, akik jogszabályban meghatározott gyermekjogi képviselői tanfolyamot elvégezték, de a tevékenységet nem végzik. Az adatok nyilvántartásának szükségességét a bejegyzéstől számítva ötévente felül kell vizsgálni.
 
 ### Szülői jogok és kötelességek
 
@@ -803,7 +805,7 @@ kell biztosítani.
 
 (8) Ha a gyermek, tanuló a lakóhelyétől, tartózkodási helyétől eltérő településen jár bölcsődébe, mini bölcsődébe, köznevelési vagy szakképző intézménybe, és a szülő, más törvényes képviselő a gyermek számára az intézményi gyermekétkeztetést igényli, akkor azt a (7) bekezdés szerinti időtartam alatt a feladatellátásra kötelezett szerv helyett a gyermek, tanuló lakóhelye, tartózkodási helye szerinti települési önkormányzat biztosíthatja.
 
-(9) Az Nktv. 4. § 32a. pontja szerinti tanulmányi rendszert, vagy a szakképzésről szóló 2019. évi LXXX. törvény 7. § 8a. pontjában meghatározott tanulmányi rendszert (a továbbiakban együtt: tanulmányi rendszer) használó köznevelési vagy szakképző intézmény tekintetében az (1) bekezdés szerinti gyermekétkeztetést biztosító szerv a tanulmányi rendszer üzemeltetőjével együttműködve olyan rendszert üzemeltet, amely a tanulmányi rendszerrel együtt alkalmas arra, hogy
+(9) Az Nktv. 4. § 32a. pontja szerinti tanulmányi rendszert, vagy a szakképzésről szóló 2019. évi LXXX. törvény (a továbbiakban: Szkt.) 7. § 8a. pontjában meghatározott tanulmányi rendszert (a továbbiakban együtt: tanulmányi rendszer) használó köznevelési vagy szakképző intézmény tekintetében az (1) bekezdés szerinti gyermekétkeztetést biztosító szerv a tanulmányi rendszer üzemeltetőjével együttműködve olyan rendszert üzemeltet, amely a tanulmányi rendszerrel együtt alkalmas arra, hogy
 
 - a) a lehetséges étkezés kiválasztására és a későbbi lehetséges módosítások teljeskörű kezelésére, az étkezéssel kapcsolatos tanulói és szülői – a tanulmányi rendszeren keresztüli – kommunikáció biztosítására,
 - b) az étkezéssel kapcsolatos díjak és támogatások be- és kifizetésére és az ezzel kapcsolatos teljeskörű ügyintézésre és bizonylatolásra,
@@ -1822,7 +1824,7 @@ feltéve, ha a szolgáltató, intézmény rendelkezik az ehhez szükséges – j
 - a) a 45. § (1) bekezdése szerinti teljes körű ellátást,
 - b) a családi környezetébe történő visszahelyezését előkészítő, családi kapcsolatainak ápolását segítő családgondozást, vagy ha ez nem lehetséges, az örökbefogadásának elősegítését,
 - c) a családjába történő visszailleszkedéshez, önálló életének megkezdéséhez szükséges utógondozást.
-- d) támogatást a munkaerőpiaci esélyeinek növelése érdekében a gyermekvédelmi gondoskodásban élő gyermekek közúti jármű vezetői engedélyének megszerzéséhez biztosított támogatást szabályozó kormányrendeletben meghatározott kategóriás vezetői engedély megszerzéséhez, ha az ahhoz szükséges, jogszabályban meghatározott feltételeknek a gyermek egyébként megfelel.
+- d) a munkaerőpiaci esélyeinek növelése érdekében támogatást a Kormány rendeletében meghatározott kategóriába sorolt járművek vezetésére jogosító vezetői engedély, valamint a gépjárművezetői képesítési igazolvány megszerzéséhez, ha az ahhoz szükséges, jogszabályban meghatározott feltételeknek a gyermek egyébként megfelel.
 
 (2) Az otthont nyújtó ellátás keretében
 
@@ -2459,6 +2461,10 @@ szakmai szempontjait és módszereit.
 66/Q. § (1) A javítóintézet utógondozó részlegén történő ellátás a javítóintézetben nevelt fiatalkorú tanulmányainak befejezéséig vagy élethelyzetének rendeződéséig, de legfeljebb a volt javítóintézeti nevelt 24. életévének betöltéséig tarthat.
 
 (2) A javítóintézet utógondozó részlegén történő ellátás – kérelmére – a javítóintézetből ideiglenesen elbocsátott fiatalkorú számára is biztosítható.
+
+### A járművezetésre jogosító vezetői engedély és a gépjárművezetői képesítési igazolvány megszerzéséhez nyújtott támogatás
+
+66/R. § A javítóintézetben nevelt fiatalkorút és a javítóintézet utógondozó részlegén ellátott személyt a 95/B. § (1) bekezdése szerinti támogatás a Kormány rendeletében meghatározott feltételekkel illeti meg.
 
 ## HARMADIK RÉSZ — GYERMEKVÉDELMI GONDOSKODÁS
 
@@ -3416,14 +3422,64 @@ az ellátási területén kívül lakóhellyel, ennek hiányában tartózkodási
 
 (2) A fiatal felnőttek közvetítésével kapcsolatos feladatokat a Kormány rendeletében kijelölt szerv koordinálja. A Kormány rendeletében kijelölt szerv a koordinációs feladatainak ellátása érdekében a foglalkoztatás befejezésétől számított 5 évig kezeli a foglalkoztatás elősegítéséről és a munkanélküliek ellátásáról szóló 1991. évi IV. törvény 57/A. § (1) bekezdésében meghatározott, a foglalkoztatáshoz feltétlenül szükséges adatokat.
 
-95/B. § (1) Az állam támogatást nyújt a gyermekvédelmi gondoskodásban élő gyermek, fiatal felnőtt részére a Kormány rendeletében foglaltak szerint, az ott meghatározott kategóriás közúti jármű vezetői engedély megszerzéséhez, ha az ahhoz szükséges, jogszabályban meghatározott feltételeknek a gyermek, fiatal felnőtt egyébként megfelel.
+95/B. § (1) Az állam támogatást nyújt a gyermekvédelmi gondoskodásban élő gyermek, az utógondozói ellátásban részesülő fiatal felnőtt, a javítóintézetben nevelt fiatalkorú és a javítóintézet utógondozó részlegén ellátott személy részére a Kormány rendeletében foglaltak szerint, az ott meghatározott kategóriába sorolt járművek vezetésére jogosító vezetői engedély, valamint a gépjárművezetői képesítési igazolvány megszerzéséhez, ha az ahhoz szükséges, jogszabályban meghatározott feltételeknek egyébként az érintett megfelel.
 
-(2) Az (1) bekezdés szerinti támogatás biztosítása érdekében a támogatás igénylésétől számított 5 évig kezeli
+(2) Ha a gyermekvédelmi gondoskodásban élő gyermek, az utógondozói ellátásban részesülő fiatal felnőtt, a javítóintézetben nevelt fiatalkorú vagy a javítóintézet utógondozó részlegén ellátott személy az Nktv. szerinti köznevelési intézménnyel, vagy az Szkt. szerinti szakképző intézménnyel tanulói jogviszonyban áll, a B kategóriába sorolt járművek vezetésére jogosító vezetői engedélyhez szükséges
 
-- a) a fenntartó a támogatásban részesülő személynek,
-- b) a kincstár a támogatásban részesülő személynek és a fenntartónak
+- a) közlekedési alapismereteket és elsősegélynyújtási ismereteket tartalmazó elméleti képzéshez és vizsgához, és
+- b) egészségi alkalmassági vizsgálat elvégzéséhez
 
-a közúti jármű vezetői engedély megszerzéséhez nyújtott állami támogatás igényléséhez, megállapításához, folyósításához és elszámolásához feltétlenül szükséges adatait.
+a támogatásra a közúti közlekedésről szóló 1988. évi I. törvény, az Nktv., illetve az Szkt. középiskolai tanulókra vonatkozó szabályai szerint jogosult.
+
+(3) Az (1) bekezdés szerinti támogatás biztosítása érdekében
+
+- a) a fenntartó – a támogatásra való jogosultság megállapítása, a támogatási keret megállapítása és módosítása iránti igény előkészítése, valamint a támogatás jogszerű igénybevételének ellenőrzése, a támogatás ismételt igénybevételének kizárása, továbbá a támogatással való elszámolás céljából – a támogatásra irányuló előzetes igényfelméréstől számított 8 évig kezeli a támogatásra jogosult személynek
+  - aa) a személyazonosító adatait,
+  - ab) az egészségi állapotával kapcsolatos adatokat,
+  - ac) a megszerezni kívánt, illetve a megszerzett vezetői engedély kategóriákkal, gépjárművezetői képesítési igazolvánnyal kapcsolatos képzésekkel, vizsgákkal, egyéb díjakkal összefüggő adatait;
+- b) a miniszter – a támogatási keret és annak módosításának megállapítása, valamint a támogatás jogszerű felhasználása és az elszámolás ellenőrzése céljából – a támogatási keret iránti igény benyújtásától számított 8 évig kezeli a támogatásra jogosult személynek
+  - ba) a személyazonosító adatait,
+  - bb) az egészségi állapotával kapcsolatos adatokat,
+  - bc) a megszerezni kívánt, illetve a megszerzett vezetői engedély kategóriákkal, gépjárművezetői képesítési igazolvánnyal kapcsolatos képzésekkel, vizsgákkal, egyéb díjakkal összefüggő adatait.
+
+95/C. § (1) A központi költségvetés a Gyermekvédelmi Gondoskodásban Elszenvedett Bántalmazások Jóvátételi Alapja elnevezésű előirányzata (a továbbiakban: Jóvátételi Alap) terhére, annak erejéig az állam térítésmentesen jóvátételi szolgáltatást biztosít annak a nagykorú személynek, aki
+
+- a) 1997. október 31-ét követően, de a jóvátételi szolgáltatás igénylését megelőzően gyermekvédelmi szakellátásban, gyermekek átmeneti gondozásában vagy javítóintézeti nevelésben részesült, és
+- b) a nyilatkozata szerint az a) pont szerinti ellátás igénybevétele során bántalmazást, elhanyagolást vagy más súlyos sérelmet szenvedett el.
+
+(2) A jóvátételi szolgáltatás az igénybe vevő mentális, egészségügyi, szociális, lakhatási, képzési, foglalkoztatási, jogi vagy életvezetési nehézségeinek leküzdéséhez igénybe vehető szolgáltatásokhoz (a továbbiakban együtt: segítő szolgáltatás) való hozzáférés önkéntes részvételen alapuló, az igénybe vevő szükségleteihez igazodó, esetkísérővel támogatott elősegítése, biztosítása.
+
+(3) Esetkísérő csak büntetlen előéletű személy lehet, amit hatósági bizonyítvánnyal kell igazolni.
+
+(4) Az esetkísérőnek, a szükségletfelmérésben és az ellenőrzésben közreműködő személynek, valamint a segítő szolgáltatást nyújtónak az állam a Kormány rendeletében meghatározottak szerint biztosít támogatást.
+
+(5) A jóvátételi szolgáltatás igénylése és nyújtása során az igénybe vevő által a korábban elszenvedett sérelemről tett nyilatkozat alapján a büntetőeljárásról szóló 2017. évi XC. törvény 376. § (2) bekezdése szerinti feljelentési kötelezettség nem áll fenn.
+
+95/D. § (1) A miniszter és a Jóvátételi Alap kezelő szerve a jóvátételi szolgáltatás nyújtása, az igénybejelentés vizsgálata, a segítő szolgáltatások koordinációja és az ellenőrzés céljából a jóvátételi szolgáltatás nyújtásának befejezésétől számított öt évig kezeli
+
+- a) az igénybe vevő személyazonosító adatait,
+- b) az igénybe vevő elérhetőségét,
+- c) a 95/C. § (1) bekezdése szerinti adatokat,
+- d) a szükségletfelméréssel kapcsolatos adatokat,
+- e) a jóvátételi szolgáltatással kapcsolatos adatokat,
+- f) az esetkísérést vállaló, a szükségletfelmérésben és az ellenőrzésben közreműködő, valamint a segítő szolgáltatást nyújtó személy
+  - fa) személyazonosító adatait, elérhetőségét, valamint végzettségére, szakmai tapasztalatára vonatkozó adatokat,
+  - fb) a szükségletfelmérésben és az ellenőrzésben való közreműködés szakterületére, illetve a vállalt segítő szolgáltatás típusára és nyújtásának feltételeire vonatkozó adatokat,
+  - fc) az elvégzett esetkísérésre, szükségletfelmérésben vagy ellenőrzésben való közreműködésre, illetve a nyújtott segítő szolgáltatásra vonatkozó adatokat,
+- g) az esetkísérést vállaló személy büntetlen előéletére vonatkozó adatokat.
+
+(2) A jóvátételi szolgáltatás igénylésében közreműködő szerv az igénybejelentés segítése, fogadása, ellenőrzése és a miniszternek történő továbbítása céljából a jóvátételi szolgáltatás igénylésétől számított egy évig kezeli az (1) bekezdés a)–c) pontja szerinti adatokat.
+
+(3) A miniszter megkeresésére a gyermekvédelmi szakszolgáltatás, illetve a javítóintézet adatot szolgáltat arról, hogy az igénybe vevő megfelel-e a 95/C. § (1) bekezdés a) pontja szerinti feltételeknek.
+
+(4) Az (1) bekezdésben foglalt adatok kezelésére
+
+- a) az esetkísérő az esetkísérés ellátása,
+- b) a szükségletfelmérésben és az ellenőrzésben közreműködő személy a szükségletfelmérés, illetve az ellenőrzés,
+- c) a segítő szolgáltatást nyújtó a segítő szolgáltatás nyújtása,
+- d) a jóvátételi szolgáltatás értékelésében részt vevő személy a miniszter engedélyével, az értékelés elvégzése
+
+céljából, annak időtartamára jogosult.
 
 ### A feladatok ellátásának módja
 
@@ -4902,7 +4958,7 @@ teszi szükségessé.
 (2g) A gyermekek átmeneti gondozására a (2a)–(2f) bekezdés szerinti rendelkezések helyett az Szt. 58/A. § (2a)–(2f) bekezdését kell alkalmazni, azzal, hogy
 
 - a) a családok átmeneti otthona keretében létrehozott külső férőhelyek esetében a központi költségvetésről szóló törvényben biztosított támogatás befogadás nélkül is jár,
-- b) krízisközpont, titkos menedékház és félutas ház szolgáltatás esetén a befogadásról a miniszter dönt, az Szt. 58/A. § (2c) bekezdésében foglalt esetek kivételével a gyermek- és ifjúságpolitikáért felelős miniszter egyetértésével,
+- b)
 - c) krízisközpont, titkos menedékház és félutas ház-szolgáltatás esetében nem alkalmazható az Szt. 58/A. § (2b) bekezdés f) pontja, és a (2c) bekezdés b) pontja csak a Helyreállítási és Ellenállóképességi Terv keretében vagy a 2021-2027-es uniós programozási időszakban elnyert uniós és hazai pályázatokra vonatkozik.
 
 (2h) A (2c) bekezdés c) pont cd) alpontja szerinti esetben költözésen a gyermekek napközbeni ellátását nyújtó szolgáltató, intézmény, hálózat székhelyének, telephelyének a szolgáltatás nyújtásának településén, fővárosi kerületén belül másik címre történő elköltöztetését kell érteni.
@@ -4935,13 +4991,13 @@ köteles biztosítani.
 
 (9) Az egyházi fenntartók és a nem állami fenntartók – a központi költségvetésről szóló törvényben biztosított – támogatásával kapcsolatos határozat ellen fellebbezésnek van helye.
 
-(10) A kincstár az egyházi fenntartók és a nem állami fenntartók – a központi költségvetésről szóló törvényben biztosított – támogatásának elszámolásával és ellenőrzésével kapcsolatos eljárását felfüggesztheti, ha az ügy érdemi eldöntése olyan kérdés előzetes elbírálásától függ, amelyben
+(10) A kincstár az egyházi fenntartók és a nem állami fenntartók – a központi költségvetésről szóló törvényben biztosított – támogatásával kapcsolatos eljárását felfüggesztheti, ha az ügy érdemi eldöntése olyan kérdés előzetes elbírálásától függ, amelyben
 
-- a) a kincstár más – az egyházi fenntartónak, nem állami fenntartónak a központi költségvetésről szóló törvényben biztosított támogatásával kapcsolatos – eljárása vagy azzal kapcsolatos közigazgatási per,
+- a) a kincstár más – az egyházi fenntartónak, nem állami fenntartónak a központi költségvetésről szóló törvényben biztosított támogatásával kapcsolatos – eljárása, vagy azzal kapcsolatos közigazgatási per,
 - b) a működést engedélyező szerv eljárása vagy azzal kapcsolatos közigazgatási per, vagy
 - c) a fenntartó tevékenységével vagy a szolgáltató, intézmény, hálózat működésével összefüggő büntetőeljárás
 
-van folyamatban. A kincstár az eljárását legfeljebb az a)–c) pont szerinti eljárás befejezéséig – ideértve a másodfokú eljárást, a közigazgatási pert, a Kúria felülvizsgálati eljárását és a megismételt eljárást is – függesztheti fel.
+van folyamatban. A kincstár az eljárását legfeljebb az e bekezdés szerinti eljárás befejezéséig – ideértve a másodfokú eljárást, a közigazgatási pert és a megismételt eljárást is – függesztheti fel.
 
 #### 145/A. §
 
@@ -5333,9 +5389,20 @@ hogy a fenntartó működési engedéllyel rendelkezik.
 
 (1d) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a 95/A. § szerinti foglalkoztatás biztosítására vonatkozó részletszabályokat, valamint a gyermekvédelmi gondoskodásból nagykorúság miatt kikerült vagy utógondozói ellátásban részesülő fiatal felnőttek foglalkoztatását koordináló szerv kijelölését.
 
-(1e) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a gyermekvédelmi gondoskodásban élő gyermek, fiatal felnőtt által állami támogatás igénybevételével megszerezhető közúti jármű vezetői engedély kategóriáját, valamint az annak megszerzéséhez nyújtott támogatásra való jogosultság és a támogatás megállapítására, folyósítására és elszámolására vonatkozó részletes szabályokat.
+(1e) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a gyermekvédelmi gondoskodásban élő gyermek, az utógondozói ellátásban részesülő fiatal felnőtt, a javítóintézetben nevelt fiatalkorú és a javítóintézet utógondozó részlegén ellátott személy által állami támogatás igénybevételével megszerezhető járművezetésre jogosító vezetői engedély kategóriáit, továbbá a járművezetésre jogosító vezetői engedély és a gépjárművezetői képesítési igazolvány megszerzéséhez nyújtott támogatásra való jogosultságra, a támogatható díjakra és a támogatás igénylésére, megállapítására, módosítására, elszámolására és az elszámolás ellenőrzésére vonatkozó részletes szabályokat.
 
 (1f) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a gyermekjóléti alapellátást és gyermekvédelmi szakellátást nyújtó intézménynél, szolgáltatónál foglalkoztatott személyek tekintetében a Kjt. illetményrendszerétől való eltérés és ennek végrehajtásának szabályait;
+
+(1g) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg
+
+- a) a jóvátételi szolgáltatások körét és biztosításuk módját,
+- b) a jóvátételi szolgáltatás igénybevételére és a szükségletfelmérésre vonatkozó részletes szabályokat,
+- c) a jóvátételi szolgáltatás igénylésében közreműködő szerv kijelölését, továbbá e szervnek, a miniszternek, a Jóvátételi Alap kezelő szervének, az esetkísérőnek, a szükségletfelmérésben és az ellenőrzésben közreműködő személynek, valamint a segítő szolgáltatást nyújtónak a jóvátételi szolgáltatással kapcsolatos feladatait,
+- d) az esetkísérő és a szükségletfelmérésben közreműködő személy tevékenységének, valamint a segítő szolgáltatás nyújtásának és igénybevételének ellenőrzésére vonatkozó részletes szabályokat,
+- e) a Jóvátételi Alap felhasználására és a Jóvátételi Alapból kifizethető díjazásra, támogatásra vonatkozó részletes szabályokat,
+- f) a jóvátételi szolgáltatás értékelésére és az abban közreműködő tanácsadó testületre vonatkozó részletes szabályokat.
+
+(1g) Felhatalmazást kap a Kormány, hogy rendeletben állapítsa meg a gyermekjogi képviselőt foglalkoztató szerv kijelölését, a foglalkoztató szerv feladat- és hatáskörét, a gyermekjogi képviselő foglalkoztatására vonatkozó szabályokat, a gyermekjogi képviselő jogállását és eljárását, a jogviszonyára, a képzettségére, a tevékenysége végzésének feltételeire, az összeférhetetlenségére vonatkozó szabályokat, a foglalkoztató szervre vonatkozó részletes szabályokat, a gyermekjogi képviselői nyilvántartás vezetésének szabályait, továbbá a gyermekjogi képviselők képzésére, továbbképzésére vonatkozó szabályokat.
 
 (2) Felhatalmazást kap a miniszter, hogy rendeletben szabályozza
 

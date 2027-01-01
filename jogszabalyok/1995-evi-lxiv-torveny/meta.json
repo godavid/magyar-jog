@@ -22,6 +22,14 @@
     {
       "datum": "2015-06-07",
       "verzio": 9
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 10,
+      "modositok": [
+        "1995. évi CXXI. törvény",
+        "2026. évi LXXXIX. törvény"
+      ]
     }
   ]
 }

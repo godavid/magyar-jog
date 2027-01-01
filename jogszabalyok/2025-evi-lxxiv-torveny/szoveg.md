@@ -28,34 +28,60 @@ a pénzügyi számlákkal kapcsolatos információk automatikus cseréjéről sz
 
 ### 1. melléklet a 2025. évi LXXIV. törvényhez
 
-- 1. Andorra
-- 2. Barbados
-- 3. Brazília
-- 4. Costa Rica
-- 5. Dél-Afrika
-- 6. Egyesült Királyság
-- 7. Feröer-szigetek
-- 8. Gibraltár
-- 9. Guernsey
-- 10. Indonézia
-- 11. Izrael
-- 12. Japán
-- 13. Jersey
-- 14. Kajmán-szigetek
-- 15. Kanada
-- 16. Kolumbia
-- 17. Korea
-- 18. Liechtenstein
-- 19. Malajzia
-- 20. Man-sziget
-- 21. Monaco
-- 22. Norvégia
-- 23. Pápua Új-Guinea
-- 24. San Marino
-- 25. Svájc
-- 26. Szingapúr
-- 27. Trinidad és Tobago
-- 28. Új-Zéland
+- 1. Albánia
+- 2. Andorra
+- 3. Anguilla
+- 4. Antigua és Barbuda
+- 5. Argentína
+- 6. Bahama-szigetek
+- 7. Bahrein
+- 8. Barbados
+- 9. Brazília
+- 10. Brit Virgin-szigetek
+- 11. Chile
+- 12. Costa Rica
+- 13. Dél-Afrika
+- 14. Ecuador
+- 15. Egyesült Arab Emírségek
+- 16. Egyesült Királyság
+- 17. Feröer-szigetek
+- 18. Gibraltár
+- 19. Guernsey
+- 20. Indonézia
+- 21. Izland
+- 22. Izrael
+- 23. Japán
+- 24. Jersey
+- 25. Kajmán-szigetek
+- 26. Kanada
+- 27. Kolumbia
+- 28. Korea
+- 29. Kuvait
+- 30. Liechtenstein
+- 31. Makaó
+- 32. Malajzia
+- 33. Man-sziget
+- 34. Mauritius
+- 35. Mexikó
+- 36. Moldova
+- 37. Monaco
+- 38. Mongólia
+- 39. Montenegró
+- 40. Montserrat
+- 41. Norvégia
+- 42. Omán
+- 43. Örményország
+- 44. Panama
+- 45. Pápua Új-Guinea
+- 46. Peru
+- 47. Ruanda
+- 48. San Marino
+- 49. Svájc
+- 50. Szaud-Arábia
+- 51. Szingapúr
+- 52. Trinidad és Tobago
+- 53. Uruguay
+- 54. Új-Zéland
 
 ### 2. melléklet a 2025. évi LXXIV. törvényhez
 

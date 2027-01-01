@@ -261,7 +261,7 @@ feladatokat lát el.
   - cb) a ca) alpont alá nem tartozó országos közút esetében az országos közút kezelésére a miniszter által kijelölt közútkezelő által a közútkezelői feladata ellátása érdekében üzemeltetett, valamint a téli időszakban az országos közút kezelőjével kötött szerződés szerint, az országos közút kezelőjének cégjegyzésre jogosult képviselője által igazoltan a téli úttisztítási-, síkosságmentesítési feladatokat végző gépjárműveket;
 - d) az útdíjszedőt a feladatait ellátó gépjárművei után,
 - e) a megkülönböztető jelzés használatára jogosultat a Magyarországon kiadott forgalmi rendszámú gépjárművek után, függetlenül attól, hogy a megkülönböztető jelzést az útdíjköteles elemi útszakaszon való haladás közben használják-e,
-- f) a katasztrófavédelemről szóló törvény értelmében meghatározott katasztrófa által okozott károk megelőzésében vagy elhárításában részt vevő gépjárművek üzemeltetőit, ezen feladatok ellátása során, továbbá az önkéntes tűzoltó egyesületek, az önkormányzati és létesítményi tűzoltóságok, valamint az önkéntes vagy köteles polgári védelmi egységek tagjait az elrendelt gyakorlat során igénybe vett gépjárművek után,
+- f) a katasztrófavédelemről szóló törvény értelmében meghatározott katasztrófa által okozott károk megelőzésében vagy elhárításában részt vevő gépjárművek üzemeltetőit, ezen feladatok ellátása során, továbbá az önkéntes tűzoltó egyesületek, az önkormányzati és létesítményi tűzoltóságok, valamint a polgári védelmi szervezetek tagjait az elrendelt gyakorlat során igénybe vett gépjárművek után,
 - g) a közlekedési hatóságot a közlekedési hatósági feladat teljesítése érdekében igénybe vett gépjárművek után,
 - h) a nemzetközi szerződés, nemzetközi egyezmény (NATO, Schengheni Megállapodás) és viszonosság körébe tartozó járművek,
 - i) a humanitárius segélyszállítmányokat szállító gépjárművek üzemeltetőit, ezen feladatok ellátása során,
@@ -281,7 +281,7 @@ feladatokat lát el.
 - b) a 9. § (1) bekezdés b) pontjában meghatározott járművek esetén a közúti közlekedési nyilvántartó szervhez, Magyar Honvédséghez vagy rendőrséghez,
 - c) a 9. § (1) bekezdés c) és d), valamint h), j) és k) pontjában meghatározott járművek esetén a közúti közlekedési nyilvántartó szervhez,
 - d) a 9. § (1) bekezdés e), g) és l) pontjában meghatározott járművek esetén a közlekedési igazgatási hatósághoz,
-- e) a 9. § (1) bekezdés f) és i) pontban meghatározott járművek esetén a katasztrófavédelmi hatósághoz
+- e) a 9. § (1) bekezdés f) és i) pontban meghatározott járművek esetén a hivatásos tűzoltó és polgári védelmi szerv központi szervéhez
 
 tett előzetes bejelentés alapján, a mentességi nyilvántartásba bejegyzett időponttól illeti meg.
 
@@ -377,7 +377,7 @@ látja el (a továbbiakban együtt: útdíj-ellenőrzésre jogosult szervezetek)
 - d) a nemzetbiztonsági szolgálatok törvényben meghatározott feladataik ellátása érdekében,
 - e) a szervezett bűnözés elleni fellépés koordinációjáért felelős szerv az elemző-értékelő tevékenysége céljából,
 - f) a Nemzeti Adó- és Vámhivatal a Nemzeti Adó- és Vámhivatalról szóló törvényben meghatározott állami adó- és vámhatósági feladataihoz kapcsolódó ellenőrző tevékenysége, az adózók ellenőrzésre történő kiválasztása céljából,
-- g) a hivatásos katasztrófavédelmi szerv a katasztrófavédelmi, tűzvédelmi hatósági feladatok ellátása céljából,
+- g) a hivatásos tűzoltó és polgári védelmi szerv a katasztrófavédelmi, tűzvédelmi hatósági feladatok ellátása céljából,
 - h) a rendőrség körözött személy vagy tárgy azonosítása érdekében.
 - i) a közlekedési igazgatási feladatokkal összefüggő hatósági feladatokat ellátó szervek kijelöléséről szóló kormányrendeletben a közúti járműre előírt tömeg- és mérethatárok betartásának ellenőrzésére, valamint a meghatározott engedélyhez és meghatározott okmány meglétéhez kötött nemzetközi közúti közlekedési szolgáltatás ellenőrzésére kijelölt közútkezelő a közúti közlekedésről szóló 1988. évi I. törvény 20. § (11) bekezdés a) pont ab) alpontjában és 20. § (11) bekezdés b) pont bc) alpontjában foglalt hatósági, valamint 33/C. § (1) bekezdésében meghatározott feladatainak ellátása céljából.
 

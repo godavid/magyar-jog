@@ -64,7 +64,7 @@ jogosult. A b) pontban meghatározott személyek között a leszármazási fok h
 - b) a praxisjoggal érintett körzet meghatározása,
 - c) a felek kötelezettségeinek meghatározása, ideértve a települési önkormányzatnak a fenntartáshoz történő hozzájárulására vonatkozó szabályokat,
 - d) a rendelési idő meghatározása, azzal, hogy az adott településen működő, praxisjoggal rendelkező háziorvosok kötelesek rendelési idejüket összehangoltan kialakítani,
-- e) az ügyeletben történő részvételre vonatkozó rendelkezések,
+- e) az ügyeletben történő részvételre vonatkozó rendelkezések, ha törvény alapján az ügyelet ellátásáról a települési önkormányzat gondoskodik,
 - f) a helyettesítésre vonatkozó rendelkezések,
 - g) az ellátás nyújtásában részt vevő egészségügyi szakdolgozókra vonatkozó rendelkezések,
 - h) a szerződés időtartama,

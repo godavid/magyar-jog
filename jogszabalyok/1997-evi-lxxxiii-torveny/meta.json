@@ -330,6 +330,23 @@
     {
       "datum": "2026-10-01",
       "verzio": 121
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 127,
+      "modositok": [
+        "2004. évi CXXXV. törvény",
+        "2005. évi CLXXXII. törvény",
+        "2006. évi XCVIII. törvény",
+        "2006. évi CXV. törvény",
+        "2010. évi CLXXIII. törvény",
+        "2011. évi CLXXVI. törvény",
+        "2014. évi CXI. törvény",
+        "2022. évi LXXV. törvény",
+        "2023. évi XIX. törvény",
+        "2024. évi LXXVII. törvény",
+        "2026. évi CXVII. törvény"
+      ]
     }
   ]
 }

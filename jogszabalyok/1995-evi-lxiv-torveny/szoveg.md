@@ -6,7 +6,7 @@ Az Országgyűlés az államháztartásról szóló 1992. évi XXXVIII. törvén
 
 ## I. RÉSZ — A Gyermek- és Ifjúsági Alap
 
-1. § A gyermekek és fiatalok programjait, szervezeteit, kezdeményezéseit és az azokat segítő szolgáltatásokat a Gyermek- és Ifjúsági Alapprogram a központi költségvetés elkülönített, fejezeti kezelésű előirányzataként támogatja. Ahol a törvény Gyermek- és Ifjúsági Alapot említ, azon Gyermek- és Ifjúsági Alapprogramot (a továbbiakban: Alapprogram) kell érteni.
+1. § A gyermekek és fiatalok programjait, szervezeteit, kezdeményezéseit és az azokat segítő szolgáltatásokat a Gyermek- és Ifjúsági Alapprogram támogatja. Ahol a törvény Gyermek- és Ifjúsági Alapot említ, azon Gyermek- és Ifjúsági Alapprogramot (a továbbiakban: Alapprogram) kell érteni.
 
 2. § (1) Az Alapprogram bevételi forrásai:
 
@@ -47,7 +47,7 @@ Az Országgyűlés az államháztartásról szóló 1992. évi XXXVIII. törvén
 
 ## II. RÉSZ
 
-5–7. §
+#### 5–7. §
 
 ## III. RÉSZ — A miniszter feladatai
 
@@ -60,7 +60,7 @@ Az Országgyűlés az államháztartásról szóló 1992. évi XXXVIII. törvén
 - e) gondoskodik az ifjúság társadalmi helyzetének változásait követő ifjúsági információs rendszer működtetéséről, az ifjúság helyzetéről szóló elemzések és jelentések elkészítéséről és ezek nyilvánosságra hozataláról;
 - f) a Kormány nevében ellátja a Gyermek jogairól szóló, New Yorkban, 1989. november 20-án kelt Egyezmény kihirdetéséről szóló 1991. évi LXIV. törvényben foglaltak végrehajtásának összehangolásával és ellenőrzésével kapcsolatos feladatokat.
 
-7/B. §
+#### 7/B. §
 
 ## IV. RÉSZ — Vegyes rendelkezések
 

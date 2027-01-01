@@ -1943,7 +1943,7 @@ kezeli.
 
 (4) Az (1) bekezdés szerinti adatkezelő a műveleti feladatellátás során keletkezett adatokat a keletkezésüktől számított 30 évig kezeli.
 
-(5) Az (1) bekezdés szerinti adatkezelő a Hvt. 48. alcímében meghatározott feladatok hatékony végrehajtása érdekében az e § alapján kezelt adatokat a rendőrség, a hivatásos katasztrófavédelmi szerv, a bíróság, az ügyészség, az NVVH, a nemzetbiztonsági szolgálatok, valamint Magyarország kiberterének védelmére kijelölt vagy abban közreműködő állami szervek részére jogosult továbbítani.
+(5) Az (1) bekezdés szerinti adatkezelő a Hvt. 48. alcímében meghatározott feladatok hatékony végrehajtása érdekében az e § alapján kezelt adatokat a rendőrség, a hivatásos tűzoltó és polgári védelmi szerv, a bíróság, az ügyészség, az NVVH, a nemzetbiztonsági szolgálatok, valamint Magyarország kiberterének védelmére kijelölt vagy abban közreműködő állami szervek részére jogosult továbbítani.
 
 ### V. Fejezet — A HONVÉDELMI ÁGAZATBAN HASZNÁLT IGAZOLVÁNYOKKAL KAPCSOLATOS ADATKEZELÉS
 

@@ -20,7 +20,7 @@ terjed ki.
 - a) V. Fejezetét, 221. § (1) és (2) bekezdését, 221. § (3) bekezdés 10–13. pontját és 222. §-át a polgári nemzetbiztonsági szolgálat nemzetbiztonsági állományába vagy nemzetbiztonsági alkalmazotti állományába (a továbbiakban együtt: személyi állomány) jelentkezőkre, a nemzetbiztonsági állomány tekintetében ideértve azon jelentkezőt is, akivel a polgári nemzetbiztonsági szolgálat ösztöndíjszerződést kíván kötni,
 - b) 6. § 27. pontját, 11. § (6)–(8) bekezdését, 64. § (1) bekezdés d) pontját és (3) bekezdését, 68. § (2) bekezdés c) pontját és (5) bekezdését, 70., 74. és 83. alcímét, valamint 5. mellékletét a szolgálati nyugdíjasokra,
 - c) 29., 70. és 74. alcímét, XIII. Fejezetét, valamint 171. §-át a nemzetbiztonsági egészségkárosodási ellátásra jogosultakra, valamint
-- d) 6. § 12. pontját, 62. §-át, 105. §-át, 133. §-át, 70., 73. és 74. alcímét, 215–218. §-át, valamint 5. mellékletét a nemzetbiztonsági állomány vagy nemzetbiztonsági alkalmazotti állomány (a továbbiakban együtt: személyi állomány) tagjának és elhunyt tagjának, a szolgálati nyugdíjas és a nemzetbiztonsági egészségkárosodási ellátásra jogosult közeli hozzátartozóira
+- d) 6. § 12. pontját, 62. §-át, 105. §-át, 133. §-át, 70., 73. és 74. alcímét, 215–218. §-át, valamint 5. mellékletét a személyi állomány tagjának és elhunyt tagjának, a szolgálati nyugdíjas és a nemzetbiztonsági egészségkárosodási ellátásra jogosult közeli hozzátartozóira
 
 is alkalmazni kell.
 
@@ -183,7 +183,7 @@ is alkalmazni kell.
 
 #### 5. A munkáltatói jogkör gyakorlása
 
-12. § (1) A szolgálati viszonnyal kapcsolatos munkáltatói jogokat – törvény eltérő rendelkezése hiányában – a főigazgató gyakorolja. Törvény eltérő rendelkezése hiányában a munkáltatói jogkör gyakorlása – a (2) bekezdésben meghatározott kivétellel – a nemzetbiztonsági állomány vezetői beosztást betöltő tagjára a polgári nemzetbiztonsági szolgálat szervezeti és működési szabályzatában átruházható. Az átruházott munkáltatói jogkör nem ruházható tovább.
+12. § (1) A szolgálati viszonnyal kapcsolatos munkáltatói jogokat – törvény eltérő rendelkezése hiányában – a főigazgató gyakorolja. Törvény eltérő rendelkezése hiányában a munkáltatói jogkör gyakorlását – a (2) bekezdésben meghatározott kivétellel – a nemzetbiztonsági állomány vezetői beosztást betöltő tagjára a főigazgató közjogi szervezetszabályozó eszközben átruházhatja. Az átruházott munkáltatói jogkör nem ruházható tovább.
 
 (2) Nem ruházható át
 
@@ -191,7 +191,8 @@ is alkalmazni kell.
 - 2. a tulajdonjog gyakorlásának 21. § szerinti korlátozása,
 - 3. a 24. § (1) bekezdés b), c) és i) pontja szerinti rendelkezési állományba helyezés,
 - 4. a polgári nemzetbiztonsági szolgálathoz történő áthelyezés,
-- 5. a főosztályvezető jogállású, az igazgató jogállású vagy a főigazgató-helyettesi besorolási kategóriába tartozó vezetői beosztásba helyezés vagy ezen beosztásokkal történő megbízás, valamint ezek visszavonása, a vezényléssel, a külszolgálatra vezényléssel, a külföldre vezényléssel és az Európai Unió vagy nemzetközi szervezetek által finanszírozott fejlesztési programokban történő szakértői részvétellel kapcsolatos munkáltatói jogok gyakorlása,
+- 5. a főosztályvezető jogállású, az igazgató jogállású vagy a főigazgató-helyettesi besorolási kategóriába tartozó vezetői beosztásba helyezés vagy az ezen beosztásokkal történő megbízás, valamint ezek visszavonása,
+- 5a. a vezényléssel, a külszolgálatra vezényléssel, a külföldre vezényléssel és az Európai Unió vagy nemzetközi szervezetek által finanszírozott fejlesztési programokban történő szakértői részvétellel kapcsolatos munkáltatói jogok gyakorlása,
 - 6. a nyugdíj előtti rendelkezési állományba helyezés,
 - 7. a nemzetbiztonsági egészségkárosodási ellátásra jogosultsággal kapcsolatos eljárás lefolytatása, döntés meghozatala,
 - 8. a polgári nemzetbiztonsági szolgálattól történő áthelyezés,
@@ -301,6 +302,7 @@ is alkalmazni kell.
 - g) akinek a részére a vezénylés, a külszolgálatra vezénylés vagy a külföldre vezénylés megszüntetését követően a 48–50. §-ban meghatározott szabályok szerinti szolgálati beosztás nem biztosítható, más szolgálati beosztásba helyezéséig, de legfeljebb 1 évig,
 - h) akinek a szolgálati viszonyát a (4) bekezdés alapján felmentéssel meg kellene szüntetni, de a felmentésére a 68. §-ban meghatározott okok miatt nem kerülhet sor, legfeljebb a felmentési védelem megszűnéséig,
 - i) aki a kihelyezett állományba tartozás megszűnését követően nemzetbiztonsági feladatokat átmenetileg nem lát el, de szolgálati viszonyának fenntartása továbbra is indokolt, a foglalkoztatási jogviszony megszűnését követő 1 évig, amelyet a főigazgató indokolt esetben további 1 évvel meghosszabbíthat.
+- j) – beleegyezése nélkül is – akinek a vezetői beosztásról történő lemondás esetén vagy a vezénylés, a külszolgálatra vezénylés vagy a külföldre vezénylés megszüntetését követően szolgálati viszonya lemondással szűnik meg, legfeljebb a lemondási idő időtartamára.
 
 (2) Az
 
@@ -390,6 +392,7 @@ besorolási kategóriába tartoznak.
 - f) aki a poligráfos vizsgálaton való részvételt vállalta,
 - g) aki elfogadja egyes alapvető jogainak e törvény szerinti korlátozását,
 - h) aki tudomásul veszi és elfogadja a nemzetbiztonsági szolgálattal járó, szolgálati viszonyra vonatkozó szabályokban meghatározott kötelezettségeket és elvárásokat.
+- i) aki – ide nem értve az Információs Hivatal és a Nemzeti Információs Központ nemzetbiztonsági állományába tartozó tagjait – tudomásul veszi, hogy szolgálati viszonyának fennállása alatt a szolgálata törvényes feladatellátását tudta és beleegyezése nélkül a rendőrség belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerve a Rendőrségről szóló törvény szerinti megbízhatósági vizsgálattal ellenőrizheti.
 
 (2) Csak különösen indokolt esetben nevezhető ki a nemzetbiztonsági állományba az öregségi nyugdíjkorhatárt betöltött személy, erről a szolgálati viszonyt létesíteni szándékozó személy kérelmére a főigazgató dönt.
 
@@ -410,8 +413,9 @@ besorolási kategóriába tartoznak.
 - c) a Magyar Honvédség hivatásos vagy szerződéses katonai állományában, honvédelmi alkalmazotti jogviszonyban,
 - d) adó- és vámhatósági szolgálati jogviszonyban,
 - e) ügyészségi szolgálati jogviszonyban,
-- f) igazságügyi alkalmazotti szolgálati jogviszonyban vagy
-- g) egészségügyi szolgálati jogviszonyban
+- f) igazságügyi alkalmazotti szolgálati jogviszonyban,
+- g) egészségügyi szolgálati jogviszonyban, vagy
+- h) bírói szolgálati jogviszonyban
 
 állt, és e jogviszonyának megszűnését vagy megszüntetését követő 30 napon belül létesít szolgálati viszonyt, jogviszonyát folyamatosnak kell tekinteni.
 
@@ -458,9 +462,9 @@ besorolási kategóriába tartoznak.
 
 rendfokozatba kell kinevezni.
 
-(2) A nemzetbiztonsági állomány nem pályakezdő tagjának rendfokozatát – ha rendelkezik tényleges szolgálati idővel – a nemzetbiztonsági állományba vételkor a tényleges szolgálati idő figyelembevételével kell megállapítani.
+(2) A nemzetbiztonsági állomány nem pályakezdő tagjának rendfokozatát – ha rendelkezik tényleges szolgálati idővel – a nemzetbiztonsági állományba vételkor a kinevezéssel érintett rendfokozati állománycsoportban korábban eltöltött tényleges szolgálati idő figyelembevételével kell megállapítani.
 
-33. § (1) Az a szolgálati viszonyt létesítő személy, aki még nem rendelkezik a jogszabályban meghatározott nemzetbiztonsági szakmai képesítéssel, – az Nbtv. szerinti – önálló intézkedésre nem jogosult.
+33. § (1) Az a szolgálati viszonyt létesítő személy, aki még nem rendelkezik a polgári nemzetbiztonsági szolgálat alaptevékenységének megfelelő szakmai képesítéssel, – az Nbtv. szerinti – önálló intézkedésre nem jogosult. Szolgálatát csak a nemzetbiztonsági állomány polgári nemzetbiztonsági szolgálat alaptevékenységének megfelelő szakmai képesítéssel rendelkező vagy önálló intézkedésre jogosult tagjának irányítása mellett vagy kötelékben teljesítheti.
 
 (2) A nemzetbiztonsági állomány tagját a feltételek biztosítása mellett, megfelelő határidő kitűzésével kötelezni kell az (1) bekezdés szerinti szakmai képesítés megszerzésére. Ha ennek az előírt határidőben neki felróható okból nem tesz eleget, a szolgálati viszonya a törvény erejénél fogva megszűnik.
 
@@ -541,16 +545,18 @@ rendfokozatba kell kinevezni.
 
 (5) Ha a polgári nemzetbiztonsági szolgálatnál felajánlható másik szolgálati beosztás nincs, de a szolgálat érdekeire figyelemmel a nemzetbiztonsági állomány tagjának továbbfoglalkoztatását tervezik, úgy az érintett beleegyezésével – a visszavonással érintett vezetői beosztása szerinti utolsó illetménye 85%-ának folyósítása mellett – a szolgálati beosztásba helyezéséig, de legfeljebb 1 évig rendelkezési állományba helyezhető, amelyet a főigazgató indokolt esetben további 1 évvel meghosszabbíthat.
 
-(6) Ha a nemzetbiztonsági állomány tagja a neki felajánlott szolgálati beosztást elfogadja, új szolgálati beosztásának megfelelően be kell sorolni, illetményét és rendfokozatát megállapítani. Ha a nemzetbiztonsági állomány tagja a vezetői beosztásba helyezés visszavonása után a neki felajánlott, a (2) bekezdésben meghatározott feltételeknek megfelelő szolgálati beosztást nem fogadja el, szolgálati viszonyát felmentéssel meg kell szüntetni.
+(6) Ha a nemzetbiztonsági állomány tagja a neki felajánlott szolgálati beosztást elfogadja, új szolgálati beosztásának megfelelően be kell sorolni, illetményét és – ha a nemzetbiztonsági állomány vezetői beosztásba tervezett tagjának viselt rendfokozata alacsonyabb a 4. mellékletben meghatározottaknál – rendfokozatát megállapítani. Ha a nemzetbiztonsági állomány tagja a vezetői beosztásba helyezés visszavonása után a neki felajánlott, a (2) bekezdésben meghatározott feltételeknek megfelelő szolgálati beosztást nem fogadja el, szolgálati viszonyát felmentéssel meg kell szüntetni.
 
-(7) A vezetői beosztásról történő lemondás esetén az (1) bekezdés szerinti 30 napos időtartam alatt a polgári nemzetbiztonsági szolgálatnál – feltéve, hogy felajánlható szolgálati beosztás rendelkezésre áll – a nemzetbiztonsági állomány tagja részére végzettségének megfelelő szolgálati beosztást kell felajánlani. A felajánlott szolgálati beosztás nem lehet magasabb vezetői beosztás a lemondással érintett vezetői beosztásnál. A nemzetbiztonsági állomány tagja a felajánlott szolgálati beosztás elfogadásáról vagy elutasításáról a felajánlástól számított 5 munkanapon belül írásban nyilatkozik. Ha a nemzetbiztonsági állomány tagja a felajánlott szolgálati beosztást elfogadja, új szolgálati beosztásának megfelelően kell besorolni, illetményét és rendfokozatát megállapítani.
+(7) A vezetői beosztásról történő lemondás esetén az (1) bekezdés szerinti 30 napos időtartam alatt a polgári nemzetbiztonsági szolgálatnál – feltéve, hogy felajánlható szolgálati beosztás rendelkezésre áll – a nemzetbiztonsági állomány tagja részére végzettségének megfelelő szolgálati beosztást kell felajánlani. A felajánlott szolgálati beosztás nem lehet magasabb vezetői beosztás a lemondással érintett vezetői beosztásnál. A nemzetbiztonsági állomány tagja a felajánlott szolgálati beosztás elfogadásáról vagy elutasításáról a felajánlástól számított 5 munkanapon belül írásban nyilatkozik. Ha a nemzetbiztonsági állomány tagja a felajánlott szolgálati beosztást elfogadja, új szolgálati beosztásának megfelelően kell besorolni, illetményét és – ha a nemzetbiztonsági állomány vezetői beosztásba tervezett tagjának viselt rendfokozata alacsonyabb a 4. mellékletben meghatározottaknál – rendfokozatát megállapítani.
 
 (8) A vezetői beosztásról történő lemondás esetén a nemzetbiztonsági állomány tagja részére a szolgálati beosztás (7) bekezdés szerinti felajánlásától a felajánlott szolgálati beosztással kapcsolatos nyilatkozat megtételéig
 
 - a) a munkáltatói jogkör gyakorlója jogosult a nemzetbiztonsági állomány tagjának szolgálati feladattal való ideiglenes ellátására intézkedni vagy részére ezen időtartamra szolgálatmentességet biztosítani, illetve
-- b) a nemzetbiztonsági állomány tagja a vezetői kinevezésről történő lemondással érintett vezetői beosztásának megfelelő korábbi illetményére és rendfokozat viselésére jogosult.
+- b) a nemzetbiztonsági állomány tagja a vezetői beosztásról történő lemondással érintett vezetői beosztásának megfelelő korábbi illetményére és rendfokozat viselésére jogosult.
 
 (9) A szolgálati viszonyról történő lemondásnak kell tekinteni, ha a nemzetbiztonsági állomány tagja nem fogadja el a vezetői beosztásról történő lemondást követően felajánlott, végzettségének megfelelő szolgálati beosztást. Ha a polgári nemzetbiztonsági szolgálatnál felajánlható másik szolgálati beosztás nincs, de a szolgálati érdekre figyelemmel a nemzetbiztonsági állomány tagjának továbbfoglalkoztatását tervezik, úgy az érintett beleegyezésével – a lemondással érintett vezetői beosztása szerinti utolsó illetménye 85%-ának folyósítása mellett – a szolgálati beosztásba helyezéséig, de legfeljebb 1 évig rendelkezési állományba helyezhető, amelyet a főigazgató indokolt esetben további 1 évvel meghosszabbíthat.
+
+(10) Ha a nemzetbiztonsági állomány tagjának szolgálati viszonya a (9) bekezdésben foglaltak alapján lemondással szűnik meg, az érintett részére a lemondás időtartamára a lemondással érintett vezetői beosztása szerinti utolsó illetménye 85%-ának megfelelő illetményt kell folyósítani.
 
 #### 17. Megbízás
 
@@ -699,9 +705,9 @@ kell alkalmazni.
 
 (3) A vezényelt munkarendjére, munkaidejére, pihenőidejére, otthoni munkavégzésére, teljesítményértékelésére, a kártérítésre, a személyiségi jogi jogsértés jogkövetkezményeire, a más szervnél rendszeresített címek és egyéb elismerések elnyerésére és viselésére a más szervnek az ellátott szolgálati beosztás, álláshely vagy munkakör szerinti foglalkoztatottaira vonatkozó szabályok irányadóak.
 
-(4) A vezényelt fegyelmi felelősségre vonására, az érdemtelenségi eljárásra, a polgári nemzetbiztonsági szolgálatnál szolgálatot teljesítő nemzetbiztonsági állomány tagjára vonatkozó e törvény szerinti szabályok az irányadók.
+(4) A vezényelt fegyelmi felelősségre vonására, esetében az érdemtelenségi eljárásra a polgári nemzetbiztonsági szolgálatnál szolgálatot teljesítő nemzetbiztonsági állomány tagjára vonatkozó e törvény szerinti szabályok az irányadók. A fegyelmi jogkört a más szerv munkáltatói jogkört gyakorló vezetője, parancsnoka gyakorolja azzal, hogy a 184. § (1) bekezdés f) és h) pontjában foglalt fenyítést nem alkalmazhatja.
 
-(5) A (4) bekezdésben meghatározott korlátozással, a szolgálati viszonyt érintő munkáltatói jogokat jogszabályban meghatározottak szerint a munkáltatói jogkör gyakorlója, az egyéb munkáltatói jogokat a más szerv munkáltatói jogkört gyakorló vezetője, parancsnoka gyakorolja.
+(5) A szolgálati viszonyt érintő munkáltatói jogokat jogszabályban meghatározottak szerint a munkáltatói jogkör gyakorlója, az egyéb munkáltatói jogokat a más szerv munkáltatói jogkört gyakorló vezetője, parancsnoka gyakorolja.
 
 (6) A 45. § (4) bekezdése szerinti esetben a szolgálati viszonyt érintő és az egyéb munkáltatói jogokat is a munkáltatói jogkör gyakorlója gyakorolja azzal, hogy az (5) bekezdésben foglaltakat kell alkalmazni akkor, amikor a nemzetbiztonsági állomány tagja eseti jelleggel, ideiglenesen a más szervnél látja el vezényeltként a számára meghatározott feladatokat.
 
@@ -719,10 +725,14 @@ kerülhet sor.
 
 (3) A vezénylés megszüntetése esetén a nemzetbiztonsági állomány tagja részére a polgári nemzetbiztonsági szolgálatnál a végzettségének megfelelő, de legalább a vezénylést megelőző szolgálati beosztásával azonos besorolású szolgálati beosztást kell biztosítani. Ha a nemzetbiztonsági állomány tagjának ilyen szolgálati beosztás nem biztosítható, beleegyezésével a szolgálati beosztásba helyezéséig, de legfeljebb 1 évig, rendelkezési állományban tartható. Ebben az esetben az érintettet a vezénylést megelőző szolgálati beosztásának megfelelően kell besorolni és részére az adott szolgálati beosztásra figyelemmel megállapított illetményt kell folyósítani.
 
+(3a) Ha nincs a (3) bekezdés szerint felajánlandó szolgálati beosztás és a nemzetbiztonsági állomány tagja a rendelkezési állományban tartásba nem egyezik bele, akkor a belegyezés hiányát a szolgálati viszonyról történő lemondásnak kell tekinteni.
+
 (4) Ha a nemzetbiztonsági állomány tagja a (3) bekezdés szerint felajánlott szolgálati beosztást nem fogadja el, vagy arról 5 munkanapon belül nem nyilatkozik,
 
 - a) a szolgálati viszonyról történő lemondásnak kell tekinteni, feltéve, hogy a felajánlott szolgálati beosztás elfogadásával a szolgálatteljesítési hely nem változna, vagy
 - b) a szolgálati viszonyt felmentéssel kell megszüntetni, feltéve, hogy a felajánlott szolgálati beosztás elfogadásával a szolgálatteljesítési hely megváltozna.
+
+(5) Ha a nemzetbiztonsági állomány tagjának szolgálati viszonya a (3a) vagy a (4) bekezdés a) pontja szerint lemondással szűnik meg, az érintettet a vezénylést megelőző szolgálati beosztásának megfelelően kell besorolni és részére az adott szolgálati beosztásra figyelemmel megállapított illetményt kell folyósítani.
 
 #### 22. Külszolgálatra vezénylés
 
@@ -867,7 +877,7 @@ kerülhet sor.
 - a) az egészségi állapota miatti alkalmatlanság okából a nemzetbiztonsági szolgálatra alkalmatlanná vált,
 - b) esetében a (2) vagy (3) bekezdésben foglalt feltételek megállapíthatóak,
 - c) a Tny. szerinti saját jogú nyugellátásra vagy a Knytv. szerinti szolgálati járandóságra nem jogosult és
-- d) a (4) és (5) bekezdésben meghatározott kizáró ok nem áll fenn.
+- d) a (4) vagy a (6) bekezdésben meghatározott kizáró ok nem áll fenn.
 
 (2) Ha az egészségi alkalmatlanság a szolgálati kötelmekkel összefüggő balesetre vagy betegségre vezethető vissza, nemzetbiztonsági egészségkárosodási ellátásra jogosult az,
 
@@ -931,6 +941,8 @@ függetlenül attól, hogy a nemzetbiztonsági állomány tagja, volt tagja hán
 megfelelő összegnek a részére megállapított baleseti ellátás, rehabilitációs ellátás és rokkantsági ellátás együttes összegével csökkentett összege.
 
 (3) A nemzetbiztonsági egészségkárosodási ellátás mértékének megállapításához a szolgálati viszony megszűnésének napján elért tényleges szolgálati időt kell figyelembe venni.
+
+(3a) Az (1) és a (2) bekezdés szerinti számításoknál a baleseti ellátás, a rehabilitációs ellátás és a rokkantsági ellátás összegét a nemzetbiztonsági egészségkárosodási ellátást terhelő adó és járulékok százalékának megfelelően növelt összeggel kell figyelembe venni.
 
 (4) A nemzetbiztonsági egészségkárosodási ellátás mértékét módosítani kell, ha a jogosultat megillető baleseti ellátás, rehabilitációs ellátás vagy rokkantsági ellátás mértéke változik.
 
@@ -1179,19 +1191,17 @@ illetménynek megfelelő összeg.
 
 #### 40. A nemzetbiztonsági állomány tagjának besorolása
 
-77. § (1) A tervezett szolgálati beosztásba történő kinevezés vagy helyezés előtt a munkáltatói jogkör gyakorlója megvizsgálja, hogy a nemzetbiztonsági állomány tagja rendelkezik-e a szolgálati beosztás ellátásához szükséges végzettséggel, szakképesítéssel, megfelel-e az alkalmassági követelményeknek, és megállapítja a rendfokozat megállapításához figyelembe vehető szolgálati idejét, valamint vezetői beosztásba helyezés esetén a 4. melléklet szerint a vezetői besorolási kategóriához rendelt rendfokozatot.
+77. § (1) A tervezett szolgálati beosztásba történő helyezés előtt a munkáltatói jogkör gyakorlója megvizsgálja, hogy a nemzetbiztonsági állomány tagja rendelkezik-e a szolgálati beosztás ellátásához szükséges végzettséggel, szakképesítéssel, megfelel-e az alkalmassági követelményeknek, és megállapítja a rendfokozat megállapításához figyelembe vehető szolgálati idejét, valamint vezetői beosztásba helyezés esetén a 4. melléklet szerint a vezetői besorolási kategóriához rendelt rendfokozatot.
 
-(2) Szolgálati beosztásba kinevezni vagy helyezni – szolgálati viszonyra vonatkozó szabály vagy jogszabály eltérő rendelkezése hiányában – csak azt lehet, aki megfelel a szolgálati beosztás betöltéséhez előírt feltételeknek és a szolgálati beosztás besorolási osztályához rendelt követelményeknek.
+(2) Szolgálati beosztásba helyezni – szolgálati viszonyra vonatkozó szabály vagy jogszabály eltérő rendelkezése hiányában – csak azt lehet, aki megfelel a szolgálati beosztás betöltéséhez előírt feltételeknek és a szolgálati beosztás besorolási osztályához rendelt követelményeknek.
 
-(3) A munkáltatói jogkör gyakorlója a szolgálati beosztásba kinevezéskor vagy helyezéskor az (1) bekezdésben meghatározottak alapján besorolja a nemzetbiztonsági állomány tagját és a (4) bekezdésben foglalt kivétellel, megállapítja a rendfokozatát.
+(3) A munkáltatói jogkör gyakorlója a szolgálati beosztásba helyezéskor az (1) bekezdésben meghatározottak alapján besorolja a nemzetbiztonsági állomány tagját és a (4) bekezdésben foglalt kivétellel, megállapítja a rendfokozatát.
 
-(4) Ha a nemzetbiztonsági állomány vezetői beosztásba tervezett tagjának viselt rendfokozata alacsonyabb a 4. mellékletben meghatározottaknál, a munkáltatói jogkör gyakorlója a nemzetbiztonsági állomány tagját rendfokozatban kinevezi vagy előlépteti, vagy kinevezésre terjeszti elő az arra jogosult elöljáróhoz.
+(4) Ha a nemzetbiztonsági állomány vezetői beosztásba tervezett tagjának viselt rendfokozata alacsonyabb a 4. mellékletben meghatározottaknál, a munkáltatói jogkör gyakorlója a nemzetbiztonsági állomány tagját rendfokozatban kinevezi vagy előlépteti, vagy kinevezésre terjeszti elő az arra jogosult elöljáróhoz. Ha a nemzetbiztonsági állomány vezetői beosztásba tervezett tagjának viselt rendfokozata a 4. mellékletben meghatározottakkal megegyezik vagy annál magasabb, a nemzetbiztonsági állomány tagja a vezetői beosztásba kinevezését megelőzően viselt rendfokozatát viseli tovább.
 
-78. § (1) A nemzetbiztonsági állomány vezetői beosztást betöltő tagja – a 32. §-ban foglaltaktól eltérően – az általa betöltött, a 4. melléklet szerint vezetői besorolási kategóriához rendelt rendfokozattal rendelkezik.
+78. § (1) A nemzetbiztonsági állomány vezetői beosztást betöltő tagja – a 32. §-ban foglaltaktól eltérően és a 77. § (4) bekezdésben foglalt kivétellel – az általa betöltött, a 4. melléklet szerint vezetői besorolási kategóriához rendelt rendfokozattal rendelkezik.
 
-(2) A vezetői beosztásba helyezés visszavonása vagy a vezetői beosztásról történő lemondás esetén a nemzetbiztonsági állomány tagjának rendfokozatát – az (1) és (3) bekezdésben meghatározott kivétellel – a 32. § (2) bekezdésében foglaltak szerint kell megállapítani.
-
-(3) Ha a nemzetbiztonsági állomány vezetői beosztást betöltő tagja a vezetői kinevezést megelőzően a 79. § b) pontja szerinti soron kívül eggyel magasabb rendfokozatba került előléptetésre vagy kinevezésre és a vezetői beosztásba helyezés visszavonása vagy a vezetői beosztásról történő lemondás hatályában a soron kívüli előléptetés szerinti rendfokozata magasabb, mint a tényleges szolgálati idő szerinti rendfokozata lenne, abban az esetben a nemzetbiztonsági állomány tagjának rendfokozatát a (2) bekezdésben foglaltaktól eltérően a soron kívüli előléptetés szerinti, magasabb rendfokozatban kell megállapítani.
+(2) A vezetői beosztásba helyezés visszavonása vagy a vezetői beosztásról történő lemondás esetén a nemzetbiztonsági állomány tagja a vezetői beosztásában meglévő rendfokozatát viseli tovább.
 
 #### 41. Előmenetel a rendfokozatban
 
@@ -1218,9 +1228,9 @@ illetménynek megfelelő összeg.
 - b) a meglévő rendfokozatában eltöltendő várakozási időnek legalább a fele eltelt és
 - c) teljesítménye alapján a munkáltatói jogkör gyakorlója így dönt.
 
-(2) A főigazgató az (1) bekezdésben meghatározott feltételek nélkül is soron kívül eggyel magasabb rendfokozatba léptetheti elő a nemzetbiztonsági állomány – nem vezetői beosztást betöltő – tagját vagy kezdeményezheti az ezredesi kinevezését a miniszternél, ha a szolgálat teljesítésében kimagasló helytállást tanúsított.
+(2) A főigazgató az (1) bekezdésben meghatározott feltételek nélkül is soron kívül eggyel magasabb rendfokozatba léptetheti elő a nemzetbiztonsági állomány tagját vagy kezdeményezheti az ezredesi kinevezését a miniszternél, ha a szolgálat teljesítésében kimagasló helytállást tanúsított.
 
-(3) A nemzetbiztonsági állomány vezetői beosztást betöltő tagja az (1) és (2) bekezdés alapján nem léptethető elő soron kívül magasabb rendfokozatba.
+(3)
 
 82. § (1) A miniszter – a 4. melléklet alapján a kinevezéssel érintett vezetői beosztáshoz rendelt rendfokozatra figyelemmel –
 
@@ -1305,7 +1315,7 @@ illetménynek megfelelő összeg.
 
 #### 45. Képesítési követelmények
 
-88. § (1) A vezetői és az I. besorolási osztályba tartozó szolgálati beosztásba kinevezéshez vagy helyezéshez felsőfokú végzettség, a II. besorolási osztályba tartozó szolgálati beosztásba kinevezéshez vagy helyezéshez érettségi végzettség szükséges.
+88. § (1) A vezetői és az I. besorolási osztályba tartozó szolgálati beosztásba helyezéshez felsőfokú végzettség, a II. besorolási osztályba tartozó szolgálati beosztásba helyezéshez érettségi végzettség szükséges.
 
 (2) A nemzetbiztonsági állomány szolgálati beosztást betöltő tagjának a polgári nemzetbiztonsági szolgálat alaptevékenységének megfelelő szakmai képesítéssel kell rendelkeznie. A nemzetbiztonsági állomány tagja ennek hiányában szolgálati beosztásába kinevezhető vagy helyezhető azzal, hogy annak teljesítését határidő kitűzésével elő kell írni. Ha a nemzetbiztonsági állomány tagja az előírt képzési kötelezettségének neki felróható okból határidőben nem tesz eleget, a szolgálati viszonya a törvény erejénél fogva megszűnik.
 
@@ -1315,9 +1325,9 @@ illetménynek megfelelő összeg.
 
 (2) Ha a nemzetbiztonsági állomány tagja részére magasabb szolgálati beosztásba történő helyezés érdekében előírásra kerül képzési kötelezettség és az előírt képzési kötelezettségét neki felróható okból határidőben nem teljesítette, a nemzetbiztonsági állomány tagja magasabb szolgálati beosztásba nem helyezhető.
 
-90. § (1) A vezetői beosztásba történő kinevezéshez vezetőképző tanfolyam teljesítése szükséges.
+90. § (1) A vezetői beosztásba helyezéshez vezetőképző tanfolyam teljesítése szükséges.
 
-(2) A nemzetbiztonsági kiemelt vezetői beosztásba és a főosztályvezető jogállású vezetői beosztásba kinevezéshez az (1) bekezdésben meghatározott vezetőképző tanfolyamon túl vezetői akadémia teljesítése is szükséges.
+(2) A nemzetbiztonsági kiemelt vezetői beosztásba és a főosztályvezető jogállású vezetői beosztásba helyezéshez az (1) bekezdésben meghatározott vezetőképző tanfolyamon túl vezetői akadémia teljesítése is szükséges.
 
 (3) A vezetőképző tanfolyamra és a vezetői akadémiára vonatkozó részletszabályokat a miniszter jóváhagyásával a főigazgató közjogi szervezetszabályozó eszközben határozza meg.
 
@@ -1413,18 +1423,18 @@ során lehet elrendelni. A poligráfos vizsgálat kérdései csak biztonsági ko
 
 vonatkozó következtetést szöveges indokolással kell ellátni.
 
-(2) Az értékelő vezető
+(2) A teljesítményértékelés eredményei az alábbiak lehetnek:
 
-- a) a tárgyévet lezáró teljesítményértékelés során javaslatot tehet az illetménynek legfeljebb 20%-kal történő csökkentésére, vagy legfeljebb 30%-kal történő növelésére, amely alapján megállapított illetményre a következő tárgyévet lezáró teljesítményértékelésig jogosult a nemzetbiztonsági állomány tagja, valamint
+- a) a tárgyévet lezáró teljesítményértékelés során javasolható az illetménynek legfeljebb 20%-kal történő csökkentése, vagy legfeljebb 30%-kal történő növelése, amely alapján megállapított illetményre a következő tárgyévet lezáró teljesítményértékelésig jogosult a nemzetbiztonsági állomány tagja, valamint
 - b) a tárgyévet lezáró és a soron kívüli teljesítményértékelés során
-  - ba) kezdeményezheti a szolgálati viszony módosítását,
-  - bb) megállapíthatja a szolgálati beosztás ellátására való alkalmatlanságot,
-  - bc) megállapíthatja a nemzetbiztonsági szolgálatra való alkalmatlanságot vagy
-  - bd) egyéb, a nemzetbiztonsági állomány tagjának képzésével, továbbképzésével vagy mentorálásával összefüggő intézkedéseket javasolhat.
+  - ba) kezdeményezhető a szolgálati viszony módosítása,
+  - bb) megállapítható a szolgálati beosztás ellátására való alkalmatlanság,
+  - bc) megállapítható a nemzetbiztonsági szolgálatra való alkalmatlanság, vagy
+  - bd) egyéb, a nemzetbiztonsági állomány tagjának képzésével, továbbképzésével vagy mentorálásával összefüggő intézkedések javasolhatóak.
 
-(3) Ha az értékelő vezető a szolgálati beosztás ellátására való alkalmatlanságot állapítja meg, a nemzetbiztonsági állomány tagja részére végzettségének megfelelő másik szolgálati beosztást kell felajánlani.
+(3) Ha a szolgálati beosztás ellátására való alkalmatlanság kerül megállapításra, a nemzetbiztonsági állomány tagja részére végzettségének megfelelő másik szolgálati beosztást kell felajánlani.
 
-(4) Ha az értékelő vezető a nemzetbiztonsági szolgálatra való alkalmatlanságot állapítja meg, a nemzetbiztonsági állomány tagjának szolgálati viszonyát felmentéssel meg kell szüntetni.
+(4) Ha a nemzetbiztonsági szolgálatra való alkalmatlanság kerül megállapításra, a nemzetbiztonsági állomány tagjának szolgálati viszonyát felmentéssel meg kell szüntetni.
 
 100. § (1) A teljesítményértékelés szabályait a miniszter jóváhagyásával a főigazgató közjogi szervezetszabályozó eszközben határozza meg.
 
@@ -2084,7 +2094,7 @@ hivatalból eljárva határozatban dönt. A határozat alapján a támogatás m�
 
 (3) Az árvák kiegészítő támogatásának és a kiegészítő hozzátartozói támogatás összegét a Tny. 62. §-ában foglaltak szerint kell emelni.
 
-(4) A kiegészítő hozzátartozói támogatás, valamint az árvák kiegészítő támogatásának jogalap nélküli felvétele esetén a Tny. visszafizetési és megtérítési kötelezettségre vonatkozó szabályai alapján kell eljárni. A jogalap nélkül felvett kiegészítő hozzátartozói támogatásból, valamint az árvák kiegészítő támogatásából eredő követelést a nyugdíjbiztosítási igazgatási szerv a Tny. szabályai alapján érvényesíti.
+(4) Ha e törvény vagy a végrehajtására kiadott kormányrendelet másként nem rendelkezik, a kiegészítő hozzátartozói támogatásnak és az árvák kiegészítő támogatásának megállapítására, folyósítására, felfüggesztésére, szüneteltetésére, megszüntetésére, visszafizetésére és megtérítésére, valamint a bejelentési kötelezettségre és a követelés érvényesítésére a Tny.-nek és a végrehajtására kiadott kormányrendeletnek a hozzátartozói nyugellátásokra vonatkozó szabályait kell alkalmazni.
 
 ### XII. Fejezet — JOGNYILATKOZATOK
 
@@ -2319,7 +2329,7 @@ igénylése vagy igénybevétele miatt szüntették meg, a polgári nemzetbizton
 
 (2) Ahol e törvény tényleges szolgálati időről rendelkezik, szolgálati időként kell figyelembe venni valamely polgári nemzetbiztonsági szolgálatnál szolgálati viszonyban töltött időt.
 
-(3) A nemzetbiztonsági szolgálat feladataira tekintettel a főigazgató javaslatára a miniszter döntése alapján az (1) bekezdésben meghatározottakon túl egyéb foglalkoztatási jogviszonyban eltöltött idő is beszámításra kerülhet.
+(3) A polgári nemzetbiztonsági szolgálat feladataira tekintettel a főigazgató javaslatára a miniszter döntése alapján az (1) bekezdésben meghatározottakon túl az egyéb foglalkoztatási jogviszonyban eltöltött vagy beszámított idő is beszámításra kerülhet.
 
 (4) Ha a (3) bekezdés alapján az (1) bekezdésben meghatározottakon felül
 
@@ -2898,7 +2908,7 @@ kell érteni.
 - 20. az egészségi és pszichológiai alkalmasság tekintetében a 86. § és a 87. §,
 - 21. a képesítési követelmények tekintetében a 88–91. §,
 - 22. a szolgálati kötelmekkel összefüggő baleset, betegség minősítése tekintetében a 105. §,
-- 23. az alapszabadság tekintetében a 119. § (1) bekezdése,
+- 23.
 - 24. a szülési szabadság tekintetében a 121. § (5) és (6) bekezdése,
 - 25. az egészségügyi szabadságra vonatkozó 124. §,
 - 26. a szabadság kiadása tekintetében a 128. § (2) bekezdése,
@@ -2910,7 +2920,7 @@ kell érteni.
 - 32. a szolgálati idő számítása tekintetében a 165. § (2) és (4) bekezdése,
 - 33. az adatkezelés tekintetében a 171. §,
 - 34. a személyügyi alapnyilvántartás tekintetében a 174–176. §, valamint
-- 35. a szabálysértés fegyelmi eljárásban történő elbírálása tekintetében a 180. § (2) bekezdése és a 196. §,
+- 35.
 - 36. a fegyelmi fenyítések tekintetében a 184. § d), f) és h) pontja, a 187. § és a 188. §
 
 szerinti szabályok.
@@ -2957,10 +2967,11 @@ meghatározott szabályozási tárgykört.
 
 222. § (1) A polgári nemzetbiztonsági szolgálat nemzetbiztonsági alkalmazotti jogviszonyt azzal a büntetlen előéletű, cselekvőképes, magyar állampolgárral létesíthet,
 
-- a) aki a munkakörhöz megállapított képesítési követelményeknek megfelel,
+- a) aki a munkakörhöz megállapított alkalmassági követelményeknek megfelel,
 - b) aki a poligráfos vizsgálaton való részvételt vállalja,
-- c) aki a nemzetbiztonsági ellenőrzés során kiállított biztonsági szakvéleménnyel rendelkezik, vagy akivel szemben ugyan nemzetbiztonsági kockázat került megállapításra, de az Nbtv. szerint arra feljogosított személy – az Nbtv. 74. § i) pont ia) alpontja szerinti munkakör kivételével – a nemzetbiztonsági ellenőrzés alá eső munkakör betöltését jóváhagyta, valamint
-- d) aki elfogadja egyes alapvető jogainak e törvény szerinti korlátozását.
+- c) aki a nemzetbiztonsági ellenőrzés során kiállított biztonsági szakvéleménnyel rendelkezik, vagy akivel szemben ugyan nemzetbiztonsági kockázat került megállapításra, de az Nbtv. szerint arra feljogosított személy – az Nbtv. 74. § i) pont ia) alpontja szerinti munkakör kivételével – a nemzetbiztonsági ellenőrzés alá eső munkakör betöltését jóváhagyta,
+- d) aki elfogadja egyes alapvető jogainak e törvény szerinti korlátozását, valamint
+- e) aki – ide nem értve az Információs Hivatal és a Nemzeti Információs Központ nemzetbiztonsági alkalmazotti állományába tartozó tagjait – tudomásul veszi, hogy nemzetbiztonsági alkalmazotti jogviszonyának fennállása alatt szolgálata törvényes feladatellátását tudta és beleegyezése nélkül a rendőrség belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerve a Rendőrségről szóló törvény szerinti megbízhatósági vizsgálattal ellenőrizheti.
 
 (2) A nemzetbiztonsági alkalmazotti jogviszony létesítéséhez szükséges, az (1) bekezdés a) pontjában meghatározott adatokat és tényeket a jelentkezőnek kell igazolnia eredeti okirattal vagy annak hiteles másolatával.
 
@@ -2975,35 +2986,35 @@ meghatározott szabályozási tárgykört.
 
 besorolási kategóriába tartoznak.
 
-(6) A tervezett munkakörbe történő kinevezés vagy helyezés előtt a munkáltatói jogkör gyakorlója megvizsgálja, hogy a nemzetbiztonsági alkalmazott rendelkezik-e a munkakör ellátásához szükséges végzettséggel, szakképesítéssel, megfelel-e az alkalmassági követelményeknek. Munkakörbe kinevezni vagy helyezni – a nemzetbiztonsági alkalmazotti jogviszonyra vonatkozóan e törvényben és a végrehajtására kiadott rendeletben, valamint az e törvényben meghatározott tárgykörökben kiadott közjogi szervezetszabályozó eszközben meghatározott rendelkezés vagy jogszabály eltérő rendelkezése hiányában – csak azt lehet, aki megfelel a munkakör betöltéséhez előírt feltételeknek.
+(6) A tervezett munkakörbe történő kinevezés vagy helyezés előtt a munkáltatói jogkör gyakorlója megvizsgálja, hogy a nemzetbiztonsági alkalmazott rendelkezik-e a munkakör ellátásához szükséges, jogszabályban vagy a főigazgató által közjogi szervezetszabályozó eszközben meghatározott végzettséggel, szakképesítéssel, valamint megfelel-e a főigazgató által közjogi szervezetszabályozó eszközben meghatározott alkalmassági követelményeknek. Munkakörbe kinevezni vagy helyezni – a nemzetbiztonsági alkalmazotti jogviszonyra vonatkozóan e törvényben vagy a végrehajtására kiadott rendeletben, illetve az e törvényben meghatározott tárgykörökben kiadott közjogi szervezetszabályozó eszközben meghatározott rendelkezés vagy jogszabály eltérő rendelkezése hiányában – csak azt lehet, aki megfelel a munkakör betöltéséhez előírt feltételeknek.
 
-(7) A munkáltatói jogkör gyakorlója a nemzetbiztonsági alkalmazottat a munkakörbe történő kinevezéskor vagy helyezéskor az (5) bekezdésben meghatározottak alapján sorolja be.
+(7) A munkáltatói jogkör gyakorlója a nemzetbiztonsági alkalmazottat a munkakörbe történő kinevezéskor vagy helyezéskor az (5) bekezdésben, valamint a 26. § (2) bekezdés b) pontjában és (3) bekezdésében meghatározottak alapján sorolja be.
 
 223. § A nemzetbiztonsági alkalmazott köteles
 
 - a) a munkára képes állapot megállapítása érdekében a 84. § (1) bekezdés c) pontja szerinti vizsgálatnak magát alávetni a miniszter által rendeletben meghatározott szabályok szerint,
 - b) a munkatársaival együttműködni, munkáját úgy végezni és általában olyan magatartást tanúsítani, hogy az más egészségét, testi épségét ne veszélyeztesse, anyagi károsodását ne idézze elő,
 - c) a számára meghatározott iskolai rendszerű vagy iskolai rendszeren kívüli oktatásban, képzésben részt venni, és az előírt vizsgákat letenni,
-- d) a főigazgató által közjogi szervezetszabályozó eszközben meghatározott egészségi alkalmassági követelményeknek eleget tenni,
+- d) a főigazgató által közjogi szervezetszabályozó eszközben meghatározott alkalmassági követelményeknek eleget tenni,
 - e) a rábízott, a munkavégzéshez biztosított eszközt, felszerelést megóvni, rendeltetésszerűen használni,
 - f) a főigazgató által közjogi szervezetszabályozó eszközben meghatározott, a biztonsági helyzetét érintő jelentési kötelezettségeit teljesíteni.
 
 224. § A polgári nemzetbiztonsági szolgálat a nemzetbiztonsági alkalmazotti jogviszonyból származó jogok és kötelezettségek teljesítése érdekében munkaügyi nyilvántartást vezet. A nyilvántartás adattartalma a kizárólag a nemzetbiztonsági állomány tagja esetében releváns adatok kivételével megegyezik a nemzetbiztonsági állomány tagjai 5. melléklet szerinti személyügyi alapnyilvántartásának adataival. A munkaügyi nyilvántartásra, valamint az abból történő adatszolgáltatásra a személyügyi alapnyilvántartásra vonatkozó szabályokat kell alkalmazni azzal, hogy a polgári nemzetbiztonsági szolgálat a munkaügyi nyilvántartásban szereplő adatokat a nemzetbiztonsági alkalmazotti jogviszony megszűnését vagy megszüntetését követő 30 évig kezeli.
 
-225. § (1) A nemzetbiztonsági alkalmazott alapszabadsága évi 20 munkanap.
+225. § (1)
 
 (2) A munkáltatói jogkör gyakorlója
 
 - a) a próbaidőt kivéve az alapszabadságot, valamint a pótszabadságot – a b) pont szerinti pótszabadság kivételével – 2 részletben,
 - b) a gyermek után járó pótszabadságot annak mértéke erejéig
 
-a nemzetbiztonsági alkalmazott kérésének megfelelő időpontban köteles kiadni.
+az alap- és pótszabadság együttes időtartama 75%-ának mértékéig, a nemzetbiztonsági alkalmazott kérésének megfelelő időpontban köteles kiadni.
 
 (3) A szabadság kiadásánál a munkarend (munkaidő-beosztás) szerinti munkanapokat kell figyelembe venni.
 
 (4) A nemzetbiztonsági alkalmazottnak a szabadságra vonatkozó igényét a szabadság kezdete előtt legkésőbb 15 nappal be kell jelentenie. Ha a nemzetbiztonsági alkalmazottat érintő olyan körülmény merül fel, amely miatt a munkavégzési kötelezettség teljesítése számára személyi vagy családi körülményeire tekintettel aránytalan vagy jelentős sérelemmel járna, a nemzetbiztonsági alkalmazott erről haladéktalanul értesíti a munkáltatói jogkör gyakorlóját. Ebben az esetben a munkáltatói jogkör gyakorlója a szabadságot a 15 napos bejelentési határidőre vonatkozó szabály mellőzésével köteles kiadni. A nemzetbiztonsági alkalmazott a munkáltatói jogkör gyakorlójának felszólítása esetén a körülmény fennállását a munkába állásakor haladéktalanul igazolni köteles.
 
-(5) A polgári nemzetbiztonsági szolgálat a nemzetbiztonsági alkalmazott számára a betegség miatti keresőképtelenség időtartamára naptári évenként 15 munkanap betegszabadságot ad ki. A betegszabadság tartamára az illetmény 70%-a jár.
+(5) A polgári nemzetbiztonsági szolgálat a nemzetbiztonsági alkalmazott számára a betegség miatti keresőképtelenség időtartamára naptári évenként 15 munkanap betegszabadságot ad ki. A betegszabadság tartamára az illetmény 100%-a jár.
 
 (6) A nemzetbiztonsági alkalmazott
 
@@ -3074,7 +3085,7 @@ jogosult ellátásra.
 
 (5) Felhatalmazást kap a miniszter, hogy rendeletben meghatározza a nyugdíjas igazolvány rendszeresítésével, érvényességével és a nyugdíjas igazolvánnyal történő ellátás rendjével összefüggő szabályokat, továbbá meghatározhatja a nyugdíjas igazolvány személyes adatot nem tartalmazó egyéb adattartalmát.
 
-(6) Felhatalmazást kap a miniszter, hogy rendeletben határozza meg a szolgálati nyugdíjas, a nemzetbiztonsági egészségkárosodási ellátásra jogosult és közeli hozzátartozóik, valamint a nemzetbiztonsági állomány tagjának és elhunyt tagjának közeli hozzátartozói részére
+(6) Felhatalmazást kap a miniszter, hogy rendeletben határozza meg a szolgálati nyugdíjas, a nemzetbiztonsági egészségkárosodási ellátásra jogosult és közeli hozzátartozói, valamint a nemzetbiztonsági állomány elhunyt tagjának közeli hozzátartozói részére
 
 - a) biztosítható költségtérítések, kedvezmények és támogatások, valamint
 - b) a szociális gondoskodás keretében biztosítható pénzbeli, természetbeni vagy személyes gondoskodást nyújtó ellátások
@@ -3138,6 +3149,8 @@ rendszerét.
 (6) A rendfokozatban visszavetés fenyítés alkalmazása esetén a nemzetbiztonsági állomány tagjának viselt és megállapított rendfokozata tekintetében is végre kell hajtani a fenyítést.
 
 (7) A nemzetbiztonsági állomány viselt rendfokozatot viselő tagját a rendfokozatban soron kívüli előléptetés, kinevezés esetében az e törvény szerint megállapított rendfokozatba lehet előléptetni. Ha az előléptetést követően a (2) bekezdés szerinti eset továbbra is fennáll, viselt rendfokozatát a (2) bekezdés szerint viseli tovább.
+
+(8) Ha e törvény hatálybalépését követően a nemzetbiztonsági állomány tagjának – a teljesítményértékelésből következő alacsonyabb szolgálati beosztásba helyezés és a szolgálati beosztást érintő fegyelmi fenyítés kivételével – alacsonyabb szolgálati beosztásba helyezésével egyidejűleg alacsonyabb rendfokozatot állapítottak meg, a nemzetbiztonsági állomány tagjának 2027. február 28-ig benyújtott kérelmére – az e törvénynek a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról szóló 2026. évi CXIV. törvénnyel megállapított 78. § (2) bekezdésére figyelemmel – az alacsonyabb szolgálati beosztásba helyezést megelőző, magasabb rendfokozatot kell megállapítani. A határidő elmulasztása jogvesztő.
 
 232. § (1) A Hszt. 336/A. § (3) bekezdése szerinti felülvizsgálatot 2025. évben nem kell elvégezni.
 
@@ -3281,6 +3294,7 @@ A nemzetbiztonsági állomány tagjának esküjeÉn ............................
 | 2 | osztályvezető | alezredes |
 | 3 | főosztályvezető | ezredes |
 | 4 | kabinetfőnök | ezredes |
+| 5 | a Kit. 13/C. § (1) bekezdése szerinti igazgató | ezredes |
 
 ### 4. melléklet a 2024. évi LXX. törvényhez
 

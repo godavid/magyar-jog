@@ -16,7 +16,7 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 - 6. jelzéskezelő: az az adatkezelő hatóság vagy szerv, amely a rá vonatkozó törvény szerint általa kezelt adatállományból vagy egyedi adatok alapján jelzéskezelési művelet végzésére jogosult;
 - 7. kiegészítő adat: a SIS-ben tárolt és a SIS figyelmeztető jelzésekkel összefüggő biometrikus adat, továbbá az európai elfogatóparancs, valamint fordításának elektronikus példánya vagy digitalizált képe;
 - 8. kiegészítő információ: a figyelmeztető jelzés SIS-ben tárolt adatainak részét nem képező, azonban a SIS figyelmeztető jelzéssel összefüggő, a SIRENE Irodákon keresztül cserélt információ;
-- 9. megjelölés: a 6. §, a 7. §, valamint a 8. § (1) bekezdés a) és d) pontja szerinti figyelmeztető jelzéshez csatolt megjegyzés, amellyel a SIS-ben részt vevő állam azt jelzi, hogy a figyelmeztető jelzés alapján végrehajtandó intézkedést a területén nem hajtja végre, mert az nemzeti jogával, nemzetközi kötelezettségeivel vagy alapvető nemzeti érdekeivel nem egyeztethető össze;
+- 9. megjelölés: a 6. §, a 7. §, a 7/A. § valamint a 8. § (1) bekezdés a) és d) pontja szerinti figyelmeztető jelzéshez csatolt megjegyzés, amellyel a SIS-ben részt vevő állam azt jelzi, hogy a figyelmeztető jelzés alapján végrehajtandó intézkedést a területén nem hajtja végre, mert az nemzeti jogával, nemzetközi kötelezettségeivel vagy alapvető nemzeti érdekeivel nem egyeztethető össze;
 - 10. NS.CP: a SIS magyar nemzeti rendszer központi informatikai alkalmazása, amely biztosítja a jelzéskezelők, a SIRENE Iroda, valamint az arra jogosult magyar hatóságok számára a nemzeti másolat és a SIS adatbázis elérését;
 - 11. N.SIS: a SIS magyar nemzeti rendszere, amely a következő részekből áll:
   - a) a SIS adatbázist (a továbbiakban: CS.SIS) támogató funkcióval kommunikáló nemzeti központ (NS.CP), ideértve a tartalék nemzeti központot és az egységes nemzeti interfészt (NI-SIS, a továbbiakban: SIS nemzeti hálózati hozzáférési pont),
@@ -32,6 +32,11 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 - 17. terrorista bűncselekmény: az alkotmányos rend erőszakos megváltoztatása [a Büntető Törvénykönyvről szóló 2012. évi C. törvény (a továbbiakban: Btk.) 254. § (1) és (2) bekezdése], az alkotmányos rend elleni szervezkedés [Btk. 255. § (1) és (2) bekezdése], a terrorcselekmény [Btk. 314. § (1) és (2) bekezdése, 315. § (1) és (2) bekezdése, 316. §-a, 316/A. §-a], a terrorizmus finanszírozása [Btk. 318. §-a és 318/A. §-a] és a háborús uszítás [Btk. 331. §-a], valamint az e bűncselekményekre való felbujtás, bűnsegély, kísérlet;
 - 18. végfelhasználó: az (EU) 2018/1861 európai parlamenti és tanácsi rendelet 3. cikk 12. pontja és az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 3. cikk 11. pontja szerinti felhasználó.
 
+1/A. § E törvény alkalmazásában
+
+- 1. uniós információs rendszerek: az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja szerinti információs rendszerek;
+- 2. manuális ellenőrzés: az uniós információs rendszerekben ugyanarra a személyre vonatkozó többszörös személyazonosság indokoltságának az értékelése.
+
 #### 2. Az N.SIS Hivatal
 
 2. § (1) Az N.SIS Hivatal
@@ -43,7 +48,7 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 - e) az 5. § (4)–(9) bekezdésében foglalt eljárásrend szerint haladéktalanul értesíti a figyelmeztető jelzés elhelyezését kezdeményező jelzéskezelőt, ha a CS.SIS-be történő adattovábbítás során észleli, hogy az érintett személyre vagy tárgyra már létezik egy másik figyelmeztető jelzés a SIS-ben (a továbbiakban: többszörös jelzéselhelyezés),
 - f) vezeti a 36. § szerinti NS.CP naplónyilvántartást, valamint a 38. § szerinti jogosultság-nyilvántartást,
 - g) gondoskodik az N.SIS Hivatal munkatársainak és az általa megbízott adatfeldolgozónak az adatbiztonságról és az adatvédelmi szabályokról történő képzéséről,
-- h) tevékenységével összefüggően gondoskodik az adatbiztonsági követelmények betartásáról,
+- h) tevékenységével összefüggően gondoskodik az adatbiztonsági követelmények betartásáról, továbbá nyilvántartást vezet a saját, valamint a jelzéskezelők és a Schengeni Információs Rendszerben kezelt adatokhoz hozzáférési jogosultsággal rendelkezők adatkezelése során a Schengeni Információs Rendszerben bekövetkezett adatvédelmi incidensnek és az incidens Nemzeti Adatvédelmi és Információszabadság Hatóság (a továbbiakban: NAIH) felé megtörtént bejelentésének tényéről, valamint az adatvédelmi incidens bekövetkezésének időpontjáról,
 - i) az NS.CP közvetlen hozzáférést biztosító felhasználói felületén (a továbbiakban: NS.CP Portál) keresztül jogszabályban meghatározott feltételek szerint biztosítja
   - ia) a jelzéskezelési műveletek elvégezhetőségét,
   - ib) az európai vagy nemzetközi elfogatóparancshoz kapcsolódó figyelmeztető jelzés ideiglenes lekérdezhetetlenné tételéhez szükséges műveletek elvégezhetőségét,
@@ -79,6 +84,8 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 - k) fogadja és kezeli a figyelmeztető jelzéseket érintő találatokról szóló tájékoztatást, valamint
 - l) közli a megkereső fél SIRENE Irodájával a magyar figyelmeztető jelzés eltérő célú felhasználásának engedélyezéséről szóló döntéseket.
 
+(2a) A SIRENE Iroda ellátja az (EU) 2019/817 európai parlamenti és tanácsi rendelet 29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 29. cikke szerint az uniós információs rendszerekben tárolt különböző személyazonosságok manuális ellenőrzésével kapcsolatos azon feladatokat, amelyeknek elvégzésére a SIRENE Irodát jelölték ki.
+
 (3) A SIRENE Iroda feladatai végrehajtása érdekében hozzáféréssel rendelkezik a CS.SIS-ben tárolt adatokhoz, valamint rendkívüli esetben az NS.CP Portál segítségével jogosult a haladéktalanul szükséges nemzeti jelzéskezelési műveletek elvégzésére. Az így végzett műveletekről az érintett jelzéskezelőt értesíti.
 
 (4) A SIRENE Iroda az e §-ban meghatározott feladatok ellátását szabályozó törvények alapján kezelhető adatok tekintetében adatkezelő.
@@ -95,6 +102,7 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 - f) biztosítják, hogy az általuk a CS.SIS-ben elhelyezett adatok megfeleljenek a SIS adatminőségi követelményeinek,
 - g) haladéktalanul kezdeményezik az általuk továbbított adatnak a SIS-ben történő módosítását, kiegészítését, javítását vagy törlését, ha az szükségessé válik, valamint
 - h) a tevékenységükkel összefüggésben felelősek az adatbiztonsági szabályok betartásáért és a jelzéskezelői feladataikkal érintett személyzet adatvédelmi és adatbiztonsági képzéséért.
+- i) az általuk kezelt adatokkal összefüggésben felmerült adatvédelmi incidens NAIH felé történő bejelentésével egyidejűleg tájékoztatják az N.SIS Hivatalt a Schengeni Információs Rendszerben bekövetkezett adatvédelmi incidensnek és az incidens NAIH felé megtörtént bejelentésének tényéről, valamint az adatvédelmi incidens bekövetkezésének időpontjáról.
 
 (2) A jelzéskezelők az (1) bekezdésben meghatározott feladatok ellátását szabályozó törvények alapján kezelhető adatok tekintetében adatkezelők.
 
@@ -144,13 +152,15 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 
 (9) Az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 55. cikk (1) bekezdésében meghatározott esetekben a SIRENE Iroda az (1) bekezdés szerinti figyelmeztető jelzést haladéktalanul törli.
 
-7. § (1) A rendőrség, az ügyészség, az NVVH, valamint a Nemzeti Adó- és Vámhivatal nyomozóhatósági feladatot ellátó szervezeti egysége a körözési nyilvántartási rendszer útján figyelmeztető jelzés elhelyezését rendeli el és kiegészítő adatokat csatolhat a Schengeni Információs Rendszerben arról a személyről, illetve figyelmeztető jelzést arról az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 36. cikk (1) bekezdése szerinti tárgyról, készpénz-helyettesítő fizetési eszközről, értékpapírról, akivel vagy amellyel kapcsolatban rejtett vagy célzott ellenőrzést rendelt el.
+7. § (1) A bíróság, a rendőrség, az ügyészség, az NVVH, valamint a Nemzeti Adó- és Vámhivatal nyomozóhatósági feladatot ellátó szervezeti egysége a körözési nyilvántartási rendszer útján figyelmeztető jelzés elhelyezését rendeli el és kiegészítő adatokat csatolhat a Schengeni Információs Rendszerben arról a személyről, illetve figyelmeztető jelzést arról az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 36. cikk (1) bekezdése szerinti tárgyról, készpénz-helyettesítő fizetési eszközről, értékpapírról, akivel vagy amellyel kapcsolatban rejtett vagy célzott ellenőrzést rendelt el.
 
 (2) Az (1) bekezdés szerinti figyelmeztető jelzések és kiegészítő adatok elhelyezésére abban az esetben van lehetőség, ha megalapozottan feltehető, hogy az érintett az Európai Unió tagállamaival folytatott bűnügyi együttműködésről szóló 2012. évi CLXXX. törvény 25. § (2) bekezdése és az 1. számú melléklete szerinti bűncselekményt tervez elkövetni, előkészít, illetve követ el, vagy okkal feltételezhető – különösen az általa elkövetett múltbeli bűncselekmények alapján –, hogy a jövőben is ilyen bűncselekményt követ el a SIS-t alkalmazó állam területén, abban az esetben is, ha a magyar jog szerint az előkészület nem büntetendő.
 
 (3) Az (1) bekezdés szerinti figyelmeztető jelzés elhelyezését és kiegészítő adatok csatolását kezdeményezheti a körözési nyilvántartási rendszer útján a polgári nemzetbiztonsági szolgálat Magyarország nemzetbiztonságát sértő vagy veszélyeztető tevékenység felderítése vagy elhárítása érdekében.
 
 (4) Az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 55. cikk (4) bekezdésében meghatározott esetekben a körözést elrendelő szerv a SIRENE Iroda értesítését vagy a tudomásszerzést követően az (1) és (3) bekezdés szerinti figyelmeztető jelzést haladéktalanul törli.
+
+7/A. § A rendőrség a körözési nyilvántartási rendszer útján az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 37a. cikkében meghatározott figyelmeztető jelzések (a továbbiakban: Europol információs jelzés) elhelyezését rendelheti el a Schengeni Információs Rendszerben.
 
 8. § (1) Ha az elrendelő szerv a körözés tényét a nyilvántartásba bejegyezte, a körözési nyilvántartási rendszert működtető szerv haladéktalanul elhelyezi a figyelmeztető jelzést, valamint a kiegészítő adatot a CS.SIS-ben arról a személyről,
 
@@ -251,6 +261,8 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 
 (3) Eltűnt személyek, illetve különleges bánásmódot igénylő olyan személyek esetében (ideértve a kiskorúakat is), akiknek az utazását meg kell akadályozni, valamint a bírósági eljárásban való részvételük érdekében keresett személyek vonatkozásában a figyelmeztető jelzést rögzítő szerv – az adott személy hollétének megállapítása érdekében – a figyelmeztető jelzés adattartamát kiegészítheti az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 32. cikk (8) bekezdése szerinti tárgyakkal, amennyiben egyértelmű jel mutat arra, hogy a személy, illetve az egyes tárgyak között kapcsolat van.
 
+(4) A rendőrség – az érintett személy hollétének megállapítása céljából – az Europol információs jelzés adattartalmát kiegészítheti az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 37a. cikk (12) bekezdése szerinti tárgyakra vonatkozó adatokkal, amennyiben egyértelmű jel mutat arra, hogy a személy, illetve az egyes tárgyak között kapcsolat van.
+
 #### 6. A kiegészítő információkra vonatkozó szabályok
 
 13. § Kiegészítő információt a SIRENE Iroda az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, illetve az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 3. cikk 2. pontjában meghatározott esetekben, az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, illetve az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 8. cikk (1) bekezdésében meghatározott módon továbbíthat.
@@ -295,7 +307,7 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 
 (3a) Ha a rendelkezésre álló adatok alapján a 6. § szerinti figyelmeztető jelzéssel összefüggésben megtagadási ok állapítható meg, erről a SIRENE Iroda tájékoztatja a Fővárosi Törvényszéket. Késedelmet nem tűrő esetben, vagy ha kötelező megtagadási ok állapítható meg, a SIRENE Iroda a külföldi állam által elhelyezett figyelmeztető jelzéshez megjelölés csatolását kezdeményezi, és erről a Fővárosi Törvényszéket tájékoztatja.
 
-(4) Ha a magyar megjelölés a 7. § (1) bekezdése, illetve a 8. § (1) bekezdés a) és d) pontja, valamint az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 32. cikk (1) bekezdés d) és e) pontja szerinti figyelmeztető jelzést érinti, a figyelmeztető jelzésre az NS.CP nem jelez találatot a lekérdezést végző hatóság felé. Ha a figyelmeztető jelzés egy személy kiadatási vagy átadási célú letartóztatására irányul, az NS.CP alternatív intézkedésként a személy lakó- vagy tartózkodási helyének megállapítását jeleníti meg a lekérdezést végző hatóság felé. Az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 36. cikk (1) bekezdése alapján kiadott, kikérdezési célú figyelmeztető jelzés helyett, külön megjelölés csatolása nélkül az NS.CP automatikusan rejtett ellenőrzést jelenít meg a hozzáférésre jogosult hatóságok felé. A SIRENE Iroda minden esetben hozzáfér az eredeti figyelmeztető jelzéshez.
+(4) Ha a magyar megjelölés a 7. § (1) bekezdése, a 7/A. §, illetve a 8. § (1) bekezdés a) és d) pontja, valamint az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 32. cikk (1) bekezdés d) és e) pontja szerinti figyelmeztető jelzést érinti, a figyelmeztető jelzésre az NS.CP nem jelez találatot a lekérdezést végző hatóság felé. Ha a figyelmeztető jelzés egy személy kiadatási vagy átadási célú letartóztatására irányul, az NS.CP alternatív intézkedésként a személy lakó- vagy tartózkodási helyének megállapítását jeleníti meg a lekérdezést végző hatóság felé. Az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 36. cikk (1) bekezdése alapján kiadott, kikérdezési célú figyelmeztető jelzés helyett, külön megjelölés csatolása nélkül az NS.CP automatikusan rejtett ellenőrzést jelenít meg a hozzáférésre jogosult hatóságok felé. A SIRENE Iroda minden esetben hozzáfér az eredeti figyelmeztető jelzéshez.
 
 (5) Ha a magyar megjelöléssel érintett figyelmeztető jelzést kibocsátó állam különösen sürgős és indokolt esetben a figyelmeztető jelzésben foglalt intézkedés végrehajtását kéri, a SIRENE Iroda haladéktalanul intézkedik annak megvizsgálása iránt, hogy a megjelölést vissza lehet-e vonni. Ha a megjelölés visszavonására sor kerül, a figyelmeztető jelzés szerinti intézkedést haladéktalanul végre kell hajtani.
 
@@ -339,7 +351,7 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 
 20. § A 19. §-ban meghatározott szervezetek személyzetének erre feljogosított tagjai rendszer-rendszer kapcsolat útján vagy az NS.CP Portál felületén keresztül végezhetnek lekérdezéseket a SIS-ből.
 
-#### 21. §
+21. § A 19. §-ban meghatározott szervezetek az általuk kezelt adatokkal összefüggésben felmerült adatvédelmi incidens NAIH felé történő bejelentésével egyidejűleg tájékoztatják az N.SIS Hivatalt a Schengeni Információs Rendszerben bekövetkezett adatvédelmi incidensnek és az incidens NAIH felé megtörtént bejelentésének tényéről, valamint az adatvédelmi incidens bekövetkezésének időpontjáról.
 
 #### 10. A figyelmeztető jelzések és kiegészítő információk megőrzési időtartama
 
@@ -374,6 +386,8 @@ Az Országgyűlés a Schengeni Információs Rendszer második generációja ker
 (2) Ha az a hatóság, amelyhez valamely talált tárgy leadásra került, nem rendelkezik az adott tárgy vonatkozásában a SIS-ből való lekérdezési jogosultsággal, a hatóság a rendőrségnek küldi meg a tárgyat a tárgy SIS-ben történő ellenőrzése érdekében.
 
 (3) A tárgy további sorsának rendezése tekintetében szükségessé váló, nem igazságügyi útra tartozó információcserét az adott figyelmeztető jelzést kibocsátó külföldi hatósággal a tagállami SIRENE Irodákon keresztül kell lefolytatni.
+
+27/A. § Az Europol információs jelzés alapján elért találat esetén az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 37b. cikk (1) bekezdése alapján összegyűjtött információkról a SIRENE Irodát értesíteni kell.
 
 28. § (1) A büntetőeljárásban történő lefoglalás vagy büntetőeljárásban történő bizonyítékként való felhasználás céljából körözött tárgyra elhelyezett figyelmeztető jelzés alapján elért találat esetén a megtalált tárgyat az általános rendőrségi feladatok ellátására létrehozott szerv vagy a Nemzeti Adó- és Vámhivatal nyomozó hatósági feladatot ellátó szervezeti egysége és vámszerve (e § alkalmazásában a továbbiakban együtt: hatóság) a büntetőeljárásról szóló törvény alapján lefoglalja. A lefoglalásra a továbbiakban a büntetőeljárásról szóló törvény lefoglalásra vonatkozó rendelkezéseit kell alkalmazni az e §-ban meghatározott eltérésekkel. Lefoglalás esetén a figyelmeztető jelzést a tárgy lefoglalására irányuló eljárási jogsegély iránti megkeresésnek kell tekinteni, és a lefoglalásról értesíteni kell a jogsegély teljesítésére jogosult ügyészséget, illetve az NVVH által folytatott eljárást érintő jogsegély esetén az NVVH-t.
 
@@ -414,7 +428,7 @@ kiadható.
 
 #### 16. Nemzeti adatvédelmi ellenőrző szerv
 
-34. § (1) A rendszeres adatvédelmi ellenőrzési feladatokat az (EU) 2018/1861 európai parlamenti és tanácsi rendelet 55. cikke, illetve az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 69. cikke alapján kijelölt nemzeti ellenőrző hatóságként a Nemzeti Adatvédelmi és Információszabadság Hatóság (a továbbiakban: NAIH) az Info.tv. VI. Fejezetének rendelkezései alapján látja el azzal az eltéréssel, hogy ezen eljárását hivatalból indítja meg. A NAIH-ot ennek során teljes és feltétlen, valamennyi adatkezelésre kiterjedő ellenőrzési jog illeti meg.
+34. § (1) A rendszeres adatvédelmi ellenőrzési feladatokat az (EU) 2018/1861 európai parlamenti és tanácsi rendelet 55. cikke, illetve az (EU) 2018/1862 európai parlamenti és tanácsi rendelet 69. cikke alapján kijelölt nemzeti ellenőrző hatóságként a NAIH az Info.tv. VI. Fejezetének rendelkezései alapján látja el azzal az eltéréssel, hogy ezen eljárását hivatalból indítja meg. A NAIH-ot ennek során teljes és feltétlen, valamennyi adatkezelésre kiterjedő ellenőrzési jog illeti meg.
 
 (2) A NAIH bejelentésre vagy hivatalból ellenőrzi a SIS-szel összefüggésben végzett adatkezelés és adattovábbítás jogszerűségét, kivizsgálja az adatkezelés és adattovábbítás jogszerűségét kifogásoló bejelentéseket, valamint az adatkezelő által a 26. § (2) bekezdése szerinti tájékoztatás megtagadása ellen hozzá intézett jogorvoslati kérelmet.
 
@@ -499,6 +513,7 @@ kiadható.
 - b) a SIS-be történő adatbevitel és a SIS-hez való hozzáférés részletes szabályait,
 - c) a SIS működtetésével, biztonságával és felügyeletével kapcsolatos részletes szabályokat, valamint
 - d) a SIS-ben elért találatot követő eljárás részletes szabályait.
+- e) a SIS jelzések elhelyezése és aktualizálása, valamint lekérdezésük során az uniós információs rendszerekben azonosított többszörös személyazonosságok manuális ellenőrzésének részletes szabályait.
 
 42. § (1) Ez a törvény – a (2)–(4) bekezdésben meghatározott kivétellel – a kihirdetését követő 15. napon hatályba.
 
@@ -568,6 +583,13 @@ való megfelelést szolgálja.
 végrehajtásához szükséges rendelkezéseket állapít meg.
 
 46. § A 3. § (2) bekezdés a) pontja az (EU) 2016/794 rendeletnek az Europol magánfelekkel folytatott együttműködése, a személyes adatoknak az Europol által a bűnügyi nyomozások támogatása érdekében végzett kezelése, valamint az Europol kutatásban és innovációban betöltött szerepe tekintetében történő módosításáról szóló, 2022. június 8-i (EU) 2022/991 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
+
+46. § Az 1/A. §, a 3. § (2a) bekezdése és a 41. § e) pontja
+
+- a) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a határok és a vízumügy területén, továbbá a 767/2008/EK, az (EU) 2016/399, az (EU) 2017/2226, az (EU) 2018/1240, az (EU) 2018/1726 és az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, valamint a 2004/512/EK és a 2008/633/IB tanácsi határozat módosításáról szóló, 2019. május 20-i (EU) 2019/817 európai parlamenti és tanácsi rendelet,
+- b) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a rendőrségi és igazságügyi együttműködés, a menekültügy és a migráció területén, valamint az (EU) 2018/1726, az (EU) 2018/1862 és az (EU) 2019/816 rendelet módosításáról szóló, 2019. május 20-i (EU) 2019/818 európai parlamenti és tanácsi rendelet
+
+végrehajtásához szükséges rendelkezéseket állapít meg.
 
 47. § (1)
 

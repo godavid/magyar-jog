@@ -1050,7 +1050,7 @@ felhasználására.
 
 ### A talajvédő termőföldhasználat
 
-35. § A földhasználó a 36–42. §-okban foglaltak szerint a termőhely ökológiai adottságaihoz igazodó talajvédő gazdálkodást vagy tevékenységet köteles folytatni.
+35. § A földhasználó a 36–42. §-ban foglaltak szerint köteles a termőhely ökológiai adottságaihoz igazodó talajvédő gazdálkodást vagy tevékenységet folytatni, ennek érdekében köteles a Gazdálkodói Talajvédelmi Programot elkészíteni és naprakészen tartani.
 
 36. § (1) A földhasználó erózióval veszélyeztetett területen a víz- és szélerózió (a továbbiakban: erózió) megakadályozása érdekében köteles
 

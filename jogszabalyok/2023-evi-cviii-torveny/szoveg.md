@@ -43,7 +43,7 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 - b) a Magyarország területén fenntarthatósági tanácsadási szolgáltatást nyújtó ESG tanácsadóra;
 - c) a Magyarország területén ESG szoftvereket forgalmazó vagy gyártó vállalatokra;
 - d) a Magyarország területén ESG tanácsadókat oktató intézményekre;
-- e) az ESG minősítőre, illetve az ESG minősítőnek nem minősülő, de tartalmát tekintve e törvény hatálya alá tartozó ESG minősítést az 1. § (1) bekezdés szerinti vállalkozás vagy az 1. § (3) bekezdés szerinti szervezet tekintetében végző szervezetre.
+- e) az állami ESG minősítőre.
 
 (4a) E törvény hatálya kiterjed az – e törvény szerinti – ESG közreműködői tevékenység jogosulatlan végzésére.
 
@@ -92,10 +92,10 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 - 5. ESG adatszolgáltatás: minden, fenntarthatósági kérdésekben más szervezet vagy személy részére továbbított, illetve közzétett információ, ideértve az ESG beszámolót is;
 - 6. ESG beszámoló minimumkövetelményei: azon információk, amelyeket a vállalkozás akkor közöl, amikor politikáiról, intézkedéseiről, mérőszámairól vagy céljairól számol be;
 - 6a. ESG kockázat: a környezeti, illetve társadalmi felelősségvállalás körében felmerülő, illetve vállalatirányítási kockázat;
-- 6b. ESG közreműködő: az ESG tanúsító, az ESG tanácsadó és az ESG minősítő;
-- 7. ESG minősítő: a polgári perrendtartásról szóló 2016. évi CXXX. törvény (a továbbiakban: Pp.) szerinti gazdálkodó szervezet, és az a külföldi jogi személy, amely Magyarország területén működő bármely szervezet ESG jellemzőire, az ESG beszámoló mellékletét képező kérdőív vagy a 27. § (5) bekezdése szerinti további, e törvény hatálya alá tartozó adatszolgáltatás tartalmára, illetve a fenntarthatósági kérdések körében felmerülő kockázataira vonatkozó véleményt, pontszámot vagy ezek kombinációját készíti, illetve szolgáltatás keretében harmadik felek számára biztosít;
+- 6b. ESG közreműködő: az ESG tanúsító és az ESG tanácsadó;
+- 7. ESG minősítő: az (EU) 2024/3005 európai parlamenti és tanácsi rendelet szerinti ESG-minősítést nyújtó szolgáltató;
 - 8. ESG szoftver: olyan IKT-termék, amely támogatja a vállalatot vagy az általa megbízott jogi vagy természetes személyt az ESG adatszolgáltatási kötelezettségnek való megfelelésben, az adatgyűjtésben és adatkezelésben, a teljesítményértékelés elvégzésében;
-- 9. ESG tanácsadó: a Pp. szerinti gazdálkodó szervezet, és az a személy, amely Magyarország területén ESG célú vállalatirányítási szakértői és ESG adatszolgáltatáshoz kapcsolódó tájékoztató és tanácsadói szolgáltató tevékenységet folytat, közreműködik a vállalkozás fenntarthatósági célú átvilágítási kötelezettségeinek sikeres és megfelelő időben történő teljesítésében, részt vesz a fenntarthatósági kérdésekkel kapcsolatos adatok összegyűjtésében és elemzésében, a társadalmi felelősségvállalási stratégia elkészítésében, valamint a kockázatkezelésre, a kockázatelemzésre és a megelőző intézkedésekre vonatkozó szabályok végrehajtásában;
+- 9. ESG tanácsadó: a polgári perrendtartásról szóló 2016. évi CXXX. törvény szerinti gazdálkodó szervezet, és az a személy, amely Magyarország területén ESG célú vállalatirányítási szakértői és ESG adatszolgáltatáshoz kapcsolódó tájékoztató és tanácsadói szolgáltató tevékenységet folytat, közreműködik a vállalkozás fenntarthatósági célú átvilágítási kötelezettségeinek sikeres és megfelelő időben történő teljesítésében, részt vesz a fenntarthatósági kérdésekkel kapcsolatos adatok összegyűjtésében és elemzésében, a társadalmi felelősségvállalási stratégia elkészítésében, valamint a kockázatkezelésre, a kockázatelemzésre és a megelőző intézkedésekre vonatkozó szabályok végrehajtásában;
 - 10. ESG tanúsító: az ESG beszámolót tanúsító, akkreditált, jogi személyiséggel rendelkező megfelelőségértékelő szervezet;
 - 11. fenntarthatósági kérdések: az Szt. 95/D. § (1) bekezdés 2. pontja szerinti fogalom;
 - 12. fióktelep: a cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény 7. § (2) bekezdése szerinti fióktelep;
@@ -183,9 +183,9 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 - e) a Magyar Kereskedelmi és Iparkamara elnöke,
 - f) a Hatóság elnöke,
 - g) a társadalompolitika összehangolásáért felelős miniszter,
-- h) a Vállalkozók és Munkáltatók Országos Szövetségének elnöke,
-- i) a vállalkozásfejlesztési ügynökség ügyvezetője, és
-- j) a miniszterelnök politikai igazgatója
+- h) a Vállalkozók és Munkáltatók Országos Szövetségének elnöke, és
+- i) a vállalkozásfejlesztési ügynökség ügyvezetője
+- j)
 
 által kijelölt személy részvételével működik.
 
@@ -203,7 +203,7 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
   - aa) az ESG tanúsítókról;
   - ab) az ESG tanácsadókról;
   - ac) az ESG szoftverekről;
-  - ad) az ESG minősítőkről;
+  - ad)
 - b) akkreditálja az ESG tanácsadókat;
 - c) hatósági ellenőrzés keretében ellenőrzi a vállalkozások e törvényben, illetve az e törvény felhatalmazása alapján kiadott jogszabályban meghatározott kötelezettségeinek betartását;
 - d) felügyeli a vállalkozások panaszkezelési rendszerének működését;
@@ -273,7 +273,7 @@ a fenntartható finanszírozás és az egységes vállalati felelősségvállal�
 
 #### 7. Kockázatkezelés
 
-16. § (1) A vállalkozás megfelelő és hatékony kockázatkezelési rendszert hoz létre a fenntarthatósági célú átvilágítási kötelezettségeknek való megfelelés biztosítása érdekében. Hatékonynak tekinthetőek azok az intézkedések, amelyek lehetővé teszik a lényeges, káros hatással járó társadalmi felelősségvállalási és környezeti kockázatok azonosítását és kezelését, valamint a társadalmi felelősségvállalással vagy környezetvédelemmel kapcsolatos kötelezettségszegések megelőzését, megszüntetését vagy mértékének minimalizálását, ha a vállalkozás ezeket maga okozta, vagy hozzájárult azokhoz az ellátási láncon belül. Az ellátási lánc átvilágítására és kockázataik elemzésére és minősítésére kizárólag az e törvényben meghatározott, e törvény szerint nyilvántartásba vett ESG szoftver vehető igénybe.
+16. § (1) A vállalkozás megfelelő és hatékony kockázatkezelési rendszert hoz létre a fenntarthatósági célú átvilágítási kötelezettségeknek való megfelelés biztosítása érdekében. Hatékonynak tekinthetőek azok az intézkedések, amelyek lehetővé teszik a lényeges, káros hatással járó társadalmi felelősségvállalási és környezeti kockázatok azonosítását és kezelését, valamint a társadalmi felelősségvállalással vagy környezetvédelemmel kapcsolatos kötelezettségszegések megelőzését, megszüntetését vagy mértékének minimalizálását, ha a vállalkozás ezeket maga okozta, vagy hozzájárult azokhoz az ellátási láncon belül. Az ellátási lánc átvilágítására és kockázataik elemzésére és minősítésére kizárólag 37. § szerinti feltételek teljesítése alapján e törvény szerint nyilvántartásba vett ESG szoftver vehető igénybe.
 
 (2) A vállalkozás a kockázatkezelési feladatokat valamennyi releváns üzleti folyamatába beépíti.
 
@@ -358,7 +358,7 @@ felülvizsgálja.
 
 (5) Az ESG beszámoló elkészítésébe a vállalkozás a Hatóság által nyilvántartásba vett ESG tanácsadót is bevonhat.
 
-(6) A vállalkozás az ESG beszámolót a Hatóság elnökének az ESG beszámolók, az ESG minősítők és az ESG szoftverek nyilvántartásáról szóló rendeletében foglaltak szerint módosíthatja. A módosított ESG beszámolót a vállalkozás ügyvezető szerve hagyja jóvá, és azt ESG tanúsítóval auditáltatni kell.
+(6) A vállalkozás az ESG beszámolót a Hatóság elnökének az ESG beszámolók és az ESG szoftverek nyilvántartásáról szóló rendeletében foglaltak szerint módosíthatja. A módosított ESG beszámolót a vállalkozás ügyvezető szerve hagyja jóvá, és azt ESG tanúsítóval auditáltatni kell.
 
 23/A. § (1) Mentesül a 23. § szerinti kötelezettség alól a leányvállalat, ha az anyavállalat a 23. § szerint elkészített összevont (konszolidált) ESG beszámolójában a leányvállalat és annak leányvállalatai is szerepelnek.
 
@@ -451,21 +451,13 @@ felülvizsgálja.
 
 (2) Ha az ESG tanúsító a tárgyévi ESG beszámolótervezetben foglaltak, valamint az előző évi ESG beszámolóban szereplő célok, vállalások között jelentős eltérést vagy ellentmondást azonosít, a vállalkozás 30 napon belül korrekciós intézkedéseket irányoz elő és hajt végre, továbbá a tárgyévi ESG beszámolótervezetet az előaudit eredményének megfelelően átdolgozza. Ha az előaudit alapján az ESG beszámolótervezet megfelel az előző évi ESG beszámoló tartalmának, a vállalkozás feltölti az ESG menedzsmentplatformra a tárgyévi ESG beszámolót a 33. § szerinti tanúsítási audit elvégzése érdekében.
 
-### V. Fejezet — ESG MINŐSÍTŐ
+### V. Fejezet — ÁLLAMI ESG MINŐSÍTŐ
 
-35. § (1) A vállalkozás az ESG megfelelőség és előrehaladás szempontjából történő minősítésére e törvény szerinti kötelezettségein túlmutatóan, saját üzleti döntése alapján ESG minősítőt is megbízhat. Az ESG minősítő az ESG menedzsmentplatformon keresztül benyújtott ESG beszámoló alapján, illetve közhiteles adatbázisokból és nyilvános forrásokból hozzáférhető vállalati adatokkal minősítheti az e törvény hatálya alá tartozó vállalkozásokat ESG megfelelőség és előrehaladás szempontjából.
+35. § (1) ESG minősítőként a Kormány által rendeletben kijelölt, többségi állami befolyás alatt álló gazdasági társaság (a továbbiakban: állami ESG minősítő) is eljárhat.
 
-(2) A minősítés módszertanát az ESG minősítő közzéteszi, illetve rendszeres időközönként felülvizsgálja, összhangban a nemzetközi sztenderdekkel és a vonatkozó jogszabályokkal.
+(2) Az állami ESG minősítő az (EU) 2024/3005 európai parlamenti és tanácsi rendelet 6. cikke szerinti engedély birtokában – ennek hiányában az (EU) 2024/3005 európai parlamenti és tanácsi rendelet 2. cikk (2) bekezdésében meghatározott esetkörök fennállása esetén – járhat el.
 
-(3) ESG minősítőként a Kormány által rendeletben kijelölt, többségi állami befolyás alatt álló gazdasági társaság (a továbbiakban: állami ESG minősítő) is eljárhat.
-
-(4) A jogi személy és kapcsolódó személye nem járhat el ESG minősítőként azon vállalkozás vagy 1. § (3) bekezdése szerinti szervezet vagy mindezek leányvállalatai esetében, amelynél az adott üzleti év vonatkozásában ESG tanácsadóként eljár.
-
-(5) Az állami ESG minősítő eljárása és működése során a Kormány rendeletében foglaltak szerint jár el.
-
-(6) Ha a vállalkozásról vagy az 1. § (3) bekezdése szerinti szervezetről annak megbízása hiányában és hozzájárulása nélkül tartalmát tekintve ESG minősítést (e bekezdés alkalmazásában a továbbiakban: minősítés) hoznak nyilvánosságra, vagy adnak át harmadik személynek, a minősítést végző személy a minősítés eredményéről és annak részletes módszertani bemutatásáról haladéktalanul értesíti a minősített szervezetet, aki a minősítés eredményével kapcsolatban a felhasznált információk vonatkozásában panasszal élhet és újraértékelést kérhet a minősítést végzőtől. A minősítést végző az újraértékelés során a minősített szervezet által rendelkezésre bocsátott információkat is értékeli a minősítésben.
-
-(7) A 45/A. § (3) bekezdésében meghatározott eset kivételével az a szervezet végezhet ESG minősítési tevékenységet, amely az ESG minősítők 43. § szerinti nyilvántartásában szerepel.
+(3) Az állami ESG minősítő által ellátható, az (EU) 2024/3005 európai parlamenti és tanácsi rendelet hatálya alá nem tartozó feladatokat, valamint az állami ESG minősítő ezekkel kapcsolatos eljárását és működését a Kormány rendeletben határozza meg.
 
 ### VI. Fejezet — ESG TANÁCSADÓ ÉS ESG TANÁCSADÓKAT OKTATÓ INTÉZMÉNY
 
@@ -477,7 +469,10 @@ felülvizsgálja.
 
 ### VII. Fejezet — AZ ESG SZOFTVEREK
 
-37. § Az ESG adatszolgáltatás folyamatát támogató ESG szoftvernek rendelkeznie kell a Magyarország kiberbiztonságáról szóló törvény (a továbbiakban: Kiberbiztonsági tv.) alapján kiállított nemzeti vagy európai kiberbiztonsági tanúsítvánnyal vagy megfelelőségi nyilatkozattal.
+37. § Az ESG szoftver nyilvántartásba vételének feltétele, hogy
+
+- a) az ESG szoftver rendelkezik a Magyarország kiberbiztonságáról szóló 2024. évi LXIX. törvény (a továbbiakban: Kiberbiztonsági tv.) szerinti nemzeti kiberbiztonsági tanúsítvánnyal vagy az ENISA-ról (az Európai Uniós Kiberbiztonsági Ügynökségről) és az információs és kommunikációs technológiák kiberbiztonsági tanúsításáról, valamint az 526/2013/EU rendelet hatályon kívül helyezéséről (kiberbiztonsági jogszabály) szóló, 2019. április 17-i (EU) 2019/881 európai parlamenti és tanácsi rendelet szerinti európai kiberbiztonsági tanúsítvánnyal vagy megfelelőségi nyilatkozattal, vagy
+- b) az ESG szoftver gyártója megfelel a Kiberbiztonsági tv.-ben foglalt kiberbiztonsági követelményeknek és a megfelelés igazolására rendelkezik a Kiberbiztonsági tv. 16. §-a szerinti olyan kiberbiztonsági audittal, amely alapján a gyártó, mint szervezet ellenálló-képességi indexe legalább „auditált” értékelésű, vagy a gyártó rendelkezik az Európai Unió más tagállamában kiállított ezzel egyenértékű kiberbiztonsági audittal.
 
 ### VIII. Fejezet — NYILVÁNTARTÁSOK
 
@@ -611,7 +606,7 @@ kell igazolnia.
 - b) az ESG szoftver gyártójának megnevezését,
 - c) a gyártó adószámát, cégjegyzékszámát,
 - d) a gyártó székhelyének címét,
-- e) a Kiberbiztonsági tv. alapján kiállított nemzeti vagy európai kiberbiztonsági tanúsítvány vagy megfelelőségi nyilatkozat meglétét igazoló dokumentumot,
+- e) a 37. § a) vagy b) pontja szerinti feltétel teljesítését alátámasztó dokumentumot,
 - f) az ESG szoftver nyilvántartásba vételének időpontját,
 - g) a Hatóság elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
 
@@ -621,45 +616,17 @@ kell igazolnia.
 
 (3) Az (1) bekezdés szerinti adatok kezelésének célja az ESG szoftverekre vonatkozó információk naprakészen tartása, valamint a Hatóság hatósági ellenőrzési feladatainak ellátása.
 
-#### 20. ESG minősítők nyilvántartása
+#### 20.
 
-43. § (1) A Hatóság az ESG minősítőkről elektronikus névjegyzéket vezet.
+#### 43. §
 
-(1a) Nem vehető fel a névjegyzékbe az,
+#### 20/A. Az ESG tanúsítók és az ESG tanácsadók nyilvántartására vonatkozó közös szabályok
 
-- a) aki olyan személyt foglalkoztat munkaviszonyban vagy foglalkoztatásra irányuló egyéb jogviszonyban, aki a Hatósággal a különleges jogállású szervekről, és az általuk foglalkoztatottak jogállásáról szóló törvény által meghatározott jogviszonyban áll,
-- b) aki olyan személyt foglalkoztat munkaviszonyban vagy foglalkoztatásra irányuló egyéb jogviszonyban, aki a Hatósággal a különleges jogállású szervekről, és az általuk foglalkoztatottak jogállásáról szóló törvény által meghatározott jogviszonyban álló személynek a Ptk. 8:1. § (1) bekezdés 1. pontja szerinti közeli hozzátartozója,
-- c) akinek a tulajdonosa a Hatósággal a különleges jogállású szervekről, és az általuk foglalkoztatottak jogállásáról szóló törvény által meghatározott jogviszonyban álló személy,
-- d) akinek a vezető tisztségviselője vagy személyesen közreműködő tagja a Hatósággal a különleges jogállású szervekről, és az általuk foglalkoztatottak jogállásáról szóló törvény által meghatározott jogviszonyban áll.
+43/A. § (1) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvénytől eltérően, ha a 40. § (1) bekezdése vagy a 41. § (1) bekezdése szerinti nyilvántartásba történő felvételről a Hatóság a rá irányadó ügyintézési határidőn belül nem döntött, a kérelmezőt nem illeti meg a kérelmében megjelölt tevékenység megkezdésének, illetve folytatásának joga, és az általános közigazgatási rendtartásról szóló törvénynek a hatóság mulasztására vonatkozó általános szabályait kell alkalmazni.
 
-(2) A névjegyzék tartalmazza
+(2) Nem vehető fel a 40. § (1) bekezdése vagy a 41. § (1) bekezdése szerinti nyilvántartásba az, akivel szemben a Hatóság ESG közreműködői tevékenység jogosulatlan végzését végleges határozattal megállapította, a határozat véglegessé válását követő egy évig.
 
-- 1. az ESG minősítő nevét és székhelyét;
-- 2. az ESG minősítő elérhetőségét;
-- 3. az ESG minősítő foglalkoztatotti létszámát szakképesítés szerinti összetételben;
-- 4. az ESG minősítő képviseletét ellátó személy nevét;
-- 5. azon jogi személyek nevét és adószámát, amelyekkel az ESG minősítő e törvény szerinti tevékenységének végzésére irányuló szerződéses jogviszonyban áll;
-- 6. az összeférhetetlenségi nyilatkozatot;
-- 7. az ESG minősítő által használt minősítési módszertan nyilvános elérhetőségének módját és helyét;
-- 8. a 43/B. § (1) bekezdése szerinti adatokat és dokumentumokat,
-- 9. az ESG minősítő nyilvántartási számát és névjegyzékbe történő felvételének időpontját;
-- 10. a Hatóság elnökének rendeletében előírt további, személyes adatnak nem minősülő adatokat.
-
-(2a) A (2) bekezdés szerinti névjegyzék a (2) bekezdés 9. pontjában meghatározott adat tekintetében közhiteles hatósági nyilvántartás.
-
-(3) A Hatóság a honlapján közzéteszi az (1) bekezdés szerinti névjegyzéknek a (2) bekezdés 1., 2. és 7. pontja szerinti adatait.
-
-(4) A (2) bekezdés szerinti adatok kezelésének célja az ESG minősítőkre vonatkozó információk naprakészen tartása, valamint a Hatóság hatósági ellenőrzési feladatainak ellátása.
-
-(5) Az ESG minősítő a (2) bekezdés szerinti adatokban bekövetkezett változást annak bekövetkezésétől számított 15 napon belül bejelenti a Hatóság részére.
-
-#### 20/A. Az ESG tanúsítók, az ESG tanácsadók és az ESG minősítők nyilvántartására vonatkozó közös szabályok
-
-43/A. § (1) A szolgáltatási tevékenység megkezdésének és folytatásának általános szabályairól szóló törvénytől eltérően, ha a 40. § (1) bekezdése, a 41. § (1) bekezdése vagy a 43. § (1) bekezdése szerinti nyilvántartásba történő felvételről a Hatóság a rá irányadó ügyintézési határidőn belül nem döntött, a kérelmezőt nem illeti meg a kérelmében megjelölt tevékenység megkezdésének, illetve folytatásának joga, és az általános közigazgatási rendtartásról szóló törvénynek a hatóság mulasztására vonatkozó általános szabályait kell alkalmazni.
-
-(2) Nem vehető fel a 40. § (1) bekezdése, a 41. § (1) bekezdése vagy a 43. § (1) bekezdése szerinti nyilvántartásba az, akivel szemben a Hatóság ESG közreműködői tevékenység jogosulatlan végzését végleges határozattal megállapította, a határozat véglegessé válását követő egy évig.
-
-43/B. § (1) Ha az ESG tanácsadóként történő akkreditálást, vagy a Tanúsítók Névjegyzékébe, vagy a 43. § (1) bekezdése szerinti névjegyzékbe történő felvételt kérelmező nem természetes személy ügyfél Magyarországon székhellyel nem rendelkezik, a kérelemben kézbesítési megbízottat kell megjelölni, feltüntetve a kézbesítési megbízott nevét, és lakcímét vagy székhelyét. A kézbesítési megbízott magyarországi székhellyel rendelkező szervezet vagy állandó lakóhellyel rendelkező természetes személy lehet. A kérelemhez mellékelni kell a kézbesítési megbízott megbízására és a megbízatás elfogadására vonatkozó teljes bizonyító erejű magánokiratot vagy közokiratot.
+43/B. § (1) Ha az ESG tanácsadóként történő akkreditálást, vagy a Tanúsítók Névjegyzékébe történő felvételt kérelmező nem természetes személy ügyfél Magyarországon székhellyel nem rendelkezik, a kérelemben kézbesítési megbízottat kell megjelölni, feltüntetve a kézbesítési megbízott nevét, és lakcímét vagy székhelyét. A kézbesítési megbízott magyarországi székhellyel rendelkező szervezet vagy állandó lakóhellyel rendelkező természetes személy lehet. A kérelemhez mellékelni kell a kézbesítési megbízott megbízására és a megbízatás elfogadására vonatkozó teljes bizonyító erejű magánokiratot vagy közokiratot.
 
 (2) A kézbesítési megbízott feladata, hogy a Magyarországon székhellyel nem rendelkező kérelmező vagy ESG közreműködő (a továbbiakban: megbízó) nyilvántartásba vételével, illetve ESG közreműködői működésével összefüggésben keletkezett, a Hatóság által a megbízó részére kézbesítendő iratokat átvegye, és azokat a megbízó részére továbbítsa. A hatósági eljárás, illetve hatósági ellenőrzés során a kézbesítési megbízott az általános közigazgatási rendtartásról szóló törvény szerinti kézbesítési meghatalmazottnak minősül.
 
@@ -670,7 +637,7 @@ kell igazolnia.
 (5) Ha a Hatóság tudomást szerez arról, hogy a kézbesítési megbízott nem fellelhető vagy a megbízása megszűnt, és az ESG közreműködő új kézbesítési megbízottat nem jelentett be a Hatóság részére, továbbá ezt a hiányosságot a Hatóság felhívásában foglalt határidőn belül nem orvosolja, a Hatóság
 
 - a) az ESG tanácsadó akkreditált státuszát visszavonja,
-- b) az ESG minősítőt törli a 43. § (1) bekezdése szerinti névjegyzékből.
+- b)
 - c) az ESG tanúsítót törli a Tanúsítók Névjegyzékéből.
 
 (6) A Hatóság az (5) bekezdés szerinti felhívását, illetve döntését hirdetményi úton közli. A hirdetményt 15 napig kell a Hatóság honlapján közzétenni.
@@ -696,13 +663,13 @@ kell igazolnia.
 
 (2) Jogosulatlan ESG közreműködői tevékenységnek minősül az, ha
 
-- a) a 40. § (1) bekezdése szerinti nyilvántartásban nem szereplő személy folytat ESG tanúsítói tevékenységet,
-- b) a 41. § (1) bekezdése szerinti nyilvántartásban nem szereplő személy folytat ESG tanácsadói tevékenységet, vagy
-- c) a 43. § (1) bekezdése szerinti nyilvántartásban nem szereplő személy folytat ESG minősítői tevékenységet,
+- a) a 40. § (1) bekezdése szerinti nyilvántartásban nem szereplő személy folytat ESG tanúsítói tevékenységet, vagy
+- b) a 41. § (1) bekezdése szerinti nyilvántartásban nem szereplő személy folytat ESG tanácsadói tevékenységet,
+- c)
 
 ideértve a tevékenység végzésére irányuló szolgáltatás felkínálását is.
 
-(3) Nem minősül a (2) bekezdés c) pontja szerinti jogosulatlan ESG minősítői tevékenységnek, ha a 43. § (1) bekezdése szerinti nyilvántartásban nem szereplő minősítést végző által minősített vállalkozás vagy 1. § (3) bekezdése szerinti szervezet a rá vonatkozó minősítés közzétételéhez nyilatkozatával vagy kétoldalú megállapodással hozzájárult.
+(3)
 
 (4) Ha a Hatóság megállapítja
 
@@ -771,6 +738,7 @@ a jogsértővel szemben a Kormány rendeletében meghatározott mértékű közi
 - d) határozza meg az állami ESG minősítő eljárásával és működésével kapcsolatos szabályokat;
 - e) határozza meg a Hatóság által kiszabható bírság mértékét, megállapításának szempontrendszerét, valamint a bírság megfizetése módjának részletes eljárási szabályait;
 - f) határozza meg az ESG tanácsadókat oktató intézményként történő akkreditálás részletes eljárási szabályait, valamint az ESG tanácsadókat oktató intézmények nyilvántartása vezetésére vonatkozó részletes eljárási szabályokat.
+- g) szabályozza az ESG szoftverek kiberbiztonsági tanúsítása vonatkozásában alkalmazandó európai vagy nemzeti kiberbiztonsági tanúsítási rendszert.
 
 (2) Felhatalmazást kap a miniszter, hogy rendeletben szabályozza
 
@@ -789,9 +757,9 @@ a jogsértővel szemben a Kormány rendeletében meghatározott mértékű közi
 - a) a vállalkozás fenntarthatósági célú átvilágítási kötelezettségei teljesítésének részletszabályait;
 - b) a kockázatelemzés rendszere kialakításának szabályait;
 - c) az ESG tanácsadóként történő akkreditálás eljárási szabályait;
-- d) az ESG szoftverek kiberbiztonsági tanúsítása vonatkozásában alkalmazandó európai vagy nemzeti kiberbiztonsági tanúsítási rendszert;
+- d)
 - e)
-- f) a Tanúsítók Névjegyzékébe való felvétel feltételeit, továbbá a Tanúsítók Névjegyzéke, az ESG beszámolók, az ESG tanácsadók, az ESG minősítők és az ESG szoftverek nyilvántartása vezetésére vonatkozó részletes eljárási szabályokat, valamint a nyilvántartások személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat;
+- f) a Tanúsítók Névjegyzékébe való felvétel feltételeit, továbbá a Tanúsítók Névjegyzéke, az ESG beszámolók, az ESG tanácsadók és az ESG szoftverek nyilvántartása vezetésére vonatkozó részletes eljárási szabályokat, valamint a nyilvántartások személyes adatnak nem minősülő adattartalmára vonatkozó részletes szabályokat;
 - g) az ESG menedzsmentplatform működési szabályait;
 - h) a hitelesített támogatásmenedzsment központ működésének részletes szabályait.
 
@@ -841,6 +809,10 @@ készíti el.
 - a) első alkalommal a 2026-ban kezdődő üzleti év fenntarthatósági célú átvilágítási kötelezettségeinek teljesítéséről szóló ESG beszámoló, valamint a hozzá kapcsolódó ESG tanúsítvány vehető figyelembe, valamint
 - b) az ESG beszámoló és a hozzá kapcsolódó tanúsítvány figyelembevételére a 2027. augusztus 31. napját követően megindított közbeszerzési eljárásokban kerülhet sor.
 
+(8) Az egyes, a fenntartható finanszírozással és a vállalati társadalmi felelősségvállalás szabályaival kapcsolatos törvények módosításáról szóló 2026. évi CXXII. törvény (a továbbiakban: Módtv1.) hatálybalépésekor folyamatban lévő ESG minősítő nyilvántartásba vételi eljárásokat a Hatóság az általános közigazgatási rendtartásról szóló 2016. évi CL. törvény 47. § (1) bekezdés c) pontja alapján megszünteti. Az ESG minősítői szolgáltatási tevékenységre vonatkozó engedélyek a Módtv1. hatálybalépésének napján hatályukat vesztik.
+
+(9) Az ESG minősítő nyilvántartásba vételi eljárásokkal összefüggésben a Hatóság birtokába került adatokat a Módtv1. hatálybalépését követő 3 munkanapon belül vissza nem állítható módon törli.
+
 #### 24. Az Alaptörvény sarkalatosságra vonatkozó követelményének való megfelelés
 
 55. § A 99–102. § és a 103. § a)–b) pontja az Alaptörvény 23. cikke alapján sarkalatosnak minősül.
@@ -852,6 +824,8 @@ készíti el.
 (2) Az 57–98. § az 537/2014/EU rendeletnek, a 2004/109/EK irányelvnek, a 2006/43/EK irányelvnek és 2013/34/EU irányelvnek a fenntarthatósággal kapcsolatos vállalati beszámolás tekintetében történő módosításáról szóló, 2022. december 14-i (EU) 2022/2464 európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja.
 
 (3) Ez a törvény a belső piaci szolgáltatásokról szóló, 2006. december 12-i 2006/123/EK európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja.
+
+(4) Ez a törvény a környezeti, társadalmi és irányítási (ESG) minősítési tevékenységek átláthatóságáról és integritásáról, valamint az (EU) 2019/2088 és az (EU) 2023/2859 rendelet módosításáról szóló 2024. november 27-i (EU) 2024/3005 európai parlamenti és tanácsi rendelet végrehajtásához szükséges rendelkezéseket állapít meg.
 
 #### 26. Módosító rendelkezések
 

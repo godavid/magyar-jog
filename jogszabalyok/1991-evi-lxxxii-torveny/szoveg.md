@@ -262,9 +262,11 @@ Az Országgyűlés a motorizációval járó közterhek arányosabb elosztása, 
 
 (2) A 2025. évet követően a cégautóadó tárgyévi havi mértéke a tárgyévet megelőző évi cégautóadó havi mértékének a tárgyévet megelőző év július hónapjára vonatkozó, a Központi Statisztikai Hivatal által közzétett fogyasztóiár-index előző év azonos időszakához viszonyított változásával valorizált összege, 500 vagy 1000 forintra kerekítve. Az előbbiek szerint megállapított adómértékeket az állami adó- és vámhatóság a honlapján a tárgyévet megelőző év október 31-ig közzéteszi.
 
-### A kétszeres adóztatás kizárása
+### A gépjárműadó beszámítása
 
-17/F. § A negyedévre fizetendő adóból levonható a személygépkocsi után az adóalany terhére megállapított gépjárműadó. Levonásra a negyedév azon hónapjaira jutó gépjárműadó esetén van lehetőség, amelyben a személygépkocsi utáni cégautóadó- és gépjárműadó-kötelezettség egyaránt fennállt, feltéve, hogy az adóalany a gépjárműadó fizetési kötelezettségének határidőben eleget tett.
+17/F. § (1) Az adóalany egy, a választása szerinti személygépkocsi után negyedévre fizetendő adóból levonhatja a személygépkocsi után az adóalany terhére megállapított gépjárműadót. Levonásra a negyedév azon hónapjaira jutó gépjárműadó esetén van lehetőség, amelyben a személygépkocsi utáni cégautóadó- és gépjárműadó-kötelezettség egyaránt fennállt, feltéve, hogy az adóalany a gépjárműadó fizetési kötelezettségének határidőben eleget tett.
+
+(2) Az adóalany a negyedévről szóló bevallásban nyilatkozik arról, hogy az (1) bekezdés szerinti levonást melyik személygépkocsija utáni adókötelezettségénél érvényesíti.
 
 ### Az adó megállapítása, bevallása, megfizetése,
 
@@ -378,12 +380,15 @@ az eljáró hatóság
 
 ### 1. melléklet az 1991. évi LXXXII. törvényhez
 
-#### A cégautóadó havi mértéke
+#### A cégautóadó havi mértékei
 
 |  | A | B | C | D |
 | --- | --- | --- | --- | --- |
-| 1 | Teljesítmény (kW) | „0”–„4” környezetvédelmi osztályjelzések esetén | „6”–„10” környezetvédelmi osztályjelzések esetén | „5”; „14–15” környezetvédelmi osztályjelzések esetén |
-| 2 | 0–50 | 37 000 forint | 19 000 forint | 17 000 forint |
-| 3 | 51–90 | 49 000 forint | 24 000 forint | 19 000 forint |
-| 4 | 91–120 | 73 000 forint | 49 000 forint | 24 000 forint |
-| 5 | 120 felett | 97 000 forint | 73 000 forint | 49 000 forint |
+| 1 | Teljesítmény (kW) | „0”–„4” környezetvédelmi osztályjelzések esetén | „6”–„10” környezetvédelmi osztályjelzések esetén | „5”; „5N”, „5P”, „14–15” környezetvédelmi osztályjelzések esetén |
+| 2 | 0–50 | 39 000 Ft | 20 000 Ft | 17 500 Ft |
+| 3 | 51–90 | 51 500 Ft | 25 500 Ft | 20 000 Ft |
+| 4 | 91–120 | 77 000 Ft | 51 500 Ft | 25 500 Ft |
+| 5 | 121–140 | 116 000 Ft | 87 500 Ft | 58 500 Ft |
+| 6 | 141–180 | 131 500 Ft | 99 000 Ft | 66 500 Ft |
+| 7 | 181–250 | 172 000 Ft | 129 000 Ft | 86 500 Ft |
+| 8 | 250 felett | 204 500 Ft | 154 000 Ft | 103 000 Ft |

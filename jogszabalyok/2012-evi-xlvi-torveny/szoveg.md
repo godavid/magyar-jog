@@ -194,7 +194,7 @@ feltéve hogy nem éri el az adott fekvés területét;
 
 (7) Az ingyenes adatszolgáltatást az oktatási vagy kutatási szervezet vezetőjének kell kérelmeznie.
 
-(8) A katasztrófavédelemről szóló törvényben és a végrehajtására kiadott kormányrendeletben meghatározott veszélyhelyzet és katasztrófaveszély elhárítása és az arra való felkészülés esetén a hivatásos katasztrófavédelmi szervek részére díjmentesen igényelheti a 3. § (1) bekezdés a)–g) pontjában meghatározott adatbázisok adatait a miniszter felelősségi körébe tartozó adatok esetén az adatszolgáltatótól, a honvédelemért felelős miniszter felelősségi körébe tartozó adatok esetén a honvédelem térképészeti támogatásáért felelős szervtől. Az átadott állami alapadatokat, vagy azok alapján készült termékeket a veszélyhelyzet és katasztrófaveszély elhárítást irányító szervezet a katasztrófavédelemről szóló törvényben és a végrehajtására kiadott kormányrendeletben meghatározottak szerint adhatja át.
+(8) A katasztrófavédelemről szóló törvényben és a végrehajtására kiadott kormányrendeletben meghatározott veszélyhelyzet és kiterjedt káresemény elhárítása és az arra való felkészülés esetén a hivatásos tűzoltó és polgári védelmi szerv díjmentesen igényelheti a 3. § (1) bekezdés a)–g) pontjában meghatározott adatbázisok adatait a miniszter felelősségi körébe tartozó adatok esetén az adatszolgáltatótól, a honvédelemért felelős miniszter felelősségi körébe tartozó adatok esetén a honvédelem térképészeti támogatásáért felelős szervtől. Az átadott állami alapadatokat, vagy azok alapján készült termékeket a veszélyhelyzet és kiterjedt káresemény elhárítást irányító szervezet a katasztrófavédelemről szóló törvényben és a végrehajtására kiadott kormányrendeletben meghatározottak szerint adhatja át.
 
 (8a) A Kormány összehangolt védelmi tevékenység elrendelése esetén rendeletében előírhatja, hogy a védelmi és biztonsági igazgatás központi szerve, területi és helyi szervei díjmentesen igényelhetik a 3. § (1) bekezdés a)–g) pontjában meghatározott adatbázisok adatait a miniszter felelősségi körébe tartozó adatok esetén az adatszolgáltatótól, a honvédelemért felelős miniszter felelősségi körébe tartozó adatok esetén a honvédelem térképészeti támogatásáért felelős szervtől.
 
@@ -249,7 +249,7 @@ a honvédelem térképészeti támogatásáért felelős szervtől – a 32. § 
 - b) évente egyszer a 3. § (1) bekezdés e) és f) pontjában foglalt adatbázisokhoz,
 - c) évente egyszer az ország legújabb évjárat szerinti domborzatmodelljéhez (DDM-5).
 
-(24) A vízügyi és vízvédelmi hatóság a vízgazdálkodási és vízvédelmi hatósági eljárással összefüggő feladatai, valamint a hivatásos katasztrófavédelmi szerv az integrált hatósági ügyviteli rendszerhez kapcsolódó feladatai ellátása érdekében díj-, költség- és térítésmentesen hozzáférhet
+(24) A vízügyi és vízvédelmi hatóság a vízgazdálkodási és vízvédelmi hatósági eljárással összefüggő feladatai, valamint a hivatásos tűzoltó és polgári védelmi szerv az integrált hatósági ügyviteli rendszerhez kapcsolódó feladatai ellátása érdekében díj-, költség- és térítésmentesen hozzáférhet
 
 - a) folyamatosan a 3. § (1) bekezdés d) pontjában foglalt adatbázishoz,
 - b) évente egyszer a 3. § (1) bekezdés e) és f) pontjában foglalt adatbázisokhoz.
@@ -894,7 +894,7 @@ végzi.
 
 #### 23. Légi távérzékelés feltételei
 
-30. § (1) Légi távérzékelés végrehajtásához – rendkívüli állapot, szükségállapot, katasztrófa és katasztrófaveszély esetén elrendelt légi távérzékelés kivételével –, felvétel vagy adat közzétételéhez, illetve kereskedelmi célú felhasználásához engedély szükséges.
+30. § (1) Légi távérzékelés végrehajtásához – rendkívüli állapot, szükségállapot, katasztrófa és kiterjedt káresemény esetén elrendelt légi távérzékelés kivételével –, felvétel vagy adat közzétételéhez, illetve kereskedelmi célú felhasználásához engedély szükséges.
 
 (2) A Kormány rendeletben állapítja meg a légi távérzékelés végrehajtásának, illetve a távérzékelt adat felhasználásának rendjét.
 

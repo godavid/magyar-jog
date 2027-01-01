@@ -38,6 +38,17 @@
     {
       "datum": "2023-01-01",
       "verzio": 8
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 9,
+      "modositok": [
+        "2010. évi CXXX. törvény",
+        "2022. évi IV. törvény",
+        "2023. évi XC. törvény",
+        "2024. évi LXXXIV. törvény",
+        "2026. évi XLVI. törvény"
+      ]
     }
   ]
 }

@@ -77,7 +77,7 @@ bűncselekménynek az üzlet területén történő elkövetése megelőzése é
 
 egyes közrendvédelmi szabályok
 
-5. § (1) A települési önkormányzat jegyzője (a továbbiakban: jegyző) közbiztonsági érdekből, a 4/A. § szerinti határozat hiányában – az ügyészség, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (a továbbiakban: NVVH), a nyomozó hatóság, illetve a szabálysértési hatóság kezdeményezésére –
+5. § (1) A települési önkormányzat jegyzője (a továbbiakban: jegyző) közbiztonsági érdekből, a 4/B. § szerinti határozat hiányában – az ügyészség, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal (a továbbiakban: NVVH), a nyomozó hatóság, illetve a szabálysértési hatóság kezdeményezésére –
 
 - a) a büntető- vagy a szabálysértési eljárás befejezéséig, de legfeljebb egy évi időtartamra az üzletet ideiglenesen bezárathatja, ha megállapítja, hogy az üzlet működésével összefüggésben
   - aa) 2013. június 30-ig hatályban volt emberrablás (1978. évi IV. törvény 175/A. §), emberkereskedelem (1978. évi IV. törvény 175/B. §), üzletszerű kéjelgés elősegítése (1978. évi IV. törvény 205. §), kitartottság (1978. évi 206. §), kerítés (1978. évi IV. törvény 207. §), embercsempészés (1978. évi IV. törvény 218. §), önbíráskodás (1978. évi IV. törvény 273. §), visszaélés kábítószerrel (1978. évi IV. törvény 282–282/B), csalás (1978. évi IV. törvény 318. §), rablás (1978. évi IV. törvény 321. §), kifosztás (1978. évi IV. törvény 322. §), zsarolás (1978. évi IV. törvény 323. §) elkövetése miatt büntetőeljárás indult,

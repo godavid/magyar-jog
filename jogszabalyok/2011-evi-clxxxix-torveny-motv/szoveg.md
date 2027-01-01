@@ -399,7 +399,7 @@ az ellátásukhoz szükséges költségvetési támogatást a központi költsé
 36. § (1) Az önkormányzati képviselő, valamint a képviselő-testület bizottságának nem képviselő tagja nem folytathat olyan tevékenységet, amely a feladatainak ellátásához szükséges közbizalmat megingathatja, továbbá nem lehet
 
 - a) országgyűlési képviselő, valamint aki olyan tisztséget tölt be, olyan feladatot lát el, amelyre kinevezését, megbízatását az Országgyűléstől, köztársasági elnöktől, Kormánytól, Kormány tagjától vagy az Országgyűlés, Kormány alárendeltségébe tartozó szervtől (vezetőjétől) kapta, kivéve
-  - aa) ha ezen megbízatás keretében karitatív, tudományos, oktatói, művészeti, lektori, szerkesztői, jogi oltalom alá eső szellemi tevékenységet lát el – ideértve a közfeladatot ellátó közérdekű vagyonkezelő alapítvány kuratóriumának vagy felügyelőbizottságának tagjaként vagy vagyonellenőreként, valamint a HUN-REN Magyar Kutatási Hálózat Irányító Testületének vagy felügyelőbizottságának tagjaként ellátott tevékenységet is –, illetve ha nevelőszülői foglalkoztatási jogviszonyban áll;
+  - aa) ha ezen megbízatás keretében karitatív, tudományos, oktatói, művészeti, lektori, szerkesztői, jogi oltalom alá eső szellemi tevékenységet lát el – ideértve a közfeladatot ellátó közérdekű vagyonkezelő alapítvány kuratóriumának vagy felügyelőbizottságának tagjaként vagy vagyonellenőreként, valamint a Magyar Tudományos Akadémia Kutatóhálózat Vezetőtestületének vagy felügyelőbizottságának tagjaként ellátott tevékenységet is –, illetve ha nevelőszülői foglalkoztatási jogviszonyban áll;
   - ab) egészségügyi intézmény főigazgatója, gazdasági vezetője, orvos, egészségügyi dolgozó, köznevelési intézmény vezetője, foglalkoztatottja, szakképző intézmény vezetője, foglalkoztatottja vagy a szakképző intézmény tekintetében fenntartói irányítási hatáskört gyakorló szerv vezetője, foglalkoztatottja, felsőoktatási intézmény vezetője, foglalkoztatottja, szociális intézmény vezetője, foglalkoztatottja, gyermekjóléti és gyermekvédelmi intézmény vezetője, foglalkoztatottja;
   - ac) az állam által alapított vagy tulajdoni részesedésével működő gazdálkodó szervezet felügyelőbizottságának vagy ügyvezetésének tagja;
 - b) központi államigazgatási szerv vezetője, köztisztviselője;
@@ -1183,7 +1183,7 @@ kivételével más kereső foglalkozást nem folytathat, egyéb tevékenységé�
 
 - a) az állam vagy más helyi önkormányzat javára jogszabályban meghatározott közfeladat ellátásának elősegítése érdekében;
 - b) egyház, egyházi jogi személy részére hitéleti feladatai elősegítése vagy az általa végzett állami, önkormányzati – így különösen oktatási, szociális, család-, gyermek- és ifjúságvédelmi, kulturális – feladatok ellátásának elősegítése érdekében vagy
-- c) közhasznú szervezet javára, az általa átvállalt állami, önkormányzati feladat ellátásának elősegítése érdekében, valamint a Magyar Tudományos Akadémia, a HUN-REN Magyar Kutatási Hálózat és a Magyar Művészeti Akadémia javára törvényben vagy törvény felhatalmazása alapján kiadott jogszabályban foglalt feladatai elősegítése érdekében.
+- c) közhasznú szervezet javára, az általa átvállalt állami, önkormányzati feladat ellátásának elősegítése érdekében, valamint a Magyar Tudományos Akadémia, a Magyar Tudományos Akadémia Kutatóhálózat és a Magyar Művészeti Akadémia javára törvényben vagy törvény felhatalmazása alapján kiadott jogszabályban foglalt feladatai elősegítése érdekében.
 
 (3) Az ingyenes vagyonátadás az önkormányzat kötelezően ellátandó feladatainak ellátását nem veszélyeztetheti. Nem adható át különösen az olyan vagyonelem, amely valamely kötelező önkormányzati feladat ellátásához, a nemzeti köznevelésről szóló törvényben meghatározott önkormányzati köznevelési feladathoz vagy ezek finanszírozási forrásának biztosításához, vagy az önkormányzati költségvetési bevételi előirányzatok teljesítéséhez szükséges.
 
@@ -1340,6 +1340,8 @@ természetes személy jelölhető ki, akivel szemben a helyi önkormányzatok ad
 
 - a) kötelezően ellátandó, törvényben előírt egyes feladatainak – felhasználási kötöttséggel – a feladatot meghatározó jogszabályban megjelölt közszolgáltatási szintnek megfelelő ellátását feladatalapú támogatással biztosítja, vagy azok ellátásához a feladat, a helyi szükségletek alapján jellemző mutatószámok, illetve a lakosságszám alapján támogatást biztosít,
 - b) az a) pontba nem tartozó feladatainak ellátásához felhasználási kötöttséggel járó, vagy felhasználási kötöttség nélküli támogatást nyújthat.
+
+(1a) A helyi közösségi közlekedési feladatellátásra nyújtott (1) bekezdés szerinti támogatás a törvény szerint létrehozott, közös közlekedésszervezővel kötött közfeladat-ellátási szerződés keretében is biztosítható.
 
 (2) Az (1) bekezdés szerinti támogatás biztosítása a következő szempontok figyelembevételével történik:
 

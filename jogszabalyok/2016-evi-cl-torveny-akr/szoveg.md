@@ -55,7 +55,7 @@ számára, hogy jogaikat és kötelezettségeiket megismerhessék, és előmozd�
 
 (1) A hatóság eljárása során az e törvény hatálya alá tartozó közigazgatási hatósági ügyben (a továbbiakban: ügy) és a hatósági ellenőrzés során e törvény rendelkezéseit alkalmazza.
 
-(2) E törvény alkalmazásában ügy az, amelynek intézése során a hatóság döntésével az ügyfél jogát vagy kötelezettségét megállapítja, jogvitáját eldönti, jogsértését megállapítja, tényt, állapotot, adatot (a továbbiakban együtt: adat) igazol vagy nyilvántartást vezet, illetve az ezeket érintő döntését érvényesíti.
+(2) E törvény alkalmazásában ügy az, amelynek intézése során a hatóság döntésével az ügyfél jogát vagy kötelezettségét megállapítja, jogvitáját eldönti, jogsértését megállapítja, tényt, állapotot, adatot (a továbbiakban együtt: adat) igazol vagy közhiteles hatósági nyilvántartást vezet, illetve az ezeket érintő döntését érvényesíti.
 
 #### 8. § [Általános és különös eljárási szabályok viszonya]
 
@@ -78,7 +78,7 @@ E törvény alkalmazásában hatóság az a szerv, szervezet vagy személy, amel
 
 #### 10. § [Az ügyfél]
 
-(1) Ügyfél az a természetes vagy jogi személy, egyéb szervezet, akinek (amelynek) jogát vagy jogos érdekét az ügy közvetlenül érinti, akire (amelyre) nézve a hatósági nyilvántartás adatot tartalmaz, vagy akit (amelyet) hatósági ellenőrzés alá vontak.
+(1) Ügyfél az a természetes vagy jogi személy, egyéb szervezet, akinek (amelynek) jogát vagy jogos érdekét az ügy közvetlenül érinti, akire (amelyre) nézve közhiteles hatósági nyilvántartás adatot tartalmaz, vagy akit (amelyet) hatósági ellenőrzés alá vontak.
 
 (2) Törvény vagy kormányrendelet meghatározott ügyfajtában megállapíthatja azon személyek és szervezetek körét, akik (amelyek) a jogszabály erejénél fogva ügyfélnek minősülnek.
 
@@ -208,7 +208,7 @@ jelöli ki.
 
 (4) Ha a hatóság döntésének magyar és idegen nyelvű szövege között eltérés van, a magyar nyelvű szöveget kell hitelesnek tekinteni.
 
-(5) A hatósági igazolvány, hatósági bizonyítvány kiállítására és a hatósági nyilvántartásba történő bejegyzés módjára jogszabály eltérő nyelvhasználati szabályokat állapíthat meg.
+(5) A hatósági igazolvány, hatósági bizonyítvány kiállítására és a közhiteles hatósági nyilvántartásba történő bejegyzés módjára jogszabály eltérő nyelvhasználati szabályokat állapíthat meg.
 
 #### 21. § [Külföldiek nyelvhasználati joga]
 
@@ -678,7 +678,7 @@ eljárási bírsággal sújtható.
 
 (2) A hatósági eljárásban minden olyan bizonyíték felhasználható, amely a tényállás tisztázására alkalmas. Nem használható fel bizonyítékként a hatóság által, jogszabálysértéssel megszerzett bizonyíték.
 
-(3) A hatóság által hivatalosan ismert és a köztudomású tényeket nem kell bizonyítani.
+(3) A hatóság által hivatalosan ismert és a köztudomású tényeket nem kell bizonyítani. A hatóság által jogszabály alapján, nem közhitelesen nyilvántartott adatokat a hatóság által hivatalosan ismert ténynek kell tekinteni.
 
 (4) A hatóság szabadon választja meg a bizonyítás módját, és a rendelkezésre álló bizonyítékokat szabad meggyőződése szerint értékeli.
 
@@ -939,7 +939,7 @@ A hatóság a döntést azonnal végrehajthatónak nyilvánítja, ha
 - a) életveszéllyel, súlyos kárral vagy a személyiségi jogok jelentős sérelmével fenyegető, illetve védelmi helyzet elrendelésének alapjául szolgáló ok következtében kialakuló helyzet megelőzése, elhárítása vagy káros következményeinek enyhítése miatt szükséges,
 - b) nemzetbiztonsági, honvédelmi, védelmi és biztonsági vagy közbiztonsági érdekből, illetve a közérdek védelme miatt szükséges,
 - c) a döntés valakinek a tartásáról vagy gondozásáról rendelkezik, vagy
-- d) a hatósági nyilvántartásba történő haladéktalan bejegyzést törvény írja elő.
+- d) a közhiteles hatósági nyilvántartásba történő haladéktalan bejegyzést törvény írja elő.
 
 #### 46. A döntés közlése
 
@@ -962,7 +962,7 @@ A hatóság a döntést azonnal végrehajthatónak nyilvánítja, ha
 
 #### 86. § [A kézbesítésre vonatkozó szabályok]
 
-(1) A nem elektronikusan közölt iratot a kézbesítés megkísérlésének napján kézbesítettnek kell tekinteni, ha a címzett az átvételt megtagadta. Ha a kézbesítés azért volt sikertelen, mert az a címzett hatósági nyilvántartásban szereplő lakcíméről vagy székhelyéről a hatósághoz
+(1) A nem elektronikusan közölt iratot a kézbesítés megkísérlésének napján kézbesítettnek kell tekinteni, ha a címzett az átvételt megtagadta. Ha a kézbesítés azért volt sikertelen, mert az a címzett közhiteles hatósági nyilvántartásban szereplő lakcíméről vagy székhelyéről a hatósághoz
 
 - a) „nem kereste” jelzéssel érkezett vissza, az iratot a kézbesítés második megkísérlésének napját,
 - b) „ismeretlen” vagy „elköltözött” jelzéssel érkezett vissza, az iratot a kézbesítés megkísérlésének napját
@@ -1083,15 +1083,15 @@ követő ötödik munkanapon kézbesítettnek kell tekinteni.
 
 (5) Az e törvényben nem szabályozott kérdésekben a hatósági szerződésre az azt szabályozó jogszabály rendelkezéseit, ennek hiányában a Ptk. szerződésekre vonatkozó általános szabályait kell alkalmazni.
 
-### V. Fejezet — HATÓSÁGI BIZONYÍTVÁNY, IGAZOLVÁNY ÉS NYILVÁNTARTÁS
+### V. Fejezet — HATÓSÁGI BIZONYÍTVÁNY, IGAZOLVÁNY ÉS KÖZHITELES HATÓSÁGI NYILVÁNTARTÁS
 
 #### 49. Közös szabályok
 
-#### 94. § [A hatósági bizonyítványra, igazolványra és nyilvántartásra vonatkozó általános szabályok]
+#### 94. § [A hatósági bizonyítványra, a hatósági igazolványra és a közhiteles hatósági nyilvántartásra vonatkozó általános szabályok]
 
-(1) E törvény rendelkezéseit a hatósági bizonyítvánnyal, igazolvánnyal és nyilvántartással kapcsolatos eljárásokban az e fejezetben foglalt eltérésekkel kell alkalmazni.
+(1) E törvény rendelkezéseit a hatósági bizonyítvánnyal, a hatósági igazolvánnyal és a közhiteles hatósági nyilvántartással kapcsolatos eljárásokban az e fejezetben foglalt eltérésekkel kell alkalmazni.
 
-(2) A hatósági bizonyítvány, igazolvány, valamint a hatósági nyilvántartásba történt bejegyzés határozat.
+(2) A hatósági bizonyítvány, a hatósági igazolvány, valamint a közhiteles hatósági nyilvántartásba történt bejegyzés határozat.
 
 #### 50. Hatósági bizonyítvány
 
@@ -1109,22 +1109,11 @@ követő ötödik munkanapon kézbesítettnek kell tekinteni.
 
 A hatóság – jogszabályban meghatározott esetben és adattartalommal – az ügyfél adatainak vagy jogainak rendszeres igazolására hatósági igazolványt ad ki.
 
-#### 52. Hatósági nyilvántartás
+#### 52. Közhiteles hatósági nyilvántartás
 
-#### 97. § [A hatósági nyilvántartásra vonatkozó szabályok]
+#### 97. § [A közhiteles hatósági nyilvántartásra vonatkozó szabály]
 
-(1) A hatóság a jogszabályban meghatározott adatokról hatósági nyilvántartást vezet, ha
-
-- a) a nyilvántartásba történő bejegyzés, annak módosítása és a nyilvántartásból való törlés az ügyfél jogait és kötelezettségeit keletkezteti, módosítja vagy szünteti meg, vagy
-- b) a nyilvántartás vezetésének célja a benne foglalt adatok közhitelű igazolására, bizonyítására szolgál
-
-(közhiteles hatósági nyilvántartás).
-
-(2) Ha törvény eltérően nem rendelkezik, a hatósági nyilvántartás közhitelessége alapján az ellenkező bizonyításáig vélelmezni kell annak jóhiszeműségét, aki a hatósági nyilvántartásban szereplő adatokban bízva szerez jogot. Az ellenkező bizonyításáig a hatósági nyilvántartásba bejegyzett adatról vélelmezni kell, hogy az fennáll, és a hatósági nyilvántartásból törölt adatról vélelmezni kell, hogy nem áll fenn.
-
-(3) A hatósági nyilvántartásba történő hivatalbóli, mérlegelés nélküli bejegyzésre a határozatra vonatkozó, a 80–82. §-ban és a 86. §-ban foglaltakat nem kell alkalmazni, és a döntés a nyilvántartásba való bejegyzés napján véglegessé válik.
-
-(4) Az ügyfél jogorvoslati kérelmének benyújtására nyitva álló határidő akkor kezdődik, amikor a bejegyzés tényét vagy az annak megtagadásáról szóló határozatot az ügyféllel közölték.
+A hatóság a közhitelességről és a közhiteles nyilvántartások egységes vezetéséről szóló törvény szerint közhiteles hatósági nyilvántartást vezet.
 
 ### VI. Fejezet — HATÓSÁGI ELLENŐRZÉS
 

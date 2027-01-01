@@ -10,13 +10,13 @@ Az Országgyűlés, elismerve a gazdasági és társadalmi párbeszéd szerepét
 
 #### 2. A Tanács létrehozásának célja, működésének elvei
 
-2. § (1) A Tanács a gazdaság és a társadalom fejlődését érintő átfogó ügyek, a kormányzati ciklusokon átívelő nemzeti stratégiák megvitatására, valamint a harmonikus és kiegyensúlyozott gazdasági fejlődés, illetve az ehhez illeszkedő szociális modellek kidolgozásának és megvalósításának előmozdítására létrejött, az Országgyűléstől és a Kormánytól független, konzultációs, javaslattevő és tanácsadó testület, a munkaadói és munkavállaló érdekképviseleti szervezetek, a gazdasági kamarák, a nemzetpolitika területén tevékenykedő civil szervezetek, a tudomány és a művészet hazai és határon túli magyar képviselői, valamint a bevett egyházak közötti társadalmi párbeszéd legátfogóbb, sokoldalú konzultatív fóruma.
+2. § (1) A Tanács a gazdaság és a társadalom fejlődését érintő átfogó ügyek, a kormányzati ciklusokon átívelő nemzeti stratégiák megvitatására, valamint a harmonikus és kiegyensúlyozott gazdasági fejlődés, illetve az ehhez illeszkedő szociális modellek kidolgozásának és megvalósításának előmozdítására létrejött, az Országgyűléstől és a Kormánytól független, konzultációs, javaslattevő és tanácsadó testület, a munkaadói és munkavállaló érdekképviseleti szervezetek, a gazdasági kamarák, a magyarságpolitika területén tevékenykedő civil szervezetek, a tudomány és a művészet hazai és határon túli magyar képviselői, valamint a bevett egyházak közötti társadalmi párbeszéd legátfogóbb, sokoldalú konzultatív fóruma.
 
 (2) A Tanács
 
 - a) a munkaadói és munkavállalói érdekképviseleti szervezetek, illetve érdekképviseleti szövetségek,
 - b) az országos gazdasági kamarák,
-- c) a nemzetpolitika területén tevékenykedő civil szervezetek,
+- c) a magyarságpolitika területén tevékenykedő civil szervezetek,
 - d) a bevett egyházak,
 - e) a tudomány hazai és határon túli magyar képviselőinek, valamint
 - f) a művészet hazai és határon túli magyar képviselőinek
@@ -50,14 +50,14 @@ részvételével működik.
   - b) az országos gazdasági kamarák elnökei, valamint
   - c) az egyesülési jogról szóló törvény szerinti civil szervezetek képviselői, amelyeknek létesítő okiratában foglalt célja a gazdasággal összefüggő érdekek képviselete, valamint amelyeknek tagjai tevékenységük területén jelentős piaci részesedéssel vagy gazdasági súllyal bírnak, és részvételükhöz az a) és b) pont szerinti képviselők hozzájárulnak;
 - 2. az e törvény szerinti országos munkavállalói érdekképviseletek, illetve érdekképviseleti szövetségek elnökei;
-- 3. az egyesülési jogról szóló törvény szerinti civil szervezetek képviselői, beleértve a nemzetpolitika területén tevékenykedő civil szervezeteket is;
+- 3. az egyesülési jogról szóló törvény szerinti civil szervezetek képviselői, beleértve a magyarságpolitika területén tevékenykedő civil szervezeteket is;
 - 4. a tudomány képviselői
   - a) a Magyar Tudományos Akadémia elnöke,
   - b) a Magyar Tudományos Akadémia által delegált két képviselő,
   - c) egy, a határon túli magyar tudományos élet Magyar Tudományos Akadémia által delegált képviselője,
   - d) a Magyar Rektori Konferencia elnöke, illetve a Magyar Rektori Konferencia által delegált egy képviselő,
   - e) a Magyar Közgazdasági Társaság által delegált két képviselő;
-  - f) a HUN-REN Magyar Kutatási Hálózat elnöke és az általa delegált két képviselő;
+  - f) a Magyar Tudományos Akadémia Kutatóhálózat elnöke és az általa delegált két képviselő;
 - 5. a művészet képviselői
   - a) a Magyar Művészeti Akadémia elnöke,
   - b) a Magyar Művészeti Akadémia által delegált két képviselő,

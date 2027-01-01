@@ -1613,9 +1613,9 @@ fizeti meg.
 
 #### 52. Adóelőleg
 
-81. § (1) Az adóraktár engedélyese az adóelőleget a tárgyhó 25. napjáig fizeti meg, ha az előző év azonos negyedévében keletkezett adófizetési kötelezettsége elérte a 6 millió forintot. Az adóelőleg mértéke az előző év azonos negyedévében keletkezett adófizetési kötelezettségének egyhatod része.
+81. § (1) Az adóraktár engedélyese az adóelőleget a tárgyhó 25. napjáig fizeti meg, ha az előző év azonos negyedévében keletkezett adófizetési kötelezettsége elérte a 12 millió forintot. Az adóelőleg mértéke az előző év azonos negyedévében keletkezett adófizetési kötelezettségének egyhatod része.
 
-(2) Ha az adóraktár engedélyese a tárgyévet megelőző évben nem fizetett adót, de a tárgyév első negyedévében az adó várható összege eléri a 6 millió forintot, akkor a várható adóösszeg egyhatodát kell adóelőlegként fizetni. A második, harmadik és negyedik negyedévben akkor kell adóelőleget fizetni, ha az előző negyedévi adó összege a 6 millió forintot meghaladja. Az adóelőleg összege az előző negyedévi adófizetési kötelezettségének egyhatod része.
+(2) Ha az adóraktár engedélyese a tárgyévet megelőző évben nem fizetett adót, de a tárgyév első negyedévében az adó várható összege eléri a 12 millió forintot, akkor a várható adóösszeg egyhatodát kell adóelőlegként fizetni. A második, harmadik és negyedik negyedévben akkor kell adóelőleget fizetni, ha az előző negyedévi adó összege a 12 millió forintot meghaladja. Az adóelőleg összege az előző negyedévi adófizetési kötelezettségének egyhatod része.
 
 (3) Az (1) bekezdéstől eltérően nem köteles adóelőleget fizetni az adóraktár engedélyese, ha kizárólag dohánygyártmánnyal folytat adóraktári engedélyköteles tevékenységet.
 
@@ -2304,7 +2304,7 @@ felhasznált, évente hektáronként legfeljebb 97 liter gázolaj megfizetett ad
 
 131. § (1) Az adó alapja a köztes alkoholtermék mennyisége hektoliterben kifejezve.
 
-(2) Az adó mértéke hektoliterenként 28 100 forint.
+(2) Az adó mértéke hektoliterenként 34 170 forint.
 
 #### 88. Alkoholtermék
 
@@ -2314,8 +2314,8 @@ felhasznált, évente hektáronként legfeljebb 97 liter gázolaj megfizetett ad
 
 - a) a bérfőzött párlat esetében
   - aa) egy bérfőzető részére évente legfeljebb 50 liter mennyiségig – abban az esetben is, ha a bérfőzető adóraktárnak kívánja értékesíteni – hektoliterenként 0 forint,
-  - ab) egy bérfőzető részére évente az 50 litert meghaladó vagy a nem adóraktárnak értékesítésre szánt mennyiségre hektoliterenként 565 840 forint,
-- b) az a) pontban meg nem határozott esetben hektoliterenként 565 840 forint.
+  - ab) egy bérfőzető részére évente az 50 litert meghaladó vagy a nem adóraktárnak értékesítésre szánt mennyiségre hektoliterenként 688 090 forint,
+- b) az a) pontban meg nem határozott esetben hektoliterenként 688 090 forint.
 
 (3) A (2) bekezdés a) pontjának alkalmazásában az 50 literes mennyiség alatt 0,43 hektoliter tiszta szeszt tartalmazó bérfőzött párlatot kell érteni.
 
@@ -2556,7 +2556,7 @@ felhasznált, évente hektáronként legfeljebb 97 liter gázolaj megfizetett ad
 145. § (1) A jövedéki adó mértéke
 
 - a) a cigarettára 36 720 forint/ezer darab és a kiskereskedelmi eladási ár 24 százaléka, de legalább 59 800 forint/ezer darab,
-- b) a szivarra, a szivarkára a kiskereskedelmi eladási ár 14 százaléka, de legalább 6 100 forint/ezer darab,
+- b) a szivarra, a szivarkára a kiskereskedelmi eladási ár 21 százaléka, de legalább 11 600 forint/ezer darab,
 - c) a finomra vágott fogyasztási dohányra és az egyéb fogyasztási dohányra 32 200 forint/kilogramm és a kiskereskedelmi eladási ár 5 százaléka,
 - d) a töltőfolyadékra 41 forint/milliliter,
 - e) az új dohánytermék-kategóriák dohányt tartalmazó, vagy dohánnyal együtt fogyasztott

@@ -186,6 +186,15 @@
     {
       "datum": "2026-10-01",
       "verzio": 48
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 49,
+      "modositok": [
+        "2024. évi XII. törvény",
+        "2024. évi XIV. törvény",
+        "2026. évi CVII. törvény"
+      ]
     }
   ]
 }

@@ -130,6 +130,18 @@
     {
       "datum": "2026-01-01",
       "verzio": 31
+    },
+    {
+      "datum": "2027-01-01",
+      "verzio": 32,
+      "modositok": [
+        "2012. évi CCVIII. törvény",
+        "2013. évi XL. törvény",
+        "2017. évi LIV. törvény",
+        "2019. évi CXXII. törvény",
+        "2021. évi LIII. törvény",
+        "2026. évi LXXXIX. törvény"
+      ]
     }
   ]
 }

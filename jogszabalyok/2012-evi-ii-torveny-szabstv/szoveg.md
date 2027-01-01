@@ -443,7 +443,7 @@ van helye.
 
 - a)
 - b) a Nemzeti Adó- és Vámhivatal feladat- és hatáskörrel rendelkező szerve,
-- c) a hivatásos katasztrófavédelmi szerv arra felhatalmazott ügyintézője,
+- c) a hivatásos tűzoltó és polgári védelmi szerv arra felhatalmazott ügyintézője,
 - d) a közlekedési hatóság ellenőre,
 - e) a közterület-felügyelő,
 - f) a természetvédelmi őr, az önkormányzati természetvédelmi őr,
@@ -2204,7 +2204,7 @@ rendeli el, amely ellen nincs helye jogorvoslatnak.
 
 139. § (1) A büntetésként kiszabott szabálysértési elzárást és az egyéb büntetés helyébe lépő szabálysértési elzárást is – az e törvényben meghatározott kivétellel – büntetés-végrehajtási intézetben kell végrehajtani.
 
-(1a) A szabálysértési elzárást a szabálysértési őrizetet foganatosító rendőrség székhelye szerinti rendőrségi fogdában kell végrehajtani, ha az elkövető a rendőrség őrizetében van, és a 9. § (3) bekezdése szerinti beszámítást követően az elzárás hátralevő tartama a két napot nem haladja meg. Ha az elkövető rendőrségi fogdába történő befogadására férőhely hiányában nincs lehetőség, az elkövetőt büntetés-végrehajtási intézetbe kell szállítani.
+(1a) A szabálysértési elzárást a szabálysértési őrizetet foganatosító rendőrség székhelye szerinti rendőrségi fogdában kell végrehajtani, ha az elkövető a rendőrség őrizetében van, és a 9. § (3) bekezdése szerinti beszámítást követően az elzárás hátralevő tartama az öt napot nem haladja meg. Ha az elkövető rendőrségi fogdába történő befogadására férőhely hiányában nincs lehetőség, az elkövetőt büntetés-végrehajtási intézetbe kell szállítani.
 
 (1b) A szabálysértési elzárás végrehajtását
 
@@ -2217,7 +2217,7 @@ a büntetés-végrehajtási intézet hivatali munkarendjén kívül kerülne sor
 
 (1d) A szabálysértési elzárást a szabálysértési őrizetet foganatosító rendőrség székhelye szerinti rendőrségi fogdában lehet végrehajtani, ha az elkövető a rendőrség őrizetében van, és a 9. § (3) bekezdése szerinti beszámítást követően a szabálysértési elzárás hátralévő tartama a tíz napot nem haladja meg.
 
-(1e) Az (1b) bekezdés szerint megkezdett szabálysértési elzárást a rendőrségi fogdán lehet végrehajtani, ha a szabálysértési elzárás hátralévő tartama a büntetés-végrehajtási intézetbe történő befogadáskor kevesebb lenne, mint tíz nap.
+(1e) Az (1b) bekezdés szerint megkezdett szabálysértési elzárást a rendőrségi fogdán lehet végrehajtani, ha a szabálysértési elzárás hátralévő tartama büntetés-végrehajtási intézetbe történő befogadáskor kevesebb lenne, mint öt nap.
 
 (2)
 
@@ -2499,40 +2499,54 @@ vehető nyilvántartásba.
 
 #### 109. Méltányosság
 
-147. § (1) Az elkövető, az elkövető törvényes képviselője, valamint az elkövető vagy az elkövető törvényes képviselője vagy nagykorú hozzátartozója által, kifejezetten e kérelem benyújtására írásban meghatalmazott nagykorú személy méltányossági kérelmet nyújthat be a szabálysértési hatóság vagy a bíróság által kiszabott büntetés, illetve alkalmazott intézkedés elengedése, mérséklése iránt. Egy adott méltányossági kérelmet kizárólag az annak alapjául szolgáló büntetés vagy intézkedés tárgyában lehet benyújtani. Az elkobzott dolog visszaadása érdekében az elkobzást elszenvedő is előterjeszthet méltányossági kérelmet. Figyelmeztetés és helyszíni bírság ellen nincs helye méltányossági kérelem benyújtásának.
+147. § (1) Az elkövető, az elkövető törvényes képviselője, valamint az elkövető vagy az elkövető törvényes képviselője vagy nagykorú hozzátartozója által, kifejezetten e kérelem benyújtására írásban meghatalmazott nagykorú személy méltányossági kérelmet nyújthat be a szabálysértési hatóság vagy a bíróság által kiszabott büntetés, illetve alkalmazott intézkedés elengedése, mérséklése iránt. Egy adott méltányossági kérelmet kizárólag az annak alapjául szolgáló büntetés vagy intézkedés tárgyában lehet benyújtani.
 
-(1a) A méltányossági kérelem benyújtására vonatkozó meghatalmazás iránti nyilatkozat csak a meghatalmazás elfogadásával és az elfogadó nyilatkozat rendelkezési nyilvántartásban való rögzítésével érvényes. A rendelkezési nyilvántartásba vett meghatalmazás tényét a méltányossági kérelem benyújtásával egyidejűleg be kell jelenteni a bíróságnak, illetve szabálysértési hatóságnak.
+(2) Az elkobzott dolog visszaadása érdekében az elkobzást elszenvedő is előterjeszthet méltányossági kérelmet.
 
-(2) A kérelmet a határozat, illetve a végzés jogerőre emelkedésétől számított harminc napon belül lehet előterjeszteni. Méltányossági kérelmet egy alkalommal lehet előterjeszteni.
+(3) A méltányossági kérelem benyújtására vonatkozó meghatalmazás iránti nyilatkozat csak a meghatalmazás elfogadásával és az elfogadó nyilatkozat rendelkezési nyilvántartásban való rögzítésével érvényes. A rendelkezési nyilvántartásba vett meghatalmazás tényét a méltányossági kérelem benyújtásával egyidejűleg be kell jelenteni a bíróságnak, illetve szabálysértési hatóságnak.
 
-(3) A méltányossági jogkör gyakorlása – a (4) bekezdésben foglalt kivétellel – a szabálysértési szabályozásért felelős miniszter hatáskörébe tartozik.
+(4) A méltányossági kérelmet a határozat, illetve a végzés jogerőre emelkedésétől számított harminc napon belül lehet előterjeszteni azzal, hogy igazolási kérelem e határidő elmulasztása tekintetében megjelölhető. Méltányossági kérelmet egy alkalommal lehet benyújtani.
 
-(4) Ha az elkövetővel szemben a bíróság szabálysértési elzárás büntetést – ide nem értve a pénzbírság helyébe lépő szabálysértési elzárást –, közérdekű munkát vagy pénzbírságot szabott ki, vagy a büntetéssel egyidejűleg intézkedést is alkalmazott, a méltányossági jogkört a köztársasági elnök gyakorolja.
+(5) Nincs helye méltányossági kérelem benyújtásának
 
-(5) A méltányossági kérelmet az ügyben érdemi határozatot hozó bíróságnál, vagy a határozatot hozó szabálysértési hatóságnál kell előterjeszteni, amely a kérelmet az ügy irataival együtt soron kívül felterjeszti a szabálysértési szabályozásért felelős miniszterhez.
+- a) figyelmeztetés és helyszíni bírság ellen,
+- b) már végrehajtott büntetés vagy intézkedés utólagos elengedésére, mérséklésére.
 
-(5a) Ha a méltányossági kérelem elbírálásához szükséges, úgy a méltányossági kérelmet elbíráló szerv, illetve a köztársasági elnök által gyakorolt méltányossági jogkör esetén az előkészítést végző szerv a kérelem alátámasztását igazoló iratokat beszerzi, valamint a személyi körülmények tisztázásához szükséges adatok feltárására az elkövető lakóhelye, tartózkodási helye szerinti helyi önkormányzat jegyzőjét kérheti fel.
+(6) A méltányossági jogkör gyakorlása – a (7) bekezdésben foglalt kivétellel – a szabálysértési szabályozásért felelős miniszter hatáskörébe tartozik.
 
-(5b) A már végrehajtott büntetés vagy intézkedés utólagos elengedése iránt méltányossági kérelem nem nyújtható be.
+(7) Ha az elkövetővel szemben a bíróság szabálysértési elzárás büntetést – ide nem értve a pénzbírság helyébe lépő szabálysértési elzárást –, közérdekű munkát vagy pénzbírságot szabott ki, vagy a büntetéssel egyidejűleg intézkedést is alkalmazott, a méltányossági jogkört a köztársasági elnök gyakorolja.
 
-(6) A szabálysértési elzárás elengedése vagy mérséklése iránti kérelem esetén legfeljebb a köztársasági elnök döntéséig a szabálysértési szabályozásért felelős miniszter is elhalaszthatja, illetve félbeszakíthatja a szabálysértési elzárás végrehajtását.
+(8) A méltányossági kérelmet az ügyben érdemi határozatot hozó bíróságnál, vagy a határozatot hozó szabálysértési hatóságnál kell benyújtani.
 
-(7) A méltányossági kérelmet a szabálysértési szabályozásért felelős miniszter – a (7a) bekezdésben foglalt kivétellel – a köztársasági elnökhöz akkor is felterjeszti, ha annak tartalmával nem ért egyet.
+(9) A (8) bekezdés szerinti szabálysértési hatóság, illetve bíróság a méltányossági kérelmet – e törvény eltérő rendelkezése hiányában – az ügy irataival együtt soron kívül felterjeszti a szabálysértési szabályozásért felelős miniszterhez.
 
-(7a) A nem az (1) bekezdésben foglaltaknak megfelelően előterjesztett, valamint az elkésett, a nem a jogosult által előterjesztett, vagy az egyazon ügyben ismételten előterjesztett méltányossági kérelem érdemi vizsgálat nélküli elutasításáról, továbbá a határidőn túl előterjesztett méltányossági kérelem esetében az igazolási kérelemről a szabálysértési szabályozásért felelős miniszter dönt, amely ellen nincs helye jogorvoslatnak.
+(10) Ha nyilvánvalóan és kétséget kizáróan megállapítható, hogy a méltányossági kérelem
 
-(7b) Nem minősül méltányossági kérelemnek, ha az elkövető olyan tárgyban nyújtja be a kérelmét, amellyel szemben méltányossági kérelem nem terjeszthető elő. Az ilyen kérelmet a szabálysértési hatóság vagy bíróság nem terjeszti fel a méltányossági jogkör gyakorlójának, és a kérelem benyújtóját, a kérelem érdemi vizsgálata nélkül, erről tájékoztatja.
+- a) figyelmeztetés vagy helyszíni bírság ellen, illetve már végrehajtott büntetés vagy intézkedés utólagos elengedésére, mérséklésére irányul,
+- b) elkésett és a benyújtási határidő elmulasztása tekintetében megjelölt igazolási kérelmet nem tartalmaz,
+- c) egyazon ügyben ismételten került benyújtásra, vagy
+- d) nem az (1)–(3) bekezdésben foglaltaknak megfelelően került benyújtásra,
 
-(8) A méltányossági döntésről az értesítést az elkövetőnek az (5) bekezdésben meghatározott szabálysértési hatóság, illetve bíróság kézbesíti.
+a (8) bekezdés szerinti szabálysértési hatóság, illetve bíróság nem terjeszti fel a szabálysértési szabályozásért felelős miniszter részére a méltányossági kérelmet, és erről az indokok pontos megjelölésével a benyújtót tájékoztatja.
 
-(9) A szabálysértési szabályozásért felelős miniszter akkor gyakorolhat méltányosságot, ha az ügyet érdemben elbíráló döntés jogerőre emelkedését követően olyan, az ügy elbírálása során nem ismert körülmény merül fel, amely miatt a jogkövetkezmény végrehajtása az elkövető számára a méltányosság gyakorlása nélkül az e törvényben írtakkal össze nem egyeztethető hátrányt okozna.
+(11) A határidőn túl benyújtott méltányossági kérelem esetében az igazolási kérelemről a szabálysértési szabályozásért felelős miniszter dönt, amely ellen nincs helye jogorvoslatnak.
 
-(10) A bíróság hivatalból vagy kérelemre egy ízben elrendelheti határozata végrehajtásának felfüggesztését, ha
+(12) Ha a méltányossági kérelem elbírálásához szükséges, úgy a méltányossági kérelmet elbíráló szerv, illetve a köztársasági elnök által gyakorolt méltányossági jogkör esetén az előkészítést végző szerv a méltányossági kérelem alátámasztását igazoló iratokat beszerzi, valamint a személyi körülmények tisztázásához szükséges adatok feltárására az elkövető lakóhelye, tartózkodási helye szerinti helyi önkormányzat jegyzőjét kérheti fel.
+
+(13) A szabálysértési elzárás elengedése vagy mérséklése iránti kérelem esetén legfeljebb a köztársasági elnök döntéséig a szabálysértési szabályozásért felelős miniszter is elhalaszthatja, illetve félbeszakíthatja a szabálysértési elzárás végrehajtását.
+
+(14) A méltányossági kérelmet a szabálysértési szabályozásért felelős miniszter a köztársasági elnökhöz akkor is felterjeszti, ha annak tartalmával nem ért egyet.
+
+(15) A méltányossági döntésről az értesítést az elkövetőnek a (8) bekezdésben meghatározott szabálysértési hatóság, illetve bíróság kézbesíti.
+
+(16) A szabálysértési szabályozásért felelős miniszter akkor gyakorolhat méltányosságot, ha az ügyet érdemben elbíráló döntés jogerőre emelkedését követően olyan, az ügy elbírálása során nem ismert körülmény merül fel, amely miatt a jogkövetkezmény végrehajtása az elkövető számára a méltányosság gyakorlása nélkül az e törvényben írtakkal össze nem egyeztethető hátrányt okozna.
+
+(17) A bíróság hivatalból vagy kérelemre egy ízben elrendelheti határozata végrehajtásának felfüggesztését, ha
 
 - a) a rendelkezésre álló adatok alapján annak megváltoztatása vagy megsemmisítése várható, vagy ezt különleges méltánylást igénylő körülmény indokolja, legfeljebb harminc napra,
 - b) a jogerős határozatával szemben alkotmányjogi panaszt nyújtottak be, annak befejezéséig.
 
-(11) Az Alkotmánybíróság felhívására a bíróság határozata végrehajtását felfüggeszti, melyről értesíti az Alkotmánybíróságot, úgyszintén értesíti a (10) bekezdés b) pontja esetén. A végzés ellen nincs helye fellebbezésnek.
+(18) Az Alkotmánybíróság felhívására a bíróság határozata végrehajtását felfüggeszti, melyről értesíti az Alkotmánybíróságot, úgyszintén értesíti a (17) bekezdés b) pontja esetén. A végzés ellen nincs helye fellebbezésnek.
 
 148. § Ha a kézbesítési vélelem megdöntésére irányuló kérelmet terjesztettek elő és a kérelemben előadott tények és körülmények a kérelem elfogadását valószínűsítik, a végrehajtás kérelemre vagy hivatalból felfüggeszthető.
 
@@ -3069,7 +3083,7 @@ követ el, úgyszintén, aki e cselekmények elkövetését megkísérli, szabá
 - d) az egyetemes postai szolgáltató közérdekű feladatainak teljesítése érdekében üzemeltetett logisztikai, pénzforgalmi és informatikai központok és üzemek,
 - e) a hadianyagot, haditechnikai eszközt termelő üzemet, energiát vagy üzemi felhasználásra szánt alapanyagot termelő üzem.
 
-(3) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(3)
 
 #### 132/B. Korlátozott robbanóanyag-prekurzorral kapcsolatos tevékenység folytatása az eltiltás hatálya alatt
 
@@ -3165,7 +3179,7 @@ követ el, úgyszintén, aki e cselekmények elkövetését megkísérli, szabá
 
 (3)
 
-(4) Az (1) és (2) bekezdésben meghatározott szabálysértés miatt a közterület-felügyelő és a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(4) Az (1) és (2) bekezdésben meghatározott szabálysértés miatt a közterület-felügyelő is szabhat ki helyszíni bírságot.
 
 #### 136/A. Korlátozott robbanóanyag-prekurzorral kapcsolatos szabálysértés
 
@@ -3481,7 +3495,7 @@ szabálysértést követ el.
 
 202. § (1) Aki a szabad vizek jegén való tartózkodás szabályait megszegi, szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a közterület-felügyelő, a halászati őr és a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2) Az (1) bekezdésben meghatározott szabálysértés miatt a közterület-felügyelő, a halászati őr is szabhat ki helyszíni bírságot.
 
 #### 156/A. Tiltott fürdés
 
@@ -3637,7 +3651,7 @@ szerinti utánzat, illetve euro-érmékhez hasonló érem és zseton.
 
 215. § (1) Aki a katasztrófák elleni védekezéssel összefüggésben elrendelt általános vadászati, halászati, legeltetési tilalmat megszegi, szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője, a mezőőr, a halászati őr is szabhat ki helyszíni bírságot.
+(2) Az (1) bekezdésben meghatározott szabálysértés miatt a mezőőr, a halászati őr is szabhat ki helyszíni bírságot.
 
 #### 169/A.
 
@@ -3739,7 +3753,7 @@ szabálysértést követ el.
 
 225. § (1) Aki a külön jogszabályban meghatározott közúti közlekedési igazgatási szabályokat megsérti, szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos tűzoltó és polgári védelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
 
 #### 179/A. Vasúti szabálysértés
 
@@ -3755,7 +3769,7 @@ szabálysértést követ el.
 
 szabálysértést követ el.
 
-(2) Az (1) bekezdés g) pontjában meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2) Az (1) bekezdés g) pontjában meghatározott szabálysértés miatt a hivatásos tűzoltó és polgári védelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
 
 #### 180. Víziközlekedési szabályok megsértése
 
@@ -3767,7 +3781,7 @@ szabálysértést követ el.
 
 vonatkozó szabályokat megszegi, szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos tűzoltó és polgári védelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
 
 #### 181. Légi jármű fedélzetén elkövetett szabálysértés
 
@@ -3790,13 +3804,13 @@ ha ezzel a légi közlekedés biztonságát nem veszélyezteti, szabálysértés
 
 (3) Aki a repülőtér szigorított védelmi területén a légiközlekedés védelme szempontjából tiltott eszközök birtoklására vagy használatára vonatkozó szabályokat megsérti, szabálysértést követ el.
 
-(4) Az (1)–(3) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(4) Az (1)–(3) bekezdésben meghatározott szabálysértés miatt a hivatásos tűzoltó és polgári védelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
 
 #### 183. Pilóta nélküli légijárművel végzett jogosulatlan tevékenység
 
 229. § (1) Aki lakott terület felett pilóta nélküli légijárművet jogosulatlanul használ, szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2)
 
 #### 184. Szmogriadó szabályainak mozgó légszennyező forrásokkal való megsértése
 
@@ -3903,7 +3917,7 @@ megszegi, szabálysértést követ el.
 
 (2) Az (1) bekezdésben meghatározott szabálysértés miatt az eljárás az egészségügyi államigazgatási szerv hatáskörébe tartozik.
 
-(3) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(3)
 
 #### 193/A. Védelmi intézkedés megszegése
 
@@ -3979,7 +3993,7 @@ szabálysértést követ el.
 
 szabálysértést követ el.
 
-(2) Az (1) bekezdésben meghatározott szabálysértés miatt a hivatásos katasztrófavédelmi szerv erre felhatalmazott ügyintézője is szabhat ki helyszíni bírságot.
+(2)
 
 ### XXXI. Fejezet — A KÖZNEVELÉS, A SZAKKÉPZÉS ÉS A FELSŐOKTATÁS RENDJÉT VESZÉLYEZTETŐ SZABÁLYSÉRTÉSEK
 
@@ -4064,7 +4078,7 @@ szabálysértést követ el.
 - c) a szabálysértési nyilvántartó szerv által teljesített adatszolgáltatás rendjének,
 - d) az adópolitikáért felelős miniszter, a közigazgatás-szervezésért felelős miniszter, a közlekedésért felelős miniszter, a halgazdálkodásért felelős miniszter, az erdőgazdálkodásért felelős miniszter, a természetvédelemért felelős miniszter, az agrárpolitikáért felelős miniszter egyetértésével a helyszíni bírságolás végrehajtásának, a helyszíni bírságolást igazoló nyomtatvány kialakításának,
 - e) az igazságügyért felelős miniszter és az államháztartásért felelős miniszter egyetértésével a tanú költségtérítésének,
-- f) az igazságügyért felelős miniszter az államháztartásért felelős miniszter egyetértésével – ide nem értve az előállítás és elővezetés költsége mértékének megállapítását – a szabálysértési eljárásban elrendelt előállítás, valamint elővezetés végrehajtásával felmerült költség megtérítésének,
+- f) az igazságügyért felelős miniszter és az államháztartásért felelős miniszter egyetértésével – ide nem értve az előállítás és elővezetés költsége mértékének megállapítását – a szabálysértési eljárásban elrendelt előállítás, valamint elővezetés végrehajtásával felmerült költség megtérítésének,
 - g) az államháztartásért felelős miniszter egyetértésével a szabálysértési eljárás során lefoglalt és elkobzott dolgok kezelésének és értékesítésének,
 - h) a szabálysértési statisztikai adatgyűjtés, adatfeldolgozás és adatszolgáltatás,
 - i) a szabálysértési hatóságok és a helyszíni bírság kiszabására jogosult szervek és személyek részére a jogkövetkezmények alkalmazása során értékelendő szempontok,

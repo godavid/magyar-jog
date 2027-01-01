@@ -16,7 +16,7 @@ Magyarország elismeréssel adózik az egyházaknak a kiemelkedő fontosságú �
 
 2. § (1) Az állami fenntartó szociális intézmény esetén a szociálpolitikáért felelős miniszter, gyermekotthon, utógondozó otthon és nevelőszülői hálózat esetén a gyermekek és az ifjúság védelméért felelős miniszter (a továbbiakban együtt: szakminiszter) előzetes hozzájárulásával adhatja az általa fenntartott engedélyest egyházi fenntartó fenntartásába.
 
-(2) A szakminiszter az (1) bekezdés szerinti előzetes hozzájárulását megelőzően kikéri az egyházakkal való kapcsolattartás koordinációjáért felelős miniszter és az államháztartásért felelős miniszter véleményét.
+(2) A szakminiszter az (1) bekezdés szerinti előzetes hozzájárulását megelőzően kikéri a felekezetekkel való kapcsolattartás koordinációjáért felelős miniszter és az államháztartásért felelős miniszter véleményét.
 
 3. § (1) A 2. § (1) bekezdése szerinti fenntartóváltozással érintett engedélyes (a továbbiakban: átvett engedélyes) feladatellátásához szükséges, állami tulajdonban álló ingó és ingatlan vagyon, valamint vagyoni értékű jog – ideértve a Nemzeti Földalapról szóló törvény hatálya alá tartozó ingatlanokat (a továbbiakban: föld) is –, amely kifejezetten és nevesítetten a feladatellátáshoz kapcsolódik, ingyenesen, könyv szerinti nyilvántartási értéken az egyházi fenntartó tulajdonába adható.
 

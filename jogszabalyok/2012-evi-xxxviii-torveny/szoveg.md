@@ -114,7 +114,10 @@ vagyon tekintetében is.
 
 (2) Az OKFŐ a tulajdonosi joggyakorlásra irányuló tevékenységét az államháztartásról szóló törvény, a nemzeti vagyonról szóló törvény, az állami vagyonról szóló törvény és annak végrehajtási rendeletei szerint végzi.
 
-(3) E törvény alapján a tulajdonosi joggyakorló jogosult a tulajdonosi joggyakorlás körébe tartozó, az állami egészségügyi feladatellátáshoz szükségtelenné vált vagyonelemek értékesítésére az állami vagyonról szóló törvény rendelkezései szerint.
+(3) E törvény alapján a tulajdonosi joggyakorló jogosult a tulajdonosi joggyakorlás körébe tartozó,
+
+- a) az állami egészségügyi feladatellátáshoz szükségtelenné vált vagyonelemek értékesítésére az állami vagyonról szóló törvény rendelkezései szerint, valamint
+- b) az állami egészségügyi feladatellátáshoz – jogszabály alapján – már fel nem használható, készletként nyilvántartott, gyógyszerkészítménynek nem minősülő eszközök tulajdonjogának ingyenes átruházására állatgyógyászati-, képzési-, illetve karitatív tevékenység megvalósításának elősegítése érdekében.
 
 (3a) Az OKFŐ jogosult
 

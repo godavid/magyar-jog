@@ -115,7 +115,7 @@ a következő törvényt alkotja:
 
 (3) A Kormány a kutatás-fejlesztés és innováció közfinanszírozású támogatását elsődlegesen a Nemzeti Kutatási, Fejlesztési és Innovációs Alapból (a továbbiakban: NKFI Alap) biztosítja. A Kormány által az NKFI Alapból központilag biztosított személyi jellegű kutatói pályázatok nem foglalják magukban a felsőoktatási intézmények doktori iskoláiban doktori képzésben részt vevők állami ösztöndíját.
 
-5. § (1) A miniszter koordinálásával a miniszterek, a Magyar Tudományos Akadémia (a továbbiakban: MTA) elnöke és a HUN-REN Magyar Kutatási Hálózat (a továbbiakban: HUN-REN) elnöke feladatkörükben részt vesznek a kormányzati KFI stratégia és eszközrendszere kidolgozásában, valamint megvalósításában.
+5. § (1) A miniszter koordinálásával a miniszterek, a Magyar Tudományos Akadémia (a továbbiakban: MTA) elnöke és a Magyar Tudományos Akadémia Kutatóhálózat (a továbbiakban: MTA KH) elnöke feladatkörükben részt vesznek a kormányzati KFI stratégia és eszközrendszere kidolgozásában, valamint megvalósításában.
 
 (2) A miniszterek, a Kormány által kijelölt szerv vezetője, az MTA elnöke feladatkörükben együttműködve
 
@@ -125,13 +125,13 @@ a következő törvényt alkotja:
 - d)
 - e)
 
-(2a) A miniszterek, a Kormány által kijelölt szerv vezetője, az MTA elnöke és a HUN-REN elnöke feladatkörükben együttműködve
+(2a) A miniszterek, a Kormány által kijelölt szerv vezetője, az MTA elnöke és az MTA KH Vezetőtestületének elnöke feladatkörükben együttműködve
 
 - a) ellátják a nemzetközi szerződésekből rájuk háruló kutatás-fejlesztési és innovációs feladatokat,
 - b) elősegítik a kutatás-fejlesztési és innovációs eredmények hasznosítását, kutatás-fejlesztési célú szakmai együttműködések és innovációs hálózatok kialakítását, működését,
 - c) a szakterületükre irányuló támogatott kutatás-fejlesztési és innovációs programok tekintetében részt vesznek a tartalmi követelmények, a támogatási feltételek és az értékelési mutatók meghatározásában.
 
-(3) A miniszterek, az MTA elnöke és a HUN-REN elnöke feladatkörükben együttműködve a miniszter véleményének kikérésével gondoskodnak a felelősségi körükbe tartozó kutatás-fejlesztési és innovációs feladatok ellátásához szükséges források tervezéséről, rendelkezésre bocsátásáról, kezeléséről és felhasználásáról, valamint annak ellenőrzéséről.
+(3) A miniszterek, az MTA elnöke és az MTA KH elnöke feladatkörükben együttműködve a miniszter véleményének kikérésével gondoskodnak a felelősségi körükbe tartozó kutatás-fejlesztési és innovációs feladatok ellátásához szükséges források tervezéséről, rendelkezésre bocsátásáról, kezeléséről és felhasználásáról, valamint annak ellenőrzéséről.
 
 6. § (1) A Kormány – a Magyar Kreatívipari Tanács útján – elősegíti a hazai kreatívipari ágazat fejlesztését, valamint a kreatívipari alkotók, vállalkozások és gyártók helyzetének javítását. A Magyar Kreatívipari Tanácsot a Kormány által kijelölt szerv működteti.
 
@@ -318,7 +318,7 @@ nyújtható.
 - a) a Htv. 39. § (1) bekezdése alapján – a Htv. 39. § (11) és (12) bekezdésére figyelemmel – meghatározott adóalap, csökkentve a Htv. szerint kimutatott, külföldön létesített telephelyre jutó iparűzési adóalaprész összegével,
 - b) az a) ponttól eltérően, ha a járulékfizetésre kötelezett a kisvállalati adó alanya és a helyi iparűzési adó alapját a Htv. 39/B. § (1) bekezdése szerint állapítja meg, akkor választása szerint a Htv. 39/B. § (1) bekezdése alapján meghatározott adóalap, figyelemmel a Htv. 39/B. § (3) bekezdésére is.
 
-(2) A járulék mértéke az (1) bekezdés szerinti járulékalap 0,3%-a.
+(2) A járulék mértéke az (1) bekezdés szerinti járulékalap 0,5 százaléka.
 
 (3) A járulékfizetésre kötelezett a járulék éves összegét maga állapítja meg és vallja be az állami adóhatósághoz az adóévet követő adóév ötödik hónapjának utolsó napjáig.
 
@@ -689,29 +689,15 @@ a 3. § szerinti kutatás-fejlesztési tevékenységnek tekinthetők-e.
 
 (4) Ha az (1) és a (2) bekezdés szerinti eljárásban a szakértői vélemény kialakításához olyan különleges szakismeretre is szükség van, amellyel a kutatás-fejlesztési tevékenységgel kapcsolatos szakértői feladatok ellátására a Kormány által kijelölt szerv nem rendelkezik, akkor a megfelelő szakértelemmel bíró harmadik személy közreműködését is igénybe veheti.
 
-### VI/A. Fejezet — A Magyar Kutatási Hálózat (HUN-REN)
+### VI/A. Fejezet
 
 #### 13/A.
 
 #### 42/A. §
 
-#### 13/B. A HUN-REN
+#### 13/B.
 
-42/B. § (1)
-
-(2)
-
-(2a)
-
-(3) A HUN-REN közfeladata a jelen fejezetben meghatározott intézményesített keretek között a HUN-REN Magyar Kutatási Hálózatról szóló 2024. évi XCI. törvényben foglaltak szerint folytatott kutatások intézményrendszerének fenntartása, működtetése.
-
-(4)
-
-(5) A (3) bekezdés szerinti közfeladat ellátásához szükséges működés feltételeit a HUN-REN – és a 46. § (1) bekezdésben meghatározott vagyonelemek erejéig a Magyar Tudományos Akadémiáról szóló 1994. évi XL. törvény (a továbbiakban: MTA tv.) 3. § (1a) bekezdésben meghatározott feladata keretei között az MTA – biztosítja.
-
-(6)
-
-(7)
+#### 42/B. §
 
 #### 13/C.
 
@@ -794,53 +780,29 @@ a 3. § szerinti kutatás-fejlesztési tevékenységnek tekinthetők-e.
 
 #### 45. §
 
-46. § (1) Eltérő megállapodás hiányában a HUN-REN működtetését szolgáló, a Magyar Tudományos Akadémia tulajdonában a HUN-REN használatában lévő vagyonelemeknek ingyenes használatba bocsátását – a 42/B. § (5) bekezdésének megfelelően – az MTA biztosítja. Az ingyenes használat körébe tartozó vagyonelem, ingatlan használója azt rendeltetésének megfelelően köteles használni, üzemeltetni, karbantartani, gondoskodni az állagmegóvásról, köteles az állagmegóváson túl jelentkező rekonstrukciós, fejlesztési költségeket, közterheket, költségeket, díjakat viselni, valamint gondoskodni a vagyonvédelemről.
+46. § (1)
 
-(2) Eltérő megállapodás hiányában a kutatóintézetek üzemeltetési feladatait a Magyar Tudományos Akadémia Létesítménygazdálkodási Központ 2021. december 31-ig biztosítja.
+(2)
 
-(3) A központi költségvetési szervek (1) bekezdés szerinti elhelyezése, valamint a hivatkozott vagyonelemek (1) bekezdés szerinti rendelkezésre bocsátása nem minősül az általános forgalmi adóról szóló 2007. évi CXXVII. törvény szerinti szolgáltatásnyújtásnak.
+(3)
 
 (4) A kutatóhelyek a Magyar Tudományos Akadémia által történt minősítésre utaló megnevezést a Magyar Tudományos Akadémia – az MTA tv. 3. § (1) bekezdés c) pontja szerinti értékelésére tekintettel adott – engedélyével használhatnak.
 
-47. § (1) Az MTA Titkárság mint munkáltató által – az MTA tv. 3. § (1) bekezdés b) pontjában meghatározott közfeladat ellátása érdekében – foglalkoztatott köztisztviselőjének közszolgálati jogviszonya megszűnik és a megszűnését követő nappal az ELKH Titkársággal létesített munkaviszonnyá alakul át. A munkáltató és foglalkoztatott közötti jogállásváltozásra a közszolgálati tisztviselőkről szóló 2011. évi CXCIX. törvény (a továbbiakban: Kttv.) 72. §-ában foglaltakat kell alkalmazni.
+#### 47. §
 
-(2) A jogállásváltozással érintett munkavállalók ELKH Titkárságánál megállapított munkabére a jogállásváltozást követően nem lehet kevesebb a 2019. május 31-én érvényes köztisztviselői kinevezésükben megállapított illetménynél, amely magában foglalja az alapilletményt, alapilletmény eltérítést, illetménykiegészítést, nyelvpótlékot, képzettségi pótlékot, vezetők esetében vezetői pótlékot. A munkabér megállapításánál figyelembe kell venni a jogállásváltozásig megvalósult – a Kttv. által kötelezően előírt – átsorolást, a más munkakörbe történő helyezéshez kapcsolódó illetményváltozást, továbbá a szakmai cím visszavonással vagy adományozással megváltozott illetménymódosulást.
+#### 47/A. §
 
-(3) A jogviszonyváltással érintett köztisztviselő MTA Titkárságánál töltött jogviszonyát (áthelyezés esetén a korábbi jogviszonyokat is), a végkielégítésre szolgáló jogosultság szempontjából folyamatosnak kell tekinteni azzal, hogy a jogállásváltozás folytán létesített munkaviszony első
+#### 47/B. §
 
-- a) évében a Kttv.-nek a munkáltatói felmentésre,
-- b) öt évében a Kttv.-nek a jubileumi jutalomra
+#### 47/C. §
 
-vonatkozó szabályait még alkalmazni kell. Az a) és b) pontban megjelölt időszak elteltét követően az Mt. vonatkozó rendelkezései alkalmazandóak.
+#### 47/D. §
 
-47/A. § (1) A kutatóhely mint munkáltató által foglalkoztatott közalkalmazott közalkalmazotti jogviszonya e törvény erejénél fogva 2020. december 31-én megszűnik és a megszűnését követő nappal a kutatóhellyel létesített munkaviszony jön létre (a továbbiakban: jogállásváltozás). A jogállásváltozásra a közalkalmazottak jogállásáról szóló 1992. évi XXXIII. törvény (a továbbiakban: Kjt.) 25/A. §-ának rendelkezéseit kell alkalmazni. Nem jogosult végkielégítésre a jogállásváltozásra tekintettel az, akinek közalkalmazotti jogviszonya megszűnését követően a munkáltatóval munkaviszonya jön létre. A jogállásváltozás a megkezdett próbaidő mértékét nem érinti.
+#### 47/E. §
 
-(2) A jogállásváltozással érintett munkavállalók kutatóhelynél megállapított munkabére a jogállásváltozást követően nem lehet kevesebb annál, mint amekkora összegre az érintett illetményként – ideértve az alapilletményt, alapilletmény-eltérítést, az illetménykiegészítést, idegennyelv-tudási pótlékot, képzettségi pótlékot, címpótlékot, vezetők esetében vezetői pótlékot – a kinevezési okirata alapján 2020. december 31-én jogosult volt. A munkabér megállapításánál figyelembe kell venni a 2020. december 31-éig megvalósult – a Kjt. által kötelezően előírt – átsorolást, a más munkakörbe történő helyezéshez kapcsolódó illetményváltozást, továbbá a szakmai cím visszavonásával vagy adományozásával összefüggő illetménymódosulást.
+47/F. § (1) A 16. § (6), (7) és (9) bekezdésében foglaltak a 2027. adóév első félévére vonatkozó járulékelőlegekre 0,5 százalékos járulékkulcs figyelembevételével alkalmazandóak. A 2027. adóév első félévére vonatkozó járulékelőlegek összegéről – amennyiben azok kapcsán az adózó már nyújtott be előlegbevallást 2026. december 31-ig – az állami adó- és vámhatóság a 2027. adóév második hónapjának utolsó napjáig határozatban dönt.
 
-(3) A magasabb vezetők és vezetők vezetői megbízása esetén a munkaszerződés a közalkalmazotti jogviszony megszűnése időpontjában fennálló kinevezés tartalma szerint jön létre.
-
-(4) Ha a munkáltató az (1) bekezdés szerinti jogállásváltozás esetén az időarányos szabadságot 2020. december 31. napjáig nem adta ki, azt meg kell váltani.
-
-(5) Az (1) bekezdés szerinti jogállásváltozás folytán létesített munkaviszony első
-
-- a) évében a Kjt.-nek a munkáltatói felmentésre,
-- b) öt évében a Kjt.-nek a jubileumi jutalomra
-
-vonatkozó szabályait kell alkalmazni.
-
-(6) A munkáltató és a foglalkoztatott közötti egyéb megállapodást a jogállásváltozás nem érinti.
-
-47/B. § Az innovációs és tudományos eredmények gazdasági hasznosításának elősegítése érdekében szükséges egyes törvények módosításáról szóló 2023. évi XLI. törvény (a továbbiakban: Mód2.tv.) hatálybalépését megelőzően kinevezett ELKH Irányító Testületi tagok megbízatása – az elnök kivételével – a Mód2.tv. hatálybalépését követő 15. napon megszűnik.
-
-47/C. § A Mód2.tv. hatálybalépését megelőzően a Szellemi Tulajdon Nemzeti Hivatalához benyújtott kutatás-fejlesztési tevékenység minősítésére irányuló kérelem alapján a Mód2.tv. hatálybalépésekor folyamatban lévő minősítési eljárásokat a Szellemi Tulajdon Nemzeti Hivatala folytatja le.
-
-47/D. § E törvénynek az egyetemek és a kutatóintézetek, valamint a gazdaság összekapcsoltságának erősítéséhez szükséges egyes törvények, továbbá egyes felnőttképzési és kulturális tárgyú törvények módosításáról szóló 2023. évi LXXXV. törvénnyel megállapított 42/C. § (2c) bekezdésének hatálybalépését megelőzően kinevezett, a 42/A. § szerinti kutatóközpont, kutatóintézet vagy a kutatóközpont szervezeti egységeként működő kutatóintézet vezetőjének az Irányító Testületben betöltött tagsága 2024. január 1. napján megszűnik.
-
-47/E. § A HUN-REN Központ Irányító Testületének e rendelkezés hatálybalépését megelőzően kinevezett tagjainak megbízatása a HUN-REN Magyar Kutatási Hálózatról szóló 2024. évi XCI. törvény 28. § (3) bekezdésében meghatározott időpontban megszűnik.
-
-47/F. § (1) Az innovatív és digitális államot érintő egyes törvények módosításáról szóló 2026. évi CVII. törvény (a továbbiakban: Módtv1.) hatálybalépésével a Nemzeti Tudománypolitikai Tanács elnökének és tagjainak megbízatása megszűnik.
-
-(2) A Módtv1.-gyel módosított 10/A. § (1) bekezdése szerinti Magyar Tudománypolitikai Tanács tagjait a Módtv1. hatálybalépésétől számított 60 napon belül kell kinevezni.
+(2) A 16. § (6), (7) és (9) bekezdésében foglaltaktól eltérően a járulékfizetésre kötelezett a 2027. adóév második félévére és a 2028. adóév első félévére vonatkozó járulékelőleget úgy állapítja meg, hogy a 0,5 százalékos járulékkulcsot alkalmazza.
 
 #### 17. Módosító rendelkezések
 

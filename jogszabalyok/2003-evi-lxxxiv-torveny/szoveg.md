@@ -176,27 +176,24 @@ kell alkalmazni.
 
 (2a) A (2) bekezdés szerinti szabályokat az egészségügyi szolgálati jogviszonyról szóló 2020. évi C. törvény (a továbbiakban: Eszjtv.) előírásaira figyelemmel kell alkalmazni.
 
-(3) Az alkalmazott egészségügyi dolgozókat a munkakör ellátásához előírt iskolai végzettség, egészségügyi szakképesítés, valamint – az e törvényben meghatározott eltérő besorolási szempontok kivételével – a jogviszonyban töltött idő alapján fizetési osztályba kell sorolni.
+(3) Az alkalmazott egészségügyi dolgozót és egyes egészségügyben dolgozót
+
+- a) a munkakör ellátásához előírt iskolai végzettség, egészségügyi szakképesítés, továbbá a munkája ellátásához közvetlenül kapcsolódó, azt közvetlenül segítő doktori cím, tudományos fokozat, valamint akadémiai tagság alapján fizetési osztályba és
+- b) a jogviszonyban töltött idő alapján fizetési fokozatba
+
+kell sorolni.
 
 (3a) Az Eszjtv. 8. § (3) bekezdése szerinti egészségügyi szolgálati jogviszonyban álló személyt az egészségügyi szolgálati jogviszonyban töltött ideje alapján kell fizetési fokozatba sorolni.
 
-(3b) Az egészségügyi szakdolgozót és egyes egészségügyben dolgozót a Kormány rendeletében meghatározottak szerinti alap vagy kiemelt fizetési osztályba kell besorolni. A Kormány azon munkaköröket sorolja kiemelt fizetési osztályba, ahol az egészségügyi dolgozó
+(3b)
 
-- a) fokozott fizikai és pszichés körülmények között,
-- b) fokozottabb kockázattal, nagyobb munkaterheléssel járó munkaterületen,
-- c) különösen nagy felelősséggel járó szakterületen,
-- d) kiemelt ellátást végző területen vagy
-- e) speciális kompetenciákat igénylő szakmában
+(3c)
 
-végez egészségügyi tevékenységet.
-
-(3c) A miniszter az egészségügyi szolgáltató által ellátott egészségügyi szakmák összetételére, az egyes szakmákhoz az ellátási terület szerint tartozó ellátandó betegkör nagyságára, valamint – amennyiben ez az adott szakma szerint mérhető – a jellemző népegészségügyi és demográfiai összetétele alapján az ellátásba kerülésének valószínűségére figyelemmel megállapítja az ágazati előmeneteli szabályok hatálya alá tartozó egyes egészségügyi szolgáltatóknál kiemelt fizetési osztályban foglalkoztatható egészségügyi szakdolgozók és egyes egészségügyben dolgozók számát.
-
-(3d) A miniszter a (3c) bekezdés alapján megállapított létszámot a honlapján közzéteszi.
+(3d)
 
 (4) Az orvos, fogorvos, szakorvos, szakfogorvos munkakörben (a továbbiakban együtt: orvos munkakörben) foglalkoztatott – ideértve a 12/H. §-ban említett oktató orvos munkakörben foglalkoztatottakat is – egészségügyi dolgozó havi alapbére (garantált illetménye) nem lehet kevesebb, mint az 1. melléklet szerinti összeg.
 
-(5) A Kormány által rendeletben meghatározott munkakörben foglalkoztatott egészségügyi szakdolgozó és egészségügyben dolgozó havi alapbére – a (10) bekezdés szerinti eltéréssel – a (3) és (3b) bekezdés szerinti besorolás alapján az Eszjtv. 1/A. melléklet szerinti határok között a munkáltató által megállapított összeg.
+(5) A Kormány által rendeletben meghatározott munkakörben foglalkoztatott egészségügyi szakdolgozó és egyes egészségügyben dolgozó havi alapilletménye a (3) bekezdés szerinti besorolás alapján nem lehet alacsonyabb, mint az Eszjtv. 1/A. mellékletében meghatározott összeg.
 
 (6) A Kormány által rendeletben meghatározott munkakörben foglalkoztatott, felsőfokú végzettséggel rendelkező egészségügyi dolgozó havi alapbére (illetménye) nem lehet kevesebb, mint a közalkalmazottak jogállásáról szóló 1992. évi XXXIII. törvény (a továbbiakban: Kjt.) szerinti besorolási illetmény és havi 41435 Ft egyösszegű illetmény- vagy bérnövelés együttes összege.
 
@@ -454,46 +451,13 @@ minősül.
 
 (9) A (4) bekezdésben foglaltakon túl a honvédek jogállásáról szóló kormányrendelet hatálya alá tartozók esetében a 15/A. §-ban foglaltakat is alkalmazni kell.
 
-### Jövedelemkiegészítés egészségügyi szolgálati, honvédelmi alkalmazotti, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszonyban álló egészségügyi dolgozók illetményének és pénzellátásának együttfolyósítási tilalmára tekintettel
+#### 16/A. §
 
-16/A. § Ezen alcím alkalmazásában:
+#### 16/B. §
 
-- a) pénzellátás: az öregségi nyugdíj, a korhatár előtti ellátás, valamint más olyan ellátás, amelyet az öregségi nyugdíjkorhatár betöltésekor hivatalból öregségi nyugdíjként kell továbbfolyósítani,
-- b) jövedelemkiegészítés: az e törvényben meghatározott feltételek szerint, pénzellátásuk törvény alapján történő szüneteltetésére tekintettel, egyes egészségügyi szolgálati, honvédelmi alkalmazotti jogviszonyban, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszonyban álló egészségügyi dolgozók jövedelmének kiegészítésére szolgáló juttatás,
-- c) munkáltató: költségvetési szervként működő egészségügyi szolgáltató munkáltató, valamint az Eszjtv. szerinti munkáltató.
+#### 16/C. §
 
-16/B. § (1) Azt az egészségügyi szolgálati jogviszonyban, honvédelmi alkalmazotti jogviszonyban, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszonyban álló egészségügyi dolgozót, akinek a megállapított pénzellátása folyósítását a társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény 83/C. §-a alapján szüneteltetik – ideértve a korhatár előtti öregségi nyugdíjak megszüntetéséről, a korhatár előtti ellátásról és a szolgálati járandóságról szóló 2011. évi CLXVII. törvény (a továbbiakban: Kenyt.) 11/A. §-a szerinti szüneteltetést is –, a munkáltató – általa meghatározott összegű – jövedelemkiegészítésben részesítheti, a (2)–(7) bekezdésben foglalt feltételek, valamint kormányrendeletben meghatározott eljárásrend szerint és jóváhagyás birtokában.
-
-(2) A munkáltató által meghatározott jövedelemkiegészítésnek az egészségügyi dolgozót megillető, a kifizetést terhelő adók és járulékok nélkül számított (a továbbiakban: nettó) mértéke nem lehet magasabb az egészségügyi dolgozót a egészségügyi szolgálati, honvédelmi alkalmazotti, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszony fennállása miatt történő szüneteltetés hiányában egyébként megillető pénzellátás havi összegénél.
-
-(3) Ha az egészségügyi dolgozó több egészségügyi szolgáltatóval is egészségügyi szolgálati, honvédelmi alkalmazotti, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszonyban áll, a jövedelemkiegészítés
-
-- a) teljes munkaidős foglalkoztatás esetén csak egy jogviszonyra tekintettel,
-- b) több részmunkaidős jogviszony fennállása esetén együttesen legfeljebb a (2) bekezdés szerinti nettó mértékig folyósítható.
-
-(4) Az egészségügyi államigazgatási szerv a (3) bekezdésben foglaltak ellenőrzése céljából a jövedelemkiegészítésben részesülő egészségügyi dolgozók természetes személyazonosító adatait és alapnyilvántartási számát a jövedelemkiegészítésre való jogosultság megszűnésétől számított 3 évig kezeli.
-
-(5) Az egészségügyi dolgozó nem jogosult jövedelemkiegészítésre a fizetés nélküli szabadság, valamint az egész napos igazolatlan távollét időtartamára. A jövedelemkiegészítés emiatt kieső összegét a tárgyhónapban kieső munkanapok számának a továbbfoglalkoztatott munkarendje szerinti, a tárgyhónap egészére megállapított munkanapok számához viszonyított arányában, 100 forintra kerekítve kell megállapítani. Nem jár jövedelemkiegészítés a felmentési időnek arra a részére, amely időtartam vonatkozásában az egészségügyi dolgozót a munkavégzési kötelezettség alól mentesítették.
-
-(6) A jövedelemkiegészítés a foglalkoztatottat a egészségügyi szolgálati, honvédelmi alkalmazotti, kormányzati szolgálati, adó- és vámhatósági szolgálati jogviszonyára irányadó törvényben foglalt illetményrendszeren kívül illeti meg, különösen az alábbiakra tekintettel:
-
-- a) a távolléti díj, a honvédelmi alkalmazottak jogállásáról szóló törvény szerinti jubileumi jutalom, a szolgálati elismerés, a helyettesítési díj, az illetménypótlékok, az illetményen alapuló egyéb bérelemek, valamint az ügyeleti díj és a készenléti díj számítása szempontjából figyelmen kívül kell hagyni,
-- b) a minimálbér és a garantált bérminimum biztosítása, valamint az egészségügyi ágazati előmeneteli rendszer alkalmazása szempontjából nem kell az illetmény részének tekinteni, és
-- c) nem kell figyelembe venni az adó- és járulékváltozások ellentételezésére szolgáló, a foglalkoztatottat megillető, kormányrendeletben meghatározott kompenzációra való jogosultság és a kompenzáció összegének számítása tekintetében.
-
-(7) Az egészségügyi dolgozó a jövedelemkiegészítés után nem fizet társadalombiztosítási járulékot.
-
-16/C. § (1) Az öregségi nyugdíjas kivételével a jövedelemkiegészítés szüneteltetésére a Kenyt. 11. §-ában foglaltakat kell alkalmazni azzal, hogy korhatár előtti ellátás alatt jövedelemkiegészítést kell érteni.
-
-(2) A jövedelemkiegészítésben részesülő egészségügyi dolgozó tizenöt napon belül köteles bejelenteni a munkáltatójának minden olyan tényt, adatot, körülményt, amely a jövedelemkiegészítésre való jogosultságát vagy a jövedelemkiegészítés folyósítását érinti, ideértve a Kenyt. 11. §-a szerinti éves keretösszeg elérését is. A munkáltató a Kenyt. 11. §-ában foglaltakat a bejelentési kötelezettség elmulasztása esetén is érvényesíti, ha az ehhez szükséges adatok rendelkezésére állnak.
-
-16/D. § (1) A munkáltató a 16/B. § (1) bekezdése szerinti egészségügyi dolgozó részére juttatható jövedelemkiegészítés biztosítása érdekében kormányrendeletben meghatározottak szerint támogatást igényelhet.
-
-(2) Az igényelhető támogatás havi mértéke a munkáltató alkalmazásában álló, a 16/B. § (1) bekezdése szerinti egészségügyi dolgozókat a pénzellátás szüneteltetése hiányában egyébként megillető ellátási összegnek – a 16/B. § (7) bekezdésében foglaltakra figyelemmel – a munkaadót és a munkavállalót terhelő adókkal és járulékokkal megnövelt együttes havi összege.
-
-(3) A jövedelemkiegészítés szüneteltetésének időtartamára a támogatás a szüneteltetéssel érintett egészségügyi dolgozóra tekintettel nem vehető igénybe.
-
-(4) A támogatás kizárólag jövedelemkiegészítésre használható fel, a támogatás fel nem használt részével a munkáltató kormányrendeletben foglaltak szerint elszámol, és azt visszafizeti.
+#### 16/D. §
 
 ### Önkéntes jogviszony
 
@@ -600,11 +564,11 @@ részt vehet.
 (3) Felhatalmazást kap a Kormány, hogy
 
 - a) az egészségügyi ágazati előmeneteli szabályok hatálya alá tartozó
-  - aa) egészségügyi szakdolgozói, egyes egészségügyben dolgozói, valamint felsőfokú végzettséggel betölthető munkakörök körét, a munkakörbe sorolás és a béremeléssel összefüggő besorolás részletes szabályait, a besorolás alapjául szolgáló alap és kiemelt fizetési osztályokat,
+  - aa) egészségügyi szakdolgozói, egyes egészségügyben dolgozói, valamint felsőfokú végzettséggel betölthető munkakörök körét, a munkakörbe sorolás és a béremeléssel összefüggő besorolás részletes szabályait,
   - ab) az e törvényben foglalt feltételeknek megfelelő egészségügyi szolgáltató munkáltatók körét,
   - ac) ellátásokat és egészségügyi szolgáltatásokat,
 - b) a 30. §-ban meghatározott támogatás igénylési feltételeit és mértékét, az igény bejelentésének, az azzal összefüggő kötelező adatszolgáltatásnak, a támogatás folyósításának, elszámolásának és a felhasználás ellenőrzésének szabályait, valamint az e törvényben foglalt bértábláktól, illetve bérnövelési mértékektől az egészségügyi dolgozók, egészségügyben dolgozók számára kedvezőbb rendelkezéseket
-- c) a jövedelemkiegészítés juttatásának szabályait, a jövedelemkiegészítés juttatásával összefüggő támogatás igénylési feltételeit, az igény bejelentésének, a támogatás folyósításának, elszámolásának és a felhasználás ellenőrzésének szabályait,
+- c)
 - d) a rezidenseket foglalkoztató egészségügyi államigazgatási szerv kijelölését,
 - e) a III. Fejezetben foglaltaknál a rezidens számára kedvezőbb foglalkoztatási szabályokat rendeletben meghatározza.
 
@@ -677,7 +641,7 @@ részt vehet.
 
 (2) Az egészségügyi ágazati előmeneteli szabályok alapján járó illetmény- vagy bérnövelést az Eszjtv. alkalmazásában a szolgálati elismerés és a honvédelmi alkalmazottak jogállásáról szóló törvény alkalmazásában a jubileumi jutalom számítása során figyelembe kell venni.
 
-#### 29/B. §
+29/B. § A 2026. december 31-én hatályos 16/A. §–16/D. §-t a 2026. január 1-jét megelőző időszakra folyósított jövedelemkiegészítésre 2026. december 31-ét követően is alkalmazni kell.
 
 #### 29/C. §
 
@@ -691,25 +655,24 @@ részt vehet.
 
 34. § Az egyes egészségügyet érintő törvények módosításáról szóló 2016. évi XXXIV. törvénnyel megállapított 15/A. §-ban foglaltakat az egészségügyi felsőfokú szakirányú szakképzésüket 2015. július 1-jét követően megkezdőkre kell alkalmazni.
 
-34/A. § (1) E törvénynek a közbiztonság megerősítése és a migráció elleni küzdelem érdekében szükséges törvények módosításáról szóló 2023. évi XCI. törvénnyel (a továbbiakban: Módtv.) megállapított 11/A. § (3), (3b), (3c) és (5) bekezdését első alkalommal – a (2)–(4) bekezdésben foglaltak figyelembevételével – a 2024. március hónapra járó illetmények megállapításakor kell alkalmazni.
+34/A. § (1) E törvénynek az egészségügyi tevékenység végzésének egyes kérdéseiről szóló 2003. évi LXXXIV. törvény, valamint az egészségügyi szolgálati jogviszonyról szóló 2020. évi C. törvény módosításáról szóló 2026. évi CVI. törvénnyel (a továbbiakban: Módtv.) megállapított 11/A. § (3) és (5) bekezdésében foglaltakat első alkalommal – a (2)–(5) bekezdésben foglaltak figyelembevételével – a 2027. január hónapra járó illetmények megállapításakor kell alkalmazni.
 
-(2) A Módtv.-vel megállapított 11/A. § (3), (3b) és (3c) bekezdésében az egészségügyi szakdolgozók és egészségügyben dolgozók vonatkozásában előírt új fizetési osztályt, illetve az ez alapján megállapított illetményt a munkáltató legkésőbb 2024. február 29. napjáig köteles megállapítani.
+(2) A Módtv.-vel megállapított 11/A. § (3) bekezdésében az egészségügyi szakdolgozók és egyes egészségügyben dolgozók vonatkozásában előírt fizetési osztályt, illetve az ez alapján megállapított illetményt a munkáltató legkésőbb 2027. január 15. napjáig köteles megállapítani.
 
-(3) A Módtv.-vel megállapított 11/A. § (3b) bekezdésében az egészségügyi szakdolgozók és egyes egészségügyben dolgozók vonatkozásában előírt új fizetési osztályt úgy kell megállapítani, hogy a 2. mellékletben meghatározott
+(3) A Módtv.-vel megállapított 11/A. § (3) bekezdésében az egészségügyi szakdolgozók és egyes egészségügyben dolgozók vonatkozásában előírt fizetési osztályt úgy kell megállapítani, hogy a 2. mellékletben meghatározott
 
-- a) „A”, „B”, „C” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti I. fizetési osztályba,
-- b) „D” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti II. fizetési osztályba,
-- c) „E” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti III. fizetési osztályba,
-- d) „F”, „G” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti IV. fizetési osztályba,
-- e) „H”, „I”, „J” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti V. fizetési osztályba
+- a) „A”, „B” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti I. fizetési osztályba,
+- b) „C” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti II. fizetési osztályba,
+- c) „D” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti III. fizetési osztályba,
+- d) „E” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti IV. fizetési osztályba,
+- e) „F”, „G” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti V. fizetési osztályba,
+- f) „H”, „I”, „J” fizetési osztályba sorolt egészségügyi szakdolgozót és egyes egészségügyben dolgozót az Eszjtv. 1/A. melléklete szerinti VI. fizetési osztályba
 
 kell átsorolni.
 
-(4) A munkáltató az érintetteket az (1) bekezdésben foglaltakról legkésőbb 2024. február 29. napjáig egyoldalú jognyilatkozattal tájékoztatja. Ezen egyoldalú jognyilatkozatot 2024. március 1. napjától az Eszjtv. szerinti egészségügyi szolgálati munkaszerződés módosításnak kell tekinteni.
+(4) A Módtv.-vel megállapított 11/A. § (3) bekezdésében az egészségügyi szakdolgozók és egyes egészségügyben dolgozók vonatkozásában előírt fizetési osztályról, illetve az ez alapján a foglalkoztatottat 2027. január 1-jétől megillető illetményről a munkáltató az érintetteket legkésőbb 2027. január 15. napjáig egyoldalú jognyilatkozattal tájékoztatja. Ezen egyoldalú jognyilatkozatot 2027. január 1. napjától az Eszjtv. szerinti egészségügyi szolgálati munkaszerződés módosításnak kell tekinteni.
 
-(5) A (3) bekezdés szerint megállapított egészségügyi szolgálati munkaszerződés-módosítással a foglalkoztatott illetménye nem lehet alacsonyabb, mint a módosítást megelőzően irányadó illetményének és a jogszabály, valamint közjogi szervezetszabályozó eszköz alapján járó rendszeres illetménypótlékainak, illetményelemeinek együttes összege, kivéve, ha a jogszabály szerint járó illetménypótlék, illetményelem megállapításának alapjául szolgáló körülmény a módosítást követően már nem áll fenn.
-
-(6) A miniszter a 11/A. § (3d) bekezdése szerinti létszámot első alkalommal 2024. január 1. napjáig teszi közzé.
+(5) A (3) bekezdés szerinti átsoroláskor a foglalkoztatott 2027. január 1-jétől irányadó havi alapbére (illetménye) nem lehet alacsonyabb a 2026. december 31-én irányadó havi alapbérénél (illetményénél).
 
 35. § E törvény az Európai Unióban alkalmazandó átlátható és kiszámítható munkafeltételekről szóló, 2019. június 20-i (EU) 2019/1152 európai parlamenti és tanácsi irányelvnek való megfelelést szolgálja.
 

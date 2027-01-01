@@ -40,6 +40,8 @@ Az Országgyűlés az Európai Közösséget létrehozó szerződésben biztosí
 - f) száznyolcvan napon belül kilencven napot meg nem haladó, tervezett tartózkodásra jogosító vízum: a Közösségi Vízumkódex létrehozásáról (vízumkódex) szóló, 2009. július 13-i 810/2009/EK európai parlamenti és tanácsi rendelet (a továbbiakban: Vízumkódex) 2. cikk 2. pontjában meghatározott engedély.
 - g) Európai Határregisztrációs Rendszer: az (EU) 2017/2226 európai parlamenti és tanácsi rendelet 1. cikk (1) bekezdése szerinti határregisztrációs rendszer.
 
+2/A. § E törvény alkalmazásában uniós információs rendszerek: az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja szerinti információs rendszerek.
+
 ### II. Fejezet — A BEUTAZÁS, VALAMINT A TARTÓZKODÁS JOGA
 
 ### A beutazás, valamint a száznyolcvan napon belül kilencven napot meg nem haladó, tervezett tartózkodás joga
@@ -349,6 +351,19 @@ VAGY KÖZEGÉSZSÉGÜGYI OKBÓL TÖRTÉNŐ KORLÁTOZÁSA
 35/A. § (1) Az eljáró idegenrendészeti hatóság a 2004/512/EK tanácsi határozattal létrehozott vízuminformációs rendszerben (a továbbiakban: Vízuminformációs Rendszer) tárolt adatokkal történő összevetés céljából a vízuminformációs rendszerről (VIS) és a rövid távú tartózkodásra jogosító vízumokra vonatkozó adatok tagállamok közötti cseréjéről (VIS-rendelet) szóló 2008. július 9-i 767/2008/EK európai parlamenti és tanácsi rendelet (a továbbiakban: VIS rendelet) 19., illetve 20. cikke alapján történő ellenőrzés céljából a harmadik ország állampolgárságával rendelkező családtag ujjnyomatát rögzítheti.
 
 (2) Az eljáró idegenrendészeti hatóság az (1) bekezdésben meghatározott célból rögzített ujjnyomat-adatot kizárólag a VIS rendelet 19., illetve 20. cikke szerinti keresés elvégzéséhez, annak befejezéséig kezelheti, ezt követően haladéktalanul törli.
+
+### A harmadik ország állampolgárságával rendelkező családtag ellenőrzése az uniós információs rendszerekben
+
+35/B. § (1) Az idegenrendészeti hatóság az uniós információs rendszerekben tárolt adatokkal történő összevetés céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából a harmadik ország állampolgárságával rendelkező családtag arcképmását és ujjnyomatát rögzítheti.
+
+(2) Az idegenrendészeti hatóság az (1) bekezdésben meghatározott célból rögzített arcképmást és ujjnyomatadatot kizárólag az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a keresés elvégzéséhez, annak befejezéséig kezelheti, ezt követően haladéktalanul törli.
+
+(3) Az idegenrendészeti hatóság a vízum és tartózkodási engedély iránti kérelmek vizsgálata során a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 11. pontja szerinti biometrikus adatok közül
+
+- a) az arcképmásnak az arcképelemző tevékenységet végző szerv, illetve
+- b) az ujjnyomatnak a bűnügyi nyilvántartási rendszerről, az Európai Unió tagállamainak bíróságai által magyar állampolgárokkal szemben hozott ítéletek nyilvántartásáról, valamint a bűnügyi és rendészeti biometrikus adatok nyilvántartásáról szóló törvény szerinti szakértői nyilvántartó szerv
+
+részére történő megküldésével összehasonlítást kezdeményezhet a biometrikus adatok elemzése érdekében.
 
 ### A beléptetés megtagadása és a visszairányítás
 
@@ -965,6 +980,7 @@ foglalt résznyilvántartásokból szolgáltathat adatot.
 - g) a kijelölt helyen tartózkodásra kötelezett személyre vonatkozó kötelező magatartási szabályokat;
 - h) az EGT-állampolgár és a családtag egészségügyi ellátását, az egészségügyi ellátás anyagi fedezetének mértékét és igazolását;
 - i) az idegenrendészeti kiutasítás kezdeményezésére, valamint a beutazási és tartózkodási tilalom időtartama tekintetében javaslattételre jogosult rendvédelmi szerveket, polgári nemzetbiztonsági szolgálatokat.
+- j) az uniós információs rendszerek és az Europol-adatok interoperabilitását biztosító keretek alkalmazásának részletes szabályait, beleértve az interoperabilitás során eljáró idegenrendészeti és vízumkiadó hatóságokat és azok interoperabilitással érintett egyes feladatait.
 
 (1a) Felhatalmazást kap a Kormány, hogy kijelölje a harmadik országok állampolgárai tartózkodási engedélye egységes formátumának megállapításáról szóló 2002. június 13-i 1030/2002/EK tanácsi rendelet, valamint a harmadik országok állampolgárai tartózkodási engedélye egységes formátumának megállapításáról szóló 1030/2002/EK rendelet módosításáról szóló, 2008. április 18-i 380/2008/EK tanácsi rendelet alapján kiállított tartózkodásra jogosító okmány biometrikus adatait tartalmazó tároló elemek hitelesítését végző hatóságokat.
 
@@ -1271,5 +1287,12 @@ való megfelelést szolgálja.
 - j) a tagállamok külső határait átlépő harmadik országbeli állampolgárok belépésére és kilépésére, valamint beléptetésének megtagadására vonatkozó adatok rögzítésére szolgáló határregisztrációs rendszer (EES) létrehozásáról és az EES-hez való bűnüldözési célú hozzáférés feltételeinek meghatározásáról, valamint a Schengeni Megállapodás végrehajtásáról szóló egyezmény, a 767/2008/EK rendelet és az 1077/2011/EU rendelet módosításáról szóló, 2017. november 30-i (EU) 2017/2226 európai parlamenti és tanácsi rendelet
 - l) a külső határok átlépésekor vízumkötelezettség alá eső, illetve az e kötelezettség alól mentes harmadik országbeli állampolgárok országainak felsorolásáról szóló (EU) 2018/1806 rendeletnek az Egyesült Királyság Unióból való kilépése tekintetében történő módosításáról szóló, 2019. április 10-i (EU) 2019/592 európai parlamenti és tanácsi rendelet
 - m) az uniós polgárok személyazonosító igazolványai és a szabad mozgás jogával élő uniós polgárok és azok családtagjai részére kiállított tartózkodási okmányok biztonságának megerősítéséről szóló, 2019. június 20-i (EU) 2019/1157 európai parlamenti és tanácsi rendelet
+
+végrehajtásához szükséges rendelkezéseket állapít meg.
+
+(3) A 2/A. § és a 35/B. §
+
+- a) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a határok és a vízumügy területén, továbbá a 767/2008/EK, az (EU) 2016/399, az (EU) 2017/2226, az (EU) 2018/1240, az (EU) 2018/1726 és az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, valamint a 2004/512/EK és a 2008/633/IB tanácsi határozat módosításáról szóló, 2019. május 20-i (EU) 2019/817 európai parlamenti és tanácsi rendelet,
+- b) az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a rendőrségi és igazságügyi együttműködés, a menekültügy és a migráció területén, valamint az (EU) 2018/1726, az (EU) 2018/1862 és az (EU) 2019/816 rendelet módosításáról szóló, 2019. május 20-i (EU) 2019/818 európai parlamenti és tanácsi rendelet
 
 végrehajtásához szükséges rendelkezéseket állapít meg.

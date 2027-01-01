@@ -608,21 +608,13 @@ Magyarország versenyképességének javítása érdekében egyes törvények m�
 
 #### 233. §
 
-234. § A Nahtv. 30. § (2) bekezdés c) pontja helyébe a következő rendelkezés lép:
-
-(A NAVÜ a szolgáltatás teljesítéséhez szükséges adatokra kiterjedően)
-
-„c) adatokat kér az adatkezelő közfeladatot ellátó szervektől.”
+#### 234. §
 
 #### 235. §
 
 #### 236. §
 
-237. § A Nahtv. 58. § (3) bekezdés a) pontja helyébe a következő rendelkezés lép:
-
-[A (2) bekezdés szerinti hitelesítésre alkalmazható]
-
-„a) a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény 54. §-a szerinti eAláírás,”
+#### 237. §
 
 #### 238. §
 
@@ -636,13 +628,7 @@ Magyarország versenyképességének javítása érdekében egyes törvények m�
 
 #### 243. §
 
-244. § A Nahtv. 99. § (2) bekezdése a következő o) ponttal egészül ki:
-
-(Felhatalmazást kap a Kormány, hogy)
-
-„o) a központi és ágazati illetékes szerv számára az adatok további felhasználás céljából történő hozzáférés megadásáról vagy megtagadásáról történő döntés meghozatalára vonatkozó hatáskör biztosítását”
-
-(rendeletben határozza meg.)
+#### 244. §
 
 #### 245. §
 
@@ -772,7 +758,7 @@ végrehajtásához szükséges rendelkezéseket állapít meg.
 
 végrehajtásához szükséges rendelkezéseket állapít meg.
 
-(16) A 250. §-a a belső piacon történő elektronikus tranzakciókhoz kapcsolódó elektronikus azonosításról és bizalmi szolgáltatásokról, valamint az 1999/93/EK irányelv hatályon kívül helyezéséről szóló 2014. július 23-i 910/2014/EU európai parlamenti és tanácsi rendeletnek és az azt módosító, a 910/2014/EU rendeletnek az európai digitális személyazonossági keret létrehozása tekintetében történő módosításáról szóló, 2024. április 11-i (EU) 2024/1183 európai parlamenti és tanácsi rendeletnek a végrehajtásához szükséges rendelkezéseket állapít meg.
+(16)
 
 266. § E törvény 65. §-ának a belső piaci szolgáltatásokról szóló, 2006. december 27-i 2006/123/EK európai parlamenti és tanácsi irányelv 15. cikk (7) bekezdése szerinti előzetes bejelentése megtörtént.
 

@@ -65,6 +65,7 @@ az arcképelemzési nyilvántartásról és az arcképelemző rendszerről
 - r) az elektronikus ügyintézés során a személyazonosság igazolására alkalmas hatósági igazolványok kiadására irányuló eljárásokban a személyazonosság ellenőrzésének támogatása.
 - s) az egészségügyről szóló 1997. évi CLIV. törvény szerinti arcképes azonosításra épülő telemedicina szolgáltatás esetében a beteg azonosítása.
 - u) a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló 2023. évi CIII. törvény 63. §-a szerinti személyazonosság-ellenőrzésének támogatása,
+- v) a SIRENE Irodának a Schengeni Információs Rendszer második generációja keretében történő információcseréről, továbbá egyes rendészeti tárgyú törvények ezzel, valamint a Magyary Egyszerűsítési Programmal összefüggő módosításáról szóló 2012. évi CLXXXI. törvény 3. § (2a) bekezdésében meghatározott feladatainak a támogatása,
 - w) a szabálysértések megelőzése, megakadályozása, felderítése és a cselekmény megszakítása, valamint az elkövetők felelősségre vonása.
 
 (4) A jogosultsági nyilvántartás vezetésének a célja az igénybevételre jogosult szerv, a hozzáférésre felhatalmazott személy, valamint a központi szervnek az arcképelemző rendszer működtetésére jogosult tagja arckép profil nyilvántartáshoz való hozzáféréséhez szükséges adatainak tárolása, valamint az adatkezelés jogszerűsége ellenőrzésének biztosítása.
@@ -257,6 +258,8 @@ személyazonosságának megállapítása, valamint ellenőrzése érdekében.
 (4) A 3. § (3) bekezdés s) pontjában meghatározott célból jogosult az e-közigazgatásért felelős miniszter az általa rögzített arcképmás felhasználásával a beteg személyazonossága ellenőrzésének támogatása érdekében a 12/B. § szerinti automatizált összehasonlítást igénybe venni.
 
 (5) A 3. § (3) bekezdés u) pontjában meghatározott célból jogosult a digitális államról és a digitális szolgáltatások nyújtásának egyes szabályairól szóló törvényben meghatározott digitális állampolgárság szolgáltató a felhasználói profil aktiválása során a személyazonosság-ellenőrzésének támogatása érdekében a 12/B. § szerinti automatizált összehasonlítást igénybe venni.
+
+9/B. § A SIRENE Iroda jogosult – a 3. § (3) bekezdés v) pontjában meghatározott célból – az arcképelemző tevékenységet végző szerv arcképelemző tevékenységét igénybe venni az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 4. cikk 15. pontja szerinti információs rendszerekben rendelkezésére álló arcképmások felhasználásával a 12/E. § szerinti összehasonlító ellenőrzés lefolytatása érdekében.
 
 ### III. Fejezet — ADATOK TOVÁBBÍTÁSA AZ IGÉNYBEVÉTELRE JOGOSULT SZERV RÉSZÉRE
 
@@ -499,6 +502,10 @@ személyazonosságának megállapítása, valamint ellenőrzése érdekében.
 - b) az arcképelemző tevékenységet végző szervet.
 
 (2) Felhatalmazást kap a személyiadat- és lakcímnyilvántartásért felelős miniszter, hogy rendeletben szabályozza az arcképelemző rendszer működtetésének részletes szabályait.
+
+#### 15/A. Az Európai Unió jogának való megfelelés
+
+22/A. § A 3. § (3) bekezdés v) pontja és a 9/B. § az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a határok és a vízumügy területén, továbbá a 767/2008/EK, az (EU) 2016/399, az (EU) 2017/2226, az (EU) 2018/1240, az (EU) 2018/1726 és az (EU) 2018/1861 európai parlamenti és tanácsi rendelet, valamint a 2004/512/EK és a 2008/633/IB tanácsi határozat módosításáról szóló, 2019. május 20-i (EU) 2019/817 európai parlamenti és tanácsi rendeletnek, valamint az uniós információs rendszerek közötti interoperabilitás kereteinek megállapításáról a rendőrségi és igazságügyi együttműködés, a menekültügy és a migráció területén, valamint az (EU) 2018/1726, az (EU) 2018/1862 és az (EU) 2019/816 rendelet módosításáról szóló, 2019. május 20-i (EU) 2019/818 európai parlamenti és tanácsi rendeletnek a végrehajtásához szükséges rendelkezéseket állapít meg.
 
 #### 16. Módosuló jogszabályok
 

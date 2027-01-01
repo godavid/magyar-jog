@@ -339,7 +339,7 @@ meghatározott adat.
 - c) külön törvény szerinti felderítési, nemzetbiztonsági védelmi és elhárítási, információszerzési, továbbá nemzetbiztonsági, iparbiztonsági, belső biztonsági és bűnmegelőzési ellenőrzési célból a nemzetbiztonsági szolgálatok,
 - d) a rendőrség nemzetközi bűnügyi együttműködési központja, illetve nemzetközi szerződésben adattovábbításra feljogosított szerv a más szervek részére történő adatszolgáltatás céljából,
 - e) az ügyészség a törvényességi felügyelet gyakorlása céljából,
-- f) a rendőrségről szóló törvényben meghatározott általános rendőrségi feladatok ellátására létrehozott szerv a rendőrségről szóló törvényben meghatározott határrendészeti feladatainak ellátása céljából, továbbá az ezzel kapcsolatos személyazonosság megállapítása céljából,
+- f) a rendőrségről szóló törvényben meghatározott általános rendőrségi feladatok ellátására létrehozott szerv a rendőrségről szóló törvényben meghatározott határrendészeti feladatainak ellátása, továbbá az ezzel kapcsolatos személyazonosság megállapítása, valamint az állampolgársági eljárásban biztosítandó rendőrségi vélemény és az idegenrendészeti eljáráshoz kapcsolódó szakhatósági feladatok ellátása céljából,
 - g) a rendőrségről szóló törvényben meghatározott belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv bűnüldözési feladatai ellátása céljából,
 - h) az általános rendőrségi feladatok ellátására létrehozott szerv a Rendőrségről szóló 1994. évi XXXIV. törvény (a továbbiakban: Rtv.) 1. § (2) bekezdés 15a. pont a) alpontjában meghatározott bűncselekmények megszakítása céljából,
 - i) a Nemzeti Információs Központ elemzés-értékelés, valamint hírigény teljesítése céljából,
@@ -377,6 +377,8 @@ közvetlen hozzáféréssel jogosult adatot átvenni a körözött személyek ny
 (9) A büntetés-végrehajtási szerv az ideiglenes befogadási eljárás során adategyeztetés céljából, a jogellenes fogvatartás lehetőségének kizárása érdekében jogosult az ideiglenes befogadási eljárás alatt adatot átvenni a körözött személyek nyilvántartásából.
 
 (10) A büntetés-végrehajtási szerv az elítélt vagy egyéb jogcímen fogvatartott befogadása, valamint az elítélt és az egyéb jogcímen fogvatartott kapcsolattartójának a büntetés-végrehajtási intézetbe történő beléptetéséhez szükséges azonosítási tevékenység céljából közvetlen hozzáféréssel jogosult adatot átvenni a körözött személyek nyilvántartásából a rejtett ellenőrzés és a célzott ellenőrzés céljából elrendelt körözés adatainak kivételével.
+
+(11) A kormányhivatal a mező- és erdőgazdasági hasznosítású földnek nem minősülő ingatlanok tulajdonjogának külföldi természetes személyek általi megszerzésére irányuló engedélyezési eljárásban az elfogatóparancs hatálya alatt állás ellenőrzése céljából közvetlen hozzáféréssel jogosult átvenni adatot a körözött személyek nyilvántartásából.
 
 #### 11. A nyilvántartásba történő adatrögzítés, a közvetlen hozzáféréssel történő adatátvétel, valamint a nyilvántartásból elektronikus úton, egyedi informatikai alkalmazás igénybevételével történő adatigénylés feltételei
 
@@ -685,7 +687,7 @@ felelős.
 
 19. § A körözési eljárás során a körözési eljárást lefolytató szerv által alkalmazott intézkedés elrendelése és végrehajtásának jogszerűsége miatti jogorvoslatra a rendőrségről szóló törvény jogorvoslatra vonatkozó rendelkezéseit kell alkalmazni.
 
-#### 20. Az eltűnt személyekre, illetve az ismeretlen személyazonosságú holttestekre, holttestrészekre, a bírósági végrehajtásban a kötelezettre vagy a kiadni rendelt gyermekre, továbbá gyermek tartása iránt indított perekben, a szülői felügyelettel kapcsolatos perekben, valamint a származási és a gondnoksági perekben az alperesre, az anyára, illetve a gyermekre vonatkozó különös körözési eljárási szabályok, a mintavételi eljárás rendje az ujj- és tenyérnyomat, valamint a DNS-profil nyilvántartásba vétele céljából
+#### 20. A körözési eljárások végrehajtására vonatkozó szabályok, a mintavételi eljárás rendje az ujj- és tenyérnyomat, valamint a DNS-profil nyilvántartásba vétele céljából
 
 20. § (1) A rendőrség a körözését rendelheti, valamint – eltűnt személy, azonosítandó holttest vagy holttestrész esetén – rendeli el
 
@@ -724,6 +726,14 @@ haladéktalanul tájékoztatni kell a körözés elrendeléséről a körözést
 (7) A rendőrség – a bírósági végrehajtó felhívására és erre vonatkozó, a körözés elrendelését tartalmazó intézkedésére – lefolytatja a körözési eljárást a bírósági végrehajtásban kötelezett vagy a kiadni rendelt gyermek tartózkodási helyének megállapítása érdekében.
 
 (8) A rendőrség – a bíróság felhívására és erre vonatkozó, a tartózkodási hely megállapítását kérő rendelkezésére – lefolytatja a körözési eljárást a gyermek tartása iránt indított perekben, a szülői felügyelettel kapcsolatos perekben, valamint a származási és a gondnoksági perekben az alperes, az anya, illetve a gyermek tartózkodási helyének megállapítása érdekében.
+
+(9) A rendőrség – a bíróság, az ügyészség, az NVVH, a nyomozó hatóság, valamint a szabálysértési hatóság felhívására és erre vonatkozó, a körözés elrendelését tartalmazó intézkedésére – lefolytatja a körözési eljárást a körözött személy felkutatása, tartózkodási helyének megállapítása érdekében.
+
+(10) A rendőrség – az idegenrendészeti hatóság felhívására és erre vonatkozó, a körözés elrendelését tartalmazó intézkedésére – lefolytatja a körözési eljárást a körözött személy felkutatása, tartózkodási helyének megállapítása érdekében.
+
+(11) A rendőrség – az egészségügyi államigazgatási szerv felhívására és erre vonatkozó, a körözés elrendelését tartalmazó intézkedésére – lefolytatja a körözési eljárást a körözött személy felkutatása, tartózkodási helyének vagy személyazonosságának megállapítása, valamint előállítása érdekében.
+
+(12) A rendőrség a büntetőeljárásról szóló 2017. évi XC. törvény (a továbbiakban: Be.) 268. § (1) bekezdés b) pontja alapján elrendelt körözés esetében – a büntetőeljárás jogerős befejezését követően – lefolytatja a körözési eljárást az ismeretlen helyen lévő dolog felkutatása, azonosítása érdekében.
 
 20/A. § (1) A 20. § szerint folytatott körözési eljárás során az általános közigazgatási rendtartásról szóló törvénynek (a továbbiakban: Ákr.)
 
@@ -830,7 +840,7 @@ vonatkozó rendelkezéseit megfelelően alkalmazni kell.
 - a) nem állapít meg, a szakértői nyilvántartó szerv erről haladéktalanul tájékoztatja a körözést elrendelő szervet és nyilvántartásba veszi a DNS-profilt,
 - b) megállapít, a szakértői nyilvántartó szerv erről haladéktalanul tájékoztatja a körözést elrendelő szervet.
 
-21. § (1) A rendőrség arról a kiskorúról, akinek eltűnését bejelentették, valamint arról, aki a szülői felügyelet vagy a gyámság, illetve a nevelőszülőknél vagy gyermekotthonban történő elhelyezése alól engedély nélkül kivonta magát, haladéktalanul tájékoztatja a gyámhatóságot.
+21. § (1) A rendőrség arról a kiskorúról, akinek eltűnését bejelentették, valamint arról, aki a szülői felügyelet vagy a gyámság, illetve a nevelőszülőknél vagy gyermekotthonban történő elhelyezése alól engedély nélkül kivonta magát, haladéktalanul tájékoztatja a gyámhatóságot, kivéve, ha a rendőrség a kiskorú felkutatására irányuló eljárást a gyámhatóság felhívására indítja meg.
 
 (2) Ha a rendőrség olyan tartalmú bejelentést kap, hogy a gyermekjóléti alapellátást, illetve gyermekvédelmi szakellátást nyújtó személy vagy intézmény által gondozott, vagy egyéb okból ellátásra befogadott gyermek engedély nélkül eltávozott a gondozási helyéről vagy oda a számára előírt időpontban nem tért vissza, a rendőrség a körözés elrendelésével egyidejűleg áttekinti a gyermek részére ellátást nyújtó intézmény és a törvényes képviselő által a felkutatás érdekében jogszabályban előírtak szerint megtett intézkedéseit.
 
@@ -872,15 +882,15 @@ vonatkozó rendelkezéseit megfelelően alkalmazni kell.
 
 (6) A körözési eljárást lefolytató szerv a (4) bekezdés alapján átvett személyes adatokat kizárólag az adatok átvételének az (1) bekezdés szerint meghatározott célja érdekében kezelheti. Bármilyen más célból való felhasználás csak az állományt kezelő tagállam előzetes engedélyével lehetséges. Ilyen engedély abban az esetben adható, ha az egyéb célokat szolgáló adatkezelés az adatátadással érintett adatállományt kezelő tagállam nemzeti joga szerint megengedett.
 
-26. § (1) A körözési eljárást lefolytató szerv a büntetőeljárásról szóló 2017. évi XC. törvény (a továbbiakban: Be.) 268. § (1) bekezdés c) és d) pontja alapján bűncselekmény elkövetésével gyanúsítható, illetve megalapozottan gyanúsítható személlyel összefüggésben elrendelt, valamint a Be. alapján kibocsátott elfogatóparancs alapján elrendelt körözés végrehajtása során
+26. § (1) A körözési eljárást lefolytató szerv a Be. 268. § (1) bekezdés c) és d) pontja alapján bűncselekmény elkövetésével gyanúsítható, illetve megalapozottan gyanúsítható személlyel összefüggésben elrendelt, valamint a Be. alapján kibocsátott elfogatóparancs alapján elrendelt körözés végrehajtása során
 
-- a) az Rtv. 27. §-a, 29–30. §-a, 32–33. §-a, 35/A. §-a, 38–41. §-a, 42. § (1) bekezdése, 46/B. §-a, 46/C. §-a, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
+- a) az Rtv. 27. §-a, 29–30. §-a, 32–33. §-a, 35/A. §-a, 38–40. §-a, 42. § (1) bekezdése, 46/B. §-a, 46/C. §-a, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
 - b) az Rtv. szerinti titkos információgyűjtést folytathat, illetve
 - c) nemzetközi körözést rendelhet el.
 
 (2) A körözési eljárást lefolytató szerv a Be. 268. § (1) bekezdés c) és d) pontja alapján tanúval összefüggésben elrendelt körözés végrehajtása során
 
-- a) az Rtv. 29–30. §-a, 32. §-a, 35/A. §-a, 39–41. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
+- a) az Rtv. 29–30. §-a, 32. §-a, 35/A. §-a, 39–40. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
 - b) az Rtv. szerinti titkos információgyűjtés során bírói engedélyhez nem kötött eszközt alkalmazhat, illetve
 - c) nemzetközi körözést rendelhet el.
 
@@ -892,7 +902,7 @@ vonatkozó rendelkezéseit megfelelően alkalmazni kell.
 
 (4) A körözési eljárást lefolytató szerv a szabálysértésekről, a szabálysértési eljárásról és a szabálysértési nyilvántartási rendszerről szóló 2012. évi II. törvény (a továbbiakban: Szabs. tv.) 117. §-a, 139. §-a és 178/B. §-a alapján elrendelt körözés végrehajtása során
 
-- a) az Rtv. 29–30. §-a, 32–33. §-a, 35/A. §-a, 38–41. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja, illetve
+- a) az Rtv. 29–30. §-a, 32–33. §-a, 35/A. §-a, 38–40. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja, illetve
 - b) nemzetközi körözést rendelhet el.
 
 (5) A körözési eljárást lefolytató szerv az európai vagy nemzetközi elfogatóparancs végrehajtása során
@@ -902,7 +912,7 @@ vonatkozó rendelkezéseit megfelelően alkalmazni kell.
 
 27. § (1) A körözési eljárást lefolytató szerv az idegenrendészeti hatóság által elrendelt körözés végrehajtása során
 
-- a) az Rtv. 29. §-a, 30. §-a, 32–33. §-a, 35/A. §-a, 35/B. §-a, 38–41. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
+- a) az Rtv. 29. §-a, 30. §-a, 32–33. §-a, 35/A. §-a, 35/B. §-a, 38–40. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
 - b) az Rtv. szerinti titkos információgyűjtést folytathat, illetve
 - c) nemzetközi körözést rendelhet el.
 
@@ -918,26 +928,26 @@ vonatkozó rendelkezéseit megfelelően alkalmazni kell.
 
 (4) A körözési eljárást lefolytató szerv a bírósági végrehajtásról szóló 1994. évi LIII. törvény 180/A. § (6) bekezdése alapján elrendelt körözés végrehajtása során
 
-- a) az Rtv. 29–30. §-a, 32. §-a, 33. §-a, 35/A. §-a, 39–41. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja, illetve
+- a) az Rtv. 29–30. §-a, 32. §-a, 33. §-a, 35/A. §-a, 39–40. §-a, 42. § (1) bekezdése, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja, illetve
 - b) nemzetközi körözést rendelhet el.
 
 (5) A körözési eljárást lefolytató szerv a nem a 26. § (5) bekezdése szerinti nemzetközi körözés végrehajtása során
 
-- a) az Rtv. 29–30. §-a, 32–33. §-a, 35/A. §-a, 35/B. §-a, 38–41. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
+- a) az Rtv. 29–30. §-a, 32–33. §-a, 35/A. §-a, 35/B. §-a, 38–40. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
 - b) nemzetközi körözést rendelhet el.
 
-28. § (1) A körözési eljárást lefolytató szerv az eltűnt személy bejelentés alapján, valamint az Eütv. 9/A. §-a alapján elrendelt körözés végrehajtása során
+28. § (1) A körözési eljárást lefolytató szerv az eltűnt személy bejelentés alapján elrendelt körözése, valamint az Eütv. 9/A. §-a alapján elrendelt körözés végrehajtása során
 
-- a) az Rtv. 27. §-a, 29–30. §-a, 32. §-a, 35/A. §-a, 35/B. §-a, 41. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint a 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
+- a) az Rtv. 27. §-a, 29–30. §-a, 32. §-a, az ott meghatározott személy esetében a 33. § (2) bekezdés d) és h) pontja, 35/A. §-a, 35/B. §-a, eltűnt személy esetén 39. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint a 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja,
 - b) az Rtv. szerinti titkos információgyűjtést folytathat, illetve
 - c) nemzetközi körözést rendelhet el.
 
 (2) A körözési eljárást lefolytató szerv az ismeretlen személyazonosságú holttest, holttestrész azonosítása érdekében elrendelt körözés végrehajtása során
 
-- a) az Rtv. 30. §-a, 32. §-a, 39–41. §-a és 42. § (1) bekezdése szerinti intézkedést alkalmazhatja, illetve
+- a) az Rtv. 30. §-a, 32. §-a, 39–40. §-a és 42. § (1) bekezdése szerinti intézkedést alkalmazhatja, illetve
 - b) nemzetközi körözést rendelhet el.
 
-(3) Az ismeretlen személyazonosságú holttest, holttestrész nemzetközi körözése végrehajtása során a körözési eljárást lefolytató szerv az Rtv. 27. §-a, 29–30. §-a, 32. §-a, 35/A. §-a, 35/B. §-a, 39–41. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint a 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja.
+(3) Az ismeretlen személyazonosságú holttest, holttestrész nemzetközi körözése végrehajtása során a körözési eljárást lefolytató szerv az Rtv. 27. §-a, 29–30. §-a, 32. §-a, 35/A. §-a, 35/B. §-a, 39–40. §-a, 42. § (1) bekezdése, 58. § (1) bekezdés e) pontja, valamint a 91/C. § (1) és (2) bekezdése szerinti intézkedést alkalmazhatja.
 
 28/A. § (1) Eltűnés miatt elrendelt körözés esetén – amennyiben a rendelkezésre álló információk azt szükségessé teszik vagy indokolják – az eltűnt személy által eltűnését követően feltételezhetően használt vagy birtokában lévő jármű körözése az eltűnési ügyben körözést elrendelő szerv által elrendelhető az eltűnt személy hollétének megállapítása céljából.
 
