@@ -3,5 +3,18 @@
     "datum": "2026-12-30",
     "verzio": 0,
     "sha": "d20bf9168d552299a112e8a87a3ddfcf2979c428"
+  },
+  {
+    "datum": "2026-12-31",
+    "verzio": 2,
+    "sha": "de031b11731afe1ea3508815e77b87b6e4b21544",
+    "modositok": [
+      "2010. évi CXXX. törvény"
+    ]
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 3,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47"
   }
 ]

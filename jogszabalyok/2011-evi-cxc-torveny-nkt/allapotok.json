@@ -458,5 +458,39 @@
     "datum": "2026-10-24",
     "verzio": 92,
     "sha": "3b23e89e5770d797fdb39332aa31dd46151d64a7"
+  },
+  {
+    "datum": "2026-12-30",
+    "verzio": 94,
+    "sha": "3e09b32cfbb4bfbeba327ff62cea7ba261d38ad4",
+    "modositok": [
+      "2016. évi LXXX. törvény",
+      "2025. évi LVII. törvény",
+      "2026. évi CXVIII. törvény"
+    ]
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 93,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2013. évi LV. törvény",
+      "2014. évi CV. törvény",
+      "2016. évi LXXX. törvény",
+      "2016. évi CXXVI. törvény",
+      "2017. évi LXX. törvény",
+      "2019. évi XXXVI. törvény",
+      "2019. évi LXX. törvény",
+      "2020. évi LXXXVII. törvény",
+      "2021. évi LII. törvény",
+      "2023. évi LII. törvény",
+      "2024. évi XXV. törvény",
+      "2024. évi LXXVII. törvény",
+      "2025. évi XXXIV. törvény",
+      "2025. évi CXIX. törvény",
+      "2026. évi LXXXIX. törvény",
+      "2026. évi CX. törvény",
+      "2026. évi CXVIII. törvény"
+    ]
   }
 ]

@@ -13,5 +13,13 @@
     "datum": "2022-05-25",
     "verzio": 3,
     "sha": "87869d1ea67e06d745b7005ad5e1eba0d73170ca"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 4,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2026. évi CX. törvény"
+    ]
   }
 ]

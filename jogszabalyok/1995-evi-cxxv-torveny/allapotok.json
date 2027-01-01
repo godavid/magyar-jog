@@ -358,5 +358,21 @@
     "datum": "2026-11-20",
     "verzio": 96,
     "sha": "4bdf6acd6072060b10182312ba8f87c3fbdea8c8"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 86,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2002. évi I. törvény",
+      "2010. évi CXLVII. törvény",
+      "2011. évi CCVII. törvény",
+      "2017. évi XC. törvény",
+      "2021. évi CXLII. törvény",
+      "2022. évi IV. törvény",
+      "2025. évi CXXVII. törvény",
+      "2026. évi XLVI. törvény",
+      "2026. évi CXIV. törvény"
+    ]
   }
 ]

@@ -143,5 +143,14 @@
     "datum": "2026-07-11",
     "verzio": 28,
     "sha": "707c26996d0bba64d7cd906a5da362034d8b5b71"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 30,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2010. évi CXXX. törvény",
+      "2026. évi CVII. törvény"
+    ]
   }
 ]

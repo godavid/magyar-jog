@@ -178,5 +178,20 @@
       "2024. évi XCI. törvény",
       "2026. évi CVII. törvény"
     ]
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 35,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2019. évi LXVIII. törvény",
+      "2020. évi CXIV. törvény",
+      "2023. évi XLI. törvény",
+      "2023. évi LXXXV. törvény",
+      "2024. évi XCI. törvény",
+      "2026. évi LXXIX. törvény",
+      "2026. évi CI. törvény",
+      "2026. évi CVII. törvény"
+    ]
   }
 ]

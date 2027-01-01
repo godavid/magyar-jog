@@ -28,5 +28,15 @@
     "datum": "2025-12-17",
     "verzio": 8,
     "sha": "b06dc9a42acc779be45640eba6fb7ba2da39ba48"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 9,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2025. évi LVII. törvény",
+      "2025. évi XCV. törvény",
+      "2026. évi CI. törvény"
+    ]
   }
 ]

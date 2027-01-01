@@ -768,5 +768,43 @@
     "datum": "2026-12-01",
     "verzio": 231,
     "sha": "0851758390386fd825060eba9406931cc8c75790"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 232,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "1997. évi CV. törvény",
+      "2004. évi CI. törvény",
+      "2007. évi XC. törvény",
+      "2007. évi CXXVI. törvény",
+      "2008. évi LXXXI. törvény",
+      "2009. évi LXXVII. törvény",
+      "2009. évi CXVI. törvény",
+      "2010. évi CXXIII. törvény",
+      "2011. évi CLVI. törvény",
+      "2012. évi CLXXVIII. törvény",
+      "2014. évi LXXIV. törvény",
+      "2019. évi LXVIII. törvény",
+      "2019. évi LXXIII. törvény",
+      "2020. évi CXVIII. törvény",
+      "2021. évi XXXIV. törvény",
+      "2021. évi CXXXIII. törvény",
+      "2022. évi XXIV. törvény",
+      "2022. évi XLV. törvény",
+      "2023. évi XLI. törvény",
+      "2023. évi LIX. törvény",
+      "2023. évi LXX. törvény",
+      "2024. évi XCI. törvény",
+      "2025. évi LIV. törvény",
+      "2025. évi LXXXIII. törvény",
+      "2026. évi XIV. törvény",
+      "2026. évi XLVI. törvény",
+      "2026. évi LXXVI. törvény",
+      "2026. évi LXXVII. törvény",
+      "2026. évi LXXX. törvény",
+      "2026. évi CI. törvény",
+      "2026. évi CXIV. törvény"
+    ]
   }
 ]

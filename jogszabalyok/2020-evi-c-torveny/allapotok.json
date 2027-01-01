@@ -102,5 +102,19 @@
       "2023. évi LXX. törvény",
       "2026. évi CV. törvény"
     ]
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 20,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2022. évi LXXIII. törvény",
+      "2023. évi XIX. törvény",
+      "2023. évi LIII. törvény",
+      "2023. évi XCI. törvény",
+      "2024. évi XXIX. törvény",
+      "2026. évi CVI. törvény",
+      "2026. évi CXVII. törvény"
+    ]
   }
 ]

@@ -30093,6 +30093,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-ci-torveny",
+    "documentId": "2026-101-00-00",
+    "megjeloles": "2026. évi CI. törvény",
+    "cim": "a tudományos kutatóhálózattal kapcsolatos egyes törvények módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-cii-torveny",
     "documentId": "2026-102-00-00",
     "megjeloles": "2026. évi CII. törvény",
@@ -30128,6 +30135,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-cvi-torveny",
+    "documentId": "2026-106-00-00",
+    "megjeloles": "2026. évi CVI. törvény",
+    "cim": "az egészségügyi tevékenység végzésének egyes kérdéseiről szóló 2003. évi LXXXIV. törvény, valamint az egészségügyi szolgálati jogviszonyról szóló 2020. évi C. törvény módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-cvii-torveny",
     "documentId": "2026-107-00-00",
     "megjeloles": "2026. évi CVII. törvény",
@@ -30156,10 +30170,24 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-cxiii-torveny",
+    "documentId": "2026-113-00-00",
+    "megjeloles": "2026. évi CXIII. törvény",
+    "cim": "a fővárosi és megyei kormányhivatalokról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-cxiv-torveny",
     "documentId": "2026-114-00-00",
     "megjeloles": "2026. évi CXIV. törvény",
     "cim": "a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú, valamint egyes további törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxv-torveny",
+    "documentId": "2026-115-00-00",
+    "megjeloles": "2026. évi CXV. törvény",
+    "cim": "a Nemzeti Média- és Hírközlési Hatóság 2027. évi egységes költségvetéséről",
     "rovidites": null
   },
   {
@@ -30191,6 +30219,20 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-cxxii-torveny",
+    "documentId": "2026-122-00-00",
+    "megjeloles": "2026. évi CXXII. törvény",
+    "cim": "egyes, a fenntartható finanszírozással és a vállalati társadalmi felelősségvállalás szabályaival kapcsolatos törvények módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-cxxiv-torveny",
+    "documentId": "2026-124-00-00",
+    "megjeloles": "2026. évi CXXIV. törvény",
+    "cim": "a csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény, illetve egyes kapcsolódó törvények módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-i-torveny",
     "documentId": "2026-1-00-00",
     "megjeloles": "2026. évi I. törvény",
@@ -30202,6 +30244,13 @@
     "documentId": "2026-2-00-00",
     "megjeloles": "2026. évi II. törvény",
     "cim": "hazánk nemzetbiztonsági érdekei védelmében a szokatlan mennyiségű, Magyarország területén szállított készpénz és aranyrudak kapcsán szükséges intézkedésekről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-iii-torveny",
+    "documentId": "2026-3-00-00",
+    "megjeloles": "2026. évi III. törvény",
+    "cim": "a Kormány és a Magyar Kereskedelmi és Iparkamara között kötött együttműködési megállapodásból eredő feladatok teljesítéséről",
     "rovidites": null
   },
   {
@@ -30324,6 +30373,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-lxix-torveny",
+    "documentId": "2026-69-00-00",
+    "megjeloles": "2026. évi LXIX. törvény",
+    "cim": "a cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény és a civil szervezetek bírósági nyilvántartásáról és az ezzel összefüggő eljárási szabályokról szóló 2011. évi CLXXXI. törvény módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-lxv-torveny",
     "documentId": "2026-65-00-00",
     "megjeloles": "2026. évi LXV. törvény",
@@ -30387,6 +30443,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-lxxix-torveny",
+    "documentId": "2026-79-00-00",
+    "megjeloles": "2026. évi LXXIX. törvény",
+    "cim": "egyes törvényeknek a vállalatok adózásával kapcsolatos módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-lxxv-torveny",
     "documentId": "2026-75-00-00",
     "megjeloles": "2026. évi LXXV. törvény",
@@ -30398,6 +30461,20 @@
     "documentId": "2026-76-00-00",
     "megjeloles": "2026. évi LXXVI. törvény",
     "cim": "a kisadózó egyéni vállalkozók tételes adójáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lxxvii-torveny",
+    "documentId": "2026-77-00-00",
+    "megjeloles": "2026. évi LXXVII. törvény",
+    "cim": "egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lxxviii-torveny",
+    "documentId": "2026-78-00-00",
+    "megjeloles": "2026. évi LXXVIII. törvény",
+    "cim": "egyes törvényeknek az alacsony összegű nyugellátások és egyes más ellátások emelésével összefüggő módosításáról",
     "rovidites": null
   },
   {
@@ -30419,6 +30496,13 @@
     "documentId": "2026-82-00-00",
     "megjeloles": "2026. évi LXXXII. törvény",
     "cim": "a kereskedelemről szóló 2005. évi CLXIV. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-lxxxiii-torveny",
+    "documentId": "2026-83-00-00",
+    "megjeloles": "2026. évi LXXXIII. törvény",
+    "cim": "a gazdasági kamarákról szóló 1999. évi CXXI. törvény módosításáról",
     "rovidites": null
   },
   {
@@ -30499,6 +30583,13 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-xc-torveny",
+    "documentId": "2026-90-00-00",
+    "megjeloles": "2026. évi XC. törvény",
+    "cim": "Magyarország 2027. évi központi költségvetéséről",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-xci-torveny",
     "documentId": "2026-91-00-00",
     "megjeloles": "2026. évi XCI. törvény",
@@ -30513,10 +30604,31 @@
     "rovidites": null
   },
   {
+    "slug": "2026-evi-xciii-torveny",
+    "documentId": "2026-93-00-00",
+    "megjeloles": "2026. évi XCIII. törvény",
+    "cim": "az Európai Ügyészséghez való csatlakozással összefüggésben az ügyészségi és a bírósági szervezetet, valamint jogállást érintő törvények módosításáról",
+    "rovidites": null
+  },
+  {
     "slug": "2026-evi-xcv-torveny",
     "documentId": "2026-95-00-00",
     "megjeloles": "2026. évi XCV. törvény",
     "cim": "a Nemzeti Média- és Hírközlési Hatóság 2026. évi egységes költségvetéséről szóló 2025. évi CXV. törvény módosításáról",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xcvi-torveny",
+    "documentId": "2026-96-00-00",
+    "megjeloles": "2026. évi XCVI. törvény",
+    "cim": "a Független Közmédia Testület 2027. évi egységes költségvetéséről",
+    "rovidites": null
+  },
+  {
+    "slug": "2026-evi-xcvii-torveny",
+    "documentId": "2026-97-00-00",
+    "megjeloles": "2026. évi XCVII. törvény",
+    "cim": "a tisztességtelen piaci magatartás és a versenykorlátozás tilalmáról szóló 1996. évi LVII. törvény módosításáról",
     "rovidites": null
   },
   {

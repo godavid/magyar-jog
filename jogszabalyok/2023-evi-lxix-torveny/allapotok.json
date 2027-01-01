@@ -23,5 +23,14 @@
     "datum": "2025-10-28",
     "verzio": 4,
     "sha": "605c2b6e28654e341ed422b815949b18768893d9"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 6,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2024. évi XCI. törvény",
+      "2026. évi CI. törvény"
+    ]
   }
 ]

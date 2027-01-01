@@ -233,5 +233,13 @@
     "datum": "2026-05-14",
     "verzio": 47,
     "sha": "1a8a5052087fa52c22b23a55d088b7fe11a43732"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 48,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2026. évi LXXIX. törvény"
+    ]
   }
 ]

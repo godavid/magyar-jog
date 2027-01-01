@@ -311,5 +311,14 @@
       "2026. évi XXXVII. törvény",
       "2026. évi CVIII. törvény"
     ]
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 60,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2023. évi XL. törvény",
+      "2026. évi CXIV. törvény"
+    ]
   }
 ]

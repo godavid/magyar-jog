@@ -68,5 +68,15 @@
     "datum": "2025-08-01",
     "verzio": 26,
     "sha": "23c431d6cca3e7adf48b772e521282b531090249"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 27,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2006. évi CIX. törvény",
+      "2013. évi CXXXIII. törvény",
+      "2026. évi CX. törvény"
+    ]
   }
 ]

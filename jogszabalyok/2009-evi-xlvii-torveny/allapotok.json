@@ -333,5 +333,13 @@
     "datum": "2026-10-24",
     "verzio": 73,
     "sha": "3b23e89e5770d797fdb39332aa31dd46151d64a7"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 66,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2021. évi CXLII. törvény"
+    ]
   }
 ]

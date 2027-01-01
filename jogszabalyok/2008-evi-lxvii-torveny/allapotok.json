@@ -153,5 +153,15 @@
     "datum": "2026-01-01",
     "verzio": 35,
     "sha": "0dbc837346ba393025b8873580baa6c877b7d4db"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 37,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2023. évi LIX. törvény",
+      "2026. évi LXXIX. törvény",
+      "2026. évi LXXX. törvény"
+    ]
   }
 ]

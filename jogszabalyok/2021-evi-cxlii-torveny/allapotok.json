@@ -38,5 +38,17 @@
     "datum": "2023-01-01",
     "verzio": 8,
     "sha": "f916a593dac26e8ec1ca0cacae3d83d09c830cd5"
+  },
+  {
+    "datum": "2027-01-01",
+    "verzio": 9,
+    "sha": "88d5e32873fa466809ef6d19b53162514d33ad47",
+    "modositok": [
+      "2010. évi CXXX. törvény",
+      "2022. évi IV. törvény",
+      "2023. évi XC. törvény",
+      "2024. évi LXXXIV. törvény",
+      "2026. évi XLVI. törvény"
+    ]
   }
 ]
