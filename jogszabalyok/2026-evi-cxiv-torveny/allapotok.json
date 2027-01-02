@@ -17,5 +17,13 @@
     "datum": "2027-01-01",
     "verzio": 3,
     "sha": "88d5e32873fa466809ef6d19b53162514d33ad47"
+  },
+  {
+    "datum": "2027-01-02",
+    "verzio": 4,
+    "sha": "b2f1b33ccacd5d16dbfd275697c93e0fc4c99583",
+    "modositok": [
+      "2010. évi CXXX. törvény"
+    ]
   }
 ]
