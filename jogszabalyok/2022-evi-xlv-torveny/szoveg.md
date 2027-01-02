@@ -122,17 +122,7 @@ egyes adótörvények módosításáról
 
 #### 52. §
 
-53. § Hatályát veszti az Áfa tv.
-
-- 1.
-- 2.
-- 3.
-- 4.
-- 5. 142. § (9) bekezdése,
-- 6.
-- 7.
-- 8.
-- 9. 6/C. számú melléklete.
+#### 53. §
 
 #### 7. A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása
 

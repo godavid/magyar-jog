@@ -42,39 +42,7 @@ az Európai Unió kiberrezilienciáról szóló rendeletének magyarországi vé
 
 #### 15. §
 
-16. § A Kiberbiztonsági tv.
-
-- 1.
-- 2.
-- 3.
-- 4.
-- 5.
-- 6.
-- 7.
-- 8.
-- 9.
-- 10.
-- 11.
-- 12.
-- 13.
-- 14.
-- 15. 30. § (6) bekezdés b) pontjában a „cégbíróságnál” szövegrész helyébe a „bíróságnál” szöveg,
-- 16.
-- 17.
-- 18.
-- 19.
-- 20.
-- 21.
-- 22.
-- 23.
-- 24.
-- 25.
-- 26.
-- 27.
-- 28.
-- 29.
-
-lép.
+#### 16. §
 
 #### 17. §
 

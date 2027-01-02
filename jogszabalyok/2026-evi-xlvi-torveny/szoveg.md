@@ -38,9 +38,7 @@ egyes törvényeknek a rendészeti feladatellátás racionalizálásával össze
 
 #### 11. §
 
-12. § A Rendőrségről szóló 1994. évi XXXIV. törvény III. Fejezete a következő 10/F. §-sal egészül ki:
-
-„10/F. § A rendőrség az 1. § (2) bekezdés 15a. pontjában felsorolt bűncselekmények megelőzésével és felderítésével kapcsolatos feladatai ellátása céljából jogosult a közös személyazonosítóadat-tárban (a továbbiakban: CIR) tárolt adatok lekérdezésére az (EU) 2019/817 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében foglaltaknak megfelelően.”
+#### 12. §
 
 #### 13. §
 
@@ -76,14 +74,7 @@ egyes törvényeknek a rendészeti feladatellátás racionalizálásával össze
 
 #### 25. §
 
-26. § Hatályát veszti a nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény
-
-- a)
-- b)
-- c)
-- d)
-- e)
-- f) 76/J. §-a.
+#### 26. §
 
 #### 10. Az egészségügyi és a hozzájuk kapcsolódó személyes adatok kezeléséről és védelméről szóló 1997. évi XLVII. törvény módosítása
 
@@ -243,34 +234,11 @@ egyes törvényeknek a rendészeti feladatellátás racionalizálásával össze
 
 #### 77. §
 
-78. § (1)
-
-(2)
-
-(3) Az Országgyűlésről szóló 2012. évi XXXVI. törvény 146. § (5) bekezdése helyébe a következő rendelkezés lép:
-
-„(5) Az I–III. Fejezet, a 11. alcím, a 13. alcím, a 14/A–16. alcím, a 44. §, a 18–19. alcím, a IV–V/A. Fejezet, a VI/A. Fejezet, az 50. alcím, a 145. § (1)–(3), (9), (11), (12) és (16) bekezdése, a 145/I. §, valamint a 145/K. § az Alaptörvény 5. cikk (4) és (7) bekezdése alapján a jelen lévő országgyűlési képviselők kétharmadának szavazatával elfogadandó házszabályi rendelkezésnek minősül.”
+#### 78. §
 
 #### 79. §
 
-80. § Hatályát veszti az Országgyűlésről szóló 2012. évi XXXVI. törvény
-
-- a)
-- b)
-- c)
-- d)
-- e)
-- f)
-- g)
-- h)
-- i)
-- j)
-- k)
-- l)
-- m)
-- n)
-- o) 145/J. §-a,
-- p)
+#### 80. §
 
 #### 38. A Büntető Törvénykönyvről szóló 2012. évi C. törvény módosítása
 
@@ -458,7 +426,7 @@ egyes törvényeknek a rendészeti feladatellátás racionalizálásával össze
 
 #### 68. A határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény módosítása
 
-143. § Nem lép hatályba a határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény 1. §-a.
+#### 143. §
 
 #### 69. A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása
 

@@ -24,98 +24,37 @@ egyes oktatási és gyermekügyi tárgyú törvények módosításáról
 
 #### 2. A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és katonai felsőoktatásról szóló 2011. évi CXXXII. törvény módosítása
 
-2. § A Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és katonai felsőoktatásról szóló 2011. évi CXXXII. törvény 5. alcíme a következő 57/B. és 57/C. §-sal egészül ki:
+#### 2. §
 
-„57/B. § (1) A 39/A. §-ban meghatározott pedagógusképzés, valamint bölcsészettudomány képzési területi képzési és kimeneti követelmények alapján folytatott képzések (a továbbiakban e § alkalmazásában: képzések) 2027. január 1-jétől nem indíthatók. A folyamatban lévő képzések az Egyetemen a 2026/2027. tanév végéig folytathatók, ezt követően a képzések 2027. július 31. napjával megszűnnek, a megkezdett képzések az Egyetem, a (6) bekezdés szerinti állami egyetem (a továbbiakban: átvevő egyetem) és az Egyetem, illetve az átvevő egyetem fenntartói közötti megállapodás alapján az átvevő egyetemen folytathatók.
-
-(2) Az oktatási hivatal 2027. augusztus 1. napjával hivatalból törli a képzéseket.
-
-(3) A (2) bekezdés alapján törölt képzések hallgatóinak hallgatói jogviszonya 2027. július 31. napjával megszűnik, és megkezdett tanulmányaikat az átvevő egyetemen 2027. augusztus 1. napján e törvény erejénél fogva létrejövő hallgatói jogviszony keretében az Egyetemen közszolgálati ösztöndíjjal támogatott képzésben folytatott tanulmányok esetén azonos szakon, illetve szakpárban, továbbá azonos képzési helyen, illetve a hallgató választása szerint az egyetem valamely más képzési helyén, továbbá azonos nyelven, valamint azonos munkarendben folytatják azzal, hogy tanulmányaikat folyamatosnak kell tekinteni.
-
-(4) Az Egyetem (2) bekezdés szerint törölt szakjainak volt hallgatói tanulmányaikat az Nftv. 15. § (1) bekezdésétől eltérően a pedagógusképzés, vagy a bölcsészettudomány képzési területhez tartozó szakjuknak az arra irányadó miniszteri rendeletnek vagy közleménynek a hallgatói jogviszonyuk létesítésekor hatályos képzési és kimeneti követelményeinek és az átvevő egyetem tantervének megfelelően folytatják.
-
-(5) A (4) bekezdéstől eltérően az Egyetem természettudomány–környezettan tanár szakos hallgatói részére az átvevő egyetem mintatantervet készít.
-
-(6) Az Egyetem, az átvevő egyetem és fenntartóik megállapodást kötnek. A megállapodásban rendezni kell különösen a hallgatókra, a vagyoni, pénzügyi viszonyokra, a volt hallgatói jogviszonyt érintő egyéb kérdésekre, a hallgatók kollégiumi, diákotthoni vagy egyéb szálláshelyi megállapodáson alapuló elhelyezésére, a (8) bekezdés szerinti újabb képzési jogviszony létesítésére és a kreditelismerésre vonatkozó szabályokat. Az átvevő egyetem biztosítja, hogy érdemi támogatást nyújt azon hallgatóknak, akik számára a (7) bekezdés szerinti ösztöndíj megszűnése az új hallgatói jogviszonyuk fenntartását veszélyezteti. Az átvevő egyetem az Egyetemen megszerzett krediteket belső szabályai szerint ismeri el, kivéve, ha a megállapodás a hallgatók számára a kreditelismerés tekintetében – a tanulmányok folyamatosságának biztosítása érdekében – az átvevő egyetem belső szabályzataiban foglalt rendelkezéseknél kedvezőbb szabályokat állapít meg.
-
-(7) Az Egyetem osztatlan tanárképzésében, óvodapedagógus alapképzésében vagy tanító alapképzésében részt vevő közszolgálati ösztöndíjas hallgató részére az érintett szakokon az e törvény alapján biztosított feltételek, így különösen a 39/A. § (5) bekezdése szerinti lehetőség, továbbá a Nemeskürty-ösztöndíj 2027. július 31-ig biztosíthatók.
-
-(8) A (2) bekezdés szerint törlendő osztatlan tanárszakok volt hallgatói az átvevő egyetemmel további képzési jogviszonyt létesítését kérhetik a központi felvételi eljáráson kívül az osztatlan tanárszakkal párhuzamosan felvett, a tanárszak szakterülete szerinti alapképzési szakra. Az újabb képzési jogviszony létesítéséről a megszerzett kreditek figyelembevételével az átvevő egyetem dönt. Ez a rendelkezés a hallgatónak az Egyetemmel korábban létrejött, a tanárszak szakterülete szerinti alapképzési szakos képzési jogviszonyát nem érinti, a képzést a hallgató az átvevő egyetemen a (4) bekezdés szerinti módon folytatja, az Nftv. 49. § (7) bekezdését azonban nem kell alkalmazni.
-
-(9) Az Egyetem volt hallgatói képzésüket állami ösztöndíjas képzésben folytatják, e tanulmányok idejét, de legfeljebb annyi félévet nem kell a támogatási idő számításakor az Nftv. 47. § (6) bekezdése szerinti módon figyelembe venni, ahány féléve a hallgatónak a közszolgálati ösztöndíjjal támogatott időből még rendelkezésére állt az Egyetemmel fennálló hallgatói jogviszonya megszűnésekor. Ez a rendelkezés az Nftv. 48. § (2) bekezdése szerinti önköltséges képzésre történő átsorolás lehetőségét nem érinti.
-
-(10) Az Egyetem volt közszolgálati ösztöndíjas hallgatói mentesülnek a közszolgálati ösztöndíjas szerződésben vállalt kötelezettségeik alól.
-
-(11) Ha a hallgató az átvevő egyetemtől eltérő felsőoktatási intézményben kívánja folytatni tanulmányait és ez a felsőoktatási intézmény átvételi szándékáról 2027. február 28. napjáig nyilatkozik, akkor hallgatói jogviszonya 2027. augusztus 1-jével az átvevő egyetemtől eltérő felsőoktatási intézménnyel jön létre, tanulmányaira a (4) és a (9) bekezdés rendelkezéseit kell alkalmazni.
-
-(12) E § rendelkezései nem érintik a képzések hallgatóinak az Egyetemmel fennálló további képzési jogviszonyát.
-
-57/C. § E törvénynek az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvény 3. §-ával hatályon kívül helyezett VII/A. Fejezetét a 2027. január 1-jén folyamatban lévő képzésekre és eljárásokra a hatályvesztését követően is alkalmazni kell.”
-
-3. § Hatályát veszti a Nemzeti Közszolgálati Egyetemről, valamint a közigazgatási, rendészeti és katonai felsőoktatásról szóló 2011. évi CXXXII. törvény VII/A. Fejezete.
+#### 3. §
 
 #### 3. A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosítása
 
 #### 4. §
 
-5. § Az Nkt. 5. §-a a következő (6) bekezdéssel egészül ki:
+#### 5. §
 
-„(6) A Nat és a kerettantervek olyan módosítása, amely a tanulmányok időtartamát és az adott pedagógiai szakasz teljes tanítási időkeretét nem érinti, és kizárólag a kötelező tananyag vagy a tanuló számára előírt egyéb követelmények csökkentésére, a nevelés-oktatás megszervezésére, a tanítási idő felhasználására, a tanítási órák időtartamára, a tantárgyi vagy tantárgyközi blokkok, projektfoglalkozások, téma- vagy projektnapok alkalmazására, valamint az egyes tanítási formák időbeli elosztására vonatkozik, a jóváhagyást, illetve az elfogadást követő tanévtől valamennyi érintett évfolyamon bevezethető.”
-
-6. § Az Nkt. 6. § (4a) bekezdése helyébe a következő rendelkezés lép:
-
-„(4a) Új érettségi vizsgatárgyat, vagy az érettségi vizsgatárgy új vizsgaszintjének vizsgakövetelményeit felmenő rendszerben kell bevezetni. Az érettségi vizsgatárgy vizsgakövetelményeinek érdemi megváltoztatására irányuló rendelkezést, ha a változás eredményeként a vizsgatárgy tartalmi követelménye a számonkérhető ismeretek körének szűkítésével és a megmaradó követelmények tartalmának bővítése és teljesítésük elvárt szintjének emelése nélkül csökken, az érettségi vizsgára jelentkezés előtt legalább egy évvel kell kiadni. Egyéb esetben az érettségi vizsgatárgy vizsgakövetelményeinek érdemi megváltoztatására irányuló rendelkezést az érettségi vizsgára jelentkezés előtt legalább két évvel kell kiadni.”
+#### 6. §
 
 #### 7. §
 
 #### 8. §
 
-9. § Az Nkt. 26. §-a a következő (5a) bekezdéssel egészül ki:
+#### 9. §
 
-„(5a) A pedagógiai program olyan módosítása, amely a tanulmányok időtartamát és az adott pedagógiai szakasz teljes tanítási időkeretét nem érinti, és kizárólag a kötelező tananyag vagy a tanuló számára előírt egyéb követelmények csökkentésére, a nevelés-oktatás megszervezésére, a tanítási idő felhasználására, a tanítási órák időtartamára, a tantárgyi vagy tantárgyközi blokkok, projektfoglalkozások, téma- vagy projektnapok alkalmazására, valamint az egyes tanítási formák időbeli elosztására vonatkozik, a jóváhagyást követő tanévtől valamennyi érintett évfolyamon bevezethető.”
-
-10. § (1) Az Nkt. 38. §-a a következő (2a) bekezdéssel egészül ki:
-
-„(2a) Ha a 37. § (3) bekezdés b) pontja szerinti eljárás a tankötelezettség megkezdésével vagy megkezdésének elhalasztásával kapcsolatos érdeksérelem miatt indult, a fenntartó a döntés meghozatala előtt beszerzi a pedagógiai szakszolgálat véleményét.”
+10. § (1)
 
 (2)
 
-11. § (1) Az Nkt. 45. § (2) és (2a) bekezdése helyébe a következő rendelkezések lépnek:
+11. § (1)
 
-„(2) A gyermek abban az évben, amelynek augusztus 31. napjáig a hatodik életévét betölti, tankötelessé válik. A tankötelezettség teljesítése a tanév első tanítási napján kezdődik.
+(2)
 
-(2a) Ha a gyermek iskolai tanulmányok megkezdéséhez szükséges fejlettsége ezt indokolja, a – (4) bekezdés a) pont ab) alpontjában szereplő eset kivételével – pedagógiai szakszolgálat szakértői bizottságának szakértői véleménye alapján a gyermek további egy nevelési évig óvodai nevelésben vesz részt.”
-
-(2) Az Nkt. 45. §-a a következő (2b) és (2c) bekezdéssel egészül ki:
-
-„(2b) Ha a szakértői bizottság azért javasolja a gyermek további egy nevelési évig óvodai nevelésben való részvételét, mert a gyermek sajátos nevelési igényű, vagy beilleszkedési, tanulási, magatartási nehézséggel küzd, akkor a gyermek számára az óvoda a szakértői bizottság által javasolt fejlesztéseken túl, a tankötelezettség teljesítésének megkezdéséhez szükséges értelmi, testi, lelki és szociális érettség elérésére irányuló, az óvodai nevelés időkeretébe ágyazott célzott foglalkozásokat biztosít.
-
-(2c) Ha a gyermek az iskolai tanulmányok megkezdéséhez szükséges fejlettséget korábban eléri, az óvodapedagógus és a szülő egyetértésével az óvoda igazgatója – ideértve a tagintézmény-igazgatót is –, engedélyezheti, hogy a gyermek hatéves kora előtt megkezdje tankötelezettségének teljesítését. Abban az esetben, ha a gyermek az adott naptári évet követően válik tankötelezetté, a pedagógiai szakszolgálat szakértői véleménye szükséges a tankötelezettség szeptember 1. napjával történő megkezdéséhez.”
-
-(3) Az Nkt. 45. §-a a következő (4)–(4d) bekezdéssel egészül ki:
-
-„(4) A tankötelezettség teljesítésének kezdetéről
-
-- a) az óvoda igazgatója, ideértve a tagintézmény-igazgatót is, dönt az óvodapedagógus és a szülő egyetértése mellett
-  - aa) a gyermek iskolaérettsége esetén, vagy
-  - ab) ha a gyermek esetében a tankötelezettség megkezdésének elhalasztása indokolt.
-- b) legkésőbb március 20. napjáig a szakértői bizottság dönt,
-  - ba) ha a gyermek nem járt óvodába, a szülő kérelmére lefolytatott iskolaérettségi vizsgálat alapján, vagy
-  - bb) az óvoda igazgatója, ideértve a tagintézmény-igazgatót is és a szülő együttes kezdeményezésére az óvodapedagógus és a szülő eltérő véleménye esetén, az óvodapedagógus és a szülő véleményének figyelembevételével, valamint, ha a szülő nem nyilatkozik, a szakértő véleménye alapján.
-
-(4a) A (4) bekezdés a) pont ab) alpontja szerinti esetben, amennyiben az óvodapedagógus és a szülő úgy ítéli meg, hogy a gyermek iskolába lépéséhez szükséges fejlettség elérését célzó fejlesztés szükséges, a szülő egyetértése mellett az óvoda igazgatója – ideértve a tagintézmény-igazgatót is – kezdeményezheti a gyermek szakértői bizottsági vizsgálat keretében indítható iskolaérettségi vizsgálatát – amelyhez továbbítja a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat –, vagy az iskolába lépéshez szükséges fejlettség eléréséhez szükséges nevelési tanácsadáson való részvételét.
-
-(4b) A (4) bekezdés b) pont ba) alpontja szerinti esetben a szülő, a b) pont bb) alpontja szerinti esetben a szakértői bizottság vizsgálatát az óvoda igazgatója, ideértve a tagintézmény-igazgatót is legkésőbb február 1. napjáig kezdeményezi. A (4) bekezdés b) pont bb) alpontja szerinti kezdeményezés keretében az óvoda igazgatója, ideértve a tagintézmény-igazgatót is – az iskolaérettség megállapítása céljából – továbbítja a szakértői bizottság részére a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat.
-
-(4c) A (4) bekezdés szerinti döntésről az óvoda legkésőbb március 31. napjáig, illetve – szakértői bizottsági döntés esetén – a szakértői vélemény kézhezvételét követő három munkanapon belül írásban értesíti a szülőt, valamint adatot szolgáltat a köznevelési információs rendszerben.
-
-(4d) A szakértői bizottság – a szülő vagy óvoda igazgatójának kezdeményezésére, ideértve a tagintézmény igazgatót is – soron kívüli szakértői vizsgálatot folytat le, ha a gyermek tankötelezettsége teljesítésének megkezdésével összefüggő szakértői vizsgálat rendes eljárásban történő lefolytatását igazolható akadály gátolta, vagy a tankötelezettség megkezdéséről való döntést érdemben befolyásoló új körülmény merül fel. Az óvoda igazgatója, ideértve a tagintézmény-igazgatót is, a vizsgálat kezdeményezésekor – vagy a szülő kezdeményezése esetén a szakértői bizottság megkeresésére – az iskolaérettség megállapítása céljából továbbítja a szakértői bizottság részére a gyermek fejlődését nyomon követő dokumentációban szereplő, a vizsgálathoz szükséges személyes és különleges adatokat. A szakértői bizottság a vizsgálatot az akadály megszűnését, illetve az új körülmény felmerülését követően haladéktalanul, de legkésőbb tanévkezdésig lefolytatja.”
+(3)
 
 (4)
 
-(5) Az Nkt. 45. § (8) bekezdése helyébe a következő rendelkezés lép:
-
-„(8) A hivatal gondoskodik az óvodai nevelésben részvételre kötelezettek és a tankötelesek nyilvántartásáról, a nyilvántartásból adatot közöl a területileg illetékes kötelező felvételt biztosító óvodák, iskolák fenntartói számára, továbbá felügyeli az óvodába járási kötelezettség és a tankötelezettség teljesítését.”
+(5)
 
 #### 12. §
 
@@ -131,40 +70,36 @@ egyes oktatási és gyermekügyi tárgyú törvények módosításáról
 
 #### 18. §
 
-19. § Az Nkt. a következő 98. §-sal egészül ki:
-
-„98. § (1) E törvénynek az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvénnyel megállapított 37. § (3) bekezdés b) pontját, 38. § (2a) és (2b) bekezdését, 45. § (2)–(2c), (4)–(4d), (6b) és (8) bekezdését első alkalommal a tankötelezettség 2027/2028. tanévben történő megkezdésének egy nevelési évvel történő elhalasztására irányuló döntésekre kell alkalmazni.
-
-(2) A 2026/2027. nevelési évben, az egyes oktatási és gyermekügyi tárgyú törvények módosításáról szóló 2026. évi CXVIII. törvény hatálybalépését megelőzően kiadott, a gyermek további egy nevelési évig óvodai nevelésben való részvételére vonatkozó szakértői véleményt a 2027/2028. tanévben történő tankötelezettség megkezdésének elhalasztása szempontjából a 45. § (2a) bekezdése szerinti szakértői véleménynek kell tekinteni.”
+#### 19. §
 
 20. § Az Nkt.
 
 - a)
 - b)
 - c)
-- d) 26. § (5) bekezdésében a „módosítását a jóváhagyást követő” szövegrész helyébe a „módosítását – az (5a) bekezdésben meghatározott kivétellel – a jóváhagyást követő” szöveg,
-- e) 37. § (3) bekezdés b) pontjában a „kizárással, a tanulói” szövegrész helyébe a „kizárással, a tankötelezettség megkezdésével vagy megkezdésének elhalasztásával, a tanulói” szöveg,
-- f) 45. § (3) bekezdésében a „tanítási évnek” szövegrész helyébe a „tanévnek” szöveg,
+- d)
+- e)
+- f)
 - g)
-- h) 77. § (2) bekezdés k) pontjában az „ , a 21. § (3) bekezdés c)–e) pontjaiban felsoroltak módosulásával járó” szövegrész helyébe az „és nevéről,” szöveg,
+- h)
 - i)
 - j)
-- k) 99/I. §-ában az „Az oktatási központ, illetve a” szövegrész helyébe az „A” szöveg
+- k)
 
 lép.
 
 21. § Hatályát veszti az Nkt.
 
-- a) 4. § 32a. pontjában az „a pedagógusi munka értékeléséhez tartozó indikátorok biztosításához, a” szövegrész, ,
+- a)
 - b)
-- c) 15/A. § (3) bekezdésében az „– az oktatási központ egyetértésével –” szövegrész,
-- d) 62. § (5) bekezdése,
-- e) 77. § (2) bekezdés m) pontja,
+- c)
+- d)
+- e)
 - f)
-- g) 83. § (2a) bekezdése,
-- h) 83. § (2b) bekezdése,
-- i) 89/B. § (5) bekezdésében az „ , az oktatási központot” szövegrész,
-- j) a 94. § (1) bekezdés t) pontja,
+- g)
+- h)
+- i)
+- j)
 - k)
 - l)
 - m)
@@ -194,37 +129,21 @@ lép.
 
 #### 5. A felnőttképzésről szóló 2013. évi LXXVII. törvény módosítása
 
-29. § A felnőttképzésről szóló 2013. évi LXXVII. törvény (a továbbiakban: Fktv.) 15. § (1) bekezdése helyébe a következő rendelkezés lép:
+#### 29. §
 
-„(1) A felnőttképző
-
-- a) az oktatás, képzés megnevezésére, jellegére, helyére, óraszámára, első képzési napjára és – a zárt rendszerű elektronikus távoktatás keretében megvalósuló képzés kivételével – befejezésének tervezett időpontjára,
-- b) a képzésben részt vevő személyek természetes személyazonosító adataira, elektronikus levelezési címére, valamint legmagasabb iskolai végzettségére,
-- c) a képzési díjra és annak költségviselőjére,
-- d) a zárt rendszerű elektronikus távoktatás keretében megvalósuló, a belső képzés, valamint a jogszabály alapján szervezett képzés kivételével az oktatás, képzés képzési csoport szerinti haladásának napokra, időpontokra és helyszínekre bontott, óraszám szerinti ütemezésére azon oktatás, képzés esetében
-  - da) amely részben vagy egészben az államháztartás terhére nyújtott költségvetési támogatásból vagy európai uniós forrásból valósul meg, vagy
-  - db) amelynek esetében a képzési hitelt nyújtó szerv legalább egy képzésben részt vevővel szerződést kötött
-
-vonatkozó adatot szolgáltat a felnőttképzési államigazgatási szerv részére a felnőttképzés adatszolgáltatási rendszerében. Az adatszolgáltatási kötelezettségnek a képzés megkezdéséről, valamint az adatokban bekövetkezett változásokról negyedévente, az adott negyedévet követő hónap nyolcadik napjáig kell eleget tenni.”
-
-30. § Az Fktv. 20. §-a a következő (4) bekezdéssel egészül ki:
-
-„(4) A felnőttképző tevékenysége nem minősül jogszabálysértőnek, ha a dokumentumok vezetése, vagy az adatszolgáltatási kötelezettségének teljesítése során olyan elírást vagy számítási hibát – így különösen név, szám elírása, helyesírási hiba – követ el, amelyet a felnőttképző tudomásszerzését követően a minőségirányítási rendszerében leírtak szerint, a felnőttképzési államigazgatási szerv ellenőrzésének elrendelését megelőzően, dokumentált módon kijavított, és amellyel a képzésben részt vevőnek hátrányt nem okozott.”
+#### 30. §
 
 31. § Az Fktv.
 
-- a) 12. § (1) bekezdés i) pontjában a „szakképzési tankönyv megnevezését és nyilvántartásba vételi számát” szövegrész helyébe a „képzés vagy a képzési programban meghatározott önálló képzési egység megnevezését” szöveg,
+- a)
 - b)
-- c) 20. § (5) bekezdés záró szövegrészében az „egy hónap és egy év közötti – a Kormány rendeletében meghatározott súlyosabban minősülő jogszabálysértés esetén vagy az a) pont szerinti esetben hat hónap és két év közötti – időtartamra eltiltja” szövegrész helyébe az „a Kormány rendeletében meghatározott súlyosabban minősülő jogszabálysértés esetén vagy az a) pont szerinti esetben legfeljebb két év időtartamra eltilthatja” szöveg
+- c)
 
 lép.
 
 #### 6. Az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény módosítása
 
-32. § Hatályát veszti az oktatási nyilvántartásról szóló 2018. évi LXXXIX. törvény
-
-- a) 4/A. § a) pontjában a „vagy a Klebelsberg Központtól” szövegrész,
-- b) 6. § (4) bekezdés c) pontja.
+#### 32. §
 
 #### 7.
 
@@ -232,115 +151,27 @@ lép.
 
 #### 8. A pedagógusok új életpályájáról szóló 2023. évi LII. törvény módosítása
 
-34. § A pedagógusok új életpályájáról szóló 2023. évi LII. törvény (a továbbiakban: Púétv.) 6. §-a a következő (4) bekezdéssel egészül ki:
+#### 34. §
 
-„(4) A munkáltató a pedagógus- vagy a nevelő-oktató munkát közvetlenül segítő munkakörben foglalkoztatott személy érdekeit a köznevelés folyamatos biztosításával összefüggő érdekre is tekintettel, a méltányos mérlegelés alapján köteles figyelembe venni, a teljesítés módjának egyoldalú meghatározása a köznevelésben foglalkoztatottnak aránytalan sérelmet nem okozhat.”
+#### 35. §
 
-35. § A Púétv. 37. §-a a következő (16)–(18) bekezdéssel egészül ki:
+#### 36. §
 
-„(16) A fenntartó a köznevelési intézmény igazgatójának megbízásával és megbízásának nem azonnali hatályú visszavonásával összefüggő döntése vagy véleményének kialakítása előtt – amennyiben a megbízás pályázat útján kerül vagy került betöltésre – kikéri
+#### 37. §
 
-- a) az óvodaszék, az iskolaszék,
-- b) a szülői szervezet,
-- c) az iskolai diákönkormányzat,
-- d) a nemzetiségi nevelés-oktatásban részt vevő intézmény esetén – ha nem rendelkezik egyetértési joggal – a települési nemzetiségi önkormányzat, ennek hiányában az érintett országos nemzetiségi önkormányzat, valamint
-- e) – kizárólag állami fenntartású intézmény esetében – a települési önkormányzat
+#### 38. §
 
-véleményét.
+#### 39. §
 
-(17) Ha egy településen egyetlen nevelési-oktatási intézmény lát el köznevelési alapfeladatot, a nevelési-oktatási intézmény igazgatójának megbízásakor a fenntartó biztosítja a (16) bekezdés szerinti véleményezési jogot a települési önkormányzat részére is.
+#### 40. §
 
-(18) A (16) bekezdés szerinti igazgatói megbízással kapcsolatos vélemény kialakításához, a pályázó beleegyezése esetén a véleményezési joggal rendelkezőket tájékoztatni kell a pályázó
-
-- a) nevéről,
-- b) korábbi szakmai és vezetői gyakorlatáról, az általa kiemelni kért szakmai eredményeiről,
-- c) által benyújtott vezetői program fő célkitűzéseinek összefoglalójáról.”
-
-36. § (1) A Púétv. 64. § (1) bekezdés d) pontja helyébe a következő rendelkezés lép:
-
-(Ha a bíróság megállapítja, hogy a munkáltató a köznevelési foglalkoztatotti jogviszonyt jogellenesen szüntette meg, a köznevelési foglalkoztatotti jogviszonyban álló abban az esetben kérheti az eredeti munkakörében történő továbbfoglalkoztatását, ha)
-
-„d) a köznevelési foglalkoztatotti jogviszony rendkívüli felmentéssel szűnt meg, vagy az elbocsátás fegyelmi büntetés esetén a fegyelmi felelősség nem áll fenn vagy a büntetés nem áll arányban az elkövetett fegyelmi vétség súlyával, vagy”
-
-(2) A Púétv. 64. § (6) bekezdése helyébe a következő rendelkezés lép:
-
-„(6) A köznevelési foglalkoztatotti jogviszonyban álló a (4) bekezdésben foglaltakon túlmenően jogosult a végkielégítés összegére, ha köznevelési foglalkoztatotti jogviszonya
-
-- a) jogellenesen nem felmentéssel szűnt meg, vagy
-- b) nem megfelelő munkavégzésre jogellenesen alapított felmentése miatt szűnt meg és végkielégítésben nem részesült,
-
-feltéve, hogy nem kerül sor a köznevelési foglalkoztatotti jogviszonya helyreállítására, és ezzel az eredeti munkakörében történő továbbfoglalkoztatására.”
-
-37. § A Púétv. 72. §-a a következő (9a) és (9b) bekezdéssel egészül ki:
-
-„(9a) Ha a munkáltatóijogkör-gyakorló testület, a fegyelmi tanács feladatait a testület látja el. A testület döntésében nem vehet részt a (8)–(9) bekezdésben szereplő összeférhetetlenségi okkal érintett személy.
-
-(9b) Ha a fegyelmi eljárásban a vizsgálóbiztos, illetve a fegyelmi tanács három tagja az összeférhetetlenségi ok miatt nem jelölhető ki, a munkáltatóijogkör gyakorlója a munkáltató fenntartójához fordul, hogy saját tagjai, alkalmazottai, vagy az általa fenntartott más nevelési-oktatási intézmény foglalkoztatottjai közül vizsgálóbiztosként, fegyelmi tanács tagjaként eljáró személyt jelöljön ki, illetve kérjen fel. Ha a vizsgálóbiztosi, illetve a fegyelmi tanácsi feladatok ellátása ilyen módon sem biztosítható, a helyi önkormányzat által fenntartott munkáltatónál a munkáltatói jogkörgyakorló az illetékes kormányhivatalt keresi meg a megfelelő személy kijelölése, delegálása céljából. A feladat ellátásáról a fenntartó illetve a kormányhivatal a delegált személlyel – kivéve, ha saját foglalkoztatottja – megállapodást köt, amely alapján a feladat ellátásáért díjazásban nem részesíthető, de felmerült költségei megtérítésére jogosult.”
-
-38. § A Púétv. 75. § (2) bekezdés l) pontja helyébe a következő rendelkezés lép:
-
-(A nevelési-oktatási intézmény igazgatója felel)
-
-„l) a tankönyvrendelés megalapozottságáért, a megrendelt tankönyvek és taneszközök tényleges pedagógiai felhasználásának intézményi ellenőrzéséért, valamint a tartós tankönyvek ismételt felhasználásának megszervezéséért.”
-
-39. § A Púétv. 89. §-a a következő (7) bekezdéssel egészül ki:
-
-„(7) A 68. § (2) bekezdése szerinti kiküldetés – amennyiben az ezzel összefüggő, a munkavállaló tartózkodási helye és a munkavégzés helye közötti oda- és visszautazás időtartama naptári naponként a 3 órát meghaladja – a köznevelési foglalkoztatotti jogviszonyban álló számára a (4) bekezdésben foglalt esetben nem, az (5) bekezdésben foglalt esetben csak írásbeli hozzájárulásával rendelhető el.”
-
-40. § A Púétv. 91. §-a a következő (5a) bekezdéssel egészül ki:
-
-„(5a) A szabadságot, ha a köznevelési foglalkoztatotti jogviszonyban álló oldalán felmerült ok miatt nem lehetett a (4) bekezdésben meghatározottak szerint kiadni, az ok megszűnésétől számított hatvan napon belül ki kell adni.”
-
-41. § A Púétv. 105. § (6) bekezdése a következő p) ponttal egészül ki:
-
-(A szakmai gyakorlatot a Kormány rendeletében állapítja meg. A szakmai gyakorlati időbe bele kell számítani)
-
-„p) a végrehajtási rendeletben szabályozott további szakmai gyakorlatban”
-
-(töltött időt.)
+#### 41. §
 
 #### 42. §
 
-43. § A Púétv.
+#### 43. §
 
-- a) 4. § (2) bekezdésében a „tanár, lektor” szövegrész helyébe a „közismereti, szakmai tanár, tanító, lektor (a továbbiakban együtt: anyanyelvi tanár)” szöveg,
-- b) 4. § (4) bekezdésében a „(3) bekezdés” szövegrész helyébe a „(2) bekezdés” szöveg,
-- c) 9. § (1) bekezdésében a „foglalkoztatotti alapnyilvántartás adatkörébe tartozó” szövegrész helyébe a „foglalkoztatotti alapnyilvántartás adatkörébe tartozó vagy egyébként jogszabály által előírt” szöveg,
-- d) 42. § (1) bekezdés l) pontjában az „alá tartozik-e” szövegrész helyébe az „alá tartozik-e és” szöveg,
-- e) 53. § (3) bekezdésében a „tizenöt napon belül,” szövegrész helyébe a „tizenöt napon belül, legfeljebb azonban az ok bekövetkeztétől számított egy éven belül,” szöveg,
-- f) 57. § (6) bekezdés nyitó szövegrészében a „legalább harminc napot meghaladó tartamot” szövegrész helyébe a „harminc napot meghaladó tartamot” szöveg,
-- g) 57. § (11) bekezdésében az „egyhavi végkielégítésre” szövegrész helyébe az „egyhavi – vagy a (10) bekezdésben foglaltak alkalmazása esetén ennél kevesebb – végkielégítésre” szöveg,
-- h) 64. § (7) bekezdésében a „követelheti” szövegrész helyébe az „átalányként követelheti” szöveg,
-- i) 67. § (1) bekezdés 19. pontjában az „Alaptantervben szereplő” szövegrész helyébe az „Alaptantervben és az Óvodai nevelés országos alapprogramjában szereplő” szöveg,
-- j) 68. § (4) bekezdésében a „lakóhely között” szövegrész helyébe a „lakóhely, vagy tartózkodási hely között” szöveg,
-- k) 89. § (5) bekezdés a) pontjában a „nő” szövegrész helyébe a „köznevelési foglalkoztatotti jogviszonyban álló” szöveg,
-- l) 91. § (1) bekezdésében az „esetét” szövegrész helyébe az „esete” szöveg,
-- m) 100. § (1) bekezdésében a „havi illetményre” szövegrész helyébe a „havi illetményére” szöveg,
-- n) 142. § (1) bekezdésében az „Az oktatási központ elnöke” szövegrész helyébe az „A köznevelésért felelős miniszter” szöveg
-
-lép.
-
-44. § Hatályát veszti a Púétv.
-
-- 1. 3. § 16a. pontja,
-- 2. 3. § 27. pontja,
-- 3.
-- 4. 42. § (1) bekezdés j) pontjában az „és a köznevelésért felelős miniszter által előírt képzés” szövegrész,
-- 5. 42. § (1) bekezdés m) pontja,
-- 6. 64. § (2) bekezdése,
-- 7. 66. § (2) bekezdésében az „ , illetve a köznevelésért felelős miniszter által előírt képzésről szóló” szövegrész,
-- 8. 67. § (1) bekezdés 11. pontjában az „és a köznevelésért felelős miniszter által előírt képzéseken” szövegrész,
-- 9.
-- 10.
-- 11. 71. § (1) bekezdés g) pontjában az „a köznevelésért felelős miniszter által előírt képzés,” szövegrész,
-- 12. 72. § (6) bekezdésében a „Ha a fegyelmi eljárás megindítására a Kar tesz javaslatot, a munkáltató a fegyelmi eljárás megindításáról szóló döntéséről tizenöt napon belül tájékoztatja a Kart.” szövegrész,
-- 13. 75. § (2) bekezdés a) pontjában a „valamint a nevelő-oktató munka során a tankönyvjegyzéken szereplő tankönyvek, továbbá az Alaptörvényben, valamint a Nemzeti Alaptantervben szereplő érvényes értékeknek megfelelő tansegédletek használatáért,” szövegrész,
-- 14. 89. § (5) bekezdés b) pontja,
-- 15. 90. § (3) bekezdés b) pontjában az „a köznevelésért felelős miniszter által előírt képzés,” szövegrész,
-- 16. 106. § (1) bekezdés f) pontjában az „a köznevelésért felelős miniszter által előírt képzés,” szövegrész,
-- 17. 143. §-ában az „az oktatási központ,” szövegrész,
-- 18.
-- 19.
+#### 44. §
 
 #### 9. Záró rendelkezések
 

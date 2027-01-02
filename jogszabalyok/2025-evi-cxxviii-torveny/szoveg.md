@@ -212,7 +212,7 @@ a minősített adat védelméről szóló törvény és ezzel kapcsolatos más t
 
 #### 31. Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló 2022. évi II. törvényhez kapcsolódó módosításáról szóló 2022. évi IV. törvény módosítása
 
-71. § Nem lép hatályba az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló 2022. évi II. törvényhez kapcsolódó módosításáról szóló 2022. évi IV. törvény 34. §-a.
+#### 71. §
 
 #### 32. A honvédelmi adatkezelésekről szóló 2022. évi XXI. törvény módosítása
 

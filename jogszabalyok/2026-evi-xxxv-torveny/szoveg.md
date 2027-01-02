@@ -40,29 +40,13 @@ a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében s
 
 #### 10. §
 
-11. § (1) A Tao. törvény 29/A. §-a a következő (141) és (142) bekezdéssel egészül ki:
-
-„(141) E törvénynek a 2026. december 31. napján hatályos 7. § (1) bekezdés sz), ty) és x) pontja alapján és figyelembevételével utoljára a 2026-ban kezdődő adóévi társasági adóalap csökkenthető.
-
-(142) Az adózó a 2026. adóévben és az azt megelőző adóévekben keletkezett és még fennálló növekedési adóhitele tekintetében kötelezettségeit e törvény 2026. december 31. napján hatályos rendelkezései alapján teljesíti azzal az eltéréssel, hogy beruházása kapcsán utoljára a 2027. január 1. napját megelőzően esedékes növekedési adóhitel összegére jutó adó csökkenthető.”
+11. § (1)
 
 (2)
 
 #### 12. §
 
-13. § (1) Hatályát veszi a Tao. törvény
-
-- 1. 6. § (13) bekezdésében az „és x)” szövegrész,
-- 2. 7. § (1) bekezdés sz), ty) és x) pontja,
-- 3. 7. § (1) bekezdés z) pont zd) alpontja,
-- 4. 7. § (7) bekezdés d) pontja,
-- 5. 7. § (26)–(29) bekezdése,
-- 6. 15. § (2) bekezdésében a „ , ty)” szövegrész,
-- 7. 18/C. § (17) bekezdésében az „sz),” szövegrész,
-- 8. Növekedési adóhitel alcíme,
-- 9. 29/A. § (11), (15), (57), (89) bekezdése,
-- 10. 30/D. §-a,
-- 11. 30/G. §-a.
+13. § (1)
 
 (2)
 
@@ -80,11 +64,7 @@ a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében s
 
 #### 4. Az állatok védelméről szóló 1998. évi XXVIII. törvény módosítása
 
-17. § Hatályát veszti az állatok védelméről szóló 1998. évi XXVIII. törvény
-
-- 1. VIII. Fejezet címében az „ , AZ EBRENDÉSZETI HOZZÁJÁRULÁS” szövegrész;
-- 2. 42/C. §-a;
-- 3. 49. § (5) bekezdése.
+#### 17. §
 
 #### 5. A környezetterhelési díjról szóló 2003. évi LXXXIX. törvény módosítása
 
@@ -96,7 +76,7 @@ a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében s
 
 #### 7. Az egyes adótörvények és más kapcsolódó törvények módosításáról, valamint a bevándorlási különadóról szóló 2018. évi XLI. törvény módosítása
 
-20. § Hatályát veszti az egyes adótörvények és más kapcsolódó törvények módosításáról, valamint a bevándorlási különadóról szóló 2018. évi XLI. törvény X. Fejezete.
+#### 20. §
 
 #### 8. A kiskereskedelmi adóról szóló 2020. évi XLV. törvény módosítása
 
@@ -120,23 +100,13 @@ a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében s
 
 #### 27. §
 
-28. § Hatályát veszti a Htv.
-
-- 1. 1. § (1) bekezdésében a „ , valamint települési adókat” szövegrész,
-- 2. 1/A. §-a,
-- 3. 9. § (1) bekezdésében a „ , települési adóügyben” és a „ , települési adót” szövegrész,
-- 4. 42/B. §-t megelőző alcím címében az „és települési adók” szövegrész,
-- 5. 42/B. § (1) bekezdés a) és e) pontjában az „ , a települési adónem” szövegrész.
+#### 28. §
 
 ### V. Fejezet — ELJÁRÁSRENDET ÉRINTŐ MÓDOSÍTÁSOK
 
 #### 11. Az adózás rendjéről szóló 2017. évi CL. törvény módosítása
 
-29. § Hatályát veszti az adózás rendjéről szóló 2017. évi CL. törvény
-
-- 1. 7. § 1. pontjában a „települési adó,” szövegrész,
-- 2. 83. § (2) bekezdésében az „ , a települési adó” szövegrész,
-- 3. 141. § (2) bekezdésében a „ , továbbá – ha az önkormányzati rendelet másként nem rendelkezik – a települési adót” szövegrész.
+#### 29. §
 
 ### VI. Fejezet — VÁMIGAZGATÁS
 
@@ -172,7 +142,7 @@ a Helyreállítási és Ellenállóképességi Terv végrehajtása érdekében s
 
 #### 15. A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény módosítása
 
-41. § Hatályát veszti a természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény 5. § 66. pontjában a „ , valamint települési adók” szövegrész.
+#### 41. §
 
 #### 16. A Nemzeti Adó- és Vámhivatal személyi állományának jogállásáról szóló 2020. évi CXXX. törvény módosítása
 

@@ -286,87 +286,39 @@ Az állami adó- és vámhatóság a 4. § (3) bekezdése és a 7. § (10) bekez
 
 #### 13. Módosító rendelkezések
 
-17. § (1) A helyi adókról szóló 1990. évi C. törvény (a továbbiakban: Htv.) 52. § 22. pont h) alpontjában a „kisadózó vállalkozók tételes adójáról szóló törvény” szövegrész helyébe a „kisadózó vállalkozók tételes adójáról szóló törvény, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény” szöveg lép.
+17. § (1)
 
 (2)
 
-18. § (1) A szociális igazgatásról és szociális ellátásokról szóló 1993. évi III. törvény (a továbbiakban: Szoctv.) 4. § (1b) bekezdése helyébe a következő rendelkezés lép:
+#### 18. §
 
-„(1b) Az (1) bekezdés a) pontjának alkalmazásában elismert költségnek minősül a személyi jövedelemadóról szóló törvényben elismert költség, valamint a fizetett tartásdíj. Ha a magánszemély az egyszerűsített közteherviselési hozzájárulás, a kisadózó vállalkozók tételes adója vagy a kisadózó egyéni vállalkozók tételes adója alapjául szolgáló bevételt szerez, a bevétel csökkenthető a személyi jövedelemadóról szóló törvény szerint elismert költségnek minősülő igazolt kiadásokkal, ennek hiányában a bevétel 45 százalékával. Ha a mezőgazdasági őstermelő átalányadózó, akkor az adóévi őstermelésből származó bevétele csökkenthető a bevétel 90 százalékának megfelelő összeggel.”
+#### 19. §
 
-(2) A Szoctv. 4. § (1) bekezdés a) pont ab) alpontjában az „az egyszerűsített vállalkozói adóról szóló törvény, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, a kisadózó vállalkozók tételes adójáról szóló törvény” szövegrész helyébe az „a kisadózó vállalkozók tételes adójáról szóló törvény, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény” szöveg lép.
+#### 20. §
 
-19. § Az Szja tv. 11. számú melléklet IV. A jövedelem megállapításakor költségként figyelembe nem vehető kiadások: fejezet 8. pontja helyébe a következő rendelkezés lép:
+#### 21. §
 
-(A jövedelem megállapításakor költségként figyelembe nem vehető kiadások:)
+#### 22. §
 
-„8. az egyéni vállalkozó személyi jövedelemadója, vállalkozói személyi jövedelemadója és a vállalkozói osztalékalap után fizetett személyi jövedelemadója, továbbá a kisadózó vállalkozók tételes adója, a kisadózó egyéni vállalkozók tételes adója, a 40 százalékos mértékű különadó, valamint a 15 százalékos mértékű kiegészítő adó;”
+#### 23. §
 
-20. § (1) A társadalombiztosítási nyugellátásról szóló 1997. évi LXXXI. törvény (a továbbiakban: Tny.) 22. § (1) bekezdése a következő l) ponttal egészül ki:
+#### 24. §
 
-[Az öregségi nyugdíj alapját képező havi átlagkereset összegét az 1988. január 1-jétől a nyugdíj megállapításának kezdő napjáig elért (kifizetett), a kifizetés idején érvényes szabályok szerint nyugdíjjárulék alapjául szolgáló kereset, jövedelem havi átlaga alapján kell meghatározni. Keresetként, jövedelemként kell figyelembe venni:]
+#### 25. §
 
-„l) a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerinti főfoglalkozású kisadózó társadalombiztosítási ellátásainak alapjául szolgáló, törvényben meghatározott összeget.”
+26. § (1)
 
-(2) A Tny. 39. § (2) bekezdése helyébe a következő rendelkezés lép:
-
-„(2) Az (1) bekezdés rendelkezéseit a mezőgazdasági őstermelő 2007. december 31-ét követően szerzett biztosítási idejének, a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény szerinti főállású kisadózó, a kisadózó vállalkozók tételes adójáról szóló törvény szerinti kisadózó, valamint a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó biztosítási idejének szolgálati időként történő figyelembevétele során is alkalmazni kell.”
-
-21. § A mozgóképről szóló 2004. évi II. törvény 31/F. § (1) bekezdés b) pont ba) alpontjában az „a kisadózó vállalkozók tételes adójáról szóló törvény” szövegrész helyébe az „a kisadózó vállalkozók tételes adójáról szóló törvény, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény” szöveg lép.
-
-22. § A természetes személyek adósságrendezéséről szóló 2015. évi CV. törvény 5. § 66. pontja a következő g) alponttal egészül ki:
-
-(E törvény és az e törvény felhatalmazása alapján kiadott jogszabály alkalmazásában:
-
-közteher: A bírósági adósságrendezés elrendelését követően esedékessé váló)
-
-  - „g) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti adó, különadó, kiegészítő adó.”
-
-23. § (1) Az Art. 133/A. § (1) bekezdése a következő f) ponttal egészül ki:
-
-[GINOP támogatásokkal összefüggő adatszolgáltatás
-
-A kincstár megkeresésére a Gazdaságfejlesztési- és Innovációs Operatív Programból (a továbbiakban: GINOP) származó támogatások kihelyezésével összefüggő feladatai ellátásához az állami adó- és vámhatóság a következő adatokat havonként – a bevallás benyújtására előírt határidőt követő második hónap 15. napjáig – elektronikus úton átadja:]
-
-„f) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti adót alkalmazó egyéni vállalkozó nevét, adószámát, biztosítási jogviszonyának kezdetét és végét, a biztosítási jogviszony szünetelésének kezdetét és végét, a fizetendő tételes adó havi összegét, fizetendő tételes adó havi egyenlegét.”
-
-(2) Az Art. 133/A. § (2) bekezdésében a „a kisadózó vállalkozások tételes adójáról szóló bevételi nyilatkozatában, bevallásában” szövegrész helyébe az „a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény szerinti, valamint a kisadózó vállalkozók tételes adójáról szóló törvény szerinti bevételi nyilatkozatban, továbbá a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti bevallásban” szöveg lép.
-
-24. § Az adóhatóság által foganatosítandó végrehajtási eljárásokról szóló 2017. évi CLIII. törvény 29. § (1) bekezdés 24. pontja helyébe a következő rendelkezés lép:
-
-(A végrehajtási eljárásban végrehajtható okirat:)
-
-„24. a kisadózó vállalkozók tételes adójáról szóló törvény 7. § (11) bekezdés szerinti bejelentés, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény 7. § (11) bekezdése alapján a tételesadó-fizetési kötelezettség nyilvántartásának alapjául szolgáló bejelentés,”
-
-25. § A Szocho tv. 33. § (2) bekezdésében az „a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, valamint a kisadózó vállalkozók tételes adójáról szóló törvény” szövegrész helyébe az „a kisadózó vállalkozások tételes adójáról és a kisvállalati adóról szóló törvény, a kisadózó vállalkozók tételes adójáról szóló törvény, valamint a kisadózó egyéni vállalkozók tételes adójáról szóló törvény” szöveg lép.
-
-26. § (1) A Tbj. 6. § (1) bekezdése a következő m) ponttal egészül ki:
-
-(E törvény alapján biztosított a kiegészítő tevékenységet folytató személynek nem minősülő)
-
-„m) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó.”
-
-(2) A Tbj. 38. § (2) bekezdése helyébe a következő rendelkezés lép:
-
-„(2) A kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint bejelentett személyek után és a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó után fizetendő, társadalombiztosítási járulékfizetési kötelezettséget is kiváltó közteherfizetést a kisadózó vállalkozók tételes adójáról szóló törvényben, illetve a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerint kell teljesíteni.”
+(2)
 
 (3)
 
-(4) A Tbj. 70. §-a helyébe a következő rendelkezés lép:
-
-„70. § A kisadózó vállalkozók tételes adójának alanya a biztosítási kötelezettségének bejelentését a kisadózó vállalkozók tételes adójáról szóló törvényben meghatározottak szerint a kisadózói adóalanyiság választásának bejelentésével, a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti főfoglalkozású kisadózó a biztosítási kötelezettségének bejelentését a kisadózó egyéni vállalkozók tételes adójáról szóló törvényben meghatározottak szerint teljesíti.”
+(4)
 
 (5)
 
 (6)
 
-27. § (1) A kiskereskedelmi adóról szóló 2020. évi XLV. törvény (a továbbiakban: Kiskeradó tv.) 1. § 2. pontja a következő f) alponttal egészül ki:
-
-(E törvény alkalmazásában:
-
-nettó árbevétel:)
-
-  - „f) a kisadózó egyéni vállalkozók tételes adójáról szóló törvény szerinti kisadózó bevétele.”
+27. § (1)
 
 (2)
 
@@ -374,9 +326,9 @@ nettó árbevétel:)
 
 29. § A Kata tv.
 
-- a) 7. § (1) bekezdésében az „50 ezer forint” szövegrész helyébe a „75 ezer forint” szöveg,
+- a)
 - b)
-- c) 9. § (1) bekezdésében a „108 ezer forint” szövegrész helyébe a „161 ezer forint” szöveg,
+- c)
 - d)
 
 lép.

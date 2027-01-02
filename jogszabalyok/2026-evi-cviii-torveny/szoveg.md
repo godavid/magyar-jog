@@ -40,13 +40,7 @@ egyes közlekedési tárgyú törvények módosításáról
 
 #### 9. §
 
-10. § A közúti közlekedésről szóló 1988. évi I. törvény a következő 24/D. §-sal egészül ki:
-
-„24/D. § (1) A fejlesztési célú autonóm járművel végzett kísérleti személyszállítás a közlekedési hatóság engedélyével végezhető.
-
-(2) A közlekedési hatóság az (1) bekezdés szerinti engedélyt az e törvény végrehajtására kiadott kormányrendeletben meghatározott esetekben felfüggeszti vagy visszavonja, a tevékenység végzését megtiltja, a járműfejlesztőt a tevékenység végzésétől eltiltja, amennyiben a járműfejlesztő az engedélyben foglaltakat megsérti.
-
-(3) A közlekedési hatóság a járműfejlesztő tevékenység végzésétől eltiltja, ha a járműfejlesztő a kísérleti személyszállítást engedély nélkül végzi.”
+#### 10. §
 
 #### 11. §
 
@@ -56,11 +50,7 @@ egyes közlekedési tárgyú törvények módosításáról
 
 #### 14. §
 
-15. § (1) A közúti közlekedésről szóló 1988. évi I. törvény 47. §-a a következő 2a. ponttal egészül ki:
-
-(A törvény alkalmazásában:)
-
-„2a. fejlesztési célú autonóm jármű: olyan fejlesztési célú jármű, amely részben vagy teljesen automatizált működések fejlesztésére szolgál;”
+15. § (1)
 
 (2)
 
@@ -139,40 +129,7 @@ lép.
 
 #### 46. §
 
-47. § A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény „JÁRMŰTÍPUS-ENGEDÉLY, TÍPUSENGEDÉLY” alcíme a következő 36/K. §-sal egészül ki:
-
-„36/K. § (1) A közlekedési hatóság az (EU) 2016/797 európai parlamenti és tanácsi irányelv 48. cikkében nem említett, forgalomba hozatali járműengedéllyel vagy üzembehelyezési engedéllyel rendelkező vasúti járművekről nemzeti vasúti járműnyilvántartást vezet.
-
-(2) A nemzeti vasúti járműnyilvántartás tartalmazza:
-
-- a) a jármű tulajdonosának nevét, adatait,
-- b) a jármű üzembentartójának nevét, adatait,
-- c) a jármű karbantartásért felelős szervezet megnevezését, címét,
-- d) a hatósági jelzést,
-- e) a gyártási évet,
-- f) az üzembehelyezési engedély
-  - fa) iktatószámát,
-  - fb) keltét,
-  - fc) az engedély felhasználási területét,
-- g) a vasúti jármű közlekedtetésére vonatkozó további feltételeket.
-
-(3) Az (1) bekezdés szerinti nyilvántartás a (2) bekezdés d) és e) pontjában szereplő adatok vonatkozásában közhiteles hatósági nyilvántartásnak minősül.
-
-(4) A közlekedési hatóság az (1) bekezdés szerinti nyilvántartásból
-
-- a) erre irányuló megalapozott megkeresés esetén adatot szolgáltat az Ügynökség, az EGT-tagállamok járműnyilvántartást vezető szervei és vasútbiztonsági hatósága részére,
-- b) hozzáférési jogosultságot biztosít
-  - ba) az (EU) 2016/797 európai parlamenti és tanácsi irányelv 47. cikkében említett járműnyilvántartásokra vonatkozó előírások megállapításáról, valamint a 2007/756/EK bizottsági határozat módosításáról és hatályon kívül helyezéséről szóló, 2018. október 25-i (EU) 2018/1614 bizottsági végrehajtási határozat mellékletének 3.3. pontjában felsorolt szervezetek részére az ott meghatározottak szerint,
-  - bb) az (EU) 2016/798 európai parlamenti és tanácsi irányelv 16. és 22. cikkében kijelölt nemzeti biztonsági hatóságok és vizsgáló szervezetek részére,
-  - bc) az egységes európai vasúti térség létrehozásáról szóló, 2012. november 21-i 2012/34/EU európai parlamenti és tanácsi irányelv 55. cikkében említett szabályozó testületek,
-  - bd) az Ügynökség,
-  - be) a vasúti társaságok,
-  - bf) a pályahálózat-működtetők, valamint
-  - bg) a járműveket nyilvántartásba vevő vagy a nyilvántartásban meghatározott személyek vagy szervezetek részére.
-
-(5) A nemzeti vasúti járműnyilvántartásba bejegyzett minden adatot – ideértve az időközben módosított vagy törölt adatokat is – az adott vasúti járműnyilvántartásból való törlését követő 10 évig meg kell őrizni. A törölt adatoknak legalább az első három évben online elérhetőeknek kell lenniük. Három év elteltével az adatok akár elektronikus formában, akár papíron vagy bármely más archiválási rendszerben tárolhatók. Ha e 10 éves időszak alatt bármikor a járművel kapcsolatban vizsgálat kezdődik, szükség esetén a járműre vonatkozó adatokat további 10 évig meg kell őrizni.
-
-(6) Az először egy Európai Unión kívüli harmadik országban engedélyezett és később Magyarországon használt jármű esetében a közlekedési hatóság biztosítja, hogy a vasúti jármű adatai – beleértve legalább a jármű üzembentartójával, a vasúti jármű karbantartásáért felelős szervezettel és a jármű használatára vonatkozó korlátozásokkal kapcsolatos adatokat – lehívhatók legyenek valamely járműnyilvántartásból vagy valamilyen egyéb módon, könnyen olvasható formátumban és késedelem nélkül, a járműnyilvántartásokban tárolt hasonló adatokra alkalmazandó megkülönböztetésmentességi elvekkel összhangban elérhetők legyenek.”
+#### 47. §
 
 #### 48. §
 
@@ -204,11 +161,7 @@ lép.
 
 #### 62. §
 
-63. § A vasúti közlekedésről szóló 2005. évi CLXXXIII. törvény a következő 80/B. §-sal egészül ki:
-
-„80/B. § (1) A közlekedési hatóság érvényteleníti a 36. § szerinti alap, időszakos vizsgát, amelyet a vizsgázó a vizsgáztató szervezet félrevezetésével, hamis adatok közlésével, jogszabályban meghatározott feltételek hiányában vagy a vizsgáztatás szabályainak megsértésével tett le.
-
-(2) Ha az (1) bekezdésben foglaltak alapján a közlekedési hatóság a vizsgát érvénytelenítette, de a vizsgaigazolás már kiadásra került, a vizsgát érvénytelenítő döntésről és a vizsgaigazolás visszavonásáról a közlekedési hatóság tájékoztatja a vasúti vizsgaközpontot és a vizsgáztatást végző szervezetet.”
+#### 63. §
 
 64. § (1)
 

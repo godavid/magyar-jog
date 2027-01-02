@@ -16,12 +16,7 @@ a vállalkozások adóterheit csökkentő intézkedésekről
 
 #### 2. §
 
-3. § Az Szja tv.
-
-- a)
-- b)
-
-lép.
+#### 3. §
 
 #### 2. A társasági adóról és az osztalékadóról szóló 1996. évi LXXXI. törvény módosítása
 
@@ -53,9 +48,7 @@ lép.
 
 #### 14. §
 
-15. § Az Áfa tv. 188. § (2) bekezdése helyébe a következő rendelkezés lép:
-
-„(2) Az alanyi adómentesség választására jogosító felső értékhatár: 22 000 000 forintnak megfelelő pénzösszeg.”
+#### 15. §
 
 #### 16. §
 
@@ -63,16 +56,7 @@ lép.
 
 #### 18. §
 
-19. § Az Áfa tv. a következő 379. §-sal egészül ki:
-
-„379. § (1) Az adóalany – az egyéb törvényi feltételek fennállása esetén – az alanyi adómentességet 2028. naptári évre abban az esetben választhatja, ha az adóalany 2. § a) pontja szerinti összes termékértékesítése, szolgáltatásnyújtása fejében megtérített vagy megtérítendő ellenértéknek – forintban kifejezett és éves szinten göngyölített – összege
-
-- a) sem a 2027. naptári évben ténylegesen,
-- b) sem a 2028. naptári évben észszerűen várhatóan, illetve ténylegesen
-
-nem haladja meg a 24 000 000 forintnak megfelelő pénzösszeget.
-
-(2) Az (1) bekezdésben foglalt feltételek fennállása esetén az adóalany az alanyi adómentességet 2028. naptári évre abban az esetben is választhatja, ha a 191. § (3) bekezdésében vagy a 195/K. § (6) bekezdésében rögzített időtartam még nem telt el.”
+#### 19. §
 
 #### 5. A jövedéki adóról szóló 2016. évi LXVIII. törvény módosítása
 

@@ -72,6 +72,13 @@
     {
       "datum": "2027-01-01",
       "verzio": 12
+    },
+    {
+      "datum": "2027-01-02",
+      "verzio": 13,
+      "modositok": [
+        "2010. évi CXXX. törvény"
+      ]
     }
   ]
 }

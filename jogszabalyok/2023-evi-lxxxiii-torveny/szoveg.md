@@ -300,11 +300,7 @@ az egyes adótörvények módosításáról
 
 #### 123. §
 
-124. § Hatályát veszti az Art.
-
-- 1.
-- 2.
-- 3. 264/A. §-a.
+#### 124. §
 
 #### 125. §
 

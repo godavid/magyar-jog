@@ -894,27 +894,11 @@ végrehajtáshoz szükséges rendelkezéseket állapít meg.
 
 #### 49. §
 
-50. § A Rendőrségről szóló 1994. évi XXXIV. törvény 29. §-a a következő (9)–(15) bekezdéssel egészül ki:
-
-„(9) Ha az igazoltatott személyazonossága a (2) bekezdés alapján nem állapítható meg, – a (4) és (4a) bekezdésben meghatározottakon túl – a személyazonosság megállapítása céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (1) bekezdésében és az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (1) bekezdésében meghatározott esetekben a CIR-ben tárolt adatokat a rendőrség (12) bekezdés szerinti szervei az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (2) és (3) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (2) és (3) bekezdésében foglaltaknak megfelelően lekérdezhetik.
-
-(10) A CIR-ben tárolt adatokkal történő összevetéshez az igazoltatottól ujjnyomat vehető, róla fényképfelvétel készíthető.
-
-(11) A (9) bekezdés szerinti lekérdezés célja – az (EU) 2019/817 európai parlamenti és tanácsi rendelet 2. cikk (1) bekezdés b) és c) pontjában, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 2. cikk (1) bekezdés b) és c) pontjában meghatározott célkitűzéseknek megfelelően – az igazoltatott személy személyazonosságának megállapítása a közrend, a közbiztonság védelme érdekében, bűnmegelőzési vagy bűnüldözési célból, vagy a tartózkodás jogszerűségének megállapítása céljából.
-
-(12) A CIR lekérdezésére a rendőrség 4. § (2) bekezdésében meghatározott szervei a (11) bekezdésben meghatározott célból jogosultak az igazoltatás helyszínén vagy az előállítás során az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (3) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (3) bekezdése szerinti adatok megadásával.
-
-(13) Természeti katasztrófa vagy baleset esetén a rendőrség 4. § (2) bekezdésében meghatározott szervei – az idegenrendészeti szerv és a belső bűnmegelőzési és bűnfelderítési feladatokat ellátó szerv kivételével – az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (4) bekezdése alapján a CIR-ben tárolt adatokkal történő összevetés érdekében lekérdezheti a CIR-t a személyazonosságukat igazolni nem tudó ismeretlen személyek vagy az ismeretlen személyazonosságú holttest vagy holttestrész azonosítása céljából e személyek biometrikus adataival.
-
-(14) A rendőri szerv a (13) bekezdésben foglalt ellenőrzés elvégzéséhez rögzítheti a személyazonosságukat igazolni nem tudó ismeretlen személyek vagy az ismeretlen személyazonosságú holttest vagy holttestrész biometrikus adatait.
-
-(15) A (10) és (14) bekezdésben meghatározottak szerint rögzített biometrikus adat – a (7) bekezdéstől eltérően – kizárólag az (EU) 2019/817 európai parlamenti és tanácsi rendelet 20. cikk (1) és (4) bekezdése, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 20. cikk (1) és (4) bekezdése szerinti lekérdezés elvégzéséhez, annak befejezéséig kezelhető, ezt követően haladéktalanul törölni kell.”
+#### 50. §
 
 #### 51. §
 
-52. § A Rendőrségről szóló 1994. évi XXXIV. törvény 91/C. §-a a következő (13) bekezdéssel egészül ki:
-
-„(13) Az általános rendőrségi feladatok ellátására létrehozott szerv – illetve e szerv felkérésére a szakértői nyilvántartó szerv – a Btk. szerinti terrorcselekmény és az Európai Unió tagállamaival folytatott bűnügyi együttműködésről szóló 2012. évi CLXXX. 1. számú melléklete által meghatározott bűncselekmények megelőzése, felderítése és nyomozása céljából jogosult a CIR-ben tárolt adatok lekérdezésére az (EU) 2019/817 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 22. cikk (1) bekezdésében foglaltaknak megfelelően.”
+#### 52. §
 
 #### 53. §
 
@@ -958,20 +942,7 @@ végrehajtáshoz szükséges rendelkezéseket állapít meg.
 
 #### 38. A szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és tartózkodásáról szóló 2007. évi I. törvény módosítása
 
-67. § A szabad mozgás és tartózkodás jogával rendelkező személyek beutazásáról és tartózkodásáról szóló 2007. évi I. törvény a 35/A. §-t követően a következő alcímmel egészül ki:
-
-### „A harmadik ország állampolgárságával rendelkező családtag ellenőrzése az uniós információs rendszerekben
-
-35/B. § (1) Az idegenrendészeti hatóság az uniós információs rendszerekben tárolt adatokkal történő összevetés céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából a harmadik ország állampolgárságával rendelkező családtag arcképmását és ujjnyomatát rögzítheti.
-
-(2) Az idegenrendészeti hatóság az (1) bekezdésben meghatározott célból rögzített arcképmást és ujjnyomatadatot kizárólag az (EU) 2019/817 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke, valamint az (EU) 2019/818 európai parlamenti és tanácsi rendelet 21. cikke és 26–29. cikke alapján a keresés elvégzéséhez, annak befejezéséig kezelheti, ezt követően haladéktalanul törli.
-
-(3) Az idegenrendészeti hatóság a vízum és tartózkodási engedély iránti kérelmek vizsgálata során a személyazonosság vagy a többszörös személyazonosság manuális ellenőrzése céljából az (EU) 2019/817 európai parlamenti és tanácsi rendelet 4. cikk 11. pontja szerinti biometrikus adatok közül
-
-- a) az arcképmásnak az arcképelemző tevékenységet végző szerv, illetve
-- b) az ujjnyomatnak a bűnügyi nyilvántartási rendszerről, az Európai Unió tagállamainak bíróságai által magyar állampolgárokkal szemben hozott ítéletek nyilvántartásáról, valamint a bűnügyi és rendészeti biometrikus adatok nyilvántartásáról szóló törvény szerinti szakértői nyilvántartó szerv
-
-részére történő megküldésével összehasonlítást kezdeményezhet a biometrikus adatok elemzése érdekében.”
+#### 67. §
 
 #### 68. §
 
@@ -1135,10 +1106,7 @@ részére történő megküldésével összehasonlítást kezdeményezhet a biom
 
 #### 54. A határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény módosítása
 
-133. § Nem lép hatályba a határok, a vízumügy, a rendőrségi és igazságügyi együttműködés, valamint a menekültügy és a migráció területén működő uniós információs rendszerek együttműködő képességének megteremtése érdekében egyes törvények jogharmonizációs célú módosításáról szóló 2021. évi CXLII. törvény
-
-- a) 2. §-a és
-- b) 18. §-a.
+#### 133. §
 
 #### 55. Az egyes törvényeknek a Magyarország minisztériumainak felsorolásáról szóló 2022. évi II. törvényhez kapcsolódó módosításáról szóló 2022. évi IV. törvény módosítása
 

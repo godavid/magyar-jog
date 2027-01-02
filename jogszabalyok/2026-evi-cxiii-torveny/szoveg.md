@@ -192,31 +192,15 @@ a fővárosi és megyei kormányhivatalokról
 
 #### 16. A kormányzati igazgatásról szóló 2018. évi CXXV. törvény módosítása
 
-25. § A kormányzati igazgatásról szóló 2018. évi CXXV. törvény 1. §-a a következő (1a) bekezdéssel egészül ki:
+#### 25. §
 
-„(1a) A fővárosi és megyei kormányhivatalok (a továbbiakban együtt: kormányhivatal) jogállásáról, szervezetéről, irányításáról, vezetéséről és működéséről önálló törvény rendelkezik.”
-
-26. § (1) A kormányzati igazgatásról szóló 2018. évi CXXV. törvény 3. § (7) bekezdés d) pontja helyébe a következő rendelkezés lép:
-
-(Szakmai felsővezető:)
-
-„d) a kormányhivatal hivatalvezetője (a továbbiakban: hivatalvezető),”
+26. § (1)
 
 (2)
 
-27. § A kormányzati igazgatásról szóló 2018. évi CXXV. törvény 208. § (1) bekezdése helyébe a következő rendelkezés lép:
+#### 27. §
 
-„(1) A kormánymegbízott további munkavégzésre irányuló jogviszonyt nem létesíthet, nem lehet polgármester, megyei közgyűlés elnöke, főpolgármester (a továbbiakban együtt: polgármester), alpolgármester, megyei közgyűlés alelnöke, főpolgármester-helyettes, nemzetiségi önkormányzat elnöke, nemzetiségi önkormányzati képviselő, országgyűlési képviselő, európai parlamenti képviselő, helyi önkormányzati képviselő, fővárosi és megyei közgyűlés tagja.”
-
-28. § A kormányzati igazgatásról szóló 2018. évi CXXV. törvény a következő 208/A. §-sal egészül ki:
-
-#### „208/A. § [A kormánymegbízott kiválasztási eljárása]
-
-(1) A 207. és 208. §-ban meghatározott feltételeknek való megfelelés biztosítása és a legjobb jelölt kiválasztása érdekében a kormánymegbízott pályázat útján kerül kiválasztásra.
-
-(2) A pályázatok elbírálásáról szakmai pályázati bizottság dönt.
-
-(3) A pályázati eljárásról és a pályázati bizottság összetételéről az e törvény felhatalmazása alapján kiadott miniszteri rendelet rendelkezik.”
+#### 28. §
 
 #### 29. §
 
@@ -234,69 +218,69 @@ a fővárosi és megyei kormányhivatalokról
 
 36. § A kormányzati igazgatásról szóló 2018. évi CXXV. törvény
 
-- 1. 1. § (1) bekezdésében a „jogállására” szövegrész helyébe az „– az (1a) bekezdésben foglalt kivétellel – jogállására” szöveg,
-- 2. 2. § (4) bekezdésében a „fővárosi és megyei kormányhivatalok (a továbbiakban együtt: kormányhivatal)” szövegrész helyébe a „kormányhivatalok” szöveg,
-- 3. 29. § (2) bekezdés c) pontjában a „főigazgatóra” szövegrész helyébe a „hivatalvezetőre” szöveg,
-- 4. 78. § (2) bekezdésében az „Ákr.” szövegrész helyébe az „általános közigazgatási rendtartásról szóló törvény” szöveg,
-- 5. 248. § címében a „főigazgatóra” szövegrész helyébe a „hivatalvezetőre” szöveg és a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 6. 248. § (1) bekezdésében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 7. 248. § (2) bekezdésében a „főigazgatót” szövegrész helyébe a „hivatalvezetőt” szöveg,
-- 8. 248. § (3) bekezdésében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 9. 248. § (4) bekezdésében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 10. 249. § címében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 11. 249. §-ában a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 12. 250. § címében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 13. 250. § (1) bekezdésében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
-- 14. 250. § (2) bekezdésében a „főigazgató” szövegrész helyébe a „hivatalvezető” szöveg,
+- 1.
+- 2.
+- 3.
+- 4.
+- 5.
+- 6.
+- 7.
+- 8.
+- 9.
+- 10.
+- 11.
+- 12.
+- 13.
+- 14.
 - 15.
-- 16. 254. § címében a „hivatalvezetőre” szövegrész helyébe a „járási megbízottra” szöveg,
-- 17. 254. §-ában a „hivatalvezetőre” szövegrész helyébe a „járási megbízottra” szöveg,
-- 18. 255. § címében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 19. 255. § (1) bekezdésében a „hivatalvezetőt” szövegrész helyébe a „járási megbízottat” szöveg,
-- 20. 255. § (3) bekezdésében a „hivatalvezető” szövegrészek helyébe a „járási megbízott” szöveg,
-- 21. 256. § címében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 22. 256. § (1) bekezdésében a „hivatalvezető” szövegrész helyébe a „járási megbízott” és a „polgármester, megyei közgyűlés elnöke, főpolgármester,” szövegrész helyébe a „polgármester” szöveg,
-- 23. 256. § (3) bekezdésében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 24. 256. § (4) bekezdésében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 25. 257. § címében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 26. 257. § (1) bekezdésében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 27. 257. § (2) bekezdésében a „hivatalvezetővel” szövegrész helyébe a „járási megbízottal” szöveg,
-- 28. 258. § címében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 29. 258. § (1) bekezdés nyitó szövegrészében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 30. 258. § (1) bekezdés a) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 31. 258. § (1) bekezdés b) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 32. 258. § (1) bekezdés c) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 33. 258. § (1) bekezdés d) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 34. 258. § (2) bekezdés nyitó szövegrészében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 35. 258. § (2) bekezdés a) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 36. 258. § (2) bekezdés b) pontjában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 37. 259. § címében a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 38. 259. §-ában a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 39. 260. § címében a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg,
-- 40. 260. § (1) bekezdésében a „hivatalvezető-helyettest a hivatalvezető” szövegrész helyébe a „járásimegbízott-helyettest a járási megbízott” szöveg,
-- 41. 261. § címében a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg,
-- 42. 261. §-ában a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg és a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 43. 262. § címében a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg,
-- 44. 262. §-ában a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg és a „hivatalvezető” szövegrész helyébe a „járási megbízott” szöveg,
-- 45. 262/A. § címében a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg,
-- 46. 262/A. §-ában a „hivatalvezető-helyettes” szövegrész helyébe a „járásimegbízott-helyettes” szöveg
+- 16.
+- 17.
+- 18.
+- 19.
+- 20.
+- 21.
+- 22.
+- 23.
+- 24.
+- 25.
+- 26.
+- 27.
+- 28.
+- 29.
+- 30.
+- 31.
+- 32.
+- 33.
+- 34.
+- 35.
+- 36.
+- 37.
+- 38.
+- 39.
+- 40.
+- 41.
+- 42.
+- 43.
+- 44.
+- 45.
+- 46.
 
 lép.
 
 37. § Hatályát veszti a kormányzati igazgatásról szóló 2018. évi CXXV. törvény
 
 - a)
-- b) 40. § (1) bekezdése,
-- c) 41. és 42. §-a,
-- d) 44–46. §-a,
-- e) 48. §-a,
-- f) 50. §-a,
+- b)
+- c)
+- d)
+- e)
+- f)
 - g)
 - h)
 - i)
 - j)
-- k) 281. § (2) bekezdés 1., 3., 6. és 7. pontja,
+- k)
 - l)
 - m)
-- n) 281. § (10) bekezdése,
-- o) 281. § (15) bekezdése.
+- n)
+- o)

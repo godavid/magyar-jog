@@ -22,56 +22,25 @@ az egyes kulturális intézmények működésével, valamint a könyvpiac szabá
 
 #### 2. A muzeális intézményekről, a nyilvános könyvtári ellátásról és a közművelődésről szóló 1997. évi CXL. törvény módosítása
 
-2. § A muzeális intézményekről, a nyilvános könyvtári ellátásról és a közművelődésről szóló 1997. évi CXL. törvény (a továbbiakban: Kult. tv.) 3. §-a helyébe a következő rendelkezés lép:
-
-„3. § Az állami és a települési önkormányzati fenntartású muzeális intézmény, könyvtár, közművelődési intézmény és közösségi színtér nem lehet elkötelezett egyetlen vallás, világnézet vagy politikai irányzat mellett sem.”
+#### 2. §
 
 3. § (1)
 
-(2) A Kult. tv. 61. § (4) bekezdése a következő r) és s) ponttal egészül ki:
-
-(Az 55. §-ban foglaltakon túl a nemzeti könyvtár alapfeladatai:)
-
-„r) folyósítja a nyilvános haszonkölcsönzésért a szerzői jogról szóló törvény alapján járó díjazás összegét a közös jogkezelő szervezet részére, valamint
-
-s) biztosítja a kulturális statisztikai adatszolgáltatás fogadására és feldolgozására szolgáló országos informatikai infrastruktúra fenntartását és működtetését.”
+(2)
 
 #### 4. §
 
 #### 5. §
 
-6. § (1)
+#### 6. §
 
-(2) A Kult. tv. „Vegyes rendelkezések” alcíme a következő 99/H. §-sal egészül ki:
+#### 7. §
 
-„99/H. § (1) A 72/G. § alapján 2026. december 31-én folyamatban lévő eljárásokra a Módtv. 3.-mal hatályon kívül helyezett VIII/A. Fejezet 2026. december 31-én hatályos rendelkezéseit kell alkalmazni.
-
-(2) A miniszter által az országos vagy a területi szintű közművelődési szakmai szolgáltatás biztosítására a 87/A. § (1) bekezdésének 2027. február 28-án hatályos rendelkezései alapján kötött közszolgáltatási szerződés 2027. február 28-án e törvény erejénél fogva megszűnik. A felek a szerződés megszűnésével összefüggésben a szerződés szerint elszámolnak. A közfeladatot ellátó szervezet a közfeladat ellátásához kapcsolódó, a szerződés alapján a megrendelőt megillető iratokat, elektronikus adatbázisokat, statisztikai rendszereket, valamint a folyamatban lévő szakmai és képzési dokumentációt 2027. március 31-ig jegyzőkönyv felvétele mellett átadja a Módtv. 3.-mal megállapított 87/A. § (1) bekezdése szerint kijelölt központi költségvetési szervnek.
-
-(3) A Módtv. 3.-mal hatályon kívül helyezett 91/C. §-t a 2026. december 31-én folyamatban lévő támogatási ügyekben nem kell alkalmazni.”
-
-7. § A Kult. tv. 100. § (1) bekezdése a következő h) ponttal egészül ki:
-
-(Felhatalmazást kap a Kormány, hogy a törvény végrehajtásaként rendeletben szabályozza)
-
-„h) az országos és területi közművelődési szakmai szolgáltatási feladatokat ellátó központi költségvetési szerv kijelölését,”
-
-8. § A Kult. tv. 1. számú melléklete az 1. melléklet szerint módosul.
+#### 8. §
 
 #### 9. §
 
-10. § (1) Hatályát veszti a Kult. tv.
-
-- a) III. Rész címében a „KÖNYVKULTÚRA ÉS A” szövegrész,
-- b) 61. § (4) bekezdés p) pontjában a „valamint” szövegrész,
-- c) 64. § (8) és (9) bekezdése,
-- d) 69. § f) pontja,
-- e) 70. § (2) bekezdés d) pontjában a „ , valamint a 64. § (8) bekezdése szerinti feladatok” szövegrész,
-- f) VIII/A. Fejezete,
-- g) 91/C. §-a,
-- h) 100. § (2) bekezdése,
-- i) 100. § (3) bekezdés d) pontja,
-- j) „Az Európai Unió jogának való megfelelés” alcíme.
+10. § (1)
 
 (2)
 
@@ -115,7 +84,7 @@ s) biztosítja a kulturális statisztikai adatszolgáltatás fogadására és fe
 
 #### 9. Az egyes megyei hatókörű városi könyvtárak regionális feladatellátásáról és illetékességi területéről szóló 48/2020. (XII. 23.) EMMI rendelet hatályon kívül helyezése
 
-24. § Hatályát veszti az egyes megyei hatókörű városi könyvtárak regionális feladatellátásáról és illetékességi területéről szóló 48/2020. (XII. 23.) EMMI rendelet.
+#### 24. §
 
 #### 10. Záró rendelkezések
 
@@ -126,14 +95,3 @@ s) biztosítja a kulturális statisztikai adatszolgáltatás fogadására és fe
 (3) Az 1. alcím, a 3. § (1) bekezdése, a 4. §, a 10. § (2) bekezdése, a 3. alcím és az 5–8. alcím 2027. március 1-jén lép hatályba.
 
 ### 1. melléklet a 2026. évi CXXI. törvényhez
-
-- 1. A Kult. tv. 1. számú melléklet c) pontja helyébe a következő rendelkezés lép:
-
-(E törvény alkalmazásában:)
-
-  - „c) Elektronikus dokumentum: a digitálisan kódolt, számítógéppel vagy egyéb arra alkalmas eszközzel olvasható, fizikai hordozón vagy elektronikus hálózaton elérhető dokumentum.”
-- 2. A Kult. tv. 1. számú melléklet i) pontja helyébe a következő rendelkezés lép:
-
-(E törvény alkalmazásában:)
-
-  - „i) Könyvtári dokumentum: a könyvtár által állományba vett könyv, időszaki kiadvány, egyéb kiadvány, valamint minden, a könyvtár gyűjtőkörébe tartozó dokumentum, kivéve az Ltv. hatálya alá tartozó, irattári jellegű levéltári anyagnak minősülő dokumentumot.”

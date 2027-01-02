@@ -12,7 +12,7 @@ az Országos Élőkörnyezet-felügyeleti Főhatóság létrehozásával, valami
 
 #### 1. A csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény módosítása
 
-1. § A csődeljárásról és a felszámolási eljárásról szóló 1991. évi XLIX. törvény 27/D. § (1b) bekezdésében az „a környezetvédelemért felelős miniszter” szövegrész helyébe az „az országos környezetvédelmi hatóság” szöveg lép.
+#### 1. §
 
 #### 2. A környezet védelmének általános szabályairól szóló 1995. évi LIII. törvény módosítása
 
@@ -22,7 +22,7 @@ az Országos Élőkörnyezet-felügyeleti Főhatóság létrehozásával, valami
 
 #### 4. §
 
-5. § Hatályát veszti a Kvt. 71/B. §-a.
+#### 5. §
 
 #### 3.
 
@@ -76,13 +76,11 @@ az Országos Élőkörnyezet-felügyeleti Főhatóság létrehozásával, valami
 
 #### 25. §
 
-26. § Hatályát veszti az Evt. „Az erdészeti hatóság eljárásaiban közreműködő szakhatóságok” alcíme.
+#### 26. §
 
 #### 9. A hulladékról szóló 2012. évi CLXXXV. törvény módosítása
 
-27. § A hulladékról szóló 2012. évi CLXXXV. törvény 78/B. § (5) bekezdése helyébe a következő rendelkezés lép:
-
-„(5) A területi hulladékgazdálkodási hatóságok – a személyes adatok kivételével – adatgyűjtést végeznek, nyilvántartást vezetnek, valamint adatot küldenek a miniszternek az országos adatbázisok kialakítása és fenntartása érdekében.”
+#### 27. §
 
 #### 28. §
 
